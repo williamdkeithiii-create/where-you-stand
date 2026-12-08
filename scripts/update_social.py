@@ -114,7 +114,10 @@ if tok:
         body = json.dumps({'searchTerms': terms, 'maxItems': 50, 'queryType': 'Latest'}).encode()
         return json.loads(get(url, data=body, headers={'Content-Type': 'application/json'}, timeout=240))
 
+    got = [0]
+
     def keep(items, allowed):
+        got[0] += len(items) if isinstance(items, list) else 0
         for it in items if isinstance(items, list) else []:
             a = ((it.get('author') or {}).get('userName') or '').lower()
             u = it.get('url') or ''
@@ -138,6 +141,8 @@ if tok:
                 keep(items, {h.lower() for b in group for h in b})
     except Exception as e:
         xnote = 'error: ' + str(e)[:200]
+    if xnote == 'ok' and got[0] == 0:
+        xnote = 'no results (Apify free queue busy?); retrying next hour'   # nothing billed; x_last not moved
 
 # ---- merge ----
 ok_url = re.compile(r'^(https://(x|twitter)\.com/|https://bsky\.app/profile/|https://www\.youtube\.com/watch\?v=[\w-]{11}$)')
