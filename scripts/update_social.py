@@ -3,7 +3,7 @@
 Bluesky (public API) and YouTube (channel feeds) are free and always run.
 X runs only when the repository secret APIFY_TOKEN is set (Apify actor
 kaitoeasyapi/twitter-x-data-tweet-scraper-pay-per-result-cheapest, about $0.14 per 1,000 posts;
-capped at 30 actor runs and $0.05 per run).
+capped at 30 actor runs and $0.05 per run, at most once every 6 hours).
 
 Reads/writes data/social.json ({"docs": {"posts_0".."posts_3": {"m": {bioguide: [items]}, "updated"}, "posts_meta": {...}}}).
 Item: {"p": "X"|"Bluesky"|"YouTube", "i": id, "t": text (plain, <= 600 chars), "u": url, "d": ISO UTC, "l": likes/views}.
@@ -88,10 +88,15 @@ with cf.ThreadPoolExecutor(4) as ex:
 # ---- X (optional, paid) ----
 xruns = 0; busy = []; xnote = 'skipped (no APIFY_TOKEN)'
 tok = os.environ.get('APIFY_TOKEN', '').strip()
+X_EVERY = 6 * 3600   # X runs at most every 6 hours (paid); Bluesky and YouTube run every time
+x_last = meta.get('x_last') or (meta.get('last_run', 0) if meta.get('x') == 'ok' else 0)
+if tok and NOW.timestamp() - x_last < X_EVERY - 600:
+    tok = ''; xnote = 'waiting (runs every 6 hours; last %s)' % z(dt.datetime.fromtimestamp(x_last, dt.timezone.utc))
 if tok:
     xnote = 'ok'
+    xsince = max(NOW - dt.timedelta(hours=48), dt.datetime.fromtimestamp(x_last - 900, dt.timezone.utc)) if x_last else since
     hmap = {e['x'].lower(): k for k, e in H.items() if e.get('x')}
-    tail = ' -filter:replies -filter:nativeretweets since_time:%d' % int(since.timestamp())
+    tail = ' -filter:replies -filter:nativeretweets since_time:%d' % int(xsince.timestamp())
     batches, cur = [], []
     for k in sorted(H):
         h = H[k].get('x')
@@ -155,7 +160,7 @@ for b, items in new.items():
 for c in changed: docs[c]['updated'] = z(NOW)
 count = lambda p: sum(1 for v in new.values() for x in v if x['p'] == p)
 docs['posts_meta'] = {'last_run': int(NOW.timestamp()), 'updated': z(NOW), 'posts_added': {'X': count('X'), 'Bluesky': count('Bluesky'), 'YouTube': count('YouTube')},
-                      'runs': xruns, 'busy': busy, 'free_fails': len(fails), 'x': xnote, 'fail_count': 0}
+                      'runs': xruns, 'busy': busy, 'x_last': int(NOW.timestamp()) if xnote == 'ok' else x_last, 'free_fails': len(fails), 'x': xnote, 'fail_count': 0}
 S['exported'] = z(NOW)
 json.dump(S, open(F, 'w'), separators=(',', ':'), ensure_ascii=False)
 print(json.dumps({'since': z(since), 'members': len(new), **docs['posts_meta']['posts_added'], 'x': xnote, 'x_runs': xruns, 'free_fails': len(fails), 'docs_changed': sorted(changed)}))
