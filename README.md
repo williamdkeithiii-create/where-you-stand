@@ -5,7 +5,7 @@ A free, nonpartisan guide to what your representatives say and do: every member 
 **Live site:** https://williamdkeithiii-create.github.io/where-you-stand/
 
 ## How it stays current
-- `.github/workflows/update.yml` runs every hour: new House and Senate roll-call votes and attendance from the official Clerk of the House and senate.gov records (`scripts/update_votes.py`), and recent headlines for every official from Google News (`scripts/news_refresh.py`).
+- `.github/workflows/update.yml` runs every hour: new House and Senate roll-call votes and attendance from the official Clerk of the House and senate.gov records (`scripts/update_votes.py`), recent headlines for every official from Google News (`scripts/news_refresh.py`), members' newest posts from Bluesky and YouTube, plus X when the `APIFY_TOKEN` secret is set (`scripts/update_social.py`), and news about each state's government (`scripts/update_state_news.py`).
 - `.github/workflows/lobby.yml` runs weekly: "Who funds them" totals from FEC, the federal lobbying database (LDA) and FARA.
 - A vote is added only when every recorded vote matches a member and the counts equal the official totals.
 
