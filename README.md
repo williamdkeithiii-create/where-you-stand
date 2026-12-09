@@ -12,4 +12,4 @@ A free, nonpartisan guide to what your representatives say and do: every member 
 ## Data sources
 Clerk of the U.S. House, U.S. Senate, Federal Election Commission, U.S. Census Bureau (ZIP-to-district files), U.S. Justice Department (state voting-rights guide), state election offices and legislatures, Google News.
 
-No accounts, tracking or sign-in. Personal choices (your ZIP and views) stay in your own browser.
+No accounts, ads or sign-in. Visits are counted with Cloudflare Web Analytics (no cookies). Personal choices (your ZIP and views) stay in your own browser.
