@@ -24,6 +24,7 @@ jobs:
       - name: Refresh money totals from the FEC
         env:
           FEC_API_KEY: ${{ secrets.FEC_API_KEY }}
+          FEC_SHOW_KEYS: '1'
         run: python3 -I scripts/update_money.py .
       - name: Save changes
         run: |

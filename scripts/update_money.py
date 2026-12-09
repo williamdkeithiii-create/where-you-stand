@@ -78,6 +78,8 @@ for k in range(0, len(fids), 100):
     while True:
         d = get({'api_key': KEY, 'candidate_id': batch, 'cycle': cycle, 'election_full': 'false', 'per_page': 100, 'page': page})
         for r in d.get('results', []):
+            if os.environ.get('FEC_SHOW_KEYS') and not items:
+                print('fields:', json.dumps({k: v for k, v in sorted(r.items())}))
             fid = r.get('candidate_id')
             if fid not in batch: continue
             seen += 1
@@ -110,6 +112,9 @@ if seen < len(fids) * 0.5:
     raise SystemExit('too few answers from the FEC; keeping yesterday\'s figures')
 if checked >= 20 and same < checked * 0.9:
     raise SystemExit('FEC figures for the same dates do not match the built copy; field mapping needs a look')
+for i, name in ((1, 'individual gifts'), (6, 'cash on hand')):
+    if items and sum(1 for r in items.values() if r[i]) < len(items) * 0.5:
+        raise SystemExit('FEC answer is missing %s for most candidates; field mapping needs a look' % name)
 data['docs']['latest'] = {'items': items, 'updated': datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%MZ')}
 data['exported'] = data['docs']['latest']['updated']
 json.dump(data, open(P, 'w'), separators=(',', ':'))
