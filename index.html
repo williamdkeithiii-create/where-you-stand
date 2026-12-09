@@ -821,7 +821,7 @@ html.wys-lock{overflow:hidden}
 /* v19 visual home (light + dark blend) */
 #wysHome{display:none}
 html.wh-on #wysHome{display:block}
-html.wh-on .wrap>:not(#wysHome):not(#wysReviews):not(#wysReentry):not(#wysSdoh):not(#wysResLbl){display:none!important}
+html.wh-on .wrap>:not(#wysHome):not(#wysReviews):not(#wysReentry):not(#wysSdoh):not(#wysResLbl):not(#wysFoot){display:none!important}
 html.wh-on header.bar .stat,html.wh-on .mr-nav{display:none!important}
 html.wh-on body{background:#f4f2ec}
 html.wh-on header.bar{background:#f4f2ec;border-color:#e3dfd5}
@@ -4112,6 +4112,7 @@ html.wh-on .wh{padding-bottom:8px}
 #wysSdoh>summary h2,#wysReentry>summary h2,#wysReviews>h2,#wysReviews h2#rv-h{font-size:16px;font-weight:800;margin:0;line-height:1.3}
 #wysSdoh>summary p,#wysReentry>summary p{font-size:13px;font-weight:500;color:#5b6472;opacity:1;margin:2px 0 0}
 #wysSdoh>summary>div,#wysReentry>summary>div{flex:1}
+#wysFoot{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;margin:14px 0 26px;font-size:14px}#wysFoot a{color:#0b6b45;font-weight:700;text-decoration:none;padding:8px 2px}#wysFoot span{width:100%;text-align:center;color:#5b6472;font-size:13px}
 #wysResLbl{box-sizing:border-box;width:100%;max-width:var(--wh-w,980px);margin:18px auto 2px;padding:0 4px;display:flex;flex-direction:column;gap:2px}#wysResLbl .rl-k{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#0b6b45}#wysResLbl .rl-t{font-size:18px;font-weight:700;color:#14181f}#wysResLbl .rl-s{font-size:14px;color:#4b5563}#wysResLbl+#wysSdoh{margin-top:0}
 #wysSdoh .sd-card a{display:inline-block;padding:6px 0}
 #wysSdoh .sd-card a.sd-tel{padding:8px 0}
@@ -4161,4 +4162,9 @@ var busy=false; function soon(){ if(busy) return; busy=true; setTimeout(function
 addEventListener('load',function(){ walk(document.body); new MutationObserver(soon).observe(document.body,{childList:true,subtree:true,characterData:false}); });
 })();
 </script>
+<script>(function(){function add(){var w=document.querySelector('.wrap'); if(!w||document.getElementById('wysFoot')) return; var f=document.createElement('nav'); f.id='wysFoot'; f.setAttribute('aria-label','About this site');
+[['about.html#about','About'],['about.html#grades','How grades work'],['about.html#sources','Sources'],['about.html#errors','Report an error'],['about.html#privacy','Privacy']].forEach(function(x){var a=document.createElement('a'); a.href=x[0]; a.textContent=x[1]; f.appendChild(a);});
+var s=document.createElement('span'); s.textContent='Nonpartisan · free · same rules for every party'; f.appendChild(s);
+var r=document.getElementById('wysReviews'); if(r&&r.parentNode===w) w.insertBefore(f,r.nextSibling); else w.appendChild(f);}
+if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',function(){setTimeout(add,1500)}); else setTimeout(add,1500); setTimeout(add,4000);})();</script>
 </body></html>
