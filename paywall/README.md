@@ -1,12 +1,13 @@
 # Where You Stand paywall (preview, not live)
 
-Free: the 13-question issue quiz. Members: everything else, grades included.
-The live site on GitHub Pages is unchanged until this branch is merged and Cloudflare is switched on.
+Members: everything else, grades included.
+Free without an account: the issue quiz and the help pages (hotlines, help after prison, local help by ZIP).
+The live site on GitHub Pages is unchanged until this branch is merged and a host is switched on.
 
 ## How it works
 
 - `scripts/build_paywall.py` builds `dist/public`: a page shell with no data, the quiz questions, About (paywall copy), Terms, icons. The site's own scripts go to `dist/public/locked/`.
-- `paywall/worker.js` (Cloudflare) serves the shell to everyone and `locked/`, `data/`, `news/`, `newsleg/`, `hr/`, `judges.json`, `lobby.json` only to members. Switch: `PAYWALL = "on"` in `wrangler.toml`.
+- The member check (`paywall/firebase/functions/core.js`) runs on either host: Cloudflare (`paywall/worker.js`, domain already there, on hold until Will says yes) or Firebase (`paywall/firebase/`). It serves the shell to everyone and `locked/`, `data/`, `news/`, `newsleg/`, `hr/`, `judges.json`, `lobby.json` only to members. Switch: `PAYWALL = "on"` in `wrangler.toml`.
 - Sign-in: Firebase (Apple, Google, email link). Payment: Stripe Checkout. Stripe's webhook marks a member active.
 - In the iPhone app, checkout opens in Safari (allowed on the U.S. App Store under guideline 3.1.1(a)). Sign-in uses the native Apple and Google sheets.
 - Account deletion is in Account (Apple guideline 5.1.1(v)).
@@ -16,6 +17,7 @@ The live site on GitHub Pages is unchanged until this branch is merged and Cloud
 ```
 python3 scripts/build_paywall.py
 node paywall/test/worker.test.mjs
+node paywall/test/firebase.test.mjs   # after: cd paywall/firebase/functions && npm install
 ```
 
 ## Set up (after Will says yes; each account is his to open)
@@ -48,3 +50,26 @@ npx cap sync
 ```
 
 In Xcode: Signing & Capabilities > add Sign in with Apple.
+
+## Firebase hosting option (needs Firebase's pay-as-you-go plan for the function; Will's yes)
+
+Hosting serves the free site; members-only paths are left out of Hosting and served by the `gate` function from Cloud Storage. Member records are in Firestore. Firebase passes only a cookie named `__session` to functions, so the session cookie uses that name on both hosts.
+
+```
+cd paywall/firebase
+npx firebase-tools login
+npx firebase-tools use <project-id>        # also put it in .firebaserc
+npx firebase-tools functions:secrets:set SESSION_SECRET
+npx firebase-tools functions:secrets:set STRIPE_SECRET_KEY
+npx firebase-tools functions:secrets:set STRIPE_WEBHOOK_SECRET
+cd ../.. && python3 scripts/build_paywall.py
+gcloud storage rsync -r dist/public/locked gs://<bucket>/locked
+gcloud storage rsync -r dist/public/data gs://<bucket>/data
+gcloud storage rsync -r dist/public/news gs://<bucket>/news
+gcloud storage rsync -r dist/public/newsleg gs://<bucket>/newsleg
+gcloud storage rsync -r dist/public/hr gs://<bucket>/hr
+gcloud storage cp dist/public/judges.json dist/public/lobby.json gs://<bucket>/
+cd paywall/firebase && npx firebase-tools deploy
+```
+
+That gives a `<project>.web.app` preview address. The hourly data update would also need to copy new files to the bucket.

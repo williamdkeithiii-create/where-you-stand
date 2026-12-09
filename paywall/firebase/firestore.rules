@@ -1,0 +1,7 @@
+rules_version = '2';
+// Member records are read and written only by the gate function (admin access).
+service cloud.firestore {
+  match /databases/{db}/documents {
+    match /{document=**} { allow read, write: if false; }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "hosting": {
+    "public": "../../dist/public",
+    "cleanUrls": true,
+    "ignore": ["**/.*", "locked/**", "data/**", "news/**", "newsleg/**", "hr/**", "judges.json", "lobby.json"],
+    "rewrites": [
+      { "source": "/api/**", "function": { "functionId": "gate", "region": "us-central1" } },
+      { "source": "/locked/**", "function": { "functionId": "gate", "region": "us-central1" } },
+      { "source": "/data/**", "function": { "functionId": "gate", "region": "us-central1" } },
+      { "source": "/news/**", "function": { "functionId": "gate", "region": "us-central1" } },
+      { "source": "/newsleg/**", "function": { "functionId": "gate", "region": "us-central1" } },
+      { "source": "/hr/**", "function": { "functionId": "gate", "region": "us-central1" } },
+      { "source": "/judges.json", "function": { "functionId": "gate", "region": "us-central1" } },
+      { "source": "/lobby.json", "function": { "functionId": "gate", "region": "us-central1" } }
+    ],
+    "headers": [
+      { "source": "/sw.js", "headers": [{ "key": "Cache-Control", "value": "no-cache" }] }
+    ]
+  },
+  "functions": { "source": "functions", "runtime": "nodejs22" },
+  "firestore": { "rules": "firestore.rules" },
+  "storage": { "rules": "storage.rules" }
+}

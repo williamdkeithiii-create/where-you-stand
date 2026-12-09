@@ -1,0 +1,7 @@
+rules_version = '2';
+// Members-only files are served only through the gate function (admin access).
+service firebase.storage {
+  match /b/{bucket}/o {
+    match /{allPaths=**} { allow read, write: if false; }
+  }
+}
