@@ -4062,7 +4062,7 @@ render('',null);
 var R=document.getElementById('wysReentry');
 if(R) wrap.insertBefore(S,R); else { var home=document.getElementById('wysHome'); if(home&&home.nextSibling) wrap.insertBefore(S,home.nextSibling); else wrap.appendChild(S); }
 if(!document.getElementById('wysResLbl')){ var LB=document.createElement('div'); LB.id='wysResLbl'; LB.setAttribute('role','heading'); LB.setAttribute('aria-level','2');
-  LB.innerHTML='<span class="rl-k">SDOH resources</span><span class="rl-s">Help with food, housing, health care, bills, jobs and life after prison</span>';
+  LB.innerHTML='<span class="rl-k">SDOH resources</span><span class="rl-t">Social determinants of health</span><span class="rl-s">The everyday conditions that shape your health: food, housing, money, jobs, transportation, health care and life after prison. Find help below.</span>';
   wrap.insertBefore(LB,S); }
 })();
 </script>
@@ -4096,7 +4096,7 @@ if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostnam
 .brand .tagline{opacity:.85}
 .cm-strip{gap:4px}.cm-sq{height:28px;min-width:10px}
 @media (max-width:600px){.cm-strip{flex-wrap:wrap}.cm-sq{flex:0 0 calc(10% - 4px);min-width:24px}}
-#wysResLbl{box-sizing:border-box;width:100%;max-width:var(--wh-w,980px);margin:28px auto 10px;padding:0 4px;display:flex;flex-direction:column;gap:2px}#wysResLbl .rl-k{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#0b6b45}#wysResLbl .rl-s{font-size:14px;color:#4b5563}#wysResLbl+#wysSdoh{margin-top:0}
+#wysResLbl{box-sizing:border-box;width:100%;max-width:var(--wh-w,980px);margin:28px auto 10px;padding:0 4px;display:flex;flex-direction:column;gap:2px}#wysResLbl .rl-k{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#0b6b45}#wysResLbl .rl-t{font-size:18px;font-weight:700;color:#14181f}#wysResLbl .rl-s{font-size:14px;color:#4b5563}#wysResLbl+#wysSdoh{margin-top:0}
 #wysSdoh .sd-card a{display:inline-block;padding:6px 0}
 #wysSdoh .sd-card a.sd-tel{padding:8px 0}
 </style>
