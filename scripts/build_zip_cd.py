@@ -60,6 +60,16 @@ SOURCES = []
 
 
 # ------------------------------------------------------------------ downloads
+def good(name, b):
+    """A .zip must open and pass its own checksum test; anything else just needs bytes."""
+    if not b: return False
+    if not name.lower().endswith('.zip'): return True
+    try:
+        with zipfile.ZipFile(io.BytesIO(b)) as z: return z.testzip() is None
+    except Exception:
+        return False
+
+
 def fetch(url):
     """Bytes of url, from --src DIR (same file name), the cache, or the network."""
     name = url.rsplit('/', 1)[-1]
@@ -67,13 +77,18 @@ def fetch(url):
         b = open(os.path.join(SRC, name), 'rb').read()
     else:
         cp = os.path.join(CACHE, name)
-        if os.path.exists(cp):
-            b = open(cp, 'rb').read()
-        else:
+        b = open(cp, 'rb').read() if os.path.exists(cp) else None
+        if b is not None and not good(name, b):
+            print('  cached %s is damaged; downloading again' % name, flush=True)
+            os.remove(cp); b = None
+        if b is None:
             last = None
             for i in range(8):
                 try:
-                    b = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=300).read(); break
+                    b = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=300).read()
+                    if not good(name, b):
+                        raise ValueError('not a complete file (%d bytes)' % len(b))
+                    break
                 except Exception as e:
                     last = e
                     # The Census site rate-limits (HTTP 429): wait as asked, or back off 20s, 40s, 80s ... up to 10 minutes.

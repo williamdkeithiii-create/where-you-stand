@@ -49,16 +49,21 @@ def ymd(mmddyyyy):
 def get(params):
     q = urllib.parse.urlencode(params, doseq=True)
     url = 'https://api.open.fec.gov/v1/candidates/totals/?' + q
+    last = None
     for i in range(5):
         try:
             r = urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'where-you-stand-bot'}), timeout=60)
             return json.load(r)
         except urllib.error.HTTPError as e:
+            last = 'HTTP %s' % e.code
             if e.code in (429, 500, 502, 503, 504): time.sleep(20 * (i + 1)); continue
             raise
-        except Exception:
-            time.sleep(10 * (i + 1))
-    raise SystemExit('FEC API did not answer')
+        except Exception as e:
+            last = repr(e); time.sleep(10 * (i + 1))
+    hint = ''
+    if KEY == 'DEMO_KEY' and last and '429' in last:
+        hint = ' The shared DEMO_KEY is used up on GitHub\'s machines; add a free api.data.gov key as the FEC_API_KEY secret.'
+    raise SystemExit('FEC API did not answer (%s).%s' % (last, hint))
 
 
 n = lambda v: int(round(float(v or 0)))
