@@ -1,0 +1,80 @@
+name: State votes (attendance from Open States)
+
+# Test-branch build: streams the free monthly Open States database, keeps only roll calls,
+# and writes per-lawmaker attendance to data/state_votes. Monthly once on main.
+on:
+  push:
+    branches: [state-local]
+    paths: [scripts/build_state_votes.py, .github/workflows/state_votes.yml]
+  schedule:
+    - cron: '17 6 3 * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: state-votes
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      SINCE: '2025-01-01'
+    steps:
+      - uses: actions/checkout@v4
+      - name: Start Postgres
+        run: |
+          docker run -d --name pg -e POSTGRES_PASSWORD=pw -e POSTGRES_DB=os -v "$RUNNER_TEMP:/work" postgres:18 \
+            -c fsync=off -c synchronous_commit=off -c full_page_writes=off -c max_wal_size=8GB
+          for i in $(seq 30); do docker exec pg pg_isready -U postgres && break; sleep 2; done
+      - name: Create the vote tables
+        run: |
+          M=$(date -u +%Y-%m)
+          curl -sSfL -m 120 "https://data.openstates.org/postgres/schema/$M-schema.pgdump" -o "$RUNNER_TEMP/schema.pgdump" \
+            || curl -sSfL -m 120 "https://data.openstates.org/postgres/schema/$(date -u -d '-1 month' +%Y-%m)-schema.pgdump" -o "$RUNNER_TEMP/schema.pgdump"
+          for t in opencivicdata_personvote opencivicdata_voteevent opencivicdata_legislativesession opencivicdata_organization; do
+            docker exec pg pg_restore -s --no-owner --no-privileges -t $t -d os -U postgres /work/schema.pgdump
+          done
+          docker exec pg psql -U postgres -d os -Atc "\dt"
+      - name: Load roll calls from the monthly file (streamed)
+        run: |
+          M=$(date -u +%Y-%m)
+          U="https://data.openstates.org/postgres/monthly/$M-public.pgdump"
+          curl -sfI "$U" >/dev/null || U="https://data.openstates.org/postgres/monthly/$(date -u -d '-1 month' +%Y-%m)-public.pgdump"
+          echo "$U"
+          curl -sSfL "$U" | docker exec -i pg pg_restore -a --no-owner --no-privileges -U postgres -d os \
+            -t opencivicdata_personvote -t opencivicdata_voteevent -t opencivicdata_legislativesession -t opencivicdata_organization
+          docker exec pg psql -U postgres -d os -Atc "select 'personvote', count(*) from opencivicdata_personvote union all select 'voteevent', count(*) from opencivicdata_voteevent"
+      - name: Count votes per lawmaker
+        run: |
+          cat > "$RUNNER_TEMP/q.sql" <<SQL
+          create index on opencivicdata_personvote (vote_event_id);
+          create temp table ev as
+            select v.id, upper(substring(s.jurisdiction_id from 'state:([a-z]{2})')) st,
+                   coalesce(substring(s.jurisdiction_id from 'district:([a-z]{2})'), '') dc,
+                   o.classification chamber, s.identifier session, left(v.start_date, 10) d
+            from opencivicdata_voteevent v
+            join opencivicdata_legislativesession s on s.id = v.legislative_session_id
+            left join opencivicdata_organization o on o.id = v.organization_id
+            where left(v.start_date, 10) >= '$SINCE';
+          update ev set st = 'DC' where st is null and dc = 'dc';
+          update ev set st = 'PR' where st is null;
+          \copy (select ev.st, p.voter_id, lower(p.option) option, count(*) n from ev join opencivicdata_personvote p on p.vote_event_id = ev.id where p.voter_id is not null group by 1,2,3) to '/work/votes.csv' csv header
+          \copy (select st, chamber, session, count(*) events, count(*) filter (where exists (select 1 from opencivicdata_personvote p where p.vote_event_id = ev.id)) with_voters, min(d) first, max(d) last from ev group by 1,2,3 order by 1,2,3) to '/work/events.csv' csv header
+          SQL
+          docker exec -i pg psql -v ON_ERROR_STOP=1 -U postgres -d os < "$RUNNER_TEMP/q.sql"
+          wc -l "$RUNNER_TEMP/votes.csv" "$RUNNER_TEMP/events.csv"
+      - name: Write attendance files
+        run: python3 -I scripts/build_state_votes.py "$RUNNER_TEMP/votes.csv" "$RUNNER_TEMP/events.csv" . "$SINCE"
+      - name: Save changes
+        run: |
+          git config user.name "where-you-stand-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/state_votes
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "State votes $(date -u +%Y-%m-%d)"
+          git pull --rebase --autostash
+          git push
