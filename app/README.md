@@ -2,14 +2,14 @@
 
 The app loads the live site and adds what the free website doesn't have:
 
-- **Vote alerts:** a push alert when a rep you follow votes. Sent by the hourly GitHub update (`scripts/send_vote_alerts.py`) to one Firebase topic per member (`m_<bioguide id>`). No user list is stored anywhere.
+- **Vote alerts:** a push alert when a rep you follow votes. Sent by the GitHub vote check, every 20 minutes (`scripts/send_vote_alerts.py`) to one Firebase topic per member (`m_<bioguide id>`). No user list is stored anywhere.
 - **Tally on your home screen:** a widget with the newest House and Senate votes, read from `data/tally.json`.
 - **Works offline:** your reps and the latest votes stay saved for when there is no signal.
 
 ## Before you build (one time)
 
 1. Firebase (free): create a project at console.firebase.google.com, then add an iOS app and an Android app, both with ID `com.currenthue.whereyoustand`. Download `GoogleService-Info.plist` (iOS) and `google-services.json` (Android).
-2. Firebase → Project settings → Service accounts → Generate new private key. Paste the whole JSON into GitHub → repo Settings → Secrets → Actions → New secret named `FCM_SERVICE_ACCOUNT`. Alerts start on the next hourly run.
+2. Firebase → Project settings → Service accounts → Generate new private key. Paste the whole JSON into GitHub → repo Settings → Secrets → Actions → New secret named `FCM_SERVICE_ACCOUNT`. Alerts start on the next vote check (within 20 minutes).
 3. Apple: upload your APNs key (Apple Developer → Keys) in Firebase → Cloud Messaging.
 4. Accounts: Apple Developer ($99/year), Google Play Console ($25 once).
 
