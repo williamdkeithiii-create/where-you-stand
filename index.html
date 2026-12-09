@@ -4201,7 +4201,7 @@ var RX=[[/^Help near (\d{5})$/,'Help · $1'],[/^Your officials · (.+)$/,'Offici
 function fixNode(n){ var t=n.nodeValue, k=t.trim(); if(!k) return; var v=M[k];
   if(v===undefined){ for(var i=0;i<RX.length;i++){ if(RX[i][0].test(k)){ v=k.replace(RX[i][0],RX[i][1]); break; } } }
   if(v!==undefined&&v!==k) n.nodeValue=t.replace(k,v); }
-function walk(root){ var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:function(n){ var p=n.parentNode; return p&&/^(SCRIPT|STYLE|TEXTAREA|OPTION)$/.test(p.nodeName)?2:1; }}), n; while((n=w.nextNode())) fixNode(n); }
+function walk(root){ var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:function(n){ var p=n.parentNode; return p&&(/^(SCRIPT|STYLE|TEXTAREA|OPTION)$/.test(p.nodeName)||(p.closest&&p.closest('#topicNews,.wys-hl')))?2:1; }}), n; /* headlines and issue names keep their own words */ while((n=w.nextNode())) fixNode(n); }
 var busy=false; function soon(){ if(busy) return; busy=true; setTimeout(function(){ busy=false; walk(document.body); },120); }
 addEventListener('load',function(){ walk(document.body); new MutationObserver(soon).observe(document.body,{childList:true,subtree:true,characterData:false}); });
 })();
