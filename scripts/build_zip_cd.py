@@ -22,7 +22,7 @@ Official sources (downloaded unless --src DIR holds the same file names):
 --check CO,WA rebuilds unchanged states the same way and compares them with the page's current rows (a test of the method).
 Standard library only. Writes nothing unless every changed state's district count matches the apportionment.
 """
-import base64, collections, gzip, hashlib, io, json, os, re, struct, sys, urllib.request, zipfile
+import base64, collections, gzip, hashlib, io, json, os, re, struct, sys, tempfile, urllib.request, zipfile
 
 ARGV = sys.argv[1:]
 
@@ -40,7 +40,7 @@ CONG = int(opt('--cong', '120'))
 STATES = opt('--states', 'AL,CA,FL,LA,NC,OH,TN,TX,UT').split(',')
 CHECK = [s for s in (opt('--check', '') or '').split(',') if s]
 FACES_YEAR = opt('--faces-year', '2023')
-CACHE = opt('--cache', os.path.join(ROOT, '.cache', 'census'))
+CACHE = opt('--cache', os.path.join(tempfile.gettempdir(), 'wys-census-cache'))   # outside the repo, so downloads are never committed
 SRC = opt('--src')
 OUT = opt('--out', os.path.join(ROOT, 'data', 'districts'))
 BEF_URL = 'https://www2.census.gov/programs-surveys/decennial/rdo/mapping-files/2027/120-congressional-district-befs/cd120.zip'
