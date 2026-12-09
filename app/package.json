@@ -1,0 +1,23 @@
+{
+  "name": "where-you-stand-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Where You Stand phone app (iOS and Android). Loads the live site and adds vote alerts and a home-screen Tally widget.",
+  "scripts": {
+    "add:ios": "npx cap add ios",
+    "add:android": "npx cap add android",
+    "sync": "npx cap sync",
+    "open:ios": "npx cap open ios",
+    "open:android": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/core": "^7.0.0",
+    "@capacitor/ios": "^7.0.0",
+    "@capacitor-firebase/messaging": "^7.0.0",
+    "firebase": "^11.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.0.0"
+  }
+}

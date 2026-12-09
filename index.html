@@ -1,4 +1,8 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style><style>
+<!doctype html><html><head>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0e1117">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style><style>
 #measuresWrap .mcard{border:1px solid rgba(128,128,128,.45);border-radius:10px;padding:14px;margin:12px 0}
 #measuresWrap .mnum{font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.7}
 #measuresWrap h3{margin:4px 0 8px;font-size:18px}
@@ -4060,4 +4064,26 @@ if(R) wrap.insertBefore(S,R); else { var home=document.getElementById('wysHome')
 })();
 </script>
 
+<script>
+/* Offline: keeps the last copy of the page, your reps and the latest votes for when there is no signal */
+if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost')){ addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{})); }
+</script>
+<script>
+/* Phone app only: vote alerts. Subscribes this phone to one alert channel per member the visitor follows
+   (Firebase topic "m_<member id>"), and keeps it in step when they follow or unfollow. Does nothing on the website. */
+(function(){
+  var C=window.Capacitor; if(!C||!C.isNativePlatform||!C.isNativePlatform()) return;
+  var FM=C.Plugins&&C.Plugins.FirebaseMessaging; if(!FM) return;
+  var KEY='wysAlertTopics', ready=false;
+  function want(){ try{ var P=JSON.parse(localStorage.getItem('wysProfile')||'null'); if(!P||P.alerts===false) return []; return (P.follows||[]).filter(function(k){return /^[A-Z][0-9]{6}$/.test(k);}); }catch(e){ return []; } }
+  function have(){ try{ return JSON.parse(localStorage.getItem(KEY)||'[]'); }catch(e){ return []; } }
+  async function sync(){ if(!ready) return; var w=want(), h=have();
+    for(var i=0;i<w.length;i++){ if(h.indexOf(w[i])<0){ try{ await FM.subscribeToTopic({topic:'m_'+w[i]}); h.push(w[i]); }catch(e){} } }
+    for(var j=h.length-1;j>=0;j--){ if(w.indexOf(h[j])<0){ try{ await FM.unsubscribeFromTopic({topic:'m_'+h[j]}); h.splice(j,1); }catch(e){} } }
+    try{ localStorage.setItem(KEY,JSON.stringify(h)); }catch(e){} }
+  async function start(){ try{ var p=await FM.requestPermissions(); ready=p&&p.receive==='granted'; }catch(e){ ready=false; } sync(); setInterval(sync,5000); }
+  try{ FM.addListener('notificationActionPerformed',function(ev){ var d=ev&&ev.notification&&ev.notification.data; if(d&&d.member){ var b=document.querySelector('[data-rep="'+d.member+'"]'); if(b){ b.click(); } else { location.hash='#congress?ch='+(d.ch==='S'?'S':'H')+'&m='+d.member; location.reload(); } } }); }catch(e){}
+  if(document.readyState==='complete') start(); else addEventListener('load',start);
+})();
+</script>
 </body></html>

@@ -1,0 +1,12 @@
+{
+  "appId": "com.currenthue.whereyoustand",
+  "appName": "Where You Stand",
+  "webDir": "www",
+  "server": {
+    "url": "https://williamdkeithiii-create.github.io/where-you-stand/?source=app",
+    "allowNavigation": ["williamdkeithiii-create.github.io"]
+  },
+  "plugins": {
+    "FirebaseMessaging": { "presentationOptions": ["badge", "sound", "alert"] }
+  }
+}
