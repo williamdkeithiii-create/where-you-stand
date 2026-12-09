@@ -1,6 +1,51 @@
-<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
 <title>Where You Stand</title>
-<body style="background:#0e1117;color:#fff;font:16px system-ui;display:grid;place-items:center;height:100vh;margin:0">
-<p>Loading Where You Stand… If this stays, check your connection.</p>
-<script>location.replace('https://whereyoustand.app/?source=app');</script>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <img src="mark.png" alt="" class="mark" width="40" height="40">
+  <div>
+    <h1>Where You Stand</h1>
+    <p class="tag">Grades, not sides.</p>
+  </div>
+</header>
+
+<main>
+  <p id="off" class="off" hidden>You're offline. Showing the last saved grades.</p>
+
+  <form id="zipf" class="zip" autocomplete="off">
+    <label for="zip">Your ZIP code</label>
+    <div class="row">
+      <input id="zip" name="zip" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" placeholder="e.g. 90012" required>
+      <button type="submit">Find my reps</button>
+    </div>
+    <p id="ziperr" class="err" role="alert" hidden></p>
+  </form>
+
+  <section id="reps" aria-live="polite"></section>
+
+  <section id="votes" class="votes" hidden>
+    <h2>Latest votes in Congress</h2>
+    <div id="vlist"></div>
+  </section>
+
+  <section class="more">
+    <a class="btn wide" id="full" href="https://whereyoustand.app/?source=app">Open the full Where You Stand</a>
+    <p class="fine">The full app adds voting records, Said vs. Done, campaign money and headlines.</p>
+    <details>
+      <summary>How the record grade works</summary>
+      <p id="rule"></p>
+    </details>
+    <p class="fine" id="stamp"></p>
+  </section>
+</main>
+
+<script src="app.js"></script>
 </body>
+</html>

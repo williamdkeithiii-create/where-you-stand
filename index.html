@@ -3430,7 +3430,7 @@ const ME=(()=>{
   /* ---- header chip ---- */
   function paintChip(){ let c=$('wysMe'); if(!c){ c=document.createElement('button'); c.id='wysMe'; c.type='button'; c.className='wys-me'; c.onclick=()=>open(P.done?3:1); document.body.appendChild(c); }
     c.innerHTML=P.done?`<i>★</i>My Standpoint · ${P.follows.length} followed`:'<i>+</i>Create My Standpoint';
-    c.title=where==='account'?'Your profile is saved privately to your Claude account':'Your profile is saved in this browser'; }
+    c.title=where==='account'?'Your profile is saved privately to your Claude account':((window.Capacitor&&window.Capacitor.isNativePlatform&&window.Capacitor.isNativePlatform())?'Your profile is saved on this phone':'Your profile is saved in this browser'); }
   /* ---- onboarding sheet ---- */
   let step=1, cds=[], tmp=null;
   function reps(g,st){ const H=CONGO.filter(o=>o.chamber==='H'&&o.g===g), S=CONGO.filter(o=>o.chamber==='S'&&o.st===st); return H.concat(S); }
@@ -3459,7 +3459,7 @@ const ME=(()=>{
       ${cds.length>1?`<div class="onb-msg">Your ZIP crosses ${cds.length} districts. Not yours? Tap the right one:</div><div class="onb-cds" style="margin-bottom:12px">${cds.map(g=>`<button type="button" data-cd="${g}" aria-pressed="${g===tmp.g}">${esc(distLabel(g))}${VACANT[g]?' (vacant)':''}</button>`).join('')}</div>`:''}
       <div class="onb-reps">${R.map(o=>{ const on=tmp.follows.includes(o.key), p=pOf(o); return `<button type="button" class="onb-rep" data-fol="${esc(o.key)}" aria-pressed="${on}"><span class="av">${avIn(o,64)}</span><span class="onb-rn"><b>${esc(o.name)}</b><em>${esc(o.chamber==='S'?'Senator · '+o.st:'House · '+distLabel(o.g))}${p?' · '+esc(PARTY[p]||p):''}${clsOf(o)?'<br>'+esc(clsTxt(o)):''}${GONE[o.key]?`<br><span class="wh-gone">${esc(GONE[o.key].t)}</span>`:''}</em></span><span class="onb-f">${on?'★ Following':'☆ Follow'}</span></button>`; }).join('')}</div>
       <label class="onb-al"><input type="checkbox" id="onbAl" ${tmp.alerts?'checked':''}> <span><b>Vote alerts</b><em>When you come back: how each followed member voted, or if they missed it</em></span></label>
-      <p class="onb-priv">${where==='account'?'🔒 Saved privately to your Claude account. Nobody else can see it, not even the site owner.':'🔒 Saved only in this browser. Sign in to Claude to keep it on every device.'}</p>`; }
+      <p class="onb-priv">${where==='account'?'🔒 Saved privately to your Claude account. Nobody else can see it, not even the site owner.':((window.Capacitor&&window.Capacitor.isNativePlatform&&window.Capacitor.isNativePlatform())?'🔒 Saved only on this phone. Nobody else can see it.':'🔒 Saved only in this browser. Nobody else can see it.')}</p>`; }
     const back=step>1?`<button type="button" class="onb-back" data-a="back">Back</button>`:`<button type="button" class="onb-back" data-a="skip">Not now</button>`;
     const nextOk=true;
     const next=`<button type="button" class="onb-next" data-a="next" ${nextOk?'':'disabled'}>${step===3?'Done':'Next'}</button>`;
@@ -4309,6 +4309,16 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
   document.addEventListener('wys:ratings',render);
   try{ fetch('data/topics.json',{cache:'no-cache'}).then(function(r){ return r.ok?r.json():null; }).then(function(x){ if(x&&x.topics){ TN=x; render(); } },function(){}); }catch(_){}
   render();
+})();
+</script>
+<script>
+/* Phone app only: a button back to the app's own first screen (your reps and grades). Does nothing on the website. */
+(function(){ var C=window.Capacitor; if(!C||!C.isNativePlatform||!C.isNativePlatform()) return;
+  var home=(C.getPlatform&&C.getPlatform()==='android')?'https://localhost/':'capacitor://localhost/';
+  function add(){ if(document.getElementById('wysAppHome')) return; var a=document.createElement('a'); a.id='wysAppHome'; a.href=home; a.textContent='\u2039 My reps';
+    a.setAttribute('style','position:fixed;left:12px;bottom:calc(env(safe-area-inset-bottom) + 12px);z-index:9999;background:#2ee59d;color:#04120c;font:600 15px -apple-system,system-ui,sans-serif;padding:10px 14px;border-radius:22px;text-decoration:none;box-shadow:0 2px 10px rgba(0,0,0,.35)');
+    document.body.appendChild(a); }
+  if(document.body) add(); else addEventListener('DOMContentLoaded',add);
 })();
 </script>
 </body></html>
