@@ -60,14 +60,17 @@ def fetch_lines(url, tries=4):
 
 def read_table(year, t, cells):
     fh = fetch_lines(BASE.format(y=year, t=t))
-    head = fh.readline().rstrip('\n').split('|')
+    first = fh.readline().lstrip('\ufeff').rstrip('\r\n')
+    head = [h.strip().upper() for h in first.split('|')]
+    if 'GEO_ID' not in head:
+        raise SystemExit(f'{t}: unexpected header {first[:200]!r}')
     gi = head.index('GEO_ID')
     cols = [(i, h) for i, h in enumerate(head) if '_E' in h]
     n = 0
     for line in fh:
-        if not line.startswith(KEEP):
+        if not line.upper().startswith(KEEP):
             continue
-        r = line.rstrip('\n').split('|')
+        r = line.rstrip('\r\n').split('|')
         d = cells.setdefault(r[gi], {})
         for i, h in cols:
             try:
