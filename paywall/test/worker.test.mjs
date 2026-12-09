@@ -46,6 +46,9 @@ assert.equal(await (await call('/quiz.json')).text(), 'asset:/quiz.json');
 for (const p of ['/locked/s01.js', '/data/congress.json', '/judges.json', '/news/CA.json']) assert.equal((await call(p)).status, 402, p);
 // 3. Switch off: everything open.
 assert.equal((await call('/locked/s01.js', {}, { ...env, PAYWALL: 'off' })).status, 200);
+// The Help page and its Census numbers stay free with the paywall on.
+for (const p of ['/help.html', '/help/base.js', '/data/sdoh.json']) assert.equal((await call(p)).status, 200, p);
+assert.equal((await call('/data/sdoh.json.bak')).status, 402);
 // 4. A bad or missing token gets no session.
 let r = await call('/api/session', { method: 'POST' });
 assert.equal((await r.json()).signedIn, false);
@@ -84,4 +87,4 @@ assert.equal(s.paid, false);
 // 10. Account deletion removes the record.
 assert.equal((await call('/api/delete-account', { method: 'POST', headers: { authorization: 'Bearer ' + tok } })).status, 200);
 assert.equal(kv.has('uid:u1'), false);
-console.log('All 10 paywall checks passed');
+console.log('All 11 paywall checks passed');

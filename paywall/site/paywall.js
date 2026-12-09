@@ -90,6 +90,11 @@
         h('button', { type: 'button', class: 'g-btn ghost', text: n ? 'Change my answers' : 'Take the quiz', on: { click: quiz } })
       ]),
       h('div', { class: 'g-card' }, [
+        h('b', { text: 'Free: help near you' }),
+        h('p', { class: 'g-small', text: 'Hotlines, help after prison, and food, housing and health help by ZIP. No account needed.' }),
+        h('a', { class: 'g-btn ghost', href: '/help', text: 'Find help' })
+      ]),
+      h('div', { class: 'g-card' }, [
         h('b', { text: 'Members get' }),
         h('ul', { class: 'g-list' }, [
           h('li', { text: 'Record grades and your personal match grade' }),

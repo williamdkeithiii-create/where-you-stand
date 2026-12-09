@@ -13,6 +13,8 @@
 
 const LOCKED = [/^\/locked\//, /^\/data\//, /^\/news\//, /^\/newsleg\//, /^\/hr\//,
   /^\/judges\.json$/, /^\/lobby\.json$/];
+// Free with no account: the Census numbers behind the Help page (no grades or votes).
+const FREE = [/^\/data\/sdoh\.json$/];
 const COOKIE = 'wys_s';
 const SESSION_SECONDS = 3600;
 const JWKS_URL = 'https://www.googleapis.com/service_accounts/v1/jwk/securetoken@system.gserviceaccount.com';
@@ -29,7 +31,7 @@ export default {
       if (p === '/api/delete-account' && req.method === 'POST') return deleteAccount(req, env);
       if (p === '/api/stripe-webhook' && req.method === 'POST') return stripeWebhook(req, env);
       if (p.startsWith('/api/')) return json({ error: 'not found' }, 404);
-      if (LOCKED.some(r => r.test(p)) && paywallOn(env)) {
+      if (!FREE.some(r => r.test(p)) && LOCKED.some(r => r.test(p)) && paywallOn(env)) {
         const s = await readCookie(req, env);
         if (!s || !s.paid) return new Response('Members only', { status: 402, headers: { 'cache-control': 'no-store' } });
         const res = await env.ASSETS.fetch(req);
@@ -231,4 +233,4 @@ function b64url(bytes) { let s = ''; bytes.forEach(b => s += String.fromCharCode
 function b64urlBytes(s) { s = s.replace(/-/g, '+').replace(/_/g, '/'); while (s.length % 4) s += '='; const bin = atob(s); return Uint8Array.from(bin, c => c.charCodeAt(0)); }
 function b64urlText(s) { return new TextDecoder().decode(b64urlBytes(s)); }
 
-export const _test = { verifyFirebase, stripeSigOk, sign, readCookie, isActive, LOCKED };
+export const _test = { verifyFirebase, stripeSigOk, sign, readCookie, isActive, LOCKED, FREE };

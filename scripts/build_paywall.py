@@ -106,12 +106,60 @@ def main():
                     "  if (/^\\/(locked|data|news|newsleg|hr|api)\\/|^\\/(judges|lobby)\\.json$/.test(u.pathname)) return;")
     open(os.path.join(PUB, 'sw.js'), 'w', encoding='utf-8').write(sw)
 
-    # 6. Check: nothing graded is left in the public shell.
+    # 6. Free Help page: local help by ZIP, help after prison, national hotlines.
+    build_help(shell)
+
+    # 7. Check: nothing graded is left in the public shell.
     bad = [k for k in ('recGrade', 'myGrade', 'const CONG', 'var G=JSON', 'ROLLS=', 'CG_GRADES') if k in shell]
     if bad:
         sys.exit('Public shell still contains: ' + ', '.join(bad))
     print('Built dist/public: %d locked scripts, %d quiz questions, shell %d KB'
           % (n, len(issues), len(shell) // 1024))
+
+
+def build_help(shell):
+    """dist/public/help.html: the site's own help sections, run with a data file that has
+    officials' names and office contacts only (no grades, positions, votes or money)."""
+    import subprocess
+    hd = os.path.join(PUB, 'help')
+    os.makedirs(hd)
+    files = sorted(f for f in os.listdir(LOCK) if f.endswith('.js'))
+    def find(marker):
+        hit = [f for f in files if marker in open(os.path.join(LOCK, f), encoding='utf-8').read()]
+        if len(hit) != 1:
+            sys.exit('Help section not found once: ' + marker)
+        return open(os.path.join(LOCK, hit[0]), encoding='utf-8').read()
+    reentry = find("S.id='wysReentry'")
+    sdoh = find("S.id='wysSdoh'")
+    # How members of Congress voted stays for members.
+    call = 'if(h&&ab) votesBlock(h,ab);'
+    if sdoh.count(call) != 1:
+        sys.exit('SDOH votes call not found')
+    sdoh = sdoh.replace(call, "if(h&&ab){ var mv=E('p','re-note'); mv.appendChild(document.createTextNode('Members also see how your members of Congress voted on SNAP, Medicaid and housing. ')); mv.appendChild(A(location.origin+'/','Join Where You Stand')); out.appendChild(mv); }")
+    sdoh = sdoh.replace('your area’s numbers, how your members of Congress voted, and hotlines.', 'your area’s numbers and hotlines.')
+    open(os.path.join(hd, 'reentry.js'), 'w', encoding='utf-8').write(reentry)
+    open(os.path.join(hd, 'sdoh.js'), 'w', encoding='utf-8').write(sdoh)
+    subprocess.run(['node', os.path.join(ROOT, 'scripts', 'build_help_base.mjs'),
+                    os.path.join(ROOT, 'index.html'), os.path.join(hd, 'base.js')], check=True)
+    head = shell[:shell.index('<body')]
+    for tag in ('<script src="/paywall/vendor/firebase-app-compat.js"></script>\n',
+                '<script src="/paywall/vendor/firebase-auth-compat.js"></script>\n',
+                '<script src="/paywall/config.js"></script>\n'):
+        head = head.replace(tag, '')
+    # The shell keeps most of its CSS in <body>; the Help page needs all of it.
+    styles = ''.join(re.findall(r'<style[^>]*>.*?</style>', shell[shell.index('<body'):], re.S))
+    head = head.replace('</head>', styles + '\n</head>', 1)
+    head = head.replace('</head>', '<title>Free help near you · Where You Stand</title>\n</head>', 1)
+    body = ('<body>\n<header class="help-top"><a href="/"><img src="/icons/icon-192.png" alt="" width="28" height="28"> Where You Stand</a>'
+            '<span>Free help, no account needed</span></header>\n'
+            '<div class="wrap"></div>\n'
+            '<script src="/help/base.js"></script>\n<script src="/help/reentry.js"></script>\n<script src="/help/sdoh.js"></script>\n'
+            '<script>(function(){var d=document.getElementById("wysSdoh"); if(d) d.open=true;})();</script>\n'
+            '</body>\n</html>\n')
+    css = ('<style>.help-top{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;justify-content:space-between;max-width:980px;margin:12px auto 8px;padding:0 4px}'
+           '.help-top a{display:flex;align-items:center;gap:8px;font-weight:800;text-decoration:none;color:inherit}.help-top img{border-radius:7px}'
+           '.help-top span{font-size:13px;opacity:.75}</style>\n')
+    open(os.path.join(PUB, 'help.html'), 'w', encoding='utf-8').write(head.replace('</head>', css + '</head>', 1) + body)
 
 
 if __name__ == '__main__':
