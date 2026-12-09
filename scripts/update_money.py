@@ -71,6 +71,7 @@ def get(params):
 
 n = lambda v: int(round(float(v or 0)))
 items, seen, same, checked = {}, 0, 0, 0
+diffs = []
 for k in range(0, len(fids), 100):
     batch = fids[k:k + 100]
     page = 1
@@ -89,6 +90,8 @@ for k in range(0, len(fids), 100):
             old = built.get(fid)
             if old and dt and ymd(old[7]) == ymd(dt):
                 checked += 1; same += row[0] == old[0]
+                if row[0] != old[0]:
+                    diffs.append((fid, dt, old[:7], row[:7]))
             if old and ymd(dt) < ymd(old[7]):
                 continue  # never replace newer figures with older ones
             if not dt: continue
@@ -101,6 +104,8 @@ for k in range(0, len(fids), 100):
 
 print('asked %d, FEC answered %d, rows to show %d; same-date rows matching the built copy: %d of %d'
       % (len(fids), seen, len(items), same, checked))
+for fid, dt, o, r in diffs:
+    print('  differs %s (through %s): built %s  FEC now %s' % (fid, dt, o, r))
 if seen < len(fids) * 0.5:
     raise SystemExit('too few answers from the FEC; keeping yesterday\'s figures')
 if checked >= 20 and same < checked * 0.9:
