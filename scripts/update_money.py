@@ -76,7 +76,7 @@ for k in range(0, len(fids), 100):
     batch = fids[k:k + 100]
     page = 1
     while True:
-        d = get({'api_key': KEY, 'candidate_id': batch, 'cycle': cycle, 'election_full': 'true', 'per_page': 100, 'page': page})
+        d = get({'api_key': KEY, 'candidate_id': batch, 'cycle': cycle, 'election_full': 'false', 'per_page': 100, 'page': page})
         for r in d.get('results', []):
             fid = r.get('candidate_id')
             if fid not in batch: continue
