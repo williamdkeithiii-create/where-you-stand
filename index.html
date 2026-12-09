@@ -3375,7 +3375,7 @@ if(/#congress/.test(location.hash)){ decodeView(decodeURIComponent(location.hash
   const refresh=()=>{ if(!drawn) return; if(bs) renderB(); else { draw(); if(st.sel) select(st.sel); } };
   const apply=docs=>{ let n=0; docs.forEach(d=>{ let x=d.data&&d.data(); if(!x) return; try{ x=JSON.parse(JSON.stringify(x)); }catch(e){ return; } if(d.id==='dropsite'&&x.members){ DS.members=x.members; DS.bills=x.bills||DS.bills; if(x.checked) DS.checked=x.checked; n++; return; }
     if(['latest_H','latest_S','att_H','att_S','party'].includes(d.id)){ CG[d.id]=x.data||x; n++; if(x.updated&&(!CG.updated||x.updated>CG.updated)) CG.updated=x.updated; } });
-    if(n){ syncLatest(); refresh(); } };
+    if(n){ syncLatest(); refresh(); try{ if(window.HOME&&document.documentElement.classList.contains('wh-on')) window.HOME.render(); }catch(e){} } };
   const q=db.collection('congress');
   if(typeof q.onSnapshot==='function') q.onSnapshot(s=>apply(s.docs||[]),()=>{ q.get().then(s=>apply(s.docs||[])).catch(()=>{}); });
   else { const s=await q.get(); apply(s.docs||[]); }
