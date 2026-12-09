@@ -60,10 +60,13 @@ def get(params):
             raise
         except Exception as e:
             last = repr(e); time.sleep(10 * (i + 1))
-    hint = ''
     if KEY == 'DEMO_KEY' and last and '429' in last:
-        hint = ' The shared DEMO_KEY is used up on GitHub\'s machines; add a free api.data.gov key as the FEC_API_KEY secret.'
-    raise SystemExit('FEC API did not answer (%s).%s' % (last, hint))
+        # Not an outage: the shared demo key is used up on GitHub's machines. Leave the figures built into the
+        # page (each shows the date it covers) and say what is needed, without failing the run every day.
+        print('::warning::FEC money refresh is waiting on a free api.data.gov key saved as the FEC_API_KEY secret; '
+              'the page keeps showing the built-in figures with their dates.')
+        sys.exit(0)
+    raise SystemExit('FEC API did not answer (%s).' % last)
 
 
 n = lambda v: int(round(float(v or 0)))
