@@ -4,9 +4,24 @@
   "webDir": "www",
   "server": {
     "url": "https://whereyoustand.app/?source=app",
-    "allowNavigation": ["whereyoustand.app"]
+    "allowNavigation": [
+      "whereyoustand.app"
+    ]
   },
   "plugins": {
-    "FirebaseMessaging": { "presentationOptions": ["badge", "sound", "alert"] }
+    "FirebaseMessaging": {
+      "presentationOptions": [
+        "badge",
+        "sound",
+        "alert"
+      ]
+    },
+    "FirebaseAuthentication": {
+      "skipNativeAuth": true,
+      "providers": [
+        "apple.com",
+        "google.com"
+      ]
+    }
   }
 }

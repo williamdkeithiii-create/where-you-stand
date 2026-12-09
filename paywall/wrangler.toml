@@ -1,0 +1,31 @@
+# Where You Stand on Cloudflare (preview of the paywall build).
+# Nothing here is live until Will says yes and it is deployed.
+name = "where-you-stand"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[assets]
+directory = "../dist/public"
+binding = "ASSETS"
+not_found_handling = "404-page"
+# These paths go through the worker first so it can check membership.
+run_worker_first = ["/api/*", "/locked/*", "/data/*", "/news/*", "/newsleg/*", "/hr/*", "/judges.json", "/lobby.json"]
+
+[vars]
+# "on" locks everything but the shell, the free quiz and About. Anything else = open to all.
+PAYWALL = "off"
+FIREBASE_PROJECT_ID = "REPLACE_with_firebase_project_id"
+STRIPE_PRICE_MONTH = "REPLACE_with_stripe_price_id_month"
+STRIPE_PRICE_YEAR = "REPLACE_with_stripe_price_id_year"
+TRIAL_DAYS = "0"
+
+# Membership records (one per signed-in member). Create with:
+#   npx wrangler kv namespace create ENT
+[[kv_namespaces]]
+binding = "ENT"
+id = "REPLACE_with_kv_namespace_id"
+
+# Secrets (set with `npx wrangler secret put NAME`, never written in this file):
+#   SESSION_SECRET         long random string for the sign-in cookie
+#   STRIPE_SECRET_KEY      Stripe secret key (sk_live_... or sk_test_...)
+#   STRIPE_WEBHOOK_SECRET  Stripe webhook signing secret (whsec_...)
