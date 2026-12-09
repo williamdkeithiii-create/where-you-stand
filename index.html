@@ -1,18 +1,19 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8">
-<meta name="description" content="Every rep, on the record. Live House and Senate votes, attendance, grades, who funds them, and local help by ZIP. Free and nonpartisan.">
+<meta name="description" content="Grades, not sides. Live House and Senate votes, attendance, grades, who funds them, and local help by ZIP. Free and nonpartisan.">
 <meta property="og:site_name" content="Where You Stand">
-<meta property="og:title" content="Where You Stand · Every rep, on the record">
+<meta property="og:title" content="Where You Stand · Grades, not sides.">
 <meta property="og:description" content="Live votes, attendance, grades and local help for your ZIP. Free and nonpartisan.">
 <meta property="og:url" content="https://whereyoustand.app/">
 <meta property="og:image" content="https://whereyoustand.app/icons/share.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Where You Stand: a half-circle of colored seats, with the words Every rep, on the record.">
+<meta property="og:image:alt" content="Where You Stand: a half-circle of seats with one lit seat, and the words Grades, not sides.">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Where You Stand · Every rep, on the record">
+<meta name="twitter:title" content="Where You Stand · Grades, not sides.">
 <meta name="twitter:description" content="Live votes, attendance, grades and local help for your ZIP. Free and nonpartisan.">
 <meta name="twitter:image" content="https://whereyoustand.app/icons/share.png">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="icon" type="image/svg+xml" href="icons/mark.svg">
 <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0e1117">
@@ -105,7 +106,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 button{font:inherit;cursor:pointer}
 a{color:var(--accent)}
 .bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--bg);display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;padding:10px 0;border-bottom:1px solid var(--line);font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
-.brand{display:flex;align-items:center;gap:8px;color:var(--ink);font-weight:700;font-size:13px;letter-spacing:.12em}
+.brand{display:flex;align-items:center;gap:8px;color:var(--ink);font-weight:700;font-size:13px;letter-spacing:.12em}.brand .mark{width:22px;height:22px;flex:none;display:block}
 .live{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 0 var(--accent);animation:pulse 2s infinite}
 @keyframes pulse{0%{box-shadow:0 0 0 0 color-mix(in oklab,var(--accent) 60%,transparent)}70%{box-shadow:0 0 0 8px transparent}100%{box-shadow:0 0 0 0 transparent}}
 .stat b{color:var(--ink);font-weight:500;font-variant-numeric:tabular-nums}
@@ -386,7 +387,7 @@ path.cd.sel{stroke:var(--you);stroke-width:1.6}
 </style>
 
 <header class="bar">
-  <span class="brand"><span class="live" aria-hidden="true"></span>Where You Stand<span class="tagline"> · Every rep, on the record</span></span>
+  <span class="brand"><img class="mark" src="icons/mark.svg" width="22" height="22" alt="">Where You Stand<span class="tagline"> · Grades, not sides.</span></span>
   <span class="stat">Officials tracked <b id="sTracked">0</b></span>
   <span class="stat">With real records <b id="sReal">0</b></span>
   <span class="stat">Party labels <b>Off</b></span>

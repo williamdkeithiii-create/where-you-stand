@@ -1,7 +1,7 @@
 /* Where You Stand offline support.
    Pages and data: network first, so visitors always get the newest votes; the last copy is used offline.
    Images and icons: cache first. */
-const CACHE = 'wys-v1';
+const CACHE = 'wys-v2';
 const CORE = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png',
   './data/congress.json', './data/classyear.json', './data/official.json', './data/pos.json', './data/money.json', './data/social.json'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE).catch(() => {}))); self.skipWaiting(); });
