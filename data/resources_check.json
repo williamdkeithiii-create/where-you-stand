@@ -1,14 +1,13 @@
 {
- "checked": "2026-12-09T09:26Z",
+ "checked": "2026-12-09T09:33Z",
  "links": 78,
- "links_ok": 66,
+ "links_ok": 68,
+ "links_blocked_robots": 10,
  "phones": 13,
- "phones_ok": 11,
- "bad_links": [
-  {
-   "u": "https://acf.gov/ocs/map/liheap-map-state-and-territory-contact-listing",
-   "status": 404
-  },
+ "phones_ok": 13,
+ "bad_links": [],
+ "bad_phones": [],
+ "blocked_robots": [
   {
    "u": "https://corrections.az.gov/",
    "status": 403
@@ -22,6 +21,10 @@
    "status": 403
   },
   {
+   "u": "https://doc.alaska.gov/",
+   "status": 403
+  },
+  {
    "u": "https://doc.sd.gov/",
    "status": 403
   },
@@ -30,15 +33,7 @@
    "status": 403
   },
   {
-   "u": "https://www.corrections.nh.gov/",
-   "status": 403
-  },
-  {
    "u": "https://www.mass.gov/orgs/massachusetts-department-of-correction",
-   "status": 403
-  },
-  {
-   "u": "https://www.tn.gov/correction.html",
    "status": 403
   },
   {
@@ -52,16 +47,6 @@
   {
    "u": "https://www.findhelp.org/search_results/60601",
    "status": 403
-  }
- ],
- "bad_phones": [
-  {
-   "n": "1-800-569-4287",
-   "tried": "https://www.hud.gov/counseling (200); https://www.hud.gov/topics/rental_assistance (200)"
-  },
-  {
-   "n": "1-877-842-6273",
-   "tried": "https://www.fns.usda.gov/partnerships/national-hunger-clearinghouse (200); https://www.usda.gov/hungerhotline (403)"
   }
  ],
  "rule": "Monthly: every help link must load and every hotline number must appear on its provider’s own page."
