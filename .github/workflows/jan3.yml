@@ -1,8 +1,9 @@
 name: Jan 3 readiness (new Congress ZIP table and switch rehearsal)
 
-# Until the 120th Congress starts, this builds the ZIP-to-district table for the new district lines from the
-# Census Bureau's official files and rehearses the roster switch against the live House and Senate lists.
-# The page does not use the new table until build_roster.py switches on Jan 3 at noon Eastern.
+# Until the 120th Congress starts, this builds the ZIP-to-district table and the map shapes of the redrawn states
+# (AL, CA, FL, LA, NC, OH, TN, TX, UT) for the new district lines from the Census Bureau's official files, and
+# rehearses the roster switch against the live House and Senate lists.
+# The page uses neither until build_roster.py switches on Jan 3 at noon Eastern.
 
 on:
   schedule:
@@ -27,7 +28,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Restore Census downloads from earlier runs
-        if: hashFiles('data/districts/cd120_zip.b64') == ''
+        if: hashFiles('data/districts/cd120_zip.b64') == '' || hashFiles('data/districts/cds120.json') == ''
         uses: actions/cache/restore@v4
         with:
           path: ${{ runner.temp }}/census
@@ -38,22 +39,35 @@ jobs:
         run: |
           if [ -f data/districts/cd120_zip.b64 ]; then echo "already built"; exit 0; fi
           python3 -I scripts/build_zip_cd.py . --check CO,WA --cache "$RUNNER_TEMP/census"
+      - name: Build the 120th Congress district map shapes (skips if already built)
+        id: shapes
+        timeout-minutes: 75
+        continue-on-error: true   # still save a ZIP table built in this run; the step after the save fails the run
+        run: |
+          if [ -f data/districts/cds120.json ]; then echo "already built"; exit 0; fi
+          pip install -q "shapely==2.2.0" "geopandas==1.2.1" "pyogrio==0.13.0"
+          python3 -I scripts/build_cd120_shapes.py . --check CO --cache "$RUNNER_TEMP/census"
       - name: Keep Census downloads for the next run, even if this one stopped partway
-        if: always() && hashFiles('data/districts/cd120_zip.b64') == ''
+        if: always() && (hashFiles('data/districts/cd120_zip.b64') == '' || hashFiles('data/districts/cds120.json') == '')
         uses: actions/cache/save@v4
         with:
           path: ${{ runner.temp }}/census
           key: census-cd120-${{ github.run_id }}
       - name: Rehearse the Jan 3 roster switch against the live official lists
         run: python3 -I scripts/build_roster.py . --dry-run
-      - name: Save the ZIP table
+      - name: Save the ZIP table and district map shapes
         run: |
           git config user.name "where-you-stand-bot"
           git config user.email "actions@users.noreply.github.com"
           git add data/districts || true
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
-          git commit -q -m "120th Congress ZIP table (takes effect Jan 3)"
+          git commit -q -m "120th Congress ZIP table and district map shapes (take effect Jan 3)"
           for i in 1 2 3 4 5; do git pull -q --rebase --autostash && git push -q && exit 0; sleep $((i*7)); done
+          exit 1
+      - name: Fail the run if the map shapes could not be built
+        if: steps.shapes.outcome == 'failure'
+        run: |
+          echo "The 120th Congress district map shapes were not built; see the shapes step above."
           exit 1
       - name: Open an issue if the rehearsal failed
         if: failure()
