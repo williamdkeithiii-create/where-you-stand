@@ -4,14 +4,25 @@
 The app's first screen (app/www) works without the website: type a ZIP, see your
 House member and two senators with their record grade, party, class year, phone
 and website, and turn on vote alerts. Everything it needs comes from this file.
-Only free parts go in here (grades and contact details). Voting records, Said vs
-Done, campaign money and headlines stay on the site, behind the paywall.
+It also carries the state and local layer for the same ZIP: the governor (with the
+Said vs Done grade where one is published), state senators and representatives
+(name, party, official page), and mayors of the 50 largest cities. Grades for state
+lawmakers and mayors are not published yet; the app shows "Grade coming" and picks a
+grade up from data/state_grades.json as soon as that file has one.
+Only free parts go in here (grades and contact details). Voting records, the Said vs
+Done promise list, campaign money and headlines stay on the site, behind the paywall.
 
 Sources (all already in the repo, nothing fetched):
   index.html          roster (CONG), contacts (CT), class year (CLS), vacant seats,
                       members who left (GONE), lawmaking grades (CG_GRADES),
                       websites (CSOC), ZIP-to-district table (ZIPB64, ZPFX_S)
   data/congress.json  attendance (att_H, att_S) and party, refreshed hourly
+  index.html          governors (GOVS) and their Said vs Done grades, state lawmakers
+                      (LEGN, LEGP, LOW), the 50 largest cities (CITIES)
+  data/state_grades.json (optional) grades for state lawmakers and mayors:
+      {"legislators": {"<district key>|<name>": {"g": "B", "pct": 84}},
+       "mayors": {"<City>|<ST>": {"g": "B", "pct": 84}}, "rule": "<how the grade is made>"}
+      District keys are the site's: U or L, then state FIPS and district, e.g. U06024.
 
 Record grade = the site's own formula (index.html recGrade):
   attendance score = clamp(100 - 4 x missed %), lawmaking Above/Meets/Below = 100/75/40,
@@ -84,6 +95,93 @@ def rec_grade(att_pair, law_label):
     avg = sum(parts) / len(parts)
     pct = int(avg + 0.5)
     return {'g': letter(pct), 'pct': pct, 'm': m, 'lg': lg}
+
+
+GOV_HOLD = ['Kansas']  # owner hold: "Grade coming" until re-checked (same list as the site)
+
+
+def party_letter(p):
+    p = (p or '').strip()
+    if not p:
+        return ''
+    if p.startswith('Democrat') or p in ('D', 'DFL'):
+        return 'D'
+    if p.startswith('Republican') or p == 'R':
+        return 'R'
+    if p.startswith('Independent') or p == 'I':
+        return 'I'
+    return p[:20]
+
+
+def ok_grade(x):
+    if not isinstance(x, dict):
+        return None
+    g, pct = x.get('g') or x.get('grade'), x.get('pct')
+    if isinstance(pct, (int, float)) and 0 <= pct <= 100:
+        return {'g': letter(int(pct + 0.5)), 'pct': int(pct + 0.5)}
+    if isinstance(g, str) and g in ('A', 'B', 'C', 'D', 'F'):
+        return {'g': g}
+    return None
+
+
+def state_local(html):
+    """Governors, state lawmakers by district, and big-city mayors."""
+    try:
+        extra = json.load(open(os.path.join(ROOT, 'data', 'state_grades.json'), encoding='utf-8'))
+    except FileNotFoundError:
+        extra = {}
+    except Exception as e:
+        print('data/state_grades.json not usable:', e, file=sys.stderr)
+        extra = {}
+    leg_gr = extra.get('legislators') or {}
+    city_gr = extra.get('mayors') or {}
+
+    i = html.find('const NAME_BY_ABBR')
+    names = dict(re.findall(r"([A-Z]{2}):'([^']+)'", html[i:i + 1500]))
+    svd = {g['st']: g for g in parse_literal(html, 'var G=')}
+    gov = {}
+    for r in parse_literal(html, 'const GOVS'):
+        ab, nm = r['st'], r['governor']
+        x = svd.get(names.get(ab))
+        o = {'n': nm}
+        if x and x.get('name') == nm:
+            o['p'] = party_letter(x.get('party'))
+            if x.get('st') not in GOV_HOLD and isinstance(x.get('pct'), (int, float)):
+                o['gr'] = {'g': letter(x['pct']), 'pct': x['pct']}
+        gov[ab] = o
+
+    legn = parse_literal(html, 'const LEGN=')
+    legp = parse_literal(html, 'const LEGP=')
+    leg = {}
+    for key, txt in legn.items():
+        info = legp.get(key)
+        info = info if isinstance(info, list) else [info] if info else []
+        rows = []
+        for nm in [x.strip() for x in txt.split(';') if x.strip()]:
+            p = next((x for x in info if x and x.get('n') == nm), None)
+            row = [nm, party_letter(p.get('p')) if p else '', (p.get('u') or '') if p and str(p.get('u', '')).startswith('https://') else '']
+            gr = ok_grade(leg_gr.get(key + '|' + nm))
+            if gr:
+                row.append(gr)
+            while row and row[-1] == '':
+                row.pop()
+            rows.append(row)
+        leg[key] = rows
+
+    i = html.find('const LOW=')
+    low = dict(re.findall(r"'(\d{2})':'([^']+)'", html[i:html.find(';', i)]))
+
+    cities = []
+    for c in parse_literal(html, 'const CITIES='):
+        o = {'c': c['city'], 'st': c['st'], 'm': c.get('mayor') or ''}
+        if c.get('councilUrl', '').startswith('https://'):
+            o['u'] = c['councilUrl']
+        gr = ok_grade(city_gr.get(c['city'] + '|' + c['st']))
+        if gr:
+            o['gr'] = gr
+        cities.append(o)
+    return {'gov': gov, 'leg': leg, 'low': low, 'cities': cities,
+            'local_rule': extra.get('rule') or ''}
 
 
 def build():
@@ -171,6 +269,9 @@ def build():
         'zip': zipb64,
         'zpfx': zpfx,
     }
+    sl = state_local(html)
+    out.update(sl)
+    out['gov_rule'] = 'Governor grade: Said vs Done score, the share of State of the State promises kept (partly kept counts half). A 90+, B 80+, C 70+, D 60+.'
     return out
 
 
@@ -186,7 +287,9 @@ def main():
     txt = json.dumps(out, separators=(',', ':'), ensure_ascii=False)
     open(dst, 'w', encoding='utf-8').write(txt)
     n = len(out['members']); graded = sum(1 for m in out['members'].values() if 'gr' in m)
-    print(f'data/app.json: {n} members, {graded} graded, {len(txt)//1024} KB')
+    ng = sum(1 for g in out['gov'].values() if 'gr' in g)
+    nl = sum(len(v) for v in out['leg'].values())
+    print(f'data/app.json: {n} members, {graded} graded; {ng} of {len(out["gov"])} governors graded; {nl} state lawmakers; {len(out["cities"])} cities; {len(txt)//1024} KB')
     if '--www' in sys.argv:
         www = os.path.join(ROOT, 'app', 'www', 'app-data.json')
         open(www, 'w', encoding='utf-8').write(txt)

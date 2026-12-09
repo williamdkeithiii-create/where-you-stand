@@ -47,3 +47,6 @@ button,.btn{font:inherit;font-weight:600;border:0;border-radius:12px;padding:12p
 details{margin:12px 0;color:var(--muted);font-size:14px}
 summary{color:var(--ink);font-weight:600;min-height:44px;display:flex;align-items:center}
 .off{background:#3a2a12;color:#ffd38a;border-radius:10px;padding:8px 12px;font-size:14px;margin:0 0 12px}
+.pick{display:block;margin:8px 0 4px;font-size:15px}
+.pick span{display:block;color:var(--muted);margin-bottom:6px}
+select{width:100%;font:inherit;font-size:17px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--ink);min-height:48px}

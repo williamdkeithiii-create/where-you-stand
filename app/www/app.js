@@ -1,13 +1,14 @@
 /* Where You Stand phone app: the first screen.
    Works with no signal: a copy of the grades ships inside the app (app-data.json) and the newest copy
-   is kept on the phone. Shows only the free parts (record grades and contact details).
+   is kept on the phone. Shows only the free parts (grades and contact details), at every level the
+   site covers: Congress, the governor, state lawmakers for the ZIP, and the mayor of a big city.
    Vote alerts: one Firebase topic per member, "m_<member id>", same as the site and scripts/send_vote_alerts.py. */
 (function () {
   'use strict';
   var SITE = 'https://whereyoustand.app';
   var LIVE = SITE + '/data/app.json';
   var TALLY = SITE + '/data/tally.json';
-  var K = { data: 'wysAppData', tally: 'wysTally', zip: 'wys_zip', follows: 'wysAppFollows', topics: 'wysAlertTopics' };
+  var K = { data: 'wysAppData', tally: 'wysTally', zip: 'wys_zip', follows: 'wysAppFollows', topics: 'wysAlertTopics', city: 'wysAppCity' };
   var GC = { A: '#1f9d6b', B: '#5aa832', C: '#d9a400', D: '#e07b24', F: '#d64541' };
   var PARTY = { D: 'Democrat', R: 'Republican', I: 'Independent', ID: 'Independent' };
   var ABBR = { '01': 'AL', '02': 'AK', '04': 'AZ', '05': 'AR', '06': 'CA', '08': 'CO', '09': 'CT', '10': 'DE', '11': 'DC', '12': 'FL', '13': 'GA', '15': 'HI', '16': 'ID', '17': 'IL', '18': 'IN', '19': 'IA', '20': 'KS', '21': 'KY', '22': 'LA', '23': 'ME', '24': 'MD', '25': 'MA', '26': 'MI', '27': 'MN', '28': 'MS', '29': 'MO', '30': 'MT', '31': 'NE', '32': 'NV', '33': 'NH', '34': 'NJ', '35': 'NM', '36': 'NY', '37': 'NC', '38': 'ND', '39': 'OH', '40': 'OK', '41': 'OR', '42': 'PA', '44': 'RI', '45': 'SC', '46': 'SD', '47': 'TN', '48': 'TX', '49': 'UT', '50': 'VT', '51': 'VA', '53': 'WA', '54': 'WV', '55': 'WI', '56': 'WY', '60': 'AS', '66': 'GU', '69': 'MP', '72': 'PR', '78': 'VI' };
@@ -108,6 +109,57 @@
       '</article>';
   }
 
+  /* ---------- state and local ---------- */
+  function badge(G, label) {
+    return G ? '<div class="grade" style="background:' + GC[G.g] + '" aria-label="' + esc(label) + ' ' + G.g + '">' + G.g + '</div>'
+      : '<div class="grade none">Grade coming</div>';
+  }
+  /* one card for a governor, state lawmaker or mayor: o = {n, role, p, gr, gl, u, ul, note} */
+  function scard(o) {
+    var who = [PARTY[o.p] || o.p, o.role].filter(Boolean).join(' · ');
+    var facts = o.gr ? (o.gl + (o.gr.pct != null ? ': ' + o.gr.pct + ' of 100' : '')) : (o.note || 'Not graded yet. Grades for this office are being built.');
+    return '<article class="card">' +
+      '<div class="head">' + badge(o.gr, o.gl || 'Grade') + '<div class="who"><b>' + esc(o.n) + '</b><span>' + esc(who) + '</span></div></div>' +
+      '<p class="facts">' + esc(facts) + '</p>' +
+      (o.u ? '<div class="acts"><a class="btn ghost" href="' + esc(o.u) + '" data-ext>' + esc(o.ul || 'Official page') + '</a></div>' : '') +
+      '</article>';
+  }
+  function dnum(g) { return String(g).slice(2).replace(/^0+(?=.)/, ''); }
+  function stateHTML(h, ab, fips) {
+    var html = '', g = D.gov && D.gov[ab], seen = {}, n = 0;
+    if (g) html += scard({ n: g.n, role: 'Governor, ' + ab, p: g.p, gr: g.gr, gl: 'Said vs. Done score', note: 'Said vs. Done grade coming.' });
+    ['SU', 'SL'].forEach(function (k) {
+      (h[k] || []).forEach(function (gc) {
+        if (gc.slice(0, 2) !== fips) return; /* the ZIP table can carry a neighboring state's district at a border; skip it */
+        var rows = D.leg && D.leg[k[1] + gc]; if (!rows) return;
+        var role = (k === 'SU' ? (fips === '31' ? 'State Senator (unicameral)' : 'State Senator') : ((D.low || {})[fips] || 'State Representative')) + ', District ' + dnum(gc);
+        rows.forEach(function (r) {
+          var nm = r[0]; if (!nm || seen[nm]) return; seen[nm] = 1; n++;
+          if (/^vacant$/i.test(nm)) { html += '<div class="card vac">' + esc(role) + ': seat vacant</div>'; return; }
+          html += scard({ n: nm, role: role, p: r[1], u: r[2], gr: r[3], gl: 'Lawmaker grade' });
+        });
+      });
+    });
+    if (!n && fips !== '11') html += '<p class="note">State lawmakers for this ZIP are being added.</p>';
+    if (!html) return '';
+    var inSt = function (k) { return (h[k] || []).filter(function (g) { return g.slice(0, 2) === fips && D.leg && D.leg[k[1] + g]; }).length; };
+    var spans = inSt('SU') > 1 || inSt('SL') > 1;
+    return '<h2>Your state</h2>' + (spans ? '<p class="note">Your ZIP crosses more than one state district, so you may see extra lawmakers.</p>' : '') + html;
+  }
+  function cityHTML(ab) {
+    var list = (D.cities || []).filter(function (c) { return c.st === ab; });
+    var pick = get(K.city), c = list.filter(function (x) { return x.c + '|' + x.st === pick; })[0];
+    var html = '<h2>Your city</h2>';
+    if (list.length) {
+      html += '<label class="pick"><span>Do you live in one of these cities?</span><select id="city"><option value="">Choose your city</option>' +
+        list.map(function (x) { var v = x.c + '|' + x.st; return '<option value="' + esc(v) + '"' + (v === pick ? ' selected' : '') + '>' + esc(x.c) + '</option>'; }).join('') +
+        '<option value="-"' + (pick === '-' ? ' selected' : '') + '>Somewhere else</option></select></label>';
+    }
+    if (c) html += scard({ n: c.m || 'Mayor', role: 'Mayor of ' + c.c, gr: c.gr, gl: 'Mayor grade', u: c.u, ul: 'City council' });
+    else html += '<p class="note">City and county officials are being added, starting with the 50 largest cities.</p>';
+    return html;
+  }
+
   async function show(z, quiet) {
     var err = $('ziperr'); err.hidden = true;
     if (!/^\d{5}$/.test(z)) { err.textContent = 'Enter a 5-digit ZIP code.'; err.hidden = false; return; }
@@ -121,6 +173,9 @@
     r.house.forEach(function (k) { html += card(k); });
     r.vac.forEach(function (t) { html += '<div class="card vac">' + esc(t) + '</div>'; });
     if (r.sens.length) { html += '<h2>Your senators</h2>'; r.sens.forEach(function (k) { html += card(k); }); }
+    var fips = h.CD[0].slice(0, 2);
+    html += stateHTML(h, r.st, fips);
+    if (!TER[fips] || fips === '11') html += cityHTML(r.st);
     $('reps').innerHTML = html;
   }
 
@@ -171,11 +226,14 @@
   }
 
   /* ---------- wiring ---------- */
-  document.addEventListener('change', function (e) { var b = e.target; if (b && b.dataset && b.dataset.follow) toggle(b.dataset.follow, b.checked, b); });
+  document.addEventListener('change', function (e) {
+    var b = e.target; if (b && b.dataset && b.dataset.follow) toggle(b.dataset.follow, b.checked, b);
+    if (b && b.id === 'city') { put(K.city, b.value); if (lastZip) show(lastZip, true); }
+  });
   $('zipf').addEventListener('submit', function (e) { e.preventDefault(); $('zip').blur(); show($('zip').value.trim()); });
   function stamp() {
     if (!D) return;
-    $('rule').textContent = D.grade_rule + ' Lawmaking from the Center for Effective Lawmaking (thelawmakers.org). Attendance from House and Senate roll calls.';
+    $('rule').textContent = D.grade_rule + ' Lawmaking from the Center for Effective Lawmaking (thelawmakers.org). Attendance from House and Senate roll calls. ' + (D.gov_rule || '') + (D.local_rule ? ' ' + D.local_rule : '');
     var a = D.att && (D.att.H || D.att.S); $('stamp').textContent = 'Grades updated ' + String(D.built).slice(0, 10) + (a && a.from ? ' · votes since ' + a.from : '') + '.';
   }
   document.addEventListener('resume', function () { refreshData().then(function (n) { if (n && lastZip) show(lastZip, true); stamp(); }); loadVotes(); syncTopics(); });
