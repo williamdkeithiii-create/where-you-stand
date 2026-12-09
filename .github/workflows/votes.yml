@@ -1,0 +1,57 @@
+name: Votes (every 20 minutes) and freshness watchdog
+
+# Votes and attendance run on their own, so a slow headline search can never hold them back.
+# GitHub sometimes skips scheduled runs; three tries an hour means votes are rarely more than 40 minutes old.
+# The watchdog step starts the headline update if it has fallen behind, and opens an issue if data is over 2 hours old.
+
+on:
+  schedule:
+    - cron: '4,24,44 * * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  actions: write
+  issues: write
+
+concurrency:
+  group: votes
+  cancel-in-progress: false
+
+jobs:
+  votes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: New Congress roster (only acts once, when a new Congress starts, e.g. Jan 3, 2027)
+        timeout-minutes: 5
+        run: python3 -I scripts/build_roster.py . || echo "roster step failed"
+      - name: New House and Senate votes (official records)
+        timeout-minutes: 8
+        run: python3 -I scripts/update_votes.py . || echo "votes step failed"
+      - name: Vote alerts and home-screen Tally (alerts only when FCM_SERVICE_ACCOUNT is set)
+        timeout-minutes: 3
+        env:
+          FCM_SERVICE_ACCOUNT: ${{ secrets.FCM_SERVICE_ACCOUNT }}
+        run: |
+          if [ -n "$FCM_SERVICE_ACCOUNT" ]; then pip install -q google-auth requests; fi
+          python3 -I scripts/send_vote_alerts.py . || echo "alerts step failed"
+      - name: Save changes
+        run: |
+          git config user.name "where-you-stand-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data index.html
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -q -m "Votes update $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3 4 5; do git pull -q --rebase --autostash && git push -q && exit 0; sleep $((i*7)); done
+          exit 1
+      - name: Freshness watchdog
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: python3 -I scripts/freshness_check.py . --act

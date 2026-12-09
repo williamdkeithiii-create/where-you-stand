@@ -1,0 +1,49 @@
+name: Jan 3 readiness (new Congress ZIP table and switch rehearsal)
+
+# Until the 120th Congress starts, this builds the ZIP-to-district table for the new district lines from the
+# Census Bureau's official files and rehearses the roster switch against the live House and Senate lists.
+# The page does not use the new table until build_roster.py switches on Jan 3 at noon Eastern.
+
+on:
+  schedule:
+    - cron: '41 10 * * *'   # daily until Jan 3
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: jan3
+  cancel-in-progress: false
+
+jobs:
+  ready:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build the 120th Congress ZIP table (skips if already built)
+        run: |
+          if [ -f data/districts/cd120_zip.b64 ]; then echo "already built"; exit 0; fi
+          python3 -I scripts/build_zip_cd.py . --check CO,WA --cache "$RUNNER_TEMP/census"
+      - name: Rehearse the Jan 3 roster switch against the live official lists
+        run: python3 -I scripts/build_roster.py . --dry-run
+      - name: Save the ZIP table
+        run: |
+          git config user.name "where-you-stand-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/districts || true
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -q -m "120th Congress ZIP table (takes effect Jan 3)"
+          for i in 1 2 3 4 5; do git pull -q --rebase --autostash && git push -q && exit 0; sleep $((i*7)); done
+          exit 1
+      - name: Open an issue if the rehearsal failed
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: gh issue create --title "Jan 3 readiness check failed" --body "See ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

@@ -1641,10 +1641,10 @@ decorateOfficialNews();
   try{
     const db=await window.WYS_DB(); if(!db) return;
     const st=await db.collection('state').get();
-    const nn={}; st.docs.forEach(d=>{const x=d.data()||{}; nn[d.id]=x.items||[]; if(x.updated) NEWS_UPDATED=x.updated;});
+    const nn={}; st.docs.forEach(d=>{const x=d.data()||{}; nn[d.id]=(window.fresh7?window.fresh7(x.items):x.items)||[]; if(x.updated) NEWS_UPDATED=x.updated;});
     NEWS=nn;
     const of=await db.collection('official').get();
-    const oo={}; of.docs.forEach(d=>{const x=d.data()||{}; if(x.name){ oo[x.name]=x.items||[]; if(x.updated) OFFNEWS_UPDATED=x.updated;}});
+    const oo={}; of.docs.forEach(d=>{const x=d.data()||{}; if(x.name){ oo[x.name]=(window.fresh7?window.fresh7(x.items):x.items)||[]; if(x.updated) OFFNEWS_UPDATED=x.updated;}});
     OFFNEWS=oo;
     renderNews(); decorateOfficialNews();
   }catch(e){}
@@ -3672,11 +3672,14 @@ function link(name,place){
 }
 var ABBR={}; Object.keys(STN).forEach(function(k){ ABBR[STN[k]]=k; });
 var LIVE={}, LIVE_AT='';
+/* Never show a headline older than 7 days, even if an update is late. */
+function fresh7(L){ return (L||[]).filter(function(x){ var t=x&&x.d?Date.parse(x.d):NaN; return isNaN(t)||Date.now()-t<=7*864e5; }); }
+try{ window.fresh7=fresh7; }catch(e){}
 function ago(iso){ if(!iso) return ''; var m=Math.round((Date.now()-Date.parse(iso))/60000); if(isNaN(m)) return ''; if(m<60) return m+'m ago'; var h=Math.round(m/60); if(h<48) return h+'h ago'; return Math.round(h/24)+'d ago'; }
 function esc2(x){ return String(x).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
 function paintHeadlines(){
   document.querySelectorAll('[data-news-key]').forEach(function(card){
-    var items=LIVE[card.dataset.newsKey]; var box=card.querySelector('.wys-hl');
+    var items=fresh7(LIVE[card.dataset.newsKey]); var box=card.querySelector('.wys-hl');
     if(!items||!items.length){ if(box) box.remove(); return; }
     if(!box){ box=document.createElement('div'); box.className='wys-hl'; var a=card.querySelector('.wys-news'); (a&&a.parentElement?a.parentElement:card).insertBefore(box,a||null); }
     var sig=JSON.stringify(items.slice(0,2))+LIVE_AT+Math.floor(Date.now()/600000); if(box.dataset.sig===sig) return; box.dataset.sig=sig;

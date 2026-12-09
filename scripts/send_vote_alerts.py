@@ -43,6 +43,9 @@ def tally_row(ch, d):
             'nv': tot.get('NV', tot.get('V', 0)), 'url': d.get('url')}
 
 
+SESSION_OVERRIDE = None   # tests put a fake (session, project) here
+
+
 def fcm_session():
     raw = os.environ.get('FCM_SERVICE_ACCOUNT', '').strip()
     if not raw:
@@ -74,7 +77,7 @@ def main():
               open(TALLY, 'w'), separators=(',', ':'))
     print('tally.json:', [(r['ch'], r['roll'], r['bill']) for r in rows])
 
-    sess = fcm_session()
+    sess = SESSION_OVERRIDE or fcm_session()
     if not sess:
         print('No FCM_SERVICE_ACCOUNT secret yet: alerts not sent.')
         return
@@ -86,24 +89,42 @@ def main():
         print('First run: recorded the newest roll calls, no alerts sent.')
         return
     url = f'https://fcm.googleapis.com/v1/projects/{project}/messages:send'
+    rolls = load(os.path.join(ROOT, 'data', 'rolls.json'), {}).get('docs', {})
     who = None
+
+    def key(d):
+        return (d.get('date', ''), int(d.get('roll') or 0))
+
+    def parse(mark):
+        dte, _, r = (mark or '#0').partition('#')
+        try: return (dte, int(r))
+        except ValueError: return (dte, 0)
+
     for ch, d in latest.items():
         if not d or not d.get('v'):
             continue
         mark = d.get('date', '') + '#' + str(d.get('roll'))
         if state.get(ch) == mark:
             continue
+        last = parse(state.get(ch))
+        # every roll call since the last alert run (votes now update every 20 minutes, so several can land at once)
+        new = sorted([r for r in rolls.values() if r.get('ch') == ch and key(r) > last and r.get('vm')], key=key)
+        if not new or key(new[-1]) < key(d):
+            new.append({**d, 'vm': d['v'], 'q': d.get('question'), 'res': d.get('result')})
+        newest = new[-1]
         who = who or names()
         sent = failed = 0
-        for bid, vote in d['v'].items():
+        for bid, vote in newest['vm'].items():
             nm, title = who.get(bid, (None, None))
             if not nm:
                 continue
+            more = sum(1 for r in new[:-1] if bid in r['vm'])
+            tail = f' (+{more} more new vote{"s" if more > 1 else ""} in the app)' if more else ''
             msg = {'message': {
                 'topic': 'm_' + bid,
                 'notification': {'title': f"{title} {nm} {VOTE_WORD.get(vote, 'was recorded')}",
-                                 'body': short(f"{d.get('bill') or ''} {d.get('question') or ''}: {d.get('result') or ''}. {d.get('title') or ''}", 170)},
-                'data': {'member': bid, 'roll': str(d.get('roll')), 'ch': ch, 'url': d.get('url') or ''},
+                                 'body': short(f"{newest.get('bill') or ''} {newest.get('q') or ''}: {newest.get('res') or ''}.{tail} {newest.get('title') or ''}", 170)},
+                'data': {'member': bid, 'roll': str(newest.get('roll')), 'ch': ch, 'url': newest.get('url') or '', 'more': str(more)},
                 'apns': {'payload': {'aps': {'sound': 'default'}}},
                 'android': {'priority': 'normal'}}}
             for attempt in range(3):
@@ -114,7 +135,7 @@ def main():
                     time.sleep(2 * (attempt + 1)); continue
                 failed += 1; print('FCM', r.status_code, r.text[:200]); break
         state[ch] = mark
-        print(f'{ch} roll {d.get("roll")}: {sent} alerts sent, {failed} failed')
+        print(f'{ch} roll {newest.get("roll")} (+{len(new) - 1} earlier new): {sent} alerts sent, {failed} failed')
     json.dump(state, open(STATE, 'w'))
 
 

@@ -25,9 +25,9 @@ if meta.get('last_run'):
     since = max(NOW - dt.timedelta(hours=48), dt.datetime.fromtimestamp(meta['last_run'] - 900, dt.timezone.utc))
 
 
-def get(u, data=None, headers=None, timeout=25):
+def get(u, data=None, headers=None, timeout=15):
     err = None
-    for a in range(3):
+    for a in range(2):
         try:
             req = urllib.request.Request(u, data=data, headers={**UA, **(headers or {})})
             return urllib.request.urlopen(req, timeout=timeout).read().decode('utf8', 'ignore')
@@ -78,10 +78,12 @@ def yt(k, c):
 
 new = {}; fails = []
 jobs = [(bsky, k, e['b']) for k, e in H.items() if e.get('b')] + [(yt, k, c) for k, c in Y.items() if c]
+T0 = time.time(); BUDGET = 7 * 60   # stop starting new fetches after 7 minutes so the update always saves
 def run(a):
+    if time.time() - T0 > BUDGET: fails.append(a[1] + ':late'); return a[1], []
     try: return a[0](a[1], a[2])
     except Exception: fails.append(a[1] + ':' + a[0].__name__); return a[1], []
-with cf.ThreadPoolExecutor(4) as ex:
+with cf.ThreadPoolExecutor(10) as ex:
     for k, r in ex.map(run, jobs):
         if r: new.setdefault(k, []).extend(r)
 

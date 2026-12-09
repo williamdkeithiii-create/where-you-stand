@@ -6,7 +6,7 @@ name: Keep hourly updates on time
 
 on:
   workflow_run:
-    workflows: ["Hourly update (votes, attendance, headlines, posts, state news)"]
+    workflows: ["Hourly update (headlines, posts, state news)"]
     types: [completed]
 
 permissions:

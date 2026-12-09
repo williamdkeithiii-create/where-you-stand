@@ -1,0 +1,45 @@
+name: Monthly check of help resources (links and hotline numbers)
+
+on:
+  schedule:
+    - cron: '23 9 1 * *'    # 1st of each month
+    - cron: '23 9 15 * *'   # and the 15th, so a skipped run is caught within two weeks
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check every help link and hotline number
+        run: python3 -I scripts/check_resources.py .
+      - name: Save result
+        run: |
+          git config user.name "where-you-stand-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/resources_check.json
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -q -m "Help resources check $(date -u +%Y-%m-%d)"
+          for i in 1 2 3 4 5; do git pull -q --rebase --autostash && git push -q && exit 0; sleep $((i*7)); done
+          exit 1
+      - name: Open an issue if anything failed
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          python3 - <<'PY'
+          import json, subprocess
+          d = json.load(open('data/resources_check.json'))
+          bad = d['bad_links'] + d['bad_phones']
+          if bad:
+              body = 'Help resources that failed the check on %s:\n\n' % d['checked'] + '\n'.join('- ' + json.dumps(x) for x in bad)
+              subprocess.run(['gh', 'issue', 'create', '--title', 'Help resources need a look', '--body', body])
+          PY

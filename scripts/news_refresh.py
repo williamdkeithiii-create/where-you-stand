@@ -15,7 +15,7 @@ A headline is kept only if:
   - it is no more than 7 days old.
 Officials' own releases and party-caucus releases are kept but marked "k": "release" so the page labels them.
 """
-import json, os, re, sys, time, html, urllib.request, urllib.parse
+import json, os, re, socket, sys, time, html, urllib.request, urllib.parse
 from email.utils import parsedate_to_datetime
 from datetime import datetime, timezone
 
@@ -123,20 +123,33 @@ prev1 = {st: load_prev('news/' + st) for st in states}
 prev2 = {st: load_prev('newsleg/' + st) for st in group}
 ok = fail = streak = skipped = 0
 START = time.time()
-BUDGET = 18 * 60   # stop starting new searches after 18 minutes so the update always finishes and saves
-for p in due:
-    if time.time() - START > BUDGET or streak >= 15:   # out of time, or Google News is refusing us for now
-        skipped += 1
-        continue
+BUDGET = 12 * 60   # stop starting new searches after 12 minutes so the update always finishes and saves
+socket.setdefaulttimeout(12)   # no single search can hang the run
+import threading
+from concurrent.futures import ThreadPoolExecutor
+LOCK = threading.Lock()
+
+def one(p):
+    global ok, fail, streak, skipped
+    with LOCK:
+        if time.time() - START > BUDGET or streak >= 30:   # out of time, or Google News is refusing us for now
+            skipped += 1
+            return
     try:
         items = fetch(p)[:2]
-        (prev1 if p['tier'] == 1 else prev2)[p['st']][p['name']] = items
-        ok += 1
-        streak = 0
+        with LOCK:
+            (prev1 if p['tier'] == 1 else prev2)[p['st']][p['name']] = items
+            ok += 1
+            streak = 0
     except Exception:
-        fail += 1
-        streak += 1
-    time.sleep(0.15)
+        with LOCK:
+            fail += 1
+            streak += 1
+    time.sleep(0.2)
+
+# 6 searches at a time: about 6x faster than one by one, still gentle on Google News
+with ThreadPoolExecutor(max_workers=6) as pool:
+    list(pool.map(one, due))
 # re-check every saved headline (including ones from earlier runs) against the same rules
 for data, tier in ((prev1, 1), (prev2, 2)):
     for st, ppl in data.items():
