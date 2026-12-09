@@ -93,7 +93,7 @@ def fetch(person):
     q = '"%s" %s when:7d' % (person['name'], person['state'])
     url = 'https://news.google.com/rss/search?q=' + urllib.parse.quote(q) + '&hl=en-US&gl=US&ceid=US:en'
     req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
-    raw = urllib.request.urlopen(req, timeout=20).read().decode('utf-8', 'replace')
+    raw = urllib.request.urlopen(req, timeout=10).read().decode('utf-8', 'replace')
     out = []
     for item in re.findall(r'<item>(.*?)</item>', raw, re.S):
         def tag(t):
@@ -121,14 +121,21 @@ group = states if hour < 0 else [st for i, st in enumerate(states) if i % 8 == h
 due = ([] if hour < 0 else [p for p in people if p['tier'] == 1]) + [p for p in people if p['tier'] != 1 and p['st'] in group]
 prev1 = {st: load_prev('news/' + st) for st in states}
 prev2 = {st: load_prev('newsleg/' + st) for st in group}
-ok = fail = 0
+ok = fail = streak = skipped = 0
+START = time.time()
+BUDGET = 18 * 60   # stop starting new searches after 18 minutes so the update always finishes and saves
 for p in due:
+    if time.time() - START > BUDGET or streak >= 15:   # out of time, or Google News is refusing us for now
+        skipped += 1
+        continue
     try:
         items = fetch(p)[:2]
         (prev1 if p['tier'] == 1 else prev2)[p['st']][p['name']] = items
         ok += 1
+        streak = 0
     except Exception:
         fail += 1
+        streak += 1
     time.sleep(0.15)
 # re-check every saved headline (including ones from earlier runs) against the same rules
 for data, tier in ((prev1, 1), (prev2, 2)):
@@ -141,4 +148,4 @@ for sub, data in ((('newsleg', prev2),) if hour < 0 else (('news', prev1), ('new
     os.makedirs(os.path.join(out_dir, sub), exist_ok=True)
     for st, ppl in data.items():
         json.dump({'updated': now, 'people': ppl}, open(os.path.join(out_dir, sub, st + '.json'), 'w'), separators=(',', ':'), ensure_ascii=False)
-print(json.dumps({'refreshed': ok, 'failed': fail, 'due': len(due), 'leg_states': group, 'at': now}))
+print(json.dumps({'refreshed': ok, 'failed': fail, 'skipped': skipped, 'minutes': round((time.time() - START) / 60, 1), 'due': len(due), 'leg_states': group, 'at': now}))
