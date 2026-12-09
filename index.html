@@ -817,7 +817,7 @@ html.wys-lock{overflow:hidden}
 /* v19 visual home (light + dark blend) */
 #wysHome{display:none}
 html.wh-on #wysHome{display:block}
-html.wh-on .wrap>:not(#wysHome):not(#wysReviews):not(#wysReentry){display:none!important}
+html.wh-on .wrap>:not(#wysHome):not(#wysReviews):not(#wysReentry):not(#wysSdoh){display:none!important}
 html.wh-on header.bar .stat,html.wh-on .mr-nav{display:none!important}
 html.wh-on body{background:#f4f2ec}
 html.wh-on header.bar{background:#f4f2ec;border-color:#e3dfd5}
@@ -3870,4 +3870,178 @@ function fit(){ var t=document.querySelector('#wysHome .wh-tiles'); if(!t||!t.of
 window.addEventListener('resize',fit); setInterval(fit,1500); setTimeout(fit,300);
 })();
 </script>
+<style>
+/* SDOH: health and everyday needs */
+.wys-re input#sdZip{width:9em}
+.sd-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px}
+.sd-card{border:1px solid var(--line2,#cfcabd);border-radius:12px;padding:10px 12px;font-size:14px;line-height:1.45}
+.sd-card b{display:block;font-size:15px;margin-bottom:2px}
+.sd-card i{display:block;font-style:normal;font-size:12.5px;opacity:.8;margin:2px 0 4px}
+.sd-tel{display:inline-block;font-weight:700;font-size:15px;margin-right:6px}
+.sd-tbl{width:100%;border-collapse:collapse;font-size:14px}
+.sd-tbl th,.sd-tbl td{padding:8px 6px;border-bottom:1px solid var(--line2,#e3dfd5);text-align:right;vertical-align:middle}
+.sd-tbl th:first-child,.sd-tbl td:first-child{text-align:left}
+.sd-tbl thead th{font-size:12px;opacity:.75;font-weight:700}
+.sd-tbl td.z{font-weight:800}
+.sd-bar{display:block;height:5px;border-radius:3px;background:#e9e5da;margin-top:4px;overflow:hidden}
+.sd-bar span{display:block;height:100%;background:#1f9d6b}
+.sd-vote{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px}
+.sd-vote .sd-card ul{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:6px}
+.sd-chip{display:inline-block;min-width:54px;text-align:center;font-size:12px;font-weight:800;padding:2px 8px;border-radius:7px;margin-right:6px;background:#efece4;color:#3d3c38}
+.sd-chip.y{background:#e3ecfb;color:#1d4fae}.sd-chip.n{background:#fbe5e5;color:#a92c2c}.sd-chip.x{background:#fdeedb;color:#9a5a08}
+.sd-bill{font-size:13px}
+html.wh-on .sd-card,html.wh-on .sd-tbl th,html.wh-on .sd-tbl td{border-color:#e3dfd5}
+</style>
+<script>
+(function(){
+/* Health and everyday needs (social determinants of health, SDOH).
+   Local help: official locators (HRSA, SAMHSA, HUD, USDA, DOL, HHS/ACF, FCC Lifeline, LSC) and 211/findhelp.
+   Community numbers: U.S. Census Bureau ACS 5-year estimates (data/sdoh.json, refreshed monthly by .github/workflows/sdoh.yml).
+   Votes: the site's official House Clerk and senate.gov roll calls. Hotlines checked Dec 2026. */
+function E(t,c,x){var e=document.createElement(t); if(c) e.className=c; if(x!=null) e.textContent=x; return e;}
+function A(href,txt){var a=document.createElement('a'); if(/^https:\/\//.test(href)){a.href=href;a.target='_blank';a.rel='noopener';} a.textContent=txt; return a;}
+function T(num,label){var a=E('a','sd-tel',label||num); a.href='tel:'+num.replace(/[^0-9]/g,''); return a;}
+function stName(ab){ try{ if(typeof NAME_BY_ABBR!=='undefined'&&NAME_BY_ABBR[ab]) return NAME_BY_ABBR[ab]; }catch(e){} return ab==='DC'?'District of Columbia':ab; }
+function abOfFips(f){ try{ for(var k in FIPS_BY_ABBR){ if(String(FIPS_BY_ABBR[k]).padStart(2,'0')===f) return k; } }catch(e){} return null; }
+var wrap=document.querySelector('.wrap'); if(!wrap) return;
+
+var HELP=[
+ ['Anything: food, rent, bills, rides','211 connects you to local help. Free and confidential.','https://211.org/',function(z){return 'https://www.findhelp.org/search_results/'+z},'Search local programs','211','Call or text 211. '],
+ ['Food','Food banks and pantries near you; SNAP and WIC through your state.','https://www.feedingamerica.org/find-your-local-foodbank',null,'Find a food bank','1-866-348-6479',' Hunger Hotline'],
+ ['Health care','Community health centers charge by what you can pay, insured or not.','https://findahealthcenter.hrsa.gov/',null,'Find a health center (HRSA)'],
+ ['Health coverage','Apply for Medicaid, CHIP or a Marketplace plan.','https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/',null,'Apply (HealthCare.gov)','1-800-318-2596',''],
+ ['Mental health and addiction','State-licensed treatment near you, including low-cost options.','https://findtreatment.gov/',null,'Find treatment (SAMHSA)','1-800-662-4357',' Free, 24/7'],
+ ['Housing and rent','Rental help, public housing and housing counselors.','https://www.hud.gov/topics/rental_assistance',null,'Rental help (HUD)','1-800-569-4287',' Housing counselor'],
+ ['Heating, cooling and utility bills','LIHEAP helps pay energy bills. Each state runs its own program.','https://acf.gov/ocs/map/liheap-map-state-and-territory-contact-listing',null,'Your state’s LIHEAP office','1-866-674-6327',' Energy help line'],
+ ['Jobs and training','Free job search, training and support at an American Job Center.','https://www.careeronestop.org/LocalHelp/AmericanJobCenters/find-american-job-centers.aspx',function(z){return 'https://www.careeronestop.org/LocalHelp/AmericanJobCenters/find-american-job-centers.aspx?location='+z},'Find a job center'],
+ ['Phone and internet','Lifeline lowers the monthly bill for people on SNAP, Medicaid and other programs.','https://www.lifelinesupport.org/',null,'Lifeline (FCC)'],
+ ['Legal help','Free civil legal aid for evictions, benefits denials and record clearing.','https://www.lsc.gov/about-lsc/what-legal-aid/i-need-legal-help',null,'Find legal aid'],
+ ['Older adults and caregivers','Meals, rides, in-home help and caregiver support.','https://eldercare.acl.gov/',null,'Eldercare Locator','1-800-677-1116','']
+];
+var LINES=[
+ ['988 Suicide & Crisis Lifeline','988','Call or text 988, 24/7. Veterans: press 1.'],
+ ['211 local help','211','Call or text 211 for food, housing, bills and more.'],
+ ['National Hunger Hotline','1-866-348-6479','Spanish: 1-877-842-6273. Weekdays 8 a.m.–8 p.m. ET.'],
+ ['SAMHSA National Helpline','1-800-662-4357','Free, confidential treatment referrals, 24/7.'],
+ ['National Domestic Violence Hotline','1-800-799-7233','24/7. Or text START to 88788.'],
+ ['Energy bill help (NEAR)','1-866-674-6327','Finds your state’s LIHEAP office. Weekdays.'],
+ ['HealthCare.gov','1-800-318-2596','Marketplace plans and coverage questions, 24/7.'],
+ ['Medicare','1-800-633-4227','1-800-MEDICARE, 24/7.'],
+ ['HUD housing counseling','1-800-569-4287','Rent, foreclosure and homebuying help.'],
+ ['Eldercare Locator','1-800-677-1116','Services for older adults and caregivers.'],
+ ['Disaster Distress Helpline','1-800-985-5990','Call or text, 24/7.'],
+ ['Poison Help','1-800-222-1222','24/7.']
+];
+var FIELDS={poverty:['People below the poverty line','%',1],uninsured:['People without health insurance','%',1],snap:['Households getting SNAP (food aid)','%',1],income:['Median household income','$',0],rent35:['Renters paying 35% or more of income on rent','%',1],novehicle:['Households without a car','%',1],broadband:['Households with broadband internet','%',0]};
+var VOTES=[
+ ['taxes','H.R. 1 (One Big Beautiful Bill Act, 2025)','Besides taxes, this law added Medicaid work requirements and more frequent eligibility checks, and changed SNAP work rules and state cost-sharing.'],
+ ['health','Extending expanded ACA premium tax credits','These credits lower Marketplace premiums for people who buy their own coverage.'],
+ ['housing','Housing for the 21st Century Act (H.R. 6644)','A bipartisan bill to increase home building and supply.']
+];
+
+var S=document.createElement('details'); S.id='wysSdoh'; S.className='wys-re';
+var sum=document.createElement('summary'); var sh=E('div');
+sh.appendChild(E('h2',null,'Health and everyday needs'));
+sh.appendChild(E('p',null,'Food, housing, health care, bills, jobs and getting around (the social determinants of health): help near you, your area’s numbers, how your members of Congress voted, and hotlines.'));
+sum.appendChild(sh); sum.appendChild(E('span','re-chev','›')); S.appendChild(sum);
+var body=E('div'); S.appendChild(body);
+var form=E('form','re-find'); form.setAttribute('novalidate','');
+var fz=E('div'); var lz=E('label',null,'Your ZIP'); lz.setAttribute('for','sdZip'); var iz=E('input'); iz.id='sdZip'; iz.inputMode='numeric'; iz.maxLength=5; iz.autocomplete='postal-code'; iz.placeholder='e.g. 90012';
+try{ var P=JSON.parse(localStorage.getItem('wysProfile')||'null'); if(P&&/^\d{5}$/.test(P.zip||'')) iz.value=P.zip; }catch(e){}
+fz.appendChild(lz); fz.appendChild(iz); form.appendChild(fz);
+var go=E('button','re-btn','Show help near me'); go.type='submit'; form.appendChild(go); body.appendChild(form);
+var msg=E('p','re-msg'); msg.setAttribute('aria-live','polite'); body.appendChild(msg);
+body.appendChild(E('p','re-note','Your ZIP stays in this browser. Nothing you type here is saved or sent anywhere except to look up public data.'));
+var out=E('div'); body.appendChild(out);
+var stat=E('div'); body.appendChild(stat);
+
+var DATA=null;
+function loadData(){ if(DATA) return DATA; DATA=fetch('data/sdoh.json',{cache:'no-cache'}).then(function(r){ if(!r.ok) throw 0; return r.json(); }).catch(function(){ DATA=null; return null; }); return DATA; }
+function fmt(v,u){ if(v==null) return '—'; return u==='$'?'$'+Math.round(v).toLocaleString('en-US'):v.toFixed(1)+'%'; }
+
+function helpBlock(z){
+  out.appendChild(E('h3',null,z?'Help near '+z:'Help near you'));
+  var g=E('div','sd-grid');
+  HELP.forEach(function(h){ var c=E('div','sd-card'); c.appendChild(E('b',null,h[0])); c.appendChild(E('i',null,h[1]));
+    var url=(z&&h[3])?h[3](z):h[2]; c.appendChild(A(url,h[4]+((z&&h[3])?' near '+z:'')+' ↗'));
+    if(h[5]){ c.appendChild(document.createElement('br')); c.appendChild(T(h[5])); if(h[6]) c.appendChild(document.createTextNode(h[6])); }
+    g.appendChild(c); });
+  out.appendChild(g);
+}
+function dataBlock(z,stF){
+  var box=E('div'); out.appendChild(box);
+  box.appendChild(E('h3',null,'Your area’s numbers'));
+  var note=E('p','re-note','Loading Census numbers…'); box.appendChild(note);
+  loadData().then(function(d){
+    note.textContent='';
+    if(!d){ note.textContent='Area numbers are being added. Check back soon.'; return; }
+    var row=d.z[z], sr=stF?d.st[stF]:null, ab=stF?abOfFips(stF):null;
+    if(!row){ note.textContent='The Census has no numbers for ZIP '+z+'. It may be a PO box or business ZIP.'; return; }
+    var t=E('table','sd-tbl'), th=E('thead'), hr=E('tr'); ['',('ZIP '+z),(ab||'State'),'U.S.'].forEach(function(x){ hr.appendChild(E('th',null,x)); }); th.appendChild(hr); t.appendChild(th);
+    var tb=E('tbody');
+    d.fields.forEach(function(f,i){ var F=FIELDS[f]; if(!F) return; var v=row[i]; if(v==null&&(!sr||sr[i]==null)) return;
+      var tr=E('tr'); var c0=E('td',null,F[0]);
+      if(F[1]==='%'&&v!=null){ var b=E('span','sd-bar'), s=E('span'); s.style.width=Math.min(100,v)+'%'; b.appendChild(s); c0.appendChild(b); }
+      tr.appendChild(c0); var cz=E('td','z',fmt(v,F[1])); tr.appendChild(cz); tr.appendChild(E('td',null,fmt(sr&&sr[i],F[1]))); tr.appendChild(E('td',null,fmt(d.us&&d.us[i],F[1]))); tb.appendChild(tr); });
+    t.appendChild(tb); box.appendChild(t);
+    var src=E('p','re-src'); src.appendChild(document.createTextNode('Source: U.S. Census Bureau, American Community Survey 5-year estimates, '+d.span+' (ZIP = ZIP Code Tabulation Area). Checked '+d.checked+'. ')); src.appendChild(A('https://data.census.gov/','data.census.gov ↗')); box.appendChild(src);
+  });
+}
+function votesBlock(h,ab){
+  var ppl=[]; try{
+    (h.CD||[]).forEach(function(gc){ var r=(typeof REP_BY_G!=='undefined')?REP_BY_G[gc]:null; if(r&&ppl.indexOf(r)<0) ppl.push(r); });
+    CONGO.filter(function(o){return o.chamber==='S'&&o.st===ab}).forEach(function(o){ if(ppl.indexOf(o)<0) ppl.push(o); });
+  }catch(e){}
+  if(!ppl.length) return;
+  out.appendChild(E('h3',null,'How your members of Congress voted'));
+  var g=E('div','sd-vote');
+  ppl.forEach(function(o){ var c=E('div','sd-card'); c.appendChild(E('b',null,o.name)); c.appendChild(E('i',null,o.office));
+    var ul=E('ul'); var any=false;
+    VOTES.forEach(function(v){ var s=o.src&&o.src[v[0]], L=s&&s.links&&s.links[0]; var li=E('li','sd-bill');
+      if(L&&L.t){ any=true; var w=L.t.split(' · ')[0]; var cls=w==='Yes'?'y':w==='No'?'n':'x'; li.appendChild(E('span','sd-chip '+cls,w==='Did not vote'?'Missed':w)); li.appendChild(A(L.u,v[1])); }
+      else { li.appendChild(E('span','sd-chip','—')); li.appendChild(document.createTextNode(v[1]+': not in office for this vote')); }
+      ul.appendChild(li); });
+    c.appendChild(ul); g.appendChild(c); });
+  out.appendChild(g);
+  var k=E('div','re-need'); VOTES.forEach(function(v){ var d=E('div'); d.appendChild(E('b',null,v[1])); d.appendChild(document.createTextNode(v[2])); k.appendChild(d); }); out.appendChild(k);
+  var n=E('p','re-note','Votes from the official House Clerk and senate.gov roll calls. Your governor and state legislators run Medicaid and SNAP in your state and decide many of their options.'); out.appendChild(n);
+}
+function linesBlock(){
+  out.appendChild(E('h3',null,'National hotlines'));
+  var g=E('div','sd-grid'); LINES.forEach(function(l){ var c=E('div','sd-card'); c.appendChild(E('b',null,l[0])); c.appendChild(T(l[1])); c.appendChild(E('i',null,l[2])); g.appendChild(c); }); out.appendChild(g);
+  out.appendChild(E('p','re-note','In an emergency, call 911.'));
+}
+function prisonBlock(z){
+  out.appendChild(E('h3',null,'After prison'));
+  var g=E('div','sd-grid'); var c=E('div','sd-card'); c.appendChild(E('b',null,'Help after prison'));
+  c.appendChild(E('i',null,'Voting rights in your state, who decides on housing, jobs, health care and food, and a letter you can send.'));
+  var b=E('button','re-btn','Open Help after prison'); b.type='button'; b.onclick=function(){ var R=document.getElementById('wysReentry'); if(!R) return; R.open=true; var rz=document.getElementById('reZip'); if(rz&&z&&!rz.value){ rz.value=z; } var f=R.querySelector('form'); if(f&&z){ try{ f.requestSubmit(); }catch(e){} } try{ R.scrollIntoView({behavior:'smooth',block:'start'}); }catch(e){} };
+  c.appendChild(b); g.appendChild(c);
+  [['Jobs for people with a record','https://www.careeronestop.org/JusticeImpacted/default.aspx','CareerOneStop (U.S. Dept. of Labor)'],['Federal Bonding Program','https://bonds4jobs.com/','Free bonds that protect employers who hire people with a record'],['Medicaid at release','https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/','You can apply before or right after release'],['Record clearing and legal aid','https://www.lsc.gov/about-lsc/what-legal-aid/i-need-legal-help','Legal Services Corporation']].forEach(function(r){ var d=E('div','sd-card'); d.appendChild(E('b',null,r[0])); d.appendChild(E('i',null,r[2])); d.appendChild(A(r[1],'Open ↗')); g.appendChild(d); });
+  out.appendChild(g);
+}
+function render(z,h){
+  out.textContent=''; var ab=null, stF=null;
+  if(h&&h.CD){ stF=h.CD[0].slice(0,2); ab=abOfFips(stF); }
+  helpBlock(z);
+  if(z) dataBlock(z,stF);
+  if(h&&ab) votesBlock(h,ab);
+  prisonBlock(z);
+  linesBlock();
+}
+form.addEventListener('submit',async function(e){ e.preventDefault();
+  var z=iz.value.trim();
+  if(!/^\d{5}$/.test(z)){ msg.textContent='Enter a 5-digit ZIP code.'; render('',null); return; }
+  msg.textContent='Looking up '+z+'…'; var h=null;
+  try{ var X=await loadZip(); h=zipLook(X,z); }catch(err){}
+  var ab=h&&h.CD?abOfFips(h.CD[0].slice(0,2)):null;
+  msg.textContent='ZIP '+z+(ab?' · '+stName(ab):'')+(h&&h.CD&&h.CD.length>1?' · this ZIP crosses more than one district':'');
+  render(z,h);
+});
+render('',null);
+var R=document.getElementById('wysReentry');
+if(R) wrap.insertBefore(S,R); else { var home=document.getElementById('wysHome'); if(home&&home.nextSibling) wrap.insertBefore(S,home.nextSibling); else wrap.appendChild(S); }
+})();
+</script>
+
 </body></html>
