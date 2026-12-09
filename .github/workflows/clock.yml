@@ -1,0 +1,51 @@
+name: Clock (starts vote checks every 20 minutes and the hourly update)
+
+# GitHub skips most scheduled runs for this repo, and a run started by the repo's own token does not
+# trigger "workflow_run" chains. So one long job keeps time itself: it starts a vote check every
+# 20 minutes and the hourly update once an hour, then starts a fresh copy of itself before it ends.
+# The schedule below and the vote check's watchdog both restart the clock if it ever stops.
+
+on:
+  schedule:
+    - cron: '9 */4 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: clock
+  cancel-in-progress: true
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - name: Keep time for about 5 hours 40 minutes
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          busy() { gh run list --workflow "$1" --limit 5 --json status -q '[.[] | select(.status=="queued" or .status=="in_progress" or .status=="waiting" or .status=="pending")] | length' 2>/dev/null || echo 0; }
+          end=$(( $(date -u +%s) + 340*60 ))
+          last_hour=-1
+          while [ $(date -u +%s) -lt $end ]; do
+            m=$(date -u +%M); h=$(date -u +%H)
+            # vote check at about :04, :24, :44
+            if [ "$(busy votes.yml)" = "0" ]; then gh workflow run votes.yml --ref main && echo "$(date -u +%H:%M) vote check started"; fi
+            # hourly update once per clock hour, in the first 20 minutes of the hour
+            if [ "$h" != "$last_hour" ] && [ "$((10#$m))" -lt 20 ] && [ "$(busy update.yml)" = "0" ]; then
+              gh workflow run update.yml --ref main && echo "$(date -u +%H:%M) hourly update started"; last_hour=$h
+            fi
+            # sleep to the next :04/:24/:44
+            now=$(date -u +%s); mm=$(( (now / 60) % 20 )); wait=$(( ((24 - mm) % 20) * 60 - (now % 60) )); [ $wait -le 30 ] && wait=$(( wait + 1200 ))
+            sleep $wait
+          done
+      - name: Start the next clock
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: gh workflow run clock.yml --ref main
