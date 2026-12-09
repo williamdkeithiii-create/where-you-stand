@@ -70,7 +70,7 @@ def good(name, b):
         return False
 
 
-def fetch(url):
+def fetch(url, tries=8):
     """Bytes of url, from --src DIR (same file name), the cache, or the network."""
     name = url.rsplit('/', 1)[-1]
     if SRC and os.path.exists(os.path.join(SRC, name)):
@@ -83,11 +83,12 @@ def fetch(url):
             os.remove(cp); b = None
         if b is None:
             last = None
-            for i in range(8):
+            for i in range(tries):
                 try:
                     b = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=300).read()
                     if not good(name, b):
-                        raise ValueError('not a complete file (%d bytes)' % len(b))
+                        head = re.sub(r'[^ -~]+', ' ', b[:300].decode('latin-1'))[:120] if len(b) < 4096 else ''
+                        raise ValueError('not a complete file (%d bytes)%s' % (len(b), ': ' + head if head else ''))
                     break
                 except Exception as e:
                     last = e
@@ -140,11 +141,20 @@ def read_bef(states):
     out = {}
     for name in z.namelist():
         if not re.search(r'\.(txt|csv)$', name, re.I): continue
+        col = None   # the district column, from the header line when the file has one
         for line in io.TextIOWrapper(z.open(name), encoding='utf-8-sig', errors='replace'):
             parts = [p.strip().strip('"') for p in re.split(r'[,|\t]', line.strip())]
             blk = next((p for p in parts if re.fullmatch(r'\d{15}', p)), None)
-            if not blk or blk[:2] not in want: continue
-            cd = next((p for p in parts if re.fullmatch(r'\d{2}|ZZ', p)), None)
+            if not blk:
+                if col is None:   # header: e.g. GEOID,CDFP or BLOCKID,STATEFP,CD120; never the state column
+                    col = next((i for i, h in enumerate(parts) if re.search(r'CD|DIST', h, re.I)
+                                and not re.search(r'GEOID|BLOCK|STATE', h, re.I)), None)
+                continue
+            if blk[:2] not in want: continue
+            if col is not None and col < len(parts) and re.fullmatch(r'\d{1,2}|ZZ', parts[col]):
+                cd = parts[col].zfill(2)
+            else:          # no header: the last two-digit field (a state FIPS column would come before it)
+                cd = next((p for p in reversed(parts) if re.fullmatch(r'\d{2}|ZZ', p)), None)
             if cd is None or cd == 'ZZ': continue
             out[blk] = blk[:2] + ('00' if cd == '98' and blk[:2] not in ('11', '72') else cd)
         if out and any(k[:2] in want for k in out) and len({k[:2] for k in out}) == len(want): break   # national file read
@@ -159,7 +169,17 @@ def read_blocks(state):
 
 def read_faces(county5):
     """block GEOID -> ZCTA, from one county's topological faces."""
-    d = dbf_in_zip(fetch(FACES_URL.format(y=FACES_YEAR, c=county5)))
+    # A county's file for the chosen year can be broken on the Census site (Rapides Parish, 22079, came back as a
+    # 607-byte page for 30 minutes in Dec 2026). The 2020-2024 faces files all carry the same 2020 blocks and ZCTA5CE20,
+    # so fall back to a neighbouring year for that county.
+    years = [FACES_YEAR] + [y for y in ('2024', '2022', '2020') if y != FACES_YEAR]
+    for k, y in enumerate(years):
+        try:
+            d = dbf_in_zip(fetch(FACES_URL.format(y=y, c=county5), tries=8 if k == len(years) - 1 else 3))
+            break
+        except SystemExit as e:
+            if k == len(years) - 1: raise
+            print('  %s; trying the %s file for county %s' % (e, years[k + 1], county5), flush=True)
     out = {}
     for r in dbf_rows(d, ['STATEFP20', 'COUNTYFP20', 'TRACTCE20', 'BLOCKCE20', 'ZCTA5CE20']):
         if r['ZCTA5CE20'] and r['BLOCKCE20']:
@@ -270,6 +290,10 @@ def main():
             res[st] = {'zctas': len(zs), 'same_district_set': same_set, 'same_first_district': same_first, **stats[st]}
         report['method_check'] = res
         print(json.dumps({'method_check': res}, indent=1))
+        off = ['%s: %d districts in the block file, expected %d' % (st, res[st]['districts'], SEATS[st])
+               for st in CHECK if SEATS.get(st) and res[st]['districts'] != SEATS[st]]
+        if off:   # the block file was misread; stop before downloading the other states
+            raise SystemExit('stopped, nothing written: ' + '; '.join(off))
 
     bef = read_bef(STATES)
     new, stats = zcta_districts(STATES, bef)
