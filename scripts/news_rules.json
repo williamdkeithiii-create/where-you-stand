@@ -1,11 +1,27 @@
 {
   "_about": "Rules for which headlines Where You Stand shows. Used by news_refresh.py and update_state_news.py. Patterns are case-insensitive regular expressions.",
-  "not_news_sources": "wisevoter|newsbreak|quiver quantitative|celebrity net worth|^legacy\\b|legacy\\.com|obituar|dignity memorial|funeral|tributes?\\.com|marketbeat|ein ?news|einpresswire|broadwayworld|opensecrets|howl\\.link|ballotpedia|wikipedia|famous ?birthdays|net ?worth",
+  "not_news_sources": "wisevoter|newsbreak|quiver quantitative|celebrity net worth|^legacy\\b|legacy\\.com|obituar|dignity memorial|funeral|tributes?\\.com|marketbeat|ein ?news|einpresswire|broadwayworld|opensecrets|howl\\.link|ballotpedia|wikipedia|famous ?birthdays|net ?worth|\\.co\\.id\\b|\\.id$|^x$|^facebook$|^instagram$|^tiktok$|explainx\\.ai|immigration-analytics",
   "not_news_titles": "obituary|\\bobituaries\\b|celebration of life|funeral (home|service)|\\bnet worth\\b|\\b(stock|shares) (trade|purchase|sale)s?\\b",
   "press_release_sources": "\\(\\.gov\\)|\\.gov\\b|\\b(senate|house|assembly) (republicans|democrats|gop|majority|minority)\\b|\\b(republican|democratic) caucus\\b|\\bcaucus\\b|^(u\\.s\\. )?(senator|representative|congressman|congresswoman|rep\\.|sen\\.) |^office of |pr newswire|business wire|globe ?newswire",
   "legislator_titles": "rep|reps|representative|representatives|sen|sens|senator|senators|del|delegate|assemblymember|assemblyman|assemblywoman|speaker|leader|lawmaker|legislator|majority leader|minority leader|state rep|state sen|whip|chair|chairman|chairwoman",
   "press_release_titles": "^(press release|media advisory|statement)\\b|^»",
   "legislative_context": "\\b(house|senate|assembly|legislat\\w*|lawmakers?|committees?|bills?|caucus|district|chair\\w*|whip|leader|speaker|elect\\w*|campaign|re-?election|governor\\W?s?|capitol|statehouse|budget|session|seat|primary|candidate|gop|democrat\\w*|republican\\w*|bipartisan|sponsor\\w*|measure|resolution|legislation|ordinance|constituents?)\\b",
   "sports_entertainment_sources": "sporting news|cbs sports|espn|bleacher report|on3|247sports|yahoo sports|sb nation|sports illustrated|the athletic|fox sports|nbc sports|billboard|variety|hollywood reporter|\\btmz\\b|e! news|people\\.com|^people$|us weekly|entertainment weekly|deadline|pro football|basketball|baseball|hockey|soccer|golf|racing|nascar|\\bnfl\\b|\\bnba\\b|\\bmlb\\b|\\bnhl\\b",
-  "_how_state_legislators_match": "State legislators share names with athletes, celebrities and obituaries, so a headline needs the last name plus one of: a title right before the last name, a lawmaking word (legislative_context) or the state name, or a press-release source. A first name alone isn't enough. Sports and entertainment outlets are skipped for them."
+  "_how_state_legislators_match": "State legislators share names with athletes, celebrities and obituaries, so a headline needs the last name plus one of: a title right before the last name, a lawmaking word (legislative_context) or the state name, or a press-release source. A first name alone isn't enough. Sports and entertainment outlets are skipped for them.",
+  "issue_topics": {
+    "_about": "Headlines by issue (data/topics.json). A headline is filed under an issue when its title matches that issue's pattern. Topic only, never side: the same list goes to every visitor, and the page picks the issues a person ranks highest on their own device. Patterns are case-insensitive except where marked (?-i:...).",
+    "taxes": "\\btax(es|ed|payers?)?\\b|\\bIRS\\b",
+    "health": "health ?care|\\bMedicaid\\b|\\bMedicare\\b|\\bACA\\b|Affordable Care|Obamacare|\\bhospitals?\\b|health insurance|insurance premiums?",
+    "immigration": "immigra|deport|\\bborder\\b|\\bmigrants?\\b|asylum|undocumented|\\brefugees?\\b|(?-i:\\bICE\\b)",
+    "israel": "\\bIsrael|\\bGaza\\b|\\bHamas\\b|Netanyahu",
+    "warpowers": "\\bIran\\b|war powers|military (strikes?|action)",
+    "housing": "\\bhousing\\b|\\brents?\\b|\\brenters?\\b|homeless|mortgage|home ?build|homebuy|landlord|evictions?",
+    "energy": "\\benergy\\b|\\bEVs?\\b|electric vehicle|\\bsolar\\b|wind (farm|power|energy)|offshore wind|\\boil\\b|gas prices|\\bclimate\\b|power plant|electricity",
+    "guns": "\\bguns?\\b|firearm|Second Amendment|\\bNRA\\b|background checks?",
+    "school": "\\bschools?\\b|education|\\bteachers?\\b|vouchers?|\\bstudents?\\b",
+    "crypto": "crypto|bitcoin|stablecoin|digital assets?|GENIUS Act",
+    "spending": "\\bspending\\b|\\bdeficit\\b|\\bbudgets?\\b|national debt|debt ceiling|rescission",
+    "funding": "shutdown|appropriations|government funding|continuing resolution|funding bill",
+    "tariffs": "tariff|trade war|trade deal"
+  }
 }

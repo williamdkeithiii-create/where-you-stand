@@ -975,6 +975,10 @@ html.wh-on .wys-me{top:8px;bottom:auto;right:12px;padding:7px 12px;font-size:12p
           <div class="issues" id="issues"></div>
         </div>
       </section>
+      <section class="panel" aria-labelledby="tn-h" id="topicNews">
+        <div class="ph"><h2 id="tn-h">Your issues in the news</h2><span class="badge">By topic, not side</span></div>
+        <div class="pb" id="tnBody"><p class="note" style="margin:0">Loading headlines…</p></div>
+      </section>
     </div>
     <div class="stack">
       <section class="panel" aria-labelledby="off-h">
@@ -3647,6 +3651,12 @@ if(home&&home.nextSibling) wrap.insertBefore(s,home.nextSibling); else wrap.appe
 <style>
 .wys-news{display:inline-flex;align-items:center;gap:4px;margin-top:6px;min-height:32px;padding:0 12px;border-radius:16px;border:1px solid currentColor;font-size:12px;text-decoration:none;opacity:.85;width:max-content}
 .wys-news:hover{opacity:1}
+#topicNews .tn-i{margin:0 0 12px}#topicNews .tn-i:last-of-type{margin-bottom:8px}
+#topicNews .tn-n{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 5px}
+#topicNews ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+#topicNews li{font-size:13.5px;line-height:1.4}
+#topicNews li a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+#topicNews .m{display:block;font-size:12px;color:var(--muted);margin-top:1px}
 .wys-hl{margin:8px 0 0;padding:8px 10px;border-radius:8px;border:1px solid rgba(128,128,128,.35);font-size:12.5px;line-height:1.4}
 .wys-hl .k{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 8px;white-space:nowrap;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;opacity:.7;margin-bottom:4px}
 .wys-hl a{color:inherit;text-decoration:underline;text-underline-offset:2px}.wys-hl .m{opacity:.65;font-size:11.5px}
@@ -4238,4 +4248,53 @@ html.wh-sub header.bar{display:none!important}
 d.innerHTML='<b>2026 election: archive</b>Voting ended Nov 3, 2026. The members of Congress elected that day are sworn in Jan 3, 2027, and show on Home from then. For every other race and ballot measure, check your state\u2019s <a href="https://www.usa.gov/election-results">official results</a>.';
 var h=R.querySelector('.ph'); if(h&&h.nextSibling) R.insertBefore(d,h.nextSibling); else R.prepend(d);}
 if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',add); else add(); setTimeout(add,2000);})();</script>
+<script>
+/* Your issues in the news: headlines on the issues this person ranks highest.
+   Topic only, never side. data/topics.json is the same file for every visitor;
+   the issues are picked here, on this device, from the quiz and the High marks.
+   Nothing about the visitor is sent anywhere. */
+(function(){
+  var TN=null, box=document.getElementById('tnBody'); if(!box) return;
+  function e(x){ return String(x==null?'':x).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
+  function ago(iso){ var m=Math.round((Date.now()-Date.parse(iso))/60000); if(isNaN(m)) return ''; if(m<60) return m+'m ago'; var h=Math.round(m/60); if(h<48) return h+'h ago'; return Math.round(h/24)+'d ago'; }
+  function prof(){ try{ return JSON.parse(localStorage.getItem('wysProfile')||'null')||{}; }catch(_){ return {}; } }
+  /* Which issues: the ones marked High first, then the quiz's strongest answers
+     (strongly agree and strongly disagree count the same), up to three. */
+  function tops(){
+    var out=[], add=function(k){ if(k&&out.indexOf(k)<0&&ISSUES.some(function(i){return i.k===k;})) out.push(k); };
+    if(typeof isSample!=='undefined'&&isSample) return [];
+    ISSUES.forEach(function(i){ if(weights[i.k]===2) add(i.k); });
+    (prof().issues||[]).forEach(add);
+    ISSUES.filter(function(i){ return answers[i.k]!=null&&answers[i.k]!==0; })
+      .sort(function(a,b){ return Math.abs(answers[b.k])-Math.abs(answers[a.k]); })
+      .forEach(function(i){ add(i.k); });
+    return out.slice(0,3);
+  }
+  function render(){
+    var keys=tops();
+    if(!keys.length){
+      box.innerHTML='<p class="note" style="margin:0 0 10px">Take the quiz, or mark an issue High in Your views, and the latest headlines on those issues show up here.</p><button class="btn" type="button" id="tnQuiz">Take the quiz</button>';
+      var b=document.getElementById('tnQuiz'); if(b) b.onclick=function(){ var q=document.getElementById('quizBtn'); if(q) q.click(); };
+      return;
+    }
+    if(!TN){ box.innerHTML='<p class="note" style="margin:0">Headlines on your issues are on their way.</p>'; return; }
+    var st=prof().st; st=/^[A-Z]{2}$/.test(st||'')?st:'';
+    var html=keys.map(function(k){
+      var iss=ISSUES.filter(function(i){return i.k===k;})[0];
+      var L=(window.fresh7?window.fresh7(TN.topics&&TN.topics[k]):(TN.topics&&TN.topics[k]))||[];
+      L=L.filter(function(x){ return /^https:\/\//.test(x.u||''); });
+      /* Your state's officials first, then the rest of the country. Never by side. */
+      L=L.filter(function(x){return st&&x.st===st;}).slice(0,1).concat(L.filter(function(x){return !(st&&x.st===st);})).slice(0,3);
+      var body=L.length?'<ul>'+L.map(function(x){
+        return '<li><a href="'+e(x.u)+'" target="_blank" rel="noopener">'+e(x.t)+'</a><span class="m">'+e(x.s)+' · '+e(x.n)+(x.st?' ('+e(x.st)+')':'')+(x.d?' · '+e(ago(x.d)):'')+'</span></li>';
+      }).join('')+'</ul>':'<p class="note" style="margin:0">No headlines on this issue in the last 7 days.</p>';
+      return '<div class="tn-i"><p class="tn-n">'+e(iss.n)+'</p>'+body+'</div>';
+    }).join('');
+    box.innerHTML=html+'<p class="note" style="margin:4px 0 0">Your answers pick the issues, never the side. Officials from your state come first, then the rest of the country, one story per outlet. Your quiz stays on this device.</p>';
+  }
+  document.addEventListener('wys:profile',render);
+  try{ fetch('data/topics.json',{cache:'no-cache'}).then(function(r){ return r.ok?r.json():null; }).then(function(x){ if(x&&x.topics){ TN=x; render(); } },function(){}); }catch(_){}
+  render();
+})();
+</script>
 </body></html>
