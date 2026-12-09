@@ -1,0 +1,31 @@
+name: State votes probe (Open States database schema)
+
+# Test-branch only: reads the free monthly Open States database schema to plan the attendance build.
+on:
+  push:
+    branches: [state-local]
+    paths: [.github/workflows/state_votes_probe.yml]
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  schema:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Start Postgres
+        run: |
+          docker run -d --name pg -e POSTGRES_PASSWORD=pw -e POSTGRES_DB=os -v "$RUNNER_TEMP:/work" postgres:18
+          for i in $(seq 30); do docker exec pg pg_isready -U postgres && break; sleep 2; done
+      - name: Read the schema file
+        run: |
+          curl -sSL -m 60 https://data.openstates.org/postgres/schema/2026-12-schema.pgdump -o "$RUNNER_TEMP/schema.pgdump"
+          docker exec pg pg_restore -l /work/schema.pgdump | grep -E ' TABLE ' | awk '{print $NF, $(NF-1)}' | sort | head -120
+          docker exec pg pg_restore --no-owner --no-privileges -d os -U postgres /work/schema.pgdump 2>&1 | tail -3 || true
+          docker exec pg psql -U postgres -d os -Atc "select table_name||': '||string_agg(column_name||' '||data_type, ', ' order by ordinal_position) from information_schema.columns where table_schema='public' and (table_name like '%vote%' or table_name like '%session%' or table_name in ('opencivicdata_person','opencivicdata_jurisdiction','opencivicdata_organization','opencivicdata_membership','opencivicdata_bill')) group by table_name order by 1"
+      - name: Table list of the full monthly file (streamed, first part only)
+        run: |
+          curl -sSL -m 120 -r 0-20000000 https://data.openstates.org/postgres/monthly/2026-12-public.pgdump -o "$RUNNER_TEMP/head.pgdump" || true
+          docker exec pg pg_restore -l /work/head.pgdump 2>&1 | grep -E 'TABLE DATA' | head -80 || true
