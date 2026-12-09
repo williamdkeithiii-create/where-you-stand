@@ -82,7 +82,7 @@
         h('span', { text: p.name }), h('b', { text: p.price }), h('span', { text: p.per }), p.note ? h('em', { text: p.note }) : null ]);
     }));
     screen([
-      h('h1', { text: justFinished ? 'Your answers are saved.' : 'See how every official really votes.' }),
+      h('h1', { text: justFinished ? 'Your answers are saved.' : 'See what your officials say, and what they actually do.' }),
       h('p', { text: justFinished ? 'Join to see which officials match you, issue by issue.' : 'Grades for every member of Congress and every governor, from official records. Same rules for every party.' }),
       h('div', { class: 'g-card' }, [
         h('b', { text: n ? 'Your quiz: ' + n + ' of 13 answered' : 'Free: the 13-question issue quiz' }),
@@ -104,7 +104,7 @@
           h('li', { text: 'Vote alerts and members’ posts' })
         ]),
         plans,
-        h('button', { type: 'button', class: 'g-btn', text: user ? 'Continue to payment' : 'Join', on: { click: join } }),
+        h('button', { type: 'button', class: 'g-btn', text: user ? 'Continue to payment' : 'Become a member', on: { click: join } }),
         h('p', { class: 'g-small', text: 'Cancel anytime. Paying never changes a grade.' })
       ]),
       h('p', { class: 'g-small' }, user
