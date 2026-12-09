@@ -33,6 +33,9 @@ def get(url, tries=4):
         try:
             req = urllib.request.Request(url, headers={'User-Agent': 'where-you-stand (github.io) data refresh'})
             with urllib.request.urlopen(req, timeout=120) as r:
+                if 'invalid_key' in r.geturl():
+                    print('The Census key is not working yet. Open the email from the Census Bureau and tap its activation link, then run this again.')
+                    sys.exit(1)
                 return json.loads(r.read().decode('utf-8'))
         except Exception as e:  # network or not-yet-released year
             last = e
