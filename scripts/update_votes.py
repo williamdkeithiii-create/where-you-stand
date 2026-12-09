@@ -7,7 +7,7 @@ Sources (official only):
           https://www.senate.gov/legislative/LIS/roll_call_votes/vote<congress><session>/vote_<congress>_<session>_<NNNNN>.xml
           https://www.senate.gov/general/contact_information/senators_cfm.xml (bioguide ids)
 A roll is only added if every recorded vote is matched to one member and the counts equal the official totals.
-Stops without writing on or after the start of the 120th Congress (2027-01-03): the roster needs a manual refresh then.
+Waits (writes nothing) after a new Congress starts until scripts/build_roster.py has switched the roster; then counts restart.
 """
 import json, os, re, sys, time, unicodedata, urllib.request
 from datetime import datetime, timezone, date
@@ -53,8 +53,12 @@ def num(x):
     except Exception: return 0
 
 
-if date.today() >= date(2027, 1, 3):
-    print(json.dumps({'stopped': 'new Congress started; roster must be refreshed before votes are added'}))
+TODAY = date.today()
+CONG = 1 + (TODAY.year - 1789) // 2 - (1 if TODAY.year % 2 == 1 and TODAY < date(TODAY.year, 1, 3) else 0)
+SESS = 1 if TODAY.year % 2 == 1 else 2
+_m = re.search(r'/\*CONG-NUM:(\d+)\*/', open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read())
+if _m and int(_m.group(1)) != CONG:
+    print(json.dumps({'waiting': 'the %dth Congress has started; votes resume once the roster switches (scripts/build_roster.py)' % CONG}))
     sys.exit(0)
 
 C = json.load(open(CONG_F)); docs = C['docs']
@@ -65,6 +69,9 @@ out = {'house_new': [], 'senate_new': [], 'skipped': []}
 # ---------------- House ----------------
 attH = docs['att_H']['data']
 year = datetime.now(timezone.utc).year
+if int(attH.get('yr') or str(attH.get('to') or year)[:4]) < year:   # roll numbers restart each January
+    attH['rolls_prev'] = attH.get('rolls_prev', 0) + len(attH.get('rolls', [])); attH['rolls'] = []
+attH['yr'] = year
 have = set(attH.get('rolls', []))
 n = (max(have) if have else 0) + 1
 added = 0
@@ -102,7 +109,10 @@ docs['att_H'] = {'data': attH, 'updated': NOW}
 
 # ---------------- Senate ----------------
 attS = docs['att_S']['data']
-cong, sess = 119, (1 if year == 2025 else 2)
+cong, sess = CONG, SESS
+if attS.get('sess') not in (None, sess) or (attS.get('sess') is None and int(str(attS.get('to') or year)[:4]) < year):   # Senate numbers restart each session
+    attS['rolls_prev'] = attS.get('rolls_prev', 0) + len(attS.get('rolls', [])); attS['rolls'] = []
+attS['sess'] = sess
 st, menu = get('https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_%d_%d.xml' % (cong, sess))
 st2, roster = get('https://www.senate.gov/general/contact_information/senators_cfm.xml')
 if st == 200 and st2 == 200:
