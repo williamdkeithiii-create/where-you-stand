@@ -45,10 +45,10 @@ ST = {v: k for k, v in FIPS.items()}
 def norm(s):
     s = s.lower()
     s = re.sub(r'state (house|senate|assembly|legislative) district', '', s)
-    s = re.sub(r'\b(district|dist\.?|ward)\b', '', s)
+    s = re.sub(r'\b(district|dist\.?|ward|senatorial|and)\b', ' ', s)
     s = re.sub(r'[^a-z0-9]+', ' ', s).strip()
     s = re.sub(r'\b0+(\d)', r'\1', s)
-    return s
+    return s.replace(' ', '')
 
 gaz = {}
 for path, pre in ((gaz_l, 'L'), (gaz_u, 'U')):
