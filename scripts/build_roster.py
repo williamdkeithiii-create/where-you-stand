@@ -14,6 +14,9 @@ What it changes:
   scripts/people.json the names the headline search uses
   ZIP lookup          if data/districts/cd<N>_zip.b64 exists (built by scripts/build_zip_cd.py), the page's ZIP-to-district
                       table is swapped for it, so ZIP lookups use the new Congress's district lines
+  District map        if data/districts/cds<N>.json exists (built by scripts/build_cd120_shapes.py), the map shapes (CDS) of
+                      the states it covers (AL, CA, FL, LA, NC, OH, TN, TX, UT for the 120th) are swapped for its shapes; the
+                      other states keep theirs. It is used only if it has exactly one shape for every seat of each state it covers.
 Returning members keep their voting record. New members start with no record ("no key votes yet"),
 which fills in from their first roll calls.
 
@@ -368,6 +371,51 @@ def apply_staged_zip(root, cong):
     return 'ZIP table switched to the %dth Congress district lines' % cong
 
 
+def staged_shapes(root, cong):
+    """-> (shapes, None) from data/districts/cds<cong>.json if it is complete, else (None, reason)."""
+    f = os.path.join(root, 'data', 'districts', 'cds%d.json' % cong)
+    if not os.path.exists(f):
+        return None, 'no staged district shapes for the %dth Congress (data/districts/cds%d.json); the map keeps its current district lines' % (cong, cong)
+    try:
+        new = json.load(open(f, encoding='utf-8'))['cds']
+    except Exception as e:
+        return None, 'staged district shapes %s are unreadable (%s); not used' % (f, e)
+    code = {v: k for k, v in FIPS.items()}
+    states = sorted({code.get(g[:2], '?') for g in new})
+    bad = [g for g, v in new.items() if not (isinstance(v, dict) and isinstance(v.get('d'), str) and v['d'].startswith('M')
+           and isinstance(v.get('c'), list) and len(v['c']) == 2 and all(isinstance(n, (int, float)) for n in v['c']))]
+    for st in states:
+        if st not in SEATS or SEATS[st] < 2:
+            bad.append('state %s' % st); continue
+        want = {FIPS[st] + '%02d' % d for d in range(1, SEATS[st] + 1)}
+        have = {g for g in new if g[:2] == FIPS[st]}
+        if have != want:
+            bad.append('%s: missing %s, extra %s' % (st, sorted(want - have)[:5], sorted(have - want)[:5]))
+    if bad or not new:
+        return None, 'staged district shapes %s are incomplete (%s); not used' % (f, '; '.join(bad[:6]) or 'empty')
+    return new, '%d districts in %s' % (len(new), ', '.join(states))
+
+
+def apply_staged_shapes(root, cong):
+    """Swap the map shapes (CDS) of the states in data/districts/cds<cong>.json for its shapes, if it is complete."""
+    new, why = staged_shapes(root, cong)
+    if new is None:
+        return why
+    HTML = os.path.join(root, 'index.html')
+    page = open(HTML, encoding='utf-8').read()
+    try:
+        i, j, cds = sq_block(page, "const CDS = JSON.parse('")
+    except ValueError:
+        return 'CDS not found in index.html'
+    pre = {g[:2] for g in new}
+    merged = {g: new.get(g, v) for g, v in cds.items() if g in new or g[:2] not in pre}   # keep the page's order
+    merged.update({g: v for g, v in new.items() if g not in merged})
+    if merged == cds:
+        return 'district map already uses the %dth Congress lines (%s)' % (cong, why)
+    open(HTML, 'w', encoding='utf-8').write(page[:i] + sq_encode(merged) + page[j:])
+    return 'district map switched to the %dth Congress lines (%s)' % (cong, why)
+
+
 # ---------------------------------------------------------------- checks on a rebuilt page
 NODE_CHECK = r"""
 const fs=require('fs'); const p=fs.readFileSync(process.argv[2],'utf8'); const out={errors:[]};
@@ -502,7 +550,13 @@ def main():
             print(json.dumps(res, indent=1, ensure_ascii=False)); sys.exit(1)
         res['summary'] = build(out, house, vac, senate, target, True, today)
         res['zip'] = apply_staged_zip(out, target)
+        res['shapes'] = apply_staged_shapes(out, target)
+        if 'incomplete' in res['shapes'] or 'unreadable' in res['shapes']:
+            vp_shapes = [res['shapes']]
+        else:
+            vp_shapes = []
         vp, notes = verify(out, house, vac, senate)
+        vp += vp_shapes
         # the hourly job runs again an hour later; with the same lists it must find nothing to change
         if roster_of(open(os.path.join(out, 'index.html'), encoding='utf-8').read()) != list_roster(house, vac, senate):
             vp.append('a second run would change the roster again')
@@ -514,7 +568,7 @@ def main():
     settling = (not fresh and want == have and congress_start(have) <= now < dt.datetime(congress_start(have).year, 2, 1, tzinfo=dt.timezone.utc))
     if not fresh and not settling and not SIM:
         if have >= 120:
-            print(json.dumps({'zip': apply_staged_zip(ROOT, have)}))
+            print(json.dumps({'zip': apply_staged_zip(ROOT, have), 'shapes': apply_staged_shapes(ROOT, have)}))
         done('up to date (%dth Congress)' % have)
     if FORCE: want = have + 1
 
@@ -535,7 +589,7 @@ def main():
         C = json.load(open(os.path.join(ROOT, 'data', 'congress.json'), encoding='utf-8'))
         pm = C['docs'].get('party', {}).get('data', {})
         if roster_of(page) == list_roster(house, vac, senate) and all(pm.get(x['b']) == x['party'] for x in house + senate):
-            print(json.dumps({'zip': apply_staged_zip(ROOT, have)}))
+            print(json.dumps({'zip': apply_staged_zip(ROOT, have), 'shapes': apply_staged_shapes(ROOT, have)}))
             done('up to date (%dth Congress; matches the official lists)' % have)
 
     tmp = tempfile.mkdtemp(prefix='wys-roster-')
@@ -544,6 +598,7 @@ def main():
         summary = build(tmp, house, vac, senate, want, fresh, today)
         summary['warnings'] = warn
         summary['zip'] = apply_staged_zip(tmp, want)
+        summary['shapes'] = apply_staged_shapes(tmp, want)
         if SIM:
             print(json.dumps({'simulate': summary}, indent=1, ensure_ascii=False)); return
         vp, notes = verify(tmp, house, vac, senate)
