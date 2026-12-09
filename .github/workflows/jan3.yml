@@ -46,7 +46,7 @@ jobs:
         run: |
           if [ -f data/districts/cds120.json ]; then echo "already built"; exit 0; fi
           pip install -q "shapely==2.2.0" "geopandas==1.2.1" "pyogrio==0.13.0"
-          python3 -I scripts/build_cd120_shapes.py . --check CO --cache "$RUNNER_TEMP/census"
+          python3 -I scripts/build_cd120_shapes.py . --check CO,WA --cache "$RUNNER_TEMP/census"
       - name: Keep Census downloads for the next run, even if this one stopped partway
         if: always() && (hashFiles('data/districts/cd120_zip.b64') == '' || hashFiles('data/districts/cds120.json') == '')
         uses: actions/cache/save@v4

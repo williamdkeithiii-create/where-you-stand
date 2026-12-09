@@ -18,8 +18,8 @@ How the page's shapes are drawn (worked out from the existing paths; Wyoming's f
 Method:
   block -> 120th district   Census 120th Congressional District Block Equivalency File (same file as build_zip_cd.py)
   block shapes              TIGER/Line 2020 tabulation blocks, one file per state (same file as build_zip_cd.py)
-  Water-only blocks (no land) are left out, which follows the coast and the Great Lakes shore the way the page's other
-  shapes do; lakes left as holes inside one district are filled back in. Blocks are joined per district, projected,
+  Water blocks are kept (the page's shapes include coastal and Great Lakes water, as the Census district shapes do;
+  --land-only leaves them out); holes left inside one district are filled back in. Blocks are joined per district, projected,
   then simplified together (shared borders stay shared, so no gaps or overlaps between neighbours), and parts under
   half a square pixel are dropped.
 --check CO builds an unchanged state the same way, picks the simplification that gives it the page's level of detail, and
@@ -128,8 +128,8 @@ def build_state(st, bef):
     g['cd'] = g['GEOID20'].map(bef)
     n_all = len(g)
     g = g[g['cd'].notna()]
-    land = g[g['ALAND20'].astype('int64') > 0]
-    if land.empty: raise SystemExit('%s: no land blocks matched the district file' % st)
+    land = g[g['ALAND20'].astype('int64') > 0] if '--land-only' in Z.ARGV else g
+    if land.empty: raise SystemExit('%s: no blocks matched the district file' % st)
     try:
         dis = land[['cd', 'geometry']].dissolve(by='cd', method='coverage')
     except Exception:
