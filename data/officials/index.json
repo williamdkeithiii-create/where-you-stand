@@ -1,0 +1,1227 @@
+{
+ "checked": "2026-12-09",
+ "source": "Open States (Plural Policy) people data, public domain (CC0)",
+ "source_url": "https://github.com/openstates/people",
+ "states": {
+  "AK": {
+   "name": "Alaska",
+   "legislators": 60,
+   "chambers": {
+    "lower": 40,
+    "upper": 20
+   },
+   "executive": 0,
+   "executive_roles": [],
+   "mayors": 1,
+   "live_site_legislators": 57,
+   "not_on_live_site": 3,
+   "on_live_site_only": []
+  },
+  "AL": {
+   "name": "Alabama",
+   "legislators": 140,
+   "chambers": {
+    "lower": 105,
+    "upper": 35
+   },
+   "executive": 6,
+   "executive_roles": [
+    "Attorney General",
+    "Auditor",
+    "Governor",
+    "Lieutenant Governor",
+    "Secretary of State",
+    "Treasurer"
+   ],
+   "mayors": 6,
+   "live_site_legislators": 140,
+   "not_on_live_site": 0,
+   "on_live_site_only": []
+  },
+  "AR": {
+   "name": "Arkansas",
+   "legislators": 132,
+   "chambers": {
+    "lower": 99,
+    "upper": 33
+   },
+   "executive": 6,
+   "executive_roles": [
+    "Attorney General",
+    "Auditor",
+    "Governor",
+    "Lieutenant Governor",
+    "Secretary of State",
+    "Treasurer"
+   ],
+   "mayors": 2,
+   "live_site_legislators": 133,
+   "not_on_live_site": 0,
+   "on_live_site_only": [
+    "Harrell Wilson"
+   ]
+  },
+  "AZ": {
+   "name": "Arizona",
+   "legislators": 90,
+   "chambers": {
+    "lower": 60,
+    "upper": 30
+   },
+   "executive": 3,
+   "executive_roles": [
+    "Attorney General",
+    "Governor",
+    "Secretary of State"
+   ],
+   "mayors": 12,
+   "live_site_legislators": 89,
+   "not_on_live_site": 1,
+   "on_live_site_only": []
+  },
+  "CA": {
+   "name": "California",
+   "legislators": 118,
+   "chambers": {
+    "lower": 79,
+    "upper": 39
+   },
+   "executive": 4,
+   "executive_roles": [
+    "Attorney General",
+    "Governor",
+    "Lieutenant Governor",
+    "Secretary of State"
+   ],
+   "mayors": 37,
+   "live_site_legislators": 117,
+   "not_on_live_site": 1,
+   "on_live_site_only": []
+  },
+  "CO": {
+   "name": "Colorado",
+   "legislators": 100,
+   "chambers": {
+    "lower": 65,
+    "upper": 35
+   },
+   "executive": 4,
+   "executive_roles": [
+    "Attorney General",
+    "Governor",
+    "Lieutenant Governor",
+    "Secretary of State"
+   ],
+   "mayors": 5,
+   "live_site_legislators": 100,
+   "not_on_live_site": 1,
+   "on_live_site_only": [
+    "Maria Gonzalez"
+   ]
+  },
+  "CT": {
+   "name": "Connecticut",
+   "legislators": 187,
+   "chambers": {
+    "lower": 151,
+    "upper": 36
+   },
+   "executive": 4,
+   "executive_roles": [
+    "Attorney General",
+    "Governor",
+    "Lieutenant Governor",
+    "Secretary of State"
+   ],
+   "mayors": 2,
+   "live_site_legislators": 187,
+   "not_on_live_site": 0,
+   "on_live_site_only": []
+  },
+  "DC": {
+   "name": "District of Columbia",
+   "legislators": 13,
+   "chambers": {
+    "legislature": 13
+   },
+   "executive": 1,
+   "executive_roles": [
+    "Governor"
+   ],
+   "mayors": 0,
+   "live_site_legislators": 0,
+   "not_on_live_site": 13,
+   "on_live_site_only": []
+  },
+  "DE": {
+   "name": "Delaware",
+   "legislators": 62,
+   "chambers": {
+    "lower": 41,
+    "upper": 21
+   },
+   "executive": 4,
+   "executive_roles": [
+    "Attorney General",
+    "Chief Election Officer",
+    "Governor",
+    "Lieutenant Governor"
+   ],
+   "mayors": 1,
+   "live_site_legislators": 61,
+   "not_on_live_site": 1,
+   "on_live_site_only": []
+  },
+  "FL": {
+   "name": "Florida",
+   "legislators": 155,
+   "chambers": {
+    "lower": 116,
+    "upper": 39
+   },
+   "executive": 4,
+   "executive_roles": [
+    "Attorney General",
+    "Governor",
+    "Lieutenant Governor",
+    "Secretary of State"
+   ],
+   "mayors": 7,
+   "live_site_legislators": 159,
+   "not_on_live_site": 46,
+   "on_live_site_only": [
+    "Amy Trask",
+    "Anthony Bonna",
+    "Anthony Nieves",
+    "Ashley Elizabeth Herrmann",
+    "Ashley Perez-Biliskov",
+    "Ashley Viola Gantt",
+    "Audrey Gibson",
+    "August Mangeney",
+    "Brian Hawkins",
+    "Chris Nocco",
+    "Daniel R. McDow",
+    "Daphne D. Campbell",
+    "Darryl Block",
+    "David Silvers",
+    "Dr. James Bush III",
+    "Elizabeth Holmes",
+    "Eric Gray",
+    "Felipe Sousa Lazaballet",
+    "Gloria Romero Roses",
+    "Jacqueline Coffie-Leeks",
+    "Jacquelyn Randall",
+    "Jake Johansson",
+    "Jane Aman",
+    "Jarod Fox",
+    "John Lowndes",
+    "Jon Fay",
+    "Jon Maples",
+    "Jordan Varnadore",
+    "Kyandra Darling",
+    "Lauren Book",
+    "Lauren Uhlich Melo",
+    "Liesa Priddy",
+    "Lindsay Polega-Quigley",
+    "Lucia Baez-Geller",
+    "Luis Salazar",
+    "Luis Viera",
+    "Marshall Rawson",
+    "Matt Woodside",
+    "Michael Terence Ferguson",
+    "Mike Friend"
+   ]
+  },
+  "GA": {
+   "name": "Georgia",
+   "legislators": 236,
+   "chambers": {
+    "lower": 180,
+    "upper": 56
+   },
+   "executive": 4,
+   "executive_roles": [
+    "Attorney General",
+    "Governor",
+    "Lieutenant Governor",
+    "Secretary of State"
+   ],
+   "mayors": 5,
+   "live_site_legislators": 235,
+   "not_on_live_site": 1,
+   "on_live_site_only": []
+  },
+  "HI": {
+   "name": "Hawaii",
+   "legislators": 76,
+   "chambers": {
+    "lower": 51,
+    "upper": 25
+   },
+   "executive": 0,
+   "executive_roles": [],
+   "mayors": 1,
+   "live_site_legislators": 74,
+   "not_on_live_site": 2,
+   "on_live_site_only": []
+  },
+  "IA": {
+   "name": "Iowa",
+   "legislators": 148,
+   "chambers": {
+    "lower": 99,
+    "upper": 49
+   },
+   "executive": 4,
+   "executive_roles": [
+    "Attorney General",
+    "Governor",
+    "Lieutenant Governor",
+    "Secretary of State"
+   ],
+   "mayors": 4,
+   "live_site_legislators": 148,
+   "not_on_live_site": 0,
+   "on_live_site_only": []
+  },
+  "ID": {
+   "name": "Idaho",
+   "legislators": 104,
+   "chambers": {
+    "lower": 69,
+    "upper": 35
+   },
+   "executive": 4,
+   "executive_roles": [
+    "Attorney General",
+    "Governor",
+    "Lieutenant Governor",
+    "Secretary of State"
+   ],
+   "mayors": 3,
+   "live_site_legislators": 102,
+   "not_on_live_site": 53,
+   "on_live_site_only": [
+    "Anita G. Janis",
+    "Anne Henderson Haws",
+    "Ben G. Fuhriman",
+    "Brent Reinke",
+    "Brian Beckley",
+    "Brooke J. Green",
+    "Bruce D. Skaug",
+    "C. Scott Grow",
+    "Carl J. Bjerke",
+    "Chance B. Requa",
+    "Cindy J. Carlson",
+    "Colton Bennett",
+    "Cornel S. Rasor",
+    "Dale R. Hawkins",
+    "Daniel D. Foreman",
+    "David M. Cannon",
+    "Debra \"Debbie\" K. Geyer",
+    "Douglas T. Pickett",
+    "Erin M. Bingham",
+    "Jae' M. Etchart",
+    "James D. Ruchti",
+    "Jane L. Sauter",
+    "Jason A. Monks",
+    "Jeff J. Cornilles",
+    "Joe A. Palmer",
+    "Jon O. Weber",
+    "Josh D. Wheeler",
+    "Kelly Arthur Anthon",
+    "Kelly Walton",
+    "Kent A. Marmon",
+    "Kevin J. Cook",
+    "Kevin Marsh",
+    "Kimberly Royer",
+    "Marco Adam Erickson",
+    "Mary Elizabeth Shea",
+    "Megan Woller",
+    "Michael \"Mike\" L. Veile",
+    "Monica C. Church",
+    "Nancy Gregory",
+    "Nathan \"Nate\" Roberts"
+   ]
+  },
+  "IL": {
+   "name": "Illinois",
+   "legislators": 177,
+   "chambers": {
+    "lower": 118,
+    "upper": 59
+   },
+   "executive": 3,
+   "executive_roles": [
+    "Attorney General",
+    "Governor",
+    "Lieutenant Governor"
+   ],
+   "mayors": 13,
+   "live_site_legislators": 177,
+   "not_on_live_site": 1,
+   "on_live_site_only": [
+    "Michael Crawford"
+   ]
+  },
+  "IN": {
+   "name": "Indiana",
+   "legislators": 150,
+   "chambers": {
+    "lower": 100,
+    "upper": 50
+   },
+   "executive": 4,
+   "executive_roles": [
+    "Attorney General",
+    "Governor",
+    "Lieutenant Governor",
+    "Secretary of State"
+   ],
+   "mayors": 2,
+   "live_site_legislators": 150,
+   "not_on_live_site": 0,
+   "on_live_site_only": []
+  },
+  "KS": {
+   "name": "Kansas",
+   "legislators": 165,
+   "chambers": {
+    "lower": 125,
+    "upper": 40
+   },
+   "executive": 4,
+   "executive_roles": [
+    "Attorney General",
+    "Governor",
+    "Lieutenant Governor",
+    "Secretary of State"
+   ],
+   "mayors": 4,
+   "live_site_legislators": 164,
+   "not_on_live_site": 2,
+   "on_live_site_only": [
+    "Angelina Roeser"
+   ]
+  },
+  "KY": {
+   "name": "Kentucky",
+   "legislators": 138,
+   "chambers": {
+    "lower": 100,
+    "upper": 38
+   },
+   "executive": 3,
+   "executive_roles": [
+    "Attorney General",
+    "Governor",
+    "Lieutenant Governor"
+   ],
+   "mayors": 2,
+   "live_site_legislators": 138,
+   "not_on_live_site": 0,
+   "on_live_site_only": []
+  },
+  "LA": {
+   "name": "Louisiana",
+   "legislators": 141,
+   "chambers": {
+    "lower": 103,
+    "upper": 38
+   },
+   "executive": 3,
+   "executive_roles": [
+    "Attorney General",
+    "Governor",
+    "Lieutenant Governor"
+   ],
+   "mayors": 3,
+   "live_site_legislators": 141,
+   "not_on_live_site": 1,
+   "on_live_site_only": [
+    "Greg Carroll"
+   ]
+  },
+  "MA": {
+   "name": "Massachusetts",
+   "legislators": 197,
+   "chambers": {
+    "lower": 157,
+    "upper": 40
+   },
+   "executive": 6,
+   "executive_roles": [
+    "Attorney General",
+    "Auditor",
+    "Chief Election Officer",
+    "Governor",
+    "Lieutenant Governor",
+    "Treasurer"
+   ],
+   "mayors": 6,
+   "live_site_legislators": 0,
+   "not_on_live_site": 197,
+   "on_live_site_only": []
+  },
+  "MD": {
+   "name": "Maryland",
+   "legislators": 188,
+   "chambers": {
+    "lower": 141,
+    "upper": 47
+   },
+   "executive": 3,
+   "executive_roles": [
+    "Attorney General",
+    "Governor",
+    "Lieutenant Governor"
+   ],
+   "mayors": 3,
+   "live_site_legislators": 188,
+   "not_on_live_site": 0,
+   "on_live_site_only": []
+  },
+  "ME": {
+   "name": "Maine",
+   "legislators": 188,
+   "chambers": {
+    "lower": 153,
+    "upper": 35
+   },
+   "executive": 2,
+   "executive_roles": [
+    "Attorney General",
+    "Governor"
+   ],
+   "mayors": 2,
+   "live_site_legislators": 185,
+   "not_on_live_site": 78,
+   "on_live_site_only": [
+    "Abigail Geer",
+    "Adrienne Volpe",
+    "Alexandros Orestis",
+    "Amanda A. Heath",
+    "Amy J. Roeder",
+    "Andrew Torbett",
+    "Andrew Zarro",
+    "Ann H. Matlack",
+    "April Fournier",
+    "Austin Theriault",
+    "Ayn Hanselmann",
+    "Bradley Youngs",
+    "Chad R. Perkins",
+    "Charles Tilburg",
+    "Charlotte Nutt",
+    "Christopher Easton",
+    "Christopher Lewey",
+    "Clinton Collamore",
+    "Dale Crafts",
+    "Dana Staples",
+    "Daniel R. Sayre",
+    "David Giles",
+    "Doug Thomas",
+    "Douglas Carlisle",
+    "Elizabeth D. Bosworth",
+    "Elizabeth M. Caruso",
+    "Eric Nathanson",
+    "Ernest Fitts",
+    "H. Landry",
+    "Jamie Newton",
+    "Jantzen Craine",
+    "Jason Shedlock",
+    "Jeffrey Timberlake",
+    "Jennifer Mayher",
+    "Joel R. Stetkis",
+    "John Henkelman",
+    "Jonathan Kinney",
+    "Joseph Campbell",
+    "Joshua Gerritsen",
+    "Karen Gerrish"
+   ]
+  },
+  "MI": {
+   "name": "Michigan",
+   "legislators": 148,
+   "chambers": {
+    "lower": 110,
+    "upper": 38
+   },
+   "executive": 4,
+   "executive_roles": [
+    "Attorney General",
+    "Governor",
+    "Lieutenant Governor",
+    "Secretary of State"
+   ],
+   "mayors": 8,
+   "live_site_legislators": 148,
+   "not_on_live_site": 0,
+   "on_live_site_only": []
+  },
+  "MN": {
+   "name": "Minnesota",
+   "legislators": 200,
+   "chambers": {
+    "lower": 133,
+    "upper": 67
+   },
+   "executive": 4,
+   "executive_roles": [
+    "Attorney General",
+    "Governor",
+    "Lieutenant Governor",
+    "Secretary of State"
+   ],
+   "mayors": 6,
+   "live_site_legislators": 200,
+   "not_on_live_site": 0,
+   "on_live_site_only": []
+  },
+  "MO": {
+   "name": "Missouri",
+   "legislators": 188,
+   "chambers": {
+    "lower": 155,
+    "upper": 33
+   },
+   "executive": 3,
+   "executive_roles": [
+    "Attorney General",
+    "Governor",
+    "Lieutenant Governor"
+   ],
+   "mayors": 5,
+   "live_site_legislators": 187,
+   "not_on_live_site": 1,
+   "on_live_site_only": []
+  },
+  "MS": {
+   "name": "Mississippi",
+   "legislators": 171,
+   "chambers": {
+    "lower": 120,
+    "upper": 51
+   },
+   "executive": 3,
+   "executive_roles": [
+    "Attorney General",
+    "Governor",
+    "Lieutenant Governor"
+   ],
+   "mayors": 1,
+   "live_site_legislators": 170,
+   "not_on_live_site": 1,
+   "on_live_site_only": []
+  },
+  "MT": {
+   "name": "Montana",
+   "legislators": 150,
+   "chambers": {
+    "lower": 100,
+    "upper": 50
+   },
+   "executive": 3,
+   "executive_roles": [
+    "Attorney General",
+    "Governor",
+    "Lieutenant Governor"
+   ],
+   "mayors": 3,
+   "live_site_legislators": 122,
+   "not_on_live_site": 28,
+   "on_live_site_only": []
+  },
+  "NC": {
+   "name": "North Carolina",
+   "legislators": 170,
+   "chambers": {
+    "lower": 120,
+    "upper": 50
+   },
+   "executive": 3,
+   "executive_roles": [
+    "Attorney General",
+    "Governor",
+    "Lieutenant Governor"
+   ],
+   "mayors": 9,
+   "live_site_legislators": 170,
+   "not_on_live_site": 0,
+   "on_live_site_only": []
+  },
+  "ND": {
+   "name": "North Dakota",
+   "legislators": 141,
+   "chambers": {
+    "lower": 94,
+    "upper": 47
+   },
+   "executive": 4,
+   "executive_roles": [
+    "Attorney General",
+    "Governor",
+    "Lieutenant Governor",
+    "Secretary of State"
+   ],
+   "mayors": 1,
+   "live_site_legislators": 120,
+   "not_on_live_site": 21,
+   "on_live_site_only": []
+  },
+  "NE": {
+   "name": "Nebraska",
+   "legislators": 49,
+   "chambers": {
+    "legislature": 49
+   },
+   "executive": 4,
+   "executive_roles": [
+    "Attorney General",
+    "Governor",
+    "Lieutenant Governor",
+    "Secretary of State"
+   ],
+   "mayors": 2,
+   "live_site_legislators": 49,
+   "not_on_live_site": 0,
+   "on_live_site_only": []
+  },
+  "NH": {
+   "name": "New Hampshire",
+   "legislators": 406,
+   "chambers": {
+    "lower": 382,
+    "upper": 24
+   },
+   "executive": 1,
+   "executive_roles": [
+    "Governor"
+   ],
+   "mayors": 0,
+   "live_site_legislators": 24,
+   "not_on_live_site": 382,
+   "on_live_site_only": []
+  },
+  "NJ": {
+   "name": "New Jersey",
+   "legislators": 120,
+   "chambers": {
+    "lower": 80,
+    "upper": 40
+   },
+   "executive": 2,
+   "executive_roles": [
+    "Attorney General",
+    "Governor"
+   ],
+   "mayors": 10,
+   "live_site_legislators": 120,
+   "not_on_live_site": 0,
+   "on_live_site_only": []
+  },
+  "NM": {
+   "name": "New Mexico",
+   "legislators": 109,
+   "chambers": {
+    "lower": 67,
+    "upper": 42
+   },
+   "executive": 3,
+   "executive_roles": [
+    "Attorney General",
+    "Governor",
+    "Lieutenant Governor"
+   ],
+   "mayors": 1,
+   "live_site_legislators": 105,
+   "not_on_live_site": 5,
+   "on_live_site_only": [
+    "Andi Reeb"
+   ]
+  },
+  "NV": {
+   "name": "Nevada",
+   "legislators": 63,
+   "chambers": {
+    "lower": 42,
+    "upper": 21
+   },
+   "executive": 4,
+   "executive_roles": [
+    "Attorney General",
+    "Governor",
+    "Lieutenant Governor",
+    "Secretary of State"
+   ],
+   "mayors": 1,
+   "live_site_legislators": 63,
+   "not_on_live_site": 13,
+   "on_live_site_only": [
+    "Brian Hibbetts",
+    "Daniele Monroe-Moreno",
+    "Heidi Kasama",
+    "Howard Watts",
+    "Jeff Stone",
+    "Joe Dalia",
+    "Lisa Cole",
+    "Melissa Hardy",
+    "P.K. O'Neill",
+    "Rebecca Edgeworth",
+    "Sandra Jauregui",
+    "Steve Yeager",
+    "Tanya Flanagan"
+   ]
+  },
+  "NY": {
+   "name": "New York",
+   "legislators": 212,
+   "chambers": {
+    "lower": 150,
+    "upper": 62
+   },
+   "executive": 3,
+   "executive_roles": [
+    "Attorney General",
+    "Governor",
+    "Lieutenant Governor"
+   ],
+   "mayors": 10,
+   "live_site_legislators": 212,
+   "not_on_live_site": 2,
+   "on_live_site_only": [
+    "Aber Kawas",
+    "Frank Jereis"
+   ]
+  },
+  "OH": {
+   "name": "Ohio",
+   "legislators": 130,
+   "chambers": {
+    "lower": 98,
+    "upper": 32
+   },
+   "executive": 4,
+   "executive_roles": [
+    "Attorney General",
+    "Governor",
+    "Lieutenant Governor",
+    "Secretary of State"
+   ],
+   "mayors": 11,
+   "live_site_legislators": 131,
+   "not_on_live_site": 0,
+   "on_live_site_only": [
+    "Caleb Stidham"
+   ]
+  },
+  "OK": {
+   "name": "Oklahoma",
+   "legislators": 146,
+   "chambers": {
+    "lower": 99,
+    "upper": 47
+   },
+   "executive": 3,
+   "executive_roles": [
+    "Attorney General",
+    "Governor",
+    "Lieutenant Governor"
+   ],
+   "mayors": 3,
+   "live_site_legislators": 149,
+   "not_on_live_site": 31,
+   "on_live_site_only": [
+    "Aaron Forst",
+    "Arturo Alonso Sandoval",
+    "Chaunté Gilmore",
+    "Chelsey Branham",
+    "Chris White",
+    "Cole Stevens",
+    "Curtis Erwin",
+    "Cynthia Roe",
+    "Dalton Gau",
+    "David Nelson",
+    "Heath Kufahl",
+    "Herschel Brown",
+    "Jeffrey Perez",
+    "Jessica Winegeart",
+    "Joe Watkins",
+    "Jon Painter",
+    "Justin Wood",
+    "Kathy Suttles",
+    "Kinsley Jordan",
+    "Kristina Gabriel",
+    "Leah Longest",
+    "Madison Bolay",
+    "Michael Brittingham",
+    "Rick Vernon",
+    "Roberto Seda",
+    "Ronald Stewart",
+    "Sam Mitchell",
+    "Scotty Stokes",
+    "Sheila Dills",
+    "Spencer Grace",
+    "Tegan Malone",
+    "Toby Thompson",
+    "Troy Talley",
+    "Tyler Herring"
+   ]
+  },
+  "OR": {
+   "name": "Oregon",
+   "legislators": 90,
+   "chambers": {
+    "lower": 60,
+    "upper": 30
+   },
+   "executive": 3,
+   "executive_roles": [
+    "Attorney General",
+    "Governor",
+    "Secretary of State"
+   ],
+   "mayors": 15,
+   "live_site_legislators": 90,
+   "not_on_live_site": 0,
+   "on_live_site_only": []
+  },
+  "PA": {
+   "name": "Pennsylvania",
+   "legislators": 253,
+   "chambers": {
+    "lower": 203,
+    "upper": 50
+   },
+   "executive": 4,
+   "executive_roles": [
+    "Attorney General",
+    "Governor",
+    "Lieutenant Governor",
+    "Secretary of State"
+   ],
+   "mayors": 19,
+   "live_site_legislators": 253,
+   "not_on_live_site": 10,
+   "on_live_site_only": [
+    "Brittany M. Bloam",
+    "Christopher M. Johnson",
+    "Christopher Thomas",
+    "Elizabeth R. Moro",
+    "Hadley B. Haas",
+    "Keith Harris",
+    "Madelyn G. Alvarino",
+    "Melissa G. Brewer",
+    "Meriam H. Sabih",
+    "Scott R. Timko"
+   ]
+  },
+  "PR": {
+   "name": "Puerto Rico",
+   "legislators": 81,
+   "chambers": {
+    "lower": 53,
+    "upper": 28
+   },
+   "executive": 2,
+   "executive_roles": [
+    "Chief Election Officer",
+    "Governor"
+   ],
+   "mayors": 0,
+   "live_site_legislators": 0,
+   "not_on_live_site": 81,
+   "on_live_site_only": []
+  },
+  "RI": {
+   "name": "Rhode Island",
+   "legislators": 112,
+   "chambers": {
+    "lower": 74,
+    "upper": 38
+   },
+   "executive": 4,
+   "executive_roles": [
+    "Attorney General",
+    "Governor",
+    "Lieutenant Governor",
+    "Secretary of State"
+   ],
+   "mayors": 1,
+   "live_site_legislators": 112,
+   "not_on_live_site": 0,
+   "on_live_site_only": []
+  },
+  "SC": {
+   "name": "South Carolina",
+   "legislators": 170,
+   "chambers": {
+    "lower": 124,
+    "upper": 46
+   },
+   "executive": 4,
+   "executive_roles": [
+    "Attorney General",
+    "Chief Election Officer",
+    "Governor",
+    "Lieutenant Governor"
+   ],
+   "mayors": 8,
+   "live_site_legislators": 170,
+   "not_on_live_site": 18,
+   "on_live_site_only": [
+    "Byron D. Walters",
+    "Clay C. Counts",
+    "Clay Middleton",
+    "Cynthia O. Ford",
+    "Heather Hart",
+    "Hunter N. Hackett",
+    "James Burns",
+    "Jarrod K. Brooks",
+    "Joseph \"Joe\" Madge",
+    "Jumelle T Brooks",
+    "Korey L. Williams",
+    "Malcom Taylor",
+    "Michele Demery",
+    "Nick Uricchio",
+    "Richard L. \"Rick\" Shealy",
+    "Shannon N. DeLoach",
+    "Sidney M. \"Montez\" Aiken",
+    "Sonja Ogletree Satani",
+    "Tommy Paradise"
+   ]
+  },
+  "SD": {
+   "name": "South Dakota",
+   "legislators": 105,
+   "chambers": {
+    "lower": 70,
+    "upper": 35
+   },
+   "executive": 4,
+   "executive_roles": [
+    "Attorney General",
+    "Governor",
+    "Lieutenant Governor",
+    "Secretary of State"
+   ],
+   "mayors": 1,
+   "live_site_legislators": 105,
+   "not_on_live_site": 0,
+   "on_live_site_only": []
+  },
+  "TN": {
+   "name": "Tennessee",
+   "legislators": 131,
+   "chambers": {
+    "lower": 98,
+    "upper": 33
+   },
+   "executive": 2,
+   "executive_roles": [
+    "Attorney General",
+    "Governor"
+   ],
+   "mayors": 4,
+   "live_site_legislators": 131,
+   "not_on_live_site": 36,
+   "on_live_site_only": [
+    "Allie Phillips",
+    "Andrea Bond Johnson",
+    "Andy J Swafford",
+    "Becky D. Massey",
+    "Brett A Giannini",
+    "Brett Windrow",
+    "Brian Stewart",
+    "Bryan Goldberg",
+    "Connie Casha",
+    "David B. Hawk",
+    "Gary Stidham",
+    "Harold Love Jr.",
+    "Jack L Stockton",
+    "Jay D. Reedy",
+    "Jesse Huseth",
+    "Jessica Means",
+    "Jimmy Matlock",
+    "John Bradley",
+    "John Ray Clemmons",
+    "Jordan Henderson",
+    "Justin J. Pearson",
+    "Karen D. Camper",
+    "Kenny Cody",
+    "Kevin D. Raper",
+    "Larry J. Miller",
+    "Mark Proctor",
+    "Noah Smith",
+    "Owen Farnsworth",
+    "Perry Keenan",
+    "Rebecca K. Alexander",
+    "Ron M. Gant",
+    "Sabi 'Doc' Kumar",
+    "Susan M. Lynn",
+    "Telisa Franklin",
+    "Tom Stinnett",
+    "Torrey C. Harris"
+   ]
+  },
+  "TX": {
+   "name": "Texas",
+   "legislators": 178,
+   "chambers": {
+    "lower": 148,
+    "upper": 30
+   },
+   "executive": 4,
+   "executive_roles": [
+    "Attorney General",
+    "Governor",
+    "Lieutenant Governor",
+    "Secretary of State"
+   ],
+   "mayors": 19,
+   "live_site_legislators": 177,
+   "not_on_live_site": 2,
+   "on_live_site_only": [
+    "Caroline Fairly"
+   ]
+  },
+  "UT": {
+   "name": "Utah",
+   "legislators": 103,
+   "chambers": {
+    "lower": 74,
+    "upper": 29
+   },
+   "executive": 3,
+   "executive_roles": [
+    "Attorney General",
+    "Governor",
+    "Lieutenant Governor"
+   ],
+   "mayors": 8,
+   "live_site_legislators": 103,
+   "not_on_live_site": 0,
+   "on_live_site_only": []
+  },
+  "VA": {
+   "name": "Virginia",
+   "legislators": 139,
+   "chambers": {
+    "lower": 99,
+    "upper": 40
+   },
+   "executive": 3,
+   "executive_roles": [
+    "Attorney General",
+    "Governor",
+    "Lieutenant Governor"
+   ],
+   "mayors": 8,
+   "live_site_legislators": 140,
+   "not_on_live_site": 0,
+   "on_live_site_only": [
+    "Sonia Vásquez Luna"
+   ]
+  },
+  "VT": {
+   "name": "Vermont",
+   "legislators": 180,
+   "chambers": {
+    "lower": 150,
+    "upper": 30
+   },
+   "executive": 4,
+   "executive_roles": [
+    "Attorney General",
+    "Governor",
+    "Lieutenant Governor",
+    "Secretary of State"
+   ],
+   "mayors": 0,
+   "live_site_legislators": 0,
+   "not_on_live_site": 180,
+   "on_live_site_only": []
+  },
+  "WA": {
+   "name": "Washington",
+   "legislators": 147,
+   "chambers": {
+    "lower": 98,
+    "upper": 49
+   },
+   "executive": 4,
+   "executive_roles": [
+    "Attorney General",
+    "Governor",
+    "Lieutenant Governor",
+    "Secretary of State"
+   ],
+   "mayors": 23,
+   "live_site_legislators": 147,
+   "not_on_live_site": 1,
+   "on_live_site_only": [
+    "Colin Hastings"
+   ]
+  },
+  "WI": {
+   "name": "Wisconsin",
+   "legislators": 132,
+   "chambers": {
+    "lower": 99,
+    "upper": 33
+   },
+   "executive": 3,
+   "executive_roles": [
+    "Attorney General",
+    "Governor",
+    "Lieutenant Governor"
+   ],
+   "mayors": 7,
+   "live_site_legislators": 132,
+   "not_on_live_site": 0,
+   "on_live_site_only": []
+  },
+  "WV": {
+   "name": "West Virginia",
+   "legislators": 134,
+   "chambers": {
+    "lower": 100,
+    "upper": 34
+   },
+   "executive": 2,
+   "executive_roles": [
+    "Attorney General",
+    "Governor"
+   ],
+   "mayors": 1,
+   "live_site_legislators": 133,
+   "not_on_live_site": 1,
+   "on_live_site_only": []
+  },
+  "WY": {
+   "name": "Wyoming",
+   "legislators": 93,
+   "chambers": {
+    "lower": 62,
+    "upper": 31
+   },
+   "executive": 3,
+   "executive_roles": [
+    "Attorney General",
+    "Governor",
+    "Secretary of State"
+   ],
+   "mayors": 1,
+   "live_site_legislators": 57,
+   "not_on_live_site": 36,
+   "on_live_site_only": []
+  }
+ },
+ "totals": {
+  "legislators": 7416,
+  "executive": 173,
+  "mayors": 307,
+  "live_site_legislators": 6465,
+  "not_on_live_site": 1250
+ },
+ "held": []
+}

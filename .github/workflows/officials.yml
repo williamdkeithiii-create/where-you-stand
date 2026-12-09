@@ -1,0 +1,48 @@
+name: Daily update (state and local officials roster)
+
+# Layer 1 of state + local coverage. Runs on the state-local test branch only until the owner
+# approves merging it. Source: Open States people data (public domain), github.com/openstates/people.
+on:
+  schedule:
+    - cron: '41 9 * * *'   # daily 09:41 UTC (schedules only fire once this file is on the default branch)
+  push:
+    branches: [state-local]
+    paths:
+      - scripts/build_officials.py
+      - .github/workflows/officials.yml
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: officials
+  cancel-in-progress: false
+
+jobs:
+  officials:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Get Open States people data (data folder only)
+        run: |
+          git clone --depth 1 --filter=blob:none --sparse https://github.com/openstates/people "$RUNNER_TEMP/osp"
+          git -C "$RUNNER_TEMP/osp" sparse-checkout set data
+          git -C "$RUNNER_TEMP/osp" log -1 --format='Open States data as of %cI'
+      - name: Build the roster
+        run: |
+          pip install --quiet pyyaml==6.0.2
+          python3 -I scripts/build_officials.py "$RUNNER_TEMP/osp" .
+      - name: Save changes
+        run: |
+          git config user.name "where-you-stand-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/officials
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "Officials roster $(date -u +%Y-%m-%d)"
+          git pull --rebase --autostash
+          git push
