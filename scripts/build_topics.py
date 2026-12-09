@@ -39,6 +39,7 @@ def build(root, now=None):
     rules = json.load(open(os.path.join(here, 'news_rules.json'), encoding='utf-8'))
     topics = {k: re.compile(v, re.I) for k, v in rules['issue_topics'].items() if not k.startswith('_')}
     not_src = re.compile(rules['not_news_sources'], re.I)
+    not_title = re.compile(rules['not_news_titles'], re.I)
     rel_src = re.compile(rules['press_release_sources'], re.I)
     rel_title = re.compile(rules['press_release_titles'], re.I)
 
@@ -55,7 +56,7 @@ def build(root, now=None):
                     t, u, s = (x.get('t') or '').strip(), x.get('u') or '', (x.get('s') or '').strip()
                     if not t or not u.startswith('https://'):
                         continue
-                    if x.get('k') == 'release' or rel_src.search(s) or rel_title.search(t) or not_src.search(s):
+                    if x.get('k') == 'release' or rel_src.search(s) or rel_title.search(t) or not_src.search(s) or not_title.search(t):
                         continue
                     d = parse_date(x.get('d'))
                     if not d or now - d > MAX_AGE:
