@@ -3415,8 +3415,14 @@ const ME=(()=>{
     try{ const c=window.claude; if(c&&c.use){ const [u,db]=await Promise.all([c.use('user'),c.use('db')]);
       if(u&&db&&typeof u.id==='function'){ const id=await u.id(); if(id){ ref=db.collection('data/users/'+id).doc('profile'); where='account';
         try{ const s=await ref.get(); const x=s&&(s.exists===false?null:(s.data?s.data():s)); if(x&&x.v===1){ P={...DEFP,...x}; saveLocal(); } else if(l&&l.done){ save(); } }catch(e){} } } } }catch(e){}
+    try{ await recheckDist(); }catch(e){}
     paintChip(); markFollows(); ping(); 
     tryAlerts(); }
+  /* District lines can change with a new Congress (scripts/build_roster.py swaps in the new ZIP table on Jan 3):
+     re-check a saved district against the saved ZIP once per ZIP table, and keep it if it is still one of the ZIP's districts. */
+  async function recheckDist(){ if(!P.zip||typeof loadZip!=='function') return; const fp=ZIPB64.length+':'+ZIPB64.slice(-12); if(P.zv===fp) return;
+    const h=zipLook(await loadZip(),P.zip); const L=h&&h.CD?[...new Set(h.CD.map(g=>/98$/.test(g)?g.slice(0,2)+'00':g))].filter(g=>VACANT[g]||CONGO.some(o=>o.chamber==='H'&&o.g===g)):[];
+    P.zv=fp; if(L.length&&!L.includes(P.g)){ P.g=L[0]; P.st=stOfG(L[0])||P.st; } save(); }
   const isF=k=>P.follows.includes(k);
   function toggle(k){ const i=P.follows.indexOf(k); if(i>=0) P.follows.splice(i,1); else P.follows.push(k); save(); markFollows(); paintChip(); try{ ticker(); }catch(e){} }
   function markFollows(){ document.querySelectorAll('[data-follow]').forEach(b=>{ const on=isF(b.dataset.follow); b.setAttribute('aria-pressed',String(on)); b.textContent=on?'★ Following':'☆ Follow'; }); }
