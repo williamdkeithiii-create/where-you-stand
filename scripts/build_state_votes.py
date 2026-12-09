@@ -11,7 +11,7 @@ don't list absent members, when their chamber held a named roll call they have n
 missed_pct uses whichever count is larger, so states that record absences and states that leave
 absent members off the roll both count the same way.
 """
-import csv, json, os, sys
+import csv, json, os, re, sys
 from collections import defaultdict
 from datetime import date
 
@@ -43,7 +43,7 @@ index = {'checked': date.today().isoformat(), 'since': since,
          'source': 'Open States monthly database (public domain dedication)',
          'source_url': 'https://open.pluralpolicy.com/data/', 'missed_means': sorted(MISSED), 'states': {}}
 for fn in sorted(os.listdir(offdir)):
-    if fn == 'index.json' or not fn.endswith('.json'):
+    if not re.fullmatch(r'[A-Z]{2}\.json', fn):
         continue
     st = fn[:-5]
     roster = json.load(open(os.path.join(offdir, fn)))['legislators']
