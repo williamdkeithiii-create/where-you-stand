@@ -1,0 +1,34 @@
+name: Live site check (state roster)
+
+# Test-branch only: reads the live site and confirms the state roster update is being served. Writes nothing.
+on:
+  push:
+    branches: [state-local]
+    paths: [.github/workflows/live_check.yml]
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Read the live page
+        run: |
+          for i in 1 2 3 4 5 6; do
+            curl -sSL -m 60 -H 'Cache-Control: no-cache' "https://whereyoustand.app/?nocache=$(date +%s)" -o live.html -w 'HTTP %{http_code} %{size_download} bytes\n'
+            grep -q "Grade coming · votes and funding later" live.html && break
+            echo "not served yet, waiting"; sleep 60
+          done
+          echo "grade-coming text: $(grep -c 'Grade coming · votes and funding later' live.html)"
+          node -e "
+          const s=require('fs').readFileSync('live.html','utf8');
+          const re=/<script(?![^>]*src)[^>]*>([\s\S]*?)<\/script>/g;let m,i=0,bad=0;while((m=re.exec(s))){i++;try{new Function(m[1])}catch(e){bad++;console.log('script',i,String(e).slice(0,100))}}
+          console.log('inline scripts',i,'parse errors',bad);
+          const get=n=>{const a=s.indexOf(n+\"=JSON.parse('\");const b=s.indexOf(\"')\",a);return JSON.parse(eval(\"'\"+s.slice(a+n.length+13,b)+\"'\"))};
+          const L=get('LEGN'),P=get('LEGP');
+          console.log('districts',Object.keys(L).length,'names',Object.values(L).reduce((a,v)=>a+v.split(';').length,0),'party/page entries',Object.keys(P).length);
+          for(const k of ['U25D05','L25058','U50CHC','L50C15','L33624','L33523']) console.log(k,L[k]||'MISSING');
+          if(bad||!L.L25058||!L.U50CHC||!L.L33624) process.exit(1);"
