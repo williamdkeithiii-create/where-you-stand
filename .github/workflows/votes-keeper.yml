@@ -1,0 +1,42 @@
+name: Keep vote checks every 20 minutes
+
+# GitHub skips many scheduled runs. After each vote check finishes, this waits until 20 minutes
+# after that check started and starts the next one itself. The schedule in votes.yml stays as a
+# backup, and the hourly update also starts a vote check if votes are over 40 minutes old,
+# so if this chain ever breaks it restarts on its own.
+
+on:
+  workflow_run:
+    workflows: ["Votes (every 20 minutes) and freshness watchdog"]
+    types: [completed]
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: votes-keeper
+  cancel-in-progress: true
+
+jobs:
+  next:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Wait until 20 minutes after the last check started
+        env:
+          STARTED: ${{ github.event.workflow_run.run_started_at }}
+        run: |
+          start=$(date -u -d "$STARTED" +%s 2>/dev/null || date -u +%s)
+          wait=$(( start + 1200 - $(date -u +%s) ))
+          if [ $wait -lt 60 ]; then wait=60; fi
+          echo "waiting $wait seconds"
+          sleep $wait
+      - name: Start the next vote check unless one is already running or queued
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          busy=$(gh run list --workflow votes.yml --limit 5 --json status -q '[.[] | select(.status=="queued" or .status=="in_progress" or .status=="waiting" or .status=="pending")] | length')
+          if [ "${busy:-0}" -gt 0 ]; then echo "a vote check is already running or queued"; exit 0; fi
+          gh workflow run votes.yml --ref main

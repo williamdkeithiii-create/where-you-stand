@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: update
@@ -49,3 +50,15 @@ jobs:
           git commit -m "Hourly update $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3 4 5; do git pull -q --rebase --autostash && git push -q && exit 0; sleep $((i*7)); done
           exit 1
+      - name: Backup for the vote check (starts one if votes are over 40 minutes old and none is running)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          age=$(python3 -c "import json,datetime as d;t=json.load(open('data/congress.json')).get('exported','');print(int((d.datetime.now(d.timezone.utc)-d.datetime.fromisoformat(t.replace('Z','+00:00'))).total_seconds()//60) if t else 9999)" 2>/dev/null || echo 9999)
+          echo "votes are $age minutes old"
+          if [ "$age" -lt 40 ]; then exit 0; fi
+          busy=$(gh run list --workflow votes.yml --limit 5 --json status -q '[.[] | select(.status=="queued" or .status=="in_progress" or .status=="waiting" or .status=="pending")] | length')
+          if [ "${busy:-0}" -gt 0 ]; then exit 0; fi
+          gh workflow run votes.yml --ref main
