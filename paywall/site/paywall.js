@@ -83,11 +83,16 @@
     }));
     screen([
       h('h1', { text: justFinished ? 'Your answers are saved.' : 'See what your officials say, and what they actually do.' }),
-      h('p', { text: justFinished ? 'Join to see which officials match you, issue by issue.' : 'Grades for every member of Congress and every governor, from official records. Same rules for every party.' }),
+      h('p', { text: justFinished ? 'Your personal grade for each of your officials is free. Open the grades below.' : 'Grades for every member of Congress and every governor are free, from official records. Members see the votes, money and news behind them.' }),
       h('div', { class: 'g-card' }, [
         h('b', { text: n ? 'Your quiz: ' + n + ' of 13 answered' : 'Free: the 13-question issue quiz' }),
         h('p', { class: 'g-small', text: 'Your answers stay on this device.' }),
         h('button', { type: 'button', class: 'g-btn ghost', text: n ? 'Change my answers' : 'Take the quiz', on: { click: quiz } })
+      ]),
+      h('div', { class: 'g-card' }, [
+        h('b', { text: 'Free: grades for every official' }),
+        h('p', { class: 'g-small', text: 'Record grades for every member of Congress, Said vs. Done grades for governors, and your personal grade from the quiz.' }),
+        h('a', { class: 'g-btn' + (justFinished ? '' : ' ghost'), href: '/grades', text: 'See grades' })
       ]),
       h('div', { class: 'g-card' }, [
         h('b', { text: 'Free: help near you' }),
@@ -97,11 +102,11 @@
       h('div', { class: 'g-card' }, [
         h('b', { text: 'Members get' }),
         h('ul', { class: 'g-list' }, [
-          h('li', { text: 'Record grades and your personal match grade' }),
+          h('li', { text: 'How each official voted, issue by issue' }),
           h('li', { text: 'Tally: every House and Senate vote, live' }),
-          h('li', { text: 'Your reps, the map, money and lobbying' }),
-          h('li', { text: 'Governors: what they said vs. what they did' }),
-          h('li', { text: 'Vote alerts and members’ posts' })
+          h('li', { text: 'Your reps, the map, campaign money and lobbying' }),
+          h('li', { text: 'Governors: the details behind each Said vs. Done grade' }),
+          h('li', { text: 'Your issues in the news, vote alerts and members’ posts' })
         ]),
         plans,
         h('button', { type: 'button', class: 'g-btn', text: user ? 'Continue to payment' : 'Become a member', on: { click: join } }),

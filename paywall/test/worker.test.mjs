@@ -47,7 +47,7 @@ for (const p of ['/locked/s01.js', '/data/congress.json', '/judges.json', '/news
 // 3. Switch off: everything open.
 assert.equal((await call('/locked/s01.js', {}, { ...env, PAYWALL: 'off' })).status, 200);
 // The Help page and its Census numbers stay free with the paywall on.
-for (const p of ['/help.html', '/help/base.js', '/data/sdoh.json']) assert.equal((await call(p)).status, 200, p);
+for (const p of ['/help.html', '/help/base.js', '/data/sdoh.json', '/grades.html', '/grades/data.js', '/grades/grades.js']) assert.equal((await call(p)).status, 200, p);
 assert.equal((await call('/data/sdoh.json.bak')).status, 402);
 // 4. A bad or missing token gets no session.
 let r = await call('/api/session', { method: 'POST' });

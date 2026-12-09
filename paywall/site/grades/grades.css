@@ -1,0 +1,7 @@
+#wysGrades .gr-out{display:flex;flex-direction:column;gap:10px;margin-top:8px}
+#wysGrades .gr-card{display:flex;gap:12px;align-items:flex-start;padding:12px;border:1px solid var(--line2,#24333f);border-radius:12px}
+#wysGrades .gr-badge{flex:none;display:inline-flex;align-items:center;justify-content:center;min-width:36px;height:36px;border-radius:10px;color:#fff;font-weight:800;font-size:18px}
+#wysGrades .gr-me .gr-badge{min-width:24px;height:24px;font-size:13px;border-radius:7px;vertical-align:middle}
+#wysGrades .gr-body{display:flex;flex-direction:column;gap:3px;min-width:0}
+#wysGrades .gr-sub,#wysGrades .gr-why{font-size:13px;opacity:.8}
+#wysGrades .gr-me{font-size:13px;margin-top:4px}

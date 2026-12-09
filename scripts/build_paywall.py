@@ -91,7 +91,7 @@ def main():
             shutil.copytree(p, os.path.join(PUB, d))
     site = os.path.join(ROOT, 'paywall', 'site')
     shutil.copytree(site, os.path.join(PUB, 'paywall'),
-                    ignore=shutil.ignore_patterns(*EXTRA_PAGES))
+                    ignore=shutil.ignore_patterns(*EXTRA_PAGES, 'grades'))
     for f in EXTRA_PAGES:
         p = os.path.join(site, f)
         if os.path.exists(p):
@@ -108,6 +108,7 @@ def main():
 
     # 6. Free Help page: local help by ZIP, help after prison, national hotlines.
     build_help(shell)
+    build_grades(shell)
 
     # 7. Check: nothing graded is left in the public shell.
     bad = [k for k in ('recGrade', 'myGrade', 'const CONG', 'var G=JSON', 'ROLLS=', 'CG_GRADES') if k in shell]
@@ -141,26 +142,47 @@ def build_help(shell):
     open(os.path.join(hd, 'sdoh.js'), 'w', encoding='utf-8').write(sdoh)
     subprocess.run(['node', os.path.join(ROOT, 'scripts', 'build_help_base.mjs'),
                     os.path.join(ROOT, 'index.html'), os.path.join(hd, 'base.js')], check=True)
+    free_page(shell, 'help.html', 'Free help near you', 'Free help, no account needed',
+              ['/help/base.js', '/help/reentry.js', '/help/sdoh.js'],
+              '<script>(function(){var d=document.getElementById("wysSdoh"); if(d) d.open=true;})();</script>\n')
+
+
+def build_grades(shell):
+    """dist/public/grades.html: officials' letter grades for everyone (Will, Dec 9, 2026).
+    Data is grades only (scripts/build_grades.mjs); uses the Help page's names and ZIP lookup."""
+    import subprocess
+    gd = os.path.join(PUB, 'grades')
+    os.makedirs(gd)
+    live = os.path.join(ROOT, 'data', 'congress.json')
+    subprocess.run(['node', os.path.join(ROOT, 'scripts', 'build_grades.mjs'), os.path.join(ROOT, 'index.html'),
+                    os.path.join(gd, 'data.js'), live], check=True)
+    for f in ('grades.js', 'grades.css'):
+        shutil.copy(os.path.join(ROOT, 'paywall', 'site', 'grades', f), gd)
+    free_page(shell, 'grades.html', 'Grades for every official', 'Free grades, no account needed',
+              ['/help/base.js', '/grades/data.js', '/grades/grades.js'], '',
+              '<link rel="stylesheet" href="/grades/grades.css">\n')
+
+
+def free_page(shell, name, title, tagline, scripts, tail='', extra_head=''):
+    """A free page built from the shell's head and CSS, with no sign-in scripts."""
     head = shell[:shell.index('<body')]
     for tag in ('<script src="/paywall/vendor/firebase-app-compat.js"></script>\n',
                 '<script src="/paywall/vendor/firebase-auth-compat.js"></script>\n',
                 '<script src="/paywall/config.js"></script>\n'):
         head = head.replace(tag, '')
-    # The shell keeps most of its CSS in <body>; the Help page needs all of it.
+    # The shell keeps most of its CSS in <body>; free pages need all of it.
     styles = ''.join(re.findall(r'<style[^>]*>.*?</style>', shell[shell.index('<body'):], re.S))
     head = head.replace('</head>', styles + '\n</head>', 1)
-    head = head.replace('</head>', '<title>Free help near you · Where You Stand</title>\n</head>', 1)
+    head = head.replace('</head>', '<title>' + title + ' · Where You Stand</title>\n' + extra_head + '</head>', 1)
     body = ('<body>\n<header class="help-top"><a href="/"><img src="/icons/icon-192.png" alt="" width="28" height="28"> Where You Stand</a>'
-            '<span>Free help, no account needed</span></header>\n'
+            '<span>' + tagline + '</span></header>\n'
             '<div class="wrap"></div>\n'
-            '<script src="/help/base.js"></script>\n<script src="/help/reentry.js"></script>\n<script src="/help/sdoh.js"></script>\n'
-            '<script>(function(){var d=document.getElementById("wysSdoh"); if(d) d.open=true;})();</script>\n'
+            + ''.join('<script src="%s"></script>\n' % s for s in scripts) + tail +
             '</body>\n</html>\n')
     css = ('<style>.help-top{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;justify-content:space-between;max-width:980px;margin:12px auto 8px;padding:0 4px}'
            '.help-top a{display:flex;align-items:center;gap:8px;font-weight:800;text-decoration:none;color:inherit}.help-top img{border-radius:7px}'
            '.help-top span{font-size:13px;opacity:.75}</style>\n')
-    open(os.path.join(PUB, 'help.html'), 'w', encoding='utf-8').write(head.replace('</head>', css + '</head>', 1) + body)
-
+    open(os.path.join(PUB, name), 'w', encoding='utf-8').write(head.replace('</head>', css + '</head>', 1) + body)
 
 if __name__ == '__main__':
     main()

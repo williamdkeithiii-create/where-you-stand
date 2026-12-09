@@ -1,7 +1,7 @@
 # Where You Stand paywall (preview, not live)
 
 Members: everything else, grades included.
-Free without an account: the issue quiz and the help pages (hotlines, help after prison, local help by ZIP).
+Free without an account: grades for every official (`/grades`), the issue quiz with the personal grade, and the help pages (hotlines, help after prison, local help by ZIP). The `/grades` page reads a grades-only data file built by `scripts/build_grades.mjs`; votes, Said vs. Done details, money and news stay locked.
 The live site on GitHub Pages is unchanged until this branch is merged and a host is switched on.
 
 ## How it works
