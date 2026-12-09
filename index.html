@@ -4064,6 +4064,7 @@ if(R) wrap.insertBefore(S,R); else { var home=document.getElementById('wysHome')
 if(!document.getElementById('wysResLbl')){ var LB=document.createElement('div'); LB.id='wysResLbl'; LB.setAttribute('role','heading'); LB.setAttribute('aria-level','2');
   LB.innerHTML='<span class="rl-k">SDOH resources</span><span class="rl-t">Social determinants of health</span><span class="rl-s">The everyday conditions that shape your health: food, housing, money, jobs, transportation, health care and life after prison. Find help below.</span>';
   wrap.insertBefore(LB,S); }
+[['wysSdoh','\u{1F3E0}'],['wysReentry','\u{1F511}']].forEach(function(a){ var d=document.getElementById(a[0]); var sm=d&&d.querySelector('summary'); if(sm&&!sm.querySelector('.wh-ic')){ var ic=document.createElement('span'); ic.className='wh-ic'; ic.setAttribute('aria-hidden','true'); ic.textContent=a[1]; sm.insertBefore(ic,sm.firstChild); } });
 })();
 </script>
 
@@ -4096,7 +4097,14 @@ if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostnam
 .brand .tagline{opacity:.85}
 .cm-strip{gap:4px}.cm-sq{height:28px;min-width:10px}
 @media (max-width:600px){.cm-strip{flex-wrap:wrap}.cm-sq{flex:0 0 calc(10% - 4px);min-width:24px}}
-#wysResLbl{box-sizing:border-box;width:100%;max-width:var(--wh-w,980px);margin:28px auto 10px;padding:0 4px;display:flex;flex-direction:column;gap:2px}#wysResLbl .rl-k{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#0b6b45}#wysResLbl .rl-t{font-size:18px;font-weight:700;color:#14181f}#wysResLbl .rl-s{font-size:14px;color:#4b5563}#wysResLbl+#wysSdoh{margin-top:0}
+html.wh-on .wh{padding-bottom:8px}
+#wysSdoh,#wysReentry,#wysReviews{padding:14px 16px;margin-top:0!important;margin-bottom:2px!important;border:1px solid #e6e2d8;border-radius:18px;box-shadow:0 6px 18px rgba(20,24,31,.06)}
+#wysSdoh>summary,#wysReentry>summary{align-items:center}
+#wysSdoh>summary .wh-ic,#wysReentry>summary .wh-ic{font-size:22px;line-height:1;flex:none}
+#wysSdoh>summary h2,#wysReentry>summary h2,#wysReviews>h2,#wysReviews h2#rv-h{font-size:16px;font-weight:800;margin:0;line-height:1.3}
+#wysSdoh>summary p,#wysReentry>summary p{font-size:13px;font-weight:500;color:#5b6472;opacity:1;margin:2px 0 0}
+#wysSdoh>summary>div,#wysReentry>summary>div{flex:1}
+#wysResLbl{box-sizing:border-box;width:100%;max-width:var(--wh-w,980px);margin:18px auto 2px;padding:0 4px;display:flex;flex-direction:column;gap:2px}#wysResLbl .rl-k{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#0b6b45}#wysResLbl .rl-t{font-size:18px;font-weight:700;color:#14181f}#wysResLbl .rl-s{font-size:14px;color:#4b5563}#wysResLbl+#wysSdoh{margin-top:0}
 #wysSdoh .sd-card a{display:inline-block;padding:6px 0}
 #wysSdoh .sd-card a.sd-tel{padding:8px 0}
 </style>
@@ -4119,9 +4127,10 @@ var M={
  'Where do you stand?':'Quiz','13 quick questions · see who matches you · saved as you go':'13 questions',
  'Congress live':'Live','Every district':'Districts','My ballot':'Ballot','Your races':'Races','Where parties stand':'Parties',
  'Who funds them':'Money','Health and everyday needs':'Needs','Help after prison':'Reentry','What voters say':'Reviews',
- 'Food, housing, health care, bills, jobs and getting around (the social determinants of health): help near you, your area’s numbers, how your members of Congress voted, and hotlines.':'Food, housing, health care, bills and jobs.',
+ 'Food, housing, health care, bills, jobs and getting around (the social determinants of health): help near you, your area’s numbers, how your members of Congress voted, and hotlines.':'Food, housing, health care, jobs',
  'Your ZIP':'ZIP','Show help near me':'Find','Your area’s numbers':'Area','How your members of Congress voted':'Votes','After prison':'Reentry',
- 'Open Help after prison':'Open','National hotlines':'Hotlines',
+ 'Open Help after prison':'Open',
+ 'For people in prison, coming home, and their families: voting rights, who decides on housing, jobs, health care and food, and a letter you can send.':'Voting rights, local help, a letter','National hotlines':'Hotlines',
  'Anything: food, rent, bills, rides':'211','Health care':'Clinics','Health coverage':'Coverage','Mental health and addiction':'Treatment',
  'Housing and rent':'Housing','Heating, cooling and utility bills':'Utilities','Jobs and training':'Jobs','Phone and internet':'Internet',
  'Legal help':'Legal','Older adults and caregivers':'Seniors','Jobs for people with a record':'Jobs','Medicaid at release':'Medicaid',
