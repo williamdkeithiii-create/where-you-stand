@@ -4107,4 +4107,37 @@ if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostnam
   addEventListener('load',function(){ fix(); new MutationObserver(soon).observe(document.body,{childList:true,subtree:true}); });
 })();
 </script>
+<script>
+/* Plain labels (Dec 2026): one word where possible. Applied to text on screen only; links, data and grades are unchanged. */
+(function(){
+var M={
+ 'See who represents you':'Your reps','Find your reps':'Find reps','Enter your ZIP · 10 seconds':'Enter ZIP',
+ 'Where do you stand?':'Quiz','13 quick questions · see who matches you · saved as you go':'13 questions',
+ 'Congress live':'Live','Every district':'Districts','My ballot':'Ballot','Your races':'Races','Where parties stand':'Parties',
+ 'Who funds them':'Money','Health and everyday needs':'Needs','Help after prison':'Reentry','What voters say':'Reviews',
+ 'Food, housing, health care, bills, jobs and getting around (the social determinants of health): help near you, your area’s numbers, how your members of Congress voted, and hotlines.':'Food, housing, health care, bills and jobs.',
+ 'Your ZIP':'ZIP','Show help near me':'Find','Your area’s numbers':'Area','How your members of Congress voted':'Votes','After prison':'Reentry',
+ 'Open Help after prison':'Open','National hotlines':'Hotlines',
+ 'Anything: food, rent, bills, rides':'211','Health care':'Clinics','Health coverage':'Coverage','Mental health and addiction':'Treatment',
+ 'Housing and rent':'Housing','Heating, cooling and utility bills':'Utilities','Jobs and training':'Jobs','Phone and internet':'Internet',
+ 'Legal help':'Legal','Older adults and caregivers':'Seniors','Jobs for people with a record':'Jobs','Medicaid at release':'Medicaid',
+ 'Record clearing and legal aid':'Legal','Federal Bonding Program':'Bonding',
+ 'Home ZIP or the prison’s ZIP':'ZIP','Or pick a state':'State','Show who can help':'Find',
+ 'Get my personal grade →':'My grade →','Change my issues':'My issues','See all groups ›':'All ›','Compare issue by issue':'Compare',
+ 'Why they ran':'Why','What they said':'Said','Show my races':'Races','Your ZIP code':'ZIP','Representation map':'Map',
+ 'State guides':'States','Ballot measures':'Measures','My races':'Races','Your views':'Views','Closest matches':'Matches',
+ 'Issues this election':'Issues','Where each party stands':'Parties','The web':'Web','Governor report cards':'Governors',
+ 'How Said vs. Done grades work':'Grading','Record grade':'Grade','Latest vote':'Vote','Missed votes':'Missed','Lawmaking':'Lawmaking',
+ 'Attendance + lawmaking':'Attendance','Contact':'Contact','Raised':'Raised',
+ 'Lobby groups & PACs: AIPAC, J Street, top spenders':'Lobbies and PACs','By party':'Party','By vote':'Vote','On the ballot · Nov 3':'Ballot · Nov 3','Your officials':'Officials'
+};
+var RX=[[/^Help near (\d{5})$/,'Help · $1'],[/^Your officials · (.+)$/,'Officials · $1']];
+function fixNode(n){ var t=n.nodeValue, k=t.trim(); if(!k) return; var v=M[k];
+  if(v===undefined){ for(var i=0;i<RX.length;i++){ if(RX[i][0].test(k)){ v=k.replace(RX[i][0],RX[i][1]); break; } } }
+  if(v!==undefined&&v!==k) n.nodeValue=t.replace(k,v); }
+function walk(root){ var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:function(n){ var p=n.parentNode; return p&&/^(SCRIPT|STYLE|TEXTAREA|OPTION)$/.test(p.nodeName)?2:1; }}), n; while((n=w.nextNode())) fixNode(n); }
+var busy=false; function soon(){ if(busy) return; busy=true; setTimeout(function(){ busy=false; walk(document.body); },120); }
+addEventListener('load',function(){ walk(document.body); new MutationObserver(soon).observe(document.body,{childList:true,subtree:true,characterData:false}); });
+})();
+</script>
 </body></html>
