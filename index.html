@@ -3754,21 +3754,22 @@ html.wh-on .wys-re .re-vote,html.wh-on .wys-re .re-p,html.wh-on .wys-re .re-need
 try{ if(!document.documentElement.lang) document.documentElement.lang='en'; }catch(e){}
 /* Help after prison: voting rights, who decides, your officials, a letter.
    Voting rules: U.S. DOJ "Guide to State Voting Rules That Apply After a Criminal Conviction" (current through Sept 2024),
-   checked against state election offices and updated for 2024-2026 changes (NE, MO, TN, OK, VA). Checked Dec 2026. */
+   checked against state election offices, the Brennan Center map (Aug. 28, 2026) and 2026 news, and updated for 2024-2026 changes
+   (NE, MO, TN, OK, AL, ID, VA; Virginia's amendment takes effect Jan. 1, 2027). Checked Dec 9, 2026. */
 var VR={
-AL:['V','Only felonies on Alabama’s “moral turpitude” list take away the vote. A few are permanent, some need a pardon from the Board of Pardons and Paroles, and for the rest you can apply for a Certificate of Eligibility to Register to Vote (CERV) after your sentence.'],
+AL:['V','Only felonies on Alabama’s “moral turpitude” list take away the vote. A few, like murder, rape, treason and crimes against children, need a pardon. For the rest, once your sentence is done and fines, fees and restitution are paid, apply to the Board of Pardons and Paroles for a Certificate of Eligibility to Register to Vote (CERV).'],
 AK:['C','A felony involving moral turpitude takes away the vote until the full sentence is done, including probation and parole. Show proof of unconditional discharge when you register.'],
 AZ:['V','First felony: the vote comes back automatically after the full sentence and any restitution. Two or more felonies: after your sentence, apply to the Superior Court in your county.'],
 AR:['C','The vote comes back after the full sentence, including probation, parole, and paying fines, fees and restitution. You must show proof when you register.'],
 CA:['R','You can’t vote only while serving a felony prison term. On parole or probation you can vote. Register again after release.'],
 CO:['R','You can’t vote only while in prison or jail for a felony. You can vote on parole or probation; eligibility returns the day you’re released.'],
 CT:['R','You can’t vote only while incarcerated for a felony; register once released. Election-crime convictions must finish probation and parole first.'],
-DE:['C','The vote comes back after prison, probation and parole, even if fines or restitution are still owed. Murder, manslaughter (except vehicular), bribery or abuse of office, and sexual offenses need a pardon.'],
+DE:['C','The vote comes back after prison, probation and parole, even if fines or restitution are still owed. Murder, manslaughter (except vehicular), bribery or abuse of office, and sexual offenses need a pardon. Some election crimes take away the vote for 10 years.'],
 DC:['N','A conviction never takes away your right to vote, even while in prison.'],
 FL:['C','The vote comes back after the full sentence: prison, parole or probation, and all fines, fees, costs and restitution. Murder or a sexual offense requires the State Clemency Board.'],
 GA:['C','The vote comes back after the full sentence, including probation, parole and fines. Restitution, court costs and probation fees don’t affect it.'],
 HI:['R','You can’t vote only while imprisoned for a felony. You can vote on probation or parole.'],
-ID:['C','The vote comes back after the full sentence, including probation and parole.'],
+ID:['C','The vote comes back after the full sentence, including probation and parole. Treason, in Idaho or any other state, keeps you from voting even after your sentence.'],
 IL:['R','You can’t vote only while serving time in prison, jail or work release. It returns on release, including parole. Register again.'],
 IN:['R','You can’t vote only while in prison after a conviction. Register again after release.'],
 IA:['C','The vote comes back automatically when you discharge your sentence (Executive Order 7). Homicide crimes (Iowa Code chapter 707) must apply to the Governor.'],
@@ -3781,9 +3782,9 @@ MA:['R','You can’t vote only while incarcerated for a felony.'],
 MI:['R','You can’t vote only while serving a sentence in jail or prison.'],
 MN:['R','You can’t vote only while incarcerated for a felony.'],
 MS:['V','Only certain Mississippi crimes (such as murder, rape, bribery, theft, arson, forgery, robbery and carjacking) take away the vote, and only a pardon or an act of the Legislature restores it. Federal and out-of-state convictions don’t count.'],
-MO:['V','Since Aug. 28, 2026, for most felonies the vote comes back after prison, even on probation or parole. Eleven listed offenses still need the full sentence. You also can’t vote while jailed for a misdemeanor.'],
+MO:['V','Since Aug. 28, 2026, for most felonies the vote comes back after prison, even on probation or parole. Eleven listed offenses, such as murder, serious assault and sex crimes, still need the full sentence. Election crimes need a pardon. You also can’t vote while jailed for a misdemeanor.'],
 MT:['R','You can’t vote only while incarcerated for a felony.'],
-NE:['C','The vote comes back right after the full sentence, including parole and probation. The old two-year wait ended in 2024.'],
+NE:['C','The vote comes back right after the full sentence, including parole and probation. The old two-year wait ended in 2024. Treason needs a pardon.'],
 NV:['R','You can’t vote only while incarcerated for a felony.'],
 NH:['R','You can’t vote only while imprisoned for a felony. Treason, bribery or election-law crimes: only the New Hampshire Supreme Court can restore it.'],
 NJ:['R','You can’t vote only while incarcerated for a felony.'],
@@ -3800,16 +3801,16 @@ SC:['C','The vote comes back after the full sentence, including probation and pa
 SD:['C','For a felony after July 1, 2012, the vote comes back after the full sentence, including probation, parole, fines and fees. Earlier convictions follow older rules; check with the state.'],
 TN:['V','Some felonies, depending on the date, are permanent. Others need a court order after the sentence, with no restitution owed and 12 months of following child-support orders (2026 law).'],
 TX:['C','The vote comes back after the full sentence, including prison, parole, supervision or probation, or with a pardon.'],
-UT:['R','You can’t vote only while incarcerated for a felony, election crime or treason.'],
+UT:['R','You can’t vote only while incarcerated for a felony. An election crime or treason keeps you from voting until your rights are restored.'],
 VT:['N','A conviction never takes away your right to vote, even while in prison.'],
-VA:['V','Under a January 2026 federal court ruling, only certain felonies take away the vote; others return on release. Disqualifying felonies need the Governor’s restoration. Voters approved a constitutional amendment on Nov. 3, 2026 to restore the vote on release; state law changes are expected in January 2027.'],
+VA:['R','Starting Jan. 1, 2027, you can’t vote only while in prison for a felony. The vote comes back on release, under the amendment voters approved on Nov. 3, 2026. Until then, murder or manslaughter needs the Governor’s restoration; people with other felonies can vote once released.'],
 WA:['R','You can’t vote only while incarcerated for a felony.'],
 WV:['C','The vote comes back after the full sentence, including prison, probation and parole.'],
 WI:['C','The vote comes back after the full sentence, including probation, parole or extended supervision.'],
 WY:['V','Some violent felonies need a governor’s pardon. A first nonviolent Wyoming felony finished after Jan. 1, 2010: automatic. Federal, out-of-state, or earlier: apply to the Wyoming Department of Corrections.']
 };
 var CAT={N:'Never loses the vote',R:'Vote returns on release',C:'Vote returns after full sentence',V:'Depends on the conviction'};
-var DOC={AL:'https://www.doc.alabama.gov/',AK:'https://doc.alaska.gov/',AZ:'https://corrections.az.gov/',AR:'https://doc.arkansas.gov/',CA:'https://www.cdcr.ca.gov/',CO:'https://cdoc.colorado.gov/',CT:'https://portal.ct.gov/doc',DE:'https://doc.delaware.gov/',DC:'https://doc.dc.gov/',FL:'https://www.fdc.myflorida.com/',GA:'https://gdc.georgia.gov/',HI:'https://dcr.hawaii.gov/',ID:'https://www.idoc.idaho.gov/',IL:'https://idoc.illinois.gov/',IN:'https://www.in.gov/idoc/',IA:'https://doc.iowa.gov/',KS:'https://www.doc.ks.gov/',KY:'https://corrections.ky.gov/',LA:'https://doc.la.gov/',ME:'https://www.maine.gov/corrections/',MD:'https://dpscs.maryland.gov/',MA:'https://www.mass.gov/orgs/massachusetts-department-of-correction',MI:'https://www.michigan.gov/corrections',MN:'https://mn.gov/doc/',MS:'https://www.mdoc.ms.gov/',MO:'https://doc.mo.gov/',MT:'https://cor.mt.gov/',NE:'https://corrections.nebraska.gov/',NV:'https://doc.nv.gov/',NH:'https://www.corrections.nh.gov/',NJ:'https://www.nj.gov/corrections/',NM:'https://www.cd.nm.gov/',NY:'https://doccs.ny.gov/',NC:'https://www.dac.nc.gov/',ND:'https://www.docr.nd.gov/',OH:'https://drc.ohio.gov/',OK:'https://oklahoma.gov/doc.html',OR:'https://www.oregon.gov/doc/',PA:'https://www.pa.gov/agencies/cor',RI:'https://doc.ri.gov/',SC:'https://www.doc.sc.gov/',SD:'https://doc.sd.gov/',TN:'https://www.tn.gov/correction.html',TX:'https://www.tdcj.texas.gov/',UT:'https://corrections.utah.gov/',VT:'https://doc.vermont.gov/',VA:'https://vadoc.virginia.gov/',WA:'https://doc.wa.gov/',WV:'https://dcr.wv.gov/',WI:'https://doc.wi.gov/',WY:'https://corrections.wyo.gov/'};
+var DOC={AL:'https://www.doc.alabama.gov/',AK:'https://doc.alaska.gov/',AZ:'https://corrections.az.gov/',AR:'https://doc.arkansas.gov/',CA:'https://www.cdcr.ca.gov/',CO:'https://cdoc.colorado.gov/',CT:'https://portal.ct.gov/doc',DE:'https://doc.delaware.gov/',DC:'https://doc.dc.gov/',FL:'https://fdc.myflorida.com/',GA:'https://gdc.georgia.gov/',HI:'https://dcr.hawaii.gov/',ID:'https://www.idoc.idaho.gov/',IL:'https://idoc.illinois.gov/',IN:'https://www.in.gov/idoc/',IA:'https://doc.iowa.gov/',KS:'https://www.doc.ks.gov/',KY:'https://corrections.ky.gov/',LA:'https://doc.la.gov/',ME:'https://www.maine.gov/corrections/',MD:'https://dpscs.maryland.gov/',MA:'https://www.mass.gov/orgs/massachusetts-department-of-correction',MI:'https://www.michigan.gov/corrections',MN:'https://mn.gov/doc/',MS:'https://www.mdoc.ms.gov/',MO:'https://doc.mo.gov/',MT:'https://cor.mt.gov/',NE:'https://corrections.nebraska.gov/',NV:'https://doc.nv.gov/',NH:'https://www.corrections.nh.gov/',NJ:'https://www.nj.gov/corrections/',NM:'https://www.cd.nm.gov/',NY:'https://doccs.ny.gov/',NC:'https://www.dac.nc.gov/',ND:'https://www.docr.nd.gov/',OH:'https://drc.ohio.gov/',OK:'https://oklahoma.gov/doc.html',OR:'https://www.oregon.gov/doc/',PA:'https://www.pa.gov/agencies/cor',RI:'https://doc.ri.gov/',SC:'https://www.doc.sc.gov/',SD:'https://doc.sd.gov/',TN:'https://www.tn.gov/correction.html',TX:'https://www.tdcj.texas.gov/',UT:'https://corrections.utah.gov/',VT:'https://doc.vermont.gov/',VA:'https://vadoc.virginia.gov/',WA:'https://doc.wa.gov/',WV:'https://dcr.wv.gov/',WI:'https://doc.wi.gov/',WY:'https://corrections.wyo.gov/'};
 var NEEDS=[
  ['Housing','State legislators set rules on tenant screening and fund state housing aid. Congress funds HUD programs like Housing Choice Vouchers; local housing authorities set admission rules within federal law.','state,congress'],
  ['Jobs and licenses','State legislators write job-licensing and “ban the box” hiring rules. Congress funds reentry job programs and sets the federal Work Opportunity Tax Credit.','state,congress'],
