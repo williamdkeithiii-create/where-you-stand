@@ -52,6 +52,7 @@ CHECKS = [
     ('Class year labels (weekly)', ts(j('data/classyear.json').get('checked')), 24 * 9),
     ('Community numbers by ZIP (monthly)', ts(j('data/sdoh.json').get('checked')), 24 * 40),
     ('Help resources (monthly check)', ts(j('data/resources_check.json').get('checked')), 24 * 40),
+    ('Campaign money from the FEC (daily)', ts(((j('data/money.json').get('docs') or {}).get('latest') or {}).get('updated')), 24 * 3),
 ]
 la = j('lobby.json').get('asof') or {}
 lt = [ts(v) for v in (la.values() if isinstance(la, dict) else [la]) if ts(v)]

@@ -1,0 +1,102 @@
+#!/usr/bin/env python3
+"""Daily campaign money refresh from the FEC.
+
+Reads the candidate committee ids in data/money.json (docs.fids), asks the FEC's public API for each
+candidate's 2025-26 totals, and writes docs.latest.items[fid] = [receipts, individual, PAC, party,
+self, transfers, cash on hand, coverage end MMDDYYYY]. The page overlays these 8 fields on the copy
+built into index.html; donor detail stays as built. Uses FEC_API_KEY if set, else the FEC's DEMO_KEY
+(about a dozen calls a day, inside its limits).
+
+Safety: a row is only replaced when the FEC's coverage date is the same or newer than the one already
+shown, and the run refuses to save if fewer than half the candidates come back (an outage, not news).
+"""
+import json, os, re, sys, time, urllib.parse, urllib.request
+from datetime import datetime, timezone
+
+ROOT = sys.argv[1] if len(sys.argv) > 1 else '.'
+KEY = os.environ.get('FEC_API_KEY') or 'DEMO_KEY'
+P = os.path.join(ROOT, 'data', 'money.json')
+data = json.load(open(P))
+fd = data['docs']['fids']
+cycle, fids = fd.get('cycle', 2026), fd['fids']
+
+# the copy built into the page, to compare dates and check the field mapping
+html = open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()
+built = {}
+m = re.search(r'"MON":\{', html)
+if m:
+    i = m.end() - 1; depth = 0; j = i
+    while j < len(html):
+        c = html[j]
+        if c == '{': depth += 1
+        elif c == '}':
+            depth -= 1
+            if depth == 0: break
+        elif c == '"':
+            j += 1
+            while html[j] != '"':
+                j += 2 if html[j] == '\\' else 1
+        j += 1
+    try: built = json.loads(html[i:j + 1].replace("\\'", "'"))
+    except Exception as e: print('could not read built-in money table:', e)
+
+
+def ymd(mmddyyyy):
+    s = str(mmddyyyy or '')
+    return s[4:] + s[:4] if len(s) == 8 else ''
+
+
+def get(params):
+    q = urllib.parse.urlencode(params, doseq=True)
+    url = 'https://api.open.fec.gov/v1/candidates/totals/?' + q
+    for i in range(5):
+        try:
+            r = urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'where-you-stand-bot'}), timeout=60)
+            return json.load(r)
+        except urllib.error.HTTPError as e:
+            if e.code in (429, 500, 502, 503, 504): time.sleep(20 * (i + 1)); continue
+            raise
+        except Exception:
+            time.sleep(10 * (i + 1))
+    raise SystemExit('FEC API did not answer')
+
+
+n = lambda v: int(round(float(v or 0)))
+items, seen, same, checked = {}, 0, 0, 0
+for k in range(0, len(fids), 100):
+    batch = fids[k:k + 100]
+    page = 1
+    while True:
+        d = get({'api_key': KEY, 'candidate_id': batch, 'cycle': cycle, 'election_full': 'true', 'per_page': 100, 'page': page})
+        for r in d.get('results', []):
+            fid = r.get('candidate_id')
+            if fid not in batch: continue
+            seen += 1
+            ce = (r.get('coverage_end_date') or '')[:10]
+            dt = (ce[5:7] + ce[8:10] + ce[:4]) if len(ce) == 10 else ''
+            row = [n(r.get('receipts')), n(r.get('individual_contributions')),
+                   n(r.get('other_political_committee_contributions')), n(r.get('political_party_committee_contributions')),
+                   n(r.get('candidate_contribution')) + n(r.get('loans_made_by_candidate')),
+                   n(r.get('transfers_from_other_authorized_committee')), n(r.get('last_cash_on_hand_end_period')), dt]
+            old = built.get(fid)
+            if old and dt and ymd(old[7]) == ymd(dt):
+                checked += 1; same += row[0] == old[0]
+            if old and ymd(dt) < ymd(old[7]):
+                continue  # never replace newer figures with older ones
+            if not dt: continue
+            items[fid] = row
+        pg = d.get('pagination', {})
+        if page >= pg.get('pages', 1): break
+        page += 1
+        time.sleep(1)
+    time.sleep(1)
+
+print('asked %d, FEC answered %d, rows to show %d; same-date rows matching the built copy: %d of %d'
+      % (len(fids), seen, len(items), same, checked))
+if seen < len(fids) * 0.5:
+    raise SystemExit('too few answers from the FEC; keeping yesterday\'s figures')
+if checked >= 20 and same < checked * 0.9:
+    raise SystemExit('FEC figures for the same dates do not match the built copy; field mapping needs a look')
+data['docs']['latest'] = {'items': items, 'updated': datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%MZ')}
+data['exported'] = data['docs']['latest']['updated']
+json.dump(data, open(P, 'w'), separators=(',', ':'))
