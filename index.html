@@ -4086,4 +4086,25 @@ if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostnam
   if(document.readyState==='complete') start(); else addEventListener('load',start);
 })();
 </script>
+<style>
+/* Readability pass (Dec 2026): stronger contrast, bigger tap targets */
+.cg-pill[style*="#b4690e"]{background:#8a4f07!important;color:#fff!important}
+.cg-pill[style*="#17a673"],.cg-pill[style*="#e0a100"],.cg-pill[style*="#8cc63f"]{color:#0e1117!important}
+.brand .tagline{opacity:.85}
+.cm-strip{gap:4px}.cm-sq{height:28px;min-width:10px}
+@media (max-width:600px){.cm-strip{flex-wrap:wrap}.cm-sq{flex:0 0 calc(10% - 4px);min-width:24px}}
+#wysSdoh .sd-card a{display:inline-block;padding:6px 0}
+#wysSdoh .sd-card a.sd-tel{padding:8px 0}
+</style>
+<script>
+/* Readability: nothing smaller than 12px (avatar initials and the seat-chart drawing excepted) */
+(function(){ var MIN=12, busy=false;
+  function fix(){ busy=false; var els=document.body.querySelectorAll('body *:not(svg):not(svg *):not(script):not(style)');
+    for(var i=0;i<els.length;i++){ var e=els[i]; if(!e.offsetParent||e.closest('.av,svg')) continue;
+      var t=false; for(var n=e.firstChild;n;n=n.nextSibling){ if(n.nodeType===3&&n.textContent.trim()){ t=true; break; } }
+      if(!t) continue; var fs=parseFloat(getComputedStyle(e).fontSize); if(fs&&fs<MIN) e.style.fontSize=MIN+'px'; } }
+  function soon(){ if(busy) return; busy=true; setTimeout(fix,250); }
+  addEventListener('load',function(){ fix(); new MutationObserver(soon).observe(document.body,{childList:true,subtree:true}); });
+})();
+</script>
 </body></html>
