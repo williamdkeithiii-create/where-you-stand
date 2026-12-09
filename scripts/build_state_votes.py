@@ -1,16 +1,27 @@
 """Turn Open States roll calls into per-lawmaker attendance for state legislators.
 
-Usage: python3 -I scripts/build_state_votes.py VOTES_CSV EVENTS_CSV REPO_ROOT SINCE
+Usage: python3 -I scripts/build_state_votes.py VOTES_CSV EVENTS_CSV REPO_ROOT SINCE [HELD_CSV]
+HELD_CSV   columns: st, voter_id, chamber, first, last, recorded, held
+           (roll calls with named voters held in the lawmaker's chamber between their first and last recorded vote)
 VOTES_CSV  columns: st, voter_id, option, n          (person votes since SINCE, by option)
 EVENTS_CSV columns: st, chamber, session, events, with_voters, first, last
 Writes data/state_votes/<ST>.json and data/state_votes/index.json.
-A vote is missed when the lawmaker is recorded absent, not voting or excused.
+A vote is missed when the lawmaker is recorded absent, not voting or excused, or, in states that
+don't list absent members, when their chamber held a named roll call they have no vote on.
+missed_pct uses whichever count is larger, so states that record absences and states that leave
+absent members off the roll both count the same way.
 """
 import csv, json, os, sys
 from collections import defaultdict
 from datetime import date
 
 votes_csv, events_csv, root, since = sys.argv[1:5]
+held = {}
+if len(sys.argv) > 5:
+    for r in csv.DictReader(open(sys.argv[5])):
+        pid = r['voter_id'].replace('ocd-person/', '')
+        h = held.setdefault((r['st'], pid), [0, '9999', '0000'])
+        h[0] += int(r['held']); h[1] = min(h[1], r['first']); h[2] = max(h[2], r['last'])
 out = os.path.join(root, 'data', 'state_votes')
 os.makedirs(out, exist_ok=True)
 MISSED = {'absent', 'not voting', 'excused'}
@@ -45,10 +56,17 @@ for fn in sorted(os.listdir(offdir)):
         missed = sum(v for k, v in c.items() if k in MISSED)
         present = sum(v for k, v in c.items() if k in PRESENT)
         other = total - missed - present
+        h = held.get((st, lw['id']))
+        held_n = h[0] if h else total
+        gap = max(0, held_n - present - other)      # roll calls held with no entry at all for this lawmaker
+        missed_any = max(missed, gap + missed)
+        base = max(total, held_n)
         if total:
             with_votes += 1
-            rows[lw['id']] = {'n': lw['n'], 'ch': lw['ch'], 'd': lw['d'], 'votes': total, 'missed': missed,
-                              'other': other, 'missed_pct': round(100 * missed / total, 1)}
+            rows[lw['id']] = {'n': lw['n'], 'ch': lw['ch'], 'd': lw['d'], 'votes': total, 'held': held_n,
+                              'missed': missed_any, 'recorded_absent': missed, 'other': other,
+                              'first': h[1] if h else None, 'last': h[2] if h else None,
+                              'missed_pct': round(100 * missed_any / base, 1) if base else 0.0}
     json.dump({'st': st, 'since': since, 'lawmakers': rows, 'roll_calls': events.get(st, [])},
               open(os.path.join(out, st + '.json'), 'w'), separators=(',', ':'))
     index['states'][st] = {'lawmakers': len(roster), 'with_votes': with_votes,

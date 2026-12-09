@@ -62,13 +62,21 @@ jobs:
             where left(v.start_date, 10) >= '$SINCE';
           update ev set st = 'DC' where st is null and dc = 'dc';
           update ev set st = 'PR' where st is null;
-          \copy (select ev.st, p.voter_id, lower(p.option) option, count(*) n from ev join opencivicdata_personvote p on p.vote_event_id = ev.id where p.voter_id is not null group by 1,2,3) to '/work/votes.csv' csv header
-          \copy (select st, chamber, session, count(*) events, count(*) filter (where exists (select 1 from opencivicdata_personvote p where p.vote_event_id = ev.id)) with_voters, min(d) first, max(d) last from ev group by 1,2,3 order by 1,2,3) to '/work/events.csv' csv header
+          delete from ev where chamber not in ('upper', 'lower', 'legislature') or chamber is null;
+          create temp table named as select distinct p.vote_event_id id from opencivicdata_personvote p join ev on ev.id = p.vote_event_id;
+          create temp table pv as
+            select ev.st, ev.chamber, ev.d, p.voter_id, lower(p.option) opt
+            from ev join opencivicdata_personvote p on p.vote_event_id = ev.id where p.voter_id is not null;
+          create temp table win as
+            select st, voter_id, chamber, min(d) first, max(d) last, count(*) n from pv group by 1,2,3;
+          \copy (select st, voter_id, opt option, count(*) n from pv group by 1,2,3) to '/work/votes.csv' csv header
+          \copy (select w.st, w.voter_id, w.chamber, w.first, w.last, w.n recorded, (select count(*) from ev join named using (id) where ev.st = w.st and ev.chamber = w.chamber and ev.d between w.first and w.last) held from win w) to '/work/held.csv' csv header
+          \copy (select st, chamber, session, count(*) events, count(*) filter (where exists (select 1 from named where named.id = ev.id)) with_voters, min(d) first, max(d) last from ev group by 1,2,3 order by 1,2,3) to '/work/events.csv' csv header
           SQL
           docker exec -i pg psql -v ON_ERROR_STOP=1 -U postgres -d os < "$RUNNER_TEMP/q.sql"
-          wc -l "$RUNNER_TEMP/votes.csv" "$RUNNER_TEMP/events.csv"
+          wc -l "$RUNNER_TEMP/votes.csv" "$RUNNER_TEMP/events.csv" "$RUNNER_TEMP/held.csv"
       - name: Write attendance files
-        run: python3 -I scripts/build_state_votes.py "$RUNNER_TEMP/votes.csv" "$RUNNER_TEMP/events.csv" . "$SINCE"
+        run: python3 -I scripts/build_state_votes.py "$RUNNER_TEMP/votes.csv" "$RUNNER_TEMP/events.csv" . "$SINCE" "$RUNNER_TEMP/held.csv"
       - name: Save changes
         run: |
           git config user.name "where-you-stand-bot"
