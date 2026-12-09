@@ -1,0 +1,387 @@
+{
+ "checked": "2026-12-09",
+ "since": "2025-01-01",
+ "source": "Open States monthly database (public domain dedication)",
+ "source_url": "https://open.pluralpolicy.com/data/",
+ "missed_means": [
+  "absent",
+  "excused",
+  "not voting"
+ ],
+ "states": {
+  "AK": {
+   "lawmakers": 60,
+   "with_votes": 58,
+   "coverage_pct": 96.7,
+   "roll_calls": 1077,
+   "roll_calls_with_names": 1060
+  },
+  "AL": {
+   "lawmakers": 140,
+   "with_votes": 138,
+   "coverage_pct": 98.6,
+   "roll_calls": 2550,
+   "roll_calls_with_names": 2550
+  },
+  "AR": {
+   "lawmakers": 132,
+   "with_votes": 131,
+   "coverage_pct": 99.2,
+   "roll_calls": 4,
+   "roll_calls_with_names": 4
+  },
+  "AZ": {
+   "lawmakers": 90,
+   "with_votes": 89,
+   "coverage_pct": 98.9,
+   "roll_calls": 6621,
+   "roll_calls_with_names": 3261
+  },
+  "CA": {
+   "lawmakers": 118,
+   "with_votes": 117,
+   "coverage_pct": 99.2,
+   "roll_calls": 21533,
+   "roll_calls_with_names": 21533
+  },
+  "CO": {
+   "lawmakers": 100,
+   "with_votes": 99,
+   "coverage_pct": 99.0,
+   "roll_calls": 6592,
+   "roll_calls_with_names": 5646
+  },
+  "CT": {
+   "lawmakers": 187,
+   "with_votes": 186,
+   "coverage_pct": 99.5,
+   "roll_calls": 1617,
+   "roll_calls_with_names": 1617
+  },
+  "DC": {
+   "lawmakers": 13,
+   "with_votes": 13,
+   "coverage_pct": 100.0,
+   "roll_calls": 1775,
+   "roll_calls_with_names": 1775
+  },
+  "DE": {
+   "lawmakers": 62,
+   "with_votes": 62,
+   "coverage_pct": 100.0,
+   "roll_calls": 2052,
+   "roll_calls_with_names": 1684
+  },
+  "FL": {
+   "lawmakers": 155,
+   "with_votes": 155,
+   "coverage_pct": 100.0,
+   "roll_calls": 5183,
+   "roll_calls_with_names": 4146
+  },
+  "GA": {
+   "lawmakers": 236,
+   "with_votes": 235,
+   "coverage_pct": 99.6,
+   "roll_calls": 2798,
+   "roll_calls_with_names": 2798
+  },
+  "HI": {
+   "lawmakers": 76,
+   "with_votes": 75,
+   "coverage_pct": 98.7,
+   "roll_calls": 21480,
+   "roll_calls_with_names": 20735
+  },
+  "IA": {
+   "lawmakers": 148,
+   "with_votes": 147,
+   "coverage_pct": 99.3,
+   "roll_calls": 1412,
+   "roll_calls_with_names": 1412
+  },
+  "ID": {
+   "lawmakers": 104,
+   "with_votes": 99,
+   "coverage_pct": 95.2,
+   "roll_calls": 1708,
+   "roll_calls_with_names": 1708
+  },
+  "IL": {
+   "lawmakers": 177,
+   "with_votes": 175,
+   "coverage_pct": 98.9,
+   "roll_calls": 10262,
+   "roll_calls_with_names": 10262
+  },
+  "IN": {
+   "lawmakers": 150,
+   "with_votes": 150,
+   "coverage_pct": 100.0,
+   "roll_calls": 1698,
+   "roll_calls_with_names": 1698
+  },
+  "KS": {
+   "lawmakers": 165,
+   "with_votes": 162,
+   "coverage_pct": 98.2,
+   "roll_calls": 1436,
+   "roll_calls_with_names": 1436
+  },
+  "KY": {
+   "lawmakers": 138,
+   "with_votes": 137,
+   "coverage_pct": 99.3,
+   "roll_calls": 1588,
+   "roll_calls_with_names": 1588
+  },
+  "LA": {
+   "lawmakers": 141,
+   "with_votes": 138,
+   "coverage_pct": 97.9,
+   "roll_calls": 5163,
+   "roll_calls_with_names": 5163
+  },
+  "MA": {
+   "lawmakers": 197,
+   "with_votes": 156,
+   "coverage_pct": 79.2,
+   "roll_calls": 377,
+   "roll_calls_with_names": 377
+  },
+  "MD": {
+   "lawmakers": 188,
+   "with_votes": 184,
+   "coverage_pct": 97.9,
+   "roll_calls": 4932,
+   "roll_calls_with_names": 4932
+  },
+  "ME": {
+   "lawmakers": 188,
+   "with_votes": 161,
+   "coverage_pct": 85.6,
+   "roll_calls": 1575,
+   "roll_calls_with_names": 1575
+  },
+  "MI": {
+   "lawmakers": 148,
+   "with_votes": 146,
+   "coverage_pct": 98.6,
+   "roll_calls": 1285,
+   "roll_calls_with_names": 1281
+  },
+  "MN": {
+   "lawmakers": 200,
+   "with_votes": 199,
+   "coverage_pct": 99.5,
+   "roll_calls": 710,
+   "roll_calls_with_names": 709
+  },
+  "MO": {
+   "lawmakers": 188,
+   "with_votes": 172,
+   "coverage_pct": 91.5,
+   "roll_calls": 2790,
+   "roll_calls_with_names": 2778
+  },
+  "MS": {
+   "lawmakers": 171,
+   "with_votes": 163,
+   "coverage_pct": 95.3,
+   "roll_calls": 3634,
+   "roll_calls_with_names": 3634
+  },
+  "MT": {
+   "lawmakers": 150,
+   "with_votes": 147,
+   "coverage_pct": 98.0,
+   "roll_calls": 8713,
+   "roll_calls_with_names": 8713
+  },
+  "NC": {
+   "lawmakers": 170,
+   "with_votes": 168,
+   "coverage_pct": 98.8,
+   "roll_calls": 788,
+   "roll_calls_with_names": 788
+  },
+  "ND": {
+   "lawmakers": 141,
+   "with_votes": 133,
+   "coverage_pct": 94.3,
+   "roll_calls": 2169,
+   "roll_calls_with_names": 2169
+  },
+  "NE": {
+   "lawmakers": 49,
+   "with_votes": 49,
+   "coverage_pct": 100.0,
+   "roll_calls": 1772,
+   "roll_calls_with_names": 1770
+  },
+  "NH": {
+   "lawmakers": 406,
+   "with_votes": 240,
+   "coverage_pct": 59.1,
+   "roll_calls": 765,
+   "roll_calls_with_names": 765
+  },
+  "NJ": {
+   "lawmakers": 120,
+   "with_votes": 106,
+   "coverage_pct": 88.3,
+   "roll_calls": 4513,
+   "roll_calls_with_names": 4513
+  },
+  "NM": {
+   "lawmakers": 109,
+   "with_votes": 107,
+   "coverage_pct": 98.2,
+   "roll_calls": 837,
+   "roll_calls_with_names": 837
+  },
+  "NV": {
+   "lawmakers": 63,
+   "with_votes": 48,
+   "coverage_pct": 76.2,
+   "roll_calls": 1373,
+   "roll_calls_with_names": 1373
+  },
+  "NY": {
+   "lawmakers": 212,
+   "with_votes": 212,
+   "coverage_pct": 100.0,
+   "roll_calls": 10553,
+   "roll_calls_with_names": 10553
+  },
+  "OH": {
+   "lawmakers": 130,
+   "with_votes": 128,
+   "coverage_pct": 98.5,
+   "roll_calls": 1154,
+   "roll_calls_with_names": 1154
+  },
+  "OK": {
+   "lawmakers": 146,
+   "with_votes": 145,
+   "coverage_pct": 99.3,
+   "roll_calls": 8767,
+   "roll_calls_with_names": 8767
+  },
+  "OR": {
+   "lawmakers": 90,
+   "with_votes": 90,
+   "coverage_pct": 100.0,
+   "roll_calls": 4294,
+   "roll_calls_with_names": 4294
+  },
+  "PA": {
+   "lawmakers": 253,
+   "with_votes": 225,
+   "coverage_pct": 88.9,
+   "roll_calls": 5870,
+   "roll_calls_with_names": 5870
+  },
+  "PR": {
+   "lawmakers": 81,
+   "with_votes": 0,
+   "coverage_pct": 0.0,
+   "roll_calls": 848,
+   "roll_calls_with_names": 848
+  },
+  "RI": {
+   "lawmakers": 112,
+   "with_votes": 111,
+   "coverage_pct": 99.1,
+   "roll_calls": 2358,
+   "roll_calls_with_names": 2358
+  },
+  "SC": {
+   "lawmakers": 170,
+   "with_votes": 159,
+   "coverage_pct": 93.5,
+   "roll_calls": 2055,
+   "roll_calls_with_names": 2023
+  },
+  "SD": {
+   "lawmakers": 105,
+   "with_votes": 105,
+   "coverage_pct": 100.0,
+   "roll_calls": 2993,
+   "roll_calls_with_names": 2993
+  },
+  "TN": {
+   "lawmakers": 131,
+   "with_votes": 131,
+   "coverage_pct": 100.0,
+   "roll_calls": 16740,
+   "roll_calls_with_names": 15374
+  },
+  "TX": {
+   "lawmakers": 178,
+   "with_votes": 174,
+   "coverage_pct": 97.8,
+   "roll_calls": 6692,
+   "roll_calls_with_names": 5446
+  },
+  "UT": {
+   "lawmakers": 103,
+   "with_votes": 100,
+   "coverage_pct": 97.1,
+   "roll_calls": 1917,
+   "roll_calls_with_names": 1917
+  },
+  "VA": {
+   "lawmakers": 139,
+   "with_votes": 129,
+   "coverage_pct": 92.8,
+   "roll_calls": 20394,
+   "roll_calls_with_names": 20394
+  },
+  "VT": {
+   "lawmakers": 180,
+   "with_votes": 180,
+   "coverage_pct": 100.0,
+   "roll_calls": 151,
+   "roll_calls_with_names": 151
+  },
+  "WA": {
+   "lawmakers": 147,
+   "with_votes": 145,
+   "coverage_pct": 98.6,
+   "roll_calls": 2305,
+   "roll_calls_with_names": 2305
+  },
+  "WI": {
+   "lawmakers": 132,
+   "with_votes": 132,
+   "coverage_pct": 100.0,
+   "roll_calls": 2314,
+   "roll_calls_with_names": 436
+  },
+  "WV": {
+   "lawmakers": 134,
+   "with_votes": 130,
+   "coverage_pct": 97.0,
+   "roll_calls": 2475,
+   "roll_calls_with_names": 2475
+  },
+  "WY": {
+   "lawmakers": 93,
+   "with_votes": 93,
+   "coverage_pct": 100.0,
+   "roll_calls": 2830,
+   "roll_calls_with_names": 2830
+  }
+ },
+ "totals": {
+  "lawmakers": 7416,
+  "with_votes": 6934,
+  "states_under_80pct": [
+   "MA",
+   "NH",
+   "NV",
+   "PR"
+  ]
+ }
+}
