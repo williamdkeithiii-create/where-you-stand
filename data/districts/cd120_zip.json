@@ -1,0 +1,140 @@
+{
+ "congress": 120,
+ "states": [
+  "AL",
+  "CA",
+  "FL",
+  "LA",
+  "NC",
+  "OH",
+  "TN",
+  "TX",
+  "UT"
+ ],
+ "method": "shared 2020 census blocks; districts ordered by shared land area",
+ "states_detail": {
+  "AL": {
+   "blocks": 185976,
+   "blocks_without_zcta": 589,
+   "counties": 67,
+   "districts": 7,
+   "zctas": 658,
+   "zctas_with_new_districts": 165,
+   "zctas_in_2_or_more_districts": 121
+  },
+  "CA": {
+   "blocks": 519723,
+   "blocks_without_zcta": 19809,
+   "counties": 58,
+   "districts": 52,
+   "zctas": 1808,
+   "zctas_with_new_districts": 762,
+   "zctas_in_2_or_more_districts": 653
+  },
+  "FL": {
+   "blocks": 390066,
+   "blocks_without_zcta": 5384,
+   "counties": 67,
+   "districts": 28,
+   "zctas": 1013,
+   "zctas_with_new_districts": 357,
+   "zctas_in_2_or_more_districts": 234
+  },
+  "LA": {
+   "blocks": 142874,
+   "blocks_without_zcta": 3409,
+   "counties": 64,
+   "districts": 6,
+   "zctas": 540,
+   "zctas_with_new_districts": 221,
+   "zctas_in_2_or_more_districts": 94
+  },
+  "NC": {
+   "blocks": 236638,
+   "blocks_without_zcta": 408,
+   "counties": 100,
+   "districts": 14,
+   "zctas": 853,
+   "zctas_with_new_districts": 189,
+   "zctas_in_2_or_more_districts": 210
+  },
+  "OH": {
+   "blocks": 276428,
+   "blocks_without_zcta": 112,
+   "counties": 88,
+   "districts": 15,
+   "zctas": 1233,
+   "zctas_with_new_districts": 388,
+   "zctas_in_2_or_more_districts": 277
+  },
+  "TN": {
+   "blocks": 179717,
+   "blocks_without_zcta": 359,
+   "counties": 95,
+   "districts": 9,
+   "zctas": 641,
+   "zctas_with_new_districts": 303,
+   "zctas_in_2_or_more_districts": 165
+  },
+  "TX": {
+   "blocks": 668757,
+   "blocks_without_zcta": 17263,
+   "counties": 254,
+   "districts": 38,
+   "zctas": 1992,
+   "zctas_with_new_districts": 849,
+   "zctas_in_2_or_more_districts": 587
+  },
+  "UT": {
+   "blocks": 71207,
+   "blocks_without_zcta": 9274,
+   "counties": 29,
+   "districts": 4,
+   "zctas": 303,
+   "zctas_with_new_districts": 209,
+   "zctas_in_2_or_more_districts": 23
+  }
+ },
+ "method_check": {
+  "CO": {
+   "zctas": 530,
+   "same_district_set": 478,
+   "same_first_district": 528,
+   "blocks": 140345,
+   "blocks_without_zcta": 196,
+   "counties": 64,
+   "districts": 8
+  },
+  "WA": {
+   "zctas": 606,
+   "same_district_set": 566,
+   "same_first_district": 605,
+   "blocks": 158093,
+   "blocks_without_zcta": 2920,
+   "counties": 39,
+   "districts": 10
+  }
+ },
+ "sources": [
+  {
+   "url": "https://www2.census.gov/programs-surveys/decennial/rdo/mapping-files/2027/120-congressional-district-befs/cd120.zip",
+   "bytes": 55241385,
+   "sha256": "bc9a4fc543b8b279ce3663642a5cc4e19e32a8ef84f12371e26f754e5b8cc8a5"
+  },
+  {
+   "url": "https://www2.census.gov/geo/tiger/TIGER2020/TABBLOCK20/tl_2020_08_tabblock20.zip",
+   "bytes": 218525462,
+   "sha256": "708f5ecde530a9e8d6ed10be4cfbf6d9bac3fcdf26498b7546973503de38d4b4"
+  },
+  {
+   "url": "https://www2.census.gov/geo/tiger/TIGER2023/FACES/tl_2023_08001_faces.zip",
+   "bytes": 5655179,
+   "sha256": "39dab403da8ff8fdd1d504c49b7345884a5fc89bb21e7c0b3ac5bc14d40bce7d"
+  },
+  {
+   "note": "935 more source files"
+  }
+ ],
+ "runs_before": 13220,
+ "runs_after": 13846
+}
