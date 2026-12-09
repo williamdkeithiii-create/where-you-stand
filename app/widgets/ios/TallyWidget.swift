@@ -6,8 +6,8 @@
 import WidgetKit
 import SwiftUI
 
-private let tallyURL = URL(string: "https://williamdkeithiii-create.github.io/where-you-stand/data/tally.json")!
-private let openURL = URL(string: "https://williamdkeithiii-create.github.io/where-you-stand/#congress")!
+private let tallyURL = URL(string: "https://whereyoustand.app/data/tally.json")!
+private let openURL = URL(string: "https://whereyoustand.app/#congress")!
 
 struct Roll: Decodable, Hashable {
     let ch: String

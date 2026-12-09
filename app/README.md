@@ -46,4 +46,4 @@ Launch at $2.99. Raise to $4.99 after 2 weeks of 15+ sales a day, or after 500 s
 
 ## When the domain changes
 
-Replace `williamdkeithiii-create.github.io/where-you-stand` in `capacitor.config.json`, `www/index.html` and both widget files.
+Replace `whereyoustand.app` in `capacitor.config.json`, `www/index.html` and both widget files.

@@ -3,8 +3,8 @@
   "appName": "Where You Stand",
   "webDir": "www",
   "server": {
-    "url": "https://williamdkeithiii-create.github.io/where-you-stand/?source=app",
-    "allowNavigation": ["williamdkeithiii-create.github.io"]
+    "url": "https://whereyoustand.app/?source=app",
+    "allowNavigation": ["whereyoustand.app"]
   },
   "plugins": {
     "FirebaseMessaging": { "presentationOptions": ["badge", "sound", "alert"] }

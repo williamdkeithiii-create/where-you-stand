@@ -37,7 +37,7 @@ class TallyWidget : AppWidgetProvider() {
         }
     }
     companion object {
-        const val TALLY_URL = "https://williamdkeithiii-create.github.io/where-you-stand/data/tally.json"
-        const val OPEN_URL = "https://williamdkeithiii-create.github.io/where-you-stand/#congress"
+        const val TALLY_URL = "https://whereyoustand.app/data/tally.json"
+        const val OPEN_URL = "https://whereyoustand.app/#congress"
     }
 }

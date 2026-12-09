@@ -2,7 +2,7 @@
 
 A free, nonpartisan guide to what your representatives say and do: every member of Congress, governors and state legislators, with official voting records, attendance, campaign money and recent news. Includes "Help after prison": voting-rights rules for all 50 states and DC and who to contact.
 
-**Live site:** https://williamdkeithiii-create.github.io/where-you-stand/
+**Live site:** https://whereyoustand.app/
 
 ## How it stays current
 - `.github/workflows/update.yml` runs every hour: new House and Senate roll-call votes and attendance from the official Clerk of the House and senate.gov records (`scripts/update_votes.py`), recent headlines for every official from Google News (`scripts/news_refresh.py`), members' newest posts from Bluesky and YouTube, plus X when the `APIFY_TOKEN` secret is set (`scripts/update_social.py`), and news about each state's government (`scripts/update_state_news.py`).
