@@ -2,7 +2,7 @@
 """Daily campaign money refresh from the FEC.
 
 Reads the candidate committee ids in data/money.json (docs.fids), asks the FEC's public API for each
-candidate's 2025-26 totals, and writes docs.latest.items[fid] = [receipts, individual, PAC, party,
+candidate's main campaign committee, then that committee's 2025-26 totals, and writes docs.latest.items[fid] = [receipts, individual, PAC, party,
 self, transfers, cash on hand, coverage end MMDDYYYY]. The page overlays these 8 fields on the copy
 built into index.html; donor detail stays as built. Uses FEC_API_KEY if set, else the FEC's DEMO_KEY
 (about a dozen calls a day, inside its limits).
@@ -46,9 +46,9 @@ def ymd(mmddyyyy):
     return s[4:] + s[:4] if len(s) == 8 else ''
 
 
-def get(params):
-    q = urllib.parse.urlencode(params, doseq=True)
-    url = 'https://api.open.fec.gov/v1/candidates/totals/?' + q
+def get(path, params):
+    q = urllib.parse.urlencode(dict(params, api_key=KEY), doseq=True)
+    url = 'https://api.open.fec.gov/v1/' + path + '?' + q
     last = None
     for i in range(5):
         try:
@@ -70,38 +70,58 @@ def get(params):
 
 
 n = lambda v: int(round(float(v or 0)))
-items, seen, same, checked = {}, 0, 0, 0
-diffs = []
-for k in range(0, len(fids), 100):
-    batch = fids[k:k + 100]
+show = os.environ.get('FEC_SHOW_KEYS')
+
+
+def pages(path, params):
     page = 1
     while True:
-        d = get({'api_key': KEY, 'candidate_id': batch, 'cycle': cycle, 'election_full': 'false', 'per_page': 100, 'page': page})
+        d = get(path, dict(params, per_page=100, page=page))
         for r in d.get('results', []):
-            if os.environ.get('FEC_SHOW_KEYS') and not items:
-                print('fields:', json.dumps({k: v for k, v in sorted(r.items())}))
-            fid = r.get('candidate_id')
-            if fid not in batch: continue
-            seen += 1
-            ce = (r.get('coverage_end_date') or '')[:10]
-            dt = (ce[5:7] + ce[8:10] + ce[:4]) if len(ce) == 10 else ''
-            row = [n(r.get('receipts')), n(r.get('individual_contributions')),
-                   n(r.get('other_political_committee_contributions')), n(r.get('political_party_committee_contributions')),
-                   n(r.get('candidate_contribution')) + n(r.get('loans_made_by_candidate')),
-                   n(r.get('transfers_from_other_authorized_committee')), n(r.get('last_cash_on_hand_end_period')), dt]
-            old = built.get(fid)
-            if old and dt and ymd(old[7]) == ymd(dt):
-                checked += 1; same += row[0] == old[0]
-                if row[0] != old[0]:
-                    diffs.append((fid, dt, old[:7], row[:7]))
-            if old and ymd(dt) < ymd(old[7]):
-                continue  # never replace newer figures with older ones
-            if not dt: continue
-            items[fid] = row
-        pg = d.get('pagination', {})
-        if page >= pg.get('pages', 1): break
-        page += 1
-        time.sleep(1)
+            yield r
+        if page >= d.get('pagination', {}).get('pages', 1): break
+        page += 1; time.sleep(1)
+
+
+# 1. each candidate's main campaign committee (designation P) for this cycle
+cmte = {}
+for k in range(0, len(fids), 100):
+    batch = fids[k:k + 100]
+    for r in pages('committees/', {'candidate_id': batch, 'designation': 'P', 'cycle': cycle}):
+        for c in r.get('candidate_ids') or []:
+            if c in batch and c not in cmte: cmte[c] = r.get('committee_id')
+    time.sleep(1)
+by_cmte = {v: k for k, v in cmte.items() if v}
+print('main committees found for %d of %d candidates' % (len(by_cmte), len(fids)))
+
+# 2. that committee's two-year totals, which carry every field the page shows
+items, seen, same, checked = {}, 0, 0, 0
+diffs = []
+ids = sorted(by_cmte)
+for k in range(0, len(ids), 100):
+    batch = ids[k:k + 100]
+    for r in pages('totals/house-senate/', {'committee_id': batch, 'cycle': cycle}):
+        if show and not items and not seen:
+            print('fields:', json.dumps({kk: vv for kk, vv in sorted(r.items())}))
+        fid = by_cmte.get(r.get('committee_id'))
+        if not fid or r.get('cycle') not in (cycle, None): continue
+        seen += 1
+        ce = (r.get('coverage_end_date') or '')[:10]
+        dt = (ce[5:7] + ce[8:10] + ce[:4]) if len(ce) == 10 else ''
+        row = [n(r.get('receipts')), n(r.get('individual_contributions')),
+               n(r.get('other_political_committee_contributions')), n(r.get('political_party_committee_contributions')),
+               n(r.get('candidate_contribution')) + n(r.get('loans_made_by_candidate')),
+               n(r.get('transfers_from_other_authorized_committee')), n(r.get('last_cash_on_hand_end_period')), dt]
+        old = built.get(fid)
+        if old and dt and ymd(old[7]) == ymd(dt):
+            checked += 1
+            ok = abs(row[0] - old[0]) <= 2 and abs(row[1] - old[1]) <= 2 and abs(row[6] - old[6]) <= 2
+            same += ok
+            if not ok: diffs.append((fid, dt, old[:7], row[:7]))
+        if old and ymd(dt) < ymd(old[7]):
+            continue  # never replace newer figures with older ones
+        if not dt: continue
+        items[fid] = row
     time.sleep(1)
 
 print('asked %d, FEC answered %d, rows to show %d; same-date rows matching the built copy: %d of %d'
