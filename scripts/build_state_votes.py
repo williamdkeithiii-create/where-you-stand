@@ -58,8 +58,8 @@ for fn in sorted(os.listdir(offdir)):
         other = total - missed - present
         h = held.get((st, lw['id']))
         held_n = h[0] if h else total
-        gap = max(0, held_n - present - other)      # roll calls held with no entry at all for this lawmaker
-        missed_any = max(missed, gap + missed)
+        gap = max(0, held_n - total)      # roll calls held with no entry at all for this lawmaker
+        missed_any = missed + gap
         base = max(total, held_n)
         if total:
             with_votes += 1
