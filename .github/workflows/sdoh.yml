@@ -34,6 +34,7 @@ jobs:
         run: |
           git config user.name "where-you-stand-bot"
           git config user.email "actions@users.noreply.github.com"
+          [ -f data/sdoh.json ] || { echo "no file yet"; exit 0; }
           git add data/sdoh.json
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
           git commit -m "Community health numbers $(date -u +%Y-%m-%d)"
