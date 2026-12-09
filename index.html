@@ -3662,6 +3662,8 @@ if(home&&home.nextSibling) wrap.insertBefore(s,home.nextSibling); else wrap.appe
 .wys-hl .k{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 8px;white-space:nowrap;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;opacity:.7;margin-bottom:4px}
 .wys-hl a{color:inherit;text-decoration:underline;text-underline-offset:2px}.wys-hl .m{opacity:.65;font-size:11.5px}
 .wys-hl ul{list-style:none;margin:0;padding:0;display:grid;gap:5px}
+.wys-rt{display:inline-block;margin-left:6px;padding:0 6px;border-radius:999px;border:1px solid rgba(128,128,128,.45);font-size:10.5px;line-height:16px;letter-spacing:.02em;white-space:nowrap;opacity:.9}
+.wys-rt-credit{margin:6px 0 0;font-size:11px;opacity:.6}.wys-rt-credit a{color:inherit}
 </style>
 <script>
 (function(){
@@ -3688,13 +3690,19 @@ function fresh7(L){ return (L||[]).filter(function(x){ var t=x&&x.d?Date.parse(x
 try{ window.fresh7=fresh7; }catch(e){}
 function ago(iso){ if(!iso) return ''; var m=Math.round((Date.now()-Date.parse(iso))/60000); if(isNaN(m)) return ''; if(m<60) return m+'m ago'; var h=Math.round(m/60); if(h<48) return h+'h ago'; return Math.round(h/24)+'d ago'; }
 function esc2(x){ return String(x).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
+/* Outlet rating label beside each headline. data/ratings.json keeps it switched off until a provider's license is in place. */
+var RATINGS=null;
+try{ fetch('data/ratings.json',{cache:'no-cache'}).then(function(r){ return r.ok?r.json():null; }).then(function(x){ RATINGS=(x&&x.show&&x.provider&&x.outlets)?x:null; if(RATINGS){ paintHeadlines(); document.dispatchEvent(new Event('wys:ratings')); } },function(){}); }catch(e){}
+function rating(src){ if(!RATINGS||!src) return ''; var o=RATINGS.outlets[String(src).trim().toLowerCase()]; if(!o) return ''; var t=[o.b,o.r].filter(Boolean).join(' · '); return t?' <span class="wys-rt" title="Outlet rating: '+esc2(RATINGS.provider)+'">'+esc2(t)+'</span>':''; }
+function ratingCredit(){ if(!RATINGS||!RATINGS.credit) return ''; var u=/^https:\/\//.test(RATINGS.credit_url||'')?RATINGS.credit_url:''; return '<p class="wys-rt-credit">'+(u?'<a href="'+esc2(u)+'" target="_blank" rel="noopener">'+esc2(RATINGS.credit)+'</a>':esc2(RATINGS.credit))+'</p>'; }
+try{ window.wysRating=rating; window.wysRatingCredit=ratingCredit; }catch(e){}
 function paintHeadlines(){
   document.querySelectorAll('[data-news-key]').forEach(function(card){
     var items=fresh7(LIVE[card.dataset.newsKey]); var box=card.querySelector('.wys-hl');
     if(!items||!items.length){ if(box) box.remove(); return; }
     if(!box){ box=document.createElement('div'); box.className='wys-hl'; var a=card.querySelector('.wys-news'); (a&&a.parentElement?a.parentElement:card).insertBefore(box,a||null); }
     var sig=JSON.stringify(items.slice(0,2))+LIVE_AT+Math.floor(Date.now()/600000); if(box.dataset.sig===sig) return; box.dataset.sig=sig;
-    box.innerHTML='<div class="k"><span>In the news</span><span>'+(LIVE_AT?((Date.now()-Date.parse(LIVE_AT)<5400000?'live · ':'')+'updated '+esc2(ago(LIVE_AT))):'')+'</span></div><ul>'+items.slice(0,2).map(function(x){ var u=/^https:\/\//.test(x.u||'')?x.u:''; return '<li>'+(u?'<a href="'+esc2(u)+'" target="_blank" rel="noopener">'+esc2(x.t)+'</a>':esc2(x.t))+' <span class="m">'+(x.k==='release'?'Press release · ':'')+esc2(x.s||'')+(x.d?' · '+esc2(ago(x.d)):'')+'</span></li>'; }).join('')+'</ul>';
+    box.innerHTML='<div class="k"><span>In the news</span><span>'+(LIVE_AT?((Date.now()-Date.parse(LIVE_AT)<5400000?'live · ':'')+'updated '+esc2(ago(LIVE_AT))):'')+'</span></div><ul>'+items.slice(0,2).map(function(x){ var u=/^https:\/\//.test(x.u||'')?x.u:''; return '<li>'+(u?'<a href="'+esc2(u)+'" target="_blank" rel="noopener">'+esc2(x.t)+'</a>':esc2(x.t))+' <span class="m">'+(x.k==='release'?'Press release · ':'')+esc2(x.s||'')+(x.k==='release'?'':rating(x.s))+(x.d?' · '+esc2(ago(x.d)):'')+'</span></li>'; }).join('')+'</ul>'+ratingCredit();
   });
 }
 var DBN=null, SUBS={}, NSUB=0, FILES={}, STAMP={};
@@ -4291,13 +4299,14 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
       /* Your state's officials first, then the rest of the country. Never by side. */
       L=L.filter(function(x){return st&&x.st===st;}).slice(0,1).concat(L.filter(function(x){return !(st&&x.st===st);})).slice(0,3);
       var body=L.length?'<ul>'+L.map(function(x){
-        return '<li><a href="'+e(x.u)+'" target="_blank" rel="noopener">'+e(x.t)+'</a><span class="m">'+e(x.s)+' · '+e(x.n)+(x.st?' ('+e(x.st)+')':'')+(x.d?' · '+e(ago(x.d)):'')+'</span></li>';
+        return '<li><a href="'+e(x.u)+'" target="_blank" rel="noopener">'+e(x.t)+'</a><span class="m">'+e(x.s)+(window.wysRating?window.wysRating(x.s):'')+' · '+e(x.n)+(x.st?' ('+e(x.st)+')':'')+(x.d?' · '+e(ago(x.d)):'')+'</span></li>';
       }).join('')+'</ul>':'<p class="tn-note">No headlines on this issue in the last 7 days.</p>';
       return '<div class="tn-i"><p class="tn-n">'+e(iss.n)+'</p>'+body+'</div>';
     }).join('');
-    box.innerHTML=html+'<p class="tn-note">Your answers pick the issues, never the side. Officials from your state come first, then the rest of the country, one story per outlet. Your quiz stays on this device.</p>';
+    box.innerHTML=html+(window.wysRatingCredit?window.wysRatingCredit():'')+'<p class="tn-note">Your answers pick the issues, never the side. Officials from your state come first, then the rest of the country, one story per outlet. Your quiz stays on this device.</p>';
   }
   document.addEventListener('wys:profile',render);
+  document.addEventListener('wys:ratings',render);
   try{ fetch('data/topics.json',{cache:'no-cache'}).then(function(r){ return r.ok?r.json():null; }).then(function(x){ if(x&&x.topics){ TN=x; render(); } },function(){}); }catch(_){}
   render();
 })();

@@ -1,0 +1,8 @@
+{
+  "_about": "Outlet rating labels beside each headline. Switched off until a provider's written permission or license is in place. Ground News: permission asked Dec 9, 2026, no answer yet. Do not fill this from any source whose terms don't allow use in a paid app. outlets: key = outlet name in lower case, value = {\"b\": bias label, \"r\": reliability label}. The page shows nothing while show is false or provider is empty.",
+  "show": false,
+  "provider": "",
+  "credit": "",
+  "credit_url": "",
+  "outlets": {}
+}
