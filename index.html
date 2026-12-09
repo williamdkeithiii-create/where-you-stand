@@ -1016,12 +1016,12 @@ html.wh-on .wys-me{top:8px;bottom:auto;right:12px;padding:7px 12px;font-size:12p
     </div>
   </section>
 <section class="panel" aria-labelledby="gov-h"><h2 id="gov-h">Governor report cards</h2>
-<p class="msrc">Said vs. Done grades for 48 sitting governors, checked Nov 9, 2026. Same rules for every party. See "How Said vs. Done grades work" below.</p>
+<p class="msrc">Said vs. Done grades for 47 sitting governors, checked Nov 9, 2026. Same rules for every party. See "How Said vs. Done grades work" below.</p>
 <label>Pick a state: <select id="rcState"><option value="">Choose…</option></select></label>
 <div id="rcOut"></div>
 </section>
 <section class="panel" aria-labelledby="grade-h"><h2 id="grade-h">How Said vs. Done grades work</h2>
-<p>Grades now cover 48 sitting governors. The other states are still being checked and show “Grade coming.” These are the rules, and they are the same for every party.</p>
+<p>Grades now cover 47 sitting governors. The other states are still being checked and show “Grade coming.” These are the rules, and they are the same for every party.</p>
 <p><strong>Who is graded:</strong> current officeholders, because they have a record in office to check.</p>
 <p><strong>Said:</strong> the first 10 specific, checkable promises in the official's first major official address of their current term (for governors, the State of the State or the equivalent address), taken in order from top to bottom. Each promise has a date and a source. Promises are chosen the same way for everyone. Every promise picked is rated; none are dropped.</p>
 <p><strong>Said source:</strong> the official text of the address, or the governor’s official release summarizing it.</p>
@@ -3448,7 +3448,7 @@ const ME=(()=>{
       <p class="onb-priv">Saved after every tap. Your answers stay only in this browser.</p>`; }
     if(step===3){ const R=reps(tmp.g,tmp.st);
       body=`<h2>Your reps</h2><p class="onb-sub">${tmp.g?esc(distLabel(tmp.g))+' · '+esc(tmp.st):'Add your ZIP to see them'}. Follow them to see their posts first and get vote alerts.</p>
-      ${cds.length>1?`<div class="onb-msg">Your ZIP crosses ${cds.length} districts. Not yours? Tap the right one:</div><div class="onb-cds" style="margin-bottom:12px">${cds.map(g=>`<button type="button" data-cd="${g}" aria-pressed="${g===tmp.g}">${esc(distLabel(g))}</button>`).join('')}</div>`:''}
+      ${cds.length>1?`<div class="onb-msg">Your ZIP crosses ${cds.length} districts. Not yours? Tap the right one:</div><div class="onb-cds" style="margin-bottom:12px">${cds.map(g=>`<button type="button" data-cd="${g}" aria-pressed="${g===tmp.g}">${esc(distLabel(g))}${VACANT[g]?' (vacant)':''}</button>`).join('')}</div>`:''}
       <div class="onb-reps">${R.map(o=>{ const on=tmp.follows.includes(o.key), p=pOf(o); return `<button type="button" class="onb-rep" data-fol="${esc(o.key)}" aria-pressed="${on}"><span class="av">${avIn(o,64)}</span><span class="onb-rn"><b>${esc(o.name)}</b><em>${esc(o.chamber==='S'?'Senator · '+o.st:'House · '+distLabel(o.g))}${p?' · '+esc(PARTY[p]||p):''}${clsOf(o)?'<br>'+esc(clsTxt(o)):''}${GONE[o.key]?`<br><span class="wh-gone">${esc(GONE[o.key].t)}</span>`:''}</em></span><span class="onb-f">${on?'★ Following':'☆ Follow'}</span></button>`; }).join('')}</div>
       <label class="onb-al"><input type="checkbox" id="onbAl" ${tmp.alerts?'checked':''}> <span><b>Vote alerts</b><em>When you come back: how each followed member voted, or if they missed it</em></span></label>
       <p class="onb-priv">${where==='account'?'🔒 Saved privately to your Claude account. Nobody else can see it, not even the site owner.':'🔒 Saved only in this browser. Sign in to Claude to keep it on every device.'}</p>`; }
@@ -3460,24 +3460,28 @@ const ME=(()=>{
   async function findZip(){ const i=$('onbZip'), m=$('onbZipMsg'); const z=(i&&i.value||'').trim();
     if(!/^\d{5}$/.test(z)){ m.textContent='Enter a 5-digit ZIP code.'; return; } m.textContent='Looking up '+z+'…';
     let h=null; try{ h=zipLook(await loadZip(),z); }catch(e){ m.textContent='ZIP lookup needs a newer browser.'; return; }
-    const L=h&&h.CD?[...new Set(h.CD.map(g=>/98$/.test(g)?g.slice(0,2)+'00':g))].filter(g=>CONGO.some(o=>o.chamber==='H'&&o.g===g)):[];
+    const L=h&&h.CD?[...new Set(h.CD.map(g=>/98$/.test(g)?g.slice(0,2)+'00':g))].filter(g=>VACANT[g]||CONGO.some(o=>o.chamber==='H'&&o.g===g)):[];
     if(!L.length){ m.textContent='No district found for '+z+'. Try your home ZIP.'; return; }
     const prevG=tmp.g, prevSt=tmp.st;
-    tmp.zip=z; cds=L; tmp.g=L[0]; tmp.st=(CONGO.find(o=>o.g===L[0])||{}).st||'';
+    tmp.zip=z; cds=L; tmp.g=L[0]; tmp.st=stOfG(L[0]);
     const oldL=[...(P.g?reps(P.g,P.st):[]),...(prevG?reps(prevG,prevSt):[])].map(o=>o.key); const newL=reps(tmp.g,tmp.st).map(o=>o.key); tmp.follows=tmp.follows.filter(k=>!oldL.includes(k)||newL.includes(k));
     reps(tmp.g,tmp.st).forEach(o=>{ if(!tmp.follows.includes(o.key)) tmp.follows.push(o.key); });
     /* Save the new ZIP right away, so closing the questions early still updates "Your reps" everywhere. */
     { const zc=z!==P.zip; Object.assign(P,{zip:tmp.zip,g:tmp.g,st:tmp.st}); if(P.done) P.follows=tmp.follows.slice();
       try{ save(); }catch(e){} try{ localStorage.setItem('wys_zip',P.zip); }catch(e){}
       if(zc){ try{ const mz=$('mrZip'); if(mz){ mz.value=P.zip; const btn=mz.parentElement&&[...mz.parentElement.querySelectorAll('button')].find(x=>/races/i.test(x.textContent)); if(btn) btn.click(); } }catch(e){} } }
+    if(L.length>1){ m.innerHTML=`ZIP ${esc(z)} crosses ${L.length} House districts. Which is yours?<div class="onb-cds" style="margin-top:8px">${L.map(g=>`<button type="button" data-cd1="${g}">${esc(distLabel(g))}${VACANT[g]?' (vacant)':''}</button>`).join('')}</div>`; return; }
     step=2; render(); }
+  function stOfG(g){ const o=CONGO.find(o=>o.chamber==='H'&&o.g===g)||CONGO.find(o=>o.chamber==='H'&&o.g.slice(0,2)===String(g).slice(0,2)); return o?o.st:''; }
+  function pickCd(g){ tmp.g=g; tmp.st=stOfG(g)||tmp.st; tmp.follows=tmp.follows.filter(k=>{ const o=BYKEY[k]; return !(o&&o.chamber==='H'&&o.g!==tmp.g&&cds.includes(o.g)); }); reps(tmp.g,tmp.st).forEach(o=>{ if(!tmp.follows.includes(o.key)) tmp.follows.push(o.key); }); if(tmp.zip===P.zip){ Object.assign(P,{g:tmp.g,st:tmp.st}); if(P.done) P.follows=tmp.follows.slice(); try{ save(); }catch(e){} } }
   function onClick(e){ const t=e.target; if(t===$('wysOnb')){ return; }
     const b=t.closest('button,input'); if(!b) return;
     if(b.dataset.a==='skip'){ close(true); return; }
     if(b.dataset.a==='back'){ if(step===2&&(tmp.qi||0)>0){ tmp.qi--; render(); return; } step=Math.max(1,step-1); render(); return; }
     if(b.dataset.qa!==undefined){ const x=ISSUES[tmp.qi||0]; tmp.qa[x.k]=b.dataset.qa==='skip'?null:+b.dataset.qa; if((tmp.qi||0)<ISSUES.length-1){ tmp.qi=(tmp.qi||0)+1; render(); } else { step=3; render(); } return; }
     if(b.dataset.a==='zip'){ findZip(); return; }
-    if(b.dataset.cd){ tmp.g=b.dataset.cd; tmp.st=(CONGO.find(o=>o.g===tmp.g)||{}).st||tmp.st; tmp.follows=tmp.follows.filter(k=>{ const o=BYKEY[k]; return !(o&&o.chamber==='H'&&o.g!==tmp.g&&cds.includes(o.g)); }); reps(tmp.g,tmp.st).forEach(o=>{ if(!tmp.follows.includes(o.key)) tmp.follows.push(o.key); }); if(tmp.zip===P.zip){ Object.assign(P,{g:tmp.g,st:tmp.st}); if(P.done) P.follows=tmp.follows.slice(); try{ save(); }catch(e){} } render(); return; }
+    if(b.dataset.cd1){ pickCd(b.dataset.cd1); step=2; render(); return; }
+    if(b.dataset.cd){ pickCd(b.dataset.cd); render(); return; }
     if(b.dataset.st){ tmp.stance[b.dataset.st]=+b.dataset.v; render(); return; }
     if(b.dataset.iss){ const k=b.dataset.iss, i=tmp.issues.indexOf(k); if(i>=0) tmp.issues.splice(i,1); else { if(tmp.issues.length>=3) tmp.issues.shift(); tmp.issues.push(k); } render(); return; }
     if(b.dataset.fol){ const k=b.dataset.fol, i=tmp.follows.indexOf(k); if(i>=0) tmp.follows.splice(i,1); else tmp.follows.push(k); render(); return; }
@@ -3564,6 +3568,7 @@ const HOME=(()=>{
     const repHTML=reps.length?reps.map(o=>{ const s=status(o), m=miss(o), p=pOf(o), gb=gradeBox(o);
       const loc=(o.chamber==='H'&&o.g===P.g)||(o.chamber==='S'&&o.st===P.st);
       return `<button type="button" class="wh-rep${loc?'':' wh-folx'}" data-rep="${esc(o.key)}" data-local="${loc?1:0}">${gb.c}<span class="wh-avw"><span class="av">${avIn(o,80)}</span>${lawBadge(o)}</span><b>${esc(o.name)}</b><em>${o.chamber==='S'?'Senator · '+esc(o.st):'House · '+esc(distLabel(o.g))}${p?' · '+esc(PARTY[p]||p):''}${clsOf(o)?'<br>'+esc(clsTxt(o)):''}</em>${loc?'':'<span class="wh-folt">★ Following</span>'}${GONE[o.key]?`<span class="wh-gone">${esc(GONE[o.key].t)}</span>`:''}${gb.d}${s?`<span class="wh-chip ${s.cls}">${esc(s.t)}</span>`:''}${m!=null?`<span class="wh-miss">Missed ${m}% of votes</span>`:''}</button>`; }).join('')
+      +(P.g&&VACANT[P.g]?`<div class="wh-rep"><b>Your House seat is vacant</b><em>${esc(VACANT[P.g])}</em></div>`:'')
       :`<button type="button" class="wh-rep wh-find" data-act="setup"><span class="wh-plus">+</span><b>Find your reps</b><em>Enter your ZIP · 10 seconds</em></button>`;
     H.innerHTML=`<div class="wh-hello"><h1>${reps.length?'Your reps':'See who represents you'}</h1>${P.zip?`<button type="button" class="wh-zip" data-act="setup">${esc(P.zip)} · change</button>`:''}</div>
       <div class="wh-reps">${repHTML}${reps.length?govHTML():''}</div>${reps.length?`<p class="wh-key">${Object.keys(ME.stance).length?'<b>Your grade</b> = how often their votes match your For/Against picks · <b>Record grade</b> = shows up to vote + lawmaking (until you have a personal grade) · ':'<button type="button" class="wh-sharp" data-act="sharpen">Get your personal grades →</button> · <b>Record grade</b> = shows up to vote + lawmaking · '}<b>Governor A–F</b> = promises kept (Said vs. Done) · <b>Above / Meets / Below</b> = lawmaking (Center for Effective Lawmaking)</p>`:''}
