@@ -1,0 +1,52 @@
+name: State fill (ZIP district names and Open States key check)
+
+# Test-branch only. Checks the OPENSTATES_API_KEY secret answers (never prints it) and names the
+# lawmakers for ZIP-lookup districts the live list lacks, from Census district names + Open States.
+on:
+  push:
+    branches: [state-local]
+    paths: [scripts/fill_districts.py, .github/workflows/state_fill.yml]
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  fill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the Open States key (status only)
+        env:
+          KEY: ${{ secrets.OPENSTATES_API_KEY }}
+        run: |
+          if [ -z "$KEY" ]; then echo "key: not set"; exit 0; fi
+          code=$(curl -s -o j.json -w '%{http_code}' -H "X-API-KEY: $KEY" "https://v3.openstates.org/jurisdictions?classification=state&per_page=1")
+          echo "jurisdictions: HTTP $code"
+          for st in nh ma vt; do
+            code=$(curl -s -o p.json -w '%{http_code}' -H "X-API-KEY: $KEY" "https://v3.openstates.org/people?jurisdiction=$st&per_page=1")
+            echo "$st people: HTTP $code total $(python3 -c "import json;print(json.load(open('p.json')).get('pagination',{}).get('total_items'))" 2>/dev/null)"
+          done
+          rm -f j.json p.json
+      - name: Census district names
+        run: |
+          base=https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/
+          curl -sSL -m 60 "$base" | grep -oE 'href="[^"]*sld[^"]*"' | sort -u
+          for t in sldl sldu; do
+            f=$(curl -sSL -m 60 "$base" | grep -oE "2024_Gaz_${t}_national\.zip" | head -1)
+            curl -sSfL -m 120 "$base$f" -o $t.zip && unzip -o -q $t.zip && mv 2024_Gaz_${t}_national.txt "$RUNNER_TEMP/$t.txt"
+            head -3 "$RUNNER_TEMP/$t.txt"; grep -E '^[^\t]*\t(25|33|50|11)' "$RUNNER_TEMP/$t.txt" | head -0
+            awk -F'\t' 'NR>1 && ($2 ~ /^(25|33|50|11)/) {print $2" | "$4}' "$RUNNER_TEMP/$t.txt" | head -8
+          done
+      - name: Match districts to lawmakers
+        run: python3 -I scripts/fill_districts.py "$RUNNER_TEMP/sldl.txt" "$RUNNER_TEMP/sldu.txt" .
+      - name: Save changes
+        run: |
+          git config user.name "where-you-stand-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/officials/district_fill.json
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "ZIP district fill $(date -u +%Y-%m-%d)"
+          git pull --rebase --autostash
+          git push
