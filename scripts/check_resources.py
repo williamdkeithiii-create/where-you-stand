@@ -28,14 +28,14 @@ links = [u for u in links if u not in zip_links] + [u + z for u in zip_links for
 PHONES = {
     '988': ['https://988lifeline.org/'],
     '211': ['https://211.org/'],
-    '1-866-348-6479': ['https://www.fns.usda.gov/partnerships/national-hunger-clearinghouse', 'https://www.usda.gov/hungerhotline'],
-    '1-877-842-6273': ['https://www.fns.usda.gov/partnerships/national-hunger-clearinghouse', 'https://www.usda.gov/hungerhotline'],
+    '1-866-348-6479': ['https://www.fna.usda.gov/national-hunger-hotline', 'https://www.usa.gov/emergency-food-assistance'],
+    '1-877-842-6273': ['https://www.usa.gov/emergency-food-assistance', 'https://www.fna.usda.gov/national-hunger-hotline'],
     '1-800-662-4357': ['https://www.samhsa.gov/find-help/helplines/national-helpline'],
     '1-800-799-7233': ['https://www.thehotline.org/'],
-    '1-866-674-6327': ['https://acf.gov/ocs/map/liheap-map-state-and-territory-contact-listing', 'https://acf.gov/ocs/programs/liheap'],
+    '1-866-674-6327': ['https://acf.gov/ocs/data/map/liheap-map-state-and-territory-contact-listing', 'https://acf.gov/ocs/programs/liheap'],
     '1-800-318-2596': ['https://www.healthcare.gov/contact-us/'],
     '1-800-633-4227': ['https://www.medicare.gov/talk-to-someone'],
-    '1-800-569-4287': ['https://www.hud.gov/counseling', 'https://www.hud.gov/topics/rental_assistance'],
+    '1-800-569-4287': ['https://www.hud.gov/stat/sfh/housing-counseling', 'https://www.hud.gov/counseling', 'https://www.hud.gov/topics/rental_assistance'],
     '1-800-677-1116': ['https://eldercare.acl.gov/'],
     '1-800-985-5990': ['https://www.samhsa.gov/find-help/helplines/disaster-distress-helpline'],
     '1-800-222-1222': ['https://www.poison.org/', 'https://poisonhelp.hrsa.gov/'],
@@ -78,14 +78,19 @@ with ThreadPoolExecutor(6) as ex:
     lres = list(ex.map(check_link, links))
     pres = list(ex.map(check_phone, sorted(listed)))
 
-bad_links = [{'u': u, 'status': st} for u, st in lres if not (isinstance(st, int) and st < 400)]
+# 401/403/429 mean the site turned away an automated visitor, not that the page is gone: list them for a person
+# to open in a browser, but only a missing page (404/410), a server error or no answer counts as a failure.
+ROBOT = (401, 403, 429)
+blocked = [{'u': u, 'status': st} for u, st in lres if st in ROBOT]
+bad_links = [{'u': u, 'status': st} for u, st in lres if not (isinstance(st, int) and st < 400) and st not in ROBOT]
 bad_phones = [{'n': n, 'tried': w} for n, ok, w in pres if not ok]
 out = {'checked': datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%MZ'),
-       'links': len(lres), 'links_ok': len(lres) - len(bad_links), 'phones': len(pres), 'phones_ok': len(pres) - len(bad_phones),
-       'bad_links': bad_links, 'bad_phones': bad_phones,
+       'links': len(lres), 'links_ok': len(lres) - len(bad_links) - len(blocked), 'links_blocked_robots': len(blocked), 'phones': len(pres), 'phones_ok': len(pres) - len(bad_phones),
+       'bad_links': bad_links, 'bad_phones': bad_phones, 'blocked_robots': blocked,
        'rule': 'Monthly: every help link must load and every hotline number must appear on its provider’s own page.'}
 os.makedirs(os.path.join(ROOT, 'data'), exist_ok=True)
 json.dump(out, open(os.path.join(ROOT, 'data', 'resources_check.json'), 'w'), indent=1, ensure_ascii=False)
-print(json.dumps({k: out[k] for k in ('links', 'links_ok', 'phones', 'phones_ok')}))
+print(json.dumps({k: out[k] for k in ('links', 'links_ok', 'links_blocked_robots', 'phones', 'phones_ok')}))
+for x in blocked: print('BLOCKS ROBOTS (open by hand)', x['status'], x['u'])
 for x in bad_links: print('LINK', x['status'], x['u'])
 for x in bad_phones: print('PHONE', x['n'], x['tried'])

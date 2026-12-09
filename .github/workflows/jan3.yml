@@ -26,10 +26,24 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Restore Census downloads from earlier runs
+        if: hashFiles('data/districts/cd120_zip.b64') == ''
+        uses: actions/cache/restore@v4
+        with:
+          path: ${{ runner.temp }}/census
+          key: census-cd120-${{ github.run_id }}
+          restore-keys: census-cd120-
       - name: Build the 120th Congress ZIP table (skips if already built)
+        id: build
         run: |
           if [ -f data/districts/cd120_zip.b64 ]; then echo "already built"; exit 0; fi
           python3 -I scripts/build_zip_cd.py . --check CO,WA --cache "$RUNNER_TEMP/census"
+      - name: Keep Census downloads for the next run, even if this one stopped partway
+        if: always() && hashFiles('data/districts/cd120_zip.b64') == ''
+        uses: actions/cache/save@v4
+        with:
+          path: ${{ runner.temp }}/census
+          key: census-cd120-${{ github.run_id }}
       - name: Rehearse the Jan 3 roster switch against the live official lists
         run: python3 -I scripts/build_roster.py . --dry-run
       - name: Save the ZIP table
@@ -46,4 +60,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
-        run: gh issue create --title "Jan 3 readiness check failed" --body "See ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+        run: |
+          url="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          n=$(gh issue list --state open --search 'in:title "Jan 3 readiness check failed"' --json number --jq '.[0].number')
+          if [ -n "$n" ]; then gh issue comment "$n" --body "Failed again: $url"; else gh issue create --title "Jan 3 readiness check failed" --body "See $url"; fi

@@ -22,7 +22,7 @@ Official sources (downloaded unless --src DIR holds the same file names):
 --check CO,WA rebuilds unchanged states the same way and compares them with the page's current rows (a test of the method).
 Standard library only. Writes nothing unless every changed state's district count matches the apportionment.
 """
-import base64, collections, gzip, hashlib, io, json, os, re, struct, sys, tempfile, urllib.request, zipfile
+import base64, collections, gzip, hashlib, io, json, os, re, struct, sys, tempfile, time, urllib.request, zipfile
 
 ARGV = sys.argv[1:]
 
@@ -42,6 +42,7 @@ CHECK = [s for s in (opt('--check', '') or '').split(',') if s]
 FACES_YEAR = opt('--faces-year', '2023')
 CACHE = opt('--cache', os.path.join(tempfile.gettempdir(), 'wys-census-cache'))   # outside the repo, so downloads are never committed
 SRC = opt('--src')
+PACE = float(opt('--pace', '1.5'))   # seconds between Census downloads
 OUT = opt('--out', os.path.join(ROOT, 'data', 'districts'))
 BEF_URL = 'https://www2.census.gov/programs-surveys/decennial/rdo/mapping-files/2027/120-congressional-district-befs/cd120.zip'
 FACES_URL = 'https://www2.census.gov/geo/tiger/TIGER{y}/FACES/tl_{y}_{c}_faces.zip'
@@ -70,15 +71,23 @@ def fetch(url):
             b = open(cp, 'rb').read()
         else:
             last = None
-            for i in range(3):
+            for i in range(8):
                 try:
                     b = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=300).read(); break
                 except Exception as e:
                     last = e
+                    # The Census site rate-limits (HTTP 429): wait as asked, or back off 20s, 40s, 80s ... up to 10 minutes.
+                    wait = min(600, 20 * 2 ** i)
+                    ra = getattr(e, 'headers', None) and e.headers.get('Retry-After')
+                    if ra and str(ra).isdigit():
+                        wait = min(900, max(int(ra), 5))
+                    print('  retry %d for %s in %ds (%s)' % (i + 1, name, wait, e), flush=True)
+                    time.sleep(wait)
             else:
                 raise SystemExit('could not download %s (%s)' % (url, last))
             os.makedirs(CACHE, exist_ok=True)
             open(cp, 'wb').write(b)
+            time.sleep(PACE)  # be gentle with the Census site between downloads
     SOURCES.append({'url': url, 'bytes': len(b), 'sha256': hashlib.sha256(b).hexdigest()})
     return b
 
