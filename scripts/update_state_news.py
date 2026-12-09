@@ -20,6 +20,11 @@ FIPS = {'01': 'Alabama', '02': 'Alaska', '04': 'Arizona', '05': 'Arkansas', '06'
         '24': 'Maryland', '25': 'Massachusetts', '26': 'Michigan', '27': 'Minnesota', '28': 'Mississippi', '29': 'Missouri', '30': 'Montana', '31': 'Nebraska', '32': 'Nevada', '33': 'New Hampshire',
         '34': 'New Jersey', '35': 'New Mexico', '36': 'New York', '37': 'North Carolina', '38': 'North Dakota', '39': 'Ohio', '40': 'Oklahoma', '41': 'Oregon', '42': 'Pennsylvania', '44': 'Rhode Island',
         '45': 'South Carolina', '46': 'South Dakota', '47': 'Tennessee', '48': 'Texas', '49': 'Utah', '50': 'Vermont', '51': 'Virginia', '53': 'Washington', '54': 'West Virginia', '55': 'Wisconsin', '56': 'Wyoming'}
+RULES = json.load(open(os.path.join(os.path.dirname(os.path.abspath(sys.argv[0])), 'news_rules.json')))
+NOT_NEWS_SRC = re.compile(RULES['not_news_sources'], re.I)
+NOT_NEWS_TITLE = re.compile(RULES['not_news_titles'], re.I)
+RELEASE = re.compile(RULES['press_release_sources'], re.I)
+RELEASE_TITLE = re.compile(RULES['press_release_titles'], re.I)
 GOV = re.compile(r'legislat|lawmaker|\bgov\.|governor|state senate|state house|assembly|general assembly|\bbill\b|state agency|department of|attorney general|statehouse|capitol|budget|special session', re.I)
 
 
@@ -43,14 +48,15 @@ def state_items(name):
         t, u, src, pub = tag(it, 'title'), tag(it, 'link'), tag(it, 'source'), tag(it, 'pubDate')
         if src and t.endswith(' - ' + src): t = t[:-len(' - ' + src)]
         short = name.replace('District of Columbia', 'D.C.')
-        if re.search(r'wisevoter|newsbreak', src, re.I): continue   # aggregators, not original reporting
+        if NOT_NEWS_SRC.search(src) or NOT_NEWS_TITLE.search(t): continue   # profile, stock-tracker, obituary and aggregator sites (news_rules.json)
         if not u.startswith('https://') or (name.lower() not in t.lower() and short.lower() not in t.lower()) or not GOV.search(t): continue
         k = re.sub(r'\W+', '', t.lower())[:60]
         if k in seen: continue
         seen.add(k)
         try: d = parsedate_to_datetime(pub).astimezone(PT); ds = d.strftime('%b %-d, %Y'); sort = d.timestamp()
         except Exception: ds, sort = '', 0
-        out.append((sort, {'s': (src + ', ' + ds).strip(', '), 't': t[:220], 'u': u}))
+        rel = 'Press release · ' if (RELEASE.search(src) or RELEASE_TITLE.search(t)) else ''
+        out.append((sort, {'s': (rel + src + ', ' + ds).strip(', '), 't': t[:220], 'u': u}))
     out.sort(key=lambda x: -x[0])
     return [x[1] for x in out[:3]]
 
@@ -75,12 +81,16 @@ for fn in os.listdir(os.path.join(ROOT, 'news')):
 n_off = 0
 for slug, doc in O['docs'].items():
     h = heads.get(doc.get('name', ''))
-    if not h: continue
+    if not h:
+        if doc.get('items'):   # older headlines that no longer pass the rules come off
+            doc['items'] = []; doc['updated'] = now_pt.strftime('%b %-d'); n_off += 1
+        continue
     items = []
     for x in h[:2]:
         try: ds = dt.datetime.fromisoformat(x['d'].replace('Z', '+00:00')).astimezone(PT).strftime('%b %-d')
         except Exception: ds = ''
-        items.append({'s': (x.get('s', '') + ', ' + ds).strip(', '), 't': x['t'], 'u': x['u']})
+        rel = 'Press release · ' if x.get('k') == 'release' else ''
+        items.append({'s': (rel + x.get('s', '') + ', ' + ds).strip(', '), 't': x['t'], 'u': x['u']})
     if items:
         doc['items'] = items; doc['updated'] = now_pt.strftime('%b %-d'); n_off += 1
 O['exported'] = S['exported']

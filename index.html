@@ -3668,7 +3668,7 @@ function paintHeadlines(){
     if(!items||!items.length){ if(box) box.remove(); return; }
     if(!box){ box=document.createElement('div'); box.className='wys-hl'; var a=card.querySelector('.wys-news'); (a&&a.parentElement?a.parentElement:card).insertBefore(box,a||null); }
     var sig=JSON.stringify(items.slice(0,2))+LIVE_AT+Math.floor(Date.now()/600000); if(box.dataset.sig===sig) return; box.dataset.sig=sig;
-    box.innerHTML='<div class="k"><span>In the news</span><span>'+(LIVE_AT?((Date.now()-Date.parse(LIVE_AT)<5400000?'live · ':'')+'updated '+esc2(ago(LIVE_AT))):'')+'</span></div><ul>'+items.slice(0,2).map(function(x){ var u=/^https:\/\//.test(x.u||'')?x.u:''; return '<li>'+(u?'<a href="'+esc2(u)+'" target="_blank" rel="noopener">'+esc2(x.t)+'</a>':esc2(x.t))+' <span class="m">'+esc2(x.s||'')+(x.d?' · '+esc2(ago(x.d)):'')+'</span></li>'; }).join('')+'</ul>';
+    box.innerHTML='<div class="k"><span>In the news</span><span>'+(LIVE_AT?((Date.now()-Date.parse(LIVE_AT)<5400000?'live · ':'')+'updated '+esc2(ago(LIVE_AT))):'')+'</span></div><ul>'+items.slice(0,2).map(function(x){ var u=/^https:\/\//.test(x.u||'')?x.u:''; return '<li>'+(u?'<a href="'+esc2(u)+'" target="_blank" rel="noopener">'+esc2(x.t)+'</a>':esc2(x.t))+' <span class="m">'+(x.k==='release'?'Press release · ':'')+esc2(x.s||'')+(x.d?' · '+esc2(ago(x.d)):'')+'</span></li>'; }).join('')+'</ul>';
   });
 }
 var DBN=null, SUBS={}, NSUB=0, FILES={}, STAMP={};

@@ -6,8 +6,14 @@ Usage: python3 -I refresh.py PEOPLE_JSON PREV_DIR OUT_DIR HOUR
   OUT_DIR      where to write news/<ST>.json docs
   HOUR         0-23; state legislators in one of 8 state groups (HOUR % 8) are refreshed this run
 Tier 1 (Congress, governors) is refreshed every run -> news/<ST>.json; legislators -> newsleg/<ST>.json.
-Headlines: Google News RSS search for the exact name plus the state, last 7 days,
-kept only if the headline or source text names the person's last name.
+Headlines: Google News RSS search for the exact name plus the state, last 7 days.
+A headline is kept only if:
+  - it names the person: Congress and governors by last name; state legislators by first name,
+    or by a title such as "Rep." or "Sen." right before the last name (common names otherwise pull in
+    other people, e.g. athletes or obituaries);
+  - its outlet is a news outlet, not a profile, stock-tracker, net-worth or obituary site (scripts/news_rules.json);
+  - it is no more than 7 days old.
+Officials' own releases and party-caucus releases are kept but marked "k": "release" so the page labels them.
 """
 import json, os, re, sys, time, html, urllib.request, urllib.parse
 from email.utils import parsedate_to_datetime
@@ -18,6 +24,62 @@ people = json.load(open(people_path))
 if isinstance(people, dict): people = people.get('rows', people.get('data', {}).get('rows'))
 people = [p if isinstance(p, dict) else dict(zip(['k','name','st','state','tier'], p)) for p in people]
 os.makedirs(out_dir, exist_ok=True)
+STATE_NAMES = {p['name']: p.get('state', '') for p in people}
+RULES = json.load(open(os.path.join(os.path.dirname(os.path.abspath(sys.argv[0])), 'news_rules.json')))
+NOT_NEWS_SRC = re.compile(RULES['not_news_sources'], re.I)
+NOT_NEWS_TITLE = re.compile(RULES['not_news_titles'], re.I)
+RELEASE = re.compile(RULES['press_release_sources'], re.I)
+RELEASE_TITLE = re.compile(RULES['press_release_titles'], re.I)
+CONTEXT = re.compile(RULES['legislative_context'], re.I)
+SPORTS = re.compile(RULES['sports_entertainment_sources'], re.I)
+TITLES = RULES['legislator_titles']
+NOW = datetime.now(timezone.utc)
+
+
+def name_parts(name):
+    parts = re.sub(r'\b(Jr|Sr|II|III|IV)\.?$', '', name.replace('"', ' ')).replace(',', ' ').split()
+    parts = [x for x in parts if not re.fullmatch(r'[A-Z]\.?', x)] or parts
+    return parts[0].lower(), parts[-1].lower()
+
+
+def is_release(item):
+    return bool(RELEASE.search(item.get('s', '')) or RELEASE_TITLE.search(item.get('t', '')))
+
+
+def names_person(name, item, tier):
+    _, last = name_parts(name)
+    t = item.get('t', '').lower()
+    if not re.search(r'\b' + re.escape(last) + r'\b', t):
+        return False
+    if tier == 1:
+        return True
+    if SPORTS.search(item.get('s', '')):
+        return False
+    if re.search(r'\b(' + TITLES + r')\.?\s+' + re.escape(last) + r'\b', t):
+        return True
+    state = STATE_NAMES.get(name, '')
+    if CONTEXT.search(t) or (state and state.lower() in t):
+        return True
+    return is_release(item)
+
+
+def keep(item, name, tier):
+    if not item.get('u', '').startswith('https://'):
+        return False
+    if NOT_NEWS_SRC.search(item.get('s', '')) or NOT_NEWS_TITLE.search(item.get('t', '')):
+        return False
+    if not names_person(name, item, tier):
+        return False
+    try:
+        if (NOW - datetime.fromisoformat(item['d'].replace('Z', '+00:00'))).days > 7:
+            return False
+    except Exception:
+        return False
+    if is_release(item) or re.search(r'\b' + re.escape(name_parts(name)[1]) + r'\b', item.get('s', '').lower()):
+        item['k'] = 'release'
+    else:
+        item.pop('k', None)
+    return True
 
 def load_prev(st):
     p = os.path.join(prev_dir, st + '.json')
@@ -32,14 +94,13 @@ def fetch(person):
     url = 'https://news.google.com/rss/search?q=' + urllib.parse.quote(q) + '&hl=en-US&gl=US&ceid=US:en'
     req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
     raw = urllib.request.urlopen(req, timeout=20).read().decode('utf-8', 'replace')
-    last = person['name'].replace(' Jr.', '').replace(' Sr.', '').split()[-1].lower()
     out = []
     for item in re.findall(r'<item>(.*?)</item>', raw, re.S):
         def tag(t):
             m = re.search(r'<%s[^>]*>(.*?)</%s>' % (t, t), item, re.S)
             return html.unescape(re.sub(r'<!\[CDATA\[|\]\]>', '', m.group(1))).strip() if m else ''
         title, link, src, pub = tag('title'), tag('link'), tag('source'), tag('pubDate')
-        if not link.startswith('https://') or last not in title.lower():
+        if not link.startswith('https://'):
             continue
         if src and title.endswith(' - ' + src):
             title = title[: -len(' - ' + src)]
@@ -47,7 +108,9 @@ def fetch(person):
             iso = parsedate_to_datetime(pub).astimezone(timezone.utc).strftime('%Y-%m-%dT%H:%MZ')
         except Exception:
             iso = ''
-        out.append({'t': title[:220], 'u': link, 's': src[:80], 'd': iso})
+        item = {'t': title[:220], 'u': link, 's': src[:80], 'd': iso}
+        if keep(item, person['name'], person['tier']):
+            out.append(item)
     out.sort(key=lambda x: x['d'], reverse=True)
     return out[:3]
 
@@ -67,6 +130,13 @@ for p in due:
     except Exception:
         fail += 1
     time.sleep(0.15)
+# re-check every saved headline (including ones from earlier runs) against the same rules
+for data, tier in ((prev1, 1), (prev2, 2)):
+    for st, ppl in data.items():
+        for name in list(ppl):
+            ppl[name] = [x for x in ppl[name] if keep(x, name, tier)][:2]
+            if not ppl[name]:
+                del ppl[name]
 for sub, data in ((('newsleg', prev2),) if hour < 0 else (('news', prev1), ('newsleg', prev2))):
     os.makedirs(os.path.join(out_dir, sub), exist_ok=True)
     for st, ppl in data.items():
