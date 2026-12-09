@@ -1,0 +1,36 @@
+name: Source check (state and local data feeds)
+
+# Test-branch only: confirms the free feeds the state + local plan relies on answer from GitHub's runners.
+# Reads public pages only; writes nothing.
+on:
+  push:
+    branches: [state-local]
+    paths: [.github/workflows/sources_probe.yml]
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Open States bulk votes listing
+        run: |
+          curl -sSL -m 30 https://open.pluralpolicy.com/data/session-csv/ -o s.html -w 'HTTP %{http_code} %{size_download} bytes\n' || true
+          grep -o 'https://data.openstates.org/csv/[^"]*' s.html | head -5 || true
+          echo "zip links: $(grep -o 'https://data.openstates.org/csv/[^"]*zip' s.html | sort -u | wc -l)"
+          z=$(grep -o 'https://data.openstates.org/csv/[^"]*/WY[^"]*zip' s.html | head -1)
+          echo "sample: $z"
+          if [ -n "$z" ]; then curl -sSL -m 60 "$z" -o wy.zip && unzip -l wy.zip | head -20 && unzip -o -q wy.zip && f=$(find . -name '*vote_people.csv' | head -1) && head -3 "$f" && wc -l "$f"; fi
+      - name: Legistar (city and county councils)
+        run: |
+          for c in lacity chicago seattle maricopa; do
+            echo "$c persons: $(curl -s -m 30 "https://webapi.legistar.com/v1/$c/persons?\$top=3" | head -c 300)"
+            echo "$c votes sample: $(curl -s -m 30 "https://webapi.legistar.com/v1/$c/events?\$top=1&\$orderby=EventDate%20desc" | head -c 300)"
+          done
+      - name: Center for Effective Lawmaking (state scores page)
+        run: |
+          curl -sSL -m 30 https://thelawmakers.org/ -o cel.html -w 'HTTP %{http_code}\n' || true
+          grep -io 'href="[^"]*sles[^"]*"' cel.html | head -10 || true
