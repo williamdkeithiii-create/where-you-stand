@@ -7,7 +7,8 @@ Sources (official only):
           https://www.senate.gov/legislative/LIS/roll_call_votes/vote<congress><session>/vote_<congress>_<session>_<NNNNN>.xml
           https://www.senate.gov/general/contact_information/senators_cfm.xml (bioguide ids)
 A roll is only added if every recorded vote is matched to one member and the counts equal the official totals.
-Waits (writes nothing) after a new Congress starts until scripts/build_roster.py has switched the roster; then counts restart.
+Waits (writes nothing) after a new Congress starts (noon Eastern, Jan 3 of odd years) until scripts/build_roster.py has switched
+the roster; then counts restart. Roll calls that are not yea/nay votes (the Election of the Speaker) are skipped.
 """
 import json, os, re, sys, time, unicodedata, urllib.request
 from datetime import datetime, timezone, date
@@ -16,7 +17,6 @@ ROOT = sys.argv[1] if len(sys.argv) > 1 else '.'
 CONG_F = os.path.join(ROOT, 'data', 'congress.json')
 ROLLS_F = os.path.join(ROOT, 'data', 'rolls.json')
 UA = {'User-Agent': 'WhereYouStand/1.0 (nonpartisan voter guide; contact via GitHub)'}
-NOW = datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
 MAX_PER_RUN = 25
 
 
@@ -53,9 +53,17 @@ def num(x):
     except Exception: return 0
 
 
-TODAY = date.today()
-CONG = 1 + (TODAY.year - 1789) // 2 - (1 if TODAY.year % 2 == 1 and TODAY < date(TODAY.year, 1, 3) else 0)
-SESS = 1 if TODAY.year % 2 == 1 else 2
+# The clock (WYS_NOW=2027-01-03T18:00Z overrides it, for tests). A Congress starts at noon Eastern (17:00 UTC) on Jan 3 of an
+# odd year; its 1st session is that year, its 2nd session the next year and on until noon Jan 3 of the year after (so Jan 1-3, 2027
+# still belong to the 119th Congress, 2nd session).
+_now = os.environ.get('WYS_NOW')
+NOWDT = datetime.fromisoformat(_now.replace('Z', '+00:00')) if _now else datetime.now(timezone.utc)
+if NOWDT.tzinfo is None: NOWDT = NOWDT.replace(tzinfo=timezone.utc)
+NOW = NOWDT.strftime('%Y-%m-%dT%H:%M:%SZ')
+CONG = 1 + (NOWDT.year - 1789) // 2
+if NOWDT < datetime(1789 + 2 * (CONG - 1), 1, 3, 17, 0, tzinfo=timezone.utc):
+    CONG -= 1
+SESS = 1 if NOWDT.year == 1789 + 2 * (CONG - 1) else 2
 _m = re.search(r'/\*CONG-NUM:(\d+)\*/', open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read())
 if _m and int(_m.group(1)) != CONG:
     print(json.dumps({'waiting': 'the %dth Congress has started; votes resume once the roster switches (scripts/build_roster.py)' % CONG}))
@@ -68,7 +76,7 @@ out = {'house_new': [], 'senate_new': [], 'skipped': []}
 
 # ---------------- House ----------------
 attH = docs['att_H']['data']
-year = datetime.now(timezone.utc).year
+year = NOWDT.year
 if int(attH.get('yr') or str(attH.get('to') or year)[:4]) < year:   # roll numbers restart each January
     attH['rolls_prev'] = attH.get('rolls_prev', 0) + len(attH.get('rolls', [])); attH['rolls'] = []
 attH['yr'] = year
@@ -80,7 +88,10 @@ while added < MAX_PER_RUN:
     st, x = get('https://clerk.house.gov/evs/%d/roll%03d.xml' % (year, n))
     if st != 200 or '<rollcall-vote>' not in x:
         break
-    tot = re.search(r'<totals-by-vote>(.*?)</totals-by-vote>', x, re.S).group(1)
+    tm = re.search(r'<totals-by-vote>(.*?)</totals-by-vote>', x, re.S)
+    if not tm:   # e.g. the Election of the Speaker on Jan 3 (votes are names, totals by candidate): not a yea/nay roll call
+        out['skipped'].append('H-%d not a yea/nay vote (%s)' % (n, tag(x, 'vote-question') or 'no totals')); n += 1; continue
+    tot = tm.group(1)
     T = {'Y': num(tag(tot, 'yea-total')), 'N': num(tag(tot, 'nay-total')), 'P': num(tag(tot, 'present-total')), 'NV': num(tag(tot, 'not-voting-total'))}
     v = {}
     for m in re.finditer(r'<recorded-vote>\s*<legislator name-id="([A-Z0-9]+)"[^>]*>.*?</legislator>\s*<vote>(.*?)</vote>', x, re.S):
