@@ -23,8 +23,9 @@ Method:
   then simplified together (shared borders stay shared, so no gaps or overlaps between neighbours), and parts under
   half a square pixel are dropped.
 --check CO builds an unchanged state the same way, picks the simplification that gives it the page's level of detail, and
-compares it with the page's current shapes (overlap of each district and distance between label points). The run stops without writing if the check fails or any state's district count
-does not match its apportionment.
+compares it with the page's current shapes: each district must overlap the page's by 85% or have its border within 1 px
+of the page's on average (small city districts), labels within 4 px, and the overlap must average 92%. The run stops
+without writing if the check fails or any state's district count does not match its apportionment.
 Needs geopandas, pyogrio and shapely 2.1+ (pip install geopandas pyogrio shapely).
 """
 import json, os, sys, time
@@ -184,11 +185,15 @@ def check(states, bef, page_cds):
         a, b = from_path(v['d']), from_path(old['d'])
         iou = a.intersection(b).area / max(a.union(b).area, 1e-9)
         dist = ((v['c'][0] - old['c'][0]) ** 2 + (v['c'][1] - old['c'][1]) ** 2) ** .5
-        worst.append((round(iou, 3), cid, round(dist, 1)))
-        if iou < 0.85 or dist > 4: bad.append('%s overlap %.2f, label %.1f px apart' % (cid, iou, dist))
+        # how far the border sits from the page's on average (px): area that differs / border length. Small city
+        # districts (a dozen px across) lose overlap from sub-pixel differences alone, so either test may pass.
+        off = a.symmetric_difference(b).area / max(b.length, 1e-9)
+        worst.append((round(iou, 3), cid, round(dist, 1), round(off, 2)))
+        if (iou < 0.85 and off > 1.0) or dist > 4:
+            bad.append('%s overlap %.2f, border %.2f px off on average, label %.1f px apart' % (cid, iou, off, dist))
     worst.sort()
     mean = sum(w[0] for w in worst) / max(len(worst), 1)
-    print('  check: simplified %s at %.2f px (%d points, page has %d); districts %d, mean overlap %.3f, lowest %s'
+    print('  check: simplified %s at %.2f px (%d points, page has %d); districts %d, mean overlap %.3f, lowest (overlap, id, label px, border px) %s'
           % (how, tol, npts(mine), target, len(worst), mean, worst[:4]), flush=True)
     if mean < 0.92: bad.append('average overlap %.3f is under 0.92' % mean)
     return bad, mean, (how, tol)
