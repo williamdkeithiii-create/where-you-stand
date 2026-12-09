@@ -387,7 +387,7 @@ path.cd.sel{stroke:var(--you);stroke-width:1.6}
 </style>
 
 <header class="bar">
-  <span class="brand"><img class="mark" src="icons/mark.svg" width="22" height="22" alt="">Where You Stand<span class="tagline"> · Grades, not sides.</span></span>
+  <span class="brand"><img class="mark" src="icons/mark.svg" width="22" height="22" alt="">Where You Stand<span class="tagline"><span class="tg-dot"> · </span>Grades, not sides.</span></span>
   <span class="stat">Officials tracked <b id="sTracked">0</b></span>
   <span class="stat">With real records <b id="sReal">0</b></span>
   <span class="stat">Party labels <b>Off</b></span>
@@ -833,11 +833,12 @@ html.wys-lock{overflow:hidden}
 .cg-h2s{font-size:.6em;font-weight:600;letter-spacing:.08em;text-transform:uppercase;opacity:.6;margin-left:8px}
 .cm-tag{font-size:10.5px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:0 0 6px}
 .brand .tagline{font-weight:400;opacity:.6;text-transform:none;letter-spacing:.02em}
-@media (max-width:640px){.brand .tagline{display:none}}
+@media (max-width:640px){.brand{flex-wrap:wrap;row-gap:1px}.brand .tagline{display:block;flex-basis:100%;padding-left:30px;font-size:12px;letter-spacing:.02em}.brand .tg-dot{display:none}}
+@media (max-width:380px){.wys-me{font-size:11px!important;padding:6px 9px!important;gap:5px!important}}
 /* v19 visual home (light + dark blend) */
 #wysHome{display:none}
 html.wh-on #wysHome{display:block}
-html.wh-on .wrap>:not(#wysHome):not(#wysReviews):not(#wysReentry):not(#wysSdoh):not(#wysResLbl):not(#wysFoot){display:none!important}
+html.wh-on .wrap>:not(#wysHome):not(#topicNews):not(#wysReviews):not(#wysReentry):not(#wysSdoh):not(#wysResLbl):not(#wysFoot){display:none!important}
 html.wh-on header.bar .stat,html.wh-on .mr-nav{display:none!important}
 html.wh-on body{background:#f4f2ec}
 html.wh-on header.bar{background:#f4f2ec;border-color:#e3dfd5}
@@ -1282,7 +1283,7 @@ async function loadZip(){
 }
 // runs: each entry starts a run of ZIP areas sharing the same districts
 let ZPFX=null; const ZPFX_S='00672,00772,00878,00972,01025,01125,01225,01325,01425,01525,01625,01725,01825,01925,02025,02125,02225,02325,02425,02525,02625,02725,0282544,02944,03033,03133,03233,03333,03433,0352333,03633,03733,03833,03923,04023,04123,04223,04323,04423,04523,04623,04723,04823,04923,05050,05150,05250,05350,05450,05650,05750,05850,05950,06009,06109,06209,0630936,06409,06509,06609,06709,06809,06909,07034,07134,07234,07334,07434,07534,07634,07734,07834,07934,08034,08134,08234,08334,08434,08534,08634,08734,08834,08934,10036,10136,10236,10336,10436,10536,10636,10736,10836,10936,11036,11136,11236,11336,11436,11536,11636,11736,11836,11936,12036,12136,12236,12336,12436,12536,12636,12736,12836,12936,13036,13136,13236,13336,13436,13536,13636,13736,13836,13936,14036,14136,14236,14336,14436,14536,14636,14736,14836,14936,15042,15142,15242,15342,15442,15542,15642,15742,15842,15942,16042,16142,16242,16342,16442,16542,16642,16742,16842,16942,17042,17142,17242,17342,17442,17542,17642,17742,17842,17942,18042,18142,18242,18342,18442,18542,18642,18742,18842,18942,19042,19142,19342,19442,19542,19642,19710,19810,1991024,20011,2015154,20211,20311,20411,20511,20624,20724,20824,20924,21024,21124,21224,21424,21524,21624,21724,2181024,2191024,22051,22151,22251,22351,22451,22551,22651,22751,22851,22951,23051,23151,23251,23351,23451,23551,23651,23751,23851,23951,24051,24151,24251,24351,24451,24551,2465154,24754,24854,24954,25054,25154,25254,25354,25454,25554,25654,25754,25854,25954,26054,26154,26254,26354,26454,26554,26654,26754,26854,2703751,27137,27237,27337,27437,27537,27637,27737,27837,27937,28037,28137,28237,28337,28437,28537,2863751,28737,28837,28937,29045,29145,29245,29345,29445,29545,29645,29745,29845,29945,30013,3010113,30213,30313,30413,30513,30613,3071347,30813,30913,31013,31213,31313,31413,31513,31613,31713,31813,31913,32012,32112,32212,32312,32412,32512,32612,32712,32812,32912,33012,33112,33312,33412,33512,33612,33712,33812,33912,34112,34212,34412,34612,34712,34912,35001,35101,35201,35401,35501,35601,35701,35801,35901,36001,36101,36201,36301,36401,36501,36601,36701,3680113,36901,37047,37147,37247,37347,37447,3764751,3774751,37847,37947,3802147,38147,38247,3832847,38447,3852147,38628,3870528,3880128,38928,39028,39128,39228,39328,39428,39528,39628,39728,39813,40021,40121,40221,40321,40421,40521,40621,40721,40821,4092147,41021,41121,41221,41321,41421,41521,41621,41721,41821,42021,42121,4222147,42321,42421,42521,4262147,42721,43039,43139,43239,43339,43439,43539,43639,43739,43839,43939,44039,44139,44239,44339,44439,44539,44639,44739,44839,44939,45039,45139,45239,45339,45439,45539,45639,45739,45839,46018,46118,46218,46318,46418,46518,46618,46718,46818,46918,47018,47118,47218,47318,47418,47518,47618,47718,47818,47918,48026,48126,48226,48326,48426,48526,48626,48726,48826,48926,49026,49126,49226,49326,49426,49526,49626,49726,49826,49926,50019,50119,50219,50319,50419,50519,50619,50719,50819,5101946,51119,51219,5131927,51419,5151931,5161929,52019,52119,52219,52319,52419,5251929,5261929,52719,52819,53055,53155,53255,53455,53555,53755,53855,53955,54055,54155,54255,54355,54455,5452655,54655,54755,54855,54955,55027,55127,55327,55427,55627,55727,55827,55927,5601927,5612746,5622746,56327,56427,56527,56627,5672738,570192746,57146,5723846,57346,5743846,57546,5763846,57730314656,580273846,58138,5822738,58338,5843846,5853846,586303846,58738,58838,59030,59130,5923038,59330,59430,59530,59630,59730,5981630,59930,60017,60117,60217,60317,60417,60517,60617,60717,60817,60917,61017,61117,61217,61317,61417,61517,61617,61717,61817,61917,62017,62217,62317,62417,62517,62617,62717,62817,62917,63029,63129,63329,63429,63529,6361729,63729,63829,63929,64029,64129,64429,64529,64629,64729,64829,65029,65129,65229,65329,65429,65529,65629,6570529,65829,66020,66120,66220,66420,6652031,66620,66720,66820,6692031,67020,67120,67220,67320,67420,67520,67620,67720,67820,67920,68031,68131,6832031,6842031,68531,68631,6873146,68831,6892031,6902031,6910831,6923146,6933146,70022,70122,70322,70422,70522,70622,70722,70822,71022,71122,71222,71322,71422,71605,7170522,71805,7190540,72005,72105,72205,7230547,72405,72505,7260529,72705,72805,72905,73040,73140,73440,73540,73640,73740,73840,7394048,74040,74140,74340,74440,74540,74640,74740,74840,74940,75048,75148,75248,75348,75448,7550548,75648,75748,75848,75948,76048,76148,76248,76348,76448,76548,76648,76748,76848,76948,77048,77248,77348,77448,77548,77648,77748,77848,77948,78048,78148,78248,78348,78448,78548,78648,78748,78848,78948,79048,79148,79248,79348,79448,79548,79648,79748,7983548,7993548,80008,80108,80208,80308,80408,80508,80608,8070831,80808,80908,81008,8110835,81208,8130849,81408,81508,81608,820083156,82156,82256,82356,82456,82556,82656,8274656,8283056,8294956,83056,8311656,83216,8331649,8341656,83516,83616,83716,8381653,8403249,84149,84349,84449,8450449,84649,84749,85004,85104,85204,85304,85504,85604,85704,85904,8600449,86304,86404,865043549,87035,87135,8730435,87435,87535,87735,87835,87935,88035,88135,88235,88335,8843548,8900632,89132,89332,894063241,89532,89732,8981632,90006,90206,90306,90406,90506,90606,90706,90806,91006,91106,91206,91306,91406,91506,91606,91706,91806,91906,92006,92106,92206,92306,92406,92506,92606,92706,92806,93006,93106,93206,93306,93406,93506,93606,93706,93906,94006,94106,94306,94406,94506,94606,94706,94806,94906,95006,95106,95206,95306,95406,95506,95606,95706,95806,95906,96006,96106,9671560,96815,9696669,97041,97141,97241,97341,97441,97541,9760641,97741,97841,9791641,98053,98153,98253,98353,98453,98553,98653,98853,98953,9901653,9911653,99253,9934153,99453,99502,99602,99702,99802,99902';
-function zipLook(X,z){const n=+z, o={};
+function zipLook(X,z){const n=+z, o={}; if(n<501||n>99950) return null; /* no US ZIP is below 00501 or above 99950 */
   for(const k in X){const {K,V}=X[k]; let lo=0,hi=K.length-1,f=-1; while(lo<=hi){const mid=(lo+hi)>>1; if(K[mid]<=n){f=mid;lo=mid+1}else hi=mid-1;} if(f>=0) o[k]=V[f];}
   if(!o.CD) return null; const st=o.CD[0].slice(0,2);
   /* Guard: the run table maps every number to the run before it, so a ZIP that is not a real residential ZIP area could borrow a neighbor's state.
@@ -1641,10 +1642,10 @@ decorateOfficialNews();
   try{
     const db=await window.WYS_DB(); if(!db) return;
     const st=await db.collection('state').get();
-    const nn={}; st.docs.forEach(d=>{const x=d.data()||{}; nn[d.id]=x.items||[]; if(x.updated) NEWS_UPDATED=x.updated;});
+    const nn={}; st.docs.forEach(d=>{const x=d.data()||{}; nn[d.id]=(window.fresh7?window.fresh7(x.items):x.items)||[]; if(x.updated) NEWS_UPDATED=x.updated;});
     NEWS=nn;
     const of=await db.collection('official').get();
-    const oo={}; of.docs.forEach(d=>{const x=d.data()||{}; if(x.name){ oo[x.name]=x.items||[]; if(x.updated) OFFNEWS_UPDATED=x.updated;}});
+    const oo={}; of.docs.forEach(d=>{const x=d.data()||{}; if(x.name){ oo[x.name]=(window.fresh7?window.fresh7(x.items):x.items)||[]; if(x.updated) OFFNEWS_UPDATED=x.updated;}});
     OFFNEWS=oo;
     renderNews(); decorateOfficialNews();
   }catch(e){}
@@ -3415,8 +3416,14 @@ const ME=(()=>{
     try{ const c=window.claude; if(c&&c.use){ const [u,db]=await Promise.all([c.use('user'),c.use('db')]);
       if(u&&db&&typeof u.id==='function'){ const id=await u.id(); if(id){ ref=db.collection('data/users/'+id).doc('profile'); where='account';
         try{ const s=await ref.get(); const x=s&&(s.exists===false?null:(s.data?s.data():s)); if(x&&x.v===1){ P={...DEFP,...x}; saveLocal(); } else if(l&&l.done){ save(); } }catch(e){} } } } }catch(e){}
+    try{ await recheckDist(); }catch(e){}
     paintChip(); markFollows(); ping(); 
     tryAlerts(); }
+  /* District lines can change with a new Congress (scripts/build_roster.py swaps in the new ZIP table on Jan 3):
+     re-check a saved district against the saved ZIP once per ZIP table, and keep it if it is still one of the ZIP's districts. */
+  async function recheckDist(){ if(!P.zip||typeof loadZip!=='function') return; const fp=ZIPB64.length+':'+ZIPB64.slice(-12); if(P.zv===fp) return;
+    const h=zipLook(await loadZip(),P.zip); const L=h&&h.CD?[...new Set(h.CD.map(g=>/98$/.test(g)?g.slice(0,2)+'00':g))].filter(g=>VACANT[g]||CONGO.some(o=>o.chamber==='H'&&o.g===g)):[];
+    P.zv=fp; if(L.length&&!L.includes(P.g)){ P.g=L[0]; P.st=stOfG(L[0])||P.st; } save(); }
   const isF=k=>P.follows.includes(k);
   function toggle(k){ const i=P.follows.indexOf(k); if(i>=0) P.follows.splice(i,1); else P.follows.push(k); save(); markFollows(); paintChip(); try{ ticker(); }catch(e){} }
   function markFollows(){ document.querySelectorAll('[data-follow]').forEach(b=>{ const on=isF(b.dataset.follow); b.setAttribute('aria-pressed',String(on)); b.textContent=on?'★ Following':'☆ Follow'; }); }
@@ -3641,6 +3648,16 @@ if(home&&home.nextSibling) wrap.insertBefore(s,home.nextSibling); else wrap.appe
 <style>
 .wys-news{display:inline-flex;align-items:center;gap:4px;margin-top:6px;min-height:32px;padding:0 12px;border-radius:16px;border:1px solid currentColor;font-size:12px;text-decoration:none;opacity:.85;width:max-content}
 .wys-news:hover{opacity:1}
+#topicNews{box-sizing:border-box;width:100%;max-width:var(--wh-w,1100px);margin:0 auto 24px;padding:18px;border-radius:18px;border:1px solid #e3dfd5;background:#fff;color:#14181f}
+#topicNews h2{margin:0 0 2px;font-size:22px}#topicNews .tn-sub{margin:0 0 14px;font-size:13px;opacity:.75}
+#topicNews .tn-i{margin:0 0 16px}
+#topicNews .tn-n{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#0f3d2a;font-weight:700;margin:0 0 6px}
+#topicNews ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+#topicNews li{border:1px solid #e3dfd5;border-radius:12px;padding:10px 12px;font-size:14px;line-height:1.4}
+#topicNews li a{color:inherit;text-decoration:none;font-weight:600}#topicNews li a:hover{text-decoration:underline}
+#topicNews .m{display:block;font-size:12px;opacity:.7;margin-top:3px}
+#topicNews .tn-note{margin:0;font-size:12px;opacity:.7;line-height:1.45}
+#topicNews .tn-go{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:22px;background:#0f3d2a;color:#eafff4;border:0;font-weight:600;font-size:14px;cursor:pointer}
 .wys-hl{margin:8px 0 0;padding:8px 10px;border-radius:8px;border:1px solid rgba(128,128,128,.35);font-size:12.5px;line-height:1.4}
 .wys-hl .k{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 8px;white-space:nowrap;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;opacity:.7;margin-bottom:4px}
 .wys-hl a{color:inherit;text-decoration:underline;text-underline-offset:2px}.wys-hl .m{opacity:.65;font-size:11.5px}
@@ -3666,11 +3683,14 @@ function link(name,place){
 }
 var ABBR={}; Object.keys(STN).forEach(function(k){ ABBR[STN[k]]=k; });
 var LIVE={}, LIVE_AT='';
+/* Never show a headline older than 7 days, even if an update is late. */
+function fresh7(L){ return (L||[]).filter(function(x){ var t=x&&x.d?Date.parse(x.d):NaN; return isNaN(t)||Date.now()-t<=7*864e5; }); }
+try{ window.fresh7=fresh7; }catch(e){}
 function ago(iso){ if(!iso) return ''; var m=Math.round((Date.now()-Date.parse(iso))/60000); if(isNaN(m)) return ''; if(m<60) return m+'m ago'; var h=Math.round(m/60); if(h<48) return h+'h ago'; return Math.round(h/24)+'d ago'; }
 function esc2(x){ return String(x).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
 function paintHeadlines(){
   document.querySelectorAll('[data-news-key]').forEach(function(card){
-    var items=LIVE[card.dataset.newsKey]; var box=card.querySelector('.wys-hl');
+    var items=fresh7(LIVE[card.dataset.newsKey]); var box=card.querySelector('.wys-hl');
     if(!items||!items.length){ if(box) box.remove(); return; }
     if(!box){ box=document.createElement('div'); box.className='wys-hl'; var a=card.querySelector('.wys-news'); (a&&a.parentElement?a.parentElement:card).insertBefore(box,a||null); }
     var sig=JSON.stringify(items.slice(0,2))+LIVE_AT+Math.floor(Date.now()/600000); if(box.dataset.sig===sig) return; box.dataset.sig=sig;
@@ -3748,21 +3768,22 @@ html.wh-on .wys-re .re-vote,html.wh-on .wys-re .re-p,html.wh-on .wys-re .re-need
 try{ if(!document.documentElement.lang) document.documentElement.lang='en'; }catch(e){}
 /* Help after prison: voting rights, who decides, your officials, a letter.
    Voting rules: U.S. DOJ "Guide to State Voting Rules That Apply After a Criminal Conviction" (current through Sept 2024),
-   checked against state election offices and updated for 2024-2026 changes (NE, MO, TN, OK, VA). Checked Dec 2026. */
+   checked against state election offices, the Brennan Center map (Aug. 28, 2026) and 2026 news, and updated for 2024-2026 changes
+   (NE, MO, TN, OK, AL, ID, VA; Virginia's amendment takes effect Jan. 1, 2027). Checked Dec 9, 2026. */
 var VR={
-AL:['V','Only felonies on Alabama’s “moral turpitude” list take away the vote. A few are permanent, some need a pardon from the Board of Pardons and Paroles, and for the rest you can apply for a Certificate of Eligibility to Register to Vote (CERV) after your sentence.'],
+AL:['V','Only felonies on Alabama’s “moral turpitude” list take away the vote. A few, like murder, rape, treason and crimes against children, need a pardon. For the rest, once your sentence is done and fines, fees and restitution are paid, apply to the Board of Pardons and Paroles for a Certificate of Eligibility to Register to Vote (CERV).'],
 AK:['C','A felony involving moral turpitude takes away the vote until the full sentence is done, including probation and parole. Show proof of unconditional discharge when you register.'],
 AZ:['V','First felony: the vote comes back automatically after the full sentence and any restitution. Two or more felonies: after your sentence, apply to the Superior Court in your county.'],
 AR:['C','The vote comes back after the full sentence, including probation, parole, and paying fines, fees and restitution. You must show proof when you register.'],
 CA:['R','You can’t vote only while serving a felony prison term. On parole or probation you can vote. Register again after release.'],
 CO:['R','You can’t vote only while in prison or jail for a felony. You can vote on parole or probation; eligibility returns the day you’re released.'],
 CT:['R','You can’t vote only while incarcerated for a felony; register once released. Election-crime convictions must finish probation and parole first.'],
-DE:['C','The vote comes back after prison, probation and parole, even if fines or restitution are still owed. Murder, manslaughter (except vehicular), bribery or abuse of office, and sexual offenses need a pardon.'],
+DE:['C','The vote comes back after prison, probation and parole, even if fines or restitution are still owed. Murder, manslaughter (except vehicular), bribery or abuse of office, and sexual offenses need a pardon. Some election crimes take away the vote for 10 years.'],
 DC:['N','A conviction never takes away your right to vote, even while in prison.'],
 FL:['C','The vote comes back after the full sentence: prison, parole or probation, and all fines, fees, costs and restitution. Murder or a sexual offense requires the State Clemency Board.'],
 GA:['C','The vote comes back after the full sentence, including probation, parole and fines. Restitution, court costs and probation fees don’t affect it.'],
 HI:['R','You can’t vote only while imprisoned for a felony. You can vote on probation or parole.'],
-ID:['C','The vote comes back after the full sentence, including probation and parole.'],
+ID:['C','The vote comes back after the full sentence, including probation and parole. Treason, in Idaho or any other state, keeps you from voting even after your sentence.'],
 IL:['R','You can’t vote only while serving time in prison, jail or work release. It returns on release, including parole. Register again.'],
 IN:['R','You can’t vote only while in prison after a conviction. Register again after release.'],
 IA:['C','The vote comes back automatically when you discharge your sentence (Executive Order 7). Homicide crimes (Iowa Code chapter 707) must apply to the Governor.'],
@@ -3775,9 +3796,9 @@ MA:['R','You can’t vote only while incarcerated for a felony.'],
 MI:['R','You can’t vote only while serving a sentence in jail or prison.'],
 MN:['R','You can’t vote only while incarcerated for a felony.'],
 MS:['V','Only certain Mississippi crimes (such as murder, rape, bribery, theft, arson, forgery, robbery and carjacking) take away the vote, and only a pardon or an act of the Legislature restores it. Federal and out-of-state convictions don’t count.'],
-MO:['V','Since Aug. 28, 2026, for most felonies the vote comes back after prison, even on probation or parole. Eleven listed offenses still need the full sentence. You also can’t vote while jailed for a misdemeanor.'],
+MO:['V','Since Aug. 28, 2026, for most felonies the vote comes back after prison, even on probation or parole. Eleven listed offenses, such as murder, serious assault and sex crimes, still need the full sentence. Election crimes need a pardon. You also can’t vote while jailed for a misdemeanor.'],
 MT:['R','You can’t vote only while incarcerated for a felony.'],
-NE:['C','The vote comes back right after the full sentence, including parole and probation. The old two-year wait ended in 2024.'],
+NE:['C','The vote comes back right after the full sentence, including parole and probation. The old two-year wait ended in 2024. Treason needs a pardon.'],
 NV:['R','You can’t vote only while incarcerated for a felony.'],
 NH:['R','You can’t vote only while imprisoned for a felony. Treason, bribery or election-law crimes: only the New Hampshire Supreme Court can restore it.'],
 NJ:['R','You can’t vote only while incarcerated for a felony.'],
@@ -3794,16 +3815,16 @@ SC:['C','The vote comes back after the full sentence, including probation and pa
 SD:['C','For a felony after July 1, 2012, the vote comes back after the full sentence, including probation, parole, fines and fees. Earlier convictions follow older rules; check with the state.'],
 TN:['V','Some felonies, depending on the date, are permanent. Others need a court order after the sentence, with no restitution owed and 12 months of following child-support orders (2026 law).'],
 TX:['C','The vote comes back after the full sentence, including prison, parole, supervision or probation, or with a pardon.'],
-UT:['R','You can’t vote only while incarcerated for a felony, election crime or treason.'],
+UT:['R','You can’t vote only while incarcerated for a felony. An election crime or treason keeps you from voting until your rights are restored.'],
 VT:['N','A conviction never takes away your right to vote, even while in prison.'],
-VA:['V','Under a January 2026 federal court ruling, only certain felonies take away the vote; others return on release. Disqualifying felonies need the Governor’s restoration. Voters approved a constitutional amendment on Nov. 3, 2026 to restore the vote on release; state law changes are expected in January 2027.'],
+VA:['R','Starting Jan. 1, 2027, you can’t vote only while in prison for a felony. The vote comes back on release, under the amendment voters approved on Nov. 3, 2026. Until then, murder or manslaughter needs the Governor’s restoration; people with other felonies can vote once released.'],
 WA:['R','You can’t vote only while incarcerated for a felony.'],
 WV:['C','The vote comes back after the full sentence, including prison, probation and parole.'],
 WI:['C','The vote comes back after the full sentence, including probation, parole or extended supervision.'],
 WY:['V','Some violent felonies need a governor’s pardon. A first nonviolent Wyoming felony finished after Jan. 1, 2010: automatic. Federal, out-of-state, or earlier: apply to the Wyoming Department of Corrections.']
 };
 var CAT={N:'Never loses the vote',R:'Vote returns on release',C:'Vote returns after full sentence',V:'Depends on the conviction'};
-var DOC={AL:'https://www.doc.alabama.gov/',AK:'https://doc.alaska.gov/',AZ:'https://corrections.az.gov/',AR:'https://doc.arkansas.gov/',CA:'https://www.cdcr.ca.gov/',CO:'https://cdoc.colorado.gov/',CT:'https://portal.ct.gov/doc',DE:'https://doc.delaware.gov/',DC:'https://doc.dc.gov/',FL:'https://www.fdc.myflorida.com/',GA:'https://gdc.georgia.gov/',HI:'https://dcr.hawaii.gov/',ID:'https://www.idoc.idaho.gov/',IL:'https://idoc.illinois.gov/',IN:'https://www.in.gov/idoc/',IA:'https://doc.iowa.gov/',KS:'https://www.doc.ks.gov/',KY:'https://corrections.ky.gov/',LA:'https://doc.la.gov/',ME:'https://www.maine.gov/corrections/',MD:'https://dpscs.maryland.gov/',MA:'https://www.mass.gov/orgs/massachusetts-department-of-correction',MI:'https://www.michigan.gov/corrections',MN:'https://mn.gov/doc/',MS:'https://www.mdoc.ms.gov/',MO:'https://doc.mo.gov/',MT:'https://cor.mt.gov/',NE:'https://corrections.nebraska.gov/',NV:'https://doc.nv.gov/',NH:'https://www.corrections.nh.gov/',NJ:'https://www.nj.gov/corrections/',NM:'https://www.cd.nm.gov/',NY:'https://doccs.ny.gov/',NC:'https://www.dac.nc.gov/',ND:'https://www.docr.nd.gov/',OH:'https://drc.ohio.gov/',OK:'https://oklahoma.gov/doc.html',OR:'https://www.oregon.gov/doc/',PA:'https://www.pa.gov/agencies/cor',RI:'https://doc.ri.gov/',SC:'https://www.doc.sc.gov/',SD:'https://doc.sd.gov/',TN:'https://www.tn.gov/correction.html',TX:'https://www.tdcj.texas.gov/',UT:'https://corrections.utah.gov/',VT:'https://doc.vermont.gov/',VA:'https://vadoc.virginia.gov/',WA:'https://doc.wa.gov/',WV:'https://dcr.wv.gov/',WI:'https://doc.wi.gov/',WY:'https://corrections.wyo.gov/'};
+var DOC={AL:'https://www.doc.alabama.gov/',AK:'https://doc.alaska.gov/',AZ:'https://corrections.az.gov/',AR:'https://doc.arkansas.gov/',CA:'https://www.cdcr.ca.gov/',CO:'https://cdoc.colorado.gov/',CT:'https://portal.ct.gov/doc',DE:'https://doc.delaware.gov/',DC:'https://doc.dc.gov/',FL:'https://fdc.myflorida.com/',GA:'https://gdc.georgia.gov/',HI:'https://dcr.hawaii.gov/',ID:'https://www.idoc.idaho.gov/',IL:'https://idoc.illinois.gov/',IN:'https://www.in.gov/idoc/',IA:'https://doc.iowa.gov/',KS:'https://www.doc.ks.gov/',KY:'https://corrections.ky.gov/',LA:'https://doc.la.gov/',ME:'https://www.maine.gov/corrections/',MD:'https://dpscs.maryland.gov/',MA:'https://www.mass.gov/orgs/massachusetts-department-of-correction',MI:'https://www.michigan.gov/corrections',MN:'https://mn.gov/doc/',MS:'https://www.mdoc.ms.gov/',MO:'https://doc.mo.gov/',MT:'https://cor.mt.gov/',NE:'https://corrections.nebraska.gov/',NV:'https://doc.nv.gov/',NH:'https://www.corrections.nh.gov/',NJ:'https://www.nj.gov/corrections/',NM:'https://www.cd.nm.gov/',NY:'https://doccs.ny.gov/',NC:'https://www.dac.nc.gov/',ND:'https://www.docr.nd.gov/',OH:'https://drc.ohio.gov/',OK:'https://oklahoma.gov/doc.html',OR:'https://www.oregon.gov/doc/',PA:'https://www.pa.gov/agencies/cor',RI:'https://doc.ri.gov/',SC:'https://www.doc.sc.gov/',SD:'https://doc.sd.gov/',TN:'https://www.tn.gov/correction.html',TX:'https://www.tdcj.texas.gov/',UT:'https://corrections.utah.gov/',VT:'https://doc.vermont.gov/',VA:'https://vadoc.virginia.gov/',WA:'https://doc.wa.gov/',WV:'https://dcr.wv.gov/',WI:'https://doc.wi.gov/',WY:'https://corrections.wyo.gov/'};
 var NEEDS=[
  ['Housing','State legislators set rules on tenant screening and fund state housing aid. Congress funds HUD programs like Housing Choice Vouchers; local housing authorities set admission rules within federal law.','state,congress'],
  ['Jobs and licenses','State legislators write job-licensing and “ban the box” hiring rules. Congress funds reentry job programs and sets the federal Work Opportunity Tax Credit.','state,congress'],
@@ -3962,7 +3983,7 @@ var HELP=[
  ['Health coverage','Apply for Medicaid, CHIP or a Marketplace plan.','https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/',null,'Apply (HealthCare.gov)','1-800-318-2596',''],
  ['Mental health and addiction','State-licensed treatment near you, including low-cost options.','https://findtreatment.gov/',null,'Find treatment (SAMHSA)','1-800-662-4357',' Free, 24/7'],
  ['Housing and rent','Rental help, public housing and housing counselors.','https://www.hud.gov/topics/rental_assistance',null,'Rental help (HUD)','1-800-569-4287',' Housing counselor'],
- ['Heating, cooling and utility bills','LIHEAP helps pay energy bills. Each state runs its own program.','https://acf.gov/ocs/map/liheap-map-state-and-territory-contact-listing',null,'Your state’s LIHEAP office','1-866-674-6327',' Energy help line'],
+ ['Heating, cooling and utility bills','LIHEAP helps pay energy bills. Each state runs its own program.','https://acf.gov/ocs/data/map/liheap-map-state-and-territory-contact-listing',null,'Your state’s LIHEAP office','1-866-674-6327',' Energy help line'],
  ['Jobs and training','Free job search, training and support at an American Job Center.','https://www.careeronestop.org/LocalHelp/AmericanJobCenters/find-american-job-centers.aspx',function(z){return 'https://www.careeronestop.org/LocalHelp/AmericanJobCenters/find-american-job-centers.aspx?location='+z},'Find a job center'],
  ['Phone and internet','Lifeline lowers the monthly bill for people on SNAP, Medicaid and other programs.','https://www.lifelinesupport.org/',null,'Lifeline (FCC)'],
  ['Legal help','Free civil legal aid for evictions, benefits denials and record clearing.','https://www.lsc.gov/about-lsc/what-legal-aid/i-need-legal-help',null,'Find legal aid'],
@@ -4135,7 +4156,7 @@ html.wh-on .wh{padding-bottom:8px}
 #wysSdoh>summary h2,#wysReentry>summary h2,#wysReviews>h2,#wysReviews h2#rv-h{font-size:16px;font-weight:800;margin:0;line-height:1.3}
 #wysSdoh>summary p,#wysReentry>summary p{font-size:13px;font-weight:500;color:#5b6472;opacity:1;margin:2px 0 0}
 #wysSdoh>summary>div,#wysReentry>summary>div{flex:1}
-html.wh-sub #wysResLbl,html.wh-sub #wysSdoh,html.wh-sub #wysReentry,html.wh-sub #wysReviews,html.wh-sub #wysFoot{display:none!important}
+html.wh-sub #topicNews,html.wh-sub #wysResLbl,html.wh-sub #wysSdoh,html.wh-sub #wysReentry,html.wh-sub #wysReviews,html.wh-sub #wysFoot{display:none!important}
 #wysFoot{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;margin:14px 0 26px;font-size:14px}#wysFoot a{color:#0b6b45;font-weight:700;text-decoration:none;padding:8px 2px}#wysFoot span{width:100%;text-align:center;color:#5b6472;font-size:13px}
 #wysResLbl{box-sizing:border-box;width:100%;max-width:var(--wh-w,980px);margin:18px auto 2px;padding:0 4px;display:flex;flex-direction:column;gap:2px}#wysResLbl .rl-k{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#0b6b45}#wysResLbl .rl-t{font-size:18px;font-weight:700;color:#14181f}#wysResLbl .rl-s{font-size:14px;color:#4b5563}#wysResLbl+#wysSdoh{margin-top:0}
 #wysSdoh .sd-card a{display:inline-block;padding:6px 0}
@@ -4181,7 +4202,7 @@ var RX=[[/^Help near (\d{5})$/,'Help · $1'],[/^Your officials · (.+)$/,'Offici
 function fixNode(n){ var t=n.nodeValue, k=t.trim(); if(!k) return; var v=M[k];
   if(v===undefined){ for(var i=0;i<RX.length;i++){ if(RX[i][0].test(k)){ v=k.replace(RX[i][0],RX[i][1]); break; } } }
   if(v!==undefined&&v!==k) n.nodeValue=t.replace(k,v); }
-function walk(root){ var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:function(n){ var p=n.parentNode; return p&&/^(SCRIPT|STYLE|TEXTAREA|OPTION)$/.test(p.nodeName)?2:1; }}), n; while((n=w.nextNode())) fixNode(n); }
+function walk(root){ var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:function(n){ var p=n.parentNode; return p&&(/^(SCRIPT|STYLE|TEXTAREA|OPTION)$/.test(p.nodeName)||(p.closest&&p.closest('#topicNews,.wys-hl')))?2:1; }}), n; /* headlines and issue names keep their own words */ while((n=w.nextNode())) fixNode(n); }
 var busy=false; function soon(){ if(busy) return; busy=true; setTimeout(function(){ busy=false; walk(document.body); },120); }
 addEventListener('load',function(){ walk(document.body); new MutationObserver(soon).observe(document.body,{childList:true,subtree:true,characterData:false}); });
 })();
@@ -4228,4 +4249,57 @@ html.wh-sub header.bar{display:none!important}
 d.innerHTML='<b>2026 election: archive</b>Voting ended Nov 3, 2026. The members of Congress elected that day are sworn in Jan 3, 2027, and show on Home from then. For every other race and ballot measure, check your state\u2019s <a href="https://www.usa.gov/election-results">official results</a>.';
 var h=R.querySelector('.ph'); if(h&&h.nextSibling) R.insertBefore(d,h.nextSibling); else R.prepend(d);}
 if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',add); else add(); setTimeout(add,2000);})();</script>
+<script>
+/* Your issues in the news: headlines on the issues this person ranks highest.
+   Topic only, never side. data/topics.json is the same file for every visitor;
+   the issues are picked here, on this device, from the quiz and the High marks.
+   Nothing about the visitor is sent anywhere. */
+(function(){
+  var TN=null, wrap=document.querySelector('.wrap'); if(!wrap) return;
+  var card=document.createElement('section'); card.id='topicNews'; card.setAttribute('aria-labelledby','tn-h');
+  card.innerHTML='<h2 id="tn-h">Your issues in the news</h2><p class="tn-sub">By topic, never by side.</p><div id="tnBody"></div>';
+  var home=document.getElementById('wysHome'); if(home&&home.nextSibling) wrap.insertBefore(card,home.nextSibling); else wrap.appendChild(card);
+  var box=document.getElementById('tnBody');
+  function e(x){ return String(x==null?'':x).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
+  function ago(iso){ var m=Math.round((Date.now()-Date.parse(iso))/60000); if(isNaN(m)) return ''; if(m<60) return m+'m ago'; var h=Math.round(m/60); if(h<48) return h+'h ago'; return Math.round(h/24)+'d ago'; }
+  function prof(){ try{ return JSON.parse(localStorage.getItem('wysProfile')||'null')||{}; }catch(_){ return {}; } }
+  /* Which issues: the ones marked High first, then the quiz's strongest answers
+     (strongly agree and strongly disagree count the same), up to three. */
+  function tops(){
+    var out=[], add=function(k){ if(k&&out.indexOf(k)<0&&ISSUES.some(function(i){return i.k===k;})) out.push(k); };
+    if(typeof isSample!=='undefined'&&isSample) return [];
+    ISSUES.forEach(function(i){ if(weights[i.k]===2) add(i.k); });
+    (prof().issues||[]).forEach(add);
+    ISSUES.filter(function(i){ return answers[i.k]!=null&&answers[i.k]!==0; })
+      .sort(function(a,b){ return Math.abs(answers[b.k])-Math.abs(answers[a.k]); })
+      .forEach(function(i){ add(i.k); });
+    return out.slice(0,3);
+  }
+  function render(){
+    var keys=tops();
+    if(!keys.length){
+      box.innerHTML='<p class="tn-note" style="margin:0 0 12px;font-size:14px;opacity:.85">Take the quiz, and the latest headlines on the issues you care about most show up here.</p><button class="tn-go" type="button" id="tnQuiz">Take the quiz</button>';
+      var b=document.getElementById('tnQuiz'); if(b) b.onclick=function(){ var q=document.getElementById('quizBtn'); if(q) q.click(); };
+      return;
+    }
+    if(!TN){ box.innerHTML='<p class="tn-note">Headlines on your issues are on their way.</p>'; return; }
+    var st=prof().st; st=/^[A-Z]{2}$/.test(st||'')?st:'';
+    var html=keys.map(function(k){
+      var iss=ISSUES.filter(function(i){return i.k===k;})[0];
+      var L=(window.fresh7?window.fresh7(TN.topics&&TN.topics[k]):(TN.topics&&TN.topics[k]))||[];
+      L=L.filter(function(x){ return /^https:\/\//.test(x.u||''); });
+      /* Your state's officials first, then the rest of the country. Never by side. */
+      L=L.filter(function(x){return st&&x.st===st;}).slice(0,1).concat(L.filter(function(x){return !(st&&x.st===st);})).slice(0,3);
+      var body=L.length?'<ul>'+L.map(function(x){
+        return '<li><a href="'+e(x.u)+'" target="_blank" rel="noopener">'+e(x.t)+'</a><span class="m">'+e(x.s)+' · '+e(x.n)+(x.st?' ('+e(x.st)+')':'')+(x.d?' · '+e(ago(x.d)):'')+'</span></li>';
+      }).join('')+'</ul>':'<p class="tn-note">No headlines on this issue in the last 7 days.</p>';
+      return '<div class="tn-i"><p class="tn-n">'+e(iss.n)+'</p>'+body+'</div>';
+    }).join('');
+    box.innerHTML=html+'<p class="tn-note">Your answers pick the issues, never the side. Officials from your state come first, then the rest of the country, one story per outlet. Your quiz stays on this device.</p>';
+  }
+  document.addEventListener('wys:profile',render);
+  try{ fetch('data/topics.json',{cache:'no-cache'}).then(function(r){ return r.ok?r.json():null; }).then(function(x){ if(x&&x.topics){ TN=x; render(); } },function(){}); }catch(_){}
+  render();
+})();
+</script>
 </body></html>

@@ -53,10 +53,10 @@ def state_items(name):
         k = re.sub(r'\W+', '', t.lower())[:60]
         if k in seen: continue
         seen.add(k)
-        try: d = parsedate_to_datetime(pub).astimezone(PT); ds = d.strftime('%b %-d, %Y'); sort = d.timestamp()
-        except Exception: ds, sort = '', 0
+        try: d = parsedate_to_datetime(pub).astimezone(PT); ds = d.strftime('%b %-d, %Y'); sort = d.timestamp(); iso = d.astimezone(dt.timezone.utc).strftime('%Y-%m-%dT%H:%MZ')
+        except Exception: ds, sort, iso = '', 0, ''
         rel = 'Press release · ' if (RELEASE.search(src) or RELEASE_TITLE.search(t)) else ''
-        out.append((sort, {'s': (rel + src + ', ' + ds).strip(', '), 't': t[:220], 'u': u}))
+        out.append((sort, {'s': (rel + src + ', ' + ds).strip(', '), 't': t[:220], 'u': u, 'd': iso}))
     out.sort(key=lambda x: -x[0])
     return [x[1] for x in out[:3]]
 
@@ -90,7 +90,7 @@ for slug, doc in O['docs'].items():
         try: ds = dt.datetime.fromisoformat(x['d'].replace('Z', '+00:00')).astimezone(PT).strftime('%b %-d')
         except Exception: ds = ''
         rel = 'Press release · ' if x.get('k') == 'release' else ''
-        items.append({'s': (rel + x.get('s', '') + ', ' + ds).strip(', '), 't': x['t'], 'u': x['u']})
+        items.append({'s': (rel + x.get('s', '') + ', ' + ds).strip(', '), 't': x['t'], 'u': x['u'], 'd': x.get('d', '')})
     if items:
         doc['items'] = items; doc['updated'] = now_pt.strftime('%b %-d'); n_off += 1
 O['exported'] = S['exported']

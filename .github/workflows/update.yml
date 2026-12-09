@@ -1,12 +1,13 @@
-name: Hourly update (votes, attendance, headlines, posts, state news)
+name: Hourly update (headlines, posts, state news)
 
 on:
   schedule:
-    - cron: '17 * * * *'   # every hour at :17 (UTC)
+    - cron: '17 * * * *'   # every hour at :17 (UTC); the keeper and the watchdog in votes.yml start it if GitHub skips one
   workflow_dispatch: {}    # "Run workflow" button for a manual update
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: update
@@ -15,36 +16,49 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: New Congress roster (only acts once, when a new Congress starts, e.g. Jan 3, 2027)
-        run: python3 -I scripts/build_roster.py . || echo "roster step failed"
-      - name: New House and Senate votes (official records)
-        run: python3 -I scripts/update_votes.py . || echo "votes step failed"
-      - name: Vote alerts and home-screen Tally (alerts only when FCM_SERVICE_ACCOUNT is set)
-        env:
-          FCM_SERVICE_ACCOUNT: ${{ secrets.FCM_SERVICE_ACCOUNT }}
-        run: |
-          if [ -n "$FCM_SERVICE_ACCOUNT" ]; then pip install -q google-auth requests; fi
-          python3 -I scripts/send_vote_alerts.py . || echo "alerts step failed"
       - name: Headlines (Google News, last 7 days)
+        timeout-minutes: 16
+        continue-on-error: true
         run: python3 -I scripts/news_refresh.py scripts/people.json . . "$(date -u +%H)"
       - name: Members' posts (Bluesky, YouTube; X when APIFY_TOKEN is set)
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        timeout-minutes: 12
+        continue-on-error: true
         run: python3 -I scripts/update_social.py . || echo "social step failed"
       - name: State and governor/senator news
+        timeout-minutes: 8
+        continue-on-error: true
         run: python3 -I scripts/update_state_news.py . || echo "state news step failed"
+      - name: Headlines by issue (same file for everyone; the page picks topics on the device)
+        timeout-minutes: 3
+        continue-on-error: true
+        run: python3 -I scripts/build_topics.py . || echo "topics step failed"
       - name: Save changes
+        if: always()
         run: |
           git config user.name "where-you-stand-bot"
           git config user.email "actions@users.noreply.github.com"
           git add data news newsleg index.html scripts/people.json
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
           git commit -m "Hourly update $(date -u +%Y-%m-%dT%H:%MZ)"
-          git pull --rebase --autostash
-          git push
+          for i in 1 2 3 4 5; do git pull -q --rebase --autostash && git push -q && exit 0; sleep $((i*7)); done
+          exit 1
+      - name: Backup for the vote check (starts one if votes are over 40 minutes old and none is running)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          age=$(python3 -c "import json,datetime as d;t=json.load(open('data/congress.json')).get('exported','');print(int((d.datetime.now(d.timezone.utc)-d.datetime.fromisoformat(t.replace('Z','+00:00'))).total_seconds()//60) if t else 9999)" 2>/dev/null || echo 9999)
+          echo "votes are $age minutes old"
+          if [ "$age" -lt 40 ]; then exit 0; fi
+          busy=$(gh run list --workflow votes.yml --limit 5 --json status -q '[.[] | select(.status=="queued" or .status=="in_progress" or .status=="waiting" or .status=="pending")] | length')
+          if [ "${busy:-0}" -gt 0 ]; then exit 0; fi
+          gh workflow run votes.yml --ref main
