@@ -16,30 +16,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Open States bulk data page structure
+      - name: Open States monthly database file size
         run: |
-          for p in data/session-csv/ data/session-json/ data/ ; do
-            curl -sSL -m 30 "https://open.pluralpolicy.com/$p" -o page.html -w "$p HTTP %{http_code} %{size_download} bytes\n" || true
-            echo "-- links:"; grep -oE '(href|src)="[^"]+"' page.html | sort -u | head -60
-            echo "-- data hosts:"; grep -oE 'https?://[a-z0-9.-]*openstates[a-z0-9./_-]*' page.html | sort -u | head -20
-            echo "-- api-ish:"; grep -oE '"/(api|graphql)[^"]*"' page.html | sort -u | head -10
-          done
-      - name: Script bundles that may hold the file list
+          curl -sSIL -m 30 https://data.openstates.org/postgres/monthly/2026-12-public.pgdump | grep -iE 'HTTP/|content-length|last-modified'
+          curl -sSIL -m 30 https://data.openstates.org/postgres/schema/2026-12-schema.pgdump | grep -iE 'HTTP/|content-length'
+          df -h / | tail -1
+      - name: CEL state lawmaking scores columns
         run: |
-          curl -sSL -m 30 https://open.pluralpolicy.com/data/session-csv/ -o page.html
-          for js in $(grep -oE 'src="[^"]+\.js[^"]*"' page.html | sed 's/src="//;s/"$//' | head -15); do
-            case "$js" in http*) u="$js";; *) u="https://open.pluralpolicy.com$js";; esac
-            curl -sSL -m 30 "$u" -o b.js || continue
-            echo "$u $(wc -c < b.js) bytes: $(grep -oE 'https?://[a-z0-9.-]*(openstates|pluralpolicy)[a-z0-9./_?=-]*' b.js | sort -u | head -8 | tr '\n' ' ')"
-          done
-      - name: data.openstates.org bucket listing
-        run: |
-          for u in https://data.openstates.org/ https://data.openstates.org/csv/ https://data.openstates.org/csv/latest/ ; do
-            echo "== $u"; curl -sSL -m 30 "$u" | head -c 1500; echo
-          done
-      - name: CEL state scores downloads
-        run: |
-          for p in / /state-legislators/ /data/ /data-download/ ; do
-            curl -sSL -m 30 "https://thelawmakers.org$p" -o c.html -w "$p HTTP %{http_code}\n" || true
-            grep -oiE 'href="[^"]*(\.csv|\.dta|\.xlsx|\.zip|download|data)[^"]*"' c.html | sort -u | head -15
-          done
+          curl -sSL -m 60 https://thelawmakers.org/wp-content/uploads/2026/10/sles_all_50_states_202609-1.csv -o sles.csv -w 'HTTP %{http_code} %{size_download} bytes\n'
+          head -c 1200 sles.csv; echo; wc -l sles.csv
+          python3 -c "import csv;r=list(csv.DictReader(open('sles.csv',encoding='latin-1')));print(len(r));import collections;print(sorted(collections.Counter(x.get('year') or x.get('Year') or '?' for x in r).items())[-6:])"
