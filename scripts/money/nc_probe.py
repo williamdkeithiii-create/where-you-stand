@@ -53,20 +53,27 @@ def show(h):
     return h
 
 
-h, _ = req(BASE + '/CFTxnLkup/AdvancedSearch')
-i = h.find('commSearchWindow'); print('TXNPAGE', re.sub(r'\s+', ' ', h[i-200:i+6000]))
-js, _ = req(BASE + '/js/CFTxnLkup/_committeeSearch.btu9z8kfpg.js')
-for k in re.finditer(r'.{0,200}(kendoGrid|transport|/CF|getKendoGrid|dataSource|\.ajax|\$\.(get|post)).{0,300}', js):
-    print('  cjs:', k.group(0)[:500])
-h, _ = req(BASE + '/CFOrgLkup/')
-tok = re.search(r'name="__RequestVerificationToken"[^>]*value="([^"]+)"', h).group(1)
-h, r = req(BASE + '/CFOrgLkup/', [('Filter.UseCandName', 'true'), ('Filter.UseCandName', 'false'), ('Filter.UseOrgName', 'false'),
-       ('Filter.UseInHouseName', 'false'), ('Filter.UseAcronym', 'false'), ('Filter.Name', 'Stein'), ('__RequestVerificationToken', tok)])
-i = h.find('divResultCount'); print('ORGPAGE', re.sub(r'\s+', ' ', h[i-100:i+8000]))
-show(h)
-for m in re.finditer(r'<script(?![^>]*src)[^>]*>(.*?)</script>', h, re.S):
-    if 'KendoLicensing' in m.group(1) or 'sitesUrl' in m.group(1): continue
-    print('ORGINLINE', m.group(1)[:3000])
+
+import json, collections, csv, io
+h, _ = req(BASE + '/CFOrgLkup/CommitteeGeneralResult?name=*&useOrgName=True&useCandName=False&useInHouseName=False&useAcronym=False')
+m = re.search(r'"data":\{"Data":(\[.*?\]),"Total":(\d+)', h, re.S)
+print('wildcard committees:', (m.group(2) if m else None), re.search(r'Results Returned:\s*\d+', h))
+if m:
+    d = json.loads(m.group(1))
+    print(len(d), collections.Counter(x['StatusDesc'] for x in d).most_common(), collections.Counter((x['SBoEID'] or '')[:3] + (x['SBoEID'] or '')[-6:-4] for x in d).most_common(10))
+    print('example keys', list(d[0].keys()))
+else:
+    i = h.find('divResultCount'); print(re.sub(r'\s+', ' ', h[i:i+400]))
+c, _ = req('https://s3.amazonaws.com/dl.ncsbe.gov/Elections/2026/Candidate%20Filing/Candidate_Listing_2026.csv')
+rows = list(csv.reader(io.StringIO(c.lstrip('﻿'))))
+print('CANDLIST header', rows[0], 'rows', len(rows) - 1)
+hi = {k: i for i, k in enumerate(rows[0])}
+cn = [k for k in rows[0] if 'contest' in k.lower()][0]
+print(collections.Counter(r[hi[cn]] for r in rows[1:] if re.search(r'NC (HOUSE|STATE SENATE)|SENATE|HOUSE', r[hi[cn]])).most_common(8))
+for k in rows[0]:
+    if re.search(r'party|election|contest|has_primary|is_unexpired|vote_for|term|status', k, re.I):
+        print(' ', k, collections.Counter(r[hi[k]] for r in rows[1:]).most_common(8))
+l, _ = req('https://s3.amazonaws.com/dl.ncsbe.gov/Elections/layout_candidate_listing.txt'); print(l[:2500])
 sys.exit(0)
 h, _ = req(BASE + '/CFTxnLkup/AdvancedSearch')
 tok = re.search(r'name="__RequestVerificationToken"[^>]*value="([^"]+)"', h).group(1)
@@ -110,5 +117,4 @@ def export(offices, label):
             print(f'  col {c!r}: distinct {len(vals)} top {vals.most_common(12)}')
         else:
             print(f'  col {c!r}: distinct {len(vals)} (values not printed)')
-export(['GOV '], 'GOV')
-export(['NCSN', 'NSHS'], 'LEG')
+
