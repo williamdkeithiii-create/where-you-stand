@@ -165,9 +165,21 @@ def load_candidates():
     PeachFile candidate search (paged JSON, the same request the public Candidates page makes)."""
     out, offices = {}, Counter()
     page, size, total, keys_shown = 1, 200, None, False
+    code = None
+    base = {'sortBy': None, 'sortType': None, 'filerName': None, 'politicalPartyCode': None,
+            'OfficeSought': None, 'totalRaisedMax': None, 'totalRaisedMin': None, 'totalSpentMax': None,
+            'totalSpentMin': None, 'balanceFundsMax': None, 'balanceFundsMin': None, 'accountStatus': None,
+            'election': None, 'electionCycle': None, 'transactionSourceTypeCode': None, 'treasurerName': None,
+            'jurisdictionId': None, 'campaignName': None, 'cityDistrictId': None, 'districtTypeId': None,
+            'jurisdictionIsStateOrIsCounty': None, 'districtTypeDesc': None}
     while page <= 120:
-        body = {'pageNumber': page, 'pageSize': size, 'sortBy': None, 'sortType': None}
-        b = http(f'{API}/PublicFilerDetails/GetCandidateDetails', body)
+        b = None
+        for c in ([code] if code else ['CAN', 'RC']):
+            body = dict(base, pageNumber=page, pageSize=size, filerTypeCode=c)
+            b = http(f'{API}/PublicFilerDetails/GetCandidateDetails', body)
+            if b:
+                code = c
+                break
         if not b:
             break
         try:
@@ -199,7 +211,7 @@ def load_candidates():
         if not items or (total is not None and page * size >= total):
             break
         page += 1
-    print(f'candidate search: {total} candidates in {page} pages; state/statewide filers kept: {len(out)}')
+    print(f'candidate search (filer type {code}): {total} candidates in {page} pages; state/statewide filers kept: {len(out)}')
     print('office sought labels:', offices.most_common(40))
     return out
 
