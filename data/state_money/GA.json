@@ -1,0 +1,1349 @@
+{
+ "st": "GA",
+ "source": "Georgia Government Transparency and Campaign Finance Commission (PeachFile)",
+ "src": "https://peachfile.ethics.ga.gov/",
+ "through": "2026-10-20",
+ "cycle_from": "2025-01-01",
+ "notes": "PeachFile public bulk contribution files (filing years 2025, 2026, extracted 2026-12-09), candidate committees only; itemized (over $100), unitemized, in-kind and anonymous contributions; excludes loans, interest, returned contributions and transfers from the candidate's own committee. Reports filed in the Commission's earlier e-filing system (most of 2025) are not in these files. Unitemized contributions are counted under other. Office and district from the PeachFile public candidate search.",
+ "filers": [
+  {
+   "cand": "Chastain Jr., John W.",
+   "office": "State House",
+   "district": "7",
+   "committee": "Chastain Jr., John W.",
+   "committee_id": "101099",
+   "party": null,
+   "total": 32006.0,
+   "n_contrib": 33,
+   "by_type": {
+    "individuals": 1956.0,
+    "pacs_orgs": 29850.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 200.0
+   },
+   "top_groups": [
+    {
+     "n": "Competitive Georgia Action",
+     "amt": 3300.0
+    },
+    {
+     "n": "Civil Justice PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "Georgia Liberty and Prosperity Alliance PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "Georgia Bankers Association PAC - State",
+     "amt": 2000.0
+    },
+    {
+     "n": "Cherry Log Petroleum Inc",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Anderson, Victor E.",
+   "office": "State House",
+   "district": "10",
+   "committee": "Anderson, Victor E.",
+   "committee_id": "100574",
+   "party": null,
+   "total": 95530.0,
+   "n_contrib": 123,
+   "by_type": {
+    "individuals": 24750.0,
+    "pacs_orgs": 69560.0,
+    "party": 1000.0,
+    "self": 0.0,
+    "other": 220.0
+   },
+   "top_groups": [
+    {
+     "n": "Sports Betting Alliance",
+     "amt": 6600.0
+    },
+    {
+     "n": "Competitive Georgia",
+     "amt": 3300.0
+    },
+    {
+     "n": "Civil Justice PAC, Inc.",
+     "amt": 3000.0
+    },
+    {
+     "n": "Georgia Liberty & Prosperity Alliance, Inc",
+     "amt": 3000.0
+    },
+    {
+     "n": "Georgia EMC PAC",
+     "amt": 3000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "LUMSDEN, EDDIE",
+   "office": "State House",
+   "district": "12",
+   "committee": "LUMSDEN, EDDIE",
+   "committee_id": "100016",
+   "party": null,
+   "total": 141967.42,
+   "n_contrib": 157,
+   "by_type": {
+    "individuals": 7000.0,
+    "pacs_orgs": 134967.42,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "SFAPAC, Inc.",
+     "amt": 10350.0
+    },
+    {
+     "n": "AMERICAN INTEGRITY MGA LLC",
+     "amt": 5000.0
+    },
+    {
+     "n": "Lyft, Inc",
+     "amt": 4500.0
+    },
+    {
+     "n": "ALLSTATE INSURANCE COMPANY",
+     "amt": 4000.0
+    },
+    {
+     "n": "Competitive Georgia Action",
+     "amt": 3300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Scoggins, Mitchell L.",
+   "office": "State House",
+   "district": "14",
+   "committee": "Scoggins, Mitchell L.",
+   "committee_id": "103466",
+   "party": null,
+   "total": 20700.0,
+   "n_contrib": 22,
+   "by_type": {
+    "individuals": 2750.0,
+    "pacs_orgs": 17950.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Civil Justice PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "Sports Betting Alliance",
+     "amt": 2000.0
+    },
+    {
+     "n": "Sideprize, LLC dba Prizepicks",
+     "amt": 1500.0
+    },
+    {
+     "n": "Georgia Power Company State Employee PAC Inc.",
+     "amt": 1250.0
+    },
+    {
+     "n": "Georgia Association of Realtors PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Cox, Brent L.",
+   "office": "State House",
+   "district": "28",
+   "committee": "Cox, Brent L.",
+   "committee_id": "100885",
+   "party": null,
+   "total": 124436.32,
+   "n_contrib": 145,
+   "by_type": {
+    "individuals": 49669.8,
+    "pacs_orgs": 72250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 2516.52
+   },
+   "top_groups": [
+    {
+     "n": "Georgia Highway Contractors Association PAC",
+     "amt": 6300.0
+    },
+    {
+     "n": "Civil Justice PAC",
+     "amt": 6000.0
+    },
+    {
+     "n": "Competitive Georgia Action Inc.",
+     "amt": 3300.0
+    },
+    {
+     "n": "Georgia Liberty & Property Alliance, Inc.",
+     "amt": 3000.0
+    },
+    {
+     "n": "Innovate Plumbing & Construction",
+     "amt": 3000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "EHRHART, GINNY",
+   "office": "State House",
+   "district": "36",
+   "committee": "EHRHART, GINNY",
+   "committee_id": "102943",
+   "party": null,
+   "total": 25800.0,
+   "n_contrib": 25,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 25800.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Sports Betting Alliance",
+     "amt": 5300.0
+    },
+    {
+     "n": "GEORGIA SOLIDARITY NETWORK, INC.",
+     "amt": 3300.0
+    },
+    {
+     "n": "C.P.M Enterprises, Inc.",
+     "amt": 3300.0
+    },
+    {
+     "n": "GEORGIA ASSOCIATION OF REALTORS",
+     "amt": 2000.0
+    },
+    {
+     "n": "CREATURE COMFORTS BREWING CO LLC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Evans, Stacey",
+   "office": "State House",
+   "district": "57",
+   "committee": "Evans, Stacey",
+   "committee_id": "103724",
+   "party": null,
+   "total": 400680.12,
+   "n_contrib": 697,
+   "by_type": {
+    "individuals": 219940.12,
+    "pacs_orgs": 173450.0,
+    "party": 0.0,
+    "self": 10.0,
+    "other": 7280.0
+   },
+   "top_groups": [
+    {
+     "n": "Sports Betting Alliance",
+     "amt": 6600.0
+    },
+    {
+     "n": "Uber",
+     "amt": 6600.0
+    },
+    {
+     "n": "Civil Justice PAC",
+     "amt": 6000.0
+    },
+    {
+     "n": "Georgia Association of Realtors",
+     "amt": 5800.0
+    },
+    {
+     "n": "Conley Griggs Partin LLP",
+     "amt": 5300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Miller, Tanya",
+   "office": "State House",
+   "district": "62",
+   "committee": "Miller, Tanya",
+   "committee_id": "102734",
+   "party": null,
+   "total": 41760.0,
+   "n_contrib": 42,
+   "by_type": {
+    "individuals": 21200.0,
+    "pacs_orgs": 19900.0,
+    "party": 0.0,
+    "self": 250.0,
+    "other": 410.0
+   },
+   "top_groups": [
+    {
+     "n": "Civil Justice PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "Georgia Solidarity Network, Inc.",
+     "amt": 2500.0
+    },
+    {
+     "n": "Pfizer",
+     "amt": 2000.0
+    },
+    {
+     "n": "Georgia's Rural Telephone & Broadband PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Lucky Bucks LLC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Glaize, Lydia L.",
+   "office": "State House",
+   "district": "67",
+   "committee": "Glaize, Lydia L.",
+   "committee_id": "101074",
+   "party": null,
+   "total": 34723.93,
+   "n_contrib": 120,
+   "by_type": {
+    "individuals": 9347.97,
+    "pacs_orgs": 22363.83,
+    "party": 500.0,
+    "self": 885.88,
+    "other": 1626.25
+   },
+   "top_groups": [
+    {
+     "n": "Geo H. Green Oil, Inc.",
+     "amt": 3000.0
+    },
+    {
+     "n": "Civil Justice PAC, Inc.",
+     "amt": 3000.0
+    },
+    {
+     "n": "International Brotherhood of Electrical Workers PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "GA Residential Land Development PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Georgia Association of Educators Fund for Public Educ",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Douglas, Demetrius M.",
+   "office": "State House",
+   "district": "78",
+   "committee": "Douglas, Demetrius M.",
+   "committee_id": "100830",
+   "party": null,
+   "total": 101180.55,
+   "n_contrib": 129,
+   "by_type": {
+    "individuals": 3000.0,
+    "pacs_orgs": 97650.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 530.55
+   },
+   "top_groups": [
+    {
+     "n": "Civil Justice PAC, Inc",
+     "amt": 6000.0
+    },
+    {
+     "n": "Competitive Georgia Action Inc.",
+     "amt": 3300.0
+    },
+    {
+     "n": "Georgia Association of Realtors, PAC",
+     "amt": 3300.0
+    },
+    {
+     "n": "PENN LAW, LLC",
+     "amt": 3000.0
+    },
+    {
+     "n": "QuikTrip Corporation",
+     "amt": 3000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Neal, Yasmin",
+   "office": "State House",
+   "district": "79",
+   "committee": "Neal, Yasmin",
+   "committee_id": "101006",
+   "party": null,
+   "total": 15431.0,
+   "n_contrib": 33,
+   "by_type": {
+    "individuals": 13931.0,
+    "pacs_orgs": 1500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MIDNIGHT RIDER CONSULTING",
+     "amt": 750.0
+    },
+    {
+     "n": "GPHA PAC",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Tran, Long",
+   "office": "State House",
+   "district": "80",
+   "committee": "Tran, Long",
+   "committee_id": "101126",
+   "party": null,
+   "total": 51863.0,
+   "n_contrib": 175,
+   "by_type": {
+    "individuals": 24963.0,
+    "pacs_orgs": 26900.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "FSC Healthcare LLC",
+     "amt": 4000.0
+    },
+    {
+     "n": "Sports Betting Alliance",
+     "amt": 3300.0
+    },
+    {
+     "n": "Civil Justice PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "SIDEPRIZE LLC DBA PRIZEPICKS GENERAL OPERATING",
+     "amt": 1500.0
+    },
+    {
+     "n": "Georgia Solidarity Network, Inc.",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Barnes, Imani",
+   "office": "State House",
+   "district": "86",
+   "committee": "Barnes, Imani",
+   "committee_id": "101730",
+   "party": null,
+   "total": 6225.0,
+   "n_contrib": 18,
+   "by_type": {
+    "individuals": 2200.0,
+    "pacs_orgs": 4025.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Civil Justice Pac",
+     "amt": 1500.0
+    },
+    {
+     "n": "Prizepicks",
+     "amt": 500.0
+    },
+    {
+     "n": "GA Auto Dealers Asso",
+     "amt": 500.0
+    },
+    {
+     "n": "BevPac",
+     "amt": 350.0
+    },
+    {
+     "n": "Georgia State AFL-CIO",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kendrick, Dar'shun",
+   "office": "State House",
+   "district": "95",
+   "committee": "Kendrick, Dar'shun",
+   "committee_id": "100010",
+   "party": null,
+   "total": 111390.0,
+   "n_contrib": 256,
+   "by_type": {
+    "individuals": 57155.0,
+    "pacs_orgs": 49752.0,
+    "party": 1500.0,
+    "self": 0.0,
+    "other": 2983.0
+   },
+   "top_groups": [
+    {
+     "n": "GA Association of Realtors PAC",
+     "amt": 3300.0
+    },
+    {
+     "n": "Sports Betting Alliance",
+     "amt": 3000.0
+    },
+    {
+     "n": "Civil Justice PAC, Inc.",
+     "amt": 3000.0
+    },
+    {
+     "n": "GAE Fund for Public Education",
+     "amt": 1500.0
+    },
+    {
+     "n": "Committee of Automobile Retail Dealers of Georgia",
+     "amt": 1350.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "McClain, Dewey L.",
+   "office": "State House",
+   "district": "109",
+   "committee": "McClain, Dewey L.",
+   "committee_id": "100833",
+   "party": null,
+   "total": 10550.0,
+   "n_contrib": 18,
+   "by_type": {
+    "individuals": 250.0,
+    "pacs_orgs": 10300.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Georgia Trial Lawyers Association",
+     "amt": 3000.0
+    },
+    {
+     "n": "23 Consulting, LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Cosmo Properties Deposit Account",
+     "amt": 1000.0
+    },
+    {
+     "n": "Vertex Pharmaceuticals Inc Political Contribution",
+     "amt": 1000.0
+    },
+    {
+     "n": "Georgia Power Company State Employee PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Richardson, Gary L.",
+   "office": "State House",
+   "district": "125",
+   "committee": "Richardson, Gary L.",
+   "committee_id": "100784",
+   "party": null,
+   "total": 81150.0,
+   "n_contrib": 87,
+   "by_type": {
+    "individuals": 38800.0,
+    "pacs_orgs": 42350.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Competitive Ga Action, Inc.",
+     "amt": 3300.0
+    },
+    {
+     "n": "ERSNELL",
+     "amt": 3300.0
+    },
+    {
+     "n": "Southern States PBA PAC Fund",
+     "amt": 3000.0
+    },
+    {
+     "n": "Civil Justice PAC, Inc.",
+     "amt": 3000.0
+    },
+    {
+     "n": "Georgia Association of Realtors PAC",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Clifton, Robert S.",
+   "office": "State House",
+   "district": "131",
+   "committee": "Clifton, Robert S.",
+   "committee_id": "100924",
+   "party": null,
+   "total": 99150.0,
+   "n_contrib": 108,
+   "by_type": {
+    "individuals": 33750.0,
+    "pacs_orgs": 65400.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Civil Justice PAC",
+     "amt": 6000.0
+    },
+    {
+     "n": "Competitive Georgia",
+     "amt": 3300.0
+    },
+    {
+     "n": "Southern States Police Benevolent Association, Inc.",
+     "amt": 3000.0
+    },
+    {
+     "n": "Georgia Association of Realtors PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "BEC Custom Homes & Development",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Mathis, Danny",
+   "office": "State House",
+   "district": "133",
+   "committee": "Mathis, Danny",
+   "committee_id": "103510",
+   "party": null,
+   "total": 160500.0,
+   "n_contrib": 195,
+   "by_type": {
+    "individuals": 47800.0,
+    "pacs_orgs": 112700.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Adams Jordan & Herrington PC",
+     "amt": 5000.0
+    },
+    {
+     "n": "Competitive Georgia Action Inc",
+     "amt": 3300.0
+    },
+    {
+     "n": "Suthers and Harper LLC",
+     "amt": 3000.0
+    },
+    {
+     "n": "Katherine L McArthur LLC",
+     "amt": 3000.0
+    },
+    {
+     "n": "Childers and McCain LLC",
+     "amt": 3000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Griffin Jr., Floyd L.",
+   "office": "State House",
+   "district": "149",
+   "committee": "Griffin Jr., Floyd L.",
+   "committee_id": "102592",
+   "party": null,
+   "total": 25415.0,
+   "n_contrib": 36,
+   "by_type": {
+    "individuals": 9000.0,
+    "pacs_orgs": 16200.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 215.0
+   },
+   "top_groups": [
+    {
+     "n": "Civil Justice PAC, Inc.",
+     "amt": 4500.0
+    },
+    {
+     "n": "GAE Fund for Public Education",
+     "amt": 2500.0
+    },
+    {
+     "n": "The GEO Group Inc",
+     "amt": 1500.0
+    },
+    {
+     "n": "Georgia Federation of Teachers",
+     "amt": 1000.0
+    },
+    {
+     "n": "SAM for Georgia",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Stinson, Patty M.",
+   "office": "State House",
+   "district": "150",
+   "committee": "Stinson, Patty M.",
+   "committee_id": "103575",
+   "party": null,
+   "total": 4350.0,
+   "n_contrib": 8,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 4350.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Service Corporation International",
+     "amt": 1000.0
+    },
+    {
+     "n": "Cornerstone Communications Group",
+     "amt": 500.0
+    },
+    {
+     "n": "ForestPAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Atlanta Gas Light PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Georgia Amusement & Music",
+     "amt": 350.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Sampson, David",
+   "office": "State House",
+   "district": "153",
+   "committee": "Sampson, David",
+   "committee_id": "102508",
+   "party": null,
+   "total": 1800.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 1800.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Civil Justice PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "Georgia State AFL-CIO PAA",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Greene, Gerald E.",
+   "office": "State House",
+   "district": "154",
+   "committee": "Greene, Gerald E.",
+   "committee_id": "100490",
+   "party": null,
+   "total": 185968.31,
+   "n_contrib": 202,
+   "by_type": {
+    "individuals": 34143.07,
+    "pacs_orgs": 151825.24,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Sports Betting Alliance PAC",
+     "amt": 5300.0
+    },
+    {
+     "n": "GILA - Consumer Credit People PAC For Responsible Gov't",
+     "amt": 5300.0
+    },
+    {
+     "n": "EFFstiation For House Inc",
+     "amt": 4600.0
+    },
+    {
+     "n": "GA Alliance of Community Hospitals PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "Competitive Georgia Action",
+     "amt": 3300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Gilliard, Carl W.",
+   "office": "State House",
+   "district": "162",
+   "committee": "Gilliard, Carl W.",
+   "committee_id": "101397",
+   "party": null,
+   "total": 43563.71,
+   "n_contrib": 12,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 13550.0,
+    "party": 0.0,
+    "self": 30000.0,
+    "other": 13.71
+   },
+   "top_groups": [
+    {
+     "n": "Competitive Georgia Action Inc.",
+     "amt": 3300.0
+    },
+    {
+     "n": "Georgia Association of Realtors",
+     "amt": 2000.0
+    },
+    {
+     "n": "Georgia Orthopaedic Society",
+     "amt": 2000.0
+    },
+    {
+     "n": "Gateway Terminals LLC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Associated General Contractors of Georgia Inc.",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "O'Steen, Angie",
+   "office": "State House",
+   "district": "169",
+   "committee": "O'Steen, Angie",
+   "committee_id": "100914",
+   "party": null,
+   "total": 21050.0,
+   "n_contrib": 28,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 20550.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 500.0
+   },
+   "top_groups": [
+    {
+     "n": "Competitive Georgia Action Inc",
+     "amt": 3300.0
+    },
+    {
+     "n": "Brantley Steel Company LLC",
+     "amt": 2500.0
+    },
+    {
+     "n": "GHA PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "The Georgia Medical Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Georiga Alliance of Community Hospitals, Inc ALLPAC FUND",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Taylor, Darlene",
+   "office": "State House",
+   "district": "173",
+   "committee": "Taylor, Darlene",
+   "committee_id": "102410",
+   "party": null,
+   "total": 45700.0,
+   "n_contrib": 56,
+   "by_type": {
+    "individuals": 9700.0,
+    "pacs_orgs": 36000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "SE Permanente Medical Group",
+     "amt": 2500.0
+    },
+    {
+     "n": "CVS Health, CVS Pharmacy, INC",
+     "amt": 2000.0
+    },
+    {
+     "n": "American Integrity PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Humana, Inc.",
+     "amt": 2000.0
+    },
+    {
+     "n": "Georgia IFAPAC Candidate Account",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Payton Jr, Alvin",
+   "office": "State House",
+   "district": "177",
+   "committee": "Payton Jr, Alvin",
+   "committee_id": "105191",
+   "party": null,
+   "total": 9007.56,
+   "n_contrib": 45,
+   "by_type": {
+    "individuals": 6401.0,
+    "pacs_orgs": 2106.56,
+    "party": 0.0,
+    "self": 500.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Sons of Allen Norman Johns / Patrick Brinson",
+     "amt": 350.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Payton Jr, Alvin",
+   "office": "State House",
+   "district": "177",
+   "committee": "Payton Jr, Alvin",
+   "committee_id": "105138",
+   "party": null,
+   "total": 400.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 400.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Meeks, Steven",
+   "office": "State House",
+   "district": "178",
+   "committee": "Meeks, Steven",
+   "committee_id": "100041",
+   "party": null,
+   "total": 77875.0,
+   "n_contrib": 100,
+   "by_type": {
+    "individuals": 12700.0,
+    "pacs_orgs": 65050.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 125.0
+   },
+   "top_groups": [
+    {
+     "n": "Competitive Georgia Action Fund",
+     "amt": 3300.0
+    },
+    {
+     "n": "R.W. Griffin Agribusiness Services,LLC",
+     "amt": 3300.0
+    },
+    {
+     "n": "The Jones Company",
+     "amt": 3300.0
+    },
+    {
+     "n": "Tremco CPG Inc, PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "Reynolds",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Watson, Benjamin",
+   "office": "State Senate",
+   "district": "1",
+   "committee": "Watson, Benjamin",
+   "committee_id": "100608",
+   "party": null,
+   "total": 315500.0,
+   "n_contrib": 265,
+   "by_type": {
+    "individuals": 55550.0,
+    "pacs_orgs": 253350.0,
+    "party": 6600.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "DaVita Inc",
+     "amt": 6750.0
+    },
+    {
+     "n": "The Southeast Permanente Medical Group State Healthcare Political Action Committee, Inc.",
+     "amt": 6600.0
+    },
+    {
+     "n": "Georgia Republican Senatorial Committee Inc",
+     "amt": 6600.0
+    },
+    {
+     "n": "Georgia Hospital Association",
+     "amt": 6300.0
+    },
+    {
+     "n": "Georgia Solidarity Network, Inc.",
+     "amt": 5600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Rahman, Sheikh M.",
+   "office": "State Senate",
+   "district": "5",
+   "committee": "Rahman, Sheikh M.",
+   "committee_id": "100837",
+   "party": null,
+   "total": 19000.0,
+   "n_contrib": 29,
+   "by_type": {
+    "individuals": 6500.0,
+    "pacs_orgs": 12400.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 100.0
+   },
+   "top_groups": [
+    {
+     "n": "Peach State Muslim Coalition, Inc.",
+     "amt": 3300.0
+    },
+    {
+     "n": "Civil Justice PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "BevPac",
+     "amt": 1000.0
+    },
+    {
+     "n": "Sports Betting Alliance",
+     "amt": 1000.0
+    },
+    {
+     "n": "SIDEPRIZE LLC",
+     "amt": 750.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Sims, Freddie P.",
+   "office": "State Senate",
+   "district": "12",
+   "committee": "Sims, Freddie P.",
+   "committee_id": "101051",
+   "party": null,
+   "total": 39150.0,
+   "n_contrib": 45,
+   "by_type": {
+    "individuals": 3500.0,
+    "pacs_orgs": 35650.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "COMPETITIVE GEORGIA ACTION INC.",
+     "amt": 3300.0
+    },
+    {
+     "n": "Civil Justice PAC. inc",
+     "amt": 3000.0
+    },
+    {
+     "n": "U-SAVE-IT PHARMACY",
+     "amt": 2000.0
+    },
+    {
+     "n": "Georgia Solidarity Network, Inc.",
+     "amt": 2000.0
+    },
+    {
+     "n": "Retail Services & System, Inc",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Howard, Jaha V.",
+   "office": "State Senate",
+   "district": "35",
+   "committee": "Howard, Jaha V.",
+   "committee_id": "102433",
+   "party": null,
+   "total": 66428.0,
+   "n_contrib": 184,
+   "by_type": {
+    "individuals": 35212.0,
+    "pacs_orgs": 29606.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1610.0
+   },
+   "top_groups": [
+    {
+     "n": "Democratic Educational Action Network-Georgia",
+     "amt": 3300.0
+    },
+    {
+     "n": "Civil Justice PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "Civil Justice PAC, Inc.",
+     "amt": 3000.0
+    },
+    {
+     "n": "Troutman Pepper Locke LLP Georgia PAC, Inc.",
+     "amt": 1500.0
+    },
+    {
+     "n": "Georgia Optometric Association Political Action Committee",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Harrell, Sally",
+   "office": "State Senate",
+   "district": "40",
+   "committee": "Harrell, Sally",
+   "committee_id": "100161",
+   "party": null,
+   "total": 70146.0,
+   "n_contrib": 468,
+   "by_type": {
+    "individuals": 35103.0,
+    "pacs_orgs": 34902.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 141.0
+   },
+   "top_groups": [
+    {
+     "n": "Civil Justice Pac Of Gtla",
+     "amt": 3000.0
+    },
+    {
+     "n": "Civil Justice PAC, Inc.",
+     "amt": 3000.0
+    },
+    {
+     "n": "Southeast Permanente Medical Group",
+     "amt": 2500.0
+    },
+    {
+     "n": "Georgia Alliance Of Community Hospitals",
+     "amt": 1750.0
+    },
+    {
+     "n": "Georgia Society of CPAs PAC",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Anderson, Tonya P.",
+   "office": "State Senate",
+   "district": "43",
+   "committee": "Anderson, Tonya P.",
+   "committee_id": "100787",
+   "party": null,
+   "total": 39250.0,
+   "n_contrib": 49,
+   "by_type": {
+    "individuals": 2850.0,
+    "pacs_orgs": 35900.0,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Civil Justice PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "Civil Justice PAC, Inc.",
+     "amt": 3000.0
+    },
+    {
+     "n": "Georgia Association of Realtors",
+     "amt": 2000.0
+    },
+    {
+     "n": "Georgia Power Company State Employee PAC, Inc",
+     "amt": 2000.0
+    },
+    {
+     "n": "Georgia Reel Professionals, Inc.",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Mangham, Randal",
+   "office": "State Senate",
+   "district": "55",
+   "committee": "Mangham, Randal",
+   "committee_id": "103635",
+   "party": null,
+   "total": 12381.08,
+   "n_contrib": 19,
+   "by_type": {
+    "individuals": 231.08,
+    "pacs_orgs": 12050.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 100.0
+   },
+   "top_groups": [
+    {
+     "n": "Civil Justice PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "The Southeast Permanente Medical Group",
+     "amt": 1500.0
+    },
+    {
+     "n": "Georgia Reel Industry Professionals",
+     "amt": 1000.0
+    },
+    {
+     "n": "The Georgia Medical Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "GA Society of Anesthesiologists PAC",
+     "amt": 750.0
+    }
+   ],
+   "src": null
+  }
+ ]
+}
