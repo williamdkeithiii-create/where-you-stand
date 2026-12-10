@@ -347,6 +347,8 @@ def main():
                 group = last
             else:
                 kind, group = 'other', None
+        if group and len(group.split()) == 1 and not group.isupper() and not ORG_RE.search(group):
+            group = None   # a bare one-word name could be a person's surname: count it, don't list it
         a = agg[cm]
         a['total'] += amt
         a['n'] += 1
