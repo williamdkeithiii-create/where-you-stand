@@ -346,65 +346,6 @@
    "src": null
   },
   {
-   "cand": "John King",
-   "office": "Insurance Commissioner",
-   "district": null,
-   "committee": "Kelvin King for Georgia",
-   "committee_id": "103261",
-   "party": null,
-   "total": 129365.17,
-   "n_contrib": 294,
-   "by_type": {
-    "individuals": 104041.17,
-    "pacs_orgs": 16500.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 8824.0
-   },
-   "top_groups": [
-    {
-     "n": "Able Pumbing Company Inc.",
-     "amt": 5000.0
-    },
-    {
-     "n": "Two Cents of H2O LLC",
-     "amt": 2500.0
-    },
-    {
-     "n": "SSD Contracting LLC",
-     "amt": 2500.0
-    },
-    {
-     "n": "Christensen Properties of FL LLC",
-     "amt": 1000.0
-    },
-    {
-     "n": "Springwood Warehouses LLC",
-     "amt": 1000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "John King",
-   "office": "Insurance Commissioner",
-   "district": null,
-   "committee": "Committee to Elect Kay Ann King",
-   "committee_id": "103446",
-   "party": null,
-   "total": 4032.36,
-   "n_contrib": 1,
-   "by_type": {
-    "individuals": 4032.36,
-    "pacs_orgs": 0.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [],
-   "src": null
-  },
-  {
    "cand": "Rosebud for Georgia Labor Commissioner",
    "office": "Labor Commissioner",
    "district": null,
@@ -1540,6 +1481,46 @@
    "src": null
   },
   {
+   "cand": "Kasey Carpenter",
+   "office": "State House",
+   "district": "4",
+   "committee": "Kasey for a Better Georgia",
+   "committee_id": "100626",
+   "party": null,
+   "total": 105400.0,
+   "n_contrib": 126,
+   "by_type": {
+    "individuals": 2000.0,
+    "pacs_orgs": 103300.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 100.0
+   },
+   "top_groups": [
+    {
+     "n": "Georgia Reel Industry Professionals",
+     "amt": 6000.0
+    },
+    {
+     "n": "GEORGIA ASSOCIATION OF REALTORS",
+     "amt": 3500.0
+    },
+    {
+     "n": "Competitive Georgia Action",
+     "amt": 3300.0
+    },
+    {
+     "n": "Sports Betting Alliance",
+     "amt": 3300.0
+    },
+    {
+     "n": "BevPAC",
+     "amt": 3000.0
+    }
+   ],
+   "src": null
+  },
+  {
    "cand": "Jason Ridley",
    "office": "State House",
    "district": "6",
@@ -2095,6 +2076,46 @@
     {
      "n": "Georgia eCommerce Auto Dealers Association",
      "amt": 2050.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Charlice Byrd",
+   "office": "State House",
+   "district": "20",
+   "committee": "Vote for Byrd",
+   "committee_id": "100203",
+   "party": null,
+   "total": 115168.49,
+   "n_contrib": 318,
+   "by_type": {
+    "individuals": 64549.49,
+    "pacs_orgs": 37200.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 13419.0
+   },
+   "top_groups": [
+    {
+     "n": "CIVIL JUSTICE PAC, LLC",
+     "amt": 3000.0
+    },
+    {
+     "n": "Civil Justice PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "Civil Justice PAC, Inc.",
+     "amt": 3000.0
+    },
+    {
+     "n": "BevPAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "GRA-PAC",
+     "amt": 1250.0
     }
    ],
    "src": null
@@ -2900,6 +2921,46 @@
    "src": null
   },
   {
+   "cand": "Solomon Adesanya",
+   "office": "State House",
+   "district": "43",
+   "committee": "Solomon For Georgia",
+   "committee_id": "100942",
+   "party": null,
+   "total": 27550.0,
+   "n_contrib": 37,
+   "by_type": {
+    "individuals": 5350.0,
+    "pacs_orgs": 21700.0,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Civil Justics PAC, Inc",
+     "amt": 6000.0
+    },
+    {
+     "n": "Sports Betting Alliance",
+     "amt": 3300.0
+    },
+    {
+     "n": "BevPAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Cosmo Properties LLC",
+     "amt": 1750.0
+    },
+    {
+     "n": "Georgia Automobile Dealers Association",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
    "cand": "Don Parsons",
    "office": "State House",
    "district": "44",
@@ -3691,6 +3752,46 @@
    "cand": "Tanya Miller",
    "office": "State House",
    "district": "62",
+   "committee": "Tanya For Georgia, Inc.",
+   "committee_id": "102716",
+   "party": null,
+   "total": 1422088.57,
+   "n_contrib": 4156,
+   "by_type": {
+    "individuals": 1082370.2,
+    "pacs_orgs": 292922.09,
+    "party": 0.0,
+    "self": 11663.0,
+    "other": 35133.28
+   },
+   "top_groups": [
+    {
+     "n": "My 25% Lawyer PC",
+     "amt": 16800.0
+    },
+    {
+     "n": "Banks Weaver LLC",
+     "amt": 16800.0
+    },
+    {
+     "n": "All N 1 Savings",
+     "amt": 16800.0
+    },
+    {
+     "n": "Access to Justice for Georgia Inc",
+     "amt": 16800.0
+    },
+    {
+     "n": "Tanya for Georgia",
+     "amt": 10480.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Tanya Miller",
+   "office": "State House",
+   "district": "62",
    "committee": "Miller, Tanya",
    "committee_id": "102734",
    "party": null,
@@ -4067,6 +4168,46 @@
    "src": null
   },
   {
+   "cand": "David Huddleston",
+   "office": "State House",
+   "district": "72",
+   "committee": "Huddleston, Reuben D.",
+   "committee_id": "100963",
+   "party": null,
+   "total": 14950.0,
+   "n_contrib": 19,
+   "by_type": {
+    "individuals": 500.0,
+    "pacs_orgs": 14450.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Georgia EMC PAC",
+     "amt": 3500.0
+    },
+    {
+     "n": "Georgia Power Company State Employee PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Georgia Farm Bureau State Impact Fund",
+     "amt": 1500.0
+    },
+    {
+     "n": "Committee of Automobile Retail Dealers of Georgia",
+     "amt": 1150.0
+    },
+    {
+     "n": "Tenaska Georgia Partners",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
    "cand": "Josh Bonner",
    "office": "State House",
    "district": "73",
@@ -4370,6 +4511,46 @@
     {
      "n": "Georgia Solidarity Network, Inc.",
      "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Noelle Kahaian",
+   "office": "State House",
+   "district": "81",
+   "committee": "Noelle For Georgia",
+   "committee_id": "101181",
+   "party": null,
+   "total": 72878.21,
+   "n_contrib": 133,
+   "by_type": {
+    "individuals": 51666.21,
+    "pacs_orgs": 19150.0,
+    "party": 2062.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Civil Justice PAC, Inc.",
+     "amt": 6000.0
+    },
+    {
+     "n": "10th District Republican Party of Georgia",
+     "amt": 2062.0
+    },
+    {
+     "n": "Wrecker 1, Inc.",
+     "amt": 2000.0
+    },
+    {
+     "n": "HCEC Electrical & Service Co, LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Building Together Politcal Action Committee, Inc.",
+     "amt": 1000.0
     }
    ],
    "src": null
@@ -5056,6 +5237,25 @@
      "amt": 500.0
     }
    ],
+   "src": null
+  },
+  {
+   "cand": "Ruwa Romman",
+   "office": "State House",
+   "district": "97",
+   "committee": "Friends of Ruwa",
+   "committee_id": "100009",
+   "party": null,
+   "total": 245822.1,
+   "n_contrib": 2524,
+   "by_type": {
+    "individuals": 245822.1,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
    "src": null
   },
   {
@@ -5822,6 +6022,46 @@
     {
      "n": "Southern States Police Benevolent Association PAC Fund",
      "amt": 3300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Holt Persinger",
+   "office": "State House",
+   "district": "119",
+   "committee": "Persinger III, Howard H.",
+   "committee_id": "101046",
+   "party": null,
+   "total": 43700.0,
+   "n_contrib": 71,
+   "by_type": {
+    "individuals": 12225.0,
+    "pacs_orgs": 31475.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Competitive Georgia Action, Inc.",
+     "amt": 3300.0
+    },
+    {
+     "n": "Sports Betting Alliance",
+     "amt": 3300.0
+    },
+    {
+     "n": "Georgia Trial Lawyers Association",
+     "amt": 3000.0
+    },
+    {
+     "n": "Civil Justice PAC, Inc.",
+     "amt": 3000.0
+    },
+    {
+     "n": "RAI Services Company",
+     "amt": 1000.0
     }
    ],
    "src": null
@@ -6787,6 +7027,46 @@
    "src": null
   },
   {
+   "cand": "Tangie Herring",
+   "office": "State House",
+   "district": "145",
+   "committee": "Tangie for Georgia, LLC",
+   "committee_id": "100802",
+   "party": null,
+   "total": 232251.67,
+   "n_contrib": 463,
+   "by_type": {
+    "individuals": 162657.07,
+    "pacs_orgs": 64098.88,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 4995.72
+   },
+   "top_groups": [
+    {
+     "n": "Realtors PAC",
+     "amt": 4500.0
+    },
+    {
+     "n": "Sports Betting Alliance",
+     "amt": 4300.0
+    },
+    {
+     "n": "Pfizer Inc",
+     "amt": 3500.0
+    },
+    {
+     "n": "Barnes Law Group, LLC",
+     "amt": 3300.0
+    },
+    {
+     "n": "Civil Justice PAC, Inc.",
+     "amt": 3000.0
+    }
+   ],
+   "src": null
+  },
+  {
    "cand": "Shaw Blackmon",
    "office": "State House",
    "district": "146",
@@ -7490,6 +7770,46 @@
     {
      "n": "The Home Depot Political Action Committee",
      "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Ron Stephens",
+   "office": "State House",
+   "district": "164",
+   "committee": "Stephens, James R.",
+   "committee_id": "101232",
+   "party": null,
+   "total": 117310.0,
+   "n_contrib": 117,
+   "by_type": {
+    "individuals": 21110.0,
+    "pacs_orgs": 96200.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Allegis Redwood Maxim Public Affairs LLC",
+     "amt": 6600.0
+    },
+    {
+     "n": "GPhA PAC, Inc.",
+     "amt": 6600.0
+    },
+    {
+     "n": "Sports Betting Alliance",
+     "amt": 5300.0
+    },
+    {
+     "n": "POET, LLC",
+     "amt": 3500.0
+    },
+    {
+     "n": "Friends of John Burns, Inc.",
+     "amt": 3300.0
     }
    ],
    "src": null
@@ -8742,6 +9062,30 @@
    "src": null
   },
   {
+   "cand": "Adrienne White",
+   "office": "State Senate",
+   "district": "7",
+   "committee": "Adrienne for Georgia",
+   "committee_id": "104715",
+   "party": null,
+   "total": 83029.24,
+   "n_contrib": 492,
+   "by_type": {
+    "individuals": 69347.94,
+    "pacs_orgs": 250.0,
+    "party": 0.0,
+    "self": 1500.0,
+    "other": 11931.3
+   },
+   "top_groups": [
+    {
+     "n": "United Consulting",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
    "cand": "Russ Goodman",
    "office": "State Senate",
    "district": "8",
@@ -9317,6 +9661,46 @@
    "src": null
   },
   {
+   "cand": "Max Burns",
+   "office": "State Senate",
+   "district": "23",
+   "committee": "Burns, Othell M.",
+   "committee_id": "100872",
+   "party": null,
+   "total": 212950.0,
+   "n_contrib": 213,
+   "by_type": {
+    "individuals": 68850.0,
+    "pacs_orgs": 143600.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 500.0
+   },
+   "top_groups": [
+    {
+     "n": "Georgia Solidarity Network, Inc.",
+     "amt": 6600.0
+    },
+    {
+     "n": "Georgia Association of Realtors PAC",
+     "amt": 6600.0
+    },
+    {
+     "n": "Georgia Republican Senatorial Committee Inc.",
+     "amt": 6600.0
+    },
+    {
+     "n": "Civil Justice PAC, Inc.",
+     "amt": 4000.0
+    },
+    {
+     "n": "Competitive Georgia Action Inc.",
+     "amt": 3300.0
+    }
+   ],
+   "src": null
+  },
+  {
    "cand": "Lee Anderson",
    "office": "State Senate",
    "district": "24",
@@ -9517,6 +9901,42 @@
    "src": null
   },
   {
+   "cand": "Greg Dolezal",
+   "office": "State Senate",
+   "district": "27",
+   "committee": "Greg for Georgia",
+   "committee_id": "104258",
+   "party": null,
+   "total": 22239.85,
+   "n_contrib": 47,
+   "by_type": {
+    "individuals": 12313.58,
+    "pacs_orgs": 3000.0,
+    "party": 6600.0,
+    "self": 0.0,
+    "other": 326.27
+   },
+   "top_groups": [
+    {
+     "n": "Fulton County Republican Party",
+     "amt": 6600.0
+    },
+    {
+     "n": "Georgia House Republican Trust, Inc.",
+     "amt": 1000.0
+    },
+    {
+     "n": "Georgia IFAPAC",
+     "amt": 500.0
+    },
+    {
+     "n": "6th District Congressional Republican Committee",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
    "cand": "Donzella James",
    "office": "State Senate",
    "district": "28",
@@ -9704,6 +10124,46 @@
     {
      "n": "Georgia Association of Realtors Political Action Committee",
      "amt": 4500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Doc Rhett",
+   "office": "State Senate",
+   "district": "33",
+   "committee": "Rhett, michael D.",
+   "committee_id": "100862",
+   "party": null,
+   "total": 49650.0,
+   "n_contrib": 64,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 49550.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 100.0
+   },
+   "top_groups": [
+    {
+     "n": "Ga Association of Realtors",
+     "amt": 3300.0
+    },
+    {
+     "n": "Barnes Law Group",
+     "amt": 3300.0
+    },
+    {
+     "n": "georgia association of realtors",
+     "amt": 2000.0
+    },
+    {
+     "n": "FralickBozeeman",
+     "amt": 1500.0
+    },
+    {
+     "n": "Georgia Power Company State Employee PAC, Inc",
+     "amt": 1000.0
     }
    ],
    "src": null
@@ -10064,6 +10524,46 @@
     {
      "n": "GREENCOURT LEGAL TECHNOLOGIES LLC",
      "amt": 16800.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Brian Strickland",
+   "office": "State Senate",
+   "district": "42",
+   "committee": "Strickland, Robert B.",
+   "committee_id": "103672",
+   "party": null,
+   "total": 24450.0,
+   "n_contrib": 35,
+   "by_type": {
+    "individuals": 750.0,
+    "pacs_orgs": 23700.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Metro Atlanta Chamber PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "GFB State Impact Fund",
+     "amt": 1500.0
+    },
+    {
+     "n": "Truist Georgia PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Georgia Health Care Association",
+     "amt": 1000.0
+    },
+    {
+     "n": "Investa Services",
+     "amt": 1000.0
     }
    ],
    "src": null
