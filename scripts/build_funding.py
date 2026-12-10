@@ -100,8 +100,8 @@ try:
                 for i, f in enumerate(F): t[i] += float(r.get(f) or 0)
     home = {}
     try:   # home-state share; its own try so PAC and small-donor shares still count if it fails
-        for k in range(0, len(fids), 20):
-            for r in pages('schedules/schedule_a/by_state/by_candidate/', {'candidate_id': fids[k:k + 20], 'cycle': CYCLE}):
+        for k in range(0, len(fids), 10):
+            for r in pages('schedules/schedule_a/by_state/by_candidate/', {'candidate_id': fids[k:k + 10], 'cycle': CYCLE}):
                 c = r.get('candidate_id'); b = by_fid.get(c)
                 if not b: continue
                 h = home.setdefault(c, [0.0, 0.0]); amt = float(r.get('total') or 0)
