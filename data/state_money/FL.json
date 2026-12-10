@@ -4,7 +4,7 @@
  "src": "https://dos.fl.gov/elections/candidates-committees/campaign-finance/campaign-finance-database/",
  "through": "2026-10-29",
  "cycle_from": "2025-01-01",
- "notes": "Contributions to candidate campaign accounts for state legislative and statewide executive offices (2024, 2026, 2028, 2030 elections and 2025-2027 specials), from the Division of Elections public contribution query (tab-delimited export), received on or after 2025-01-01; excludes loans, refunds and interest. The export has no contributor-type field: organizations and parties are identified by name, the candidate by name; \"other\" holds unclassified contributors (mostly individuals). Candidates' separate political committees are not included.",
+ "notes": "Contributions to candidate campaign accounts for state legislative and statewide executive offices (2024, 2026, 2028, 2030 elections and 2025-2027 specials), from the Division of Elections public contribution query (tab-delimited export), received on or after 2025-01-01; excludes loans, refunds and interest; state public matching funds are counted in \"other\". The export has no contributor-type field: organizations and parties are identified by name, the candidate by name; \"other\" holds unclassified contributors (mostly individuals). Candidates' separate political committees are not included.",
  "filers": [
   {
    "cand": "James Uthmeier",
@@ -19,19 +19,15 @@
    "n_contrib": 1819,
    "by_type": {
     "individuals": 0.0,
-    "pacs_orgs": 827518.22,
+    "pacs_orgs": 648669.22,
     "party": 718488.44,
     "self": 0.0,
-    "other": 1037949.4
+    "other": 1216798.4
    },
    "top_groups": [
     {
      "n": "REPUBLICAN PARTY OF FLORIDA",
      "amt": 716488.44
-    },
-    {
-     "n": "STATE OF FLORIDA",
-     "amt": 178849.0
     },
     {
      "n": "APARTMENT PAC",
@@ -43,6 +39,10 @@
     },
     {
      "n": "KOCH GA INC.",
+     "amt": 6000.0
+    },
+    {
+     "n": "FRIENDS OF JONATHAN MARTIN",
      "amt": 6000.0
     }
    ],
@@ -61,19 +61,15 @@
    "n_contrib": 6333,
    "by_type": {
     "individuals": 0.0,
-    "pacs_orgs": 554452.31,
+    "pacs_orgs": 182018.02,
     "party": 421598.32,
     "self": 0.0,
-    "other": 1240198.4
+    "other": 1612632.69
    },
    "top_groups": [
     {
      "n": "FLORIDA DEMOCRATIC PARTY",
      "amt": 419598.32
-    },
-    {
-     "n": "FLORIDA DEPARTMENT OF STATE",
-     "amt": 372434.29
     },
     {
      "n": "TEAMSTERS 769 POLITICAL COMMITTEE",
@@ -85,6 +81,10 @@
     },
     {
      "n": "REAL PROPERTY, PROBATE & TRUST LAW PAC",
+     "amt": 6000.0
+    },
+    {
+     "n": "TRUST & PROBATE PAC",
      "amt": 6000.0
     }
    ],
@@ -208,16 +208,12 @@
    "n_contrib": 823,
    "by_type": {
     "individuals": 0.0,
-    "pacs_orgs": 135467.94,
+    "pacs_orgs": 54374.0,
     "party": 49614.05,
     "self": 3255.71,
-    "other": 189863.6
+    "other": 270957.54
    },
    "top_groups": [
-    {
-     "n": "STATE OF FLORIDA",
-     "amt": 81093.94
-    },
     {
      "n": "FLORIDA DEMOCRATIC PARTY",
      "amt": 49614.05
@@ -232,6 +228,10 @@
     },
     {
      "n": "TEAMSTERS LOCAL UNION NO 769",
+     "amt": 3000.0
+    },
+    {
+     "n": "SHEETMETAL WORKERS LOCAL #32 POLITICAL ACTION LEAGUE",
      "amt": 3000.0
     }
    ],
@@ -566,19 +566,15 @@
    "n_contrib": 120707,
    "by_type": {
     "individuals": 0.0,
-    "pacs_orgs": 5562221.17,
+    "pacs_orgs": 4364454.39,
     "party": 4080072.83,
     "self": 105.0,
-    "other": 13178765.76
+    "other": 14376532.54
    },
    "top_groups": [
     {
      "n": "REPUBLICAN PARTY OF FLORIDA",
      "amt": 4080072.83
-    },
-    {
-     "n": "STATE OF FLORIDA DEPARTMENT OF FINANCIAL SERVICES",
-     "amt": 1197766.78
     },
     {
      "n": "HORSEPOWER ELECTRIC INC",
@@ -590,6 +586,10 @@
     },
     {
      "n": "C.A.P. ENGINEERING INC.",
+     "amt": 6000.0
+    },
+    {
+     "n": "GALT GROUP INC",
      "amt": 6000.0
     }
    ],
@@ -608,16 +608,12 @@
    "n_contrib": 191792,
    "by_type": {
     "individuals": 0.0,
-    "pacs_orgs": 3349156.41,
+    "pacs_orgs": 274201.81,
     "party": 651699.15,
     "self": 50.0,
-    "other": 9871529.71
+    "other": 12946484.31
    },
    "top_groups": [
-    {
-     "n": "STATE OF FLORIDA",
-     "amt": 3074954.6
-    },
     {
      "n": "FLORIDA DEMOCRATIC PARTY",
      "amt": 648324.2
@@ -633,6 +629,10 @@
     {
      "n": "SMART TD PAC",
      "amt": 6000.0
+    },
+    {
+     "n": "LEESFIELD & PARTNERS PA",
+     "amt": 3000.0
     }
    ],
    "src": null
@@ -650,19 +650,15 @@
    "n_contrib": 1765,
    "by_type": {
     "individuals": 0.0,
-    "pacs_orgs": 262970.22,
+    "pacs_orgs": 63187.0,
     "party": 1278788.0,
     "self": 0.0,
-    "other": 332332.5
+    "other": 532115.72
    },
    "top_groups": [
     {
      "n": "REPUBLICAN PARTY OF FLORIDA",
      "amt": 1278788.0
-    },
-    {
-     "n": "STATE OF FLORIDA",
-     "amt": 199783.22
     },
     {
      "n": "COMFORT DESIGN, INC.",
@@ -674,6 +670,10 @@
     },
     {
      "n": "REG FINANCIAL, LLC",
+     "amt": 3000.0
+    },
+    {
+     "n": "KARANAM LLC",
      "amt": 3000.0
     }
    ],
