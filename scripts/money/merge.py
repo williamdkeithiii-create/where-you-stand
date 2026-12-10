@@ -34,7 +34,7 @@ def own_group(g, nm):
     if re.search(r'\btrust\b', g, re.I): return True
     if re.search(r'\b(p\.?c\.?|pllc|p\.?a\.?)$', g.strip(), re.I) and len(re.findall(r"[A-Za-z]+", g)) <= 4: return True
     return False
-GENERIC = set('for of the to elect committee comm friends pa ny nj co hd sd ad district senate assembly house state rep representative 2024 2025 2026 2027 2028 campaign fund pac inc colorado illinois michigan minnesota texas washington california new york pennsylvania philly queens people citizens neighbors all in with team gov governor treasurer jr sr'.split())
+GENERIC = set('for of the to elect committee comm friends pa ny nj co hd sd ad district senate assembly house state rep representative 2024 2025 2026 2027 2028 campaign fund pac inc colorado illinois michigan minnesota texas washington california new york pennsylvania florida georgia north carolina philly queens people citizens neighbors all in with team gov governor treasurer jr sr'.split())
 def other_person(committee, nm):
     """True when the committee name puts another surname right after the official's first name (Friends of Doug Mooradian for Doug Smith)."""
     C = norm(committee); A = norm(nm)
@@ -50,7 +50,8 @@ def other_person(committee, nm):
     return False
 LOWER = {'State House', 'State Assembly', 'House of Delegates', 'State Representative'}
 def chamber(o): return 'L' if o in LOWER else ('U' if o == 'State Senate' else None)
-HOLD_GOV = {'TX'}   # main committee is not in the filer file; officeholder account only (checked Dec 10, 2026)
+HOLD_GOV = {'TX'}
+COMMITTEE_LAST = {'GA'}  # GA filer names were assigned from committee names; require the official's last name (5-letter prefix) in the committee (Dec 10, 2026)   # main committee is not in the filer file; officeholder account only (checked Dec 10, 2026)
 FIPS = {'IL':'17','CO':'08','TX':'48','NY':'36','PA':'42','VA':'51','MN':'27','CA':'06','WA':'53','MI':'26'}
 summary = {}
 os.makedirs(outd, exist_ok=True)
@@ -78,6 +79,10 @@ for fn in sorted(os.listdir(raw)):
             if not c: miss.append((key, nm)); continue
             c = [x for x in c if not other_person(x.get('committee') or '', nm)]
             if not c: miss.append((key, nm + ' (committee names another person)')); continue
+            if st in COMMITTEE_LAST:
+                L5 = norm(nm)[-1][:5]
+                c = [x for x in c if L5 in [w[:5] for w in norm(x.get('committee') or '')]]
+                if not c: miss.append((key, nm + ' (committee name lacks last name)')); continue
             f = max(c, key=lambda x: x.get('total') or 0)
             if (f.get('total') or 0) <= 0: miss.append((key, nm)); continue
             g = [[x['n'], round(x['amt'])] for x in f.get('top_groups', []) if looks_org(x['n']) and not own_group(x['n'], nm) and x.get('amt', 0) > 0][:5]

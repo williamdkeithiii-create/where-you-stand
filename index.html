@@ -1471,7 +1471,7 @@ function card(o){
 function partyWord(p){ p=String(p||'').trim(); const W={R:'Republican',D:'Democratic',I:'Independent',Democrat:'Democratic',DFL:'Democratic (DFL)','Democratic-Farmer-Labor':'Democratic (DFL)','No Party Affiliation':'Independent (no party)'}; return W[p]||p; }
 
 /* ---- state campaign money (official state filings; test branch) ---- */
-const STM_F={'06':'CA','08':'CO','17':'IL','26':'MI','27':'MN','36':'NY','42':'PA','48':'TX','53':'WA'}, STM={};
+const STM_F={'06':'CA','08':'CO','12':'FL','13':'GA','17':'IL','26':'MI','27':'MN','36':'NY','37':'NC','42':'PA','48':'TX','53':'WA'}, STM={};
 function stMoney(st){ return STM[st]||(STM[st]=fetch('data/state_money/page/'+st+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)); }
 function stDate(s){ try{ return new Date(s+'T12:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}); }catch(e){ return s||''; } }
 function stMoneyHTML(D,M){

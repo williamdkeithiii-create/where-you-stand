@@ -10,7 +10,7 @@ const srv = http.createServer((q, s) => { let f = path.join(root, decodeURICompo
     p.on('pageerror', e => errs.push(String(e).slice(0, 200)));
     await p.route(u => !u.href.startsWith('http://localhost:8765'), r => r.abort());
     await p.goto('http://localhost:8765/', { waitUntil: 'load' }); await p.waitForTimeout(1500);
-    const keys = { IL: 'U17057', TX: 'L48002', MN: 'L2721A', CA: 'L06001', NY: 'U36046', PA: 'L42001', WA: 'U53001', MI: 'U26001', CO: 'U08001' };
+    const keys = { IL: 'U17057', TX: 'L48002', MN: 'L2721A', CA: 'L06001', NY: 'U36046', PA: 'L42001', WA: 'U53001', MI: 'U26001', CO: 'U08001', FL: 'L12001', GA: 'L13001', NC: 'L37001' };
     for (const [st, k] of Object.entries(keys)) {
       const r = await p.evaluate(async k => { const nm = (LEGN[k] || '').split(';')[0]; if (!nm || /vacant/i.test(nm)) return { skip: nm };
         const d = legCard(k, nm, 'test', ''); document.body.appendChild(d); const btn = d.querySelector('.mx'); if (!btn) return { nobtn: 1 };
