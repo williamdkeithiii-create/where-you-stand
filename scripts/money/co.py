@@ -481,9 +481,11 @@ def main():
     out = {
         'st': 'CO', 'source': 'Colorado Secretary of State (TRACER)', 'src': PAGE,
         'through': through, 'cycle_from': CYCLE_FROM,
-        'notes': ('Contributions from TRACER yearly bulk files (2025, 2026), candidate committees only, office '
-                  'from the expenditure files; excludes loans, returned/refunded contributions, records '
-                  'superseded by amendments and transfers from the candidate\'s own committees.'),
+        'notes': ('Itemized and non-itemized contributions from TRACER yearly bulk files (2025, 2026), candidate '
+                  'committees only; office and party from the Secretary of State\'s official 2026 candidate lists '
+                  '(sitting officials not on a 2026 ballot: this site\'s roster); excludes loans, returned '
+                  'contributions, NSF, other receipts, records superseded by amendments and transfers from the '
+                  'candidate\'s own committees.'),
         'filers': filers,
     }
     os.makedirs(os.path.join(root, 'data', 'state_money'), exist_ok=True)
