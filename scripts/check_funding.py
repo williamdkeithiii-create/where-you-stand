@@ -33,8 +33,8 @@ def get(path, params):
                 REFUSED.append(path + ' ' + json.dumps({k: v for k, v in params.items() if k != 'candidate_id'})[:160] + ' -> ' + e.read().decode('utf-8', 'replace')[:200])
                 return {'results': []}
             raise
-        except Exception:
-            time.sleep(10 * (i + 1))
+        except Exception as e:
+            print('FEC call failed, retrying:', path, repr(e)[:160]); time.sleep(10 * (i + 1))
     raise SystemExit('FEC API did not answer: ' + path)
 
 
@@ -142,7 +142,7 @@ off = collections.defaultdict(lambda: [0.0, 0.0, 0.0])  # (gid, bioguide) -> gif
 gifts = []
 for g in LOB['g']:
     for p in g.get('pac', []):
-        for x in keyset('schedules/schedule_b/', {'committee_id': p, 'two_year_transaction_period': 2026, 'line_number': 'F3X-23'}):
+        for x in keyset('schedules/schedule_b/', {'committee_id': p, 'two_year_transaction_period': 2026, 'disbursement_purpose_category': 'CONTRIBUTIONS'}):
             if x.get('memoed_subtotal') or (x.get('memo_code') or '') == 'X': continue
             gifts.append((g['id'], x.get('recipient_committee_id'), float(x.get('disbursement_amount') or 0)))
         seen = set()
@@ -162,6 +162,12 @@ for gid, r, amt in gifts:
         bb = f2b.get(c)
         if bb: off[(gid, bb)][0] += amt; break
 print('itemized gifts read:', len(gifts), '; recipient committees:', len(rc))
+for r in ('C00815415',):
+    print('DBG committee', r, 'candidate_ids', cm_cand.get(r), 'gifts', [(g, a) for g, rr, a in gifts if rr == r][:12])
+lw = [b for b, p in leg.items() if (p.get('name') or {}).get('last') == 'Lawler']
+print('DBG Lawler fec', [leg[b]['id'].get('fec') for b in lw])
+for x in get('schedules/schedule_b/', {'committee_id': 'C00248716', 'recipient_committee_id': 'C00815415', 'two_year_transaction_period': 2026}).get('results', []):
+    print('DBG raw', x.get('disbursement_amount'), x.get('disbursement_date'), x.get('line_number'), x.get('disbursement_purpose_category'), x.get('memo_code'), x.get('memoed_subtotal'), x.get('disbursement_description'))
 EARMARK = {g['id'] for g in LOB['g'] if (g.get('eD') or 0) + (g.get('eR') or 0) > 0}  # groups that also pass on members' gifts (FEC 24T)
 for b, R in LOB['m'].items():
     nm = (leg.get(b) or {}).get('name', {}).get('official_full') or b

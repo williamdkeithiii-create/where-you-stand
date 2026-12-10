@@ -18,7 +18,6 @@ jobs:
           FEC_API_KEY: ${{ secrets.FEC_API_KEY }}
         run: |
           curl -sS --retry 3 -o /tmp/leg.json https://unitedstates.github.io/congress-legislators/legislators-current.json
-          python3 -I scripts/money_ids_lookup.py /tmp/leg.json W000822 T000493 H001091 Z000018 J000310 G000608 B001328 || true
           git fetch -q --depth=1 origin main && git checkout -q FETCH_HEAD -- index.html data/money.json lobby.json
           python3 -I scripts/check_funding.py . /tmp/leg.json --report /tmp/funding.json || true
           python3 -c "import json;d=json.load(open('/tmp/funding.json'));[print('ROW',k,'|',x) for k,v in d.items() for x in v]"
