@@ -45,7 +45,7 @@ OFFICE_MAP = [  # (substring in PDC office value, display office)
     ("SECRETARY OF STATE", "Secretary of State"), ("STATE TREASURER", "Treasurer"),
     ("STATE AUDITOR", "Auditor"), ("COMMISSIONER OF PUBLIC LANDS", "Commissioner of Public Lands"),
     ("SUPERINTENDENT OF PUBLIC INSTRUCTION", "Superintendent of Public Instruction"),
-    ("INSURANCE COMMISSIONER", "Insurance Commissioner"),
+    ("INSURANCE COMMISSIONER", "Insurance Commissioner"), ("PUBLIC LANDS COMMISSIONER", "Commissioner of Public Lands"),
     ("STATE SENATOR", "State Senate"), ("STATE REPRESENTATIVE", "State House"),
 ]
 def map_office(o):
@@ -62,6 +62,7 @@ def bucket(code):
     return BUCKET.get((code or "").upper().strip(), "other")
 # contributor names are requested only for these organization codes (never Individual/Self/Anonymous)
 ORG_CODES = ("Business", "Political Action Committee", "Union", "Party", "Bona Fide Party", "Minor Party", "Caucus", "Other")
+PLACEHOLDER = re.compile(r"^(MISC|MISCELLANEOUS|ANONYMOUS|UNITEMIZED|SMALL CONTRIB|VARIOUS|NONE|N/?A|UNKNOWN|CASH)\b", re.I)
 PERSONISH = re.compile(r"^[A-Z][A-Z.'-]*(,)?( [A-Z][A-Z.'-]*){1,2}$", re.I)
 ORG_WORDS = re.compile(r"\b(PAC|COMMITTEE|CMTE|INC|LLC|L\.L\.C|UNION|ASSOCIATION|ASSN|ASS'N|PARTY|CORP|CORPORATION|CO\.|COMPANY|FUND|COUNCIL|FEDERATION|CAUCUS|LOCAL|TRIBE|TRIBAL|NATION|INDIANS|COALITION|ALLIANCE|LEAGUE|SOCIETY|GROUP|PARTNERS|LLP|LP|PLLC|PS|FOUNDATION|INSTITUTE|BROTHERHOOD|GUILD|CHAMBER|ORGANIZATION|DEMOCRATS|REPUBLICANS|DISTRICT|WORKERS|TEAMSTERS|EMPLOYEES|NURSES|TEACHERS|BANK|CREDIT UNION|ENTERPRISES|HOLDINGS|SERVICES|CLUB|CENTER|CORP\.|INC\.)\b", re.I)
 
@@ -137,7 +138,7 @@ def main():
             continue
         if code == "OTHER" and not ORG_WORDS.search(name): continue   # 'Other' only when clearly an organization
         if code == "BUSINESS" and not ORG_WORDS.search(name) and PERSONISH.match(name): continue  # looks like a person
-        if not name or amt <= 0: continue
+        if not name or amt <= 0 or PLACEHOLDER.search(name): continue
         groups.setdefault(r["committee_id"], {}).setdefault(name, 0.0)
         groups[r["committee_id"]][name] += amt
     for cid, g in groups.items():
@@ -146,6 +147,7 @@ def main():
     out = []
     for f in F.values():
         f["total"] = round(f["total"], 2)
+        if f["total"] <= 0: continue   # net-zero/negative (corrections only) in the cycle
         f["by_type"] = {k: round(v, 2) for k, v in f["by_type"].items()}
         if f["district"]: f["district"] = str(int(f["district"])) if str(f["district"]).isdigit() else f["district"]
         out.append(f)
