@@ -17,6 +17,7 @@ jobs:
       - name: Print the bulk-file rows behind two gift totals
         run: |
           git fetch -q --depth=1 origin main && git checkout -q FETCH_HEAD -- scripts/build_lobby.py
+          pip install -q pyyaml
           mkdir -p /tmp/w
           python3 - <<'PY'
           import sys; sys.argv=['x']; sys.path.insert(0,'scripts')
