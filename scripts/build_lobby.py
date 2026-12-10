@@ -130,9 +130,14 @@ def main():
         b = f2b.get(cand)
         if b: per[gid][b]['cfae'.index(k)] += amt
     # 1) PAC gifts (pas2, 24K/24Z)
+    #    Amended reports repeat a gift with the same transaction id, so keep one row per (PAC, transaction id), from the latest filing.
+    P = {}
     for r in zlines(bulk(work, f'pas2{str(CYCLE)[2:]}.zip')):
         g = gid_of.get(r[0])
-        if g and r[5] in ('24K', '24Z'): add(g, r[16], 'c', float(r[14] or 0))
+        if not (g and r[5] in ('24K', '24Z')): continue
+        k = (r[0], r[17]) if len(r) > 18 and r[17] else (r[0], r[4], r[14], r[13], r[16])
+        if k not in P or int(r[18] or 0) > int(P[k][18] or 0): P[k] = r
+    for r in P.values(): add(gid_of[r[0]], r[16], 'c', float(r[14] or 0))
     # 2) outside spending (independent expenditures file incl. 24/48-hour reports), de-duplicated
     seen = set()
     p = bulk(work, f'independent_expenditure_{CYCLE}.csv')
