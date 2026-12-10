@@ -52,6 +52,23 @@ def show(h):
             print('  js:', redact(k.group(0))[:300])
     return h
 
+
+h, _ = req(BASE + '/CFTxnLkup/AdvancedSearch')
+for m in re.finditer(r'<script(?![^>]*src)[^>]*>(.*?)</script>', h, re.S):
+    if 'KendoLicensing' in m.group(1) or 'sitesUrl' in m.group(1): continue
+    print('INLINE', redact(m.group(1))[:3000])
+js, _ = req(BASE + '/js/CFTxnLkup/_committeeSearch.btu9z8kfpg.js')
+for k in re.finditer(r'.{0,200}(Data\b|Total|field|columns|read|url|handler|OGID|Cand|Party|Office).{0,200}', js):
+    print('  cjs:', k.group(0)[:400])
+h, _ = req(BASE + '/CFOrgLkup/')
+tok = re.search(r'name="__RequestVerificationToken"[^>]*value="([^"]+)"', h).group(1)
+h, r = req(BASE + '/CFOrgLkup/', [('Filter.UseCandName', 'true'), ('Filter.UseCandName', 'false'), ('Filter.UseOrgName', 'false'),
+       ('Filter.UseInHouseName', 'false'), ('Filter.UseAcronym', 'false'), ('Filter.Name', 'Stein'), ('__RequestVerificationToken', tok)])
+show(h)
+for m in re.finditer(r'<script(?![^>]*src)[^>]*>(.*?)</script>', h, re.S):
+    if 'KendoLicensing' in m.group(1) or 'sitesUrl' in m.group(1): continue
+    print('ORGINLINE', m.group(1)[:3000])
+sys.exit(0)
 h, _ = req(BASE + '/CFTxnLkup/AdvancedSearch')
 tok = re.search(r'name="__RequestVerificationToken"[^>]*value="([^"]+)"', h).group(1)
 form = [('Filter.ReceiptAll', 'true'), ('Filter.ReceiptAll', 'false'), ('Filter.ExpenditureAll', 'false'),
