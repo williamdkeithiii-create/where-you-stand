@@ -182,7 +182,8 @@ def main():
         "$where": f"filer_type_desc='State' AND (office_desc in({offs}) OR committee_type_desc in({ctypes}))",
         "$order": "filer_id",
     })
-    cands = [f for f in filers if f.get("office_desc") in OFFICES and f.get("filer_status") == "ACTIVE"]
+    all_cands = [f for f in filers if f.get("office_desc") in OFFICES]
+    cands = [f for f in all_cands if f.get("filer_status") == "ACTIVE"]
     comms = {str(f["filer_id"]): f for f in filers if f.get("committee_type_desc") in CAND_COMMITTEE_TYPES}
     print(f"filers: {len(filers)} rows, {len(cands)} active state candidates, {len(comms)} candidate committees", flush=True)
 
@@ -208,21 +209,56 @@ def main():
     print(f"organization rows: {len(grp)}", flush=True)
 
     # link committees -> candidates by surname (and first name / office words to break ties)
-    by_last = {}
-    for c in cands:
-        given, last, first = name_parts(c.get("filer_name"))
-        if last and len(last) >= 2:
-            c["_given"], c["_last"], c["_first"] = given, last, first
-            by_last.setdefault(last, []).append(c)
+    def index(pool):
+        idx = {}
+        for c in pool:
+            given, last, first = name_parts(c.get("filer_name"))
+            if last and len(last) >= 2:
+                c["_given"], c["_last"], c["_first"] = given, last, first
+                idx.setdefault(last, []).append(c)
+        return idx
+
+    by_last_all = index(all_cands)
+    by_last = {k: [c for c in v if c.get("filer_status") == "ACTIVE"] for k, v in by_last_all.items()}
+    by_last = {k: v for k, v in by_last.items() if v}
     by_first = {}
     for c in cands:
         if len(c.get("_first", "")) >= 3:
             by_first.setdefault(c["_first"], []).append(c)
 
+    def person(c):
+        return (frozenset(c["_given"]), c["_last"])
+
+    def link_one(cn, hint, idx, need_given):
+        hits = [c for last, cs in idx.items() if has_name(cn, last) for c in cs]
+        if not hits:
+            return None, []
+        f1 = [c for c in hits if any(has_phrase(cn, g) for g in c["_given"])]
+        if f1:
+            hits = f1
+        elif need_given:
+            return None, hits
+        if hint:
+            f2 = [c for c in hits if c.get("office_desc") == hint]
+            if f2:
+                hits = f2
+        mx = max(len(c["_last"]) for c in hits)  # longest surname match wins (e.g. hyphenated)
+        hits = [c for c in hits if len(c["_last"]) == mx]
+        people = {person(c) for c in hits}
+        if len(people) > 1 and not hint and re.search(r"\bfor (new york|ny)\b", cn):
+            # "<Surname> for New York" is the statewide naming style: prefer a statewide candidate
+            sw = [c for c in hits if c.get("office_desc") in STATEWIDE]
+            if len({person(c) for c in sw}) == 1:
+                hits, people = sw, {1}
+        if len(people) != 1:
+            return None, hits
+        return max(hits, key=lambda c: int(c["filer_id"])), hits  # newest registration of that person
+
     money_by = {}
     for r in agg:
         money_by[str(r["filer_id"])] = money_by.get(str(r["filer_id"]), 0.0) + float(r.get("amt") or 0)
     link, unlinked, ambiguous = {}, [], []
+    via_old = 0
     for fid in money_by:
         cm = comms.get(fid)
         if not cm:
@@ -231,40 +267,27 @@ def main():
         if NOT_STATE.search(cn):
             continue  # judicial / local / federal committee
         hint = office_hint(cm.get("filer_name"))
-        hits = [c for last, cs in by_last.items() if has_name(cn, last) for c in cs]
-        if not hits:
+        c, hits = link_one(cn, hint, by_last, False)
+        if c is None:
+            # incumbents whose candidate registration is no longer active: full first + last name required
+            c2, hits2 = link_one(cn, hint, by_last_all, True)
+            if c2 is not None:
+                c, hits = c2, hits2
+                via_old += 1
+        if c is None and not hits:
             # first-name committees ("Siela for Senate"): only when one active candidate has that first name
-            fh = [c for first, cs in by_first.items() if has_phrase(cn, first) for c in cs]
+            fh = [x for first, cs in by_first.items() if has_phrase(cn, first) for x in cs]
             if hint:
-                fh = [c for c in fh if c.get("office_desc") == hint]
-            if len({(c["_first"], c["_last"]) for c in fh}) == 1:
-                link[fid] = max(fh, key=lambda c: int(c["filer_id"]))
-                continue
-            unlinked.append(fid)
-            continue
-        f1 = [c for c in hits if any(has_phrase(cn, g) for g in c["_given"])]
-        if f1:
-            hits = f1
-        if hint:
-            f2 = [c for c in hits if c.get("office_desc") == hint]
-            if f2:
-                hits = f2
-        mx = max(len(c["_last"]) for c in hits)  # longest surname match wins (e.g. hyphenated)
-        hits = [c for c in hits if len(c["_last"]) == mx]
-        act = [c for c in hits if c.get("filer_status") == "ACTIVE"]
-        if act:
-            hits = act
-        people = {(frozenset(c["_given"]), c["_last"]) for c in hits}
-        if len(people) > 1 and not hint and re.search(r"\bfor (new york|ny)\b", cn):
-            # "<Surname> for New York" is the statewide naming style: prefer a statewide candidate
-            sw = [c for c in hits if c.get("office_desc") in STATEWIDE]
-            if len({(frozenset(c["_given"]), c["_last"]) for c in sw}) == 1:
-                hits, people = sw, {1}
-        if len(people) != 1:
+                fh = [x for x in fh if x.get("office_desc") == hint]
+            if len({(x["_first"], x["_last"]) for x in fh}) == 1:
+                c = max(fh, key=lambda x: int(x["filer_id"]))
+        if c is not None:
+            link[fid] = c
+        elif hits:
             ambiguous.append((fid, hits))
-            continue
-        # same person, several candidate records: newest registration
-        link[fid] = max(hits, key=lambda c: int(c["filer_id"]))
+        else:
+            unlinked.append(fid)
+    print(f"linked through a non-active candidate record: {via_old}", flush=True)
     print(f"committees with money: {sum(1 for f in money_by if f in comms)}, linked {len(link)}, "
           f"no surname match {len(unlinked)}, ambiguous {len(ambiguous)}", flush=True)
     # committee and candidate names are public filer names (no contributor names here)
