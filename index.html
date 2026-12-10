@@ -3637,6 +3637,8 @@ const HOME=(()=>{
   H.addEventListener('click',e=>{ const g=e.target.closest('.wh-gm'); if(g){ e.stopPropagation(); go('sharpen'); return; } const b=e.target.closest('button'); if(!b) return; if(b.dataset.rep){ go('rep',b.dataset.rep); return; } if(b.dataset.act) go(b.dataset.act); });
   document.addEventListener('wys:profile',()=>{ if(document.documentElement.classList.contains('wh-on')) render(); });
   document.documentElement.classList.add('wh-on'); render();
+  /* a link straight to Tally (#congress..., e.g. from the phone app) opens Tally, not the home screen */
+  if(/#congress/.test(location.hash)) setTimeout(()=>{ try{ go('tally'); }catch(e){} },60);
   function gradeOf(o){ const P=myGrade(o); const nm=k=>(ISSUES.find(i=>i.k===k)||{n:k}).n;
     const chips=P?P.rows.map(r=>`<i class="${r.has?(r.ok?'ok':'no'):'na'}">${r.has?(r.ok?'✓':'✗'):'–'} ${esc(nm(r.k))}</i>`).join(''):'';
     if(P&&!P.none) return {g:P.g,c:GC[P.g],k:'Your grade',why:`Agrees with you ${P.n} of ${P.of}`,chips};
