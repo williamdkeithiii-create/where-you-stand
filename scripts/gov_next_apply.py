@@ -26,7 +26,7 @@ for x in src['governors']:
     if not (datetime.fromisoformat('2026-11-04T00:00+00:00') <= at <= datetime.fromisoformat('2027-02-01T00:00+00:00')):
         probs.append(st + ': start time outside Nov 2026 - Jan 2027'); continue
     rows.append({'st': st, 'name': x['name'], 'party': x.get('party', ''), 'at': at.strftime('%Y-%m-%dT%H:%M:%SZ'),
-                 'tz': x.get('tz', 'UTC'), 'certified': x.get('certified') is True})
+                 'tz': x.get('tz', 'UTC'), 'certified': x.get('switch_ready', x.get('certified')) is True})
 if len({r['st'] for r in rows}) != len(rows): probs.append('a state is listed twice')
 if probs:
     print('\n'.join(probs)); sys.exit(1)
