@@ -382,7 +382,7 @@ def main():
             if not off:
                 d0 = pdate(pick(r, 'CONTRIBUTIONDATE'))
                 if d0 and d0 >= CYCLE_FROM and not pick(r, 'AMENDED').upper().startswith('Y'):
-                    unmapped[(cid, cname, pick(r, 'JURISDICTION'))] += money(pick(r, 'CONTRIBUTIONAMOUNT'))
+                    unmapped[(cid, cname, cand, pick(r, 'JURISDICTION'))] += money(pick(r, 'CONTRIBUTIONAMOUNT'))
                 continue
             d = pdate(pick(r, 'CONTRIBUTIONDATE'))
             if not d or d < CYCLE_FROM or d > today:
@@ -439,8 +439,8 @@ def main():
     print('contribution types (cycle rows):', contypes.most_common(30))
     print('candidate-committee jurisdictions:', juris.most_common(15))
     print('candidate committees with cycle money but no state office match:', len(unmapped))
-    for (cid, cname, j), v in unmapped.most_common(150):
-        print(f'  unmatched {cid} | {cname} | {j} | {v:.0f}')
+    for (cid, cname, cand, j), v in unmapped.most_common(120):
+        print(f'  unmatched {cid} | {cname} | {cand} | {j} | {v:.0f}')
     print('contribution rows read:', rows_total)
 
     filers = []
