@@ -3447,6 +3447,8 @@ const ME=(()=>{
     try{ let qa=0; try{ qa=Object.values((JSON.parse(localStorage.getItem('wys2')||'{}')||{}).a||{}).filter(v=>v!=null).length; }catch(e){}
       fresh=!P.done&&!qa&&!localStorage.getItem('wysOnbSeen')&&!['wys_zip','wysOnbDraft','wysProfile','wys_picks'].some(k=>localStorage.getItem(k)); }catch(e){}
     if(!ask&&!fresh) return;
+    /* someone who tapped a vote or a member in the phone app lands on Tally; the app has already offered the quiz, so don't cover Tally with it */
+    try{ if(!ask&&/[?&]source=app\b/.test(location.search)&&/#congress/.test(location.hash)) return; }catch(e){}
     try{ localStorage.setItem('wysOnbSeen',new Date().toISOString().slice(0,10)); }catch(e){}
     setTimeout(()=>{ try{ if(document.querySelector('.ov:not([hidden]),#wysOnb:not([hidden])')) return; open(P.done?3:(P.zip?2:1)); }catch(e){} },400); }
   /* District lines can change with a new Congress (scripts/build_roster.py swaps in the new ZIP table on Jan 3):
