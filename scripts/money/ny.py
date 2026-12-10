@@ -105,6 +105,18 @@ NICK = {
 }
 
 
+REV_NICK = {}
+for _full, _nicks in NICK.items():
+    for _n in _nicks.split():
+        REV_NICK.setdefault(_n, set()).add(_full)
+
+NOT_STATE = re.compile(
+    r"\b(supreme|judge|judicial|court|justice|surrogate|council|councilmember|mayor|borough|district attorney|"
+    r"sheriff|clerk|town|village|county|legislator|legislature|supervisor|congress|congressional|us senate|for us|"
+    r"civil|family court|da)\b")
+STATEWIDE = {"Governor", "Lt. Governor", "Attorney General", "State Comptroller"}
+
+
 def name_parts(full):
     """(given-name tokens incl. nicknames, surname) from 'First M. Last, Jr.'"""
     raw = [t for t in re.split(r"\s+", (full or "").replace(",", " ").strip()) if norm(t) and norm(t) not in SUFFIX]
@@ -117,7 +129,8 @@ def name_parts(full):
         if len(t) >= 2:
             given.add(t)
             given.update(NICK.get(t, "").split())
-    return given, last
+            given.update(REV_NICK.get(t, ()))
+    return given, last, (norm(raw[0]) if len(raw) > 1 else "")
 
 
 def has_phrase(hay, needle):
@@ -169,7 +182,7 @@ def main():
         "$where": f"filer_type_desc='State' AND (office_desc in({offs}) OR committee_type_desc in({ctypes}))",
         "$order": "filer_id",
     })
-    cands = [f for f in filers if f.get("office_desc") in OFFICES]
+    cands = [f for f in filers if f.get("office_desc") in OFFICES and f.get("filer_status") == "ACTIVE"]
     comms = {str(f["filer_id"]): f for f in filers if f.get("committee_type_desc") in CAND_COMMITTEE_TYPES}
     print(f"filers: {len(filers)} rows, {len(cands)} active state candidates, {len(comms)} candidate committees", flush=True)
 
@@ -197,10 +210,14 @@ def main():
     # link committees -> candidates by surname (and first name / office words to break ties)
     by_last = {}
     for c in cands:
-        given, last = name_parts(c.get("filer_name"))
+        given, last, first = name_parts(c.get("filer_name"))
         if last and len(last) >= 2:
-            c["_given"], c["_last"] = given, last
+            c["_given"], c["_last"], c["_first"] = given, last, first
             by_last.setdefault(last, []).append(c)
+    by_first = {}
+    for c in cands:
+        if len(c.get("_first", "")) >= 3:
+            by_first.setdefault(c["_first"], []).append(c)
 
     money_by = {}
     for r in agg:
@@ -211,14 +228,23 @@ def main():
         if not cm:
             continue
         cn = norm(cm.get("filer_name"))
+        if NOT_STATE.search(cn):
+            continue  # judicial / local / federal committee
+        hint = office_hint(cm.get("filer_name"))
         hits = [c for last, cs in by_last.items() if has_name(cn, last) for c in cs]
         if not hits:
+            # first-name committees ("Siela for Senate"): only when one active candidate has that first name
+            fh = [c for first, cs in by_first.items() if has_phrase(cn, first) for c in cs]
+            if hint:
+                fh = [c for c in fh if c.get("office_desc") == hint]
+            if len({(c["_first"], c["_last"]) for c in fh}) == 1:
+                link[fid] = max(fh, key=lambda c: int(c["filer_id"]))
+                continue
             unlinked.append(fid)
             continue
         f1 = [c for c in hits if any(has_phrase(cn, g) for g in c["_given"])]
         if f1:
             hits = f1
-        hint = office_hint(cm.get("filer_name"))
         if hint:
             f2 = [c for c in hits if c.get("office_desc") == hint]
             if f2:
@@ -229,6 +255,11 @@ def main():
         if act:
             hits = act
         people = {(frozenset(c["_given"]), c["_last"]) for c in hits}
+        if len(people) > 1 and not hint and re.search(r"\bfor (new york|ny)\b", cn):
+            # "<Surname> for New York" is the statewide naming style: prefer a statewide candidate
+            sw = [c for c in hits if c.get("office_desc") in STATEWIDE]
+            if len({(frozenset(c["_given"]), c["_last"]) for c in sw}) == 1:
+                hits, people = sw, {1}
         if len(people) != 1:
             ambiguous.append((fid, hits))
             continue
