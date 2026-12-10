@@ -21,7 +21,7 @@ UA = "where-you-stand-data/1.0 (public campaign finance aggregation)"
 OFFICES = {
     "GOVERNOR": "Governor", "LTGOVERNOR": "Lieutenant Governor",
     "ATTYGEN": "Attorney General", "COMPTROLLER": "Comptroller",
-    "LANDCOMM": "Land Commissioner", "AGRICOMM": "Agriculture Commissioner",
+    "LANDCOMM": "Land Commissioner", "AGRICOMM": "Agriculture Commissioner", "AGRICULTUR": "Agriculture Commissioner",
     "RRCOMM": "Railroad Commissioner", "SECSTATE": "Secretary of State",
     "SOS": "Secretary of State",
     "STATESEN": "State Senate", "STATEREP": "State House",
@@ -131,8 +131,11 @@ def main():
     c_first = pick(fcols, "filerNameFirst")
     c_hold = pick(fcols, "filerHoldOfficeCd")
     c_hold_d = pick(fcols, "filerHoldOfficeDistrict")
-    c_seek = pick(fcols, "filerSeekOfficeCd")
-    c_seek_d = pick(fcols, "filerSeekOfficeDistrict")
+    seek_pairs = [(pick(fcols, a), pick(fcols, b)) for a, b in (
+        ("filerSeekOfficeCd", "filerSeekOfficeDistrict"),
+        ("contestSeekOfficeCd", "contestSeekOfficeDistrict"),
+        ("ctaSeekOfficeCd", "ctaSeekOfficeDistrict"))]
+    seek_pairs = [(a, b) for a, b in seek_pairs if a]
     c_party = [c for c in fcols if "party" in c.lower()]
     type_ct, office_ct = Counter(), Counter()
     filers = {}
@@ -142,12 +145,17 @@ def main():
         if t != "COH":
             continue
         hold = (r.get(c_hold) or "").strip() if c_hold else ""
-        seek = (r.get(c_seek) or "").strip() if c_seek else ""
+        seek, seek_d = "", ""
+        for a, b in seek_pairs:
+            v = (r.get(a) or "").strip()
+            if v in OFFICES:
+                seek, seek_d = v, (r.get(b) or "").strip() if b else ""
+                break
         office_ct[hold or "-"] += 1
         if hold in OFFICES:
             off, dist = hold, (r.get(c_hold_d) or "").strip() if c_hold_d else ""
         elif seek in OFFICES:
-            off, dist = seek, (r.get(c_seek_d) or "").strip() if c_seek_d else ""
+            off, dist = seek, seek_d
         else:
             continue
         party = ""
