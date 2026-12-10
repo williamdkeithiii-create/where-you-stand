@@ -160,8 +160,17 @@ def main():
         v = f['best'][1]
         off = office_of(v['ocd'], v['odscr'], v['juris'])
         diag[(v['ent'], v['ctype'], (v['ocd'] or '').upper()[:4], (v['juris'] or '').upper()[:4], bool(v['naml']))] += 1
-        if not off: continue
-        if not v['naml']: continue                       # candidate committees only
+        cn = v['cname'].upper()
+        m = re.match(r"^(.+?)\s+FOR\s+(STATE\s+)?(ASSEMBLY|SENATE)\b", cn)
+        if not off and m and v['ent'] in ('CTL', 'CAO', 'RCP', '') and (v['juris'] or '').upper() not in ('CIT', 'CTY', 'LOC'):
+            off = 'State Assembly' if m.group(3) == 'ASSEMBLY' else 'State Senate'; diag['office from committee name'] += 1
+        if off and not v['naml'] and m and not re.search(r'\b(PAC|COMMITTEE|CAUCUS|PARTY|FRIENDS)\b', m.group(1)):
+            parts = v['cname'][:len(m.group(1))].strip().split(' ')
+            v['namf'], v['naml'] = ' '.join(parts[:-1]), parts[-1]; diag['candidate from committee name'] += 1
+        if not off:
+            if re.search(r'\b(ASSEMBLY|STATE SENATE|FOR SENATE)\b', cn): diag['skipped: legislative-sounding name, no state office'] += 1
+            continue
+        if not v['naml']: diag['skipped: no candidate name'] += 1; continue   # candidate committees only
         if v['bal'] or re.search(r'\b(YES ON|NO ON|PROP(OSITION)?\b|BALLOT MEASURE|RECALL)', v['cname'].upper()): continue
         if v['ent'] not in ('CTL', 'CAO', 'RCP', ''): continue
         dist = re.sub(r'\D', '', v['dist']).lstrip('0') or None
@@ -169,7 +178,7 @@ def main():
         keep[fl] = dict(cand=(v['namf'] + ' ' + v['naml']).strip(), naml=v['naml'], namf=v['namf'], office=off,
                         district=dist, committee=v['cname'], committee_id=fl, last460=f['last460'])
     log('cover-page code mix (entity, cmte type, office, juris, has cand) top 25:')
-    for k, n in diag.most_common(25): log('  ', k, n)
+    for k, n in diag.most_common(40): log('  ', k, n)
     log('state candidate committees with cycle filings:', len(keep), Counter(k['office'] for k in keep.values()))
 
     # own-committee map: committees of the same candidate (same first+last name)
