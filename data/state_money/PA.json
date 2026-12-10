@@ -2,12 +2,12 @@
  "st": "PA",
  "source": "Pennsylvania Department of State",
  "src": "https://www.pa.gov/agencies/dos/resources/voting-and-elections-resources/campaign-finance-data",
- "through": "2026-11-29",
+ "through": "2026-12-01",
  "cycle_from": "2025-01-01",
  "notes": "Itemized contributions only (over $50; Schedule I Parts A-D and in-kind Parts F-G) received since 2025-01-01 on the latest version of each report; other receipts (refunds, interest) and transfers between a candidate's own committees excluded.",
  "filers": [
   {
-   "cand": "Shapiro for Pennsylvania",
+   "cand": "SHAPIRO, JOSHUA D",
    "office": "Governor",
    "district": null,
    "committee": "Shapiro for Pennsylvania",
@@ -47,7 +47,7 @@
    "src": null
   },
   {
-   "cand": "Garrity for PA",
+   "cand": "GARRITY,STACY LORRAINE",
    "office": "Governor",
    "district": null,
    "committee": "Garrity for PA",
@@ -87,7 +87,47 @@
    "src": null
   },
   {
-   "cand": "TONY DASTRA FOR GOVERNOR",
+   "cand": "FRIENDS OF SEAN KILKENNY",
+   "office": "Governor",
+   "district": null,
+   "committee": "FRIENDS OF SEAN KILKENNY",
+   "committee_id": "20120182",
+   "party": "DEM",
+   "total": 113715.0,
+   "n_contrib": 146,
+   "by_type": {
+    "individuals": 52215.0,
+    "pacs_orgs": 61500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "PLUMBERS UNION LOCAL 690 PAC",
+     "amt": 6500.0
+    },
+    {
+     "n": "IUPAT DC21 POLITICAL ACTION FUND",
+     "amt": 6500.0
+    },
+    {
+     "n": "COMMITTEE FOR GOOD GOVERNMENT",
+     "amt": 5000.0
+    },
+    {
+     "n": "SOUTHEAST REALTORS PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "STEAMFITTERS LOCAL 420",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "DASTRA, ANTHONY JAMES",
    "office": "Governor",
    "district": null,
    "committee": "TONY DASTRA FOR GOVERNOR",
@@ -146,7 +186,7 @@
    "src": null
   },
   {
-   "cand": "JASON RICHEY FOR PA",
+   "cand": "JASON RICHEY",
    "office": "Lieutenant Governor",
    "district": null,
    "committee": "JASON RICHEY FOR PA",
@@ -186,6 +226,30 @@
    "src": null
   },
   {
+   "cand": "FRIENDS OF JASON RICHEY",
+   "office": "Lieutenant Governor",
+   "district": null,
+   "committee": "FRIENDS OF JASON RICHEY",
+   "committee_id": "20250079",
+   "party": "REP",
+   "total": 13931.08,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 1870.51,
+    "pacs_orgs": 12060.57,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "HANINIS MARKET &amp; SUBS LLC",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
    "cand": "JOHN VENTRE",
    "office": "Lieutenant Governor",
    "district": null,
@@ -202,6 +266,54 @@
     "other": 0.0
    },
    "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "AMERICAN FEDERATION OF TEACHERS, AFL-CIO COPE (AFT/COPE)",
+   "office": "State House",
+   "district": null,
+   "committee": "AMERICAN FEDERATION OF TEACHERS, AFL-CIO COPE (AFT/COPE)",
+   "committee_id": "20140232",
+   "party": null,
+   "total": 4096681.87,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 4096681.87,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "AFT COPE  - Contributions from FEC report",
+     "amt": 4096681.87
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "PSEA-PACE FOR STATE ELECTIONS",
+   "office": "State House",
+   "district": null,
+   "committee": "PSEA-PACE FOR STATE ELECTIONS",
+   "committee_id": "7900366",
+   "party": null,
+   "total": 1372987.45,
+   "n_contrib": 29031,
+   "by_type": {
+    "individuals": 1372935.45,
+    "pacs_orgs": 52.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MICHAEL J PAC, III",
+     "amt": 52.0
+    }
+   ],
    "src": null
   },
   {
@@ -230,6 +342,124 @@
      "amt": 705.22
     }
    ],
+   "src": null
+  },
+  {
+   "cand": "PA UNITED PAC",
+   "office": "State House",
+   "district": null,
+   "committee": "PA UNITED PAC",
+   "committee_id": "20190054",
+   "party": null,
+   "total": 194019.43,
+   "n_contrib": 185,
+   "by_type": {
+    "individuals": 94944.43,
+    "pacs_orgs": 99075.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "SDCC",
+     "amt": 50001.0
+    },
+    {
+     "n": "PA SDCC",
+     "amt": 34999.0
+    },
+    {
+     "n": "MVP",
+     "amt": 10000.0
+    },
+    {
+     "n": "FRIENDS OF SARA INNAMORATO",
+     "amt": 2500.0
+    },
+    {
+     "n": "LISSA FOR ALLEGHENY COUNTY",
+     "amt": 1575.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "GGR INC PAC (GMEREK GOV RELATIONS)",
+   "office": "State House",
+   "district": null,
+   "committee": "GGR INC PAC (GMEREK GOV RELATIONS)",
+   "committee_id": "2009322",
+   "party": null,
+   "total": 44800.0,
+   "n_contrib": 17,
+   "by_type": {
+    "individuals": 44800.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "ST CLAIR TOGETHER",
+   "office": "State House",
+   "district": null,
+   "committee": "ST CLAIR TOGETHER",
+   "committee_id": "20260045",
+   "party": "DEM",
+   "total": 24417.82,
+   "n_contrib": 55,
+   "by_type": {
+    "individuals": 13767.82,
+    "pacs_orgs": 10150.0,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Represent PA",
+     "amt": 7500.0
+    },
+    {
+     "n": "Plumbers & Pipefitters Local 520 P.A.C.",
+     "amt": 2000.0
+    },
+    {
+     "n": "CARLISLE AREA DEMOCRATIC COMMITTEE",
+     "amt": 500.0
+    },
+    {
+     "n": "Cumberland County Democratic Comm",
+     "amt": 400.0
+    },
+    {
+     "n": "Center for FreeThought Equality PAC",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "PA SOCIETY OF PHYSICIAN ASSISTANTS",
+   "office": "State House",
+   "district": null,
+   "committee": "PA SOCIETY OF PHYSICIAN ASSISTANTS",
+   "committee_id": "9600042",
+   "party": null,
+   "total": 17618.79,
+   "n_contrib": 130,
+   "by_type": {
+    "individuals": 17618.79,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
    "src": null
   },
   {
@@ -304,7 +534,47 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF BOB MERSKI",
+   "cand": "PATRICK J. HARKINS",
+   "office": "State House",
+   "district": "1",
+   "committee": "FRIENDS OF PAT HARKINS C/O SUSAN M. KOWALSKI TREASURER",
+   "committee_id": "2005299",
+   "party": "DEM",
+   "total": 45565.0,
+   "n_contrib": 45,
+   "by_type": {
+    "individuals": 1000.0,
+    "pacs_orgs": 44565.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "WIND CREEK BETHLEHEM",
+     "amt": 5500.0
+    },
+    {
+     "n": "PARX 2999 GROUP",
+     "amt": 5000.0
+    },
+    {
+     "n": "STANDARD BREEDERS ASSN. OF PA PAC ACCOUNT",
+     "amt": 2500.0
+    },
+    {
+     "n": "AFSCME POLITICAL &amp; LEGISLATIVE",
+     "amt": 2500.0
+    },
+    {
+     "n": "STEAMFITTERS LOCAL UNION 449 PAC FUND",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "ROBERT E. MERSKI",
    "office": "State House",
    "district": "2",
    "committee": "FRIENDS OF BOB MERSKI",
@@ -344,7 +614,26 @@
    "src": null
   },
   {
-   "cand": "Committee to Elect Ryan Bizzarro",
+   "cand": "FRIENDS OF MATT STRUPCZEWSKI",
+   "office": "State House",
+   "district": "2",
+   "committee": "FRIENDS OF MATT STRUPCZEWSKI",
+   "committee_id": "20240096",
+   "party": "REP",
+   "total": 1652.46,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 1652.46,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "RYAN A. BIZZARRO",
    "office": "State House",
    "district": "3",
    "committee": "Committee to Elect Ryan Bizzarro",
@@ -444,7 +733,7 @@
    "src": null
   },
   {
-   "cand": "COMMITTEE TO ELECT JAKE BANTA",
+   "cand": "BANTA,JACOB",
    "office": "State House",
    "district": "4",
    "committee": "COMMITTEE TO ELECT JAKE BANTA",
@@ -476,17 +765,17 @@
    "src": null
   },
   {
-   "cand": "Friends of Eric Weaknecht",
+   "cand": "ERIC J. WEAKNECHT",
    "office": "State House",
    "district": "5",
    "committee": "Friends of Eric Weaknecht",
    "committee_id": "20240054",
    "party": "REP",
-   "total": 49775.0,
-   "n_contrib": 116,
+   "total": 49625.0,
+   "n_contrib": 115,
    "by_type": {
     "individuals": 40025.0,
-    "pacs_orgs": 8550.0,
+    "pacs_orgs": 8400.0,
     "party": 1200.0,
     "self": 0.0,
     "other": 0.0
@@ -516,7 +805,7 @@
    "src": null
   },
   {
-   "cand": "VOTERS FOR ANDRES SANTIAGO",
+   "cand": "SANTIAGO, ANDRES RUBEN FLAMMER",
    "office": "State House",
    "district": "5",
    "committee": "VOTERS FOR ANDRES SANTIAGO",
@@ -535,7 +824,39 @@
    "src": null
   },
   {
-   "cand": "COMMITTEE TO ELECT MICHAEL WALKER",
+   "cand": "BRAD ROAE",
+   "office": "State House",
+   "district": "6",
+   "committee": "THE COMMITTEE TO ELECT BRAD ROAE",
+   "committee_id": "2006100",
+   "party": "REP",
+   "total": 6600.0,
+   "n_contrib": 7,
+   "by_type": {
+    "individuals": 3100.0,
+    "pacs_orgs": 3500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "OPERATIONS FOR SKILL PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "HIGHMART",
+     "amt": 500.0
+    },
+    {
+     "n": "CHAMBER PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "WALKER, MICHAEL C",
    "office": "State House",
    "district": "6",
    "committee": "COMMITTEE TO ELECT MICHAEL WALKER",
@@ -554,7 +875,7 @@
    "src": null
   },
   {
-   "cand": "ELECT PARKE WENTLING",
+   "cand": "PARKE H. WENTLING",
    "office": "State House",
    "district": "7",
    "committee": "ELECT PARKE WENTLING",
@@ -641,17 +962,17 @@
    "src": null
   },
   {
-   "cand": "SHAY MICCO FOR PA STATE REPRSENTATIVE",
+   "cand": "SHAY MICCO",
    "office": "State House",
    "district": "9",
    "committee": "SHAY MICCO FOR PA STATE REPRSENTATIVE",
    "committee_id": "20260071",
    "party": "DEM",
-   "total": 5035.38,
-   "n_contrib": 13,
+   "total": 4835.38,
+   "n_contrib": 12,
    "by_type": {
     "individuals": 835.38,
-    "pacs_orgs": 4200.0,
+    "pacs_orgs": 4000.0,
     "party": 0.0,
     "self": 0.0,
     "other": 0.0
@@ -681,6 +1002,25 @@
    "src": null
   },
   {
+   "cand": "ARCHER PENNSYLVANIA PAC",
+   "office": "State House",
+   "district": "9",
+   "committee": "ARCHER PENNSYLVANIA PAC",
+   "committee_id": "20220468",
+   "party": "REP",
+   "total": 2000.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 2000.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
    "cand": "JUSTIN BYERS FOR PA",
    "office": "State House",
    "district": "9",
@@ -700,7 +1040,7 @@
    "src": null
   },
   {
-   "cand": "CITIZENS FOR AMEN BROWN",
+   "cand": "BROWN,AMEN",
    "office": "State House",
    "district": "10",
    "committee": "CITIZENS FOR AMEN BROWN",
@@ -740,7 +1080,47 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF ETHAN NICHOLAS",
+   "cand": "DUKES, BRANDON MICHAEL",
+   "office": "State House",
+   "district": "12",
+   "committee": "DUKES FOR PA",
+   "committee_id": "20260038",
+   "party": "DEM",
+   "total": 1069683.66,
+   "n_contrib": 221,
+   "by_type": {
+    "individuals": 55459.12,
+    "pacs_orgs": 54314.3,
+    "party": 959910.24,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "PA DEMOCRATIC PARTY",
+     "amt": 97668.74
+    },
+    {
+     "n": "STEAMFITTERS LOCAL UNION 449 P.A.C. FUND",
+     "amt": 7500.0
+    },
+    {
+     "n": "FRIENDS OF ARVIND VENKAT",
+     "amt": 7000.0
+    },
+    {
+     "n": "LOCAL 0449 STEAMFITTERS UNION PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "FRIENDS OF MATT BRADFORD",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "NICHOLAS,ETHAN E",
    "office": "State House",
    "district": "12",
    "committee": "FRIENDS OF ETHAN NICHOLAS",
@@ -780,7 +1160,7 @@
    "src": null
   },
   {
-   "cand": "CAPTAIN SCOTT TIMKO VICTORY FUND",
+   "cand": "TIMKO,SCOTT R",
    "office": "State House",
    "district": "12",
    "committee": "CAPTAIN SCOTT TIMKO VICTORY FUND",
@@ -815,6 +1195,86 @@
     {
      "n": "United Republicans of Butler County",
      "amt": 1176.09
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BUTLER COUNTY DEMOCRATIC COMMITTEE",
+   "office": "State House",
+   "district": "12",
+   "committee": "BUTLER COUNTY DEMOCRATIC COMMITTEE",
+   "committee_id": "7900156",
+   "party": "DEM",
+   "total": 100430.91,
+   "n_contrib": 1269,
+   "by_type": {
+    "individuals": 86389.62,
+    "pacs_orgs": 12880.0,
+    "party": 1161.29,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "CONTEST EVERY RACE",
+     "amt": 2800.0
+    },
+    {
+     "n": "GREATER PA CARPENTERS PEC",
+     "amt": 2500.0
+    },
+    {
+     "n": "UNITED AUTO WORKERS #3303",
+     "amt": 2360.0
+    },
+    {
+     "n": "IUOE LOCAL 66 PAC",
+     "amt": 1200.0
+    },
+    {
+     "n": "CONTESTEVERY RACE",
+     "amt": 1200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "FRIENDS OF STEPHENIE SCIALABBA",
+   "office": "State House",
+   "district": "12",
+   "committee": "FRIENDS OF STEPHENIE SCIALABBA",
+   "committee_id": "20220187",
+   "party": "REP",
+   "total": 10650.0,
+   "n_contrib": 24,
+   "by_type": {
+    "individuals": 3000.0,
+    "pacs_orgs": 7650.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "ENERGY TRANSFER PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "ESSENTIAL UTILITIES, INC. PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "PIPAC",
+     "amt": 500.0
+    },
+    {
+     "n": "HIGHMARK PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "PA BAR PAC",
+     "amt": 500.0
     }
    ],
    "src": null
@@ -860,7 +1320,87 @@
    "src": null
   },
   {
-   "cand": "SPEICHER FOR PA",
+   "cand": "JOHN LAWRENCE",
+   "office": "State House",
+   "district": "13",
+   "committee": "FRIENDS OF JOHN LAWRENCE",
+   "committee_id": "2008329",
+   "party": "REP",
+   "total": 68979.74,
+   "n_contrib": 101,
+   "by_type": {
+    "individuals": 33712.07,
+    "pacs_orgs": 35165.12,
+    "party": 0.0,
+    "self": 102.55,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "PILOTS ASSOC FOR BAY &amp; RIVER",
+     "amt": 2500.0
+    },
+    {
+     "n": "PA BANKERS PUBLIC AFFAIRS",
+     "amt": 2500.0
+    },
+    {
+     "n": "FIRST PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "PA BANKERS PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "PILOTS ASSOC FOR BAY &amp; RIVER DEL PAC",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JOSHUA KAIL",
+   "office": "State House",
+   "district": "15",
+   "committee": "CITIZENS FOR JOSHUA KAIL",
+   "committee_id": "20170123",
+   "party": "REP",
+   "total": 398657.38,
+   "n_contrib": 226,
+   "by_type": {
+    "individuals": 165557.38,
+    "pacs_orgs": 233100.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "OPERATORS FOR SKILL PAC",
+     "amt": 39500.0
+    },
+    {
+     "n": "LOCAL 66 PAC CLUB",
+     "amt": 20000.0
+    },
+    {
+     "n": "STEAMFITTERS LOCAL UNION 449",
+     "amt": 20000.0
+    },
+    {
+     "n": "PA LABORERS JOB PAC",
+     "amt": 20000.0
+    },
+    {
+     "n": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS PAC",
+     "amt": 7500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "SPEICHER,SYDNEY LOUISE",
    "office": "State House",
    "district": "15",
    "committee": "SPEICHER FOR PA",
@@ -900,7 +1440,7 @@
    "src": null
   },
   {
-   "cand": "MATZIE, ROBERT PEOPLE FOR",
+   "cand": "MATZIE, ROBERT F",
    "office": "State House",
    "district": "16",
    "committee": "MATZIE, ROBERT PEOPLE FOR",
@@ -935,6 +1475,86 @@
     {
      "n": "Steamfitters Local Union 449 PAC Fund",
      "amt": 25000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JOHN COSTANZA",
+   "office": "State House",
+   "district": "16",
+   "committee": "FRIENDS OF JOHN COSTANZA",
+   "committee_id": "20260108",
+   "party": "REP",
+   "total": 39945.32,
+   "n_contrib": 62,
+   "by_type": {
+    "individuals": 27272.76,
+    "pacs_orgs": 12672.56,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "FRIENDS OF JUDY WARD",
+     "amt": 5000.0
+    },
+    {
+     "n": "FRIENDS OF JAMIE BARTON",
+     "amt": 2500.0
+    },
+    {
+     "n": "HOUSE REPUBLICAN CAMPAIGN CO.",
+     "amt": 2172.56
+    },
+    {
+     "n": "CITIZENS FOR JOSH KAIL",
+     "amt": 1000.0
+    },
+    {
+     "n": "FRIENDS OF TONY GUY",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "ALLEN, BRYAN F JR",
+   "office": "State House",
+   "district": "18",
+   "committee": "Bryan Allen for PA",
+   "committee_id": "20260028",
+   "party": "DEM",
+   "total": 963479.54,
+   "n_contrib": 605,
+   "by_type": {
+    "individuals": 131866.94,
+    "pacs_orgs": 298779.48,
+    "party": 532833.12,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Pennsylvania Democratic Party",
+     "amt": 120824.29
+    },
+    {
+     "n": "Kennedy Democrats",
+     "amt": 96000.0
+    },
+    {
+     "n": "The PAC for America's Future",
+     "amt": 52000.0
+    },
+    {
+     "n": "Change PA",
+     "amt": 45000.0
+    },
+    {
+     "n": "TBB PAC (Turn Bucks Blue)",
+     "amt": 21500.0
     }
    ],
    "src": null
@@ -980,7 +1600,47 @@
    "src": null
   },
   {
-   "cand": "KINKEAD, EMILY PEOPLE FOR",
+   "cand": "ABNEY, AERION ANDREW",
+   "office": "State House",
+   "district": "19",
+   "committee": "ABNEY, AERION FRIENDS OF",
+   "committee_id": "20150344",
+   "party": "DEM",
+   "total": 174389.0,
+   "n_contrib": 285,
+   "by_type": {
+    "individuals": 68589.0,
+    "pacs_orgs": 105800.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "OPERATING ENGINEERS LOCAL 66",
+     "amt": 12500.0
+    },
+    {
+     "n": "LOCAL 0449 STEAMFITTERS UNION PAC",
+     "amt": 10500.0
+    },
+    {
+     "n": "IBEW LOCAL NO 5 PAC",
+     "amt": 10000.0
+    },
+    {
+     "n": "Local 66 PAC Club",
+     "amt": 10000.0
+    },
+    {
+     "n": "PA LABORERS' JOBS PAC",
+     "amt": 10000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "EMILY KINKEAD",
    "office": "State House",
    "district": "20",
    "committee": "KINKEAD, EMILY PEOPLE FOR",
@@ -1020,7 +1680,47 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF LINDSAY POWELL",
+   "cand": "Friends of Sara Innamorato",
+   "office": "State House",
+   "district": "21",
+   "committee": "Friends of Sara Innamorato",
+   "committee_id": "20170242",
+   "party": "DEM",
+   "total": 374100.55,
+   "n_contrib": 424,
+   "by_type": {
+    "individuals": 243850.55,
+    "pacs_orgs": 130250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "North Side Good Government Committee",
+     "amt": 6000.0
+    },
+    {
+     "n": "Pennsylvania Laborers' District Council PAC Fund",
+     "amt": 5000.0
+    },
+    {
+     "n": "Dentons Cohen &amp; Grigsby PA PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "International Union of Operating Engineers",
+     "amt": 5000.0
+    },
+    {
+     "n": "Democract",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "LINDSAY POWELL",
    "office": "State House",
    "district": "21",
    "committee": "FRIENDS OF LINDSAY POWELL",
@@ -1055,6 +1755,46 @@
     {
      "n": "MALADY &amp; WOOTEN PAC",
      "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "FRIENDS OF JOSHUA SIEGEL",
+   "office": "State House",
+   "district": "22",
+   "committee": "FRIENDS OF JOSHUA SIEGEL",
+   "committee_id": "20210187",
+   "party": "DEM",
+   "total": 417564.43,
+   "n_contrib": 352,
+   "by_type": {
+    "individuals": 72475.03,
+    "pacs_orgs": 202337.28,
+    "party": 142752.12,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Pennsylvania Democratic Party",
+     "amt": 142752.12
+    },
+    {
+     "n": "democracyFIRST PAC",
+     "amt": 57129.54
+    },
+    {
+     "n": "AFSCME COUNCIL 13 POL & LEG ACCT",
+     "amt": 10500.0
+    },
+    {
+     "n": "IBEW LOCAL UNION #375 PAC",
+     "amt": 10000.0
+    },
+    {
+     "n": "EASTERN ATLANTIC COUNCIL OF CARPENTERS",
+     "amt": 10000.0
     }
    ],
    "src": null
@@ -1106,11 +1846,11 @@
    "committee": null,
    "committee_id": "20250019",
    "party": "DEM",
-   "total": 122029.14,
-   "n_contrib": 379,
+   "total": 120329.14,
+   "n_contrib": 378,
    "by_type": {
     "individuals": 49589.51,
-    "pacs_orgs": 68439.63,
+    "pacs_orgs": 66739.63,
     "party": 2500.0,
     "self": 1500.0,
     "other": 0.0
@@ -1140,7 +1880,43 @@
    "src": null
   },
   {
-   "cand": "DAN FRANKEL FOR THE 23RD DISTRICT COMMITTEE",
+   "cand": "COMMITTEE TO ELECT ROBERT E SMITH JR",
+   "office": "State House",
+   "district": "22",
+   "committee": "COMMITTEE TO ELECT ROBERT E SMITH JR",
+   "committee_id": "20220260",
+   "party": "REP",
+   "total": 12286.29,
+   "n_contrib": 42,
+   "by_type": {
+    "individuals": 8734.79,
+    "pacs_orgs": 160.0,
+    "party": 3391.5,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "HOUSE REPUBLICAN CAMPAIGN COMMITTEE",
+     "amt": 2411.5
+    },
+    {
+     "n": "LEHIGH COUNTY REPUBLICAN COMMITTEE",
+     "amt": 980.0
+    },
+    {
+     "n": "AULT SIGNATURES HOMES LLC",
+     "amt": 100.0
+    },
+    {
+     "n": "CITIZENS FOR JOE HANNA",
+     "amt": 60.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "DAN FRANKEL",
    "office": "State House",
    "district": "23",
    "committee": "DAN FRANKEL FOR THE 23RD DISTRICT COMMITTEE",
@@ -1180,7 +1956,7 @@
    "src": null
   },
   {
-   "cand": "LATASHA D. MAYES FOR STATE REPRESENTATIVE",
+   "cand": "MAYES,LATASHA D",
    "office": "State House",
    "district": "24",
    "committee": "LATASHA D. MAYES FOR STATE REPRESENTATIVE",
@@ -1220,7 +1996,7 @@
    "src": null
   },
   {
-   "cand": "MARKOSEK, BRANDON CAMPAIGN",
+   "cand": "BRANDON MARKOSEK",
    "office": "State House",
    "district": "25",
    "committee": "MARKOSEK, BRANDON CAMPAIGN",
@@ -1255,6 +2031,30 @@
     {
      "n": "PA Committee For Affordable Housing",
      "amt": 3500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "AMY NOONE",
+   "office": "State House",
+   "district": "25",
+   "committee": "FRIENDS OF AMY NOONE",
+   "committee_id": "20260110",
+   "party": "REP",
+   "total": 3368.62,
+   "n_contrib": 12,
+   "by_type": {
+    "individuals": 2894.61,
+    "pacs_orgs": 474.01,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Friends of Michael Dell",
+     "amt": 474.01
     }
    ],
    "src": null
@@ -1300,7 +2100,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF SAMANTHA HOROSKY",
+   "cand": "SAMANTHA HOROSKY",
    "office": "State House",
    "district": "26",
    "committee": "FRIENDS OF SAMANTHA HOROSKY",
@@ -1340,7 +2140,47 @@
    "src": null
   },
   {
-   "cand": "FERDERBER FOR PA",
+   "cand": "SHAFFER, JEREMY K",
+   "office": "State House",
+   "district": "28",
+   "committee": "SHAFFER, JEREMY FRIENDS OF",
+   "committee_id": "20170368",
+   "party": "REP",
+   "total": 402006.05,
+   "n_contrib": 453,
+   "by_type": {
+    "individuals": 311608.41,
+    "pacs_orgs": 88900.0,
+    "party": 1497.64,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "UNIVERSITY CITY HOUSING COMPANY",
+     "amt": 25000.0
+    },
+    {
+     "n": "OPERATORS FOR SKILL PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "HIGHMARK PAC OF HIGHMARK INC",
+     "amt": 3050.0
+    },
+    {
+     "n": "COMMONWEALTH CHILDREN'S CHOICE FUND",
+     "amt": 2500.0
+    },
+    {
+     "n": "MUSTELLO, MARCI FRIENDS OF",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "FERDERBER,JEREMY",
    "office": "State House",
    "district": "28",
    "committee": "FERDERBER FOR PA",
@@ -1399,7 +2239,7 @@
    "src": null
   },
   {
-   "cand": "BERTHA FOR PA",
+   "cand": "BERTHA, ROBERT A",
    "office": "State House",
    "district": "28",
    "committee": "BERTHA FOR PA",
@@ -1427,7 +2267,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF TIM BRENNAN",
+   "cand": "TIMOTHY PATRICK BRENNAN",
    "office": "State House",
    "district": "29",
    "committee": "FRIENDS OF TIM BRENNAN",
@@ -1467,7 +2307,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF SEAN DUFFY",
+   "cand": "DUFFY,SEAN PATRICK",
    "office": "State House",
    "district": "29",
    "committee": "FRIENDS OF SEAN DUFFY",
@@ -1495,7 +2335,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF ARVIND VENKAT",
+   "cand": "ARVIND VENKAT",
    "office": "State House",
    "district": "30",
    "committee": "FRIENDS OF ARVIND VENKAT",
@@ -1554,7 +2394,7 @@
    "src": null
   },
   {
-   "cand": "PERRY WARREN FOR STATE REPRESENTATIVE",
+   "cand": "WARREN, PERRY SINCLAIR JR.",
    "office": "State House",
    "district": "31",
    "committee": "PERRY WARREN FOR STATE REPRESENTATIVE",
@@ -1594,7 +2434,7 @@
    "src": null
   },
   {
-   "cand": "THE FRIENDS OF JOE MCANDREW",
+   "cand": "MCANDREW,JOSEPH M",
    "office": "State House",
    "district": "32",
    "committee": "THE FRIENDS OF JOE MCANDREW",
@@ -1653,7 +2493,7 @@
    "src": null
   },
   {
-   "cand": "Steele for PA",
+   "cand": "STEELE, MANDY JULIA",
    "office": "State House",
    "district": "33",
    "committee": "Steele for PA",
@@ -1693,7 +2533,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF MIKE HAMMILL",
+   "cand": "MIKE HAMMILL",
    "office": "State House",
    "district": "33",
    "committee": "FRIENDS OF MIKE HAMMILL",
@@ -1725,7 +2565,7 @@
    "src": null
   },
   {
-   "cand": "PEOPLE FOR ABIGAIL SALISBURY",
+   "cand": "SALISBURY, ABIGAIL MARIE",
    "office": "State House",
    "district": "34",
    "committee": "PEOPLE FOR ABIGAIL SALISBURY",
@@ -1760,6 +2600,65 @@
     {
      "n": "LOCAL 0012 SHEET METAL WRKRS PAC",
      "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "PEOPLE WITH ASHLEY COMANS",
+   "office": "State House",
+   "district": "34",
+   "committee": "PEOPLE WITH ASHLEY COMANS",
+   "committee_id": "20220044",
+   "party": "DEM",
+   "total": 59.29,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 59.29,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "DAN FOR PA",
+   "office": "State House",
+   "district": "35",
+   "committee": "DAN FOR PA",
+   "committee_id": "20250069",
+   "party": "DEM",
+   "total": 139180.18,
+   "n_contrib": 169,
+   "by_type": {
+    "individuals": 41059.0,
+    "pacs_orgs": 82050.0,
+    "party": 16071.18,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "PENNSYLVANIA DEMOCRATIC PARTY",
+     "amt": 16071.18
+    },
+    {
+     "n": "PAC FOR AMERICA FUTURE",
+     "amt": 7000.0
+    },
+    {
+     "n": "LOCAL 66 PAC CLUB",
+     "amt": 6000.0
+    },
+    {
+     "n": "MON VALLEY VICTORY FUND",
+     "amt": 6000.0
+    },
+    {
+     "n": "SEIU PA STATE CO CORP PAY",
+     "amt": 5000.0
     }
    ],
    "src": null
@@ -1803,7 +2702,7 @@
    "src": null
   },
   {
-   "cand": "Benham for PA",
+   "cand": "BENHAM,JESSICA LYNN",
    "office": "State House",
    "district": "36",
    "committee": "Benham for PA",
@@ -1843,7 +2742,79 @@
    "src": null
   },
   {
-   "cand": "IN FOR INGLIS",
+   "cand": "ROSS SYLVESTER FOR PA",
+   "office": "State House",
+   "district": "36",
+   "committee": "ROSS SYLVESTER FOR PA",
+   "committee_id": "20220380",
+   "party": "LIB",
+   "total": 1086.55,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 1086.55,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Ross Sylvester",
+     "amt": 1086.55
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "TIMOTHY MCCUNE",
+   "office": "State House",
+   "district": "36",
+   "committee": "FRIENDS FOR MCCUNE",
+   "committee_id": "20260188",
+   "party": "REP",
+   "total": 282.0,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 200.0,
+    "pacs_orgs": 0.0,
+    "party": 82.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "REPUBLICAN COMMITTEE OF ALLEGHENY COUNTY",
+     "amt": 82.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "CHAD FOR PA",
+   "office": "State House",
+   "district": "37",
+   "committee": "CHAD FOR PA",
+   "committee_id": "20250292",
+   "party": "DEM",
+   "total": 16375.0,
+   "n_contrib": 16,
+   "by_type": {
+    "individuals": 14375.0,
+    "pacs_orgs": 0.0,
+    "party": 2000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "LANCASTER COUNTY DEMOCRATIC COMMITTEE",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "INGLIS,JOHN C III",
    "office": "State House",
    "district": "38",
    "committee": "IN FOR INGLIS",
@@ -1878,6 +2849,86 @@
     {
      "n": "LOCAL 5 IBEW PAC",
      "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "FRIENDS OF STONE",
+   "office": "State House",
+   "district": "38",
+   "committee": "FRIENDS OF STONE",
+   "committee_id": "20240026",
+   "party": "REP",
+   "total": 4870.81,
+   "n_contrib": 12,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 3030.0,
+    "party": 0.0,
+    "self": 1840.81,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "CONNOR ALEXANDER",
+     "amt": 1000.0
+    },
+    {
+     "n": "CAROLYN MILAN",
+     "amt": 1000.0
+    },
+    {
+     "n": "CHARLES GORETZKA",
+     "amt": 280.0
+    },
+    {
+     "n": "LISA SCHAMING",
+     "amt": 250.0
+    },
+    {
+     "n": "RONALD J SHELL",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "ANDREW KUZMA",
+   "office": "State House",
+   "district": "39",
+   "committee": "COMMITTEE TO ELECT ANDREW KUZMA",
+   "committee_id": "20220020",
+   "party": "REP",
+   "total": 46608.81,
+   "n_contrib": 68,
+   "by_type": {
+    "individuals": 1958.81,
+    "pacs_orgs": 44650.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "PAA PAC",
+     "amt": 3500.0
+    },
+    {
+     "n": "STEAMFITTERS LOCAL UNION 449 PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "OPERATORS FOR SKILL PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "PA LABORERS JOBS PAC",
+     "amt": 2500.0
     }
    ],
    "src": null
@@ -1923,7 +2974,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF JON LLOYD",
+   "cand": "LLOYD, JONATHAN C",
    "office": "State House",
    "district": "40",
    "committee": "FRIENDS OF JON LLOYD",
@@ -2003,7 +3054,7 @@
    "src": null
   },
   {
-   "cand": "MILLER, BRETT VICTORY COMMITTEE",
+   "cand": "BRETT R MILLER",
    "office": "State House",
    "district": "41",
    "committee": "MILLER, BRETT VICTORY COMMITTEE",
@@ -2043,7 +3094,35 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF JEN MAZZOCCO",
+   "cand": "United Steelworkers Political Action Fund",
+   "office": "State House",
+   "district": "42",
+   "committee": "United Steelworkers Political Action Fund",
+   "committee_id": "7900117",
+   "party": "OTH",
+   "total": 1379196.74,
+   "n_contrib": 65328,
+   "by_type": {
+    "individuals": 1378801.74,
+    "pacs_orgs": 395.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Mark Corp",
+     "amt": 305.0
+    },
+    {
+     "n": "Raymond D League",
+     "amt": 90.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MAZZOCCO, JENNIFER L",
    "office": "State House",
    "district": "42",
    "committee": "FRIENDS OF JEN MAZZOCCO",
@@ -2083,17 +3162,125 @@
    "src": null
   },
   {
+   "cand": "FRIENDS OF DAN MILLER",
+   "office": "State House",
+   "district": "42",
+   "committee": "FRIENDS OF DAN MILLER",
+   "committee_id": "20120415",
+   "party": "DEM",
+   "total": 6602.63,
+   "n_contrib": 12,
+   "by_type": {
+    "individuals": 102.63,
+    "pacs_orgs": 6500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RETIRED PUBLIC EMPLOYEES OF PENNSYLVANIA (RPEP)",
+     "amt": 1000.0
+    },
+    {
+     "n": "PEOPLE FOR EMILY KINKEAD",
+     "amt": 1000.0
+    },
+    {
+     "n": "ALLEGHENY COUNTY DEMOCRATIC DELEGATION",
+     "amt": 500.0
+    },
+    {
+     "n": "PA STATE CORRECTIONS OFFICERS ASSOCIATION PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "DUQUESNE LIGHT COMPANY CO PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JOSEPH LECKENBY",
+   "office": "State House",
+   "district": "42",
+   "committee": "FRIENDS OF JOE LECKENBY",
+   "committee_id": "20240276",
+   "party": "REP",
+   "total": 2818.0,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 175.0,
+    "pacs_orgs": 1000.0,
+    "party": 1643.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "DOUGLAS T. RICKARDS (THEN HOUSE REPUBLICAN CAMPAIGN COMMITTEE HARRISBURG, PA JUSTIN SEVERE)",
+     "amt": 1643.0
+    },
+    {
+     "n": "PENNSYLVANIA LIFE PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "HAAS,HADLEY B",
+   "office": "State House",
+   "district": "44",
+   "committee": "FRIENDS OF HADLEY HAAS",
+   "committee_id": "20230106",
+   "party": "DEM",
+   "total": 1663900.39,
+   "n_contrib": 1263,
+   "by_type": {
+    "individuals": 330484.71,
+    "pacs_orgs": 464718.12,
+    "party": 868697.56,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "PENNSYLVANIA HOUSE DEMOCRATIC CAMPAIGN COMMITTEE",
+     "amt": 785687.31
+    },
+    {
+     "n": "COMMITTEE FOR A BETTER TOMORROW",
+     "amt": 100000.0
+    },
+    {
+     "n": "PENNSYLVANIA DEMOCRATIC PARTY",
+     "amt": 80802.78
+    },
+    {
+     "n": "TTHE PAC FOR AMERICA'S FUTURE",
+     "amt": 67500.0
+    },
+    {
+     "n": "REPRESENT PAC",
+     "amt": 65000.0
+    }
+   ],
+   "src": null
+  },
+  {
    "cand": "BRITTANY FOR PA",
    "office": "State House",
    "district": "45",
    "committee": "BRITTANY FOR PA",
    "committee_id": "20260065",
    "party": "DEM",
-   "total": 388802.07,
-   "n_contrib": 386,
+   "total": 387802.07,
+   "n_contrib": 385,
    "by_type": {
     "individuals": 93117.27,
-    "pacs_orgs": 208258.44,
+    "pacs_orgs": 207258.44,
     "party": 80218.53,
     "self": 7207.83,
     "other": 0.0
@@ -2123,6 +3310,46 @@
    "src": null
   },
   {
+   "cand": "FRIENDS OF ANITA ASTORINO KULIK",
+   "office": "State House",
+   "district": "45",
+   "committee": "FRIENDS OF ANITA ASTORINO KULIK",
+   "committee_id": "20150355",
+   "party": "DEM",
+   "total": 39150.0,
+   "n_contrib": 78,
+   "by_type": {
+    "individuals": 18200.0,
+    "pacs_orgs": 20200.0,
+    "party": 750.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "REMINGTON &amp; VERNICK PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "STEAMFITTERS LOCAL UNION 449 PAC FUND",
+     "amt": 1050.0
+    },
+    {
+     "n": "PENNSYLVANIA REALTORS PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS LOCAL UNION NO. 5 PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "ESSENTIAL UTILITIES INC PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
    "cand": "FRED FOR OUR FUTURE",
    "office": "State House",
    "district": "45",
@@ -2142,7 +3369,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF JAMES JULIUS",
+   "cand": "JULIUS,JAMES M",
    "office": "State House",
    "district": "45",
    "committee": "FRIENDS OF JAMES JULIUS",
@@ -2216,7 +3443,7 @@
    "src": null
   },
   {
-   "cand": "MIKE CROSSEY 4 PA",
+   "cand": "CROSSEY, MICHAEL",
    "office": "State House",
    "district": "46",
    "committee": "MIKE CROSSEY 4 PA",
@@ -2251,6 +3478,217 @@
     {
      "n": "Sheet Metal Workers Union",
      "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "PENN MANOR REPUBLICAN COMMITTEE",
+   "office": "State House",
+   "district": "46",
+   "committee": "PENN MANOR REPUBLICAN COMMITTEE",
+   "committee_id": "20240285",
+   "party": "DEM",
+   "total": 24756.0,
+   "n_contrib": 45,
+   "by_type": {
+    "individuals": 10536.0,
+    "pacs_orgs": 14220.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "FRIENDS OF SCOTT MARTIN",
+     "amt": 10000.0
+    },
+    {
+     "n": "FRIENDS OF STEVE MENTZER",
+     "amt": 1080.0
+    },
+    {
+     "n": "FRIENDS OF BRYAN CUTLER",
+     "amt": 1000.0
+    },
+    {
+     "n": "SMUCKER FOR CONGRESS",
+     "amt": 680.0
+    },
+    {
+     "n": "FRIENDS OF ANN HESS",
+     "amt": 190.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "FRIENDS OF ALEX TAYLOR",
+   "office": "State House",
+   "district": "46",
+   "committee": "FRIENDS OF ALEX TAYLOR",
+   "committee_id": "20240116",
+   "party": "DEM",
+   "total": 100.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 100.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "JOE D FOR PA",
+   "office": "State House",
+   "district": "47",
+   "committee": "JOE D FOR PA",
+   "committee_id": "20220029",
+   "party": "REP",
+   "total": 124439.44,
+   "n_contrib": 155,
+   "by_type": {
+    "individuals": 59125.0,
+    "pacs_orgs": 61000.0,
+    "party": 863.44,
+    "self": 3451.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "PA FREEDOM FUND",
+     "amt": 30000.0
+    },
+    {
+     "n": "COMMONWEALTH CHILDRENS CHOICE FUND",
+     "amt": 4500.0
+    },
+    {
+     "n": "OPERATORS FOR SKILL PAC",
+     "amt": 3750.0
+    },
+    {
+     "n": "SMUCKER FOR CONGRESS",
+     "amt": 2500.0
+    },
+    {
+     "n": "MCNEES PAC",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "PLAIDSYLVANIA",
+   "office": "State House",
+   "district": "47",
+   "committee": "PLAIDSYLVANIA",
+   "committee_id": "20240121",
+   "party": "DEM",
+   "total": 6200.0,
+   "n_contrib": 10,
+   "by_type": {
+    "individuals": 900.0,
+    "pacs_orgs": 300.0,
+    "party": 5000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "PA HOUSE DEMOCRATIC CAMPAIGN COMMITTEE",
+     "amt": 5000.0
+    },
+    {
+     "n": "YORK COUNTY FEDERATION OF DEMOCRATIC WOMEN",
+     "amt": 200.0
+    },
+    {
+     "n": "WESTERN YORK CITY DEMOCRATIC CLUB",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "O&#39;NEAL, TIM FRIENDS OF",
+   "office": "State House",
+   "district": "48",
+   "committee": "O&#39;NEAL, TIM FRIENDS OF",
+   "committee_id": "20170373",
+   "party": "REP",
+   "total": 520556.8,
+   "n_contrib": 350,
+   "by_type": {
+    "individuals": 152656.8,
+    "pacs_orgs": 367900.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "OPERATORS FOR SKILL PAC",
+     "amt": 32500.0
+    },
+    {
+     "n": "STEAMFITTERS LOCAL UNION 449 PAC FUND",
+     "amt": 20000.0
+    },
+    {
+     "n": "The Pennsylvania Insurance PAC",
+     "amt": 13000.0
+    },
+    {
+     "n": "PA INSURANCE PAC (PIPAC)",
+     "amt": 12500.0
+    },
+    {
+     "n": "PAA PAC",
+     "amt": 11000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "REBECCA MACTAGGART",
+   "office": "State House",
+   "district": "48",
+   "committee": "REBECCA MACTAGGART FOR PA",
+   "committee_id": "20260032",
+   "party": "DEM",
+   "total": 37583.31,
+   "n_contrib": 123,
+   "by_type": {
+    "individuals": 35008.31,
+    "pacs_orgs": 2225.0,
+    "party": 250.0,
+    "self": 100.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Represent PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "PSEA PACE",
+     "amt": 300.0
+    },
+    {
+     "n": "WASHINGTON COUNTY DEMOCRATIC COMMITTEE",
+     "amt": 250.0
+    },
+    {
+     "n": "TEAMSTERS JOINT DISTRICT 40 PAC",
+     "amt": 250.0
+    },
+    {
+     "n": "CEMENT MASONS LOCAL 526 PAC",
+     "amt": 250.0
     }
    ],
    "src": null
@@ -2320,7 +3758,7 @@
    "src": null
   },
   {
-   "cand": "HUMBLE FOR HOUSE",
+   "cand": "HUMBLE,BENJAMIN D",
    "office": "State House",
    "district": "50",
    "committee": "HUMBLE FOR HOUSE",
@@ -2400,7 +3838,7 @@
    "src": null
   },
   {
-   "cand": "WARNER, RYAN FRIENDS OF",
+   "cand": "WARNER,RYAN JAMES",
    "office": "State House",
    "district": "52",
    "committee": "WARNER, RYAN FRIENDS OF",
@@ -2440,7 +3878,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF STEVE MALAGARI",
+   "cand": "STEVEN R MALAGARI",
    "office": "State House",
    "district": "53",
    "committee": "FRIENDS OF STEVE MALAGARI",
@@ -2480,7 +3918,7 @@
    "src": null
   },
   {
-   "cand": "VOTE FOR YANNI",
+   "cand": "KONSTANTINOS LAMBROS (YANNI)",
    "office": "State House",
    "district": "53",
    "committee": "VOTE FOR YANNI",
@@ -2508,7 +3946,167 @@
    "src": null
   },
   {
-   "cand": "ELECT ROB FRANCIS PAC",
+   "cand": "FRIENDS FOR STEHR FOR STATE REP",
+   "office": "State House",
+   "district": "54",
+   "committee": "FRIENDS FOR STEHR FOR STATE REP",
+   "committee_id": "20220363",
+   "party": "REP",
+   "total": 12000.0,
+   "n_contrib": 19,
+   "by_type": {
+    "individuals": 5850.0,
+    "pacs_orgs": 6150.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "OPERATORS FOR SKILL PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "IP-PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "DISPAC",
+     "amt": 500.0
+    },
+    {
+     "n": "PA AMUSEMENT &amp; MUSIC MACHINE ASSOCIATION",
+     "amt": 500.0
+    },
+    {
+     "n": "PGG-STATE",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "COOPER, JILL NIXON",
+   "office": "State House",
+   "district": "55",
+   "committee": "FRIENDS OF JILL COOPER",
+   "committee_id": "20220271",
+   "party": "REP",
+   "total": 91328.11,
+   "n_contrib": 218,
+   "by_type": {
+    "individuals": 78003.11,
+    "pacs_orgs": 13100.0,
+    "party": 225.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "OPERATORS FOR SKILL PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "PA SFA PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "PA AMUSEMENT & MUSIC MACHINE ASSOCIATION",
+     "amt": 500.0
+    },
+    {
+     "n": "ENERGY TRANSFER PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "PSCOA PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BRIAN CASEY ALLEN RASEL",
+   "office": "State House",
+   "district": "56",
+   "committee": "FRIENDS OF BRIAN RASEL",
+   "committee_id": "20220632",
+   "party": "REP",
+   "total": 12360.0,
+   "n_contrib": 48,
+   "by_type": {
+    "individuals": 5810.0,
+    "pacs_orgs": 6550.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "FRIENDS OF ERIC NELSON",
+     "amt": 1000.0
+    },
+    {
+     "n": "FRIENDS OF ERIC DAVANZO",
+     "amt": 1000.0
+    },
+    {
+     "n": "REGOLA PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "OPERATORS FOR SKILL PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "PMA PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "FRIEND OF ERIC NELSON",
+   "office": "State House",
+   "district": "57",
+   "committee": "FRIEND OF ERIC NELSON",
+   "committee_id": "20150361",
+   "party": "REP",
+   "total": 99045.0,
+   "n_contrib": 243,
+   "by_type": {
+    "individuals": 42595.0,
+    "pacs_orgs": 56450.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "OPERATORS FOR SKILL PAC",
+     "amt": 5500.0
+    },
+    {
+     "n": "PENNSYLVANIA LABORERS DISTRICT PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "DEEM GUYS",
+     "amt": 1800.0
+    },
+    {
+     "n": "PSLS PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "REGOLA PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "FRANCIS,ROBERT B",
    "office": "State House",
    "district": "57",
    "committee": "ELECT ROB FRANCIS PAC",
@@ -2540,26 +4138,62 @@
    "src": null
   },
   {
-   "cand": "SUPPORTERS OF JORDAN OMLOR",
+   "cand": "CHERRI FOR 58",
+   "office": "State House",
+   "district": "58",
+   "committee": "CHERRI FOR 58",
+   "committee_id": "20250213",
+   "party": "DEM",
+   "total": 30197.54,
+   "n_contrib": 70,
+   "by_type": {
+    "individuals": 7392.13,
+    "pacs_orgs": 17010.0,
+    "party": 3768.77,
+    "self": 2026.64,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Represent PAC",
+     "amt": 7500.0
+    },
+    {
+     "n": "PFT Political Action Fund",
+     "amt": 5000.0
+    },
+    {
+     "n": "PENNSYLVANIA DEMOCRATIC PARTY",
+     "amt": 3690.77
+    },
+    {
+     "n": "HDCC",
+     "amt": 2500.0
+    },
+    {
+     "n": "PA FEDERATION OF DEMOCRACTIC WOMEN STATE PAC",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "OMLOR, JORDAN R",
    "office": "State House",
    "district": "59",
    "committee": "SUPPORTERS OF JORDAN OMLOR",
    "committee_id": "20260049",
    "party": "DEM",
-   "total": 19769.51,
-   "n_contrib": 72,
+   "total": 14621.88,
+   "n_contrib": 71,
    "by_type": {
     "individuals": 11171.88,
-    "pacs_orgs": 6097.63,
+    "pacs_orgs": 950.0,
     "party": 2500.0,
     "self": 0.0,
     "other": 0.0
    },
    "top_groups": [
-    {
-     "n": "FRIENDS OF MARIAH FISHER",
-     "amt": 5147.63
-    },
     {
      "n": "House Democratic Campaign Committee",
      "amt": 2500.0
@@ -2580,7 +4214,31 @@
    "src": null
   },
   {
-   "cand": "MAJOR FOR PA",
+   "cand": "LESLIE ROSSI",
+   "office": "State House",
+   "district": "59",
+   "committee": "ROSSI FOR PA HOUSE",
+   "committee_id": "20210112",
+   "party": "REP",
+   "total": 11190.97,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 11190.97,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "PA FREEDOM FUND",
+     "amt": 11190.97
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MAJOR, ABIGAIL E",
    "office": "State House",
    "district": "60",
    "committee": "MAJOR FOR PA",
@@ -2620,7 +4278,7 @@
    "src": null
   },
   {
-   "cand": "COMMITTEE TO ELECT DUSTYN DORN",
+   "cand": "DUSLYN A DORN",
    "office": "State House",
    "district": "60",
    "committee": "COMMITTEE TO ELECT DUSTYN DORN",
@@ -2660,7 +4318,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF LIZ HANBIDGE",
+   "cand": "LAURA E HANBIDGE",
    "office": "State House",
    "district": "61",
    "committee": "FRIENDS OF LIZ HANBIDGE",
@@ -2740,7 +4398,39 @@
    "src": null
   },
   {
-   "cand": "ANDREW HARBAUGH FOR PENNSYLVANIA",
+   "cand": "TURN SOUTH CENTRAL PA BLUE",
+   "office": "State House",
+   "district": "62",
+   "committee": "TURN SOUTH CENTRAL PA BLUE",
+   "committee_id": "20200452",
+   "party": "REP",
+   "total": 21925.42,
+   "n_contrib": 101,
+   "by_type": {
+    "individuals": 20675.42,
+    "pacs_orgs": 1250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "FRIENDS OF JUSTIN DOUGLAS",
+     "amt": 500.0
+    },
+    {
+     "n": "FRIENDS OF JUSTIN FLEMING",
+     "amt": 500.0
+    },
+    {
+     "n": "FRIENDS OF RACHAEL HEISLER",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "ANDREW HARBAUGH",
    "office": "State House",
    "district": "63",
    "committee": "ANDREW HARBAUGH FOR PENNSYLVANIA",
@@ -2851,7 +4541,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF BRIAN SMITH",
+   "cand": "SMITH,BRIAN A",
    "office": "State House",
    "district": "66",
    "committee": "FRIENDS OF BRIAN SMITH",
@@ -2891,7 +4581,127 @@
    "src": null
   },
   {
-   "cand": "COMMITTEE TO RE ELECT FRANK BURNS",
+   "cand": "MARTIN T. CAUSER",
+   "office": "State House",
+   "district": "67",
+   "committee": "FRIENDS OF MARTIN CAUSER",
+   "committee_id": "2002121",
+   "party": "REP",
+   "total": 101025.0,
+   "n_contrib": 187,
+   "by_type": {
+    "individuals": 63875.0,
+    "pacs_orgs": 37150.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "PGCC PAC",
+     "amt": 2750.0
+    },
+    {
+     "n": "NFG PA PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "OPERATORS FOR SKILL PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "DUQUESNE LIGHT PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "PMA PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BRADFORD, MATTHEW D",
+   "office": "State House",
+   "district": "70",
+   "committee": "Friends of Matt Bradford",
+   "committee_id": "2008319",
+   "party": "DEM",
+   "total": 6342653.08,
+   "n_contrib": 1387,
+   "by_type": {
+    "individuals": 1250278.4,
+    "pacs_orgs": 5092374.68,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Keystone Seniors PAC",
+     "amt": 529000.0
+    },
+    {
+     "n": "Local Union 98 Committee on Political Education",
+     "amt": 247500.0
+    },
+    {
+     "n": "PSEA PACE",
+     "amt": 235000.0
+    },
+    {
+     "n": "AFSCME District Council 13",
+     "amt": 210000.0
+    },
+    {
+     "n": "Greater PA Carpenters PEC",
+     "amt": 125000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JIM RIGBY",
+   "office": "State House",
+   "district": "71",
+   "committee": "COMMITTEE TO ELECT JIM RIGBY",
+   "committee_id": "20180117",
+   "party": "REP",
+   "total": 65100.0,
+   "n_contrib": 61,
+   "by_type": {
+    "individuals": 36400.0,
+    "pacs_orgs": 28700.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "REJOICE PAC",
+     "amt": 7500.0
+    },
+    {
+     "n": "OPERATORS FOR SKILL PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "KEYSTONE SENIORS PAC",
+     "amt": 3250.0
+    },
+    {
+     "n": "GREATER PA CARPENTERS PEC",
+     "amt": 2500.0
+    },
+    {
+     "n": "GREATER PA CARPENTERS PAC",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "FRANK BURNS",
    "office": "State House",
    "district": "72",
    "committee": "COMMITTEE TO RE ELECT FRANK BURNS",
@@ -2931,7 +4741,7 @@
    "src": null
   },
   {
-   "cand": "WILLIAMS, DAN CITIZENS FOR",
+   "cand": "WILLIAMS,DAN K",
    "office": "State House",
    "district": "74",
    "committee": "WILLIAMS, DAN CITIZENS FOR",
@@ -2971,7 +4781,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF KIMBERLY KOHLHEPP",
+   "cand": "KOHLHEPP,KIMBERLY",
    "office": "State House",
    "district": "75",
    "committee": "FRIENDS OF KIMBERLY KOHLHEPP",
@@ -3030,7 +4840,7 @@
    "src": null
   },
   {
-   "cand": "BOROWICZ, STEPHANIE FRIENDS OF",
+   "cand": "STEPHANIE BOROWICZ",
    "office": "State House",
    "district": "76",
    "committee": "BOROWICZ, STEPHANIE FRIENDS OF",
@@ -3062,7 +4872,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF SARA EGGLER",
+   "cand": "SARA ELIZABETH EGGLER",
    "office": "State House",
    "district": "76",
    "committee": "FRIENDS OF SARA EGGLER",
@@ -3102,7 +4912,7 @@
    "src": null
   },
   {
-   "cand": "CONKLIN, SCOTT FRIENDS OF",
+   "cand": "H SCOTT CONKLIN",
    "office": "State House",
    "district": "77",
    "committee": "CONKLIN, SCOTT FRIENDS OF",
@@ -3166,7 +4976,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF JESSE TOPPER",
+   "cand": "JESSE W TOPPER",
    "office": "State House",
    "district": "78",
    "committee": "FRIENDS OF JESSE TOPPER",
@@ -3270,7 +5080,47 @@
    "src": null
   },
   {
-   "cand": "CALEB DONAHUE FOR PA",
+   "cand": "BARGER,SCOTT D",
+   "office": "State House",
+   "district": "80",
+   "committee": "TAXPAYERS FOR SCOTT BARGER",
+   "committee_id": "20230278",
+   "party": "REP",
+   "total": 49893.59,
+   "n_contrib": 74,
+   "by_type": {
+    "individuals": 20223.75,
+    "pacs_orgs": 29669.84,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "WE THE TAXPAYERS",
+     "amt": 7000.0
+    },
+    {
+     "n": "PA FREEDOM FUND",
+     "amt": 6394.84
+    },
+    {
+     "n": "Operators for Skill Pac",
+     "amt": 2500.0
+    },
+    {
+     "n": "Rejoice PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "PILOTS ASSN FOR BAY & RIVER DELAWARE PAC",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "DONAHUE,CALEB JOSHUA",
    "office": "State House",
    "district": "81",
    "committee": "CALEB DONAHUE FOR PA",
@@ -3294,7 +5144,7 @@
    "src": null
   },
   {
-   "cand": "Friends of Paul Takac",
+   "cand": "PAUL R. TAKAC JR.",
    "office": "State House",
    "district": "82",
    "committee": "Friends of Paul Takac",
@@ -3334,7 +5184,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF KIRSTEN MCTERNAN",
+   "cand": "MCTERNAN, KIRSTEN LEE",
    "office": "State House",
    "district": "82",
    "committee": "FRIENDS OF KIRSTEN MCTERNAN",
@@ -3374,6 +5224,46 @@
    "src": null
   },
   {
+   "cand": "JOE HAMM",
+   "office": "State House",
+   "district": "84",
+   "committee": "FRIENDS OF JOE HAMM",
+   "committee_id": "20200034",
+   "party": "REP",
+   "total": 61989.68,
+   "n_contrib": 48,
+   "by_type": {
+    "individuals": 27500.0,
+    "pacs_orgs": 34489.68,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "PA FREEDOM FUND",
+     "amt": 12789.68
+    },
+    {
+     "n": "OPERATORS FOR SKILL PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "PAMMA PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "PA PATRIOTS FUND",
+     "amt": 2000.0
+    },
+    {
+     "n": "RESPONSIBLE CITIZENS FOR ECONOMIC PROGRESS",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
    "cand": "RESTORING BALANCE PAC",
    "office": "State House",
    "district": "86",
@@ -3393,7 +5283,7 @@
    "src": null
   },
   {
-   "cand": "KUTZ FOR PA",
+   "cand": "THOMAS HOLDEN KUTZ",
    "office": "State House",
    "district": "87",
    "committee": "KUTZ FOR PA",
@@ -3433,7 +5323,7 @@
    "src": null
   },
   {
-   "cand": "Friends of Sara Agerton",
+   "cand": "SARA AGERTON",
    "office": "State House",
    "district": "88",
    "committee": "Friends of Sara Agerton",
@@ -3473,7 +5363,7 @@
    "src": null
   },
   {
-   "cand": "KAUFFMAN, ROB COM TO ELECT",
+   "cand": "ROB KAUFFMAN",
    "office": "State House",
    "district": "89",
    "committee": "KAUFFMAN, ROB COM TO ELECT",
@@ -3513,7 +5403,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF SHANNON JACKSON",
+   "cand": "SHANNON MICHAEL JACKSON",
    "office": "State House",
    "district": "89",
    "committee": "FRIENDS OF SHANNON JACKSON",
@@ -3541,7 +5431,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF CHAD REICHARD",
+   "cand": "REICHARD,CHAD G",
    "office": "State House",
    "district": "90",
    "committee": "FRIENDS OF CHAD REICHARD",
@@ -3581,7 +5471,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF DAN MOUL",
+   "cand": "DAN MOUL",
    "office": "State House",
    "district": "91",
    "committee": "FRIENDS OF DAN MOUL",
@@ -3621,7 +5511,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF KATHLEEN PRATT",
+   "cand": "KATHLEEN PRATT",
    "office": "State House",
    "district": "91",
    "committee": "FRIENDS OF KATHLEEN PRATT",
@@ -3640,7 +5530,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF NICK LOVELL",
+   "cand": "NICK LOVELL",
    "office": "State House",
    "district": "91",
    "committee": "FRIENDS OF NICK LOVELL",
@@ -3659,7 +5549,7 @@
    "src": null
   },
   {
-   "cand": "CITIZENS FOR LINDSAY KRUG",
+   "cand": "KRUG, LINDSAY",
    "office": "State House",
    "district": "91",
    "committee": "CITIZENS FOR LINDSAY KRUG",
@@ -3678,7 +5568,26 @@
    "src": null
   },
   {
-   "cand": "JONES, MIKE FOR PA",
+   "cand": "DARIAN FOR ALL",
+   "office": "State House",
+   "district": "91",
+   "committee": "DARIAN FOR ALL",
+   "committee_id": "20260167",
+   "party": "DEM",
+   "total": 500.0,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 400.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 100.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "JONES,PAUL MICHAEL",
    "office": "State House",
    "district": "93",
    "committee": "JONES, MIKE FOR PA",
@@ -3750,7 +5659,71 @@
    "src": null
   },
   {
-   "cand": "SUPPORTERS FOR CAROL HILL-EVANS",
+   "cand": "WENDY FINK",
+   "office": "State House",
+   "district": "94",
+   "committee": "WENDY FINK FOR PA",
+   "committee_id": "20210366",
+   "party": "REP",
+   "total": 105089.97,
+   "n_contrib": 237,
+   "by_type": {
+    "individuals": 68299.0,
+    "pacs_orgs": 34090.97,
+    "party": 2700.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "PA FREEDOM FUND",
+     "amt": 11190.97
+    },
+    {
+     "n": "YORK COUNTY REPUBLICAN COMMITTEE",
+     "amt": 2700.0
+    },
+    {
+     "n": "JONESFORPA",
+     "amt": 2500.0
+    },
+    {
+     "n": "FRIENDS OF GEORGE MARGETAS",
+     "amt": 2500.0
+    },
+    {
+     "n": "PA LIBERTY FUND",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "GRIMEK, KONNOR",
+   "office": "State House",
+   "district": "94",
+   "committee": "THE PEOPLE FOR KONNOR GRIMEK",
+   "committee_id": "20260156",
+   "party": "DEM",
+   "total": 1311.87,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 1111.87,
+    "pacs_orgs": 200.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "WESTERN YORK DEMOCRATIC CLUB",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "CAROL HILL-EVANS",
    "office": "State House",
    "district": "95",
    "committee": "SUPPORTERS FOR CAROL HILL-EVANS",
@@ -3790,7 +5763,43 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF NIKKI RIVERA",
+   "cand": "JASMINE RIVERA",
+   "office": "State House",
+   "district": "95",
+   "committee": "JASMINE RIVERA FOR PA",
+   "committee_id": "20240083",
+   "party": "REP",
+   "total": 8812.72,
+   "n_contrib": 7,
+   "by_type": {
+    "individuals": 3312.72,
+    "pacs_orgs": 5500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "FRIENDS OF DAWN KEEFER COMMITTEE",
+     "amt": 2500.0
+    },
+    {
+     "n": "JONESFORPA",
+     "amt": 1500.0
+    },
+    {
+     "n": "FRIENDS OF KATE KLUNK",
+     "amt": 1000.0
+    },
+    {
+     "n": "PA REPUBLICANOS",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "NIKKI RIVERA",
    "office": "State House",
    "district": "96",
    "committee": "FRIENDS OF NIKKI RIVERA",
@@ -3894,7 +5903,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF JESS BRANAS",
+   "cand": "JESSICA LEE BRANAS",
    "office": "State House",
    "district": "97",
    "committee": "FRIENDS OF JESS BRANAS",
@@ -3966,7 +5975,47 @@
    "src": null
   },
   {
-   "cand": "ETHAN GABRICK ELECTION EFFORT",
+   "cand": "DAVID H ZIMMERMAN",
+   "office": "State House",
+   "district": "99",
+   "committee": "SUPPORTERS OF DAVE ZIMMERMAN",
+   "committee_id": "20140093",
+   "party": "REP",
+   "total": 87022.1,
+   "n_contrib": 133,
+   "by_type": {
+    "individuals": 42485.0,
+    "pacs_orgs": 44537.1,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "PA FREEDOM FUND",
+     "amt": 20987.1
+    },
+    {
+     "n": "KCM EQUIPMENT, L.P.",
+     "amt": 2000.0
+    },
+    {
+     "n": "LCAR-PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "PA COMMITTEE FOR AFFORDABLE HOUSING",
+     "amt": 1000.0
+    },
+    {
+     "n": "CAPITAL BLUE PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "GABRICK,ETHAN",
    "office": "State House",
    "district": "99",
    "committee": "ETHAN GABRICK ELECTION EFFORT",
@@ -4002,7 +6051,90 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF DALE HAMBY",
+   "cand": "PA ASSN OF MILK DEALERS (PAMD)",
+   "office": "State House",
+   "district": "99",
+   "committee": "PA ASSN OF MILK DEALERS (PAMD)",
+   "committee_id": "8500121",
+   "party": "REP",
+   "total": 3500.0,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 3500.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "FRIENDS OF BRYAN CUTLER",
+   "office": "State House",
+   "district": "100",
+   "committee": "FRIENDS OF BRYAN CUTLER",
+   "committee_id": "2005289",
+   "party": "REP",
+   "total": 50579.93,
+   "n_contrib": 40,
+   "by_type": {
+    "individuals": 125.0,
+    "pacs_orgs": 50454.93,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "LANCASTER CO AGRICULTURE AND BUSINESS PA",
+     "amt": 23854.93
+    },
+    {
+     "n": "MCNEES PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "PAA-PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "CATPAC - CATERPILLAR INC PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "PA ACADEMY OF OPHTHALMOLOGY PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "GUN OWNERS OF AMERICA, INC. COMMITTEE",
+   "office": "State House",
+   "district": "100",
+   "committee": "GUN OWNERS OF AMERICA, INC. COMMITTEE",
+   "committee_id": "20200202",
+   "party": null,
+   "total": 41020.01,
+   "n_contrib": 34,
+   "by_type": {
+    "individuals": 3400.0,
+    "pacs_orgs": 21462.73,
+    "party": 0.0,
+    "self": 16157.28,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "GUN OWNERS OF AMERICA, INC.",
+     "amt": 21462.73
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "DALE ALLEN HAMBY",
    "office": "State House",
    "district": "100",
    "committee": "FRIENDS OF DALE HAMBY",
@@ -4021,6 +6153,46 @@
     {
      "n": "DEMOCRATIC CLUB OF WILLOW VALLEY",
      "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JOHN SCHLEGEL",
+   "office": "State House",
+   "district": "101",
+   "committee": "FRIENDS OF JOHN SCHLEGEL",
+   "committee_id": "20220167",
+   "party": "REP",
+   "total": 38152.0,
+   "n_contrib": 73,
+   "by_type": {
+    "individuals": 12552.0,
+    "pacs_orgs": 25600.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "OPERATION FOR SKILLS PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "THE DT PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "KEYSTONES SENIORS PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "MEUSER FOR CONGREE",
+     "amt": 1900.0
+    },
+    {
+     "n": "BETTER PENNSYLVANIA PAC",
+     "amt": 1550.0
     }
    ],
    "src": null
@@ -4074,7 +6246,7 @@
    "src": null
   },
   {
-   "cand": "DIAMOND, RUSS FRIENDS OF",
+   "cand": "DIAMOND,RUSSELL H",
    "office": "State House",
    "district": "102",
    "committee": "DIAMOND, RUSS FRIENDS OF",
@@ -4114,7 +6286,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF MATTHEW DUVALL",
+   "cand": "DUVALL, MATTHEW D",
    "office": "State House",
    "district": "102",
    "committee": "FRIENDS OF MATTHEW DUVALL",
@@ -4133,7 +6305,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF NATE DAVIDSON",
+   "cand": "NATHAN DAVIDSON",
    "office": "State House",
    "district": "103",
    "committee": "FRIENDS OF NATE DAVIDSON",
@@ -4173,6 +6345,65 @@
    "src": null
   },
   {
+   "cand": "FRIENDS OF TINA L NIXON",
+   "office": "State House",
+   "district": "103",
+   "committee": "FRIENDS OF TINA L NIXON",
+   "committee_id": "20230262",
+   "party": "DEM",
+   "total": 1500.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 1500.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "MADSEN,DAVID ADAM",
+   "office": "State House",
+   "district": "104",
+   "committee": "FRIENDS OF DAVE MADSEN",
+   "committee_id": "20220086",
+   "party": "DEM",
+   "total": 179753.78,
+   "n_contrib": 215,
+   "by_type": {
+    "individuals": 29845.0,
+    "pacs_orgs": 149908.78,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "OPERATORS FOR SKILL PAC",
+     "amt": 13500.0
+    },
+    {
+     "n": "BCL Partners, LLC",
+     "amt": 10000.0
+    },
+    {
+     "n": "KEYSTONE SENIORS PAC",
+     "amt": 10000.0
+    },
+    {
+     "n": "CPBCT PAC",
+     "amt": 6000.0
+    },
+    {
+     "n": "PSEA-PACE FOR STATE ELECTIONS",
+     "amt": 5750.0
+    }
+   ],
+   "src": null
+  },
+  {
    "cand": "STEELE, SHANE  A",
    "office": "State House",
    "district": "104",
@@ -4192,7 +6423,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF JUSTIN FLEMING",
+   "cand": "JUSTIN C. FLEMING",
    "office": "State House",
    "district": "105",
    "committee": "FRIENDS OF JUSTIN FLEMING",
@@ -4232,7 +6463,26 @@
    "src": null
   },
   {
-   "cand": "STEHR FOR STATE REP",
+   "cand": "FRIENDS OF BOBBY JEFFRIES",
+   "office": "State House",
+   "district": "106",
+   "committee": "FRIENDS OF BOBBY JEFFRIES",
+   "committee_id": "20240019",
+   "party": "REP",
+   "total": 300.0,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 300.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "STEHR,JOANNE C",
    "office": "State House",
    "district": "107",
    "committee": "STEHR FOR STATE REP",
@@ -4272,7 +6522,7 @@
    "src": null
   },
   {
-   "cand": "COLEMAN FOR 107",
+   "cand": "COLEMAN, RYAN T",
    "office": "State House",
    "district": "107",
    "committee": "COLEMAN FOR 107",
@@ -4315,7 +6565,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF MICHAEL STENDER",
+   "cand": "MICHAEL STENDER",
    "office": "State House",
    "district": "108",
    "committee": "FRIENDS OF MICHAEL STENDER",
@@ -4355,16 +6605,48 @@
    "src": null
   },
   {
+   "cand": "AMBER FOR PA",
+   "office": "State House",
+   "district": "108",
+   "committee": "AMBER FOR PA",
+   "committee_id": "20250306",
+   "party": "DEM",
+   "total": 9825.0,
+   "n_contrib": 26,
+   "by_type": {
+    "individuals": 2425.0,
+    "pacs_orgs": 400.0,
+    "party": 7000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "HOUSE DEMOCRATIC CAMPAIGN COMMITTEE",
+     "amt": 5000.0
+    },
+    {
+     "n": "DEMOCRATIC COMMITTEE OF MONTOUR COUNTY",
+     "amt": 2000.0
+    },
+    {
+     "n": "NORTH CENTRAL CAUCUS C/O JOANNE TOSTI-VASEY",
+     "amt": 400.0
+    }
+   ],
+   "src": null
+  },
+  {
    "cand": "AMBER NEIDIG",
    "office": "State House",
    "district": "108",
    "committee": null,
    "committee_id": "2026C1275",
    "party": "DEM",
-   "total": 1398.76,
-   "n_contrib": 15,
+   "total": 1350.0,
+   "n_contrib": 14,
    "by_type": {
-    "individuals": 1398.76,
+    "individuals": 1350.0,
     "pacs_orgs": 0.0,
     "party": 0.0,
     "self": 0.0,
@@ -4393,7 +6675,7 @@
    "src": null
   },
   {
-   "cand": "PICKETT, TINA FRIENDS OF",
+   "cand": "TINA PICKETT",
    "office": "State House",
    "district": "110",
    "committee": "PICKETT, TINA FRIENDS OF",
@@ -4433,7 +6715,7 @@
    "src": null
   },
   {
-   "cand": "PAMELA J HEMANN FOR STATE REPRESENTATIVE",
+   "cand": "PAMELA J HEMANN",
    "office": "State House",
    "district": "110",
    "committee": "PAMELA J HEMANN FOR STATE REPRESENTATIVE",
@@ -4473,7 +6755,7 @@
    "src": null
   },
   {
-   "cand": "COMMITTEE TO ELECT KYLE DEVLIN",
+   "cand": "DEVLIN,KYLE T",
    "office": "State House",
    "district": "111",
    "committee": "COMMITTEE TO ELECT KYLE DEVLIN",
@@ -4497,7 +6779,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF KYLE MULLINS",
+   "cand": "KYLE MULLINS",
    "office": "State House",
    "district": "112",
    "committee": "FRIENDS OF KYLE MULLINS",
@@ -4556,7 +6838,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF KYLE DONAHUE",
+   "cand": "KYLE DONAHUE",
    "office": "State House",
    "district": "113",
    "committee": "FRIENDS OF KYLE DONAHUE",
@@ -4596,7 +6878,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF BRIDGET MALLOY KOSIEROWSKI",
+   "cand": "BRIDGET MALLOY KOSIEROWSKI",
    "office": "State House",
    "district": "114",
    "committee": "FRIENDS OF BRIDGET MALLOY KOSIEROWSKI",
@@ -4676,7 +6958,26 @@
    "src": null
   },
   {
-   "cand": "MADDEN, MAUREEN FRIENDS OF FOR STATE REPRESENTATIVE",
+   "cand": "LOGAN LOMBARDO",
+   "office": "State House",
+   "district": "114",
+   "committee": "FRIENDS OF LOGAN LOMBARDO",
+   "committee_id": "20260078",
+   "party": "REP",
+   "total": 1450.0,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 1050.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 400.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "MADDEN, MAUREEN",
    "office": "State House",
    "district": "115",
    "committee": "MADDEN, MAUREEN FRIENDS OF FOR STATE REPRESENTATIVE",
@@ -4711,6 +7012,30 @@
     {
      "n": "GREATER PA CARPENTERS PEC",
      "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MATT LONG FOR PA",
+   "office": "State House",
+   "district": "115",
+   "committee": "MATT LONG FOR PA",
+   "committee_id": "20240003",
+   "party": "REP",
+   "total": 8681.0,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 7030.0,
+    "pacs_orgs": 0.0,
+    "party": 1651.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "REPUBLICAN PARTY OF PENNSYLVANIA",
+     "amt": 1651.0
     }
    ],
    "src": null
@@ -4763,7 +7088,47 @@
    "src": null
   },
   {
-   "cand": "BILL JONES FOR PA",
+   "cand": "JAMES WALSH",
+   "office": "State House",
+   "district": "117",
+   "committee": "WALSH FOR PA - PAC",
+   "committee_id": "20240031",
+   "party": "REP",
+   "total": 355127.42,
+   "n_contrib": 332,
+   "by_type": {
+    "individuals": 182180.0,
+    "pacs_orgs": 172947.42,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "PAC - ALPAC",
+     "amt": 12000.0
+    },
+    {
+     "n": "PAC-PA FREEDOM FUND",
+     "amt": 3197.42
+    },
+    {
+     "n": "I'M FOR WATRO",
+     "amt": 2850.0
+    },
+    {
+     "n": "MEUSER FOR CONGRESS",
+     "amt": 1800.0
+    },
+    {
+     "n": "ROB FOR PA",
+     "amt": 1250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JONES, WILLIAM  M",
    "office": "State House",
    "district": "117",
    "committee": "BILL JONES FOR PA",
@@ -4803,7 +7168,43 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF JOHN LOMBARDO",
+   "cand": "JBPAC",
+   "office": "State House",
+   "district": "117",
+   "committee": "JBPAC",
+   "committee_id": "20250341",
+   "party": "DEM",
+   "total": 9287.5,
+   "n_contrib": 26,
+   "by_type": {
+    "individuals": 4750.0,
+    "pacs_orgs": 4537.5,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "tccreative llc",
+     "amt": 3937.5
+    },
+    {
+     "n": "INDEPENDENT DEMOCRATIC COALITION OF NEPA",
+     "amt": 400.0
+    },
+    {
+     "n": "Belles For PA",
+     "amt": 100.0
+    },
+    {
+     "n": "PASHINSKI, EDDIE DAY COM TO ELECT",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "LOMBARDO,JOHN F",
    "office": "State House",
    "district": "118",
    "committee": "FRIENDS OF JOHN LOMBARDO",
@@ -4843,7 +7244,39 @@
    "src": null
   },
   {
-   "cand": "MCCLAY FOR PA",
+   "cand": "COMMITTEE TO ELECT MEGAN KOCHER",
+   "office": "State House",
+   "district": "119",
+   "committee": "COMMITTEE TO ELECT MEGAN KOCHER",
+   "committee_id": "20230297",
+   "party": "DEM",
+   "total": 7345.51,
+   "n_contrib": 44,
+   "by_type": {
+    "individuals": 6090.0,
+    "pacs_orgs": 1255.51,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "FRIENDS OF TONY PERZIA",
+     "amt": 700.0
+    },
+    {
+     "n": "Third District Democrats",
+     "amt": 350.0
+    },
+    {
+     "n": "PA YOUNG DEMS",
+     "amt": 205.51
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MCCLAY, JESSICA",
    "office": "State House",
    "district": "121",
    "committee": "MCCLAY FOR PA",
@@ -4883,7 +7316,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF MICHAEL J STADULIS",
+   "cand": "STADULIS,MICHAEL J",
    "office": "State House",
    "district": "121",
    "committee": "FRIENDS OF MICHAEL J STADULIS",
@@ -4899,6 +7332,46 @@
     "other": 0.0
    },
    "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "PASHINSKI, EDDIE DAY COM TO ELECT",
+   "office": "State House",
+   "district": "121",
+   "committee": "PASHINSKI, EDDIE DAY COM TO ELECT",
+   "committee_id": "2006195",
+   "party": "DEM",
+   "total": 17850.0,
+   "n_contrib": 14,
+   "by_type": {
+    "individuals": 250.0,
+    "pacs_orgs": 17600.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "IBEW PAC VOLUNTARY FUND",
+     "amt": 7500.0
+    },
+    {
+     "n": "OPERATORS FOR SKILL PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "STANDARDBRED BREEDERS ASSOC OF PA PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "PAA-PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "PA OIL MARKETERS PAC (POMPAC)",
+     "amt": 600.0
+    }
+   ],
    "src": null
   },
   {
@@ -4966,7 +7439,7 @@
    "src": null
   },
   {
-   "cand": "COMMITTEE TO ELECT TINA BURNS",
+   "cand": "BURNS,TINA M",
    "office": "State House",
    "district": "124",
    "committee": "COMMITTEE TO ELECT TINA BURNS",
@@ -5034,6 +7507,70 @@
    "src": null
   },
   {
+   "cand": "KATHRYN WATERS",
+   "office": "State House",
+   "district": "125",
+   "committee": "KATHRYN WATERS FOR PA REPRESENTATIVE",
+   "committee_id": "20260027",
+   "party": "DEM",
+   "total": 927.79,
+   "n_contrib": 11,
+   "by_type": {
+    "individuals": 851.99,
+    "pacs_orgs": 75.8,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "ACT BLUE, LLC",
+     "amt": 75.8
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JACKLYN H RUSNOCK",
+   "office": "State House",
+   "district": "126",
+   "committee": "FRIENDS OF JACKLYN RUSNOCK",
+   "committee_id": "20230289",
+   "party": "DEM",
+   "total": 51215.0,
+   "n_contrib": 78,
+   "by_type": {
+    "individuals": 3210.0,
+    "pacs_orgs": 48005.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "WENDELL W. YOUNG IV",
+     "amt": 4000.0
+    },
+    {
+     "n": "FRIENDS OF MATT BRADFORD",
+     "amt": 2500.0
+    },
+    {
+     "n": "IBEW LOCAL UNION 0743 POL EDUCATION FUND",
+     "amt": 2500.0
+    },
+    {
+     "n": "LAWPAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "SHEET METAL WORKERS UNION LOCAL 19 PHILA LPE ACCOUNT",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
    "cand": "JOSH CALTAGIRONE FOR PA",
    "office": "State House",
    "district": "126",
@@ -5077,7 +7614,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF MANNY GUZMAN",
+   "cand": "GUZMAN,MANUEL JR",
    "office": "State House",
    "district": "127",
    "committee": "FRIENDS OF MANNY GUZMAN",
@@ -5117,7 +7654,7 @@
    "src": null
   },
   {
-   "cand": "WAGNER ACTION COMMITTEE",
+   "cand": "ANDREW D. WAGNER",
    "office": "State House",
    "district": "128",
    "committee": "WAGNER ACTION COMMITTEE",
@@ -5157,7 +7694,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF JOHANNY CEPEDA-FREYTIZ",
+   "cand": "CEPEDA-FREYTIZ,JOHANNY",
    "office": "State House",
    "district": "129",
    "committee": "FRIENDS OF JOHANNY CEPEDA-FREYTIZ",
@@ -5261,7 +7798,47 @@
    "src": null
   },
   {
-   "cand": "SCHLOSSBERG, MIKE FRIENDS OF",
+   "cand": "SABIH,MERIAM H",
+   "office": "State House",
+   "district": "131",
+   "committee": "Friends of Meriam Sabih",
+   "committee_id": "20240043",
+   "party": "DEM",
+   "total": 939010.83,
+   "n_contrib": 288,
+   "by_type": {
+    "individuals": 76118.01,
+    "pacs_orgs": 121550.0,
+    "party": 741342.82,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Pennsylvania House Democratic Campaign Committee",
+     "amt": 609422.5
+    },
+    {
+     "n": "Pennsylvania Democratic Party",
+     "amt": 127343.75
+    },
+    {
+     "n": "Represent PAC",
+     "amt": 33000.0
+    },
+    {
+     "n": "Impact",
+     "amt": 7500.0
+    },
+    {
+     "n": "SEIU PA State Council",
+     "amt": 7500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MICHAEL SCHLOSSBERG",
    "office": "State House",
    "district": "132",
    "committee": "SCHLOSSBERG, MIKE FRIENDS OF",
@@ -5301,7 +7878,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF CAREN LOWREY",
+   "cand": "CAREN LOWREY",
    "office": "State House",
    "district": "132",
    "committee": "FRIENDS OF CAREN LOWREY",
@@ -5320,7 +7897,7 @@
    "src": null
   },
   {
-   "cand": "MCNEILL FOR PA",
+   "cand": "JEANNE MCNEILL",
    "office": "State House",
    "district": "133",
    "committee": "MCNEILL FOR PA",
@@ -5360,7 +7937,7 @@
    "src": null
   },
   {
-   "cand": "SCHWEYER, PETER FRIENDS OF",
+   "cand": "PETER G. SCHWEYER",
    "office": "State House",
    "district": "134",
    "committee": "SCHWEYER, PETER FRIENDS OF",
@@ -5400,7 +7977,87 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF JOE POPLAWSKI",
+   "cand": "STEVE SAMUELSON",
+   "office": "State House",
+   "district": "135",
+   "committee": "FRIENDS OF STEVE SAMUELSON",
+   "committee_id": "9800098",
+   "party": "DEM",
+   "total": 35350.0,
+   "n_contrib": 51,
+   "by_type": {
+    "individuals": 4100.0,
+    "pacs_orgs": 31250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "WIND CREEK BETHLEHEM LLC",
+     "amt": 8000.0
+    },
+    {
+     "n": "LAW PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "FOOD PAC OF PENNSYLVANIA",
+     "amt": 2000.0
+    },
+    {
+     "n": "CERTIFIED PUBLIC ACCOUNTANTS PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "1776 PAC",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "FRIENDS OF JOSEPH SACKOR",
+   "office": "State House",
+   "district": "135",
+   "committee": "FRIENDS OF JOSEPH SACKOR",
+   "committee_id": "20230228",
+   "party": "DEM",
+   "total": 14805.0,
+   "n_contrib": 28,
+   "by_type": {
+    "individuals": 12020.0,
+    "pacs_orgs": 2785.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "DR. VERONICA ZOGHBI",
+     "amt": 1000.0
+    },
+    {
+     "n": "DR. RICHARD MAW",
+     "amt": 500.0
+    },
+    {
+     "n": "DR PHANTA SACKOR",
+     "amt": 500.0
+    },
+    {
+     "n": "FATU GAYFLOR",
+     "amt": 500.0
+    },
+    {
+     "n": "DUNIA GIBSON",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "POPLAWSKI,JOSEPH F",
    "office": "State House",
    "district": "135",
    "committee": "FRIENDS OF JOE POPLAWSKI",
@@ -5424,7 +8081,47 @@
    "src": null
   },
   {
-   "cand": "Jeff Warren for PA",
+   "cand": "ROBERT FREEMAN",
+   "office": "State House",
+   "district": "136",
+   "committee": "COMMITTEE TO ELECT ROBERT FREEMAN",
+   "committee_id": "8200256",
+   "party": "DEM",
+   "total": 19627.0,
+   "n_contrib": 29,
+   "by_type": {
+    "individuals": 1827.0,
+    "pacs_orgs": 17800.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "LAWPAC",
+     "amt": 3500.0
+    },
+    {
+     "n": "IBEW LOCAL UNION # 375",
+     "amt": 2000.0
+    },
+    {
+     "n": "PA BAR PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "PENNSYLVANIA REALTORS PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "1776 PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "WARREN, JEFFREY M",
    "office": "State House",
    "district": "137",
    "committee": "Jeff Warren for PA",
@@ -5464,7 +8161,7 @@
    "src": null
   },
   {
-   "cand": "EMRICK JOE COMMITTEE TO ELECT C/O TREASURER JOANN CARDELLO",
+   "cand": "JOE EMRICK",
    "office": "State House",
    "district": "137",
    "committee": "EMRICK JOE COMMITTEE TO ELECT C/O TREASURER JOANN CARDELLO",
@@ -5504,7 +8201,7 @@
    "src": null
   },
   {
-   "cand": "BITTING 4 PA",
+   "cand": "BITTING,JARED",
    "office": "State House",
    "district": "138",
    "committee": "BITTING 4 PA",
@@ -5523,7 +8220,7 @@
    "src": null
   },
   {
-   "cand": "AZZOLLINI FOR PA",
+   "cand": "AZZOLLINI, DOMINIQUE N",
    "office": "State House",
    "district": "139",
    "committee": "AZZOLLINI FOR PA",
@@ -5563,6 +8260,93 @@
    "src": null
   },
   {
+   "cand": "MCA/SCA PAC",
+   "office": "State House",
+   "district": "140",
+   "committee": "MCA/SCA PAC",
+   "committee_id": "2008298",
+   "party": null,
+   "total": 36400.0,
+   "n_contrib": 190,
+   "by_type": {
+    "individuals": 36400.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "PASNAP - PA ASSN STAFF NURSES/ALLIED PROFS",
+   "office": "State House",
+   "district": "140",
+   "committee": "PASNAP - PA ASSN STAFF NURSES/ALLIED PROFS",
+   "committee_id": "2001236",
+   "party": null,
+   "total": 22668.29,
+   "n_contrib": 273,
+   "by_type": {
+    "individuals": 22148.29,
+    "pacs_orgs": 520.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Michael Crawford",
+     "amt": 80.0
+    },
+    {
+     "n": "Dana Reid",
+     "amt": 80.0
+    },
+    {
+     "n": "Kim Barrow",
+     "amt": 60.0
+    },
+    {
+     "n": "Deborah Bozeman",
+     "amt": 60.0
+    },
+    {
+     "n": "Saida Abdul-Aziz",
+     "amt": 60.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MICHAEL J GETTIS",
+   "office": "State House",
+   "district": "140",
+   "committee": "FRIENDS OF MIKE GETTIS",
+   "committee_id": "20260175",
+   "party": null,
+   "total": 7933.8,
+   "n_contrib": 39,
+   "by_type": {
+    "individuals": 5913.73,
+    "pacs_orgs": 500.0,
+    "party": 300.0,
+    "self": 1220.07,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "PMA PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "FALLS TOWNSHIP REPUBLICAN COMMITTEE",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
    "cand": "MICHAEL J GETTIS",
    "office": "State House",
    "district": "140",
@@ -5582,7 +8366,7 @@
    "src": null
   },
   {
-   "cand": "DAVIS, TINA FRIENDS OF",
+   "cand": "TINA DAVIS",
    "office": "State House",
    "district": "141",
    "committee": "DAVIS, TINA FRIENDS OF",
@@ -5622,17 +8406,36 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF KRISTIN EGAN",
+   "cand": "KEN VELEZ",
+   "office": "State House",
+   "district": "141",
+   "committee": "VOTE KEN VELEZ",
+   "committee_id": "20260157",
+   "party": "REP",
+   "total": 3604.1,
+   "n_contrib": 29,
+   "by_type": {
+    "individuals": 3204.1,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 400.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "EGAN,KRISTIN",
    "office": "State House",
    "district": "142",
    "committee": "FRIENDS OF KRISTIN EGAN",
    "committee_id": "20250298",
    "party": "DEM",
-   "total": 1146146.93,
-   "n_contrib": 346,
+   "total": 1145675.2,
+   "n_contrib": 343,
    "by_type": {
     "individuals": 134966.9,
-    "pacs_orgs": 158446.73,
+    "pacs_orgs": 157975.0,
     "party": 852733.3,
     "self": 0.0,
     "other": 0.0
@@ -5662,7 +8465,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF JOE HOGAN",
+   "cand": "JOSEPH F. HOGAN",
    "office": "State House",
    "district": "142",
    "committee": "FRIENDS OF JOE HOGAN",
@@ -5702,7 +8505,31 @@
    "src": null
   },
   {
-   "cand": "TIM HAYES FOR PA",
+   "cand": "FRIENDS OF MARK MOFFA",
+   "office": "State House",
+   "district": "142",
+   "committee": "FRIENDS OF MARK MOFFA",
+   "committee_id": "20220194",
+   "party": "DEM",
+   "total": 500.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "COMMONWEALTH BETTER GOVT PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "TIM HAYES",
    "office": "State House",
    "district": "143",
    "committee": "TIM HAYES FOR PA",
@@ -5742,7 +8569,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF SHELBY LABS",
+   "cand": "LABS,SHELBY E",
    "office": "State House",
    "district": "143",
    "committee": "FRIENDS OF SHELBY LABS",
@@ -5806,7 +8633,26 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF BRIAN MUNROE",
+   "cand": "FLOOD, JOE FRIENDS OF",
+   "office": "State House",
+   "district": "143",
+   "committee": "FLOOD, JOE FRIENDS OF",
+   "committee_id": "20180171",
+   "party": "REP",
+   "total": 653.45,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 653.45,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "BRIAN MUNROE",
    "office": "State House",
    "district": "144",
    "committee": "FRIENDS OF BRIAN MUNROE",
@@ -5846,7 +8692,7 @@
    "src": null
   },
   {
-   "cand": "CIRESI, JOE FRIENDS OF",
+   "cand": "CIRESI,JOSEPH",
    "office": "State House",
    "district": "146",
    "committee": "CIRESI, JOE FRIENDS OF",
@@ -5886,7 +8732,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF MARGARET BURKE",
+   "cand": "MARGARET BURKE",
    "office": "State House",
    "district": "147",
    "committee": "FRIENDS OF MARGARET BURKE",
@@ -5926,7 +8772,106 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF LEO SOLGA",
+   "cand": "Friends of Albert Leach",
+   "office": "State House",
+   "district": "147",
+   "committee": "Friends of Albert Leach",
+   "committee_id": "20240032",
+   "party": "DEM",
+   "total": 1429.94,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 1429.94,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "FRIENDS OF MEGAN GS",
+   "office": "State House",
+   "district": "148",
+   "committee": "FRIENDS OF MEGAN GS",
+   "committee_id": "20250330",
+   "party": "DEM",
+   "total": 183711.15,
+   "n_contrib": 192,
+   "by_type": {
+    "individuals": 105081.06,
+    "pacs_orgs": 48630.09,
+    "party": 0.0,
+    "self": 30000.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MEGAN FOR WHITEMARSH",
+     "amt": 6330.09
+    },
+    {
+     "n": "MARIA FOR PA",
+     "amt": 5000.0
+    },
+    {
+     "n": "COMMITTEE FOR GOOD GOVERNMENT",
+     "amt": 2500.0
+    },
+    {
+     "n": "REPRESENT PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "IUPAT DC 21 PAC",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Friends of Mary Jo Daley",
+   "office": "State House",
+   "district": "148",
+   "committee": "Friends of Mary Jo Daley",
+   "committee_id": "20120373",
+   "party": "DEM",
+   "total": 42175.0,
+   "n_contrib": 80,
+   "by_type": {
+    "individuals": 10425.0,
+    "pacs_orgs": 31750.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Plumbers Local 690",
+     "amt": 5000.0
+    },
+    {
+     "n": "Sprinklerfitters Local 692",
+     "amt": 2500.0
+    },
+    {
+     "n": "Steamfitters Local 420",
+     "amt": 2500.0
+    },
+    {
+     "n": "LAWPAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "CPA PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "LEO SOLGA",
    "office": "State House",
    "district": "148",
    "committee": "FRIENDS OF LEO SOLGA",
@@ -5945,7 +8890,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF ANDREA DEUTSCH",
+   "cand": "ANDREA DEUTSCH",
    "office": "State House",
    "district": "148",
    "committee": "FRIENDS OF ANDREA DEUTSCH",
@@ -5964,7 +8909,7 @@
    "src": null
   },
   {
-   "cand": "Tim Briggs for State Representative",
+   "cand": "TIM BRIGGS",
    "office": "State House",
    "district": "149",
    "committee": "Tim Briggs for State Representative",
@@ -6004,7 +8949,35 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF JOE WEBSTER",
+   "cand": "THE AFFORDABLE EDUCATION PAC",
+   "office": "State House",
+   "district": "149",
+   "committee": "THE AFFORDABLE EDUCATION PAC",
+   "committee_id": "20150126",
+   "party": "REP",
+   "total": 133900.0,
+   "n_contrib": 58,
+   "by_type": {
+    "individuals": 130400.0,
+    "pacs_orgs": 3500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Dilworth Paxson LLP",
+     "amt": 2500.0
+    },
+    {
+     "n": "GREENLEE PARTNERS STATE PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JOSEPH G. WEBSTER",
    "office": "State House",
    "district": "150",
    "committee": "FRIENDS OF JOE WEBSTER",
@@ -6084,7 +9057,79 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF BEN SANCHEZ",
+   "cand": "NANCY GUENST",
+   "office": "State House",
+   "district": "152",
+   "committee": "FRIENDS OF NANCY GUENST",
+   "committee_id": "20190221",
+   "party": "DEM",
+   "total": 24630.0,
+   "n_contrib": 37,
+   "by_type": {
+    "individuals": 530.0,
+    "pacs_orgs": 23000.0,
+    "party": 1000.0,
+    "self": 100.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "EASTERN ATLANTIC STATES REGIONAL COUNCIL OF CARPENTERS PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "PA AUTO ASSOCIATION",
+     "amt": 2500.0
+    },
+    {
+     "n": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 542 PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "PAA/PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "LAW PAC",
+     "amt": 1750.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "ERIC MAIER",
+   "office": "State House",
+   "district": "152",
+   "committee": "FRIENDS OF ERIC MAIER",
+   "committee_id": "20260185",
+   "party": "REP",
+   "total": 24598.36,
+   "n_contrib": 14,
+   "by_type": {
+    "individuals": 4348.36,
+    "pacs_orgs": 20250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "PA FUTURE FUND",
+     "amt": 15000.0
+    },
+    {
+     "n": "MONTCO AREA 11 PAC",
+     "amt": 2750.38
+    },
+    {
+     "n": "MONTGOMERY COUNTY AREA 11 PAC",
+     "amt": 2499.62
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BENJAMIN V. SANCHEZ",
    "office": "State House",
    "district": "153",
    "committee": "FRIENDS OF BEN SANCHEZ",
@@ -6124,7 +9169,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF STEPHANIE BERARDI",
+   "cand": "BERARDI,STEPHANIE LYNN",
    "office": "State House",
    "district": "154",
    "committee": "FRIENDS OF STEPHANIE BERARDI",
@@ -6162,7 +9207,115 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF KRIS VOLLRATH",
+   "cand": "FRIENDS OF ERICA DEUSO",
+   "office": "State House",
+   "district": "155",
+   "committee": "FRIENDS OF ERICA DEUSO",
+   "committee_id": "20230232",
+   "party": "DEM",
+   "total": 21583.58,
+   "n_contrib": 85,
+   "by_type": {
+    "individuals": 13783.58,
+    "pacs_orgs": 7800.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "GREATER THAN PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "Advocates for Transgender Equality",
+     "amt": 2000.0
+    },
+    {
+     "n": "LGBTQ VICTORY FUND FEDERAL PAC",
+     "amt": 1250.0
+    },
+    {
+     "n": "EMGAGE PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "LPAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "OTTEN,DANIELLE FRIEL",
+   "office": "State House",
+   "district": "155",
+   "committee": "FRIEL OTTEN, DANIELLE 4 PA",
+   "committee_id": "20180061",
+   "party": "DEM",
+   "total": 4250.0,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 750.0,
+    "pacs_orgs": 3500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MOMS FED UP",
+     "amt": 2500.0
+    },
+    {
+     "n": "CHRISSY HOULAHAN FOR CONGRESS",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "CHRISTOPHER PIELLI",
+   "office": "State House",
+   "district": "156",
+   "committee": "FRIENDS OF CHRIS PIELLI",
+   "committee_id": "20200206",
+   "party": "DEM",
+   "total": 78116.11,
+   "n_contrib": 206,
+   "by_type": {
+    "individuals": 17686.11,
+    "pacs_orgs": 60430.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "GREATER PA CARPENTERS PEC",
+     "amt": 8000.0
+    },
+    {
+     "n": "PSCOA PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "PECO PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "IUPAT DC 21",
+     "amt": 2500.0
+    },
+    {
+     "n": "PLUMBERS UNION LOCAL 690",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "VOLLRATH,KRIS R",
    "office": "State House",
    "district": "156",
    "committee": "FRIENDS OF KRIS VOLLRATH",
@@ -6180,6 +9333,38 @@
    "top_groups": [
     {
      "n": "REPUBLICAN WOMEN OF CHESTER COUNTY COMMITTEE",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "PAKSPAC",
+   "office": "State House",
+   "district": "157",
+   "committee": "PAKSPAC",
+   "committee_id": "20260191",
+   "party": "REP",
+   "total": 7139.35,
+   "n_contrib": 22,
+   "by_type": {
+    "individuals": 4039.35,
+    "pacs_orgs": 3100.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "FRIENDS OF JIM RAITH",
+     "amt": 2500.0
+    },
+    {
+     "n": "MARTY YOUNG FOR CONGRESS",
+     "amt": 500.0
+    },
+    {
+     "n": "REPUBLICAN WOMEN OF CHESTER COUNTY",
      "amt": 100.0
     }
    ],
@@ -6205,7 +9390,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF CHRISTINA SAPPEY",
+   "cand": "CHRISTINA D. SAPPEY",
    "office": "State House",
    "district": "158",
    "committee": "FRIENDS OF CHRISTINA SAPPEY",
@@ -6245,7 +9430,7 @@
    "src": null
   },
   {
-   "cand": "ELECT TINA AYALA",
+   "cand": "TINA AYALA",
    "office": "State House",
    "district": "158",
    "committee": "ELECT TINA AYALA",
@@ -6264,7 +9449,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF CAROL KAZEEM",
+   "cand": "KAZEEM, CAROL",
    "office": "State House",
    "district": "159",
    "committee": "FRIENDS OF CAROL KAZEEM",
@@ -6304,7 +9489,7 @@
    "src": null
   },
   {
-   "cand": "Committee to Elect Brian Kirkland",
+   "cand": "BRIAN KIRKLAND",
    "office": "State House",
    "district": "159",
    "committee": "Committee to Elect Brian Kirkland",
@@ -6332,7 +9517,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF ELIZABETH MORO",
+   "cand": "ELIZABETH MORO",
    "office": "State House",
    "district": "160",
    "committee": "FRIENDS OF ELIZABETH MORO",
@@ -6372,7 +9557,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF CRAIG WILLIAMS",
+   "cand": "WENDELL CRAIG WILLIAMS",
    "office": "State House",
    "district": "160",
    "committee": "FRIENDS OF CRAIG WILLIAMS",
@@ -6452,7 +9637,7 @@
    "src": null
   },
   {
-   "cand": "DELLOSO, DAVE FRIENDS OF",
+   "cand": "DELLOSO, DAVID M",
    "office": "State House",
    "district": "162",
    "committee": "DELLOSO, DAVE FRIENDS OF",
@@ -6495,6 +9680,25 @@
    "cand": "MIKE MURPHY",
    "office": "State House",
    "district": "162",
+   "committee": "MURPHY OF PA",
+   "committee_id": "20260168",
+   "party": "REP",
+   "total": 1026.0,
+   "n_contrib": 8,
+   "by_type": {
+    "individuals": 500.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 526.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "MIKE MURPHY",
+   "office": "State House",
+   "district": "162",
    "committee": null,
    "committee_id": "2026C1235",
    "party": "REP",
@@ -6511,17 +9715,85 @@
    "src": null
   },
   {
-   "cand": "HEATHER BOYD FOR PA",
+   "cand": "APSCUF/CAP(ASSN PA ST COL/UNIV FACL)",
+   "office": "State House",
+   "district": "163",
+   "committee": "APSCUF/CAP(ASSN PA ST COL/UNIV FACL)",
+   "committee_id": "7900009",
+   "party": null,
+   "total": 149467.03,
+   "n_contrib": 1344,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 149467.03,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "AMERICAN FEDERATION OF TEACHERS",
+     "amt": 15000.0
+    },
+    {
+     "n": "T Storm Heter",
+     "amt": 2444.0
+    },
+    {
+     "n": "Margaret Ervin",
+     "amt": 2404.0
+    },
+    {
+     "n": "Seth Kahn",
+     "amt": 2185.0
+    },
+    {
+     "n": "John Widner",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "DELCO FIRST",
+   "office": "State House",
+   "district": "163",
+   "committee": "DELCO FIRST",
+   "committee_id": "20220277",
+   "party": null,
+   "total": 49000.0,
+   "n_contrib": 9,
+   "by_type": {
+    "individuals": 34500.0,
+    "pacs_orgs": 14500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "DELCO FORWARD",
+     "amt": 14000.0
+    },
+    {
+     "n": "BETTER DELCO",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "HEATHER BOYD",
    "office": "State House",
    "district": "163",
    "committee": "HEATHER BOYD FOR PA",
    "committee_id": "20230139",
    "party": "DEM",
-   "total": 29091.6,
-   "n_contrib": 72,
+   "total": 28091.6,
+   "n_contrib": 70,
    "by_type": {
     "individuals": 1941.6,
-    "pacs_orgs": 27150.0,
+    "pacs_orgs": 26150.0,
     "party": 0.0,
     "self": 0.0,
     "other": 0.0
@@ -6551,7 +9823,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF GINA H. CURRY",
+   "cand": "GINA CURRY",
    "office": "State House",
    "district": "164",
    "committee": "FRIENDS OF GINA H. CURRY",
@@ -6631,7 +9903,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF JUDY TROMBETTA",
+   "cand": "TROMBETTA, JUDITH",
    "office": "State House",
    "district": "166",
    "committee": "FRIENDS OF JUDY TROMBETTA",
@@ -6671,7 +9943,7 @@
    "src": null
   },
   {
-   "cand": "VITALI, GREGORY VOTE COM",
+   "cand": "GREG VITALI",
    "office": "State House",
    "district": "166",
    "committee": "VITALI, GREGORY VOTE COM",
@@ -6707,7 +9979,7 @@
    "src": null
   },
   {
-   "cand": "Committee to Elect Kristine Howard",
+   "cand": "KRISTINE C. HOWARD",
    "office": "State House",
    "district": "167",
    "committee": "Committee to Elect Kristine Howard",
@@ -6747,7 +10019,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF JOE LEWIS",
+   "cand": "LEWIS,JOSEPH M",
    "office": "State House",
    "district": "167",
    "committee": "FRIENDS OF JOE LEWIS",
@@ -6827,7 +10099,54 @@
    "src": null
   },
   {
-   "cand": "Friends of Martina White",
+   "cand": "FORMAN, BRITTANY FRIENDS OF",
+   "office": "State House",
+   "district": "168",
+   "committee": "FORMAN, BRITTANY FRIENDS OF",
+   "committee_id": "20190237",
+   "party": "DEM",
+   "total": 448.62,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 448.62,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "GRAHAM,AUSTIN L",
+   "office": "State House",
+   "district": "169",
+   "committee": "FRIENDS OF AUSTIN GRAHAM C/O GARY L. GRAHAM",
+   "committee_id": "20260169",
+   "party": "DEM",
+   "total": 5450.0,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 250.0,
+    "pacs_orgs": 200.0,
+    "party": 5000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "HOUSE DEMOCRATIC CAMPAIGN COMMITTEE",
+     "amt": 5000.0
+    },
+    {
+     "n": "WESTERN YORK COUNTY DEMOCRATIC CLUB C/O CYNTHIA GILBERT",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "WHITE,MARTINA A",
    "office": "State House",
    "district": "170",
    "committee": "Friends of Martina White",
@@ -6867,7 +10186,7 @@
    "src": null
   },
   {
-   "cand": "Dougherty for State Rep",
+   "cand": "DOUGHERTY,SEAN MICHAEL",
    "office": "State House",
    "district": "172",
    "committee": "Dougherty for State Rep",
@@ -6907,7 +10226,47 @@
    "src": null
   },
   {
-   "cand": "BILL GRIFFIN FOR STATE REPRESENTATIVE",
+   "cand": "PATRICK GALLAGHER",
+   "office": "State House",
+   "district": "173",
+   "committee": "FRIENDS OF PAT GALLAGHER",
+   "committee_id": "20220222",
+   "party": "DEM",
+   "total": 316144.0,
+   "n_contrib": 279,
+   "by_type": {
+    "individuals": 44350.0,
+    "pacs_orgs": 261375.0,
+    "party": 9719.0,
+    "self": 700.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "INSULATORS INT'L PAC",
+     "amt": 17500.0
+    },
+    {
+     "n": "STEAMFITTERS LOCAL 420",
+     "amt": 15000.0
+    },
+    {
+     "n": "SPRINKLERFITTERS LOCAL 692",
+     "amt": 15000.0
+    },
+    {
+     "n": "SHEET METAL WORKERS LOCAL 19",
+     "amt": 12500.0
+    },
+    {
+     "n": "ROOFERS LOCAL 30",
+     "amt": 11000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BILL GRIFFIN",
    "office": "State House",
    "district": "173",
    "committee": "BILL GRIFFIN FOR STATE REPRESENTATIVE",
@@ -6947,7 +10306,47 @@
    "src": null
   },
   {
-   "cand": "Neilson for the Northeast",
+   "cand": "SABATINA SR.,JOHN FRIENDS OF",
+   "office": "State House",
+   "district": "174",
+   "committee": "SABATINA SR.,JOHN FRIENDS OF",
+   "committee_id": "2006347",
+   "party": "DEM",
+   "total": 201925.84,
+   "n_contrib": 277,
+   "by_type": {
+    "individuals": 87030.0,
+    "pacs_orgs": 106245.84,
+    "party": 8200.0,
+    "self": 450.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "PAC1742",
+     "amt": 50500.0
+    },
+    {
+     "n": "LABORERS DISTRICT PAC FUND",
+     "amt": 12000.0
+    },
+    {
+     "n": "PENNSYLVANIA LABORERS DISTRICT COUNCIL PAC FUND",
+     "amt": 10000.0
+    },
+    {
+     "n": "Democratic Campaign Committee of Philadelphia",
+     "amt": 8200.0
+    },
+    {
+     "n": "LOCAL 0008 IATSE PAC",
+     "amt": 3250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "ED NEILSON",
    "office": "State House",
    "district": "174",
    "committee": "Neilson for the Northeast",
@@ -6987,7 +10386,7 @@
    "src": null
   },
   {
-   "cand": "ISAACSON, MARYLOUISE FRIENDS OF",
+   "cand": "MARYLOUISE ISAACSON",
    "office": "State House",
    "district": "175",
    "committee": "ISAACSON, MARYLOUISE FRIENDS OF",
@@ -7027,7 +10426,7 @@
    "src": null
   },
   {
-   "cand": "RADER, JACK JR BIPARTISAN COMMITTEE TO ELECT",
+   "cand": "RADER,JACK B JR",
    "office": "State House",
    "district": "176",
    "committee": "RADER, JACK JR BIPARTISAN COMMITTEE TO ELECT",
@@ -7067,7 +10466,7 @@
    "src": null
   },
   {
-   "cand": "Friends of Joe Hohenstein",
+   "cand": "JOSEPH C HOHENSTEIN",
    "office": "State House",
    "district": "177",
    "committee": "Friends of Joe Hohenstein",
@@ -7107,7 +10506,7 @@
    "src": null
   },
   {
-   "cand": "Friends of Kristin Marcell",
+   "cand": "MARCELL, KRISTIN",
    "office": "State House",
    "district": "178",
    "committee": "Friends of Kristin Marcell",
@@ -7147,7 +10546,7 @@
    "src": null
   },
   {
-   "cand": "MONICA WENINGER FOR PA",
+   "cand": "WENINGER,MONICA J",
    "office": "State House",
    "district": "178",
    "committee": "MONICA WENINGER FOR PA",
@@ -7187,7 +10586,7 @@
    "src": null
   },
   {
-   "cand": "DAWKINS, JASON FRIENDS OF",
+   "cand": "DAWKINS,JASON",
    "office": "State House",
    "district": "179",
    "committee": "DAWKINS, JASON FRIENDS OF",
@@ -7227,7 +10626,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF JOSE GIRAL",
+   "cand": "JOSE GIRAL",
    "office": "State House",
    "district": "180",
    "committee": "FRIENDS OF JOSE GIRAL",
@@ -7383,7 +10782,7 @@
    "src": null
   },
   {
-   "cand": "Friends of Elizabeth Fiedler",
+   "cand": "FIEDLER, ELIZABETH",
    "office": "State House",
    "district": "184",
    "committee": "Friends of Elizabeth Fiedler",
@@ -7423,7 +10822,47 @@
    "src": null
   },
   {
-   "cand": "CITIZENS FOR JORDAN A. HARRIS",
+   "cand": "YOUNG,REGINA G",
+   "office": "State House",
+   "district": "185",
+   "committee": "YOUNG, REGINA YOUNG 185",
+   "committee_id": "20190387",
+   "party": "DEM",
+   "total": 130686.64,
+   "n_contrib": 376,
+   "by_type": {
+    "individuals": 33484.89,
+    "pacs_orgs": 95920.87,
+    "party": 0.0,
+    "self": 1280.88,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Laborers District Council PAC",
+     "amt": 10000.0
+    },
+    {
+     "n": "Greater Carpenters Political Education Committee",
+     "amt": 7200.0
+    },
+    {
+     "n": "Sprinkler Fitters Local Union",
+     "amt": 5000.0
+    },
+    {
+     "n": "Local Union #98 I.B.E.W",
+     "amt": 5000.0
+    },
+    {
+     "n": "Local Union #98 IBEW",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JORDAN HARRIS",
    "office": "State House",
    "district": "186",
    "committee": "CITIZENS FOR JORDAN A. HARRIS",
@@ -7463,7 +10902,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF RACHEL CUEVAS",
+   "cand": "RACHEL CUEVAS",
    "office": "State House",
    "district": "187",
    "committee": "FRIENDS OF RACHEL CUEVAS",
@@ -7503,7 +10942,7 @@
    "src": null
   },
   {
-   "cand": "DAY, GARY FRIENDS OF",
+   "cand": "DAY,GARY W",
    "office": "State House",
    "district": "187",
    "committee": "DAY, GARY FRIENDS OF",
@@ -7602,7 +11041,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF TONY DPHAX KING",
+   "cand": "TONY DPHAX KING",
    "office": "State House",
    "district": "188",
    "committee": "FRIENDS OF TONY DPHAX KING",
@@ -7640,7 +11079,7 @@
    "src": null
   },
   {
-   "cand": "PROBST, TARAH FRIENDS OF",
+   "cand": "PROBST, TARAH",
    "office": "State House",
    "district": "189",
    "committee": "PROBST, TARAH FRIENDS OF",
@@ -7720,7 +11159,87 @@
    "src": null
   },
   {
-   "cand": "CEPHAS, MORGAN FRIENDS FOR",
+   "cand": "GREEN,GWENDOLYN",
+   "office": "State House",
+   "district": "190",
+   "committee": "RONI GREEN FOR 190",
+   "committee_id": "20200026",
+   "party": "DEM",
+   "total": 26650.0,
+   "n_contrib": 33,
+   "by_type": {
+    "individuals": 1600.0,
+    "pacs_orgs": 25050.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "pennsylvania sieu cope",
+     "amt": 5000.0
+    },
+    {
+     "n": "EASTERN ATLANTIC COUNCIL OF CARPENTERS",
+     "amt": 5000.0
+    },
+    {
+     "n": "SEIU HEALTHCARE PA COPE",
+     "amt": 2550.0
+    },
+    {
+     "n": "Citizens for Jordan Harris",
+     "amt": 1500.0
+    },
+    {
+     "n": "Pennsylvania afl-cio cope",
+     "amt": 1250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MCCLINTON, JOANNA ELIZABETH",
+   "office": "State House",
+   "district": "191",
+   "committee": "Friends of Joanna McClinton",
+   "committee_id": "20150217",
+   "party": "DEM",
+   "total": 3195848.49,
+   "n_contrib": 1748,
+   "by_type": {
+    "individuals": 753346.97,
+    "pacs_orgs": 2442501.52,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "AFSCME PEOPLE Non-Fed PAC",
+     "amt": 200000.0
+    },
+    {
+     "n": "GREATER PA CARPENTERS PEC",
+     "amt": 176500.0
+    },
+    {
+     "n": "PA STATE EDUCATION ASSOCIATION PAC",
+     "amt": 173500.0
+    },
+    {
+     "n": "COMMITTEE FOR A BETTER TOMORROW",
+     "amt": 115000.0
+    },
+    {
+     "n": "LAWPAC (PA ASSN FOR JUSTICE)",
+     "amt": 95000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MORGAN B CEPHAS",
    "office": "State House",
    "district": "192",
    "committee": "CEPHAS, MORGAN FRIENDS FOR",
@@ -7879,7 +11398,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF TODD CRAWLEY",
+   "cand": "TODD CRAWLEY",
    "office": "State House",
    "district": "193",
    "committee": "FRIENDS OF TODD CRAWLEY",
@@ -7915,7 +11434,47 @@
    "src": null
   },
   {
-   "cand": "Friends of Tarik Khan",
+   "cand": "ECKER, TORREN TAXPAYERS FOR",
+   "office": "State House",
+   "district": "193",
+   "committee": "ECKER, TORREN TAXPAYERS FOR",
+   "committee_id": "20180035",
+   "party": "REP",
+   "total": 4050.0,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 4050.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "I'M FOR WATRO",
+     "amt": 1300.0
+    },
+    {
+     "n": "PROTECTING PA PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "OPERATORS FOR SKILL PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "PA OSTEOPATHIC MEDICAL PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "CUMBERLAND COUNTY REPUBLICAN WOMEN",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "TARIK KHAN",
    "office": "State House",
    "district": "194",
    "committee": "Friends of Tarik Khan",
@@ -7961,11 +11520,11 @@
    "committee": "Sierra for Pa",
    "committee_id": "20250266",
    "party": "DEM",
-   "total": 141640.35,
-   "n_contrib": 345,
+   "total": 136640.35,
+   "n_contrib": 344,
    "by_type": {
     "individuals": 68470.68,
-    "pacs_orgs": 34100.0,
+    "pacs_orgs": 29100.0,
     "party": 39069.67,
     "self": 0.0,
     "other": 0.0
@@ -7984,18 +11543,77 @@
      "amt": 6000.0
     },
     {
-     "n": "OWEN FOR PHILADELPHIA",
+     "n": "ONE PENNSYLVANIA",
      "amt": 5000.0
     },
     {
-     "n": "ONE PENNSYLVANIA",
-     "amt": 5000.0
+     "n": "Wojdak for the Commonwealth",
+     "amt": 1500.0
     }
    ],
    "src": null
   },
   {
-   "cand": "Friends of Parker",
+   "cand": "OWEN FOR PHILADELPHIA",
+   "office": "State House",
+   "district": "195",
+   "committee": "OWEN FOR PHILADELPHIA",
+   "committee_id": "20250220",
+   "party": "DEM",
+   "total": 43760.0,
+   "n_contrib": 242,
+   "by_type": {
+    "individuals": 43760.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "DANILO BURGOS",
+   "office": "State House",
+   "district": "197",
+   "committee": "FRIENDS OF DANILO BURGOS",
+   "committee_id": "20180008",
+   "party": "DEM",
+   "total": 347142.0,
+   "n_contrib": 339,
+   "by_type": {
+    "individuals": 68942.0,
+    "pacs_orgs": 278200.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "OPERATORS FOR SKILL PAC",
+     "amt": 66000.0
+    },
+    {
+     "n": "PA AMUSEMENT @ MUSICAL MACHINE ASSOC. PAC",
+     "amt": 17500.0
+    },
+    {
+     "n": "STEAMFITTERS LOCAL UNION NO. 420 COMMITTEE ON POLITICAL EDUCATION",
+     "amt": 15000.0
+    },
+    {
+     "n": "IUPAT DISTRICT COUNCIL 21",
+     "amt": 12500.0
+    },
+    {
+     "n": "PAA PAC",
+     "amt": 11000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "PARKER, DARISHA K",
    "office": "State House",
    "district": "198",
    "committee": "Friends of Parker",
@@ -8035,7 +11653,47 @@
    "src": null
   },
   {
-   "cand": "GLEIM, BARBARA CITIZENS FOR",
+   "cand": "TAWANDA LYNNE HUNTER STALLWORTH",
+   "office": "State House",
+   "district": "199",
+   "committee": "STALLWORTH FOR PA",
+   "committee_id": "20250163",
+   "party": "DEM",
+   "total": 217979.47,
+   "n_contrib": 770,
+   "by_type": {
+    "individuals": 124269.45,
+    "pacs_orgs": 88910.02,
+    "party": 4800.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "AFSCME COUNCIL 13 POLITICAL &amp; LEGISLATIVE",
+     "amt": 15000.0
+    },
+    {
+     "n": "FRIENDS OF JEAN FOSCHI",
+     "amt": 15000.0
+    },
+    {
+     "n": "1776 P.A.C.",
+     "amt": 15000.0
+    },
+    {
+     "n": "TURN SOUTH CENTRAL PA BLUE",
+     "amt": 12000.0
+    },
+    {
+     "n": "APSCUF/CAP-PA",
+     "amt": 10000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "GLEIM, BARBARA",
    "office": "State House",
    "district": "199",
    "committee": "GLEIM, BARBARA CITIZENS FOR",
@@ -8075,17 +11733,65 @@
    "src": null
   },
   {
-   "cand": "CHRIS JOHNSON FOR PA",
+   "cand": "RICK CHRISTIE",
+   "office": "State House",
+   "district": "199",
+   "committee": "FRIENDS OF RICK CHRISTIE",
+   "committee_id": "20240009",
+   "party": "DEM",
+   "total": 16896.0,
+   "n_contrib": 56,
+   "by_type": {
+    "individuals": 16696.0,
+    "pacs_orgs": 200.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MONAGHAN INC",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MONTANA FOR PENNSYLVANIA",
+   "office": "State House",
+   "district": "199",
+   "committee": "MONTANA FOR PENNSYLVANIA",
+   "committee_id": "20230217",
+   "party": "DEM",
+   "total": 3185.83,
+   "n_contrib": 82,
+   "by_type": {
+    "individuals": 3147.0,
+    "pacs_orgs": 38.83,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "HAMPDEN TOWNSHIP DEMOCRATIC CLUB",
+     "amt": 38.83
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "CHRIS JOHNSON",
    "office": "State House",
    "district": "200",
    "committee": "CHRIS JOHNSON FOR PA",
    "committee_id": "20260080",
    "party": "DEM",
-   "total": 101737.71,
-   "n_contrib": 374,
+   "total": 101237.71,
+   "n_contrib": 373,
    "by_type": {
     "individuals": 61287.71,
-    "pacs_orgs": 37950.0,
+    "pacs_orgs": 37450.0,
     "party": 2500.0,
     "self": 0.0,
     "other": 0.0
@@ -8115,7 +11821,26 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF JARED SOLOMON",
+   "cand": "RABB, CHRIS FOR THE PEOPLE",
+   "office": "State House",
+   "district": "200",
+   "committee": "RABB, CHRIS FOR THE PEOPLE",
+   "committee_id": "20160033",
+   "party": "DEM",
+   "total": 2019.0,
+   "n_contrib": 41,
+   "by_type": {
+    "individuals": 2019.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "SOLOMON, JARED G",
    "office": "State House",
    "district": "202",
    "committee": "FRIENDS OF JARED SOLOMON",
@@ -8180,11 +11905,11 @@
    "committee": "FRIENDS OF ROSEMARY BROWN",
    "committee_id": "2010237",
    "party": "REP",
-   "total": 4367839.94,
-   "n_contrib": 1167,
+   "total": 4366839.94,
+   "n_contrib": 1165,
    "by_type": {
     "individuals": 551111.18,
-    "pacs_orgs": 3231207.79,
+    "pacs_orgs": 3230207.79,
     "party": 585520.97,
     "self": 0.0,
     "other": 0.0
@@ -8211,6 +11936,65 @@
      "amt": 45000.0
     }
    ],
+   "src": null
+  },
+  {
+   "cand": "WARD, JUDY FRIENDS OF",
+   "office": "State Senate",
+   "district": null,
+   "committee": "WARD, JUDY FRIENDS OF",
+   "committee_id": "20130305",
+   "party": "REP",
+   "total": 318959.94,
+   "n_contrib": 348,
+   "by_type": {
+    "individuals": 110484.24,
+    "pacs_orgs": 176700.0,
+    "party": 22275.7,
+    "self": 9500.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Republican Party of Pennsylvania",
+     "amt": 22275.7
+    },
+    {
+     "n": "PAA PAC",
+     "amt": 15000.0
+    },
+    {
+     "n": "TRANSPORTATION CONSTRUCT INDUST PAC (TCI-PAC)",
+     "amt": 9500.0
+    },
+    {
+     "n": "CONSTRUCTORS ASSN PAC (CAPAC)",
+     "amt": 7500.0
+    },
+    {
+     "n": "Rejoice PAC",
+     "amt": 6500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "PA MEDICAL PAC (PAM PAC)",
+   "office": "State Senate",
+   "district": null,
+   "committee": "PA MEDICAL PAC (PAM PAC)",
+   "committee_id": "7900406",
+   "party": null,
+   "total": 144389.59,
+   "n_contrib": 552,
+   "by_type": {
+    "individuals": 144389.59,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
    "src": null
   },
   {
@@ -8254,6 +12038,70 @@
    "src": null
   },
   {
+   "cand": "PA OSTEOPATHIC MEDICAL PAC",
+   "office": "State Senate",
+   "district": null,
+   "committee": "PA OSTEOPATHIC MEDICAL PAC",
+   "committee_id": "7900409",
+   "party": null,
+   "total": 33731.25,
+   "n_contrib": 371,
+   "by_type": {
+    "individuals": 28691.25,
+    "pacs_orgs": 5040.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Thomas Dardarian, DO",
+     "amt": 450.0
+    },
+    {
+     "n": "Andy Sandusky",
+     "amt": 430.0
+    },
+    {
+     "n": "Hans Zuckerman",
+     "amt": 400.0
+    },
+    {
+     "n": "Peter Bidey, DO",
+     "amt": 400.0
+    },
+    {
+     "n": "James Latronica",
+     "amt": 350.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "PA ABC PAC (PA ASSOC. BLDRS & CONTRACTORS)",
+   "office": "State Senate",
+   "district": null,
+   "committee": "PA ABC PAC (PA ASSOC. BLDRS & CONTRACTORS)",
+   "committee_id": "8000596",
+   "party": null,
+   "total": 31270.44,
+   "n_contrib": 62,
+   "by_type": {
+    "individuals": 31270.0,
+    "pacs_orgs": 0.44,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Northwest Bank",
+     "amt": 0.44
+    }
+   ],
+   "src": null
+  },
+  {
    "cand": "FRIENDS OF SUE MULVEY",
    "office": "State Senate",
    "district": null,
@@ -8277,6 +12125,105 @@
     {
      "n": "Mercer County Democratic Committee",
      "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "TREX FOR SENATE",
+   "office": "State Senate",
+   "district": null,
+   "committee": "TREX FOR SENATE",
+   "committee_id": "20240177",
+   "party": "DEM",
+   "total": 961.91,
+   "n_contrib": 53,
+   "by_type": {
+    "individuals": 961.91,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Friends of Nikil Saval",
+   "office": "State Senate",
+   "district": "1",
+   "committee": "Friends of Nikil Saval",
+   "committee_id": "20190266",
+   "party": "DEM",
+   "total": 372076.0,
+   "n_contrib": 1264,
+   "by_type": {
+    "individuals": 310276.0,
+    "pacs_orgs": 56500.0,
+    "party": 5300.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Greater PA Carpenters PEC",
+     "amt": 15000.0
+    },
+    {
+     "n": "Pennsylvania Working Families Party",
+     "amt": 5300.0
+    },
+    {
+     "n": "PFT Committee to Support Public Education",
+     "amt": 4500.0
+    },
+    {
+     "n": "Jay Costa for State Senate",
+     "amt": 4250.0
+    },
+    {
+     "n": "LAWPAC",
+     "amt": 3500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "CHRISTINE M. TARTAGLIONE",
+   "office": "State Senate",
+   "district": "2",
+   "committee": "TARTAGLIONE, CHRISTINE FRIENDS TO ELECT",
+   "committee_id": "9200098",
+   "party": "DEM",
+   "total": 534055.29,
+   "n_contrib": 241,
+   "by_type": {
+    "individuals": 52400.0,
+    "pacs_orgs": 481655.29,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "LOCAL UNION #98 I.B.E.W COMMITTEE ON POLITICAL EDUCATION",
+     "amt": 42500.0
+    },
+    {
+     "n": "GREATER PA CARPENTERS PEC",
+     "amt": 36000.0
+    },
+    {
+     "n": "STEAMFITTERS LOCAL UNION NO 420 COMMITTEE ON POLITICAL EDUCATION",
+     "amt": 26000.0
+    },
+    {
+     "n": "PLUMBERS UNION LOCAL 690 ELECTION POLITICAL ACTION FUND",
+     "amt": 21000.0
+    },
+    {
+     "n": "SHEET METAL WORKERS UNION LOCAL 19",
+     "amt": 20000.0
     }
    ],
    "src": null
@@ -8362,7 +12309,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF TODD JOHNSON",
+   "cand": "JOHNSON, TODD",
    "office": "State Senate",
    "district": "4",
    "committee": "FRIENDS OF TODD JOHNSON",
@@ -8398,7 +12345,71 @@
    "src": null
   },
   {
-   "cand": "FARRY, FRANK FRIENDS OF",
+   "cand": "CITIZENS FOR ISAIAH THOMAS",
+   "office": "State Senate",
+   "district": "5",
+   "committee": "CITIZENS FOR ISAIAH THOMAS",
+   "committee_id": "20180020",
+   "party": "DEM",
+   "total": 292657.5,
+   "n_contrib": 363,
+   "by_type": {
+    "individuals": 112432.5,
+    "pacs_orgs": 180225.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "UNIVERSITY CITY HOUSING COMPANY",
+     "amt": 34800.0
+    },
+    {
+     "n": "LOCAL UNION #98 IBEW COMMITTEE ON POLITICAL EDUCATION",
+     "amt": 25000.0
+    },
+    {
+     "n": "PLUMBERS LOCAL #690",
+     "amt": 15000.0
+    },
+    {
+     "n": "LOCAL 32BJ PA AMERICAN DREAM",
+     "amt": 14800.0
+    },
+    {
+     "n": "SPRINKLER FITTERS LOCAL #692",
+     "amt": 13000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "SEIU HEALTHCARE PA COPE",
+   "office": "State Senate",
+   "district": "5",
+   "committee": "SEIU HEALTHCARE PA COPE",
+   "committee_id": "20150138",
+   "party": null,
+   "total": 279989.21,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 279989.21,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "SEIU COPE",
+     "amt": 279989.21
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "FRANK FARRY",
    "office": "State Senate",
    "district": "6",
    "committee": "FARRY, FRANK FRIENDS OF",
@@ -8438,7 +12449,7 @@
    "src": null
   },
   {
-   "cand": "FRIEND OF EILEEN ALBILLAR",
+   "cand": "EILEEN T HARTNETT ALBILLAR",
    "office": "State Senate",
    "district": "6",
    "committee": "FRIEND OF EILEEN ALBILLAR",
@@ -8478,7 +12489,47 @@
    "src": null
   },
   {
-   "cand": "Williams for Senate",
+   "cand": "Citizens for Hughes",
+   "office": "State Senate",
+   "district": "7",
+   "committee": "Citizens for Hughes",
+   "committee_id": "9200339",
+   "party": "DEM",
+   "total": 3848480.85,
+   "n_contrib": 1551,
+   "by_type": {
+    "individuals": 1670305.85,
+    "pacs_orgs": 2178175.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Pennsylvania State Education Association PACE",
+     "amt": 235500.0
+    },
+    {
+     "n": "AFSCME PEOPLE",
+     "amt": 200000.0
+    },
+    {
+     "n": "Greater PA Carpenters PEC",
+     "amt": 175000.0
+    },
+    {
+     "n": "Laborers District Council PAC Fund",
+     "amt": 140000.0
+    },
+    {
+     "n": "Pennsylvania Healthcare Assoc. PAC",
+     "amt": 100000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "ANTHONY HARDY WILLIAMS",
    "office": "State Senate",
    "district": "8",
    "committee": "Williams for Senate",
@@ -8537,7 +12588,47 @@
    "src": null
   },
   {
-   "cand": "Santarsiero for State Senate",
+   "cand": "Kane for State Senate",
+   "office": "State Senate",
+   "district": "9",
+   "committee": "Kane for State Senate",
+   "committee_id": "20190359",
+   "party": "DEM",
+   "total": 266510.0,
+   "n_contrib": 114,
+   "by_type": {
+    "individuals": 2660.0,
+    "pacs_orgs": 263850.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "GREATER PA CARPENTERS PEC",
+     "amt": 25000.0
+    },
+    {
+     "n": "Plumbers Local 690",
+     "amt": 25000.0
+    },
+    {
+     "n": "Steamfitters Local Union 420 Committee On Political Education Fund",
+     "amt": 20000.0
+    },
+    {
+     "n": "Sprinkler Fitters Local Union #692 PAC Fund",
+     "amt": 20000.0
+    },
+    {
+     "n": "Plumbers Union Local 27 PAC",
+     "amt": 15000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "SANTARSIERO, STEVEN J",
    "office": "State Senate",
    "district": "10",
    "committee": "Santarsiero for State Senate",
@@ -8577,7 +12668,7 @@
    "src": null
   },
   {
-   "cand": "GREG BANKOS FOR PA SENATE",
+   "cand": "BANKOS, GREGORY J JR",
    "office": "State Senate",
    "district": "10",
    "committee": "GREG BANKOS FOR PA SENATE",
@@ -8693,7 +12784,71 @@
    "src": null
   },
   {
-   "cand": "Friends of Nick Miller",
+   "cand": "ROBERT COSTELLO",
+   "office": "State Senate",
+   "district": "12",
+   "committee": "COSTELLO FOR PA SENATE",
+   "committee_id": "20260144",
+   "party": null,
+   "total": 19500.0,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 9500.0,
+    "party": 0.0,
+    "self": 10000.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "PA FUTURE FUND",
+     "amt": 9500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "FRIENDS OF SCOTT MARTIN",
+   "office": "State Senate",
+   "district": "13",
+   "committee": "FRIENDS OF SCOTT MARTIN",
+   "committee_id": "2011150",
+   "party": "REP",
+   "total": 1272669.66,
+   "n_contrib": 634,
+   "by_type": {
+    "individuals": 498700.76,
+    "pacs_orgs": 773968.9,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "PENNSYLVANIA AGGREGATES &amp; CONCRETE ASSN. PAC",
+     "amt": 50000.0
+    },
+    {
+     "n": "MOVING PA FORWARD PAC",
+     "amt": 35000.0
+    },
+    {
+     "n": "PA FUTURE FUND",
+     "amt": 30000.0
+    },
+    {
+     "n": "HAPAC - STATE",
+     "amt": 17600.0
+    },
+    {
+     "n": "CHAMBER PAC",
+     "amt": 17000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MILLER,NICHOLAS",
    "office": "State Senate",
    "district": "14",
    "committee": "Friends of Nick Miller",
@@ -8733,7 +12888,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF OMY MALDONADO",
+   "cand": "MALDONADO,OMY JURIEL",
    "office": "State Senate",
    "district": "14",
    "committee": "FRIENDS OF OMY MALDONADO",
@@ -8792,7 +12947,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF BRADLEY MERKL-GUMP",
+   "cand": "MERKL-GUMP,BRADLEY DOUGLAS",
    "office": "State Senate",
    "district": "16",
    "committee": "FRIENDS OF BRADLEY MERKL-GUMP",
@@ -8832,7 +12987,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF WAYNE CODNER",
+   "cand": "CODNER, WAYNE",
    "office": "State Senate",
    "district": "16",
    "committee": "FRIENDS OF WAYNE CODNER",
@@ -8851,7 +13006,47 @@
    "src": null
   },
   {
-   "cand": "BOSCOLA, LISA FRIENDS OF",
+   "cand": "Cappelletti for PA",
+   "office": "State Senate",
+   "district": "17",
+   "committee": "Cappelletti for PA",
+   "committee_id": "20190307",
+   "party": "DEM",
+   "total": 184022.82,
+   "n_contrib": 448,
+   "by_type": {
+    "individuals": 65832.64,
+    "pacs_orgs": 118190.18,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "COMMITTEE FOR A BETTER TOMORROW",
+     "amt": 25000.0
+    },
+    {
+     "n": "LAWPAC",
+     "amt": 22500.0
+    },
+    {
+     "n": "Hospital Association of Pennsylvania PAC",
+     "amt": 6000.0
+    },
+    {
+     "n": "STEAMFITTERS LOCAL UNION NO 420 COMMITTEE ON POLITICAL EDUCATION",
+     "amt": 5000.0
+    },
+    {
+     "n": "Bigley and Blikle",
+     "amt": 3500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "LISA BOSCOLA",
    "office": "State Senate",
    "district": "18",
    "committee": "BOSCOLA, LISA FRIENDS OF",
@@ -8910,7 +13105,7 @@
    "src": null
   },
   {
-   "cand": "VOTE FOR SCOTT JANNEY",
+   "cand": "JANNEY,SCOTT",
    "office": "State Senate",
    "district": "18",
    "committee": "VOTE FOR SCOTT JANNEY",
@@ -9077,7 +13272,47 @@
    "src": null
   },
   {
-   "cand": "FLYNN, MARTY FRIENDS OF",
+   "cand": "HUTCHINSON, SCOTT COM TO ELECT",
+   "office": "State Senate",
+   "district": "21",
+   "committee": "HUTCHINSON, SCOTT COM TO ELECT",
+   "committee_id": "9200127",
+   "party": "REP",
+   "total": 15500.0,
+   "n_contrib": 18,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 15500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Certified Public Accountants PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "NFG PAPAC (NATIONAL FUEL GAS)",
+     "amt": 2000.0
+    },
+    {
+     "n": "PA AUTOMOTIVE ASSN PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "MCNEES PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "ENERGY TRANSFER EMPLOYEE MANAGEMENT COMPANY PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MARTIN B. FLYNN",
    "office": "State Senate",
    "district": "22",
    "committee": "FLYNN, MARTY FRIENDS OF",
@@ -9160,7 +13395,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF CHRISTOPHER THOMAS",
+   "cand": "CHRISTOPHER THOMAS",
    "office": "State Senate",
    "district": "24",
    "committee": "FRIENDS OF CHRISTOPHER THOMAS",
@@ -9200,7 +13435,31 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF TIM KEARNEY",
+   "cand": "DENNIN, JILL FRIENDS OF",
+   "office": "State Senate",
+   "district": "24",
+   "committee": "DENNIN, JILL FRIENDS OF",
+   "committee_id": "20190264",
+   "party": "DEM",
+   "total": 2500.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 2500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "FRIENDS OF JASON SALUS",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "TIM KEARNEY",
    "office": "State Senate",
    "district": "26",
    "committee": "FRIENDS OF TIM KEARNEY",
@@ -9264,6 +13523,84 @@
    "src": null
   },
   {
+   "cand": "SCHLEGEL-CULVER, LYNDA CITIZENS FOR",
+   "office": "State Senate",
+   "district": "27",
+   "committee": "SCHLEGEL-CULVER, LYNDA CITIZENS FOR",
+   "committee_id": "2010130",
+   "party": "REP",
+   "total": 155138.73,
+   "n_contrib": 299,
+   "by_type": {
+    "individuals": 54503.73,
+    "pacs_orgs": 100125.0,
+    "party": 510.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "EDUCATION OPPORTUNITY PAC",
+     "amt": 10000.0
+    },
+    {
+     "n": "PAA-PAC",
+     "amt": 7500.0
+    },
+    {
+     "n": "KEYSTONE SENIORS PAC",
+     "amt": 7000.0
+    },
+    {
+     "n": "OPERATORS FOR SKILL PAC",
+     "amt": 6000.0
+    },
+    {
+     "n": "Z PAC (PA ANESTHESIOLOGISTS PAC)",
+     "amt": 4500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "1776 PAC (UFCW)",
+   "office": "State Senate",
+   "district": "27",
+   "committee": "1776 PAC (UFCW)",
+   "committee_id": "8200631",
+   "party": null,
+   "total": 72686.43,
+   "n_contrib": 17,
+   "by_type": {
+    "individuals": 72686.43,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "THE COMMITTEE TO ELECT JOHN ZUGAREK",
+   "office": "State Senate",
+   "district": "27",
+   "committee": "THE COMMITTEE TO ELECT JOHN ZUGAREK",
+   "committee_id": "20220280",
+   "party": "DEM",
+   "total": 2021.8,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 2021.8,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
    "cand": "FRIENDS OF MICHELLE SIEGEL",
    "office": "State Senate",
    "district": "27",
@@ -9274,6 +13611,25 @@
    "n_contrib": 1,
    "by_type": {
     "individuals": 88.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "EQUALITY COMMITTEE",
+   "office": "State Senate",
+   "district": "28",
+   "committee": "EQUALITY COMMITTEE",
+   "committee_id": "20260153",
+   "party": "DEM",
+   "total": 1250.0,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 1250.0,
     "pacs_orgs": 0.0,
     "party": 0.0,
     "self": 0.0,
@@ -9323,7 +13679,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF STEEG",
+   "cand": "STEEG, SEAN C",
    "office": "State Senate",
    "district": "30",
    "committee": "FRIENDS OF STEEG",
@@ -9382,7 +13738,47 @@
    "src": null
   },
   {
-   "cand": "STEFANO, PAT FRIENDS OF",
+   "cand": "KEEFER WETZEL, DAWN COMMITTEE FRIENDS OF",
+   "office": "State Senate",
+   "district": "31",
+   "committee": "KEEFER WETZEL, DAWN COMMITTEE FRIENDS OF",
+   "committee_id": "20160003",
+   "party": "REP",
+   "total": 93289.0,
+   "n_contrib": 100,
+   "by_type": {
+    "individuals": 9500.0,
+    "pacs_orgs": 83789.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "PA FREEDOM FUND",
+     "amt": 12789.0
+    },
+    {
+     "n": "PAA -PAC",
+     "amt": 7000.0
+    },
+    {
+     "n": "OPERATORS FOR SKILL PAC",
+     "amt": 6000.0
+    },
+    {
+     "n": "SAXTON & STUMP LLC PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "PMA PAC(PA MANUFACTURERS ASSN)",
+     "amt": 4000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "STEFANO,PATRICK J",
    "office": "State Senate",
    "district": "32",
    "committee": "STEFANO, PAT FRIENDS OF",
@@ -9422,7 +13818,7 @@
    "src": null
   },
   {
-   "cand": "COMMITTEE TO ELECT NATHAN WOOD",
+   "cand": "WOOD,NATHAN",
    "office": "State Senate",
    "district": "34",
    "committee": "COMMITTEE TO ELECT NATHAN WOOD",
@@ -9458,7 +13854,7 @@
    "src": null
   },
   {
-   "cand": "Friends Of Rich Forsman",
+   "cand": "FORSMAN, RICHARD J II",
    "office": "State Senate",
    "district": "34",
    "committee": "Friends Of Rich Forsman",
@@ -9526,7 +13922,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF TOM JONES",
+   "cand": "THOMAS M JONES",
    "office": "State Senate",
    "district": "36",
    "committee": "FRIENDS OF TOM JONES",
@@ -9606,6 +14002,25 @@
    "src": null
   },
   {
+   "cand": "UGI UTILITIES INC/UGI ENERGY SERVICES LLC PAC",
+   "office": "State Senate",
+   "district": "36",
+   "committee": "UGI UTILITIES INC/UGI ENERGY SERVICES LLC PAC",
+   "committee_id": "20160241",
+   "party": null,
+   "total": 49933.38,
+   "n_contrib": 207,
+   "by_type": {
+    "individuals": 49933.38,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
    "cand": "FRIENDS OF JERE SWARR",
    "office": "State Senate",
    "district": "36",
@@ -9625,7 +14040,31 @@
    "src": null
   },
   {
-   "cand": "LINDSEY WILLIAMS FOR PA",
+   "cand": "Nicole for PA",
+   "office": "State Senate",
+   "district": "37",
+   "committee": "Nicole for PA",
+   "committee_id": "20240001",
+   "party": "DEM",
+   "total": 674.44,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 674.44,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Friends of Jefferson Hills",
+     "amt": 674.44
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "LINDSEY WILLIAMS",
    "office": "State Senate",
    "district": "38",
    "committee": "LINDSEY WILLIAMS FOR PA",
@@ -9665,7 +14104,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF BRIAN WRIGHTSON",
+   "cand": "WRIGHTSON,BRIAN A",
    "office": "State Senate",
    "district": "40",
    "committee": "FRIENDS OF BRIAN WRIGHTSON",
@@ -9705,7 +14144,47 @@
    "src": null
   },
   {
-   "cand": "PAUL STEENKISTE FOR PENNSYLVANIA",
+   "cand": "Friends of Joe Pittman",
+   "office": "State Senate",
+   "district": "41",
+   "committee": "Friends of Joe Pittman",
+   "committee_id": "20190081",
+   "party": "REP",
+   "total": 4298990.56,
+   "n_contrib": 1280,
+   "by_type": {
+    "individuals": 1356917.35,
+    "pacs_orgs": 2942073.21,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "The Pennsylvania Insurance PAC",
+     "amt": 148000.0
+    },
+    {
+     "n": "Education Opportunity PAC",
+     "amt": 125000.0
+    },
+    {
+     "n": "Keystone Seniors PAC",
+     "amt": 120000.0
+    },
+    {
+     "n": "HAPAC-State",
+     "amt": 83500.0
+    },
+    {
+     "n": "Local 66 PAC Club",
+     "amt": 67200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "STEENKISTE, PAUL",
    "office": "State Senate",
    "district": "42",
    "committee": "PAUL STEENKISTE FOR PENNSYLVANIA",
@@ -9740,6 +14219,46 @@
     "other": 0.0
    },
    "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Jay Costa Jr for State Senate",
+   "office": "State Senate",
+   "district": "43",
+   "committee": "Jay Costa Jr for State Senate",
+   "committee_id": "9600029",
+   "party": "DEM",
+   "total": 2748361.67,
+   "n_contrib": 995,
+   "by_type": {
+    "individuals": 751450.17,
+    "pacs_orgs": 1996911.5,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "AFSCME Council 13",
+     "amt": 215000.0
+    },
+    {
+     "n": "PSEA PACE",
+     "amt": 197400.0
+    },
+    {
+     "n": "LAWPAC",
+     "amt": 107500.0
+    },
+    {
+     "n": "Pennsylvania Health Care Association PAC I",
+     "amt": 85000.0
+    },
+    {
+     "n": "International Union of Operating Engineers-Local 66 Pac Club",
+     "amt": 75000.0
+    }
+   ],
    "src": null
   },
   {
@@ -9802,7 +14321,47 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF JODI BORELLO",
+   "cand": "Friends of Nick Pisciottano",
+   "office": "State Senate",
+   "district": "45",
+   "committee": "Friends of Nick Pisciottano",
+   "committee_id": "20190027",
+   "party": "DEM",
+   "total": 277715.0,
+   "n_contrib": 160,
+   "by_type": {
+    "individuals": 8010.0,
+    "pacs_orgs": 269705.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "PA Laborers Jobs PAC",
+     "amt": 40000.0
+    },
+    {
+     "n": "IBEW Local Union No 5 PAC",
+     "amt": 35000.0
+    },
+    {
+     "n": "Local 66 PAC Club",
+     "amt": 35000.0
+    },
+    {
+     "n": "PAA PAC",
+     "amt": 17500.0
+    },
+    {
+     "n": "CPA PAC",
+     "amt": 12500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BORELLO, JODI MARIE",
    "office": "State Senate",
    "district": "46",
    "committee": "FRIENDS OF JODI BORELLO",
@@ -9842,7 +14401,7 @@
    "src": null
   },
   {
-   "cand": "BUCHTAN FOR PA",
+   "cand": "ALBERT BUCHTAN",
    "office": "State Senate",
    "district": "46",
    "committee": "BUCHTAN FOR PA",
@@ -9865,6 +14424,30 @@
     {
      "n": "Albert Buchtan",
      "amt": 3000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "SNYDER, EVAN JAMES",
+   "office": "State Senate",
+   "district": "46",
+   "committee": "FRIENDS OF EVAN SNYDER",
+   "committee_id": "20260140",
+   "party": "DEM",
+   "total": 5000.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 5000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "FRIENDS OF NIKIL SAVAL",
+     "amt": 5000.0
     }
    ],
    "src": null
@@ -9894,7 +14477,7 @@
    "src": null
   },
   {
-   "cand": "FRIENDS OF WAYNE MOYER",
+   "cand": "MOYER,WAYNE R JR",
    "office": "State Senate",
    "district": "48",
    "committee": "FRIENDS OF WAYNE MOYER",
@@ -9913,6 +14496,46 @@
    "src": null
   },
   {
+   "cand": "FRIENDS OF JIM WERTZ",
+   "office": "State Senate",
+   "district": "49",
+   "committee": "FRIENDS OF JIM WERTZ",
+   "committee_id": "20230181",
+   "party": "DEM",
+   "total": 14174.47,
+   "n_contrib": 53,
+   "by_type": {
+    "individuals": 8724.47,
+    "pacs_orgs": 5450.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "GREATER PA CARPENTERS PEC",
+     "amt": 3500.0
+    },
+    {
+     "n": "SHEET METAL WORKERS LOCAL 12 POLITICAL ACTION COMMITTEE",
+     "amt": 750.0
+    },
+    {
+     "n": "GREAT LAKES BUILDING TRADES POLITICAL ACTION FUND",
+     "amt": 500.0
+    },
+    {
+     "n": "VOTE PERRY WOOD",
+     "amt": 500.0
+    },
+    {
+     "n": "FRIENDS OF TEAMSTERS 3997 062018",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
    "cand": "TAMARA MISEWICZ-HEALEY FOR PA HOUSE DISTRICT 112",
    "office": "State Senate",
    "district": "112",
@@ -9923,6 +14546,25 @@
    "n_contrib": 5,
    "by_type": {
     "individuals": 1300.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "CONSTITUTION PARTY OF PENNSYLVANIA",
+   "office": "Treasurer",
+   "district": null,
+   "committee": "CONSTITUTION PARTY OF PENNSYLVANIA",
+   "committee_id": "9500235",
+   "party": "CST",
+   "total": 5924.19,
+   "n_contrib": 16,
+   "by_type": {
+    "individuals": 5924.19,
     "pacs_orgs": 0.0,
     "party": 0.0,
     "self": 0.0,
