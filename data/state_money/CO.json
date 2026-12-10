@@ -2,8 +2,3183 @@
  "st": "CO",
  "source": "Colorado Secretary of State (TRACER)",
  "src": "https://tracer.sos.colorado.gov/PublicSite/DataDownload.aspx",
- "through": null,
+ "through": "2026-12-03",
  "cycle_from": "2025-01-01",
  "notes": "Contributions from TRACER yearly bulk files (2025, 2026), candidate committees only, office from the expenditure files; excludes loans, returned/refunded contributions, records superseded by amendments and transfers from the candidate's own committees.",
- "filers": []
+ "filers": [
+  {
+   "cand": "HETAL DOSHI",
+   "office": "Attorney General",
+   "district": null,
+   "committee": "HETAL DOSHI FOR ATTORNEY GENERAL",
+   "committee_id": "20255049417",
+   "party": null,
+   "total": 1109201.72,
+   "n_contrib": 3131,
+   "by_type": {
+    "individuals": 1057411.48,
+    "pacs_orgs": 725.0,
+    "party": 17500.0,
+    "self": 33565.24,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "COLORADO DEMOCRATIC PARTY",
+     "amt": 17500.0
+    },
+    {
+     "n": "VOICES FOR COLORADO",
+     "amt": 725.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "DAVID SELIGMAN",
+   "office": "Attorney General",
+   "district": null,
+   "committee": "SELIGMAN FOR AG",
+   "committee_id": "20255049230",
+   "party": null,
+   "total": 991915.58,
+   "n_contrib": 5253,
+   "by_type": {
+    "individuals": 947222.27,
+    "pacs_orgs": 17300.0,
+    "party": 17500.0,
+    "self": 1550.57,
+    "other": 8342.74
+   },
+   "top_groups": [
+    {
+     "n": "COLORADO DEMOCRATIC PARTY",
+     "amt": 17500.0
+    },
+    {
+     "n": "UFCW ACTIVE BALLOT CLUB EDUCATION FUND COLORADO SDC",
+     "amt": 7825.0
+    },
+    {
+     "n": "PUBLIC EDUCATION COMMITTEE",
+     "amt": 4000.0
+    },
+    {
+     "n": "BUILDING A STRONGER COLORADO",
+     "amt": 2500.0
+    },
+    {
+     "n": "JAVIER'S ECONOMIC JUSTICE FUND",
+     "amt": 1400.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MICHAEL DOUGHERTY",
+   "office": "Attorney General",
+   "district": null,
+   "committee": "MICHAEL FOR ATTORNEY GENERAL",
+   "committee_id": "20255048008",
+   "party": null,
+   "total": 983721.85,
+   "n_contrib": 7714,
+   "by_type": {
+    "individuals": 955684.59,
+    "pacs_orgs": 5987.26,
+    "party": 20500.0,
+    "self": 1550.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "COLORADO DEMOCRATIC PARTY",
+     "amt": 20500.0
+    },
+    {
+     "n": "JUDY AMABILE LEADERSHIP FUND",
+     "amt": 1450.0
+    },
+    {
+     "n": "ASSOCIATED GENERAL CONTRACTORS (AGC) COLORADO CONSTRUCTION ACTION COMMITTEE",
+     "amt": 1450.0
+    },
+    {
+     "n": "HANSEN LEADERSHIP FUND",
+     "amt": 1000.0
+    },
+    {
+     "n": "KAREN FOR CO LEADERSHIP PAC",
+     "amt": 725.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MICHAEL BENNET",
+   "office": "Governor",
+   "district": null,
+   "committee": "BENNET FOR GOVERNOR",
+   "committee_id": "20255048909",
+   "party": null,
+   "total": 5071972.01,
+   "n_contrib": 50660,
+   "by_type": {
+    "individuals": 4819514.21,
+    "pacs_orgs": 151396.68,
+    "party": 0.0,
+    "self": 4332.44,
+    "other": 96728.68
+   },
+   "top_groups": [
+    {
+     "n": "COLORADO APARTMENT ASSOCIATION SMALL DONOR COMMITTEE",
+     "amt": 15650.0
+    },
+    {
+     "n": "APARTMENT ASSOCIATION OF METRO DENVER SMALL DONOR COMMITTEE",
+     "amt": 15650.0
+    },
+    {
+     "n": "REALTOR SMALL DONOR COMMITTEE (RSDC)",
+     "amt": 15650.0
+    },
+    {
+     "n": "BUILDING A STRONGER COLORADO",
+     "amt": 15650.0
+    },
+    {
+     "n": "COLORADO TRIAL LAWYERS ASSOCIATION SMALL DONOR COMMITTEE (CTLA)",
+     "amt": 15650.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "VICTOR MARX",
+   "office": "Governor",
+   "district": null,
+   "committee": "VICTOR MARX FOR GOVERNOR",
+   "committee_id": "20255051136",
+   "party": null,
+   "total": 4456595.16,
+   "n_contrib": 56316,
+   "by_type": {
+    "individuals": 4410337.19,
+    "pacs_orgs": 24298.29,
+    "party": 8990.0,
+    "self": 3134.95,
+    "other": 9834.73
+   },
+   "top_groups": [
+    {
+     "n": "FREMONT COUNTY REPUBLICAN CENTRAL COMMITTEE",
+     "amt": 1500.0
+    },
+    {
+     "n": "CHAFFEE COUNTY REPUBLICAN CENTRAL COMMITTEE",
+     "amt": 1500.0
+    },
+    {
+     "n": "MOFFAT COUNTY REPUBLICAN CENTRAL COMMITTEE (MCRCC)",
+     "amt": 1000.0
+    },
+    {
+     "n": "ALAMOSA COUNTY REPUBLICAN PARTY",
+     "amt": 1000.0
+    },
+    {
+     "n": "PROWERS COUNTY REPUBLICAN PARTY",
+     "amt": 960.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "SCOTT BOTTOMS",
+   "office": "Governor",
+   "district": null,
+   "committee": "SCOTT BOTTOMS FOR GOVERNOR",
+   "committee_id": "20255047962",
+   "party": null,
+   "total": 267665.57,
+   "n_contrib": 2125,
+   "by_type": {
+    "individuals": 225186.26,
+    "pacs_orgs": 0.0,
+    "party": 8434.33,
+    "self": 32150.37,
+    "other": 1894.61
+   },
+   "top_groups": [
+    {
+     "n": "COLORADO REPUBLICAN COMMITTEE",
+     "amt": 6784.33
+    },
+    {
+     "n": "COLORADO SPRINGS REPUBLICAN PATRIOTS - SDC",
+     "amt": 1500.0
+    },
+    {
+     "n": "DENVER COUNTY REPUBLICAN CENTRAL COMMITTEE",
+     "amt": 100.0
+    },
+    {
+     "n": "GUNNISON COUNTY REPUBLICAN CENTRAL COMMITTEE",
+     "amt": 50.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JOHN L BROOKS",
+   "office": "Governor",
+   "district": null,
+   "committee": "BROOKS FOR COLORADO GOVERNOR",
+   "committee_id": "20255051119",
+   "party": null,
+   "total": 66219.23,
+   "n_contrib": 18,
+   "by_type": {
+    "individuals": 4548.8,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 61656.43,
+    "other": 14.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "CHRISTIAN ROBERT KOMOR",
+   "office": "Governor",
+   "district": null,
+   "committee": "COMMITTEE TO ELECT CHRISTIAN R KOMOR COLORADO GOVERNOR 2026",
+   "committee_id": "20265051544",
+   "party": null,
+   "total": 15868.02,
+   "n_contrib": 12,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 15868.02,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "WILLIAM WILL\" MCBRIDE\"",
+   "office": "Governor",
+   "district": null,
+   "committee": "WILL MCBRIDE FOR GOVERNOR",
+   "committee_id": "20255049755",
+   "party": null,
+   "total": 11876.36,
+   "n_contrib": 21,
+   "by_type": {
+    "individuals": 6550.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 5246.37,
+    "other": 79.99
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "ERIK MONROE UNDERWOOD",
+   "office": "Governor",
+   "district": null,
+   "committee": "UNDERWOOD FOR COLORADO GOVERNOR",
+   "committee_id": "20265052009",
+   "party": null,
+   "total": 6797.61,
+   "n_contrib": 15,
+   "by_type": {
+    "individuals": 900.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 1397.61,
+    "other": 4500.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "MARIA ORMS",
+   "office": "Governor",
+   "district": null,
+   "committee": "MARIA FOR COLORADO GOVERNOR",
+   "committee_id": "20265051483",
+   "party": null,
+   "total": 5609.56,
+   "n_contrib": 11,
+   "by_type": {
+    "individuals": 3000.0,
+    "pacs_orgs": 1996.27,
+    "party": 75.0,
+    "self": 538.29,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "WALTER MEDIA SOLUTIONS",
+     "amt": 1677.0
+    },
+    {
+     "n": "HOTELS.COM",
+     "amt": 267.0
+    },
+    {
+     "n": "FREMONT COUNTY REPUBLICAN CENTRAL COMMITTEE",
+     "amt": 75.0
+    },
+    {
+     "n": "VISTAPRINT",
+     "amt": 52.27
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JASON R CLARK",
+   "office": "Governor",
+   "district": null,
+   "committee": "COMMITTEE TO ELECT JASON R. CLARK GOVERNOR OF COLORADO",
+   "committee_id": "20105017082",
+   "party": null,
+   "total": 1711.0,
+   "n_contrib": 15,
+   "by_type": {
+    "individuals": 1711.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "GREG LOPEZ",
+   "office": "Governor",
+   "district": null,
+   "committee": "GREG LOPEZ FOR GOVERNOR",
+   "committee_id": "20195036764",
+   "party": null,
+   "total": 28.36,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 28.36,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "JON FREDERICK GRAY-GINSBERG",
+   "office": "Governor",
+   "district": null,
+   "committee": "U.S. COMMITTEE TO ELECT JON GRAY-GINSBERG AS COLORADO GOVERNOR 2026",
+   "committee_id": "20215040949",
+   "party": null,
+   "total": 5.21,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 5.21,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "CELESTE LANDRY",
+   "office": "Secretary of State",
+   "district": null,
+   "committee": "CELESTE LANDRY FOR SECRETARY OF STATE",
+   "committee_id": "20265051614",
+   "party": null,
+   "total": 49967.53,
+   "n_contrib": 349,
+   "by_type": {
+    "individuals": 49046.41,
+    "pacs_orgs": 0.0,
+    "party": 761.12,
+    "self": 60.0,
+    "other": 100.0
+   },
+   "top_groups": [
+    {
+     "n": "COLORADO FORWARD PARTY COMMITTEE",
+     "amt": 761.12
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JAMES (J.J.) J MCKINZIE",
+   "office": "Secretary of State",
+   "district": null,
+   "committee": "J.J. MCKINZIE FOR SECRETARY OF STATE 2026",
+   "committee_id": "20265051479",
+   "party": null,
+   "total": 1540.0,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 1440.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 100.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "ALEX ASTLEY",
+   "office": "Secretary of State",
+   "district": null,
+   "committee": "ALEX ASTLEY FOR SOS",
+   "committee_id": "20265052096",
+   "party": null,
+   "total": 694.99,
+   "n_contrib": 7,
+   "by_type": {
+    "individuals": 675.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 19.99
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "SEAN VADNEY",
+   "office": "Secretary of State",
+   "district": null,
+   "committee": "COMMITTEE TO ELECT SEAN VADNEY FOR COLORADO SECRETARY OF STATE",
+   "committee_id": "20265052210",
+   "party": null,
+   "total": 50.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 50.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "SAMUEL PATRICK VALERIANO III",
+   "office": "State House",
+   "district": null,
+   "committee": "SAM VALERIANO FOR STATE REPRESENTATIVE",
+   "committee_id": "20255049818",
+   "party": null,
+   "total": 2070.0,
+   "n_contrib": 20,
+   "by_type": {
+    "individuals": 1670.0,
+    "pacs_orgs": 300.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 100.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "CAREY MARIN",
+   "office": "State House",
+   "district": "2",
+   "committee": "CAREY MARIN FOR HOUSE DISTRICT 2",
+   "committee_id": "20265051943",
+   "party": null,
+   "total": 3174.4,
+   "n_contrib": 18,
+   "by_type": {
+    "individuals": 3174.4,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "GENA LARA OZOLS",
+   "office": "State House",
+   "district": "3",
+   "committee": "GENA OZOLS FOR HD3",
+   "committee_id": "20255048536",
+   "party": null,
+   "total": 95945.11,
+   "n_contrib": 884,
+   "by_type": {
+    "individuals": 61536.36,
+    "pacs_orgs": 32701.13,
+    "party": 281.09,
+    "self": 1131.53,
+    "other": 295.0
+   },
+   "top_groups": [
+    {
+     "n": "AMERICAN FEDERATION OF STATE, COUNTY & MUNICIPAL        EMPLOYEES",
+     "amt": 3100.0
+    },
+    {
+     "n": "BUILDING A STRONGER COLORADO",
+     "amt": 3100.0
+    },
+    {
+     "n": "COLORADO PROFESSIONAL FIRE FIGHTERS SMALL DONOR FUND",
+     "amt": 3000.0
+    },
+    {
+     "n": "COLORADO MEDICAL PAC (COMPAC)",
+     "amt": 2450.0
+    },
+    {
+     "n": "COLORADO AFL-CIO SMALL DONOR COMMITTEE (COLORADO AMERICAN FEDERATION OF LABOR & CONGRESS OF INDUSTRI",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MARLA F FERNANDEZ",
+   "office": "State House",
+   "district": "3",
+   "committee": "COMMITTEE TO ELECT MARLA FERNANDEZ FOR STATE LEGISLATURE HD3",
+   "committee_id": "20245047405",
+   "party": null,
+   "total": 193.98,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 193.98,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "JUSTINE LAUREN SANDOVAL",
+   "office": "State House",
+   "district": "5",
+   "committee": "JUSTINE SANDOVAL FOR HOUSE DISTRICT 5",
+   "committee_id": "20255051193",
+   "party": null,
+   "total": 41393.38,
+   "n_contrib": 399,
+   "by_type": {
+    "individuals": 26729.32,
+    "pacs_orgs": 12704.13,
+    "party": 0.0,
+    "self": 1059.93,
+    "other": 900.0
+   },
+   "top_groups": [
+    {
+     "n": "AMERICAN FEDERATION OF STATE, COUNTY & MUNICIPAL        EMPLOYEES",
+     "amt": 3100.0
+    },
+    {
+     "n": "JANE FONDA CLIMATE PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "UNITED FOOD AND COMMERCIAL WORKERS INTERNATIONAL UNION, AFL-CIO, CLC",
+     "amt": 2500.0
+    },
+    {
+     "n": "COPIC SMALL DONOR COMMITTEE",
+     "amt": 1000.0
+    },
+    {
+     "n": "CO AFL-C10 SMALL DONOR COMMITTEE",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JOHNNIE WESLEY JOHNSON",
+   "office": "State House",
+   "district": "5",
+   "committee": "JOHNNIE J 4 HD 5 COMMITTEE",
+   "committee_id": "20265052179",
+   "party": null,
+   "total": 100.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 100.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "RAED SALIH",
+   "office": "State House",
+   "district": "7",
+   "committee": "RAED SALIH FOR HOUSE DISTRICT 7",
+   "committee_id": "20265051539",
+   "party": null,
+   "total": 1060.16,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 50.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 1000.0,
+    "other": 10.16
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "SHARRON PETTIFORD",
+   "office": "State House",
+   "district": "8",
+   "committee": "PETTIFORD FOR HD8",
+   "committee_id": "20235045621",
+   "party": null,
+   "total": 37.26,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 37.26,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "HILLEARY WATERS",
+   "office": "State House",
+   "district": "8",
+   "committee": "HILLEARY FOR HD8",
+   "committee_id": "20225043073",
+   "party": null,
+   "total": 0.23,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.23
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "MIGUEL M MARTINEZ",
+   "office": "State House",
+   "district": "13",
+   "committee": "VOTE MIGUEL MARTINEZ HD-13",
+   "committee_id": "20255051127",
+   "party": null,
+   "total": 16894.93,
+   "n_contrib": 27,
+   "by_type": {
+    "individuals": 1590.0,
+    "pacs_orgs": 0.0,
+    "party": 3000.0,
+    "self": 12084.93,
+    "other": 220.0
+   },
+   "top_groups": [
+    {
+     "n": "CHAFFEE COUNTY REPUBLICAN CENTRAL COMMITTEE",
+     "amt": 1500.0
+    },
+    {
+     "n": "SUMMIT COUNTY REPUBLICAN CENTRAL COMMITTEE",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "TROY VANDERHULE",
+   "office": "State House",
+   "district": "14",
+   "committee": "VANDERHULE FOR HD14",
+   "committee_id": "20255051315",
+   "party": null,
+   "total": 2270.78,
+   "n_contrib": 14,
+   "by_type": {
+    "individuals": 2205.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 65.78,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "PRICELLA TIEGEN",
+   "office": "State House",
+   "district": "15",
+   "committee": "PRICELLA TIEGEN HD15",
+   "committee_id": "20255051140",
+   "party": null,
+   "total": 10162.91,
+   "n_contrib": 83,
+   "by_type": {
+    "individuals": 9712.91,
+    "pacs_orgs": 450.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "COLORADO'S MOUNTAIN PAC",
+     "amt": 450.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "DOUGLAS WADE JONES",
+   "office": "State House",
+   "district": "15",
+   "committee": "COMMITTEE TO ELECT DOUG JONES TO HOUSE DISTRICT 15",
+   "committee_id": "20265052063",
+   "party": null,
+   "total": 1354.04,
+   "n_contrib": 14,
+   "by_type": {
+    "individuals": 342.76,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 1011.28,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "SCOTT THOMAS BOTTOMS",
+   "office": "State House",
+   "district": "15",
+   "committee": "SCOTT BOTTOMS FOR HD15",
+   "committee_id": "20225042386",
+   "party": null,
+   "total": 250.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 250.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "JAMIE KOCH",
+   "office": "State House",
+   "district": "16",
+   "committee": "THE COMMITTEE TO ELECT JAMIE KOCH FOR HOUSE DISTRICT 16",
+   "committee_id": "20255051327",
+   "party": null,
+   "total": 2138.01,
+   "n_contrib": 35,
+   "by_type": {
+    "individuals": 2113.01,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 25.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "CHAUNCY JOHNSON",
+   "office": "State House",
+   "district": "17",
+   "committee": "CHAUNCY JOHNSON FOR HD-17",
+   "committee_id": "20255049754",
+   "party": null,
+   "total": 19174.81,
+   "n_contrib": 226,
+   "by_type": {
+    "individuals": 14944.9,
+    "pacs_orgs": 3400.0,
+    "party": 0.0,
+    "self": 25.0,
+    "other": 804.91
+   },
+   "top_groups": [
+    {
+     "n": "NEW ERA COLORADO ACTION FUND SMALL DONOR COMMITTEE",
+     "amt": 2500.0
+    },
+    {
+     "n": "ADVANCED STATE LEADERS COMMITTEE",
+     "amt": 450.0
+    },
+    {
+     "n": "WE WIN LEADERSHIP PAC",
+     "amt": 450.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "SHERREA ELLIOTT-STERLING",
+   "office": "State House",
+   "district": "17",
+   "committee": "STERLING FOR HD17",
+   "committee_id": "20265052350",
+   "party": null,
+   "total": 870.99,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 870.99,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "JAMES RICHARD BOELENS JR.",
+   "office": "State House",
+   "district": "18",
+   "committee": "JAMES FOR HD18",
+   "committee_id": "20265051756",
+   "party": null,
+   "total": 860.73,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 860.73,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "JILLAIRE MCMILLAN",
+   "office": "State House",
+   "district": "19",
+   "committee": "JILLAIRE FOR HD19",
+   "committee_id": "20255049768",
+   "party": null,
+   "total": 174908.78,
+   "n_contrib": 2038,
+   "by_type": {
+    "individuals": 88106.8,
+    "pacs_orgs": 62975.0,
+    "party": 23600.0,
+    "self": 0.0,
+    "other": 226.98
+   },
+   "top_groups": [
+    {
+     "n": "COLORADO DEMOCRATIC PARTY",
+     "amt": 16550.0
+    },
+    {
+     "n": "SAINT VRAIN VALLEY EDUCATION ASSOCIATION (SVVEA) FUND-SMALL DONOR COMMITTEE (SVVEA FUND-SMALL DONOR",
+     "amt": 6200.0
+    },
+    {
+     "n": "COLORADO AFL-CIO SMALL DONOR COMMITTEE (COLORADO AMERICAN FEDERATION OF LABOR & CONGRESS OF INDUSTRI",
+     "amt": 6000.0
+    },
+    {
+     "n": "VOICES FOR CHOICE SMALL DONOR COMMITTEE",
+     "amt": 5700.0
+    },
+    {
+     "n": "COLORADO PROFESSIONAL FIRE FIGHTERS SMALL DONOR FUND",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "DAN WOOG",
+   "office": "State House",
+   "district": "19",
+   "committee": "WOOG FOR HOUSE DISTRICT 19",
+   "committee_id": "20215041756",
+   "party": null,
+   "total": 114904.0,
+   "n_contrib": 274,
+   "by_type": {
+    "individuals": 40354.0,
+    "pacs_orgs": 61900.0,
+    "party": 12000.0,
+    "self": 0.0,
+    "other": 650.0
+   },
+   "top_groups": [
+    {
+     "n": "WELD COUNTY REPUBLICAN CENTRAL COMMITTEE",
+     "amt": 10000.0
+    },
+    {
+     "n": "APARTMENT ASSOCIATION OF METRO DENVER SMALL DONOR COMMITTEE",
+     "amt": 6200.0
+    },
+    {
+     "n": "COLORADO APARTMENT ASSOCIATION SMALL DONOR COMMITTEE",
+     "amt": 6200.0
+    },
+    {
+     "n": "REALTOR SMALL DONOR COMMITTEE (RSDC)",
+     "amt": 5000.0
+    },
+    {
+     "n": "COPIC SMALL DONOR COMMITTEE",
+     "amt": 4000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "ANIL K PESARAMELLI",
+   "office": "State House",
+   "district": "19",
+   "committee": "ANIL FOR HD19",
+   "committee_id": "20255049795",
+   "party": null,
+   "total": 109626.96,
+   "n_contrib": 250,
+   "by_type": {
+    "individuals": 33558.26,
+    "pacs_orgs": 4000.0,
+    "party": 68.7,
+    "self": 72000.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "UFCW LOCAL 7R ABC COMMITTEE",
+     "amt": 3100.0
+    },
+    {
+     "n": "FRIENDS OF JUNIE JOSEPH LEADERSHIP FUND",
+     "amt": 450.0
+    },
+    {
+     "n": "VOICES FOR COLORADO",
+     "amt": 450.0
+    },
+    {
+     "n": "COLORADO WORKING FAMILIES PARTY SMALL DONOR COMMITTEE",
+     "amt": 68.7
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "COLTON JONJAK PLAHN",
+   "office": "State House",
+   "district": "19",
+   "committee": "COLTON FOR HD19",
+   "committee_id": "20255049834",
+   "party": null,
+   "total": 24532.33,
+   "n_contrib": 207,
+   "by_type": {
+    "individuals": 16307.7,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 8224.63,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "ALEXANDER AFRICA",
+   "office": "State House",
+   "district": "21",
+   "committee": "ALEXANDER AFRICA FOR HD21",
+   "committee_id": "20265051580",
+   "party": null,
+   "total": 7327.07,
+   "n_contrib": 33,
+   "by_type": {
+    "individuals": 5334.45,
+    "pacs_orgs": 450.0,
+    "party": 0.0,
+    "self": 1542.62,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "VOICES FOR COLORADO",
+     "amt": 450.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "KENNETH GLEN DEGRAAF",
+   "office": "State House",
+   "district": "22",
+   "committee": "KEN DEGRAAF FOR HD-22",
+   "committee_id": "20225041872",
+   "party": null,
+   "total": 205.0,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 205.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "DANIEL CAMPANA",
+   "office": "State House",
+   "district": "22",
+   "committee": "COMMITTEE TO ELECT DANIEL CAMPANA FOR HD22",
+   "committee_id": "20245046945",
+   "party": null,
+   "total": 172.0,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 140.0,
+    "other": 32.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "ROSS METLER",
+   "office": "State House",
+   "district": "23",
+   "committee": "ROSS METLER FOR COLORADO HOUSE DISTRICT 23",
+   "committee_id": "20265052088",
+   "party": null,
+   "total": 5256.94,
+   "n_contrib": 49,
+   "by_type": {
+    "individuals": 5256.94,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "KRISTOPHER JOHNSON",
+   "office": "State House",
+   "district": "24",
+   "committee": "JOHNSON FOR HD24",
+   "committee_id": "20265051881",
+   "party": null,
+   "total": 10222.36,
+   "n_contrib": 91,
+   "by_type": {
+    "individuals": 8842.42,
+    "pacs_orgs": 0.0,
+    "party": 1045.99,
+    "self": 0.0,
+    "other": 333.95
+   },
+   "top_groups": [
+    {
+     "n": "COLORADO STATE REPRESENTATIVE DISTRICT 24 REPUBLICAN CENTRAL COMMITTEE",
+     "amt": 1045.99
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "KEVIN BROWN",
+   "office": "State House",
+   "district": "25",
+   "committee": "KEVIN BROWN FOR HOUSE DISTRICT 25",
+   "committee_id": "20265051675",
+   "party": null,
+   "total": 3324.39,
+   "n_contrib": 44,
+   "by_type": {
+    "individuals": 2485.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 839.39,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "JAMES DAVID KELLOGG",
+   "office": "State House",
+   "district": "26",
+   "committee": "KELLOGG  FOR HD26",
+   "committee_id": "20265052025",
+   "party": null,
+   "total": 16754.92,
+   "n_contrib": 52,
+   "by_type": {
+    "individuals": 7038.04,
+    "pacs_orgs": 0.0,
+    "party": 9225.0,
+    "self": 491.88,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "ROUTT COUNTY REPUBLICAN CENTRAL COMMITTEE",
+     "amt": 4000.0
+    },
+    {
+     "n": "MOFFAT COUNTY REPUBLICAN CENTRAL COMMITTEE (MCRCC)",
+     "amt": 2500.0
+    },
+    {
+     "n": "RIO BLANCO COUNTY REPUBLICANS",
+     "amt": 1500.0
+    },
+    {
+     "n": "EAGLE COUNTY REPUBLICANS (ECR, ECRCC)",
+     "amt": 1225.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "ERIC BODENSTAB",
+   "office": "State House",
+   "district": "27",
+   "committee": "ERIC FOR HD 27",
+   "committee_id": "20265051839",
+   "party": null,
+   "total": 7710.0,
+   "n_contrib": 25,
+   "by_type": {
+    "individuals": 3040.0,
+    "pacs_orgs": 0.0,
+    "party": 4600.0,
+    "self": 0.0,
+    "other": 70.0
+   },
+   "top_groups": [
+    {
+     "n": "JEFFERSON COUNTY REPUBLICAN CENTRAL COMMITTEE",
+     "amt": 4600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "FREDERICK ALFRED JR.",
+   "office": "State House",
+   "district": "32",
+   "committee": "FRED FOR HD 32",
+   "committee_id": "20255047986",
+   "party": null,
+   "total": 4606.7,
+   "n_contrib": 22,
+   "by_type": {
+    "individuals": 3950.0,
+    "pacs_orgs": 656.7,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "PUTTING COLORADO FIRST",
+     "amt": 450.0
+    },
+    {
+     "n": "FRIENDS OF FREDERICK ALFRED JR",
+     "amt": 206.7
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "DAMON SCORDO",
+   "office": "State House",
+   "district": "32",
+   "committee": "DAMON FOR HD32",
+   "committee_id": "20265051928",
+   "party": null,
+   "total": 2230.64,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 2230.64,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "MICHELLE DEON LEE",
+   "office": "State House",
+   "district": "32",
+   "committee": "MICHELLE D. LEE FOR HD 32",
+   "committee_id": "20265051914",
+   "party": null,
+   "total": 850.0,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 850.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "NATHAN JIREH JORGENSEN",
+   "office": "State House",
+   "district": "33",
+   "committee": "NATE FOR HD33",
+   "committee_id": "20265052029",
+   "party": null,
+   "total": 15652.0,
+   "n_contrib": 90,
+   "by_type": {
+    "individuals": 15597.16,
+    "pacs_orgs": 54.84,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "PSQ",
+     "amt": 54.84
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JAMES MARSH-HOLSCHEN",
+   "office": "State House",
+   "district": "33",
+   "committee": "JAMES FOR HD33",
+   "committee_id": "20255050642",
+   "party": null,
+   "total": 10296.07,
+   "n_contrib": 81,
+   "by_type": {
+    "individuals": 10175.26,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 120.81
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "MICHAEL J CARTER",
+   "office": "State House",
+   "district": "36",
+   "committee": "TO ELECT MICHAEL CARTER TO COLORADO STATE HOUSE DISTRICT 36",
+   "committee_id": "20225044205",
+   "party": null,
+   "total": 78071.0,
+   "n_contrib": 242,
+   "by_type": {
+    "individuals": 27646.0,
+    "pacs_orgs": 50075.0,
+    "party": 350.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "COLORADO APARTMENT ASSOCIATION SMALL DONOR COMMITTEE",
+     "amt": 6200.0
+    },
+    {
+     "n": "APARTMENT ASSOCIATION OF METRO DENVER SMALL DONOR COMMITTEE",
+     "amt": 5200.0
+    },
+    {
+     "n": "COLORADO PROFESSIONAL FIRE FIGHTERS SMALL DONOR FUND",
+     "amt": 5000.0
+    },
+    {
+     "n": "BUILDING A STRONGER COLORADO, SPONSORED BY WESTERN STATES REGIONAL COUNCIL OF CARPENTERS",
+     "amt": 3100.0
+    },
+    {
+     "n": "COLORADO MEDICAL SOCIETY SMALL DONOR COMMITTEE",
+     "amt": 3000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BRIENNA PARSONS",
+   "office": "State House",
+   "district": "36",
+   "committee": "HD36 WORKING FAMILIES FUND BY THE CAMPAIGN TO ELECT BRIENNA PARSONS",
+   "committee_id": "20255051210",
+   "party": null,
+   "total": 364.0,
+   "n_contrib": 9,
+   "by_type": {
+    "individuals": 200.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 122.0,
+    "other": 42.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "CHRISTIAN SHANE SCHILDER",
+   "office": "State House",
+   "district": "39",
+   "committee": "CHRISTIAN SCHILDER FOR HD39",
+   "committee_id": "20255051243",
+   "party": null,
+   "total": 17074.95,
+   "n_contrib": 267,
+   "by_type": {
+    "individuals": 16604.79,
+    "pacs_orgs": 0.03,
+    "party": 0.0,
+    "self": 450.0,
+    "other": 20.13
+   },
+   "top_groups": [
+    {
+     "n": "ACT BLUE",
+     "amt": 0.03
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BRANDI LAW BRADLEY",
+   "office": "State House",
+   "district": "39",
+   "committee": "BRANDI BRADLEY FOR COLORADO HOUSE DISTRICT 39",
+   "committee_id": "20225041985",
+   "party": null,
+   "total": 10125.0,
+   "n_contrib": 51,
+   "by_type": {
+    "individuals": 8350.0,
+    "pacs_orgs": 1775.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "THE CIGNA GROUP EMPLOYEE POLITICAL ACTION COMMITTEE",
+     "amt": 450.0
+    },
+    {
+     "n": "COLORADO CHIROPRACTIC PAC (CCA, CC-PAC)",
+     "amt": 450.0
+    },
+    {
+     "n": "ASSOCIATED COLLECTION AGENCIES PAC",
+     "amt": 450.0
+    },
+    {
+     "n": "ELEVANCE HEALTH, INC. POLITICAL ACTION COMMITTEE (ELEVANCE HEALTH PAC)",
+     "amt": 225.0
+    },
+    {
+     "n": "ROCKY MOUNTAIN GUN OWNERS PAC",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "ERIC BRODY",
+   "office": "State House",
+   "district": "39",
+   "committee": "BRODY FOR COLORADO HD39",
+   "committee_id": "20225043059",
+   "party": null,
+   "total": 620.41,
+   "n_contrib": 8,
+   "by_type": {
+    "individuals": 167.74,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 452.67,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "RICHARD EGAN BOWNESS",
+   "office": "State House",
+   "district": "44",
+   "committee": "RICHARD BOWNESS FOR HD44",
+   "committee_id": "20265052193",
+   "party": null,
+   "total": 5549.05,
+   "n_contrib": 54,
+   "by_type": {
+    "individuals": 3699.05,
+    "pacs_orgs": 450.0,
+    "party": 500.0,
+    "self": 900.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "DOUGLAS COUNTY DEMOCRATIC PARTY",
+     "amt": 500.0
+    },
+    {
+     "n": "ANDREW FOR COLORADO LEADERSHIP FUND",
+     "amt": 450.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "TY WINTER",
+   "office": "State House",
+   "district": "47",
+   "committee": "WINTER FOR HD47",
+   "committee_id": "20215041797",
+   "party": null,
+   "total": 138358.07,
+   "n_contrib": 464,
+   "by_type": {
+    "individuals": 73605.09,
+    "pacs_orgs": 44725.0,
+    "party": 19350.0,
+    "self": 0.0,
+    "other": 677.98
+   },
+   "top_groups": [
+    {
+     "n": "LAS ANIMAS COUNTY REPUBLICAN PARTY",
+     "amt": 11850.0
+    },
+    {
+     "n": "COLORADO APARTMENT ASSOCIATION SMALL DONOR COMMITTEE",
+     "amt": 6200.0
+    },
+    {
+     "n": "REALTOR SMALL DONOR COMMITTEE (RSDC)",
+     "amt": 6200.0
+    },
+    {
+     "n": "JEFFERSON COUNTY REPUBLICAN CENTRAL COMMITTEE",
+     "amt": 4000.0
+    },
+    {
+     "n": "SMART-TRANSPORTATION DIVISION SDC",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "CARLOS BARRON",
+   "office": "State House",
+   "district": "48",
+   "committee": "CARLOS FOR HD 48",
+   "committee_id": "20235046662",
+   "party": null,
+   "total": 41231.42,
+   "n_contrib": 98,
+   "by_type": {
+    "individuals": 10431.42,
+    "pacs_orgs": 30350.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 450.0
+   },
+   "top_groups": [
+    {
+     "n": "APARTMENT ASSOCIATION OF METRO DENVER SMALL DONOR COMMITTEE",
+     "amt": 3100.0
+    },
+    {
+     "n": "COLORADO MEDICAL SOCIETY SMALL DONOR COMMITTEE",
+     "amt": 3000.0
+    },
+    {
+     "n": "HEALTHIER COLORADO SMALL DONOR COMMITTEE",
+     "amt": 2000.0
+    },
+    {
+     "n": "COLORADO DENTAL SMALL DONOR COMMITTEE",
+     "amt": 2000.0
+    },
+    {
+     "n": "REALTOR SMALL DONOR COMMITTEE (RSDC)",
+     "amt": 1550.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "DEZ PACKARD",
+   "office": "State House",
+   "district": "48",
+   "committee": "DEZ PACKARD FOR COLORADO HOUSE DISTRICT 48",
+   "committee_id": "20265052027",
+   "party": null,
+   "total": 9059.03,
+   "n_contrib": 86,
+   "by_type": {
+    "individuals": 5978.45,
+    "pacs_orgs": 1200.0,
+    "party": 1850.0,
+    "self": 0.0,
+    "other": 30.58
+   },
+   "top_groups": [
+    {
+     "n": "WELD COUNTY DEMOCRATIC PARTY",
+     "amt": 1000.0
+    },
+    {
+     "n": "ADAMS COUNTY DEMOCRATIC PARTY (A.C.D.C.C)",
+     "amt": 850.0
+    },
+    {
+     "n": "UNITED FOOD & COMMERCIAL WORKERS LOCAL NO. 7",
+     "amt": 500.0
+    },
+    {
+     "n": "BRIGHTON EDUCATION ASSOCIATION",
+     "amt": 450.0
+    },
+    {
+     "n": "TEAMSTERS LOCAL UNION NO. 455",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "TOMMY BUTLER",
+   "office": "State House",
+   "district": "50",
+   "committee": "BUTLER FOR HD50",
+   "committee_id": "20255051158",
+   "party": null,
+   "total": 139443.25,
+   "n_contrib": 586,
+   "by_type": {
+    "individuals": 52518.25,
+    "pacs_orgs": 64925.0,
+    "party": 22000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "COLORADO DEMOCRATIC PARTY",
+     "amt": 19050.0
+    },
+    {
+     "n": "BUILDING A STRONGER COLORADO",
+     "amt": 6200.0
+    },
+    {
+     "n": "COLORADO AFL-CIO SMALL DONOR COMMITTEE (COLORADO AMERICAN FEDERATION OF LABOR & CONGRESS OF INDUSTRI",
+     "amt": 6000.0
+    },
+    {
+     "n": "COLORADO WINS SDC",
+     "amt": 6000.0
+    },
+    {
+     "n": "COLORADO PROFESSIONAL FIRE FIGHTERS SMALL DONOR FUND",
+     "amt": 4000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JERRY HARVEY",
+   "office": "State House",
+   "district": "50",
+   "committee": "JERRY HARVEY FOR HOUSE DISTRICT 50",
+   "committee_id": "20255050955",
+   "party": null,
+   "total": 6987.85,
+   "n_contrib": 43,
+   "by_type": {
+    "individuals": 4790.0,
+    "pacs_orgs": 225.0,
+    "party": 0.0,
+    "self": 1972.85,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "CHERYL ARAGON CONSULTING",
+     "amt": 225.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "NANCY RUMFELT",
+   "office": "State House",
+   "district": "51",
+   "committee": "NANCY FOR HD51",
+   "committee_id": "20265051885",
+   "party": null,
+   "total": 18537.78,
+   "n_contrib": 124,
+   "by_type": {
+    "individuals": 14695.02,
+    "pacs_orgs": 3550.0,
+    "party": 0.0,
+    "self": 152.82,
+    "other": 139.94
+   },
+   "top_groups": [
+    {
+     "n": "ROCKY MOUNTAIN GUN OWNERS POLITICAL ACTION COMMITTEE (RMGO PAC)",
+     "amt": 3100.0
+    },
+    {
+     "n": "OPERATION 1776 INC",
+     "amt": 450.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JASON BIAS",
+   "office": "State House",
+   "district": "54",
+   "committee": "JASON BIAS FOR HOUSE DISTRICT 54",
+   "committee_id": "20255050654",
+   "party": null,
+   "total": 40111.58,
+   "n_contrib": 195,
+   "by_type": {
+    "individuals": 23588.74,
+    "pacs_orgs": 14455.0,
+    "party": 1000.0,
+    "self": 1067.84,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "ROCKY MOUNTAIN GUN OWNERS POLITICAL ACTION COMMITTEE (RMGO PAC)",
+     "amt": 3300.0
+    },
+    {
+     "n": "DELTA COUNTY REPUBLICAN CENTRAL COMMITTEE",
+     "amt": 500.0
+    },
+    {
+     "n": "MESA COUNTY REPUBLICAN PARTY",
+     "amt": 500.0
+    },
+    {
+     "n": "BECAUSE EVERY PICTURE TELLS A STORY LLC",
+     "amt": 450.0
+    },
+    {
+     "n": "COLORADO CHAMBER POLITICAL ACTION COMMITTEE",
+     "amt": 450.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JOHN MERRICK TAGGART JR.",
+   "office": "State House",
+   "district": "55",
+   "committee": "TAGGART FOR HOUSE DISTRICT 55",
+   "committee_id": "20225041871",
+   "party": null,
+   "total": 62720.0,
+   "n_contrib": 152,
+   "by_type": {
+    "individuals": 26420.0,
+    "pacs_orgs": 35800.0,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "REALTOR SMALL DONOR COMMITTEE (RSDC)",
+     "amt": 6200.0
+    },
+    {
+     "n": "COPIC SMALL DONOR COMMITTEE",
+     "amt": 4550.0
+    },
+    {
+     "n": "APARTMENT ASSOCIATION OF METRO DENVER SMALL DONOR COMMITTEE",
+     "amt": 3100.0
+    },
+    {
+     "n": "HEALTHIER COLORADO SMALL DONOR COMMITTEE",
+     "amt": 2000.0
+    },
+    {
+     "n": "COLORADO DENTAL SMALL DONOR COMMITTEE",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "CHRISTOPHER ALAN RICHARDSON",
+   "office": "State House",
+   "district": "56",
+   "committee": "COMMITTEE TO ELECT RICHARDSON FOR HOUSE DISTRICT 56",
+   "committee_id": "20245047180",
+   "party": null,
+   "total": 33430.73,
+   "n_contrib": 110,
+   "by_type": {
+    "individuals": 11934.0,
+    "pacs_orgs": 21100.0,
+    "party": 0.0,
+    "self": 396.73,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "REALTOR SMALL DONOR COMMITTEE (RSDC)",
+     "amt": 3100.0
+    },
+    {
+     "n": "COPIC SMALL DONOR COMMITTEE",
+     "amt": 2000.0
+    },
+    {
+     "n": "COLORADO MEDICAL SOCIETY SMALL DONOR COMMITTEE",
+     "amt": 2000.0
+    },
+    {
+     "n": "HEALTHIER COLORADO SMALL DONOR COMMITTEE",
+     "amt": 1000.0
+    },
+    {
+     "n": "COLORADO INDEPENDENTS PAC (COINPAC)",
+     "amt": 450.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "RUSSELL A ANDREWS",
+   "office": "State House",
+   "district": "57",
+   "committee": "RUSS FOR HD 57",
+   "committee_id": "20265051767",
+   "party": null,
+   "total": 29153.35,
+   "n_contrib": 76,
+   "by_type": {
+    "individuals": 20450.0,
+    "pacs_orgs": 675.0,
+    "party": 4000.0,
+    "self": 4028.35,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "GARFIELD COUNTY REPUBLICAN CENTRAL COMMITTEE",
+     "amt": 4000.0
+    },
+    {
+     "n": "CALDWELL LEADERSHIP PAC",
+     "amt": 450.0
+    },
+    {
+     "n": "TAKE COLO BACK POLITICAL COMM",
+     "amt": 225.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "ROBERT ALEC LINDEMAN",
+   "office": "State House",
+   "district": "58",
+   "committee": "LINDEMAN FOR HD58",
+   "committee_id": "20265052253",
+   "party": null,
+   "total": 9444.86,
+   "n_contrib": 81,
+   "by_type": {
+    "individuals": 9404.38,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 40.48
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "MICHELLE GRAY",
+   "office": "State House",
+   "district": "60",
+   "committee": "GRAY FOR HD 60",
+   "committee_id": "20255049904",
+   "party": null,
+   "total": 31182.29,
+   "n_contrib": 268,
+   "by_type": {
+    "individuals": 15230.56,
+    "pacs_orgs": 6025.0,
+    "party": 0.0,
+    "self": 6242.77,
+    "other": 3683.96
+   },
+   "top_groups": [
+    {
+     "n": "REALTOR SMALL DONOR COMMITTEE (RSDC)",
+     "amt": 3100.0
+    },
+    {
+     "n": "PUTTING COLORADO FIRST",
+     "amt": 450.0
+    },
+    {
+     "n": "COMMITTEE FOR THE AMERICAN DREAM",
+     "amt": 450.0
+    },
+    {
+     "n": "COLORADO CHAMBER POLITICAL ACTION COMMITTEE",
+     "amt": 450.0
+    },
+    {
+     "n": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION COLORADO POLITICAL ACTION COMMITTEE",
+     "amt": 450.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "KATHRYN KESTER GREEN",
+   "office": "State House",
+   "district": "60",
+   "committee": "GREEN-HD60 (KATHRYN GREEN FOR COLORADO HOUSE DISTRICT 60)",
+   "committee_id": "20225043359",
+   "party": null,
+   "total": 1200.0,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 200.0,
+    "pacs_orgs": 0.0,
+    "party": 1000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "FREMONT COUNTY DEMOCRATIC PARTY",
+     "amt": 500.0
+    },
+    {
+     "n": "CHAFFEE COUNTY DEMOCRATS",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "STEVEN F RODRIGUEZ",
+   "office": "State House",
+   "district": "62",
+   "committee": "RODRIGUEZ FOR HD62",
+   "committee_id": "20265052032",
+   "party": null,
+   "total": 1750.0,
+   "n_contrib": 8,
+   "by_type": {
+    "individuals": 525.0,
+    "pacs_orgs": 0.0,
+    "party": 1225.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "ALAMOSA COUNTY REPUBLICAN PARTY",
+     "amt": 1000.0
+    },
+    {
+     "n": "RIO GRANDE COUNTY REPUBLICAN CENTRAL COMMITTEE",
+     "amt": 225.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "DONALD LUKE VERMILLION",
+   "office": "State House",
+   "district": "62",
+   "committee": "DONALD VERMILLION FOR HD 62",
+   "committee_id": "20265052391",
+   "party": null,
+   "total": 1640.65,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 225.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 1415.65,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "EVANS AUDEN GONZALEZ",
+   "office": "State House",
+   "district": "62",
+   "committee": "GONZALEZ FOR HD62",
+   "committee_id": "20265051732",
+   "party": null,
+   "total": 872.0,
+   "n_contrib": 16,
+   "by_type": {
+    "individuals": 772.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 100.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "SCOTT SLAUGH",
+   "office": "State House",
+   "district": "64",
+   "committee": "SCOTT FOR HD 64",
+   "committee_id": "20255049753",
+   "party": null,
+   "total": 23517.22,
+   "n_contrib": 70,
+   "by_type": {
+    "individuals": 7872.0,
+    "pacs_orgs": 14225.0,
+    "party": 1420.22,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "COLORADO APARTMENT ASSOCIATION SMALL DONOR COMMITTEE",
+     "amt": 3100.0
+    },
+    {
+     "n": "COLORADO MEDICAL SOCIETY SMALL DONOR COMMITTEE",
+     "amt": 3000.0
+    },
+    {
+     "n": "REALTOR SMALL DONOR COMMITTEE (RSDC)",
+     "amt": 1550.0
+    },
+    {
+     "n": "LARIMER COUNTY REPUBLICAN PARTY (LCRP)",
+     "amt": 1420.22
+    },
+    {
+     "n": "COLORADO STRONG POLITICAL COMMITTEE",
+     "amt": 450.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "RYAN ARMAGOST",
+   "office": "State House",
+   "district": "64",
+   "committee": "ARMAGOST FOR HD64",
+   "committee_id": "20215041804",
+   "party": null,
+   "total": 1700.0,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 200.0,
+    "pacs_orgs": 450.0,
+    "party": 0.0,
+    "self": 600.0,
+    "other": 450.0
+   },
+   "top_groups": [
+    {
+     "n": "ROSE PAC",
+     "amt": 450.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "COLLEEN WHITLOW",
+   "office": "State House",
+   "district": "64",
+   "committee": "COLLEEN WHITLOW FOR HD64",
+   "committee_id": "20265051697",
+   "party": null,
+   "total": 1139.36,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 250.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 889.36,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "LORI GARCIA SANDER",
+   "office": "State House",
+   "district": "65",
+   "committee": "LORI GARCIA SANDER FOR HD 65",
+   "committee_id": "20245046818",
+   "party": null,
+   "total": 30050.0,
+   "n_contrib": 89,
+   "by_type": {
+    "individuals": 13825.0,
+    "pacs_orgs": 16225.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "APARTMENT ASSOCIATION OF METRO DENVER SMALL DONOR COMMITTEE",
+     "amt": 3100.0
+    },
+    {
+     "n": "REALTOR SMALL DONOR COMMITTEE (RSDC)",
+     "amt": 1550.0
+    },
+    {
+     "n": "COLORADO MEDICAL SOCIETY SMALL DONOR COMMITTEE",
+     "amt": 1500.0
+    },
+    {
+     "n": "GLAXOSMITHKLINE LLC PAC (GSK PAC)",
+     "amt": 450.0
+    },
+    {
+     "n": "PUTTING COLORADO FIRST",
+     "amt": 450.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JOHN CARSON",
+   "office": "State Senate",
+   "district": null,
+   "committee": "CARSON FOR STATE SENATE",
+   "committee_id": "20255047948",
+   "party": null,
+   "total": 151020.35,
+   "n_contrib": 424,
+   "by_type": {
+    "individuals": 67507.5,
+    "pacs_orgs": 77900.0,
+    "party": 1000.0,
+    "self": 4612.85,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "APARTMENT ASSOCIATION OF METRO DENVER SMALL DONOR COMMITTEE",
+     "amt": 6200.0
+    },
+    {
+     "n": "REALTOR SMALL DONOR COMMITTEE (RSDC)",
+     "amt": 6200.0
+    },
+    {
+     "n": "COLORADO STATE SHOOTING ASSOCIATION SMALL DONOR COMMITTEE",
+     "amt": 6200.0
+    },
+    {
+     "n": "COLORADO MEDICAL SOCIETY SMALL DONOR COMMITTEE",
+     "amt": 6000.0
+    },
+    {
+     "n": "COPIC SMALL DONOR COMMITTEE",
+     "amt": 4000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BYRON PELTON",
+   "office": "State Senate",
+   "district": null,
+   "committee": "PELTON FOR STATE SENATE",
+   "committee_id": "20225041870",
+   "party": null,
+   "total": 44042.5,
+   "n_contrib": 111,
+   "by_type": {
+    "individuals": 16392.5,
+    "pacs_orgs": 27650.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "APARTMENT ASSOCIATION OF METRO DENVER SMALL DONOR COMMITTEE",
+     "amt": 3100.0
+    },
+    {
+     "n": "REALTOR SMALL DONOR COMMITTEE (RSDC)",
+     "amt": 3100.0
+    },
+    {
+     "n": "COPIC SMALL DONOR COMMITTEE",
+     "amt": 2000.0
+    },
+    {
+     "n": "COLORADO STATE FRATERNAL ORDER OF POLICE SMALL DONOR COMMITTEE (FOP)",
+     "amt": 1500.0
+    },
+    {
+     "n": "COLORADO MEDICAL SOCIETY SMALL DONOR COMMITTEE",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "SCOTT BRIGHT",
+   "office": "State Senate",
+   "district": null,
+   "committee": "SCOTT BRIGHT FOR SENATE",
+   "committee_id": "20235046122",
+   "party": null,
+   "total": 4770.0,
+   "n_contrib": 18,
+   "by_type": {
+    "individuals": 1470.0,
+    "pacs_orgs": 3300.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "COLORADO ACADEMY OF FAMILY PHYSICIANS POLITICAL COMMITTEE",
+     "amt": 450.0
+    },
+    {
+     "n": "COLORADO FARM BUREAU POLITICAL COMMITTEE",
+     "amt": 450.0
+    },
+    {
+     "n": "JPMORGAN CHASE & CO. PAC",
+     "amt": 450.0
+    },
+    {
+     "n": "STATE FARM FEDERAL PAC",
+     "amt": 450.0
+    },
+    {
+     "n": "LAND TITLE ASSOC OF CO PAC  (LTAC PAC)",
+     "amt": 400.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "LARRY G. LISTON",
+   "office": "State Senate",
+   "district": null,
+   "committee": "FRIENDS OF LARRY LISTON FOR SENATE",
+   "committee_id": "20195036766",
+   "party": null,
+   "total": 2800.0,
+   "n_contrib": 7,
+   "by_type": {
+    "individuals": 1900.0,
+    "pacs_orgs": 900.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "APARTMENT ASSOCIATION OF METRO DENVER POLITICAL COMMITTEE",
+     "amt": 450.0
+    },
+    {
+     "n": "ONEOK INC. EMPLOYEE POLITICAL ACTION COMMITTEE",
+     "amt": 450.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BARBARA KIRKMEYER",
+   "office": "State Senate",
+   "district": null,
+   "committee": "COMMITTEE TO ELECT BARBARA KIRKMEYER TO STATE SENATE",
+   "committee_id": "20195036481",
+   "party": null,
+   "total": 1515.0,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 15.0,
+    "pacs_orgs": 1500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "DELOITTE POLITICAL ACTION COMMITTEE",
+     "amt": 450.0
+    },
+    {
+     "n": "LODGEPAC",
+     "amt": 450.0
+    },
+    {
+     "n": "GLAXOSMITHKLINE LLC PAC (GSK PAC)",
+     "amt": 450.0
+    },
+    {
+     "n": "COLORADO ASSOCIATION OF NATUROPATHIC DOCTORS SMALL DONOR COMMITTEE (COANDSDC)",
+     "amt": 150.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "SYDNNIA WULFF",
+   "office": "State Senate",
+   "district": null,
+   "committee": "SYDNNIA WULFF FOR COLORADO SENATE",
+   "committee_id": "20265052184",
+   "party": null,
+   "total": 775.0,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 175.0,
+    "pacs_orgs": 0.0,
+    "party": 600.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "DENVER COUNTY REPUBLICAN CENTRAL COMMITTEE",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JAMIE SUE JEFFERY",
+   "office": "State Senate",
+   "district": "1",
+   "committee": "JAMIE JEFFERY FOR SD1",
+   "committee_id": "20265051977",
+   "party": null,
+   "total": 10144.44,
+   "n_contrib": 102,
+   "by_type": {
+    "individuals": 5732.26,
+    "pacs_orgs": 1875.0,
+    "party": 1750.0,
+    "self": 50.0,
+    "other": 737.18
+   },
+   "top_groups": [
+    {
+     "n": "WELD COUNTY DEMOCRATIC PARTY",
+     "amt": 1000.0
+    },
+    {
+     "n": "TEAMSTERS LOCAL UNION NO. 455 SMALL DONOR FUND",
+     "amt": 500.0
+    },
+    {
+     "n": "UFCW LOCAL 7 POLITICAL COMMITTEE",
+     "amt": 500.0
+    },
+    {
+     "n": "AMERICAN DREAM FOR ALL PAC",
+     "amt": 450.0
+    },
+    {
+     "n": "MORGAN COUNTY DEMOCRATIC CENTRAL COMMITTEE",
+     "amt": 450.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "TAYLOR VOSS",
+   "office": "State Senate",
+   "district": "3",
+   "committee": "TAYLOR VOSS FOR STATE SENATE DISTRICT 3",
+   "committee_id": "20255049797",
+   "party": null,
+   "total": 49298.57,
+   "n_contrib": 247,
+   "by_type": {
+    "individuals": 38312.0,
+    "pacs_orgs": 5125.0,
+    "party": 5320.54,
+    "self": 541.03,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "COLORADO DEMOCRATIC PARTY",
+     "amt": 5320.54
+    },
+    {
+     "n": "AMERICAN FEDERATION OF STATE, COUNTY AND MUNICIPAL EMPLOYEES",
+     "amt": 3100.0
+    },
+    {
+     "n": "COLORADO CHAMBER POLITICAL ACTION COMMITTEE",
+     "amt": 450.0
+    },
+    {
+     "n": "COLORADO CREDIT UNION POLITICAL ACTION COMMITTEE",
+     "amt": 450.0
+    },
+    {
+     "n": "COLORADO ADVOCATES FOR RURAL ELECTRIFICATION",
+     "amt": 450.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "NICOLAS LIVINGSTON",
+   "office": "State Senate",
+   "district": "4",
+   "committee": "LIVINGSTON FOR COLORADO SENATE DISTRICT 4",
+   "committee_id": "20265051738",
+   "party": null,
+   "total": 218.87,
+   "n_contrib": 7,
+   "by_type": {
+    "individuals": 118.87,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 100.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "WILLIAM DELANO MOSES III",
+   "office": "State Senate",
+   "district": "9",
+   "committee": "COMMITTEE TO ELECT WILLIAM D. MOSES, III SENATOR FOR SD-9",
+   "committee_id": "20265051993",
+   "party": null,
+   "total": 3027.38,
+   "n_contrib": 28,
+   "by_type": {
+    "individuals": 1741.43,
+    "pacs_orgs": 1035.95,
+    "party": 250.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "EL PASO COUNTY DEMOCRATIC PARTY",
+     "amt": 250.0
+    },
+    {
+     "n": "SHEET METAL WORKERS #9",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "LEVON BLAIR STILSON",
+   "office": "State Senate",
+   "district": "11",
+   "committee": "STILSON FOR SENATE DISTRICT 11",
+   "committee_id": "20265051473",
+   "party": null,
+   "total": 25940.38,
+   "n_contrib": 111,
+   "by_type": {
+    "individuals": 9135.38,
+    "pacs_orgs": 11350.0,
+    "party": 750.0,
+    "self": 4625.0,
+    "other": 80.0
+   },
+   "top_groups": [
+    {
+     "n": "COLORADO STATE SHOOTING ASSOCIATION SMALL DONOR COMMITTEE",
+     "amt": 2000.0
+    },
+    {
+     "n": "COLORADANS FOR COLORADO",
+     "amt": 1500.0
+    },
+    {
+     "n": "COLORADANS FOR WESTERN VALUES LEADERSHIP PAC",
+     "amt": 900.0
+    },
+    {
+     "n": "RURAL LIBERTY POLITICAL ACTION COMMITTEE",
+     "amt": 900.0
+    },
+    {
+     "n": "FRIZELL LEADERSHIP PAC",
+     "amt": 900.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MARK TISDALE",
+   "office": "State Senate",
+   "district": "11",
+   "committee": "MARK TISDALE FOR SENATE DISTRICT 11",
+   "committee_id": "20265051535",
+   "party": null,
+   "total": 450.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 450.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "JOHN B COOKE III",
+   "office": "State Senate",
+   "district": "13",
+   "committee": "COMMITTEE TO ELECT COOKE FOR COLORADO SD13",
+   "committee_id": "20135025559",
+   "party": null,
+   "total": 0.43,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.43,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "US BANK",
+     "amt": 0.43
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JUDY AMABILE",
+   "office": "State Senate",
+   "district": "18",
+   "committee": "ELECT JUDY AMABILE SD-18",
+   "committee_id": "20235044273",
+   "party": null,
+   "total": 10870.0,
+   "n_contrib": 38,
+   "by_type": {
+    "individuals": 3610.0,
+    "pacs_orgs": 6850.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 410.0
+   },
+   "top_groups": [
+    {
+     "n": "APARTMENT ASSOCIATION OF METRO DENVER SMALL DONOR COMMITTEE",
+     "amt": 3100.0
+    },
+    {
+     "n": "COPIC SMALL DONOR COMMITTEE",
+     "amt": 2000.0
+    },
+    {
+     "n": "APARTMENT ASSOCIATION OF METRO DENVER",
+     "amt": 450.0
+    },
+    {
+     "n": "FRIENDS OF COLORADO HOSPITALS (F/K/A HOSPITALS EXPRESS LEGISLATIVE PREFERENCE)",
+     "amt": 450.0
+    },
+    {
+     "n": "COLORADO ENERGY FUTURE",
+     "amt": 450.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "ADRIENNE BENAVIDEZ",
+   "office": "State Senate",
+   "district": "21",
+   "committee": "BENAVIDEZ FOR SENATE DISTRICT 21",
+   "committee_id": "20265051783",
+   "party": null,
+   "total": 69442.91,
+   "n_contrib": 168,
+   "by_type": {
+    "individuals": 21367.91,
+    "pacs_orgs": 42375.0,
+    "party": 5700.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "COLORADO DEMOCRATIC PARTY",
+     "amt": 5000.0
+    },
+    {
+     "n": "COPIC SMALL DONOR COMMITTEE",
+     "amt": 4000.0
+    },
+    {
+     "n": "COLORADO STATE CONFERENCE OF ELECTRICAL WORKERS SMALL DONOR COMMITTEE (CSCEW)",
+     "amt": 4000.0
+    },
+    {
+     "n": "AMERICAN FEDERATION OF STATE, COUNTY AND MUNICIPAL EMPLOYEES",
+     "amt": 3100.0
+    },
+    {
+     "n": "COLORADO TRIAL LAWYERS ASSOCIATION SMALL DONOR COMMITTEE (CTLA)",
+     "amt": 3000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "FREDERICK ALFRED JR.",
+   "office": "State Senate",
+   "district": "21",
+   "committee": "FRED FOR SD21",
+   "committee_id": "20265051762",
+   "party": null,
+   "total": 7640.73,
+   "n_contrib": 21,
+   "by_type": {
+    "individuals": 2885.0,
+    "pacs_orgs": 900.0,
+    "party": 3855.73,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "COLORADO REPUBLICAN COMMITTEE",
+     "amt": 3605.73
+    },
+    {
+     "n": "COLORADANS FOR WESTERN VALUES LEADERSHIP PAC",
+     "amt": 450.0
+    },
+    {
+     "n": "JRICH POLITICAL ACTION COMMITTEE",
+     "amt": 450.0
+    },
+    {
+     "n": "CHERRY CREEK REPUBLICAN WOMEN SMALL DONOR COMMITTEE",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "STEPHEN HARKESS",
+   "office": "State Senate",
+   "district": "22",
+   "committee": "STEVE HARKESS FOR SENATE DISTRICT 22",
+   "committee_id": "20265051939",
+   "party": null,
+   "total": 325.0,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 275.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 50.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "KYLE MULLICA",
+   "office": "State Senate",
+   "district": "24",
+   "committee": "KYLE MULLICA FOR SD 24",
+   "committee_id": "20215041713",
+   "party": null,
+   "total": 83205.0,
+   "n_contrib": 127,
+   "by_type": {
+    "individuals": 15330.0,
+    "pacs_orgs": 62425.0,
+    "party": 5450.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "APARTMENT ASSOCIATION OF METRO DENVER SMALL DONOR COMMITTEE",
+     "amt": 6200.0
+    },
+    {
+     "n": "COLORADO APARTMENT ASSOCIATION SMALL DONOR COMMITTEE",
+     "amt": 6200.0
+    },
+    {
+     "n": "REALTOR SMALL DONOR COMMITTEE (RSDC)",
+     "amt": 6200.0
+    },
+    {
+     "n": "COLORADO MEDICAL SOCIETY SMALL DONOR COMMITTEE",
+     "amt": 6000.0
+    },
+    {
+     "n": "COLORADO DEMOCRATIC PARTY",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "KEVIN ALLEN",
+   "office": "State Senate",
+   "district": "24",
+   "committee": "KEVIN FOR SD24",
+   "committee_id": "20265051970",
+   "party": null,
+   "total": 2803.97,
+   "n_contrib": 26,
+   "by_type": {
+    "individuals": 2592.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 211.97
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "RICHARD CURTIS GUGGENHEIM",
+   "office": "State Senate",
+   "district": "25",
+   "committee": "RICH GUGGENHEIM FOR SD 25",
+   "committee_id": "20265051997",
+   "party": null,
+   "total": 8029.79,
+   "n_contrib": 51,
+   "by_type": {
+    "individuals": 7927.86,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 25.0,
+    "other": 76.93
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "DANIELLE LAMMON",
+   "office": "State Senate",
+   "district": "27",
+   "committee": "DANIELLE FOR SD 27",
+   "committee_id": "20255050649",
+   "party": null,
+   "total": 55910.0,
+   "n_contrib": 279,
+   "by_type": {
+    "individuals": 38132.0,
+    "pacs_orgs": 16600.0,
+    "party": 1000.0,
+    "self": 0.0,
+    "other": 178.0
+   },
+   "top_groups": [
+    {
+     "n": "COLORADO STATE SHOOTING ASSOCIATION SMALL DONOR COMMITTEE",
+     "amt": 6200.0
+    },
+    {
+     "n": "LINCOLN CLUB OF COLORADO SMALL DONOR COMMITTEE",
+     "amt": 1500.0
+    },
+    {
+     "n": "CHERRY CREEK REPUBLICAN WOMEN SMALL DONOR COMMITTEE",
+     "amt": 1000.0
+    },
+    {
+     "n": "COLORADANS FOR COLORADO",
+     "amt": 500.0
+    },
+    {
+     "n": "PUTTING COLORADO FIRST",
+     "amt": 450.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "DARRYL LEON GIBBS",
+   "office": "State Senate",
+   "district": "27",
+   "committee": "DARRYL GIBBS FOR SENATE DISTRICT 27",
+   "committee_id": "20265051982",
+   "party": null,
+   "total": 876.0,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 876.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "OLIVIA MILLER",
+   "office": "State Senate",
+   "district": "34",
+   "committee": "OLIVIA FOR STATE SENATE 34",
+   "committee_id": "20255049833",
+   "party": null,
+   "total": 7053.15,
+   "n_contrib": 34,
+   "by_type": {
+    "individuals": 4457.15,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 2596.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "JEFF BRIDGES",
+   "office": "Treasurer",
+   "district": null,
+   "committee": "BRIDGES FOR COLORADO TREASURER",
+   "committee_id": "20255048996",
+   "party": null,
+   "total": 526167.24,
+   "n_contrib": 1425,
+   "by_type": {
+    "individuals": 373355.3,
+    "pacs_orgs": 100675.0,
+    "party": 46075.0,
+    "self": 6061.94,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "COLORADO DEMOCRATIC PARTY",
+     "amt": 45875.0
+    },
+    {
+     "n": "COLORADO AFL-CIO SMALL DONOR COMMITTEE (COLORADO AMERICAN FEDERATION OF LABOR & CONGRESS OF INDUSTRI",
+     "amt": 15000.0
+    },
+    {
+     "n": "PUBLIC EDUCATION COMMITTEE",
+     "amt": 8000.0
+    },
+    {
+     "n": "COLORADO WINS SDC",
+     "amt": 7500.0
+    },
+    {
+     "n": "APARTMENT ASSOCIATION OF METRO DENVER SMALL DONOR COMMITTEE",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "KEVIN GRANTHAM",
+   "office": "Treasurer",
+   "district": null,
+   "committee": "KEVIN GRANTHAM FOR TREASURER",
+   "committee_id": "20255051076",
+   "party": null,
+   "total": 158157.0,
+   "n_contrib": 521,
+   "by_type": {
+    "individuals": 129842.0,
+    "pacs_orgs": 20064.0,
+    "party": 8250.0,
+    "self": 0.0,
+    "other": 1.0
+   },
+   "top_groups": [
+    {
+     "n": "LIBERTY LEADERSHIP POLITICAL ACTION COMMITTEE",
+     "amt": 2900.0
+    },
+    {
+     "n": "RURAL LEADERSHIP POLITICAL ACTION COMMITTEE",
+     "amt": 2814.0
+    },
+    {
+     "n": "PUTTING COLORADO FIRST",
+     "amt": 2450.0
+    },
+    {
+     "n": "BAIL ROUNDTABLE POLITICAL ACTION COMMITTEE",
+     "amt": 2000.0
+    },
+    {
+     "n": "FREMONT COUNTY REPUBLICAN CENTRAL COMMITTEE",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BRIANNA CATERINA TITONE",
+   "office": "Treasurer",
+   "district": null,
+   "committee": "BRIANNA FOR TREASURER",
+   "committee_id": "20255048009",
+   "party": null,
+   "total": 131109.86,
+   "n_contrib": 1276,
+   "by_type": {
+    "individuals": 110569.86,
+    "pacs_orgs": 10.0,
+    "party": 20500.0,
+    "self": 30.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "COLORADO DEMOCRATIC PARTY",
+     "amt": 20500.0
+    },
+    {
+     "n": "FIRSTBANK",
+     "amt": 10.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "RACHEL FRIEND",
+   "office": "Treasurer",
+   "district": null,
+   "committee": "FRIEND FOR TREASURER",
+   "committee_id": "20265051670",
+   "party": null,
+   "total": 50255.6,
+   "n_contrib": 199,
+   "by_type": {
+    "individuals": 46223.6,
+    "pacs_orgs": 3050.0,
+    "party": 0.0,
+    "self": 982.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "JUDY AMABILE LEADERSHIP FUND",
+     "amt": 1000.0
+    },
+    {
+     "n": "FENBERG LEADERSHIP FUND",
+     "amt": 1000.0
+    },
+    {
+     "n": "COLORADO CREDIT UNION POLITICAL ACTION COMMITTEE",
+     "amt": 450.0
+    },
+    {
+     "n": "JESSIE DANIELSON PAC",
+     "amt": 250.0
+    },
+    {
+     "n": "KAREN FOR CO LEADERSHIP PAC",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "STEVEN DUANE OLSON",
+   "office": "Treasurer",
+   "district": null,
+   "committee": "COMMITTEE TO ELECT STEVE OLSON TREASURER",
+   "committee_id": "20265051916",
+   "party": null,
+   "total": 41971.03,
+   "n_contrib": 98,
+   "by_type": {
+    "individuals": 33040.0,
+    "pacs_orgs": 100.0,
+    "party": 7655.56,
+    "self": 1051.38,
+    "other": 124.09
+   },
+   "top_groups": [
+    {
+     "n": "LARIMER COUNTY REPUBLICAN PARTY",
+     "amt": 5055.56
+    },
+    {
+     "n": "LARIMER COUNTY REPUBLICAN PARTY (LCRP)",
+     "amt": 2000.0
+    },
+    {
+     "n": "LARIMER REPUBLICAN WOMEN SMALL DONOR COMMITTEE (LRWSDC)",
+     "amt": 600.0
+    },
+    {
+     "n": "MAJORITIES MATTER!PAC",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JOANN GINAL",
+   "office": "Treasurer",
+   "district": null,
+   "committee": "JOANN GINAL FOR TREASURER",
+   "committee_id": "20255051155",
+   "party": null,
+   "total": 29431.42,
+   "n_contrib": 134,
+   "by_type": {
+    "individuals": 12319.0,
+    "pacs_orgs": 15479.48,
+    "party": 1500.0,
+    "self": 0.0,
+    "other": 132.94
+   },
+   "top_groups": [
+    {
+     "n": "JOANN GINAL FOR COLORADO",
+     "amt": 14879.48
+    },
+    {
+     "n": "LARIMER COUNTY DEMOCRATS",
+     "amt": 1500.0
+    },
+    {
+     "n": "ZENPAC",
+     "amt": 400.0
+    },
+    {
+     "n": "FRIENDS OF JUNIE JOSEPH LEADERSHIP FUND",
+     "amt": 150.0
+    },
+    {
+     "n": "MAKE GREAT CHOICES PAC",
+     "amt": 50.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "CHRISTINA SCHULTZ",
+   "office": "Treasurer",
+   "district": null,
+   "committee": "SCHULTZ FOR TREASURER",
+   "committee_id": "20265051584",
+   "party": null,
+   "total": 19833.99,
+   "n_contrib": 181,
+   "by_type": {
+    "individuals": 19657.99,
+    "pacs_orgs": 0.0,
+    "party": 156.1,
+    "self": 0.0,
+    "other": 19.9
+   },
+   "top_groups": [
+    {
+     "n": "COLORADO FORWARD PARTY COMMITTEE",
+     "amt": 156.1
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MICHAEL ROGER WESTERBERG",
+   "office": "Treasurer",
+   "district": null,
+   "committee": "WESTERBERG FOR TREASURER",
+   "committee_id": "20215041725",
+   "party": null,
+   "total": 12281.83,
+   "n_contrib": 100,
+   "by_type": {
+    "individuals": 11236.0,
+    "pacs_orgs": 725.0,
+    "party": 320.83,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "BUILDING BRIDGES FOR COLORADO",
+     "amt": 500.0
+    },
+    {
+     "n": "ARAPAHOE COUNTY DEMOCRATIC PARTY",
+     "amt": 320.83
+    },
+    {
+     "n": "SULLY'S LEADERSHIP FUND",
+     "amt": 225.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "ANN MONICA GRUSHKIN",
+   "office": "Treasurer",
+   "district": null,
+   "committee": "GRUSHKIN FOR TREASURER",
+   "committee_id": "20265051673",
+   "party": null,
+   "total": 2485.0,
+   "n_contrib": 7,
+   "by_type": {
+    "individuals": 2460.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 25.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "MEGHANN SILVERTHORN",
+   "office": "Treasurer",
+   "district": null,
+   "committee": "SILVERTHORN FOR TREASURER",
+   "committee_id": "20265051773",
+   "party": null,
+   "total": 2239.39,
+   "n_contrib": 11,
+   "by_type": {
+    "individuals": 2239.39,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "TEAK SIMONTON",
+   "office": "Treasurer",
+   "district": null,
+   "committee": "SIMONTON FOR TREASURER",
+   "committee_id": "20265052653",
+   "party": null,
+   "total": 752.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 752.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "EAGLE COUNTY DEMOCRATS",
+     "amt": 752.0
+    }
+   ],
+   "src": null
+  }
+ ]
 }
