@@ -4,7 +4,7 @@
 
 Each entry: st, name, party, at (official start of the term, UTC, ISO), tz (IANA), certified (true only once the state has
 certified the result), plus sources. The page switches each state at `at`, and only when certified is true.
-Also adds each incoming governor to scripts/people.json (tier 1) so their headlines are ready on day one.
+Also adds each incoming governor to scripts/people.json (tier 1) in the 10 days before their term, so their headlines are ready on day one.
 """
 import json, os, re, sys
 from datetime import datetime
@@ -42,7 +42,10 @@ pp = os.path.join(ROOT, 'scripts', 'people.json')
 P = json.load(open(pp, encoding='utf-8'))
 have = {r[0] for r in P['rows']}
 added = 0
+now = datetime.now().astimezone()
 for r in rows:
+    # add the incoming governor's headlines search only in the last 10 days before the term, so nothing changes earlier
+    if (datetime.fromisoformat(r['at'].replace('Z', '+00:00')) - now).days > 10: continue
     k = r['st'] + '|' + r['name']
     if k not in have:
         P['rows'].append([k, r['name'], r['st'], STN[r['st']], 1]); added += 1
