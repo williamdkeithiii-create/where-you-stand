@@ -55,6 +55,33 @@ NON_CAND_RE = re.compile(
 OWN_RE = re.compile(r"\b(friends|committee|for|elect|campaign|citizens|people)\b")
 
 
+ORG_STRONG = re.compile(
+    r"\b(pac|political|action|committee|cmte|comm|inc|incorporated|llc|llp|pllc|lp|ltd|pc|corp|corporation|company|co|"
+    r"union|local|lcl|association|assn|assoc|party|fund|council|federation|club|league|coalition|society|institute|"
+    r"partners|partnership|group|foundation|alliance|caucus|democrats|dems|republicans|gop|chapter|brotherhood|guild|"
+    r"holdings|enterprises|bank|friends|citizens|people|victory|cope|afl|cio|ibew|afscme|seiu|ufcw|teamsters|iupat|"
+    r"iatse|uaw|cwa|nysut|psea|workers|employees|services|carpenters|laborers|electrical|electricians|engineers|"
+    r"realtors|physicians|medical|health|healthcare|hospital|energy|gas|oil|insurance|properties|management|"
+    r"consulting|construction|development|capital|investments|associates|solutions|systems|international|"
+    r"industries|trades|organization|campaign|elect|leadership|future|progress|progressive|majority|government|"
+    r"america|american|national|pennsylvania|york|nys|state|county|city|network|project|for|of|the|benevolent|"
+    r"officers|police|firefighters|teachers|nurses|law|attorneys|firm|realty|group|media|design|technologies|"
+    r"distributors|automotive|motors|restaurant|inn|farms|agency|advisors|strategies|affairs|pba|dscc|dacc|srcc|"
+    r"hdcc|sdcc|actblue|winred|emily|steamfitters|plumbers|pipefitters|ironworkers|bricklayers|sheet|metal)\b", re.I)
+PERSON_HINT = re.compile(r"\b(living trust|revocable trust|family trust|trust|estate of|dr|mr|mrs|ms|jr|sr|ii|iii|iv|esq|md)\b\.?", re.I)
+
+
+def person_like(name):
+    """True when a contributor name could be a person's; such names are never published."""
+    name = (name or "").strip()
+    if PERSON_HINT.search(name):
+        return True
+    if ORG_STRONG.search(name) or re.search(r"\d", name):
+        return False
+    toks = re.findall(r"[A-Za-z][A-Za-z.'\-]*", name)
+    return len(toks) >= 2
+
+
 def norm(s):
     s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
     s = re.sub(r"[^a-z0-9 ]+", " ", s.replace("-", " "))
@@ -334,7 +361,7 @@ def main():
             e["n_contrib"] += 1
             e["by_type"][bucket] += amt
             if bucket in ("pacs_orgs", "party") and (sec in COMMITTEE_SECTIONS or is_org):
-                if not (has_phrase(nn, last) and OWN_RE.search(nn)):
+                if not (has_phrase(nn, last) and OWN_RE.search(nn)) and not person_like(name):
                     gg = e["_g"].setdefault(nn, {"n": name.strip(), "amt": 0.0})
                     gg["amt"] += amt
             if latest is None or d > latest:
