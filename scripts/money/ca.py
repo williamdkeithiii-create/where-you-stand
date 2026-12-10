@@ -34,7 +34,7 @@ DSCR = [  # fallback on the free-text office description
     (r'EQUALIZATION', 'Board of Equalization'), (r'STATE SENATE|^SENATE|SENATOR', 'State Senate'),
     (r'ASSEMBLY', 'State Assembly'),
 ]
-ORGWORDS = re.compile(r"\b(PAC|COMMITTEE|CMTE|INC|INCORPORATED|LLC|LLP|LP|UNION|ASSOCIATION|ASSN|ASSOC|PARTY|CORP|CORPORATION|CO|COMPANY|FUND|COUNCIL|FEDERATION|LOCAL|TRIBE|TRIBAL|BAND|NATION|GROUP|COALITION|ALLIANCE|SOCIETY|CLUB|FOUNDATION|TRUST|PARTNERS|PARTNERSHIP|HOLDINGS|ENTERPRISES|INDUSTRIES|BANK|INSTITUTE|BROTHERHOOD|GUILD|LEAGUE|CHAMBER|DEMOCRATIC|REPUBLICAN|PLLC|PC|LTD|SEIU|AFSCME|IBEW)\b", re.I)
+ORGWORDS = re.compile(r"\b(PAC|COMMITTEE|CMTE|INC|INCORPORATED|LLC|LLP|LP|UNION|ASSOCIATION|ASSN|ASSOC|PARTY|CORP|CORPORATION|CO|COMPANY|FUND|COUNCIL|FEDERATION|LOCAL|TRIBE|TRIBAL|BAND|NATION|GROUP|COALITION|ALLIANCE|SOCIETY|CLUB|FOUNDATION|TRUST|PARTNERS|PARTNERSHIP|HOLDINGS|ENTERPRISES|INDUSTRIES|BANK|INSTITUTE|BROTHERHOOD|GUILD|LEAGUE|CHAMBER|DEMOCRATIC|REPUBLICAN|PLLC|PC|LTD|SEIU|AFSCME|IBEW|WORKERS|EMPLOYEES|PROFESSIONALS|CARPENTERS|ELECTRICAL|LABORERS|FIREFIGHTERS|TEACHERS|NURSES|OFFICERS|DEPUTIES|REALTORS|DEALERS|GROWERS|HOSPITALS?|SYSTEMS|TECHNOLOGIES|SERVICES|SOLUTIONS|CONSTRUCTION|PROPERTIES|DEVELOPMENT|ENERGY|HEALTH|INTERNATIONAL|AMERICA|CALIFORNIA)\b", re.I)
 
 
 def log(*a):
@@ -95,6 +95,21 @@ def office_of(cd, dscr, juris):
             if 'COUNTY' in dscr or 'CITY' in dscr or 'DISTRICT ATTORNEY' in dscr: return None
             return name
     return None
+
+
+PERSONAND = re.compile(r"^[A-Z][A-Za-z'.-]+\s+([A-Z]\.?\s+)?[A-Z][A-Za-z'.-]+(\s+(JR|SR|II|III|IV)\.?)?\s+(AND|&)\s", re.I)
+
+
+def org_name(naml, strict):
+    """Display name for a non-individual contributor, or None when it may name a person."""
+    n = re.sub(r'\s+', ' ', re.sub(r'\([^)]*\)?', ' ', naml or '')).strip(' ,;-')
+    m = re.search(r'\bD/?B/?A\b\.?\s*(.+)$', n, re.I)
+    if m: n = m.group(1).strip()
+    if not n: return None
+    if re.search(r'AFFILIAT', n, re.I): return None          # "<person> and affiliated entities"
+    if PERSONAND.match(n): return None                        # "<first last> and <company>"
+    if strict and not ORGWORDS.search(n): return None
+    return n
 
 
 def norm(s):
@@ -187,11 +202,8 @@ def main():
         kinds[(ent, t)] += 1
         a['total'] += amt; a['n'] += 1; a['by'][t] += amt; a['dates'].append(d)
         if t in ('individuals', 'self'): return
-        if t == 'other' or namf.strip():          # first name filled = possibly a person: only clear organizations
-            if not ORGWORDS.search(naml): return
-            name = naml.strip()
-        else:
-            name = naml.strip()
+        name = org_name(naml, t == 'other' or bool(namf.strip()) or ent == 'OTH')
+        if not name: return
         key = norm(name)
         if not key: return
         a['grp'][key] += amt; a['grpname'].setdefault(key, name)
@@ -225,12 +237,13 @@ def main():
 
     # ---- 3. Form 497 late contributions received, only after the committee's latest 460 period
     it = rows(z, 'S497_CD'); c = next(it)
-    need = ['FILING_ID', 'AMEND_ID', 'FORM_TYPE', 'ENTITY_CD', 'ENTTY_NAML', 'ENTTY_NAMF', 'AMOUNT', 'CTRIB_DATE',
-            'CMTE_ID', 'MEMO_CODE', 'TRAN_ID']
-    miss = [k for k in need if k not in c]
-    if miss: log('S497 columns missing, skipping late reports:', miss)
+    nl = next((k for k in ('ENTY_NAML', 'ENTTY_NAML', 'CTRIB_NAML') if k in c), None)
+    nf = next((k for k in ('ENTY_NAMF', 'ENTTY_NAMF', 'CTRIB_NAMF') if k in c), None)
+    need = ['FILING_ID', 'AMEND_ID', 'FORM_TYPE', 'ENTITY_CD', 'AMOUNT', 'CTRIB_DATE', 'CMTE_ID', 'MEMO_CODE', 'TRAN_ID']
+    miss = [k for k in need if k not in c] + ([] if nl and nf else ['contributor name columns'])
+    if miss: log('S497 columns missing, skipping late reports:', miss, 'have:', sorted(c))
     else:
-        I = {k: c[k] for k in need}; mx = max(I.values()); n497 = 0
+        I = {k: c[k] for k in need}; I['ENTTY_NAML'] = c[nl]; I['ENTTY_NAMF'] = c[nf]; mx = max(I.values()); n497 = 0
         for r in it:
             if len(r) <= mx: continue
             try: fid, am = int(r[I['FILING_ID']]), int(r[I['AMEND_ID']] or 0)
