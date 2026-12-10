@@ -75,6 +75,31 @@ def classify_office(o):
     return None
 
 
+NAME_LEG = re.compile(r"\b(?:(HD|SD)\s*-?\s*#?\s*(\d{1,3})|(HOUSE|SENATE)\s+(?:DISTRICT|DIST\.?)\s*#?\s*(\d{1,3})|"
+                      r"STATE\s+(HOUSE|SENATE|REPRESENTATIVE|SENATOR)\D{0,20}?(\d{1,3}))", re.I)
+
+
+def office_from_name(cname):
+    """Office/district when a committee's own registered name states it (e.g. 'Smith for HD 12')."""
+    m = NAME_LEG.search(cname or '')
+    if m:
+        g = [x for x in m.groups() if x]
+        kind, num = g[0].upper(), g[1]
+        off = 'State Senate' if kind.startswith('S') else 'State House'
+        return off, str(int(num))
+    u = (cname or '').upper()
+    if re.search(r"COUNTY|CITY|SCHOOL|DISTRICT ATTORNEY|\bDA\b|REGENT|BOARD|MAYOR|COUNCIL|CORONER|"
+                 r"SHERIFF|CLERK|ASSESSOR|COMMISSIONER", u):
+        return None, None
+    for pat, off in ((r"LIEUTENANT GOVERNOR|LT\.? GOVERNOR", 'Lieutenant Governor'),
+                     (r"GOVERNOR", 'Governor'), (r"ATTORNEY GENERAL|\bAG\b", 'Attorney General'),
+                     (r"SECRETARY OF STATE|\bSOS\b", 'Secretary of State'), (r"TREASURER", 'Treasurer'),
+                     (r"STATE SENATE|SENATE", 'State Senate'), (r"STATE HOUSE|STATE REP", 'State House')):
+        if re.search(pat, u):
+            return off, None
+    return None, None
+
+
 def fetch(url, dest, tries=4):
     last = None
     for i in range(tries):
@@ -178,7 +203,7 @@ def main():
     print('office sought values (committees):', raw_offices.most_common(60))
 
     agg = {}
-    ctypes, ktypes, contypes, unmapped = Counter(), Counter(), Counter(), Counter()
+    ctypes, ktypes, contypes, unmapped, juris = Counter(), Counter(), Counter(), Counter(), Counter()
     cand_cmte_names = defaultdict(set)
     rows_total = 0
     through = None
@@ -194,11 +219,20 @@ def main():
             cand = pick(r, 'CANDIDATENAME')
             if cand:
                 cand_cmte_names[split_name(cand)].add(norm(cname))
+            juris[pick(r, 'JURISDICTION')] += 1
             votes = office_votes.get(cid)
             off_raw = votes.most_common(1)[0][0] if votes else ''
             off = classify_office(off_raw)
+            dist = None
+            if off in ('State Senate', 'State House'):
+                m = re.search(r'(\d+)', off_raw)
+                dist = str(int(m.group(1))) if m else None
             if not off:
-                unmapped[off_raw or '(no office)'] += 1
+                off, dist = office_from_name(cname)
+            if not off:
+                d0 = pdate(pick(r, 'CONTRIBUTIONDATE'))
+                if d0 and d0 >= CYCLE_FROM and not pick(r, 'AMENDED').upper().startswith('Y'):
+                    unmapped[(cid, cname, pick(r, 'JURISDICTION'))] += money(pick(r, 'CONTRIBUTIONAMOUNT'))
                 continue
             d = pdate(pick(r, 'CONTRIBUTIONDATE'))
             if not d or d < CYCLE_FROM or d > today:
@@ -212,7 +246,7 @@ def main():
             amt = money(pick(r, 'CONTRIBUTIONAMOUNT'))
             if amt <= 0:
                 continue
-            a = agg.setdefault(cid, {'cand': cand, 'off_raw': off_raw, 'office': off, 'committee': cname,
+            a = agg.setdefault(cid, {'cand': cand, 'dist': dist, 'office': off, 'committee': cname,
                                      'total': 0.0, 'n': 0, 'by': Counter(), 'groups': defaultdict(float),
                                      'gname': {}})
             ktype = pick(r, 'CONTRIBUTORTYPE')
@@ -253,18 +287,17 @@ def main():
     print('committee types:', ctypes.most_common(20))
     print('contributor types (kept rows):', ktypes.most_common(30))
     print('contribution types (cycle rows):', contypes.most_common(30))
-    print('candidate-committee rows without a state office match:', sum(unmapped.values()),
-          unmapped.most_common(25))
+    print('candidate-committee jurisdictions:', juris.most_common(15))
+    print('candidate committees with cycle money but no state office match:', len(unmapped))
+    for (cid, cname, j), v in unmapped.most_common(150):
+        print(f'  unmatched {cid} | {cname} | {j} | {v:.0f}')
     print('contribution rows read:', rows_total)
 
     filers = []
     for cid, a in agg.items():
         if a['n'] == 0:
             continue
-        dist = None
-        if a['office'] in ('State Senate', 'State House'):
-            m = re.search(r'(\d+)', a['off_raw'])
-            dist = str(int(m.group(1))) if m else None
+        dist = a['dist']
         top = sorted(a['groups'].items(), key=lambda x: -x[1])[:5]
         filers.append({
             'cand': a['cand'] or None, 'office': a['office'], 'district': dist,
