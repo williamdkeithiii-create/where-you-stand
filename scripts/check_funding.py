@@ -142,7 +142,7 @@ off = collections.defaultdict(lambda: [0.0, 0.0, 0.0])  # (gid, bioguide) -> gif
 gifts = []
 for g in LOB['g']:
     for p in g.get('pac', []):
-        for x in keyset('schedules/schedule_b/', {'committee_id': p, 'two_year_transaction_period': 2026}):
+        for x in keyset('schedules/schedule_b/', {'committee_id': p, 'two_year_transaction_period': 2026, 'line_number': 'F3X-23'}):
             if x.get('memoed_subtotal') or (x.get('memo_code') or '') == 'X': continue
             gifts.append((g['id'], x.get('recipient_committee_id'), float(x.get('disbursement_amount') or 0)))
         seen = set()
