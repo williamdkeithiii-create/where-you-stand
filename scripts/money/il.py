@@ -36,6 +36,8 @@ COLS = {
                    'Office', 'DistrictType', 'District', 'ResidenceCounty', 'PartyAffiliation',
                    'RedactionRequested'],
     'CmteCandidateLinks': ['ID', 'CommitteeID', 'CandidateID'],
+    'CanElections': ['ID', 'CandidateID', 'ElectionType', 'ElectionYear', 'IncChallOpen', 'WonLost',
+                     'FairCampaign', 'LimitsOff', 'LimitsOffReason'],
     'Committees': ['ID', 'TypeOfCommittee', 'StateCommittee', 'StateID', 'LocalCommittee', 'LocalID',
                    'ReferName', 'Name', 'Address1', 'Address2', 'Address3', 'City', 'State', 'Zip',
                    'Status', 'StatusDate', 'CreationDate', 'CreationAmount', 'DispFundsReturn',
@@ -221,12 +223,26 @@ def main():
     cands_p = get('Candidates.txt')
     links_p = get('CmteCandidateLinks.txt')
     cmtes_p = get('Committees.txt')
+    elect_p = get('CanElections.txt')
+
+    # Latest election year on file for each candidate record.
+    last_year = defaultdict(int)
+    for r in rows(elect_p, 'CanElections'):
+        try:
+            y = int((r.get('ElectionYear') or '0').strip() or 0)
+        except ValueError:
+            continue
+        k = (r.get('CandidateID') or '').strip()
+        last_year[k] = max(last_year[k], y)
 
     # Candidates for state legislative / statewide executive offices.
     cands = {}
     office_seen = Counter()
+    all_cands = {}
     for r in rows(cands_p, 'Candidates'):
         off = classify_office(r.get('Office'), r.get('DistrictType'))
+        all_cands[r['ID'].strip()] = ((r.get('Office') or '').strip(), (r.get('FirstName') or '').strip(),
+                                      (r.get('LastName') or '').strip(), (r.get('District') or '').strip())
         if off:
             office_seen[(r.get('Office', '').strip(), off)] += 1
             cands[r['ID'].strip()] = {
@@ -263,16 +279,25 @@ def main():
                 person_cmte_names[pkey(c)].add(norm(committees[cm]['name']))
 
     target = {}
+    dropped = Counter()
     for cm, ks in links.items():
         info = committees.get(cm)
         if not info or not ('candidate' in info['type'].lower() or info['type'] == ''):
             continue
-        ks = [k for k in ks if k in cands]
-        if not ks:
-            continue
-        k = max(ks, key=lambda x: int(x) if x.isdigit() else 0)
-        target[cm] = k
+        # The committee's current purpose = its candidate record with the latest election on file.
+        ks = sorted(ks, key=lambda x: (last_year.get(x, 0), int(x) if x.isdigit() else 0))
+        k = ks[-1] if ks else None
+        if k in cands:
+            target[cm] = k
+        elif any(x in cands for x in ks):
+            dropped[all_cands.get(k, ('?',))[0]] += 1
     print('target candidate committees:', len(target))
+    print('committees whose latest candidacy is another office (left out):', dropped.most_common(15))
+    for k, c in all_cands.items():   # diagnostics for a few sitting members (public officials only)
+        if c[2] in ('Villivalam', 'Du Buclet', 'DuBuclet', 'Biss'):
+            print('  diag', k, c, last_year.get(k), k in target.values(),
+                  [(cm, committees.get(cm, {}).get('name'), committees.get(cm, {}).get('type'))
+                   for cm in cand_cmtes.get(k, ())])
 
     rec_p = get('Receipts.txt')
     today = dt.date.today().isoformat()
