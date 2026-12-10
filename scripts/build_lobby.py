@@ -185,15 +185,49 @@ def main():
             except SystemExit as e:
                 print('live gifts not read for', pac, e, file=sys.stderr)
         print('live gift rows added:', added, file=sys.stderr)
-    # 2) outside spending (independent expenditures file incl. 24/48-hour reports), de-duplicated
+    # 2) outside spending. The FEC's live records first: the latest version of each processed report, plus the newest
+    #    24/48-hour filings it hasn't processed yet (same candidate, amount and side = already counted). The bulk file
+    #    runs weeks behind, so it is used only for a committee whose live records can't be read.
+    key = os.environ.get('FEC_API_KEY')
+    def live(path, params):
+        out, extra = [], {}
+        while True:
+            q = urllib.parse.urlencode(dict(params, api_key=key, per_page=100, **extra))
+            res = json.loads(fetch('https://api.open.fec.gov/v1/' + path + '?' + q))
+            rows = res.get('results') or []; out += rows
+            li = (res.get('pagination') or {}).get('last_indexes')
+            if len(rows) < 100 or not li: return out
+            extra = {k: v for k, v in li.items() if v is not None}
+    done = set()
+    if key:
+        for spe in sorted(gid_of):
+            try:
+                proc = live('schedules/schedule_e/', {'committee_id': spe, 'cycle': CYCLE, 'most_recent': 'true'})
+                raw = live('schedules/schedule_e/efile/', {'committee_id': spe, 'min_date': f'{CYCLE - 1}-01-01'})
+            except SystemExit as e:
+                print('live outside spending not read for', spe, e, file=sys.stderr); continue
+            seen, base = set(), set()
+            for src, rows in (('p', proc), ('e', raw)):
+                for x in rows:
+                    if (x.get('memo_code') or '') == 'X' or not x.get('candidate_id'): continue
+                    amt = round(float(x.get('expenditure_amount') or 0), 2)
+                    k0 = (x.get('candidate_id'), amt, x.get('support_oppose_indicator'))
+                    if src == 'e' and k0 in base: continue
+                    k = k0 + (str(x.get('dissemination_date') or x.get('expenditure_date') or '')[:10],)
+                    if k in seen: continue
+                    seen.add(k)
+                    if src == 'p': base.add(k0)
+                    add(gid_of[spe], x['candidate_id'], 'f' if x.get('support_oppose_indicator') == 'S' else 'a', amt)
+            done.add(spe)
+        print('outside spending read live for', len(done), 'of', len(gid_of), 'committees', file=sys.stderr)
     seen = set()
     p = bulk(work, f'independent_expenditure_{CYCLE}.csv')
     for r in csv.DictReader(open(p, encoding='latin-1')):
         g = gid_of.get(r['spe_id'])
-        if not g: continue
-        key = (r['spe_id'], r['cand_id'], r['exp_amo'], r['dissem_dt'] or r['exp_date'], r['sup_opp'])
-        if key in seen: continue
-        seen.add(key)
+        if not g or r['spe_id'] in done: continue
+        k = (r['spe_id'], r['cand_id'], r['exp_amo'], r['dissem_dt'] or r['exp_date'], r['sup_opp'])
+        if k in seen: continue
+        seen.add(k)
         add(g, r['cand_id'], 'f' if r['sup_opp'] == 'S' else 'a', float(r['exp_amo'] or 0))
     # 3) money earmarked (bundled) through a group: the group's own pass-through records (FEC type 24T),
     #    one row per member gift it forwarded to a campaign. Amended reports repeat rows, so keep one per transaction id.
