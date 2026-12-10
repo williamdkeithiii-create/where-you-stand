@@ -185,10 +185,11 @@
   function paintVotes(t) {
     if (!t || !t.rolls || !t.rolls.length) return;
     $('vlist').innerHTML = t.rolls.slice(0, 2).map(function (v) {
-      return '<div class="v"><span class="ch">' + (v.ch === 'S' ? 'SENATE' : 'HOUSE') + ' · ' + esc(v.date || '') + '</span>' +
+      /* each vote opens the live Tally for that chamber (tap a seat there to see how each member voted) */
+      return '<a class="v" href="' + SITE + '/?source=app#congress?ch=' + (v.ch === 'S' ? 'S' : 'H') + '&amp;c=vote" aria-label="Open the live Tally for this vote"><span class="ch">' + (v.ch === 'S' ? 'SENATE' : 'HOUSE') + ' · ' + esc(v.date || '') + '</span>' +
         '<span class="t">' + esc(v.bill ? v.bill + ': ' : '') + esc(v.res || '') + '</span>' +
-        '<span class="y">Yes ' + esc(v.y) + '</span><span class="n">No ' + esc(v.n) + '</span></div>';
-    }).join('');
+        '<span class="y">Yes ' + esc(v.y) + '</span><span class="n">No ' + esc(v.n) + '</span><span class="go">See every seat ›</span></a>';
+    }).join('') + '<a class="btn wide" href="' + SITE + '/?source=app#congress?ch=H">Open the live Tally</a>';
     $('votes').hidden = false;
   }
   async function loadVotes() {

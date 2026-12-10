@@ -59,3 +59,6 @@ select{width:100%;font:inherit;font-size:17px;padding:12px 14px;border-radius:12
 .ask-box h2{margin:0 0 6px}
 .ask-box p{color:var(--muted);margin:0 0 14px}
 .ask-box .btn{margin-top:8px}
+
+.votes a.v{display:block;color:inherit;text-decoration:none}
+.votes .v .go{display:block;margin-top:4px;font-size:13px;font-weight:700;color:var(--accent)}
