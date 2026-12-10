@@ -1,9 +1,12 @@
 """Class-year labels (Freshman, Sophomore, Junior, Senior) for every member of Congress.
 
-Rule (chosen Dec 2026): count the member's terms (distinct term slots; appointment and special-election pieces of one slot are one term,
-and a fill-in stub of under a year before a full term is not counted) in the chamber they serve in now,
-including the current one. 1 = Freshman, 2 = Sophomore, 3 = Junior, 4 or more = Senior.
-House terms are 2 years, Senate terms 6. Senators also carry the official
+Rule (changed Dec 10, 2026, at Will's request): the class word reflects total time in Congress.
+Count the member's terms in both chambers together (distinct term slots; appointment and special-election
+pieces of one slot are one term, and a fill-in stub of under a year before a full term is not counted),
+including the current one: 1 = Freshman, 2 = Sophomore, 3 = Junior, 4 or more = Senior.
+So a senator who served 12 House terms first (Adam Schiff) is Senior, not Freshman.
+The term number shown ('t') is still for the chamber they serve in now, and 'p' names earlier service
+in the other chamber. House terms are 2 years, Senate terms 6. Senators also carry the official
 "senior" or "junior" senator rank for their state.
 
 Source: the public-domain congress-legislators dataset
@@ -53,15 +56,19 @@ def main():
         cur = terms[-1]
         kind = cur['type']  # 'rep' or 'sen'
         mine = [t for t in terms if t['type'] == kind]
+        other = [t for t in terms if t['type'] != kind and t['type'] in ('rep', 'sen')]
         n = count_terms(mine)
-        row = {'t': n, 'y': YEARS[min(n, 4) - 1], 'since': mine[0]['start'][:4]}
+        total = n + (count_terms(other) if other else 0)
+        row = {'t': n, 'tt': total, 'y': YEARS[min(total, 4) - 1], 'since': terms[0]['start'][:4], 'cs': mine[0]['start'][:4]}
+        if other:
+            row['p'] = ('House' if other[0]['type'] == 'rep' else 'Senate') + ' ' + other[0]['start'][:4] + ' to ' + other[-1]['end'][:4]
         if kind == 'sen' and cur.get('state_rank') in ('senior', 'junior'):
             row['rank'] = cur['state_rank']
         m[b] = row
     if len(m) < 500:
         raise SystemExit(f'Only {len(m)} members found; keeping the old file')
     out = {'checked': today, 'source': 'https://bioguide.congress.gov/ (via github.com/unitedstates/congress-legislators)',
-           'rule': '1st term in this chamber = Freshman, 2nd = Sophomore, 3rd = Junior, 4th or more = Senior', 'm': m}
+           'rule': 'Terms in Congress, House and Senate together: 1st = Freshman, 2nd = Sophomore, 3rd = Junior, 4th or more = Senior. The term number shown is for the current chamber.', 'm': m}
     os.makedirs(os.path.join(ROOT, 'data'), exist_ok=True)
     with open(os.path.join(ROOT, 'data', 'classyear.json'), 'w') as fh:
         json.dump(out, fh, separators=(',', ':'))

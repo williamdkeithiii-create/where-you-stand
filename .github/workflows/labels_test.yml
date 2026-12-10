@@ -1,0 +1,38 @@
+name: Label check (test branch, saves nothing)
+on:
+  push:
+    branches: [labels-test]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Labels as they are on the live site now
+        run: |
+          git show origin/main:index.html > /tmp/live_index.html 2>/dev/null || git fetch -q origin main && git show origin/main:index.html > /tmp/live_index.html
+          mkdir -p /tmp/live && cp /tmp/live_index.html /tmp/live/index.html
+          curl -sS -o /tmp/leg.json https://unitedstates.github.io/congress-legislators/legislators-current.json
+          python3 -I scripts/check_labels.py /tmp/live /tmp/leg.json || true
+      - name: Rebuild labels with the new rule
+        run: python3 -I scripts/build_classyear.py .
+      - name: Labels after the rebuild
+        run: python3 -I scripts/check_labels.py . /tmp/leg.json
+      - name: What changed
+        run: |
+          python3 - <<'P'
+          import json,re
+          old=json.loads(re.search(r'/\*CLS-START\*/(.*?)/\*CLS-END\*/',open('/tmp/live/index.html',encoding='utf-8').read(),re.S).group(1))['m']
+          new=json.loads(re.search(r'/\*CLS-START\*/(.*?)/\*CLS-END\*/',open('index.html',encoding='utf-8').read(),re.S).group(1))['m']
+          leg={p['id']['bioguide']:(p['name'].get('official_full') or p['name']['last']) for p in json.load(open('/tmp/leg.json'))}
+          ch=[(leg.get(b,b),old[b]['y'],new[b]['y'],new[b].get('p')) for b in new if b in old and old[b]['y']!=new[b]['y']]
+          print('class word changed:',len(ch),'of',len(new))
+          for x in sorted(ch): print(' ',x)
+          from collections import Counter
+          print('before',Counter(v['y'] for v in old.values())); print('after',Counter(v['y'] for v in new.values()))
+          P
