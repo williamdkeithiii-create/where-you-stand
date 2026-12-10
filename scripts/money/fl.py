@@ -93,6 +93,7 @@ ORG_RE = STRONG_RE  # kept for the candidate self-check below
 PARTY_RE = re.compile(r"\b(PARTY|DEMOCRATIC EXECUTIVE|REPUBLICAN EXECUTIVE|DEC|REC)\b", re.I)
 ORG_OCC_RE = re.compile(r"POLITICAL (COMMITTEE|ORGANI[SZ]ATION|PARTY)|\bPAC\b|^COMMITTEE|CORPORATION|BUSINESS ENTITY|"
                         r"NON-?PROFIT ORGANI[SZ]ATION|^ORGANI[SZ]ATION", re.I)
+PUBLIC_RE = re.compile(r"^(THE )?STATE OF FLORIDA|DEPARTMENT OF (STATE|FINANCIAL SERVICES)|ELECTION CAMPAIGN FINANCING", re.I)
 EXCL_TYP = {'LOA', 'REF', 'INT', 'X', 'DIS', 'RFD'}
 
 
@@ -265,6 +266,14 @@ def main():
             lt, ft = toks(last), toks(first)
             group = None
             is_org, may_list = org_kind(who)
+            if PUBLIC_RE.search(who):
+                kind = 'other'  # state public campaign financing (matching funds), not a donor
+                kinds['public_funds'] += 1
+                a['total'] += amt
+                a['n'] += 1
+                a['by'][kind] += amt
+                through = d if through is None or d > through else through
+                continue
             if lt and ft and set(lt) <= wt and ft[0] in wt and not is_org:
                 kind = 'self'
             elif is_org and PARTY_RE.search(who) and STRONG_RE.search(who):
@@ -328,7 +337,7 @@ def main():
         'notes': ('Contributions to candidate campaign accounts for state legislative and statewide executive offices '
                   '(2024, 2026, 2028, 2030 elections and 2025-2027 specials), from the Division of Elections public '
                   'contribution query (tab-delimited export), received on or after 2025-01-01; excludes loans, '
-                  'refunds and interest. The export has no contributor-type field: organizations and parties are '
+                  'refunds and interest; state public matching funds are counted in "other". The export has no contributor-type field: organizations and parties are '
                   'identified by name, the candidate by name; "other" holds unclassified contributors (mostly '
                   'individuals). Candidates\' separate political committees are not included.'),
         'filers': filers,
