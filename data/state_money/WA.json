@@ -4,7 +4,7 @@
  "src": "https://data.wa.gov/d/kv7h-kjye",
  "through": "2026-12-09",
  "cycle_from": "2025-01-01",
- "notes": "All reported cash and in-kind contributions (PDC open data, includes unpaid loans and corrections); candidate committees for legislature and statewide office; PDC: data may not be used for commercial purposes (RCW 42.56.070(9)); no individual donor names included",
+ "notes": "All reported cash and in-kind contributions incl. small unitemized receipts (PDC open data; loans excluded, corrections netted); candidate committees for legislature and statewide office; PDC: data may not be used for commercial purposes (RCW 42.56.070(9)); no individual donor names included",
  "filers": [
   {
    "cand": "Nicholas William Brown (Nick Brown)",
@@ -4696,10 +4696,10 @@
    "src": null
   },
   {
-   "cand": "eric william pratt (Eric W. Pratt)",
+   "cand": "eric william pratt (Eric W.Pratt)",
    "office": "State House",
    "district": "24",
-   "committee": "eric william pratt (Eric W. Pratt)",
+   "committee": "eric william pratt (Eric W.Pratt)",
    "committee_id": "41811",
    "party": "REPUBLICAN",
    "election_year": "2026",
@@ -11968,7 +11968,7 @@
    "district": "36",
    "committee": "Noel C. Frame",
    "committee_id": "31558",
-   "party": "DEMOCRATIC",
+   "party": null,
    "election_year": "2026",
    "filer_id": "FRAMN  111",
    "total": 81671.77,
