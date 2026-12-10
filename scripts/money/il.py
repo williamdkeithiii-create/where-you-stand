@@ -265,7 +265,7 @@ def main():
     target = {}
     for cm, ks in links.items():
         info = committees.get(cm)
-        if not info or 'candidate' not in info['type'].lower():
+        if not info or not ('candidate' in info['type'].lower() or info['type'] == ''):
             continue
         ks = [k for k in ks if k in cands]
         if not ks:
@@ -293,6 +293,7 @@ def main():
             continue
         part = (r.get('D2Part') or '').strip()
         parts[part] += 1
+        part = part[:1]   # '1A' individual contributions, '2A' transfers in, '3A' loans, '4A' other, '5A' in-kind
         if part not in ('1', '2', '5'):   # 3 = loans received, 4 = other receipts (interest, refunds, ...)
             continue
         amt = money(r.get('Amount'))
