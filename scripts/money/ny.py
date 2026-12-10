@@ -114,6 +114,9 @@ NOT_STATE = re.compile(
     r"\b(supreme|judge|judicial|court|justice|surrogate|council|councilmember|mayor|borough|district attorney|"
     r"sheriff|clerk|town|village|county|legislator|legislature|supervisor|congress|congressional|us senate|for us|"
     r"civil|family court|da)\b")
+LEAD_WORDS = {"of", "for", "elect", "reelect", "re", "to", "friends", "committee", "people", "team", "the", "and",
+              "citizens", "neighbors", "vote", "re-elect", "support", "with", "keep", "senator", "assemblymember",
+              "assemblyman", "assemblywoman", "governor", "comptroller", "general", "attorney", "nys", "ny"}
 STATEWIDE = {"Governor", "Lt. Governor", "Attorney General", "State Comptroller"}
 
 
@@ -219,6 +222,10 @@ def main():
         return idx
 
     by_last_all = index(all_cands)
+    # non-active records are only used for legislators (old statewide records belong to past races)
+    by_last_leg = {k: [c for c in v if c.get("office_desc") in ("State Senator", "Member of Assembly")]
+                   for k, v in by_last_all.items()}
+    by_last_leg = {k: v for k, v in by_last_leg.items() if v}
     by_last = {k: [c for c in v if c.get("filer_status") == "ACTIVE"] for k, v in by_last_all.items()}
     by_last = {k: v for k, v in by_last.items() if v}
     by_first = {}
@@ -238,6 +245,14 @@ def main():
             hits = f1
         elif need_given:
             return None, hits
+        else:
+            # surname only: reject when another first name stands right before it ("Elect Sandra Lewis")
+            def lead_ok(c):
+                m = re.search(r"(?:^|\s)(\S+)\s+" + re.escape(c["_last"]) + r"(?![a-z0-9])", cn)
+                return m is None or m.group(1) in LEAD_WORDS or m.group(1) in c["_given"]
+            hits = [c for c in hits if lead_ok(c)]
+            if not hits:
+                return None, []
         if hint:
             f2 = [c for c in hits if c.get("office_desc") == hint]
             if f2:
@@ -264,13 +279,16 @@ def main():
         if not cm:
             continue
         cn = norm(cm.get("filer_name"))
+        split = " ".join(re.sub(r"\d+", " ", cn).split())
+        if split != cn:
+            cn = cn + " " + split  # "Kuhl82AD" -> also "kuhl ad"
         if NOT_STATE.search(cn):
             continue  # judicial / local / federal committee
         hint = office_hint(cm.get("filer_name"))
         c, hits = link_one(cn, hint, by_last, False)
         if c is None:
             # incumbents whose candidate registration is no longer active: full first + last name required
-            c2, hits2 = link_one(cn, hint, by_last_all, True)
+            c2, hits2 = link_one(cn, hint, by_last_leg, True)
             if c2 is not None:
                 c, hits = c2, hits2
                 via_old += 1
