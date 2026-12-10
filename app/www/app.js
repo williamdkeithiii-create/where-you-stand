@@ -95,8 +95,10 @@
     if (!G) facts.push(TER[(m.g || '').slice(0, 2)] ? 'Delegates can\'t vote on final passage, so there is no record grade.' : 'Not enough record yet for a grade.');
     var who = [PARTY[m.p] || m.p, office(m), m.y ? m.y + (m.since ? ' since ' + m.since : '') : ''].filter(Boolean).join(' · ');
     var tel = m.ph ? m.ph.replace(/[^0-9]/g, '') : '';
+    /* official portrait from the site (same file the full site shows); removed if it can't load, e.g. offline */
+    var pic = /^[A-Z]\d{6}$/.test(k) ? '<img class="pic" src="' + SITE + '/ph/' + k + '.webp" alt="" width="56" height="56" loading="lazy" onerror="this.remove()">' : '';
     return '<article class="card" data-k="' + esc(k) + '">' +
-      '<div class="head">' + badge + '<div class="who"><b>' + esc(m.n) + '</b><span>' + esc(who) + '</span></div></div>' +
+      '<div class="head">' + pic + badge + '<div class="who"><b>' + esc(m.n) + '</b><span>' + esc(who) + '</span></div></div>' +
       '<p class="facts">' + esc(facts.join(' · ')) + '</p>' +
       (m.gone ? '<p class="gone">' + esc(m.gone) + '</p>' : '') +
       '<div class="acts">' +
