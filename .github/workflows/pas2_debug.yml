@@ -17,10 +17,11 @@ jobs:
       - name: Print the bulk-file rows behind two gift totals
         run: |
           git fetch -q --depth=1 origin main && git checkout -q FETCH_HEAD -- scripts/build_lobby.py
+          mkdir -p /tmp/w
           python3 - <<'PY'
           import sys; sys.argv=['x']; sys.path.insert(0,'scripts')
           import build_lobby as B
           for r in B.zlines(B.bulk('/tmp/w', 'pas226.zip')):
-              if r[0] == 'C00127811' and r[15] in ('C00893271', 'C00467571'):
+              if r[0] == 'C00127811' and (r[15] in ('C00893271', 'C00467571') or 'FINE' in r[7] or 'BARR' in r[7]):
                   print('|'.join(r))
           PY
