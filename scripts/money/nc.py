@@ -305,7 +305,7 @@ def main():
             group = None
             if tt == 'Individual':
                 cg, _ = given_names(a['cand'])
-                if cl and cl in wt and (set(wt) - {cl}) & (cg | {cf}):
+                if cl and cl in wt and (set(wt) - {cl}) & {g for g in cg | {cf} if len(g) > 1}:
                     kind = 'self'
                 else:
                     kind = 'individuals'
