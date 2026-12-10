@@ -114,6 +114,8 @@ def http(url, body=None, dest=None, tries=4):
                 return b
         except urllib.error.HTTPError as e:
             last = f'HTTP {e.code}'
+            if e.code == 400:
+                print('  400 reply:', e.read()[:600], flush=True)
             if e.code in (400, 401, 403, 404, 405, 406, 429):
                 print(f'  {url}: {last} (not retried)', flush=True)
                 if e.code == 429:
@@ -414,6 +416,8 @@ def main():
     print('kept rows by month:', sorted(months.items()))
     print('candidate filers with cycle money but no state office match:', len(unmapped),
           'amount', round(sum(unmapped.values())))
+    for (fid, fname), v in unmapped.most_common(80):
+        print(f'  unmatched candidate filer {fid} | {fname} | {v:.0f}')
 
     filers = []
     for fid, a in agg.items():
