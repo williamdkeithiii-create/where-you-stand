@@ -1,0 +1,25 @@
+name: State money - Michigan
+
+on:
+  push:
+    branches: [money-mi]
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: money-mi
+  cancel-in-progress: true
+
+jobs:
+  money-mi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build MI money from Secretary of State files
+        run: python3 -I scripts/money/mi.py .
