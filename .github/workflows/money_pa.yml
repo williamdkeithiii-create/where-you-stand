@@ -1,0 +1,46 @@
+name: State money PA (test)
+
+on:
+  push:
+    branches: [money-pa]
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: money-pa
+  cancel-in-progress: false
+
+jobs:
+  money:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build PA state money from official files
+        run: python3 -I scripts/money/pa.py .
+      - name: Summary (counts and totals only)
+        run: |
+          python3 -I - <<'PY'
+          import json
+          d = json.load(open("data/state_money/PA.json"))
+          from collections import Counter
+          f = d["filers"]
+          print("through", d["through"], "filers", len(f))
+          print("by office", dict(Counter(x["office"] for x in f)))
+          print("total", round(sum(x["total"] for x in f)), "contributions", sum(x["n_contrib"] for x in f))
+          print("filers with top_groups", sum(1 for x in f if x["top_groups"]))
+          PY
+      - name: Save data to this branch
+        run: |
+          git config user.name "where-you-stand-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/state_money/PA.json
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -q -m "State money PA $(date -u +%Y-%m-%d) [skip ci]"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin money-pa && git push -q origin HEAD:money-pa && exit 0; sleep $((i*7)); done
+          exit 1
