@@ -238,7 +238,18 @@
   }
   document.addEventListener('resume', function () { refreshData().then(function (n) { if (n && lastZip) show(lastZip, true); stamp(); }); loadVotes(); syncTopics(); });
 
+  /* First launch: ask once to take the issue quiz (it runs on the site inside the app). Not asked again after either button. */
+  function quizAsk() {
+    if (get('wysAppQuizAsked')) return;
+    put('wysAppQuizAsked', new Date().toISOString().slice(0, 10));
+    var d = $('quizAsk'); if (!d) return;
+    d.hidden = false; $('quizGo').focus();
+    $('quizLater').onclick = function () { d.hidden = true; };
+    d.addEventListener('keydown', function (e) { if (e.key === 'Escape') d.hidden = true; });
+  }
+
   (async function start() {
+    quizAsk();
     await loadData();
     if (!D) { $('reps').innerHTML = '<p class="note">Couldn\'t load the grades. Check your connection and reopen the app.</p>'; return; }
     stamp();
