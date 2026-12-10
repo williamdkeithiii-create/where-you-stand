@@ -19,6 +19,8 @@ jobs:
           python-version: '3.12'
       - run: pip install pyyaml
       - name: Rebuild lobby.json
+        env:
+          FEC_API_KEY: ${{ secrets.FEC_API_KEY }}
         run: |
           YEAR=$(date -u +%Y); if [ "$(date -u +%m%d)" -lt "0201" ]; then YEAR=$((YEAR-2)); else YEAR=$((YEAR-1)); fi
           python3 scripts/build_lobby.py /tmp/lbw /tmp/lobby.json --lda-year $YEAR
