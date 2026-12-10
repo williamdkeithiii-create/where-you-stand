@@ -1,41 +1,66 @@
 #!/usr/bin/env python3
-"""Discovery only: crawl the official PeachFile web app's JS chunks and print API paths and
-config related to the public Data Download page. No data is downloaded."""
-import re, urllib.request, time
+"""Discovery: list the files on the official PeachFile public Data Download page and inspect the
+contribution CSV layout (headers, codes, date range). Uses the same public, no-login requests the
+page itself makes. Prints no names."""
+import csv, io, json, re, time, urllib.request, zipfile
+from collections import Counter
+HOST = 'https://peachfile.ethics.ga.gov'
 UA = 'where-you-stand-data/1.0 (public voter guide; GitHub Actions)'
-def get(url):
+csv.field_size_limit(1 << 30)
+def req(url, body=None):
+    h = {'User-Agent': UA, 'Accept': 'application/json, text/plain, */*'}
+    data = None
+    if body is not None:
+        data = json.dumps(body).encode(); h['Content-Type'] = 'application/json'
     try:
-        req = urllib.request.Request(url, headers={'User-Agent': UA})
-        with urllib.request.urlopen(req, timeout=60) as r:
+        with urllib.request.urlopen(urllib.request.Request(url, data=data, headers=h), timeout=300) as r:
             b = r.read()
-            return b.decode('utf-8', 'replace'), r.status, r.headers.get('Content-Type')
+            print(f'{url} -> {r.status} {len(b)} bytes {r.headers.get("Content-Type")} {r.headers.get("Content-Disposition")}', flush=True)
+            return b
+    except urllib.error.HTTPError as e:
+        print(f'{url} -> HTTP {e.code} {e.read()[:300]!r}', flush=True); return b''
     except Exception as e:
-        return '', str(e), None
-KW = ('api-', 'ethics.ga.gov', 'apiEndPoint', 'apiEndpoint', 'ApiUrl', 'apiUrl', 'baseApi', 'BaseApi', 'location.host',
-      'location.origin', 'GetDataDownloadDetails:', 'DownloadFileTemplate:', 'exportPublicDownloadData(',
-      'getDataDownloadDetails(', 'filingYear', 'downloadDocument(', 'Bulk Data Download', 'disclaimer', 'Disclaimer',
-      'Terms of Use', 'termsOfUse')
-for host in ('https://peachfile.ethics.ga.gov',):
-    h, st, ct = get(host + '/')
-    todo = re.findall(r'(?:src|href)="([^"]+\.js)"', h)
+        print(f'{url} -> {type(e).__name__}: {e}', flush=True); return b''
+def api_base():
+    h = req(HOST + '/').decode('utf-8', 'replace')
+    level = [s.lstrip('./') for s in re.findall(r'src="([^"]+\.js)"', h) if 'chunk-' in s or 'main-' in s]
     seen = set()
-    while todo:
-        s = todo.pop(0).lstrip('./')
-        if s in seen or 'wave-fix' in s or 'scripts-' in s or 'polyfills' in s:
-            continue
-        seen.add(s)
-        js, st, ct = get(host + '/' + s)
-        time.sleep(0.5)
-        todo += re.findall(r'["\'(]\.?/?(chunk-[A-Z0-9]+\.js)', js)
-        hits = []
-        for kw in KW:
-            for m in list(re.finditer(re.escape(kw), js))[:2]:
-                hits.append((kw, js[max(0, m.start()-300):m.end()+500].replace('\n', ' ')))
-        if hits:
-            print(f'== {s} ({len(js)} bytes)')
-            for kw, c in hits:
-                print(f'  [{kw}] {c}')
-    print('chunks crawled:', len(seen))
-    for p in ('assets/config.json', 'assets/appsettings.json', 'assets/env.json', 'config.json'):
-        b, st, ct = get(host + '/' + p)
-        print(p, st, ct, b[:400].replace('\n', ' ') if 'json' in str(ct) else '')
+    for _ in range(2):
+        nxt = []
+        for s in level:
+            if s in seen: continue
+            seen.add(s); js = req(HOST + '/' + s).decode('utf-8', 'replace'); time.sleep(0.3)
+            m = re.search(r'webApiUrl:"(https://[^"]+)"', js)
+            if m: return m.group(1)
+            nxt += re.findall(r'\./(chunk-[A-Z0-9]+\.js)', js)
+        level = nxt
+def show_csv(b, label):
+    if b[:2] == b'PK':
+        z = zipfile.ZipFile(io.BytesIO(b)); print(label, 'zip members', z.namelist()); b = z.read(z.namelist()[0])
+    rows = list(csv.reader(io.StringIO(b.decode('utf-8-sig', 'replace'))))
+    if not rows: print(label, 'empty'); return
+    hdr = rows[0]; print(label, 'rows', len(rows) - 1, 'columns', hdr)
+    for i, c in enumerate(hdr):
+        vals = Counter(r[i] for r in rows[1:] if len(r) > i); lc = c.lower()
+        if 'date' in lc:
+            v = sorted(x for x in vals if x); print(f'  {c}: min {v[:1]} max {v[-1:]}')
+        elif len(vals) <= 60 and not re.search(r'name|address|street|employer|occupation|city|zip', lc):
+            print(f'  {c}: {vals.most_common(60)}')
+        else:
+            print(f'  {c}: {len(vals)} distinct')
+base = api_base(); print('webApiUrl', base)
+b = req(base + '/PublicFiledReportAndDownload/GetDataDownloadDetails',
+        {'DataType': None, 'pageNumber': 1, 'pageSize': 100, 'sortBy': None, 'sortType': None})
+try:
+    for it in json.loads(b)['data']['items']: print('  item', json.dumps(it)[:400])
+except Exception as e:
+    print('  list parse', e, b[:300])
+time.sleep(2)
+b = req(base + '/PublicFiledReportAndDownload/DownloadFileTemplate/', {'transactionTypeCode': 'TCON', 'fileName': 'DataKeyDetail', 'openInNewTab': True})
+print('  data key head', b[:8])
+if b[:4] == b'%PDF':
+    print('  pdf strings', [x.decode('latin1') for x in re.findall(rb'\(([^)]{2,80})\)', b)[:200]])
+for yr in ('2025', '2026'):
+    time.sleep(3)
+    b = req(base + '/ExportPublicData/GetExportPublicDownloadData', {'transactionTypeCode': 'TCON', 'type': 'CSV', 'filingYear': yr, 'openInNewTab': False})
+    if b: show_csv(b, f'TCON {yr}')
