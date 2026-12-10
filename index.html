@@ -1135,7 +1135,8 @@ const CLS_ORD=['Freshman','Sophomore','Junior','Senior'];
 const ordN=n=>n+(n%100>10&&n%100<14?'th':['th','st','nd','rd'][n%10]||'th');
 function clsOf(o){ return o&&CLS.m?CLS.m[o.key]||null:null; }
 function clsTxt(o,long){ const c=clsOf(o); if(!c) return ''; const ch=o.chamber==='S'?'Senate':'House';
-  let t=c.y+(long?' year · '+ordN(c.t)+' term in the '+ch+' · since '+c.since:' · '+ordN(c.t)+' term');
+  /* class word = terms in Congress, both chambers; term number = current chamber; c.p = earlier service in the other chamber */
+  let t=c.y+(long?' year · '+ordN(c.t)+' term in the '+ch+(c.p?' · in Congress since '+c.since+' ('+c.p+')':' · since '+(c.cs||c.since)):' · '+ordN(c.t)+(c.p?' '+ch:'')+' term');
   if(c.rank&&long) t+=' · '+(c.rank==='senior'?'Senior':'Junior')+' senator for '+o.st;
   else if(c.rank) t+=' · '+(c.rank==='senior'?'Sr.':'Jr.')+' senator';
   return t; }

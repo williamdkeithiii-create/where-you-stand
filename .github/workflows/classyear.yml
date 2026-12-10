@@ -7,6 +7,7 @@ on:
     branches: [main]
     paths:
       - scripts/build_classyear.py
+      - scripts/check_labels.py
       - .github/workflows/classyear.yml
   workflow_dispatch: {}
 
@@ -28,6 +29,10 @@ jobs:
           python-version: '3.12'
       - name: Terms in office from the Biographical Directory
         run: python3 -I scripts/build_classyear.py .
+      - name: Check every label against the Biographical Directory
+        run: |
+          curl -sS --retry 3 -o /tmp/leg.json https://unitedstates.github.io/congress-legislators/legislators-current.json
+          python3 -I scripts/check_labels.py . /tmp/leg.json
       - name: Save changes
         run: |
           git config user.name "where-you-stand-bot"
