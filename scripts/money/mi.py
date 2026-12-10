@@ -20,6 +20,11 @@ def get(url, binary=False, data=None, hdr=None):
 def probe_export():
     try: t = get(EXPORT)
     except Exception as e: print('export page failed:', e); return
+    try:
+        js = get(EXPORT + '.js')
+        print('----- export page JS -----'); print(js[:12000]); print('----- end JS -----')
+    except Exception as e: print('export js failed:', e)
+    i = t.find('<body'); print('----- body -----'); print(re.sub(r'\n\s*\n+', '\n', t[i:i + 5000])); print('----- end body -----')
     for m in sorted(set(re.findall(r'''(?:src|href|action|url)\s*[:=]\s*["']([^"']{3,200})["']''', t))): print('  ref:', m)
     for m in sorted(set(re.findall(r'''["']([^"'\s]*(?:ajax|Ajax|cfrexport|\.zip|download|Download|servlet|\.do\?)[^"'\s]*)["']''', t))): print('  hint:', m[:200])
     i = t.find('cfrexport'); 
@@ -29,8 +34,11 @@ def probe_export():
 
 def probe_legacy():
     tmp = tempfile.mkdtemp()
-    try: t = get(LEGACY)
-    except Exception as e: print('legacy page failed:', e); return
+    t = None
+    for u in (LEGACY, 'https://www.michigan.gov/sos/elections/disclosure/cfr/committee-search/intro/welcome-to-the-michigan-campaign-finance-searchable-database'):
+        try: t = get(u, hdr={'Accept': 'text/html,application/xhtml+xml', 'Accept-Language': 'en-US,en;q=0.9'}); break
+        except Exception as e: print('legacy page failed:', u[:90], e)
+    if t is None: return
     links = sorted(set(html.unescape(x) for x in re.findall(r'href="([^"]+\.7z[^"]*)"', t)))
     for l in links: print('  7z:', l[:200])
     for l in links:
