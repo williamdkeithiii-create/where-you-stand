@@ -42,7 +42,7 @@ OFFICE_RX = [  # order matters
     (r"\bSenate\b", "State Senate"),
     (r"\bHouse\b", "State House"),
 ]
-NON_STATE = re.compile(r"Dist(rict)?\.? Court|Supreme|Appeal|Appellate|Judge|Justice|Affidavit Only", re.I)
+NON_STATE = re.compile(r"Dist(rict)?\.? Court|Sup(reme)?\.? Court|App(eals?|ellate)?\.? Court|Supreme|Appeal|Judge|Justice|Affidavit Only", re.I)
 
 def office_of(label):
     if NON_STATE.search(label): return None
@@ -115,7 +115,7 @@ def main():
             f = F.get(rid)
             if f is None:
                 nm = re.sub(r"\s+-\s+\d+.*$", "", row.get("Recipient") or label).strip()
-                f = F[rid] = {"cand": re.sub(r"\s+(House|Senate|Gov\w*|Lt\.?\s*Gov\w*|Atty\.?\s*Gen\w*|AG|Sec\w*\s+of\s+State|SOS|Aud\w*)\b.*$", "", nm, flags=re.I).strip(),
+                f = F[rid] = {"cand": re.sub(r"\s+(House|Senate|Gov\w*|Lt\.?\s*Gov\w*|Atty\.?\s*Gen\w*|AG|Sec\w*\s+of\s+State|SOS|State\s+Aud\w*|Aud\w*)\b.*$", "", nm, flags=re.I).strip(),
                               "office": office, "district": None, "committee": nm, "committee_id": rid, "party": None,
                               "total": 0.0, "n_contrib": 0,
                               "by_type": {"individuals": 0.0, "pacs_orgs": 0.0, "party": 0.0, "self": 0.0, "other": 0.0},
