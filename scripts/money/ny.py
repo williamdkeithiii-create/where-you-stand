@@ -268,7 +268,15 @@ def main():
         hits = [c for last, cs in idx.items() if has_name(cn, last) for c in cs]
         if not hits:
             return None, []
-        f1 = [c for c in hits if any(has_phrase(cn, g) for g in c["_given"])]
+        ctoks = set(cn.split())
+
+        def given_hit(c):
+            if any(has_phrase(cn, g) for g in c["_given"]):
+                return True
+            # short forms: Pam / Pamela, Al / Alfred
+            return any(len(t) >= 2 and len(g) >= 3 and t[0] == g[0] and (g.startswith(t) or t.startswith(g))
+                       for t in ctoks if t not in LEAD_WORDS and t != c["_last"] for g in c["_given"])
+        f1 = [c for c in hits if given_hit(c)]
         if f1:
             hits = f1
         elif need_given:
@@ -278,7 +286,8 @@ def main():
             def lead_ok(c):
                 base = cn.split("  ")[0]  # the name itself, without the digit-split copy
                 leads = re.findall(r"(?:^|\s)(\S+)\s+" + re.escape(c["_last"]) + r"(?![a-z0-9])", base)
-                return not leads or any(x in LEAD_WORDS or x in c["_given"] or x.isdigit() for x in leads)
+                return not leads or any(x in LEAD_WORDS or x.isdigit() or any(
+                    g.startswith(x) or x.startswith(g) for g in c["_given"] if len(x) >= 2) for x in leads)
             hits = [c for c in hits if lead_ok(c)]
             if not hits:
                 return None, []
