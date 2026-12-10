@@ -1673,12 +1673,12 @@ decorateOfficialNews();
 let POS_UPDATED="";
 function posCounts(){let v=0,n=0;V6.RACES.forEach(r=>r.c.forEach(c=>Object.values(c.s||{}).forEach(e=>{n++;if(e[4]==='verified')v++;})));return {v,n};}
 
-/* Money totals from the page database (refreshed daily from the FEC API). Fields 0-7 of each V6.MON row are overwritten; donor detail keeps the embedded copy. */
+/* Money totals from the page database (refreshed daily from the FEC API). Fields 0-7 of each V6.MON row are overwritten; donor detail keeps the embedded copy. A campaign with no embedded row (a new Senate run) gets a row with totals only. */
 (async()=>{
   try{
     const db=await window.WYS_DB(); if(!db) return;
     const d=await db.doc('money/latest').get(); const x=d&&d.exists?d.data():null; if(!x||!x.items) return;
-    let n=0; Object.entries(x.items).forEach(([fid,row])=>{ const r=V6.MON[fid]; if(!r||!Array.isArray(row)) return; for(let i=0;i<8&&i<row.length;i++){ if(row[i]!=null) r[i]=row[i]; } n++; });
+    let n=0; Object.entries(x.items).forEach(([fid,row])=>{ if(!Array.isArray(row)) return; let r=V6.MON[fid]; if(!r){ if(!/^[HSP]\d[A-Z]{2}\d{5}$/.test(fid)) return; r=V6.MON[fid]=[0,0,0,0,0,0,0,'','','',0,0,'','']; } for(let i=0;i<8&&i<row.length;i++){ if(row[i]!=null) r[i]=row[i]; } n++; });
     if(n){ MONEY_UPDATED=x.updated||''; try{update()}catch(e){} }
   }catch(e){}
 })();
