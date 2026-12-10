@@ -11,9 +11,10 @@ def get(url):
             return b.decode('utf-8', 'replace'), r.status, r.headers.get('Content-Type')
     except Exception as e:
         return '', str(e), None
-KW = ('DataDownload', 'ExportPublic', 'PublicFiledReport', 'GetExportPublicDownloadData', 'apiUrl', 'apiURL',
-      'baseUrl', 'BaseUrl', 'apiBase', 'environment', 'assets/config', 'appsettings', 'Data Download',
-      'transactionTypeCode', 'PublicTransaction', 'GetTransactionDetails')
+KW = ('api-', 'ethics.ga.gov', 'apiEndPoint', 'apiEndpoint', 'ApiUrl', 'apiUrl', 'baseApi', 'BaseApi', 'location.host',
+      'location.origin', 'GetDataDownloadDetails:', 'DownloadFileTemplate:', 'exportPublicDownloadData(',
+      'getDataDownloadDetails(', 'filingYear', 'downloadDocument(', 'Bulk Data Download', 'disclaimer', 'Disclaimer',
+      'Terms of Use', 'termsOfUse')
 for host in ('https://peachfile.ethics.ga.gov',):
     h, st, ct = get(host + '/')
     todo = re.findall(r'(?:src|href)="([^"]+\.js)"', h)
@@ -28,8 +29,8 @@ for host in ('https://peachfile.ethics.ga.gov',):
         todo += re.findall(r'["\'(]\.?/?(chunk-[A-Z0-9]+\.js)', js)
         hits = []
         for kw in KW:
-            for m in list(re.finditer(re.escape(kw), js))[:3]:
-                hits.append((kw, js[max(0, m.start()-250):m.end()+350].replace('\n', ' ')))
+            for m in list(re.finditer(re.escape(kw), js))[:2]:
+                hits.append((kw, js[max(0, m.start()-300):m.end()+500].replace('\n', ' ')))
         if hits:
             print(f'== {s} ({len(js)} bytes)')
             for kw, c in hits:
