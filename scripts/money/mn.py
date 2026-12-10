@@ -1,18 +1,16 @@
 #!/usr/bin/env python3
-"""MN probe 4: how the office/district viewer calls its api (public page JS)."""
+"""MN probe 5: site JS for the public viewers' data calls."""
 import re, urllib.request, http.cookiejar
 BASE = "https://cfb.mn.gov"
 UA = {"User-Agent": "where-you-stand-data/1.0"}
 op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
 def get(u): return op.open(urllib.request.Request(u, headers=UA), timeout=120).read().decode("utf-8", "replace")
-for path in ["/reports-and-data/viewers/campaign-finance/districts-constitutional-offices/",
-             "/reports-and-data/viewers/campaign-finance/candidates/"]:
-    h = get(BASE + path)
-    print("=====", path)
-    for m in re.finditer(r"<script(?![^>]*src)[^>]*>(.*?)</script>", h, re.S):
-        js = m.group(1)
-        if "api" in js or "row[" in js or "ng-" in js:
-            print("--- inline script", len(js)); print(js[:6000])
-    for m in re.finditer(r"\{\{[^}]{0,80}\}\}|ng-[a-z-]+=\"[^\"]{0,120}\"|v-[a-z-]+=\"[^\"]{0,120}\"", h):
-        print("  TPL:", m.group(0))
-    i = h.find('<section'); print("SECTION HTML:", re.sub(r"\s+", " ", h[i:i+3000]))
+h = get(BASE + "/reports-and-data/viewers/campaign-finance/districts-constitutional-offices/")
+for src in re.findall(r'<script\b[^>]*src="([^"]+)"', h):
+    if not src.startswith("/"): continue
+    js = get(BASE + src)
+    print("=====", src, len(js))
+    for kw in ["namesearch", "tab_content", "api", "$.post", "$.ajax", "$http"]:
+        for m in list(re.finditer(re.escape(kw), js))[:12]:
+            s = max(0, m.start() - 300); print("[%s]" % kw, js[s:m.start() + 500].replace("\n", " "))
+            print()
