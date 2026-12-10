@@ -490,9 +490,8 @@ def main():
             hit = None
             for vf, vc in sorted(variants.get(fid, {(fname, cname)})):
                 p, how = matcher.match(vf, vc)
-                if p:
+                if p and (hit is None or (hit[3] == 'office in name' and how != 'office in name')):
                     hit = (p[2], p[3], None, how, p[4])
-                    break
             office_cache[fid] = hit
         hit = office_cache[fid]
         if not hit:
