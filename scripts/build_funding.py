@@ -53,7 +53,7 @@ def fec(path, params):
         try: return http(url)
         except urllib.error.HTTPError as e:
             if e.code in (429, 500, 502, 503, 504): time.sleep(20 * (i + 1)); continue
-            raise
+            raise RuntimeError('%s HTTP %s: %s' % (path, e.code, e.read().decode('utf8', 'ignore')[:200]))
         except Exception: time.sleep(10 * (i + 1))
     raise RuntimeError('FEC did not answer: ' + path)
 
@@ -99,13 +99,16 @@ try:
                 t = tot.setdefault(c, [0.0, 0.0, 0.0])
                 for i, f in enumerate(F): t[i] += float(r.get(f) or 0)
     home = {}
-    for k in range(0, len(fids), 100):
-        for r in pages('schedules/schedule_a/by_state/by_candidate/', {'candidate_id': fids[k:k + 100], 'cycle': CYCLE, 'election_full': 'false'}):
-            c = r.get('candidate_id'); b = by_fid.get(c)
-            if not b: continue
-            h = home.setdefault(c, [0.0, 0.0]); amt = float(r.get('total') or 0)
-            h[1] += amt
-            if (r.get('state') or '') == mem[b]['st']: h[0] += amt
+    try:   # home-state share; its own try so PAC and small-donor shares still count if it fails
+        for k in range(0, len(fids), 20):
+            for r in pages('schedules/schedule_a/by_state/by_candidate/', {'candidate_id': fids[k:k + 20], 'cycle': CYCLE}):
+                c = r.get('candidate_id'); b = by_fid.get(c)
+                if not b: continue
+                h = home.setdefault(c, [0.0, 0.0]); amt = float(r.get('total') or 0)
+                h[1] += amt
+                if (r.get('state') or '') == mem[b]['st']: h[0] += amt
+    except Exception as e:
+        note['instate'] = str(e)[:300]; home = {}
     for c, (rec, pac, small) in tot.items():
         if rec < 25000: continue   # too little raised to compare
         b = by_fid[c]
@@ -116,7 +119,7 @@ try:
     fec_ok = sum(1 for v in raw.values() if 'pac' in v) > len(mem) * 0.5
     if not fec_ok: raise RuntimeError('FEC answered for too few members')
 except Exception as e:
-    note['fec'] = 'kept last run (%s)' % str(e)[:120]
+    note['fec'] = 'kept last run (%s)' % str(e)[:300]
     for b in mem:   # keep last run's FEC shares
         o = old.get(b)
         if o:
