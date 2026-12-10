@@ -114,6 +114,16 @@ def main():
     # members: FEC id -> bioguide
     leg = __import__('yaml').safe_load(fetch('https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml'))
     f2b = {f: m['id']['bioguide'] for m in leg for f in (m['id'].get('fec') or [])}
+    #    The site also knows campaign ids the list hasn't caught up with yet (a House member's new Senate run),
+    #    so add the id each member's money line uses.
+    try:
+        html = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'index.html'), encoding='utf-8').read()
+        mm = re.search(r"const CONG = JSON\.parse\('(.*?)'\);", html, re.S)
+        for c in json.loads(mm.group(1).encode().decode('unicode_escape').encode('latin1').decode('utf-8')):
+            f = c.get('f') or []
+            if len(f) > 2 and f[2] and c.get('b'): f2b.setdefault(f[2], c['b'])
+    except Exception as e:
+        print('page ids not read:', e, file=sys.stderr)
     # candidates and committees
     cn, pcc = {}, {}
     for r in zlines(bulk(work, f'cn{str(CYCLE)[2:]}.zip')):
