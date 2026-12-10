@@ -3427,11 +3427,12 @@ const ME=(()=>{
     paintChip(); markFollows(); ping(); 
     tryAlerts(); firstVisit(); }
   /* The quiz opens by itself once, on a visitor's first visit (site and the iPhone app's web view), and when a link asks for it
-     with ?quiz=1. Anyone who has been here before (any saved Where You Stand data) or already took it is not asked again;
+     with ?quiz=1. Anyone who has been here before (a saved ZIP, profile, picks or quiz answers) or already took it is not asked again;
      the "Create My Standpoint" button stays for later. */
   function firstVisit(){ let ask=false, fresh=false;
     try{ ask=/[?&]quiz=1\b/.test(location.search)||location.hash==='#quiz'; }catch(e){}
-    try{ fresh=!P.done&&!localStorage.getItem('wysOnbSeen')&&!['wys2','wys_zip','wysOnbDraft','wysProfile','wys_picks'].some(k=>localStorage.getItem(k)); }catch(e){}
+    try{ let qa=0; try{ qa=Object.values((JSON.parse(localStorage.getItem('wys2')||'{}')||{}).a||{}).filter(v=>v!=null).length; }catch(e){}
+      fresh=!P.done&&!qa&&!localStorage.getItem('wysOnbSeen')&&!['wys_zip','wysOnbDraft','wysProfile','wys_picks'].some(k=>localStorage.getItem(k)); }catch(e){}
     if(!ask&&!fresh) return;
     try{ localStorage.setItem('wysOnbSeen',new Date().toISOString().slice(0,10)); }catch(e){}
     setTimeout(()=>{ try{ if(document.querySelector('.ov:not([hidden]),#wysOnb:not([hidden])')) return; open(P.done?3:(P.zip?2:1)); }catch(e){} },400); }
