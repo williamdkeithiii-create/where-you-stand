@@ -1,0 +1,45 @@
+name: State money - California (CAL-ACCESS)
+
+on:
+  push:
+    branches: [money-ca]
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: money-ca
+  cancel-in-progress: true
+
+jobs:
+  money-ca:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Disk before
+        run: df -h . /tmp | tail -2
+      - name: Build CA money from the CAL-ACCESS raw export
+        run: python3 -I scripts/money/ca.py .
+      - name: Summary (counts and totals only)
+        run: |
+          python3 -I -c "
+          import json; d=json.load(open('data/state_money/CA.json')); f=d['filers']
+          print('through', d['through'], 'filers', len(f), 'total', round(sum(x['total'] for x in f)))
+          import collections; print(dict(collections.Counter(x['office'] for x in f)))
+          print('with top groups', sum(1 for x in f if x['top_groups']))
+          "
+          df -h . /tmp | tail -2
+      - name: Save to branch
+        run: |
+          git config user.name "where-you-stand-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/state_money/CA.json
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -q -m "CA state money $(date -u +%Y-%m-%d) [skip ci]"
+          for i in 1 2 3; do git pull -q --rebase origin money-ca && git push -q origin HEAD:money-ca && exit 0; sleep $((i*7)); done
+          exit 1
