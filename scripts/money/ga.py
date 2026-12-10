@@ -316,12 +316,17 @@ class Matcher:
                     (not offs and key == p[1] and not self.firsts.get(key) and not self.lasts.get(key)):
                 return p, 'statewide name'
         # D. a legislator by last name alone (unique), or by first name with the chamber named.
-        hits = [p for p in self.people if not p[5] and p[1] in toks and compat(p)
-                and not any(q[5] and (q[1] in toks) for q in self.people)]
-        hits = [p for p in hits if sum(1 for q in self.people if q[1] == p[1] and compat(q)) == 1]
+        names = toks - CMTE_STOP - {'INC', 'LLC', 'OF', 'IN', 'NEIGHBORS', 'PEOPLE', 'CITIZENS', 'CAMPAIGN', 'FUND', 'FUNDS'}
+        names = {t for t in names if not t.isdigit() and len(t) > 1}
+        if len(names) != 1:
+            hits = []   # another given name is present ('Heather White'): a single-name match would be a guess
+        else:
+            hits = [p for p in self.people if not p[5] and p[1] in toks and compat(p)
+                    and not any(q[5] and (q[1] in toks) for q in self.people)]
+            hits = [p for p in hits if sum(1 for q in self.people if q[1] == p[1] and compat(q)) == 1]
         if len(hits) == 1:
             return hits[0], 'last name'
-        if offs and len(offs) == 1 and offs[0] in ('State Senate', 'State House'):
+        if offs and len(offs) == 1 and offs[0] in ('State Senate', 'State House') and len(names) == 1:
             hits = [p for p in self.people if not p[5] and p[2] == offs[0] and p[0] in toks]
             if len(hits) == 1 and sum(1 for p in self.people if p[2] == offs[0] and p[0] == hits[0][0]) == 1:
                 return hits[0], 'first name + chamber'
@@ -495,9 +500,13 @@ def main():
             kind = 'self'
         elif kl in ('individual', 'lobbyist', 'spouse / dependent child'):
             kind = 'individuals'
-        elif kl == 'candidate / candidate committee':
+        elif kl == 'candidate / candidate committee' or (not first and CAND_CMTE_RE.search(full)):
             if norm(full) in (norm(cname), norm(fname)) or (not first and norm(last) == norm(cname)):
                 continue  # transfer from the candidate's own committee
+            ctoks = set(norm(full).split()) - CMTE_STOP - {'OF', 'INC', 'LLC', 'CONGRESS', 'ACCT', 'ACCOUNT'}
+            mine = {cl} | set(cg) | set().union(*(NICK.get(g, set()) for g in cg)) if cl else set()
+            if cl and cl in ctoks and ctoks <= mine | {x for x in ctoks if len(x) == 1 or x.isdigit()}:
+                continue  # the candidate's own other committee (e.g. 'Friends of Jane Doe-Senate')
             kind = 'pacs_orgs'
             group = org_name(full, first) if not first else None
         elif kl in ('non-candidate committee', 'corporation / business / unregistered committee', 'financial institution'):
