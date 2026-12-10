@@ -16,6 +16,7 @@ ROOT, LEG = sys.argv[1], sys.argv[2]
 OUT = sys.argv[sys.argv.index('--report') + 1] if '--report' in sys.argv else None
 KEY = os.environ.get('FEC_API_KEY') or 'DEMO_KEY'
 CALLS = [0]
+REFUSED = []
 
 
 def get(path, params):
@@ -28,6 +29,9 @@ def get(path, params):
                 return json.load(r)
         except urllib.error.HTTPError as e:
             if e.code in (429, 500, 502, 503, 504): time.sleep(15 * (i + 1)); continue
+            if e.code in (400, 422):
+                REFUSED.append(path + ' ' + json.dumps({k: v for k, v in params.items() if k != 'candidate_id'})[:160] + ' -> ' + e.read().decode('utf-8', 'replace')[:200])
+                return {'results': []}
             raise
         except Exception:
             time.sleep(10 * (i + 1))
@@ -152,6 +156,7 @@ for gid, b, o in sorted(miss, key=lambda t: -sum(t[2])):
     bad['link_missing'].append(f"{(leg.get(b) or {}).get('name', {}).get('official_full', b)} ← {G[gid]['n']}: FEC shows ${round(o[0]):,} gifts, ${round(o[1]):,} for, ${round(o[2]):,} against; page shows none")
 
 print(f"checked {count['money_checked']} of {count['members']} members' money, {count['pacs']} group PACs, {count['links']} member–group links; {CALLS[0]} FEC calls")
+for r in REFUSED[:8]: print('FEC refused:', r)
 fails = 0
 for k in ('money_id', 'money_total', 'pac_name', 'link_direct', 'link_amount', 'link_missing'):
     L = bad[k]; fails += bool(L)
