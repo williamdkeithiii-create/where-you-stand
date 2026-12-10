@@ -114,7 +114,7 @@ def http(url, body=None, dest=None, tries=4):
                 return b
         except urllib.error.HTTPError as e:
             last = f'HTTP {e.code}'
-            if e.code in (401, 403, 404, 405, 406, 429):
+            if e.code in (400, 401, 403, 404, 405, 406, 429):
                 print(f'  {url}: {last} (not retried)', flush=True)
                 if e.code == 429:
                     time.sleep(30)
