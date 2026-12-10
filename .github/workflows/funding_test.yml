@@ -2,6 +2,7 @@ name: Funding check (test branch, saves nothing)
 on:
   push:
     branches: [funding-test]
+    paths: [scripts/check_funding.py]
 permissions:
   contents: read
 jobs:

@@ -1,0 +1,26 @@
+name: PAC gift rows look-up (test branch, saves nothing)
+on:
+  push:
+    branches: [funding-test]
+    paths: [.github/workflows/pas2_debug.yml]
+permissions:
+  contents: read
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Print the bulk-file rows behind two gift totals
+        run: |
+          git fetch -q --depth=1 origin main && git checkout -q FETCH_HEAD -- scripts/build_lobby.py
+          python3 - <<'PY'
+          import sys; sys.argv=['x']; sys.path.insert(0,'scripts')
+          import build_lobby as B
+          for r in B.zlines(B.bulk('/tmp/w', 'pas226.zip')):
+              if r[0] == 'C00127811' and r[15] in ('C00893271', 'C00467571'):
+                  print('|'.join(r))
+          PY
