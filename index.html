@@ -3586,7 +3586,7 @@ const HOME=(()=>{
     const n=rec.filter(r=>r.ok).length, pct=Math.round(100*n/rec.length); return {g:letter(pct),n,of:rec.length,pct,rows}; }
   function recGrade(o){ const m=miss(o), lg=gOf(o); const att=m==null?null:Math.max(0,Math.min(100,100-4*m)); const law={Above:100,Meets:75,Below:40}[lg];
     const F=(window.WYS_FUND&&o&&o.key)?window.WYS_FUND[o.key]:null; const fund=F?F[0]:null;
-    const parts=[att,law,fund].filter(x=>typeof x==='number'); if(!parts.length) return null; const pct=Math.round(parts.reduce((a,b)=>a+b,0)/parts.length);
+    const parts=[att,law,fund].filter(x=>typeof x==='number'); if(typeof att!=='number'&&typeof law!=='number') return null; /* funding alone doesn't make a grade */ const pct=Math.round(parts.reduce((a,b)=>a+b,0)/parts.length);
     return {g:letter(pct),pct,m,lg,F}; }
   function fundTip(F){ if(!F) return ''; const p=v=>v==null?'n/a':v+'%'; return ` · Funding ${F[0]}/100 (vs. their chamber): PAC money ${p(F[1])} of funds · small donors ${p(F[2])} · from home state ${p(F[3])} · lobby money tied to their committees ${p(F[4])}. Shows whether money and work line up, not that money changed a vote.`; }
   function recBox(o,extra){ const R=recGrade(o); const ask=(Object.keys(ME.stance).length||myAns().length)?'':`<span class="wh-gm" data-act="sharpen" role="button" tabindex="0">Get my personal grade →</span>`;
