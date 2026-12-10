@@ -143,15 +143,30 @@ gifts = []
 for g in LOB['g']:
     for p in g.get('pac', []):
         for x in keyset('schedules/schedule_b/', {'committee_id': p, 'two_year_transaction_period': 2026, 'disbursement_purpose_category': 'CONTRIBUTIONS'}):
-            if x.get('memoed_subtotal') or (x.get('memo_code') or '') == 'X': continue
+            # memo lines count too: they show the group's money passed to a member through a joint fundraising committee
             gifts.append((g['id'], x.get('recipient_committee_id'), float(x.get('disbursement_amount') or 0)))
-        seen = set()
-        for x in keyset('schedules/schedule_e/', {'committee_id': p, 'cycle': 2026, 'most_recent': 'true'}) + keyset('schedules/schedule_e/efile/', {'committee_id': p, 'min_date': '2025-01-01'}):
-            if (x.get('memo_code') or '') == 'X': continue
-            k = (x.get('candidate_id'), round(float(x.get('expenditure_amount') or 0), 2), str(x.get('dissemination_date') or x.get('expenditure_date') or '')[:10], x.get('support_oppose_indicator'))
-            if k in seen: continue
-            seen.add(k); bb = f2b.get(x.get('candidate_id'))
-            if bb: off[(g['id'], bb)][1 if x.get('support_oppose_indicator') == 'S' else 2] += float(x.get('expenditure_amount') or 0)
+        seen, base = set(), set()
+        proc = keyset('schedules/schedule_e/', {'committee_id': p, 'cycle': 2026, 'most_recent': 'true'})
+        raw = keyset('schedules/schedule_e/efile/', {'committee_id': p, 'min_date': '2025-01-01'})
+        for src, rows_ in (('p', proc), ('e', raw)):
+            for x in rows_:
+                if (x.get('memo_code') or '') == 'X': continue
+                amt = round(float(x.get('expenditure_amount') or 0), 2)
+                k0 = (x.get('candidate_id'), amt, x.get('support_oppose_indicator'))
+                if src == 'e' and k0 in base: continue
+                k = k0 + (str(x.get('dissemination_date') or x.get('expenditure_date') or '')[:10],)
+                if k in seen: continue
+                seen.add(k)
+                if src == 'p': base.add(k0)
+                bb = f2b.get(x.get('candidate_id'))
+                if bb: off[(g['id'], bb)][1 if x.get('support_oppose_indicator') == 'S' else 2] += amt
+        if g['id'] == 'acc':
+            print('DBG acc schedule_e rows', len(proc), len(raw))
+            for c in ('H8KY02031', 'H2AL06035'):
+                for x in get('schedules/schedule_e/', {'candidate_id': c, 'cycle': 2026, 'per_page': 30}).get('results', []):
+                    print('DBG ie', c, x.get('committee_id'), (x.get('committee') or {}).get('name'), x.get('expenditure_amount'), x.get('support_oppose_indicator'))
+            for x in get('communication_costs/', {'committee_id': p, 'per_page': 30}).get('results', []):
+                print('DBG cc', x.get('candidate_id'), x.get('candidate_name'), x.get('transaction_amount'), x.get('support_oppose_indicator'), x.get('communication_date'))
 rc = sorted({r for _, r, _ in gifts if r})
 cm_cand = {}
 for ids in chunks(rc):
@@ -162,12 +177,6 @@ for gid, r, amt in gifts:
         bb = f2b.get(c)
         if bb: off[(gid, bb)][0] += amt; break
 print('itemized gifts read:', len(gifts), '; recipient committees:', len(rc))
-for r in ('C00815415',):
-    print('DBG committee', r, 'candidate_ids', cm_cand.get(r), 'gifts', [(g, a) for g, rr, a in gifts if rr == r][:12])
-lw = [b for b, p in leg.items() if (p.get('name') or {}).get('last') == 'Lawler']
-print('DBG Lawler fec', [leg[b]['id'].get('fec') for b in lw])
-for x in get('schedules/schedule_b/', {'committee_id': 'C00248716', 'recipient_committee_id': 'C00815415', 'two_year_transaction_period': 2026}).get('results', []):
-    print('DBG raw', x.get('disbursement_amount'), x.get('disbursement_date'), x.get('line_number'), x.get('disbursement_purpose_category'), x.get('memo_code'), x.get('memoed_subtotal'), x.get('disbursement_description'))
 EARMARK = {g['id'] for g in LOB['g'] if (g.get('eD') or 0) + (g.get('eR') or 0) > 0}  # groups that also pass on members' gifts (FEC 24T)
 for b, R in LOB['m'].items():
     nm = (leg.get(b) or {}).get('name', {}).get('official_full') or b
