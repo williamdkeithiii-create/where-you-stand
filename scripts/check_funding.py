@@ -213,3 +213,4 @@ for k in ('money_id', 'money_total', 'pac_name', 'link_direct', 'link_over', 'li
     print(('PASS ' if not L else 'FAIL ' if k in HARD else 'WARN ') + f"{k}: {len(L)}" + ((' e.g. ' + '; '.join(L[:6])) if L else ''))
 if OUT: json.dump(bad, open(OUT, 'w'), indent=1)
 sys.exit(1 if fails else 0)
+# run 0436
