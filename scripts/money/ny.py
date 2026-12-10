@@ -90,18 +90,49 @@ def norm(s):
 SUFFIX = {"jr", "sr", "ii", "iii", "iv", "v", "esq", "md", "phd", "dr"}
 
 
+NICK = {
+    "patricia": "pat", "thomas": "tom", "robert": "rob bob bobby", "william": "bill will billy", "james": "jim jimmy",
+    "joseph": "joe", "michael": "mike", "kathleen": "kathy kath", "katherine": "kathy kate katie", "kathryn": "kathy",
+    "christopher": "chris", "daniel": "dan danny", "anthony": "tony", "edward": "ed eddie", "richard": "rich rick dick",
+    "steven": "steve", "stephen": "steve", "kenneth": "ken", "matthew": "matt", "andrew": "andy drew",
+    "jonathan": "jon", "alexander": "alex", "alexandra": "alex", "samuel": "sam", "nicholas": "nick", "timothy": "tim",
+    "gregory": "greg", "ronald": "ron", "donald": "don", "douglas": "doug", "jeffrey": "jeff", "david": "dave",
+    "benjamin": "ben", "zachary": "zach", "jacob": "jake", "elizabeth": "liz beth", "margaret": "peggy maggie",
+    "deborah": "deb", "jennifer": "jen jenn", "rebecca": "becky", "susan": "sue", "philip": "phil", "phillip": "phil",
+    "lawrence": "larry", "charles": "charlie chuck", "frederick": "fred", "gerald": "jerry", "peter": "pete",
+    "patrick": "pat", "raymond": "ray", "eugene": "gene", "harold": "harry", "henry": "hank", "abraham": "abe",
+    "rajeev": "raj", "jessica": "jess", "vincent": "vince", "joshua": "josh", "nathaniel": "nate", "leonard": "len",
+}
+
+
 def name_parts(full):
-    toks = [t for t in norm(full).split() if t not in SUFFIX]
-    if not toks:
-        return "", ""
-    # last name = last token (hyphenated surnames become two tokens; keep both)
-    raw = [t for t in re.split(r"\s+", (full or "").strip()) if norm(t) and norm(t) not in SUFFIX]
-    last_raw = raw[-1] if raw else toks[-1]
-    return toks[0], norm(last_raw)
+    """(given-name tokens incl. nicknames, surname) from 'First M. Last, Jr.'"""
+    raw = [t for t in re.split(r"\s+", (full or "").replace(",", " ").strip()) if norm(t) and norm(t) not in SUFFIX]
+    if not raw:
+        return set(), ""
+    last = norm(raw[-1])
+    given = set()
+    for t in raw[:-1]:
+        t = norm(t)
+        if len(t) >= 2:
+            given.add(t)
+            given.update(NICK.get(t, "").split())
+    return given, last
 
 
 def has_phrase(hay, needle):
     return bool(needle) and re.search(r"(?<![a-z0-9])" + re.escape(needle) + r"(?![a-z0-9])", hay) is not None
+
+
+def has_name(cn, last):
+    """surname appears in the normalized committee name (handles O'Mara/OMara, hyphenated names)."""
+    if has_phrase(cn, last):
+        return True
+    compact = last.replace(" ", "")
+    if len(compact) >= 3 and compact in cn.split():
+        return True
+    parts = last.split()
+    return len(parts) > 1 and any(len(p) >= 4 and has_phrase(cn, p) for p in parts)
 
 
 def office_hint(cname):
@@ -138,7 +169,7 @@ def main():
         "$where": f"filer_type_desc='State' AND (office_desc in({offs}) OR committee_type_desc in({ctypes}))",
         "$order": "filer_id",
     })
-    cands = [f for f in filers if f.get("office_desc") in OFFICES and f.get("filer_status") == "ACTIVE"]
+    cands = [f for f in filers if f.get("office_desc") in OFFICES]
     comms = {str(f["filer_id"]): f for f in filers if f.get("committee_type_desc") in CAND_COMMITTEE_TYPES}
     print(f"filers: {len(filers)} rows, {len(cands)} active state candidates, {len(comms)} candidate committees", flush=True)
 
@@ -166,43 +197,51 @@ def main():
     # link committees -> candidates by surname (and first name / office words to break ties)
     by_last = {}
     for c in cands:
-        first, last = name_parts(c.get("filer_name"))
+        given, last = name_parts(c.get("filer_name"))
         if last and len(last) >= 2:
-            c["_first"], c["_last"] = first, last
+            c["_given"], c["_last"] = given, last
             by_last.setdefault(last, []).append(c)
 
-    money_ids = {str(r["filer_id"]) for r in agg}
-    link, unlinked, ambiguous = {}, 0, 0
-    for fid in money_ids:
+    money_by = {}
+    for r in agg:
+        money_by[str(r["filer_id"])] = money_by.get(str(r["filer_id"]), 0.0) + float(r.get("amt") or 0)
+    link, unlinked, ambiguous = {}, [], []
+    for fid in money_by:
         cm = comms.get(fid)
         if not cm:
             continue
         cn = norm(cm.get("filer_name"))
-        hits = [c for last, cs in by_last.items() if has_phrase(cn, last) for c in cs]
+        hits = [c for last, cs in by_last.items() if has_name(cn, last) for c in cs]
         if not hits:
-            unlinked += 1
+            unlinked.append(fid)
             continue
+        f1 = [c for c in hits if any(has_phrase(cn, g) for g in c["_given"])]
+        if f1:
+            hits = f1
         hint = office_hint(cm.get("filer_name"))
-        def narrow(hs):
-            f1 = [c for c in hs if has_phrase(cn, c["_first"])]
-            if f1:
-                hs = f1
-            if hint:
-                f2 = [c for c in hs if c.get("office_desc") == hint]
-                if f2:
-                    hs = f2
-            # prefer the longest surname match (e.g. hyphenated / two-word)
-            mx = max(len(c["_last"]) for c in hs)
-            return [c for c in hs if len(c["_last"]) == mx]
-        hits = narrow(hits)
-        people = {(c["_first"], c["_last"]) for c in hits}
+        if hint:
+            f2 = [c for c in hits if c.get("office_desc") == hint]
+            if f2:
+                hits = f2
+        mx = max(len(c["_last"]) for c in hits)  # longest surname match wins (e.g. hyphenated)
+        hits = [c for c in hits if len(c["_last"]) == mx]
+        act = [c for c in hits if c.get("filer_status") == "ACTIVE"]
+        if act:
+            hits = act
+        people = {(frozenset(c["_given"]), c["_last"]) for c in hits}
         if len(people) != 1:
-            ambiguous += 1
+            ambiguous.append((fid, hits))
             continue
         # same person, several candidate records: newest registration
         link[fid] = max(hits, key=lambda c: int(c["filer_id"]))
-    print(f"committees with money: {sum(1 for f in money_ids if f in comms)}, linked {len(link)}, "
-          f"no surname match {unlinked}, ambiguous {ambiguous}", flush=True)
+    print(f"committees with money: {sum(1 for f in money_by if f in comms)}, linked {len(link)}, "
+          f"no surname match {len(unlinked)}, ambiguous {len(ambiguous)}", flush=True)
+    # committee and candidate names are public filer names (no contributor names here)
+    for fid in sorted(unlinked, key=lambda x: -money_by[x])[:40]:
+        print(f"  unlinked {fid} {comms[fid].get('filer_name')!r} ${money_by[fid]:,.0f}", flush=True)
+    for fid, hs in sorted(ambiguous, key=lambda x: -money_by[x[0]])[:30]:
+        opts = sorted({(c.get('filer_name'), c.get('office_desc'), c.get('district'), c.get('filer_status')) for c in hs})[:6]
+        print(f"  ambiguous {fid} {comms[fid].get('filer_name')!r} ${money_by[fid]:,.0f} -> {opts}", flush=True)
 
     # build filer entries
     out = {}
