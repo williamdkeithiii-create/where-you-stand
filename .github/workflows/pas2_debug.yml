@@ -15,6 +15,8 @@ jobs:
         with:
           python-version: '3.12'
       - name: Print the bulk-file rows behind two gift totals
+        env:
+          FEC_API_KEY: ${{ secrets.FEC_API_KEY }}
         run: |
           git fetch -q --depth=1 origin main && git checkout -q FETCH_HEAD -- scripts/build_lobby.py
           pip install -q pyyaml
@@ -25,10 +27,10 @@ jobs:
           import yaml, urllib.request
           leg = yaml.safe_load(B.fetch('https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml'))
           f2b = {f: m['id']['bioguide'] for m in leg for f in (m['id'].get('fec') or [])}
-          want = {'M001238': 'C00248716', 'H001081': 'C00248716', 'B001298': 'C00106146', 'H001091': 'C00030718'}
-          ids = {f: b for f, b in f2b.items() if b in want}
-          print('FEC ids', ids)
-          for r in B.zlines(B.bulk('/tmp/w', 'pas226.zip')):
-              if r[16] in ids and want[ids[r[16]]] == r[0] or (r[0] in want.values() and any(n in r[7] for n in ('MCBRIDE', 'HAYES', 'BACON', 'HINSON', 'JAHANA', 'SARAH'))):
-                  print('PAS2', '|'.join(r))
+          import json, os, urllib.parse
+          for pac, rc in (('C00248716', 'C00843763'), ('C00248716', 'C00677898'), ('C00106146', 'C00575167')):
+              q = urllib.parse.urlencode({'api_key': os.environ['FEC_API_KEY'], 'committee_id': pac, 'recipient_committee_id': rc, 'two_year_transaction_period': 2026, 'per_page': 100})
+              d = json.loads(urllib.request.urlopen('https://api.open.fec.gov/v1/schedules/schedule_b/?' + q, timeout=60).read())
+              for x in d['results']:
+                  print('API', pac, rc, x.get('disbursement_date'), x.get('disbursement_amount'), x.get('memo_code'), x.get('recipient_name'), '|', x.get('disbursement_description'), '|', x.get('disbursement_purpose_category'), x.get('line_number'), x.get('transaction_id'), x.get('file_number'), x.get('image_number'))
           PY
