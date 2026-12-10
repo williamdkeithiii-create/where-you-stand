@@ -14,6 +14,7 @@ Usage: python3 -I scripts/money/pa.py <repo_root>
 """
 import csv
 import datetime as dt
+import html
 import io
 import json
 import os
@@ -315,7 +316,7 @@ def main():
             dropped_reports += 1
             continue
         sec = g(r, "section").upper().replace(" ", "")
-        name = g(r, "contributor")
+        name = html.unescape(g(r, "contributor"))
         nn = norm(name)
         seat = (f["office"], f["district"].lstrip("0"))
         last = surname(f["name"])
