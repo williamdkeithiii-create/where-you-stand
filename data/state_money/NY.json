@@ -87,6 +87,65 @@
    "src": null
   },
   {
+   "cand": "Michael Louis Henry",
+   "office": "Attorney General",
+   "district": null,
+   "committee": "Friends of Michael Henry",
+   "committee_id": "414965",
+   "party": null,
+   "total": 556744.25,
+   "n_contrib": 11188,
+   "by_type": {
+    "individuals": 545224.25,
+    "pacs_orgs": 1350.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 10170.0
+   },
+   "top_groups": [
+    {
+     "n": "AMG Demolition Inc",
+     "amt": 5000.0
+    },
+    {
+     "n": "Arsenal Scaffold Inc",
+     "amt": 5000.0
+    },
+    {
+     "n": "Friends of Inna Vernikov 2025",
+     "amt": 1250.0
+    },
+    {
+     "n": "The Retired Police Assn State of NY",
+     "amt": 100.0
+    },
+    {
+     "n": "Alice K Hashimi Living Trust",
+     "amt": 40.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Andrew M Cuomo",
+   "office": "Attorney General",
+   "district": null,
+   "committee": "Andrew Cuomo for New York Inc.",
+   "committee_id": "9438",
+   "party": null,
+   "total": 3893.0,
+   "n_contrib": 72,
+   "by_type": {
+    "individuals": 2738.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 1155.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
    "cand": "Letitia  James",
    "office": "Attorney General",
    "district": null,
@@ -431,6 +490,30 @@
    "src": null
   },
   {
+   "cand": "Larry  Sharpe",
+   "office": "Governor",
+   "district": null,
+   "committee": "Larry Sharpe For Governor",
+   "committee_id": "17618",
+   "party": null,
+   "total": 147080.48,
+   "n_contrib": 1033,
+   "by_type": {
+    "individuals": 146199.48,
+    "pacs_orgs": 125.0,
+    "party": 0.0,
+    "self": 100.0,
+    "other": 656.0
+   },
+   "top_groups": [
+    {
+     "n": "WILEYS ARK ANIMAL CARE PC",
+     "amt": 125.0
+    }
+   ],
+   "src": null
+  },
+  {
    "cand": "James M Kernan",
    "office": "Governor",
    "district": null,
@@ -531,25 +614,6 @@
    "src": null
   },
   {
-   "cand": "Kathy C. Hochul",
-   "office": "Governor",
-   "district": null,
-   "committee": "Friends Of Kathy Marchione Committee",
-   "committee_id": "7945",
-   "party": null,
-   "total": 1150.0,
-   "n_contrib": 3,
-   "by_type": {
-    "individuals": 650.0,
-    "pacs_orgs": 0.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 500.0
-   },
-   "top_groups": [],
-   "src": null
-  },
-  {
    "cand": "Tiwana M. Lewis",
    "office": "Governor",
    "district": null,
@@ -587,6 +651,25 @@
     "pacs_orgs": 0.0,
     "party": 0.0,
     "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Richard Jerry Carozza",
+   "office": "State House",
+   "district": "1",
+   "committee": "Friends of Richard Carozza",
+   "committee_id": "528127",
+   "party": null,
+   "total": 500.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 250.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 250.0,
     "other": 0.0
    },
    "top_groups": [],
@@ -727,46 +810,6 @@
     {
      "n": "C.M. Richey Electrical Contractors Inc.",
      "amt": 3000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Will  Sussman",
-   "office": "State House",
-   "district": "4",
-   "committee": "Friends Of Will Barclay",
-   "committee_id": "11359",
-   "party": null,
-   "total": 128471.0,
-   "n_contrib": 149,
-   "by_type": {
-    "individuals": 24165.0,
-    "pacs_orgs": 85700.0,
-    "party": 1000.0,
-    "self": 0.0,
-    "other": 17606.0
-   },
-   "top_groups": [
-    {
-     "n": "Barclay Damon Llp",
-     "amt": 3600.0
-    },
-    {
-     "n": "Syracuse Tomorrow Pac",
-     "amt": 3500.0
-    },
-    {
-     "n": "New Yorkers for Local Business PAC",
-     "amt": 3000.0
-    },
-    {
-     "n": "CAIPA PAC",
-     "amt": 2500.0
-    },
-    {
-     "n": "Nys Troopers Political Action Committee",
-     "amt": 2500.0
     }
    ],
    "src": null
@@ -1190,46 +1233,6 @@
    "cand": "Joe  Cardinale",
    "office": "State House",
    "district": "11",
-   "committee": "Friends of Joe DeStefano",
-   "committee_id": "414194",
-   "party": null,
-   "total": 113191.25,
-   "n_contrib": 481,
-   "by_type": {
-    "individuals": 29597.03,
-    "pacs_orgs": 56219.22,
-    "party": 0.0,
-    "self": 100.0,
-    "other": 27275.0
-   },
-   "top_groups": [
-    {
-     "n": "Plumbers Local Union # 200 PAC",
-     "amt": 3125.0
-    },
-    {
-     "n": "Arrow Steel Window Corp",
-     "amt": 3000.0
-    },
-    {
-     "n": "Suffolk County PBA PAC",
-     "amt": 3000.0
-    },
-    {
-     "n": "Gilbert Blaszcyk & Milburn LLP",
-     "amt": 2050.0
-    },
-    {
-     "n": "H & E Equipment Corp",
-     "amt": 2000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Joe  Cardinale",
-   "office": "State House",
-   "district": "11",
    "committee": "Joe Cardinale for Assembly",
    "committee_id": "414559",
    "party": null,
@@ -1286,6 +1289,82 @@
     {
      "n": "Friends of Theresa Mari",
      "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Keith P. Brown",
+   "office": "State House",
+   "district": "12",
+   "committee": "Friends of Keith Brown 2026",
+   "committee_id": "506859",
+   "party": null,
+   "total": 32335.0,
+   "n_contrib": 99,
+   "by_type": {
+    "individuals": 17485.0,
+    "pacs_orgs": 9800.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 5050.0
+   },
+   "top_groups": [
+    {
+     "n": "Suffolk County Pba Pac",
+     "amt": 1300.0
+    },
+    {
+     "n": "Breslin Realty Dev Corp",
+     "amt": 1000.0
+    },
+    {
+     "n": "Brown Altman & Dileo Llp",
+     "amt": 1000.0
+    },
+    {
+     "n": "Ibew New York",
+     "amt": 1000.0
+    },
+    {
+     "n": "LawPac of New York",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Keith P. Brown",
+   "office": "State House",
+   "district": "12",
+   "committee": "Friends of Keith Brown 2024",
+   "committee_id": "414396",
+   "party": null,
+   "total": 3900.0,
+   "n_contrib": 10,
+   "by_type": {
+    "individuals": 1850.0,
+    "pacs_orgs": 750.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1300.0
+   },
+   "top_groups": [
+    {
+     "n": "Suffolk County Detectives Association",
+     "amt": 500.0
+    },
+    {
+     "n": "The Sign Guys Corp",
+     "amt": 300.0
+    },
+    {
+     "n": "Suffolk County Pba Inc",
+     "amt": 250.0
+    },
+    {
+     "n": "Mehran Realty Group LLC",
+     "amt": 200.0
     }
    ],
    "src": null
@@ -1750,6 +1829,25 @@
    "src": null
   },
   {
+   "cand": "Lisa  Ortiz",
+   "office": "State House",
+   "district": "18",
+   "committee": "Friends of Lisa Ortiz",
+   "committee_id": "382463",
+   "party": null,
+   "total": 100.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 100.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
    "cand": "Edward P Ra",
    "office": "State House",
    "district": "19",
@@ -2063,46 +2161,6 @@
    "src": null
   },
   {
-   "cand": "Mike  Scala",
-   "office": "State House",
-   "district": "23",
-   "committee": "Friends Of Mike Gianaris",
-   "committee_id": "10230",
-   "party": null,
-   "total": 323250.06,
-   "n_contrib": 184,
-   "by_type": {
-    "individuals": 83875.06,
-    "pacs_orgs": 211875.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 27500.0
-   },
-   "top_groups": [
-    {
-     "n": "State Street Associates Pac",
-     "amt": 8000.0
-    },
-    {
-     "n": "Common Ground Hudson Valley PAC",
-     "amt": 6000.0
-    },
-    {
-     "n": "1199 Seiu",
-     "amt": 5000.0
-    },
-    {
-     "n": "Afscme",
-     "amt": 5000.0
-    },
-    {
-     "n": "Anthem Health PAC",
-     "amt": 5000.0
-    }
-   ],
-   "src": null
-  },
-  {
    "cand": "Pesach  Osina",
    "office": "State House",
    "district": "23",
@@ -2284,6 +2342,25 @@
      "amt": 3000.0
     }
    ],
+   "src": null
+  },
+  {
+   "cand": "Mahtab  Khan",
+   "office": "State House",
+   "district": "24",
+   "committee": "Yes We Khan - Mahtab for NY AD 24",
+   "committee_id": "538585",
+   "party": null,
+   "total": 5827.05,
+   "n_contrib": 92,
+   "by_type": {
+    "individuals": 5727.05,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 100.0,
+    "other": 0.0
+   },
+   "top_groups": [],
    "src": null
   },
   {
@@ -2870,6 +2947,25 @@
    "src": null
   },
   {
+   "cand": "Andreas   Migias",
+   "office": "State House",
+   "district": "34",
+   "committee": "Andreas Migias for Assembly 2026",
+   "committee_id": "570181",
+   "party": null,
+   "total": 11575.19,
+   "n_contrib": 57,
+   "by_type": {
+    "individuals": 10520.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 1055.19,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
    "cand": "Rosa  Sanchez",
    "office": "State House",
    "district": "34",
@@ -2984,6 +3080,30 @@
     {
      "n": "32BJ United ADF",
      "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Pia  Rahman",
+   "office": "State House",
+   "district": "37",
+   "committee": "Pia Rahman for Assembly",
+   "committee_id": "580711",
+   "party": null,
+   "total": 21645.69,
+   "n_contrib": 255,
+   "by_type": {
+    "individuals": 21245.69,
+    "pacs_orgs": 400.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Eleanor Roosevelt Legacy Committee",
+     "amt": 400.0
     }
    ],
    "src": null
@@ -3986,6 +4106,25 @@
    "src": null
   },
   {
+   "cand": "Paperboy Love Prince",
+   "office": "State House",
+   "district": "54",
+   "committee": "Paperboy Love Prince for Assembly 2026",
+   "committee_id": "580708",
+   "party": null,
+   "total": 30.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 10.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 20.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
    "cand": "Latrice Monique Walker",
    "office": "State House",
    "district": "55",
@@ -4146,6 +4285,25 @@
      "amt": 2000.0
     }
    ],
+   "src": null
+  },
+  {
+   "cand": "Samantha N. Johnson",
+   "office": "State House",
+   "district": "57",
+   "committee": "Samantha Johnson for BK",
+   "committee_id": "580637",
+   "party": null,
+   "total": 11587.0,
+   "n_contrib": 151,
+   "by_type": {
+    "individuals": 11587.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
    "src": null
   },
   {
@@ -5177,6 +5335,25 @@
    "src": null
   },
   {
+   "cand": "Tameeka  Garcia-Taylor",
+   "office": "State House",
+   "district": "68",
+   "committee": "People for Progress - Tameeka Garcia Taylor",
+   "committee_id": "569189",
+   "party": null,
+   "total": 12245.0,
+   "n_contrib": 152,
+   "by_type": {
+    "individuals": 12245.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
    "cand": "William P. Smith",
    "office": "State House",
    "district": "68",
@@ -5364,6 +5541,25 @@
    "n_contrib": 1,
    "by_type": {
     "individuals": 150.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Daniel J. O'Donnell",
+   "office": "State House",
+   "district": "69",
+   "committee": "Friends Of Daniel ODonnell",
+   "committee_id": "14285",
+   "party": null,
+   "total": 100.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 100.0,
     "pacs_orgs": 0.0,
     "party": 0.0,
     "self": 0.0,
@@ -5639,6 +5835,74 @@
    "src": null
   },
   {
+   "cand": "Alex William Bores",
+   "office": "State House",
+   "district": "73",
+   "committee": "ALEX BORES 2026",
+   "committee_id": "445946",
+   "party": null,
+   "total": 234681.23,
+   "n_contrib": 364,
+   "by_type": {
+    "individuals": 96405.73,
+    "pacs_orgs": 39850.0,
+    "party": 90925.5,
+    "self": 0.0,
+    "other": 7500.0
+   },
+   "top_groups": [
+    {
+     "n": "Manhattan Beer Distributors NYS PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "IUOE Local 30 State PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "DEMOCRATS FOR EDUCATION REFORM",
+     "amt": 2000.0
+    },
+    {
+     "n": "Nys Afl-Cio Cope",
+     "amt": 2000.0
+    },
+    {
+     "n": "Nysba Pac",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Alex William Bores",
+   "office": "State House",
+   "district": "73",
+   "committee": "Alex Bores for New York",
+   "committee_id": "308704",
+   "party": null,
+   "total": 1250.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1000.0
+   },
+   "top_groups": [
+    {
+     "n": "GEICO Casualty Company",
+     "amt": 1000.0
+    },
+    {
+     "n": "JPMorgan Chase and Co PAC",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
    "cand": "Jonathan L Bing",
    "office": "State House",
    "district": "73",
@@ -5655,6 +5919,46 @@
     "other": 0.0
    },
    "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Brian P Kavanagh",
+   "office": "State House",
+   "district": "74",
+   "committee": "Brian Kavanagh for New York",
+   "committee_id": "496650",
+   "party": null,
+   "total": 117673.0,
+   "n_contrib": 344,
+   "by_type": {
+    "individuals": 103173.0,
+    "pacs_orgs": 7000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 7500.0
+   },
+   "top_groups": [
+    {
+     "n": "Manufactured Housing PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Greenberg Traurig PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "Bricklayers & Allied Craftworkers Local",
+     "amt": 1000.0
+    },
+    {
+     "n": "Cipriani USA Inc.",
+     "amt": 1000.0
+    },
+    {
+     "n": "NYS AFL-CIO",
+     "amt": 1000.0
+    }
+   ],
    "src": null
   },
   {
@@ -6541,6 +6845,30 @@
    "src": null
   },
   {
+   "cand": "Gregory  Blackmon",
+   "office": "State House",
+   "district": "84",
+   "committee": "Friends of Gregory Blackmon",
+   "committee_id": "580266",
+   "party": null,
+   "total": 1170.0,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 170.0,
+    "pacs_orgs": 1000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "LEE New York PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
    "cand": "Emerita  Torres",
    "office": "State House",
    "district": "85",
@@ -7102,6 +7430,46 @@
     {
      "n": "Laborers Local 60 Pac Fund",
      "amt": 3000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Joseph M. Destefano",
+   "office": "State House",
+   "district": "94",
+   "committee": "Friends of Joe DeStefano",
+   "committee_id": "414194",
+   "party": null,
+   "total": 113191.25,
+   "n_contrib": 481,
+   "by_type": {
+    "individuals": 29597.03,
+    "pacs_orgs": 56219.22,
+    "party": 0.0,
+    "self": 100.0,
+    "other": 27275.0
+   },
+   "top_groups": [
+    {
+     "n": "Plumbers Local Union # 200 PAC",
+     "amt": 3125.0
+    },
+    {
+     "n": "Arrow Steel Window Corp",
+     "amt": 3000.0
+    },
+    {
+     "n": "Suffolk County PBA PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "Gilbert Blaszcyk & Milburn LLP",
+     "amt": 2050.0
+    },
+    {
+     "n": "H & E Equipment Corp",
+     "amt": 2000.0
     }
    ],
    "src": null
@@ -7763,6 +8131,25 @@
    "src": null
   },
   {
+   "cand": "Kevin A. Cahill",
+   "office": "State House",
+   "district": "103",
+   "committee": "Friends Of Kevin Cahill",
+   "committee_id": "13184",
+   "party": null,
+   "total": 50.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 50.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
    "cand": "Jonathan G. Jacobson",
    "office": "State House",
    "district": "104",
@@ -8187,30 +8574,6 @@
    "src": null
   },
   {
-   "cand": "Gregory A  Campus",
-   "office": "State House",
-   "district": "106",
-   "committee": "Friends of Gregory Blackmon",
-   "committee_id": "580266",
-   "party": null,
-   "total": 1170.0,
-   "n_contrib": 5,
-   "by_type": {
-    "individuals": 170.0,
-    "pacs_orgs": 1000.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "LEE New York PAC",
-     "amt": 1000.0
-    }
-   ],
-   "src": null
-  },
-  {
    "cand": "Chloe  Pierce",
    "office": "State House",
    "district": "107",
@@ -8304,6 +8667,25 @@
     "pacs_orgs": 0.0,
     "party": 0.0,
     "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Christopher J. Lansing",
+   "office": "State House",
+   "district": "107",
+   "committee": "Christopher J. Lansing for NYS Assembly",
+   "committee_id": "580583",
+   "party": null,
+   "total": 544.0,
+   "n_contrib": 12,
+   "by_type": {
+    "individuals": 539.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 5.0,
     "other": 0.0
    },
    "top_groups": [],
@@ -8442,6 +8824,25 @@
      "amt": 50.0
     }
    ],
+   "src": null
+  },
+  {
+   "cand": "Jeffrey  Madden",
+   "office": "State House",
+   "district": "110",
+   "committee": "Friends of Jeff Madden",
+   "committee_id": "360905",
+   "party": null,
+   "total": 49.43,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 49.43,
+    "other": 0.0
+   },
+   "top_groups": [],
    "src": null
   },
   {
@@ -8716,6 +9117,46 @@
    "src": null
   },
   {
+   "cand": "D. Billy  Jones",
+   "office": "State House",
+   "district": "115",
+   "committee": "Friends Of Billy Jones",
+   "committee_id": "19019",
+   "party": null,
+   "total": 20268.74,
+   "n_contrib": 35,
+   "by_type": {
+    "individuals": 3268.74,
+    "pacs_orgs": 16000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1000.0
+   },
+   "top_groups": [
+    {
+     "n": "Afscme",
+     "amt": 1500.0
+    },
+    {
+     "n": "Saint Regis Mohawk Tribe General Fund",
+     "amt": 1500.0
+    },
+    {
+     "n": "Correctional Officers' Benevolent Ass.",
+     "amt": 1000.0
+    },
+    {
+     "n": "NYS Energy Coalition PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "The Business Council Pac",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
    "cand": "Scott A Gray",
    "office": "State House",
    "district": "116",
@@ -8796,6 +9237,46 @@
    "src": null
   },
   {
+   "cand": "Kenneth  Blankenbush",
+   "office": "State House",
+   "district": "117",
+   "committee": "Friends of Ken Blankenbush",
+   "committee_id": "8209",
+   "party": null,
+   "total": 31140.0,
+   "n_contrib": 58,
+   "by_type": {
+    "individuals": 5340.0,
+    "pacs_orgs": 12625.0,
+    "party": 300.0,
+    "self": 500.0,
+    "other": 12375.0
+   },
+   "top_groups": [
+    {
+     "n": "Fx Caprara Auto Sales Inc",
+     "amt": 3000.0
+    },
+    {
+     "n": "Washington Summit Associates Llc",
+     "amt": 1500.0
+    },
+    {
+     "n": "DARREN ASHCROFT PROP SERV LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "North Country Capital LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Rpac Of New York State",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
    "cand": "Dennis   Gordon",
    "office": "State House",
    "district": "117",
@@ -8830,6 +9311,65 @@
     },
     {
      "n": "Oneida County Democratic Committee",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Robert Frank Walters",
+   "office": "State House",
+   "district": "117",
+   "committee": "Friends of Bob Walters",
+   "committee_id": "580715",
+   "party": null,
+   "total": 2660.0,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 1000.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 1600.0,
+    "other": 60.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Robert J. Smullen",
+   "office": "State House",
+   "district": "118",
+   "committee": "Friends of Robert Smullen 2026",
+   "committee_id": "527997",
+   "party": null,
+   "total": 47128.35,
+   "n_contrib": 293,
+   "by_type": {
+    "individuals": 31349.49,
+    "pacs_orgs": 3050.0,
+    "party": 0.0,
+    "self": 11133.86,
+    "other": 1595.0
+   },
+   "top_groups": [
+    {
+     "n": "NY Anesthesiologists PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "NYSANA-CRNA PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "NYS Dental Assoc Political Action Comm.",
+     "amt": 500.0
+    },
+    {
+     "n": "Nysut",
+     "amt": 500.0
+    },
+    {
+     "n": "Rpac Of Nys",
      "amt": 500.0
     }
    ],
@@ -9154,6 +9694,46 @@
    "src": null
   },
   {
+   "cand": "Marianne  Buttenschon",
+   "office": "State House",
+   "district": "119",
+   "committee": "Friends Of Marianne Buttenschon",
+   "committee_id": "12274",
+   "party": null,
+   "total": 8785.0,
+   "n_contrib": 51,
+   "by_type": {
+    "individuals": 3125.0,
+    "pacs_orgs": 4050.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1610.0
+   },
+   "top_groups": [
+    {
+     "n": "Capital Region Business Pac",
+     "amt": 1000.0
+    },
+    {
+     "n": "Public Employees Federation",
+     "amt": 500.0
+    },
+    {
+     "n": "Park Strategies PAC",
+     "amt": 450.0
+    },
+    {
+     "n": "Manatt Phelps & Phillips LLP",
+     "amt": 350.0
+    },
+    {
+     "n": "Nail Pac",
+     "amt": 350.0
+    }
+   ],
+   "src": null
+  },
+  {
    "cand": "James  Weatherup",
    "office": "State House",
    "district": "120",
@@ -9321,6 +9901,25 @@
    "src": null
   },
   {
+   "cand": "David Hiscock Knapp",
+   "office": "State House",
+   "district": "121",
+   "committee": "David Knapp for NYS Assembly",
+   "committee_id": "569685",
+   "party": null,
+   "total": 650.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 650.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
    "cand": "Brian D. Miller",
    "office": "State House",
    "district": "122",
@@ -9448,6 +10047,25 @@
    "src": null
   },
   {
+   "cand": "Anthony L Micaroni",
+   "office": "State House",
+   "district": "122",
+   "committee": "Friends of Anthony Micaroni",
+   "committee_id": "580577",
+   "party": null,
+   "total": 3624.42,
+   "n_contrib": 57,
+   "by_type": {
+    "individuals": 3124.42,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 500.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
    "cand": "Daniel   Norton",
    "office": "State House",
    "district": "123",
@@ -9483,6 +10101,46 @@
     {
      "n": "Plumbers & Pipe Fitters Local Union 112",
      "amt": 1590.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Nick R. Libous",
+   "office": "State House",
+   "district": "123",
+   "committee": "Friends Of Nick Libous",
+   "committee_id": "4222",
+   "party": null,
+   "total": 43301.0,
+   "n_contrib": 186,
+   "by_type": {
+    "individuals": 29582.0,
+    "pacs_orgs": 3500.0,
+    "party": 3500.0,
+    "self": 2000.0,
+    "other": 4719.0
+   },
+   "top_groups": [
+    {
+     "n": "Broome County Democratic Committee",
+     "amt": 3500.0
+    },
+    {
+     "n": "Nys Laborers Pac",
+     "amt": 1500.0
+    },
+    {
+     "n": "Dsg Ny State Pac",
+     "amt": 500.0
+    },
+    {
+     "n": "NY PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Patriot PAC NY",
+     "amt": 500.0
     }
    ],
    "src": null
@@ -9553,6 +10211,25 @@
      "amt": 30.0
     }
    ],
+   "src": null
+  },
+  {
+   "cand": "Nick R. Libous",
+   "office": "State House",
+   "district": "123",
+   "committee": "Friends of Nick Libous 2026",
+   "committee_id": "590923",
+   "party": null,
+   "total": 14598.0,
+   "n_contrib": 94,
+   "by_type": {
+    "individuals": 14348.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 250.0,
+    "other": 0.0
+   },
+   "top_groups": [],
    "src": null
   },
   {
@@ -9737,6 +10414,46 @@
     },
     {
      "n": "Empire State Abc Pac",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Donna A Lupardo",
+   "office": "State House",
+   "district": "126",
+   "committee": "Friends Of Donna Lupardo",
+   "committee_id": "5015",
+   "party": null,
+   "total": 49412.0,
+   "n_contrib": 107,
+   "by_type": {
+    "individuals": 13494.0,
+    "pacs_orgs": 27024.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 8894.0
+   },
+   "top_groups": [
+    {
+     "n": "American Racing-Tioga Downs Inc.",
+     "amt": 2000.0
+    },
+    {
+     "n": "BW PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Capital Region Business Pac",
+     "amt": 1000.0
+    },
+    {
+     "n": "Hanys Pac",
+     "amt": 1000.0
+    },
+    {
+     "n": "Hinman Howard & Kattell Llp",
      "amt": 1000.0
     }
    ],
@@ -10201,6 +10918,46 @@
     },
     {
      "n": "SALT PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jeff  Gallahan",
+   "office": "State House",
+   "district": "131",
+   "committee": "Friends Of Jeff Gallahan",
+   "committee_id": "8465",
+   "party": null,
+   "total": 26449.89,
+   "n_contrib": 187,
+   "by_type": {
+    "individuals": 12064.89,
+    "pacs_orgs": 6220.0,
+    "party": 1000.0,
+    "self": 0.0,
+    "other": 7165.0
+   },
+   "top_groups": [
+    {
+     "n": "SA Dunn LLC",
+     "amt": 3000.0
+    },
+    {
+     "n": "Seneca County Republican Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Lawpac Of New York",
+     "amt": 750.0
+    },
+    {
+     "n": "L M Sessler Excavating & Wrecking Inc",
+     "amt": 700.0
+    },
+    {
+     "n": "Claudia Tenney For Congress",
      "amt": 500.0
     }
    ],
@@ -10757,6 +11514,46 @@
    "src": null
   },
   {
+   "cand": "Crystal D Peoples",
+   "office": "State House",
+   "district": "141",
+   "committee": "Friends Of Crystal D Peoples (Focp)",
+   "committee_id": "7485",
+   "party": null,
+   "total": 223475.99,
+   "n_contrib": 235,
+   "by_type": {
+    "individuals": 94500.99,
+    "pacs_orgs": 80550.0,
+    "party": 250.0,
+    "self": 0.0,
+    "other": 48175.0
+   },
+   "top_groups": [
+    {
+     "n": "Hodgson & Russ Llp",
+     "amt": 5750.0
+    },
+    {
+     "n": "PWC US Group LLP",
+     "amt": 3750.0
+    },
+    {
+     "n": "1199 SEIU NYS PA Fund PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "Delaware North Co Inc",
+     "amt": 3000.0
+    },
+    {
+     "n": "MOLINA HEALTHCARE PAC",
+     "amt": 3000.0
+    }
+   ],
+   "src": null
+  },
+  {
    "cand": "Gary A Dickson",
    "office": "State House",
    "district": "142",
@@ -10912,46 +11709,6 @@
     {
      "n": "MARRANO MARC EQUITY CORPORATION",
      "amt": 1500.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Donna  L Dye Sholk",
-   "office": "State House",
-   "district": "144",
-   "committee": "Friends Of Donna Lupardo",
-   "committee_id": "5015",
-   "party": null,
-   "total": 49412.0,
-   "n_contrib": 107,
-   "by_type": {
-    "individuals": 13494.0,
-    "pacs_orgs": 27024.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 8894.0
-   },
-   "top_groups": [
-    {
-     "n": "American Racing-Tioga Downs Inc.",
-     "amt": 2000.0
-    },
-    {
-     "n": "BW PAC",
-     "amt": 1000.0
-    },
-    {
-     "n": "Capital Region Business Pac",
-     "amt": 1000.0
-    },
-    {
-     "n": "Hanys Pac",
-     "amt": 1000.0
-    },
-    {
-     "n": "Hinman Howard & Kattell Llp",
-     "amt": 1000.0
     }
    ],
    "src": null
@@ -11413,6 +12170,34 @@
    "src": null
   },
   {
+   "cand": "Sean M. Ryan",
+   "office": "State House",
+   "district": "149",
+   "committee": "Sean Ryan Victory Fund",
+   "committee_id": "425286",
+   "party": null,
+   "total": 4000.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 4000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Afscme",
+     "amt": 3500.0
+    },
+    {
+     "n": "Stella and Luna Development",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
    "cand": "Andrew Mark Molitor",
    "office": "State House",
    "district": "150",
@@ -11820,6 +12605,25 @@
    "src": null
   },
   {
+   "cand": "William  Kimbark",
+   "office": "State Senate",
+   "district": "5",
+   "committee": "Friends of William Kimbark",
+   "committee_id": "591274",
+   "party": null,
+   "total": 10.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 10.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
    "cand": "Siela A Bynoe",
    "office": "State Senate",
    "district": "6",
@@ -12135,6 +12939,46 @@
    "src": null
   },
   {
+   "cand": "Alexis  Weik",
+   "office": "State Senate",
+   "district": "8",
+   "committee": "ReElect Senator Alexis Weik",
+   "committee_id": "506750",
+   "party": null,
+   "total": 9100.0,
+   "n_contrib": 14,
+   "by_type": {
+    "individuals": 1850.0,
+    "pacs_orgs": 7250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Pba Of The City Of Ny Pac",
+     "amt": 2500.0
+    },
+    {
+     "n": "International Union of Operating Enginee",
+     "amt": 1000.0
+    },
+    {
+     "n": "SMART LOCAL UNION NO 28",
+     "amt": 1000.0
+    },
+    {
+     "n": "Suffolk County Pba Pac",
+     "amt": 1000.0
+    },
+    {
+     "n": "IPPNY-PAC",
+     "amt": 350.0
+    }
+   ],
+   "src": null
+  },
+  {
    "cand": "Jarett C. Gandolfo",
    "office": "State Senate",
    "district": "8",
@@ -12323,6 +13167,53 @@
    "src": null
   },
   {
+   "cand": "Adam Muhammad Azam",
+   "office": "State Senate",
+   "district": "11",
+   "committee": "Friends of Adam Azam",
+   "committee_id": "569399",
+   "party": null,
+   "total": 51459.63,
+   "n_contrib": 57,
+   "by_type": {
+    "individuals": 7100.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 44359.63
+   },
+   "top_groups": [
+    {
+     "n": "amercian bank",
+     "amt": 118.63
+    },
+    {
+     "n": "american bank",
+     "amt": 41.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Andrew R. Engel",
+   "office": "State Senate",
+   "district": "11",
+   "committee": "Neighbors for Andrew R. Engel",
+   "committee_id": "580619",
+   "party": null,
+   "total": 13234.35,
+   "n_contrib": 157,
+   "by_type": {
+    "individuals": 10880.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 2354.35,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
    "cand": "Toby  Ann Stavisky",
    "office": "State Senate",
    "district": "11",
@@ -12382,6 +13273,46 @@
     {
      "n": "Eric Thor Solutions",
      "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Michael  Gianaris",
+   "office": "State Senate",
+   "district": "12",
+   "committee": "Friends Of Mike Gianaris",
+   "committee_id": "10230",
+   "party": null,
+   "total": 323250.06,
+   "n_contrib": 184,
+   "by_type": {
+    "individuals": 83875.06,
+    "pacs_orgs": 211875.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 27500.0
+   },
+   "top_groups": [
+    {
+     "n": "State Street Associates Pac",
+     "amt": 8000.0
+    },
+    {
+     "n": "Common Ground Hudson Valley PAC",
+     "amt": 6000.0
+    },
+    {
+     "n": "1199 Seiu",
+     "amt": 5000.0
+    },
+    {
+     "n": "Afscme",
+     "amt": 5000.0
+    },
+    {
+     "n": "Anthem Health PAC",
+     "amt": 5000.0
     }
    ],
    "src": null
@@ -12600,6 +13531,25 @@
     "pacs_orgs": 0.0,
     "party": 0.0,
     "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Sheryl Ann Fetik",
+   "office": "State Senate",
+   "district": "12",
+   "committee": "Sheryl Fetik for State Senate 12 SD",
+   "committee_id": "591220",
+   "party": null,
+   "total": 1226.98,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 150.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 1076.98,
     "other": 0.0
    },
    "top_groups": [],
@@ -13464,46 +14414,6 @@
    "src": null
   },
   {
-   "cand": "Alexis  Rodriguez",
-   "office": "State Senate",
-   "district": "24",
-   "committee": "ReElect Senator Alexis Weik",
-   "committee_id": "506750",
-   "party": null,
-   "total": 9100.0,
-   "n_contrib": 14,
-   "by_type": {
-    "individuals": 1850.0,
-    "pacs_orgs": 7250.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Pba Of The City Of Ny Pac",
-     "amt": 2500.0
-    },
-    {
-     "n": "International Union of Operating Enginee",
-     "amt": 1000.0
-    },
-    {
-     "n": "SMART LOCAL UNION NO 28",
-     "amt": 1000.0
-    },
-    {
-     "n": "Suffolk County Pba Pac",
-     "amt": 1000.0
-    },
-    {
-     "n": "IPPNY-PAC",
-     "amt": 350.0
-    }
-   ],
-   "src": null
-  },
-  {
    "cand": "Jabari  Brisport",
    "office": "State Senate",
    "district": "25",
@@ -13664,46 +14574,6 @@
    "src": null
   },
   {
-   "cand": "Brian  Fox",
-   "office": "State Senate",
-   "district": "26",
-   "committee": "Brian Kavanagh for Senate",
-   "committee_id": "371418",
-   "party": null,
-   "total": 18835.0,
-   "n_contrib": 14,
-   "by_type": {
-    "individuals": 1250.0,
-    "pacs_orgs": 11000.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 6585.0
-   },
-   "top_groups": [
-    {
-     "n": "NYSAFAH PAC",
-     "amt": 5000.0
-    },
-    {
-     "n": "Manhattan Beer Distributors LLC NYS PAC",
-     "amt": 2000.0
-    },
-    {
-     "n": "CAIPA PAC",
-     "amt": 1000.0
-    },
-    {
-     "n": "Common Ground Hudson Valley PAC",
-     "amt": 1000.0
-    },
-    {
-     "n": "LawPAC of New York",
-     "amt": 1000.0
-    }
-   ],
-   "src": null
-  },
-  {
    "cand": "Grace  Lee",
    "office": "State Senate",
    "district": "27",
@@ -13800,6 +14670,46 @@
     "other": 22.0
    },
    "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Brian  Kavanagh",
+   "office": "State Senate",
+   "district": "27",
+   "committee": "Brian Kavanagh for Senate",
+   "committee_id": "371418",
+   "party": null,
+   "total": 18835.0,
+   "n_contrib": 14,
+   "by_type": {
+    "individuals": 1250.0,
+    "pacs_orgs": 11000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 6585.0
+   },
+   "top_groups": [
+    {
+     "n": "NYSAFAH PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "Manhattan Beer Distributors LLC NYS PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "CAIPA PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Common Ground Hudson Valley PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "LawPAC of New York",
+     "amt": 1000.0
+    }
+   ],
    "src": null
   },
   {
@@ -14618,6 +15528,25 @@
    "src": null
   },
   {
+   "cand": "Emma Natalie Arnoff",
+   "office": "State Senate",
+   "district": "39",
+   "committee": "Emma Arnoff for New York",
+   "committee_id": "569658",
+   "party": null,
+   "total": 2050.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 2050.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
    "cand": "Peter  Harckham",
    "office": "State Senate",
    "district": "40",
@@ -14982,6 +15911,25 @@
      "amt": 1500.0
     }
    ],
+   "src": null
+  },
+  {
+   "cand": "Kathleen A Marchione",
+   "office": "State Senate",
+   "district": "43",
+   "committee": "Friends Of Kathy Marchione Committee",
+   "committee_id": "7945",
+   "party": null,
+   "total": 1150.0,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 650.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 500.0
+   },
+   "top_groups": [],
    "src": null
   },
   {
@@ -15440,6 +16388,46 @@
    "src": null
   },
   {
+   "cand": "William A Barclay",
+   "office": "State Senate",
+   "district": "48",
+   "committee": "Friends Of Will Barclay",
+   "committee_id": "11359",
+   "party": null,
+   "total": 128471.0,
+   "n_contrib": 149,
+   "by_type": {
+    "individuals": 24165.0,
+    "pacs_orgs": 85700.0,
+    "party": 1000.0,
+    "self": 0.0,
+    "other": 17606.0
+   },
+   "top_groups": [
+    {
+     "n": "Barclay Damon Llp",
+     "amt": 3600.0
+    },
+    {
+     "n": "Syracuse Tomorrow Pac",
+     "amt": 3500.0
+    },
+    {
+     "n": "New Yorkers for Local Business PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "CAIPA PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "Nys Troopers Political Action Committee",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
    "cand": "Richard  McCarron",
    "office": "State Senate",
    "district": "48",
@@ -15805,6 +16793,46 @@
    "src": null
   },
   {
+   "cand": "Peter  Oberacker",
+   "office": "State Senate",
+   "district": "51",
+   "committee": "Friends of Peter Oberacker 2026",
+   "committee_id": "506856",
+   "party": null,
+   "total": 29492.0,
+   "n_contrib": 125,
+   "by_type": {
+    "individuals": 24992.0,
+    "pacs_orgs": 3000.0,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 1000.0
+   },
+   "top_groups": [
+    {
+     "n": "Assoc.General Contractors of NYS PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "LAWPAC of NEW YORK",
+     "amt": 500.0
+    },
+    {
+     "n": "NYS ACRE Inc.",
+     "amt": 500.0
+    },
+    {
+     "n": "RPAC of NYS",
+     "amt": 500.0
+    },
+    {
+     "n": "Acecny Pac",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
    "cand": "Chris  Hewitt",
    "office": "State Senate",
    "district": "51",
@@ -15849,6 +16877,25 @@
      "amt": 250.0
     }
    ],
+   "src": null
+  },
+  {
+   "cand": "Peter  Oberacker",
+   "office": "State Senate",
+   "district": "51",
+   "committee": "Friends of Peter Oberacker",
+   "committee_id": "414519",
+   "party": null,
+   "total": 2141.0,
+   "n_contrib": 22,
+   "by_type": {
+    "individuals": 2141.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
    "src": null
   },
   {
