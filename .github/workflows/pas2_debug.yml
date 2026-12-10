@@ -24,4 +24,10 @@ jobs:
           for r in B.zlines(B.bulk('/tmp/w', 'pas226.zip')):
               if r[0] == 'C00127811' and (r[15] in ('C00893271', 'C00467571') or 'FINE' in r[7] or 'BARR' in r[7]):
                   print('|'.join(r))
+          n = 0
+          for r in B.zlines(B.bulk('/tmp/w', 'indiv26.zip')):
+              if r[0] == 'C00127811' and r[5] in ('24T', '24E', '24K', '15E') or (r[0] in ('C00893271', 'C00467571') and 'ISRAEL' in (r[7] + ' ' + (r[20] if len(r) > 20 else '')).upper()):
+                  n += 1
+                  if n <= 60: print('INDIV', '|'.join(r)[:260])
+          print('INDIV rows', n)
           PY
