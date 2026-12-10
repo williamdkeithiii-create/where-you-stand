@@ -17,6 +17,7 @@ OUT = sys.argv[sys.argv.index('--report') + 1] if '--report' in sys.argv else No
 KEY = os.environ.get('FEC_API_KEY') or 'DEMO_KEY'
 CALLS = [0]
 REFUSED = []
+UNCHECKED = []
 
 
 def get(path, params):
@@ -131,7 +132,9 @@ for c in CONG:
 def keyset(path, params):
     out, extra = [], {}
     while True:
-        d = get(path, dict(params, per_page=100, **extra))
+        try: d = get(path, dict(params, per_page=100, **extra))
+        except SystemExit as e:
+            UNCHECKED.append(f"{params.get('committee_id')} {path}"); return out
         res = d.get('results', []); out += res
         li = (d.get('pagination') or {}).get('last_indexes')
         if not res or not li or len(res) < 100: return out
@@ -202,6 +205,7 @@ for gid, b, o in sorted(miss, key=lambda t: -sum(t[2])):
 
 print(f"checked {count['money_checked']} of {count['members']} members' money, {count['pacs']} group PACs, {count['links']} member–group links; {CALLS[0]} FEC calls")
 for r in REFUSED[:8]: print('FEC refused:', r)
+for r in UNCHECKED: print('FEC did not answer, part not checked:', r)
 fails = 0
 for k in ('money_id', 'money_total', 'pac_name', 'link_direct', 'link_over', 'link_behind', 'link_missing'):
     L = bad[k]; fails += bool(L)
