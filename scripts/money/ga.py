@@ -446,6 +446,7 @@ def main():
 
     # Pass 1: dedupe by Transaction Id (keep the record from the latest-filed report).
     best = {}
+    variants = defaultdict(set)
     regtypes, ttypes, subtypes, ktypes = Counter(), Counter(), Counter(), Counter()
     nrows = 0
     for p in paths:
@@ -457,6 +458,8 @@ def main():
             tid = (r.get('Transaction Id') or '').strip()
             filed = pdate(r.get('Report Filed Date')) or ''
             k = tid or f'{p}:{nrows}'
+            variants[(r.get('Filing Entity ID') or '').strip()].add(
+                (r.get('Filing Entity Name', ''), r.get('Campaign Committee Name', '') or r.get('Filing Entity Name', '')))
             cur = best.get(k)
             if cur is None or (filed, r.get('Amended') == 'Y') >= cur[0]:
                 best[k] = ((filed, r.get('Amended') == 'Y'), r)
@@ -467,7 +470,6 @@ def main():
     unmapped = Counter()
     office_src = Counter()
     office_cache = {}
-    tried = set()
     through = None
     months = Counter()
     for _, r in best.values():
@@ -484,13 +486,15 @@ def main():
         fid = (r.get('Filing Entity ID') or '').strip()
         fname = r.get('Filing Entity Name', '')
         cname = r.get('Campaign Committee Name', '') or fname
-        hit = office_cache.get(fid)
-        if hit is None and (fid, fname, cname) not in tried:
-            tried.add((fid, fname, cname))
-            p, how = matcher.match(fname, cname)
-            hit = (p[2], p[3], None, how, p[4]) if p else None
-            if hit:
-                office_cache[fid] = hit
+        if fid not in office_cache:
+            hit = None
+            for vf, vc in sorted(variants.get(fid, {(fname, cname)})):
+                p, how = matcher.match(vf, vc)
+                if p:
+                    hit = (p[2], p[3], None, how, p[4])
+                    break
+            office_cache[fid] = hit
+        hit = office_cache[fid]
         if not hit:
             unmapped[(fid, fname)] += amt
             continue
