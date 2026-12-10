@@ -1,6 +1,6 @@
 # Where You Stand paywall (preview, not live)
 
-Members: everything else, grades included.
+Members ($7.99 a month or $59.99 a year): how officials voted, Said vs. Done details, campaign money, news, alerts and everything else.
 Free without an account: grades for every official (`/grades`), the issue quiz with the personal grade, and the help pages (hotlines, help after prison, local help by ZIP). The `/grades` page reads a grades-only data file built by `scripts/build_grades.mjs`; votes, Said vs. Done details, money and news stay locked.
 The live site on GitHub Pages is unchanged until this branch is merged and a host is switched on.
 
@@ -21,6 +21,21 @@ node paywall/test/firebase.test.mjs   # after: cd paywall/firebase/functions && 
 ```
 
 ## Set up (after Will says yes; each account is his to open)
+
+Target: set up by Mon Dec 14, 2026, for membership on at the Jan 3 launch (Will's pick, Dec 9). Nothing is opened, accepted or paid without his yes.
+
+| Step | Who | Cost | Card on file |
+|---|---|---|---|
+| Firebase project "Where You Stand" | Will, done Dec 9 (for alerts) | free | no |
+| Turn on sign-in (Apple, Google, email link) in that project | Will | free up to 50,000 monthly users | no |
+| Create the Firestore database (member records) | Will | free tier | no |
+| Upgrade the project to pay as you go (Blaze), needed for the member-check function and private file storage | Will | about $0 at launch traffic (2 million function calls a month free); set a budget alert | yes |
+| Open Stripe with the Current Hue Gmail (business details, SSN or EIN, payout bank account) | Will | no monthly fee | no |
+| Add the membership product and its two prices in Stripe, turn on the customer portal | Will | 2.9% + 30 cents per card charge, plus 0.7% on subscriptions | no |
+| Paste the Stripe secret key and webhook secret into the host's secrets (never into chat or email) | Will | free | no |
+
+Per sale, Stripe keeps about $0.59 of $7.99 and about $2.46 of $59.99.
+Cloudflare instead of Firebase hosting needs no card (Workers free plan) but is on hold.
 
 Firebase: Authentication > Sign-in method > turn on Apple, Google, Email link. Authorized domains: add whereyoustand.app. Copy the web config into `paywall/site/config.js`.
 
