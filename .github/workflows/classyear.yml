@@ -8,6 +8,7 @@ on:
     paths:
       - scripts/build_classyear.py
       - scripts/check_labels.py
+      - scripts/check_first_visit.py
       - .github/workflows/classyear.yml
   workflow_dispatch: {}
 
@@ -33,6 +34,10 @@ jobs:
         run: |
           curl -sS --retry 3 -o /tmp/leg.json https://unitedstates.github.io/congress-legislators/legislators-current.json
           python3 -I scripts/check_labels.py . /tmp/leg.json
+      - name: Quiz opens on a first visit (site and phone app)
+        run: |
+          git fetch -q --depth=1 origin ios-build && mkdir -p /tmp/appw && for f in index.html app.js; do git show FETCH_HEAD:app/www/$f > /tmp/appw/$f; done
+          python3 -I scripts/check_first_visit.py . /tmp/appw
       - name: Save changes
         run: |
           git config user.name "where-you-stand-bot"
