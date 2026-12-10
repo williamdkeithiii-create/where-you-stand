@@ -82,7 +82,7 @@ def org_name(full, first):
     if len(toks) == 1:
         # one word: only acronyms (AFLAC, GTLA) or mixed-case brand names (DaVita), not a lone surname
         w = full.strip()
-        return full if (w.isupper() and len(w) <= 7) or re.search(r"[a-z][A-Z]", w) else None
+        return full if (w.isupper() and len(w) <= 5) or re.search(r"[a-z][A-Z]", w) else None
     if 2 <= len(toks) <= 3 and all(t.isalpha() for t in toks):
         return None  # could be a person's name typed into one field
     return full
