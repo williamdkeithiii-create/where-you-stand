@@ -49,7 +49,7 @@ jobs:
         timeout-minutes: 3
         continue-on-error: true
         run: python3 -I scripts/build_topics.py . || echo "topics step failed"
-      - name: Phone app's first-screen file (data/app.json: grades and contacts; the app refreshes from it)
+      - name: Phone app first-screen file (data/app.json, grades and contacts, which the app refreshes from)
         timeout-minutes: 3
         continue-on-error: true
         run: python3 -I scripts/build_app_home.py . || echo "app file step failed"
