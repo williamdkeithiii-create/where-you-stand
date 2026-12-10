@@ -33,7 +33,8 @@ def slots(terms):
         y = int(t['end'][:4]) + (0 if t['end'][5:] <= '01-03' else 1)
         d = (date.fromisoformat(t['end']) - date.fromisoformat(t['start'])).days
         by[(t['type'], y)] = by.get((t['type'], y), 0) + d
-    last = max(by, key=lambda k: k[1])
+    t = terms[-1]
+    last = (t['type'], int(t['end'][:4]) + (0 if t['end'][5:] <= '01-03' else 1))  # the slot of the member's current term
     return {k for k, d in by.items() if d >= 365 or k == last}
 
 
