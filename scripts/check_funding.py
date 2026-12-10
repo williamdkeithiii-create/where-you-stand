@@ -120,24 +120,44 @@ for g in LOB['g']:
         if n is None: pass
         elif not (words(g['n'].split(' (')[0]) & words(n)) and acro not in n.lower().replace(' ', '') and not any(w in n.lower() for w in re.findall(r'[a-z]{4,}', g.get('w', '').lower().replace('https', '').replace('www', ''))):
             bad['pac_name'].append(f"{g['n']}: PAC id {p} is registered as \"{n}\"")
-# FEC's own per-candidate totals for each group: PAC gifts (by recipient committee) and outside spending (by candidate)
+# The FEC's own itemized records for each group: every PAC gift (schedule B) and every outside-spending line
+# (schedule E, latest version of each report), mapped to members through the FEC's committee records.
 f2b = {f: b for b, p in leg.items() for f in (p['id'].get('fec') or [])}
-cm2c = {}
-allf = sorted(f2b)
-for ids in chunks(allf):
-    for x in pages('candidates/search/', {'candidate_id': ids}):
-        for pc in x.get('principal_committees') or []: cm2c[pc['committee_id']] = x['candidate_id']
+
+
+def keyset(path, params):
+    out, extra = [], {}
+    while True:
+        d = get(path, dict(params, per_page=100, **extra))
+        res = d.get('results', []); out += res
+        li = (d.get('pagination') or {}).get('last_indexes')
+        if not res or not li or len(res) < 100: return out
+        extra = {k: v for k, v in li.items() if v is not None}
+
+
 off = collections.defaultdict(lambda: [0.0, 0.0, 0.0])  # (gid, bioguide) -> gifts, for, against
+gifts = []
 for g in LOB['g']:
     for p in g.get('pac', []):
-        if p.startswith('C00'):
-            for x in pages('schedules/schedule_b/by_recipient_id/', {'committee_id': p, 'cycle': 2026}):
-                c = cm2c.get(x.get('recipient_id')); b = f2b.get(c)
-                if b: off[(g['id'], b)][0] += float(x.get('total') or 0)
-        for office in ('house', 'senate'):
-            for x in pages('schedules/schedule_e/by_candidate/', {'committee_id': p, 'cycle': 2026, 'office': office}):
-                b = f2b.get(x.get('candidate_id'))
-                if b: off[(g['id'], b)][1 if x.get('support_oppose_indicator') == 'S' else 2] += float(x.get('total') or 0)
+        for x in keyset('schedules/schedule_b/', {'committee_id': p, 'two_year_transaction_period': 2026, 'disbursement_purpose_category': 'CONTRIBUTIONS'}):
+            if x.get('memoed_subtotal') or (x.get('memo_code') or '') == 'X': continue
+            gifts.append((g['id'], x.get('recipient_committee_id'), float(x.get('disbursement_amount') or 0)))
+        seen = set()
+        for x in keyset('schedules/schedule_e/', {'committee_id': p, 'cycle': 2026, 'most_recent': 'true'}):
+            k = (x.get('candidate_id'), x.get('expenditure_amount'), x.get('dissemination_date') or x.get('expenditure_date'), x.get('support_oppose_indicator'))
+            if k in seen: continue
+            seen.add(k); bb = f2b.get(x.get('candidate_id'))
+            if bb: off[(g['id'], bb)][1 if x.get('support_oppose_indicator') == 'S' else 2] += float(x.get('expenditure_amount') or 0)
+rc = sorted({r for _, r, _ in gifts if r})
+cm_cand = {}
+for ids in chunks(rc):
+    for x in pages('committees/', {'committee_id': ids}):
+        cm_cand[x['committee_id']] = [c for c in (x.get('candidate_ids') or [])]
+for gid, r, amt in gifts:
+    for c in cm_cand.get(r, []):
+        bb = f2b.get(c)
+        if bb: off[(gid, bb)][0] += amt; break
+print('itemized gifts read:', len(gifts), '; recipient committees:', len(rc))
 EARMARK = {'aipac', 'jstreet', 'dmfi', 'rjc', 'norpac', 'pia'}
 for b, R in LOB['m'].items():
     nm = (leg.get(b) or {}).get('name', {}).get('official_full') or b
@@ -155,20 +175,6 @@ for b, R in LOB['m'].items():
                 bad['link_behind'].append(f"{nm} ← {g['n']}: {lbl} shown ${have:,}, FEC ${round(want):,}")
     for (gid, bb), o in off.items():
         pass
-# a closer look at links FEC aggregates don't show: the PAC's own itemized gifts, by recipient name
-gpac = {g['id']: [p for p in g.get('pac', []) if p.startswith('C00')] for g in LOB['g']}
-for line in list(bad['link_direct'])[:40]:
-    nm, rest = line.split(' ← ', 1); gname = rest.split(':', 1)[0]
-    gid = next((k for k, v in G.items() if v['n'] == gname), None); b = next((k for k, v in leg.items() if (v['name'].get('official_full') or k) == nm), None)
-    last = (leg.get(b) or {}).get('name', {}).get('last', '')
-    for p in gpac.get(gid, []):
-        d = get('schedules/schedule_b/', {'committee_id': p, 'two_year_transaction_period': 2026, 'recipient_name': last, 'per_page': 100})
-        hits = [(x.get('recipient_name'), x.get('recipient_committee_id'), x.get('disbursement_amount'), (x.get('disbursement_date') or '')[:10]) for x in d.get('results', [])]
-        print('RAW', nm, '<-', gname, p, hits[:6])
-        d = get('schedules/schedule_e/', {'committee_id': p, 'cycle': 2026, 'candidate_search': last, 'per_page': 100}) if gid else {}
-        hits = [(x.get('candidate_name'), x.get('candidate_id'), x.get('support_oppose_indicator'), x.get('expenditure_amount')) for x in d.get('results', [])]
-        if hits: print('RAWIE', nm, '<-', gname, p, len(hits), hits[:3])
-
 # money in FEC records that the page leaves out (sitting members only)
 shown = {(gid, b) for b, R in LOB['m'].items() for gid, *_ in R}
 miss = [(gid, b, o) for (gid, b), o in off.items() if (gid, b) not in shown and sum(o) >= 5000 and b in {c['b'] for c in CONG}]
