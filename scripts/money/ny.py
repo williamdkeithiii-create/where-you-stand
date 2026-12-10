@@ -81,6 +81,33 @@ def get_all(dataset, params):
         off += PAGE
 
 
+ORG_STRONG = re.compile(
+    r"\b(pac|political|action|committee|cmte|comm|inc|incorporated|llc|llp|pllc|lp|ltd|pc|corp|corporation|company|co|"
+    r"union|local|lcl|association|assn|assoc|party|fund|council|federation|club|league|coalition|society|institute|"
+    r"partners|partnership|group|foundation|alliance|caucus|democrats|dems|republicans|gop|chapter|brotherhood|guild|"
+    r"holdings|enterprises|bank|friends|citizens|people|victory|cope|afl|cio|ibew|afscme|seiu|ufcw|teamsters|iupat|"
+    r"iatse|uaw|cwa|nysut|psea|workers|employees|services|carpenters|laborers|electrical|electricians|engineers|"
+    r"realtors|physicians|medical|health|healthcare|hospital|energy|gas|oil|insurance|properties|management|"
+    r"consulting|construction|development|capital|investments|associates|solutions|systems|international|"
+    r"industries|trades|organization|campaign|elect|leadership|future|progress|progressive|majority|government|"
+    r"america|american|national|pennsylvania|york|nys|state|county|city|network|project|for|of|the|benevolent|"
+    r"officers|police|firefighters|teachers|nurses|law|attorneys|firm|realty|group|media|design|technologies|"
+    r"distributors|automotive|motors|restaurant|inn|farms|agency|advisors|strategies|affairs|pba|dscc|dacc|srcc|"
+    r"hdcc|sdcc|actblue|winred|emily|steamfitters|plumbers|pipefitters|ironworkers|bricklayers|sheet|metal)\b", re.I)
+PERSON_HINT = re.compile(r"\b(living trust|revocable trust|family trust|trust|estate of|dr|mr|mrs|ms|jr|sr|ii|iii|iv|esq|md)\b\.?", re.I)
+
+
+def person_like(name):
+    """True when a contributor name could be a person's; such names are never published."""
+    name = (name or "").strip()
+    if PERSON_HINT.search(name):
+        return True
+    if ORG_STRONG.search(name) or re.search(r"\d", name):
+        return False
+    toks = re.findall(r"[A-Za-z][A-Za-z.'\-]*", name)
+    return len(toks) >= 2
+
+
 def norm(s):
     s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
     s = re.sub(r"[^a-z0-9 ]+", " ", s.replace("-", " "))
@@ -381,6 +408,8 @@ def main():
         if sched != "G" and ctype in ORG_TYPES and is_party(name):
             e["by_type"]["pacs_orgs"] -= amt
             e["by_type"]["party"] += amt
+        if person_like(name):
+            continue  # could be a person's name: kept in the totals, never listed
         key = nn
         g = e["_g"].setdefault(key, {"n": name, "amt": 0.0})
         g["amt"] += amt
