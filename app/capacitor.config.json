@@ -1,0 +1,12 @@
+{
+  "appId": "com.currenthue.whereyoustand",
+  "appName": "Where You Stand",
+  "webDir": "www",
+  "server": {
+    "url": "https://whereyoustand.app/?source=app",
+    "allowNavigation": ["whereyoustand.app"]
+  },
+  "plugins": {
+    "FirebaseMessaging": { "presentationOptions": ["badge", "sound", "alert"] }
+  }
+}

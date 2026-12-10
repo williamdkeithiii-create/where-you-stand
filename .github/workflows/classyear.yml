@@ -1,0 +1,49 @@
+name: Weekly update (class year by time in office)
+
+on:
+  schedule:
+    - cron: '17 10 * * 1'   # Mondays 10:17 UTC
+  push:
+    branches: [main]
+    paths:
+      - scripts/build_classyear.py
+      - scripts/check_labels.py
+      - scripts/check_first_visit.py
+      - .github/workflows/classyear.yml
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  classyear:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Terms in office from the Biographical Directory
+        run: python3 -I scripts/build_classyear.py .
+      - name: Check every label against the Biographical Directory
+        run: |
+          curl -sS --retry 3 -o /tmp/leg.json https://unitedstates.github.io/congress-legislators/legislators-current.json
+          python3 -I scripts/check_labels.py . /tmp/leg.json
+      - name: Quiz opens on a first visit (site and phone app)
+        run: |
+          git fetch -q --depth=1 origin ios-build && mkdir -p /tmp/appw && for f in index.html app.js; do git show FETCH_HEAD:app/www/$f > /tmp/appw/$f; done
+          python3 -I scripts/check_first_visit.py . /tmp/appw
+      - name: Save changes
+        run: |
+          git config user.name "where-you-stand-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/classyear.json index.html
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "Class years $(date -u +%Y-%m-%d)"
+          git pull --rebase --autostash
+          git push

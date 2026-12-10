@@ -1,0 +1,53 @@
+{
+ "checked": "2026-12-09T09:33Z",
+ "links": 78,
+ "links_ok": 68,
+ "links_blocked_robots": 10,
+ "phones": 13,
+ "phones_ok": 13,
+ "bad_links": [],
+ "bad_phones": [],
+ "blocked_robots": [
+  {
+   "u": "https://corrections.az.gov/",
+   "status": 403
+  },
+  {
+   "u": "https://data.census.gov/",
+   "status": 403
+  },
+  {
+   "u": "https://dcr.hawaii.gov/",
+   "status": 403
+  },
+  {
+   "u": "https://doc.alaska.gov/",
+   "status": 403
+  },
+  {
+   "u": "https://doc.sd.gov/",
+   "status": 403
+  },
+  {
+   "u": "https://vote.gov/register/",
+   "status": 403
+  },
+  {
+   "u": "https://www.mass.gov/orgs/massachusetts-department-of-correction",
+   "status": 403
+  },
+  {
+   "u": "https://www.findhelp.org/search_results/90012",
+   "status": 403
+  },
+  {
+   "u": "https://www.findhelp.org/search_results/10001",
+   "status": 403
+  },
+  {
+   "u": "https://www.findhelp.org/search_results/60601",
+   "status": 403
+  }
+ ],
+ "rule": "Monthly: every help link must load and every hotline number must appear on its provider’s own page."
+}

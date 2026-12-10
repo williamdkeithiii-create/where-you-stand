@@ -1,0 +1,42 @@
+name: Monthly update (community health numbers by ZIP)
+
+on:
+  schedule:
+    - cron: '41 9 3 * *'   # 3rd of each month, 09:41 UTC
+  push:
+    branches: [main]
+    paths:
+      - scripts/build_sdoh.py
+      - .github/workflows/sdoh.yml
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  sdoh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Census ACS numbers for every ZIP, state and the U.S.
+        env:
+          CENSUS_KEY: ${{ secrets.CENSUS_KEY }}
+        run: python3 -I scripts/build_sdoh.py .
+      - name: Save changes
+        run: |
+          git config user.name "where-you-stand-bot"
+          git config user.email "actions@users.noreply.github.com"
+          [ -f data/sdoh.json ] || { echo "no file yet"; exit 0; }
+          git add data/sdoh.json
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "Community health numbers $(date -u +%Y-%m-%d)"
+          git pull --rebase --autostash
+          git push
