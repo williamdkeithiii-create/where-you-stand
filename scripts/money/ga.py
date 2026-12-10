@@ -3,10 +3,11 @@
 Commission's PeachFile public Data Download (bulk CSV of "Contributions, Loans and Interest Earned").
 
 Source page: https://peachfile.ethics.ga.gov/ (public site, Campaign Finance > Download Data).
-The page's own public, no-login requests are used: the file list (GetDataDownloadDetails), the
-yearly contribution CSV (ExportPublicData/GetExportPublicDownloadData, type CSV) and the public
-candidate search (PublicFilerDetails/GetCandidateDetails), which gives each filer's office sought
-and district; the bulk CSV carries no office field.
+The page's own public, no-login requests are used: the file list (GetDataDownloadDetails) and the
+yearly contribution CSV (ExportPublicData/GetExportPublicDownloadData, type CSV). The bulk CSV has no
+office field, so each filing entity is matched by its registered names to this site's roster of
+sitting legislators and to Georgia's sitting statewide officers, else to the office its committee
+name states (e.g. 'Smith for State Senate').
 
 Writes data/state_money/GA.json: per candidate committee for state legislative and statewide
 executive offices, the cycle total and the top organization / PAC / party donors.
@@ -162,60 +163,146 @@ def classify_office(o):
     return None
 
 
-def load_candidates():
-    """{filing entity id: (office, district, party, filer name, committee name)} from the public
-    PeachFile candidate search (paged JSON, the same request the public Candidates page makes)."""
-    out, offices = {}, Counter()
-    page, size, total, keys_shown = 1, 200, None, False
-    code = None
-    base = {'sortBy': None, 'sortType': None, 'filerName': None, 'politicalPartyCode': None,
-            'OfficeSought': None, 'totalRaisedMax': None, 'totalRaisedMin': None, 'totalSpentMax': None,
-            'totalSpentMin': None, 'balanceFundsMax': None, 'balanceFundsMin': None, 'accountStatus': None,
-            'election': None, 'electionCycle': None, 'transactionSourceTypeCode': None, 'treasurerName': None,
-            'jurisdictionId': None, 'campaignName': None, 'cityDistrictId': None, 'districtTypeId': None,
-            'jurisdictionIsStateOrIsCounty': None, 'districtTypeDesc': None}
-    while page <= 120:
-        b = None
-        for c in ([code] if code else ['CAN', 'RC']):
-            body = dict(base, pageNumber=page, pageSize=size, filerTypeCode=c)
-            b = http(f'{API}/PublicFilerDetails/GetCandidateDetails', body)
-            if b:
-                code = c
-                break
-        if not b:
-            break
-        try:
-            d = json.loads(b)
-            items = d['data']['items'] or []
-            total = d['data'].get('totalItems', total)
-        except Exception as e:  # noqa: BLE001
-            print('candidate search: unexpected reply', type(e).__name__, b[:200])
-            break
-        if not keys_shown and items:
-            print('candidate search fields:', sorted(items[0].keys()))
-            keys_shown = True
-        for it in items:
-            o = it.get('office') or it.get('officeSought') or ''
-            offices[o] += 1
-            off = classify_office(o)
-            fid = str(it.get('filingEntityId') or it.get('entityId') or '').strip()
-            if not off or not fid:
+# Sitting Georgia statewide constitutional officers (December 2026), used only to recognise their
+# campaign committees by name; the bulk file names the filing committee, not the office.
+STATEWIDE = [('Brian Kemp', 'Governor'), ('Burt Jones', 'Lieutenant Governor'), ('Chris Carr', 'Attorney General'),
+             ('Brad Raffensperger', 'Secretary of State'), ('Richard Woods', 'State School Superintendent'),
+             ('John King', 'Insurance Commissioner'), ('Tyler Harper', 'Agriculture Commissioner'),
+             ('Barbara Rivera Holmes', 'Labor Commissioner')]
+STATEWIDE_OFFICES = {'Governor', 'Lieutenant Governor', 'Attorney General', 'Secretary of State',
+                     'State School Superintendent', 'Insurance Commissioner', 'Agriculture Commissioner',
+                     'Labor Commissioner', 'Public Service Commission'}
+LOCAL_RE = re.compile(r"\b(COUNTY|CITY|MAYOR|COUNCIL|ALDERMAN|SHERIFF|CLERK|CORONER|JUDGE|JUSTICE|COURT|"
+                      r"MAGISTRATE|PROBATE|SOLICITOR|DISTRICT ATTORNEY|DA|BOARD|BOE|SCHOOL BOARD|"
+                      r"TAX COMMISSIONER|COMMISSIONER OF|COMMISSION CHAIR|CONGRESS|CONGRESSIONAL|US SENATE|"
+                      r"U S SENATE|US HOUSE|SENATOR OSSOFF)\b")
+OFFICE_WORDS = [
+    (r"\bLT GOV|\bLT GOVERNOR|LIEUTENANT GOVERNOR|\bLG\b", 'Lieutenant Governor'),
+    (r"\bGOVERNOR\b|\bGOV\b", 'Governor'),
+    (r"ATTORNEY GENERAL|\bAG\b", 'Attorney General'),
+    (r"SECRETARY OF STATE|\bSOS\b", 'Secretary of State'),
+    (r"SUPERINTENDENT", 'State School Superintendent'),
+    (r"INSURANCE", 'Insurance Commissioner'),
+    (r"AGRICULTURE", 'Agriculture Commissioner'),
+    (r"LABOR COMMISSIONER", 'Labor Commissioner'),
+    (r"\bPSC\b|PUBLIC SERVICE", 'Public Service Commission'),
+    (r"\bSTATE SENATE\b|\bSENATE\b|\bSD ?\d", 'State Senate'),
+    (r"\bSTATE HOUSE\b|\bHOUSE\b|\bHD ?\d|STATE REP|REPRESENTATIVE", 'State House'),
+]
+
+
+def office_words(text):
+    """Offices named in a committee's registered name, e.g. 'Smith for State Senate' -> {'State Senate'}."""
+    u = norm(text)
+    found = []
+    for pat, off in OFFICE_WORDS:
+        if re.search(pat, u):
+            if off == 'Governor' and 'Lieutenant Governor' in found:
                 continue
-            dist = None
-            if off in ('State Senate', 'State House', 'Public Service Commission'):
-                m = re.search(r'\d+', str(it.get('districtName') or '') + ' ' + o)
-                dist = str(int(m.group())) if m else None
-            rec = (off, dist, it.get('politicalPartyCode') or None, it.get('filerName') or '',
-                   it.get('committeeName') or '', str(it.get('electionYear') or it.get('electionCycle') or ''))
-            prev = out.get(fid)
-            if prev is None or rec[5] > prev[5]:
-                out[fid] = rec
-        if not items or (total is not None and page * size >= total):
-            break
-        page += 1
-    print(f'candidate search (filer type {code}): {total} candidates in {page} pages; state/statewide filers kept: {len(out)}')
-    print('office sought labels:', offices.most_common(40))
-    return out
+            found.append(off)
+    m = re.search(r"\b(?:HD|SD|DISTRICT|DIST)\s*(\d{1,3})\b", u)
+    return found, (str(int(m.group(1))) if m else None)
+
+
+NICK = {}
+for grp in ('MIKE MICHAEL', 'BILL WILLIAM WILL BILLY', 'BOB ROBERT ROB BOBBY', 'JIM JAMES JIMMY', 'TOM THOMAS TOMMY',
+            'DICK RICHARD RICK RICKY RICH', 'CHUCK CHARLES CHARLIE', 'BEN BENJAMIN', 'TIM TIMOTHY', 'ED EDWARD EDDIE',
+            'DAN DANIEL DANNY', 'DAVE DAVID', 'STEVE STEVEN STEPHEN', 'LARRY LAWRENCE', 'TONY ANTHONY', 'JOE JOSEPH',
+            'KATIE KATHERINE KATHRYN KATE', 'LIZ ELIZABETH BETH', 'PATTY PATRICIA PAT', 'SAM SAMUEL', 'ALEX ALEXANDER',
+            'ANDY ANDREW DREW', 'CHRIS CHRISTOPHER', 'MATT MATTHEW', 'NICK NICHOLAS', 'RON RONALD', 'DON DONALD',
+            'JERRY GERALD', 'JEFF JEFFREY', 'GREG GREGORY', 'DOUG DOUGLAS', 'JON JONATHAN', 'JOHN JOHNNY JACK',
+            'KIM KIMBERLY', 'DEBBIE DEBORAH DEB', 'SUSAN SUE', 'TERRY TERRENCE', 'VICKI VICTORIA', 'GAIL ABIGAIL',
+            'LEE LEROY', 'ROGER ROG', 'FRANK FRANKLIN FRANCIS', 'HAROLD HAL', 'DARLENE DAR', 'CAROLYN CAROL'):
+    for n in grp.split():
+        NICK.setdefault(n, set()).update(grp.split())
+
+
+def lev1(a, b):
+    """True when a and b differ by at most one edit."""
+    if a == b:
+        return True
+    if abs(len(a) - len(b)) > 1:
+        return False
+    if len(a) == len(b):
+        return sum(x != y for x, y in zip(a, b)) == 1
+    if len(a) > len(b):
+        a, b = b, a
+    return any(b[:i] + b[i + 1:] == a for i in range(len(b)))
+
+
+class Matcher:
+    """Which sitting official (or which office) a filing entity is, from its registered names."""
+
+    def __init__(self, roster):
+        self.people = []   # (first, last, office, district, display name, statewide?)
+        for (f, l), v in roster.items():
+            self.people.append((f, l, v[0], v[1], v[3], v[0] in STATEWIDE_OFFICES))
+        have = {(p[0], p[1]) for p in self.people}
+        for nm, off in STATEWIDE:
+            g, l = name_parts(nm)
+            if (g[0], l) not in have:
+                self.people.append((g[0], l, off, None, nm, True))
+        self.by_last = defaultdict(list)
+        self.firsts = Counter(p[0] for p in self.people if not p[5])
+        self.lasts = Counter(p[1] for p in self.people if not p[5])
+        for p in self.people:
+            self.by_last[p[1]].append(p)
+
+    @staticmethod
+    def first_ok(f, given):
+        if not given:
+            return False
+        g = given[0]
+        return g == f or g in NICK.get(f, ()) or (len(f) >= 3 and len(g) >= 3 and (g.startswith(f) or f.startswith(g)))
+
+    def match(self, fname, cname):
+        text = f'{fname} {cname}'
+        offs, dist = office_words(text)
+        toks = set(norm(text).split())
+        compat = (lambda p: not offs or p[2] in offs or (p[5] and any(o in STATEWIDE_OFFICES for o in offs)))
+        # A. filed as a person: "Last, First M."
+        if ',' in fname and not ORG_RE.search(fname) and not CAND_CMTE_RE.search(fname):
+            g, l = name_parts(fname)
+            hits = [p for p in self.by_last.get(l, []) if self.first_ok(p[0], g)]
+            if len(hits) == 1:
+                return hits[0], 'person name'
+            if not hits:
+                return None, None
+        # B. full name inside the committee name ("Burt Jones for Georgia").
+        hits = [p for p in self.people if p[1] in toks and (p[0] in toks or any(self.first_ok(p[0], [t]) for t in toks if len(t) >= 3 and t != p[1]))]
+        if not hits:   # a misspelled surname next to the right first name
+            hits = [p for p in self.people if p[0] in toks and len(p[1]) >= 7 and any(len(t) >= 6 and lev1(t, p[1]) for t in toks)]
+        hits = [p for p in hits if p[0] in toks] or hits
+        if len(hits) > 1:
+            hits = [p for p in hits if compat(p)] or hits
+        if len(hits) == 1:
+            return hits[0], 'committee name'
+        if hits:
+            return None, None
+        if LOCAL_RE.search(norm(text)):
+            return None, None
+        # C. a statewide officer by one name, statewide office words or a name no legislator shares.
+        sw = [p for p in self.people if p[5] and (p[0] in toks or p[1] in toks)]
+        if len(sw) == 1:
+            p = sw[0]
+            key = p[0] if p[0] in toks else p[1]
+            if (offs and all(o in STATEWIDE_OFFICES for o in offs)) or \
+                    (not offs and key == p[1] and not self.firsts.get(key) and not self.lasts.get(key)):
+                return p, 'statewide name'
+        # D. a legislator by last name alone (unique), or by first name with the chamber named.
+        hits = [p for p in self.people if not p[5] and p[1] in toks and compat(p)
+                and not any(q[5] and (q[1] in toks) for q in self.people)]
+        hits = [p for p in hits if sum(1 for q in self.people if q[1] == p[1] and compat(q)) == 1]
+        if len(hits) == 1:
+            return hits[0], 'last name'
+        if offs and len(offs) == 1 and offs[0] in ('State Senate', 'State House'):
+            hits = [p for p in self.people if not p[5] and p[2] == offs[0] and p[0] in toks]
+            if len(hits) == 1 and sum(1 for p in self.people if p[2] == offs[0] and p[0] == hits[0][0]) == 1:
+                return hits[0], 'first name + chamber'
+        # E. office named in the committee name, candidate not a sitting official.
+        if len(offs) == 1:
+            return (None, None, offs[0], dist, None, False), 'office in name'
+        return None, None
 
 
 def load_roster(root):
@@ -311,11 +398,8 @@ def main():
     if not paths:
         raise SystemExit('no contribution file could be downloaded')
 
-    cands = load_candidates()
     roster = load_roster(root)
-    roster_last = defaultdict(list)
-    for (f, l), v in roster.items():
-        roster_last[l].append((f, v))
+    matcher = Matcher(roster)
 
     # Pass 1: dedupe by Transaction Id (keep the record from the latest-filed report).
     best = {}
@@ -358,18 +442,13 @@ def main():
         cname = r.get('Campaign Committee Name', '') or fname
         hit = office_cache.get(fid, 0)
         if hit == 0:
-            c = cands.get(fid)
-            if c:
-                hit = (c[0], c[1], c[2], 'candidate search')
-            else:
-                g, l = name_parts(fname)
-                pool = [v for f, v in roster_last.get(l, []) if g and (f == g[0] or (len(f) > 2 and g[0].startswith(f[:3])))]
-                hit = (pool[0][0], pool[0][1], None, 'site roster') if len(pool) == 1 else None
+            p, how = matcher.match(fname, cname)
+            hit = (p[2], p[3], None, how, p[4]) if p else None
             office_cache[fid] = hit
         if not hit:
             unmapped[(fid, fname)] += amt
             continue
-        off, dist, party, how = hit
+        off, dist, party, how, who = hit
         sub = r.get('Transaction Sub Type', '')
         subtypes[sub] += 1
         ktype = (r.get('Contributor Type') or '').strip()
@@ -397,7 +476,7 @@ def main():
             if full and not first and ORG_RE.search(full) and org_name(full, first):
                 kind, group = 'pacs_orgs', full
         office_src[how] += 1
-        a = agg.setdefault(fid, {'cand': fname, 'office': off, 'dist': dist, 'party': party, 'committee': cname,
+        a = agg.setdefault(fid, {'cand': who or fname, 'office': off, 'dist': dist, 'party': party, 'committee': cname,
                                  'total': 0.0, 'n': 0, 'by': Counter(), 'groups': defaultdict(float), 'gname': {}})
         a['total'] += amt
         a['n'] += 1
@@ -413,6 +492,7 @@ def main():
     print('sub types (kept):', subtypes.most_common(10))
     print('contributor types (kept):', ktypes.most_common(15))
     print('office source (rows):', office_src.most_common())
+    print('office source (filers):', Counter(v[3] for v in office_cache.values() if v).most_common())
     print('kept rows by month:', sorted(months.items()))
     print('candidate filers with cycle money but no state office match:', len(unmapped),
           'amount', round(sum(unmapped.values())))
@@ -438,8 +518,9 @@ def main():
                   'only; itemized (over $100), unitemized, in-kind and anonymous contributions; excludes loans, '
                   'interest, returned contributions and transfers from the candidate\'s own committee. Reports filed '
                   'in the Commission\'s earlier e-filing system (most of 2025) are not in these files. Unitemized '
-                  'contributions are counted under other. Office and district from the PeachFile public candidate '
-                  'search.' % (', '.join(years), extracted or 'n/a')),
+                  'contributions are counted under other. The bulk file has no office field: office and district are this site\'s roster of '
+                  'sitting officials matched to the filer\'s registered names, else the office named in the committee name '
+                  '(sitting officials are listed under their current office).' % (', '.join(years), extracted or 'n/a')),
         'filers': filers,
     }
     os.makedirs(os.path.join(root, 'data', 'state_money'), exist_ok=True)
