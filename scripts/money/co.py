@@ -11,6 +11,7 @@ Individual (person) donor names are never written or printed.
 Standard library only. Run: python3 -I scripts/money/co.py <repo root>
 """
 import csv
+import html.parser
 import datetime as dt
 import io
 import json
@@ -30,6 +31,10 @@ FILES = {
     2026: ('https://Tracer.sos.colorado.gov/PublicSite/Docs/BulkDataDownloads/2026_ContributionData.csv.zip',
            'https://Tracer.sos.colorado.gov/PublicSite/Docs/BulkDataDownloads/2026_ExpenditureData.csv.zip'),
 }
+# Official 2026 candidate lists (Colorado Secretary of State), used to tell which office a committee's
+# candidate is running for: the TRACER bulk files carry no office field.
+CAND_LISTS = ['https://www.coloradosos.gov/pubs/elections/vote/primaryCandidates.html',
+              'https://www.coloradosos.gov/pubs/elections/vote/generalCandidates.html']
 CYCLE_FROM = '2025-01-01'
 UA = 'where-you-stand-data/1.0 (public voter guide; GitHub Actions)'
 
@@ -54,7 +59,7 @@ def norm(s):
 
 def classify_office(o):
     o = (o or '').strip().lower()
-    if not o or re.search(r"congress|united states|u\.\s?s\.|federal|county|city|municipal|school|"
+    if not o or re.search(r"congress|united states|\bus\b|u\.\s?s\.|federal|county|city|municipal|school|"
                           r"district attorney|regent|board|judge|court|clerk|sheriff|coroner|"
                           r"assessor|surveyor|commissioner|mayor|council", o):
         return None
@@ -72,6 +77,8 @@ def classify_office(o):
         return 'Secretary of State'
     if 'treasurer' in o:
         return 'Treasurer'
+    if 'house of representatives' in o and 'us ' not in o + ' ':
+        return 'State House'
     return None
 
 
@@ -98,6 +105,105 @@ def office_from_name(cname):
         if re.search(pat, u):
             return off, None
     return None, None
+
+
+LOCAL_RE = re.compile(r"COUNTY|SCHOOL|SHERIFF|COMMISSIONER|\bDCSD\b|\bCCSD\b|\bDPS\b|\bD\s?\d{1,2}\b|\bRTD\b|"
+                      r"REGENT|\bCU\b|CLERK|CORONER|ASSESSOR|TREASURER OF|MAYOR|COUNCIL|\bCITY\b|JEFFCO|"
+                      r"DOUGCO|DENVER|PUEBLO|LARIMER|ADAMS|ARAPAHOE|EL PASO|BOULDER|WELD|MESA|JUDGE|"
+                      r"DISTRICT ATTORNEY|\bDA\b|BOARD", re.I)
+
+
+class _Table(html.parser.HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.rows, self.row, self.cell = [], None, None
+
+    def handle_starttag(self, tag, attrs):
+        if tag == 'tr':
+            self.row = []
+        elif tag in ('td', 'th') and self.row is not None:
+            self.cell = []
+
+    def handle_endtag(self, tag):
+        if tag in ('td', 'th') and self.row is not None and self.cell is not None:
+            self.row.append(' '.join(''.join(self.cell).split()))
+            self.cell = None
+        elif tag == 'tr' and self.row is not None:
+            if self.row:
+                self.rows.append(self.row)
+            self.row = None
+
+    def handle_data(self, data):
+        if self.cell is not None:
+            self.cell.append(data)
+
+
+def name_key(first, last):
+    f, l = norm(first).split(), norm(last).split()
+    l = [x for x in l if x not in ('JR', 'SR', 'II', 'III', 'IV')]
+    return (f[0] if f else '', l[-1] if l else '')
+
+
+def load_candidate_lists(tmp):
+    """{(first, last): (office, district, party)} for state offices on the official 2026 lists."""
+    out = {}
+    offices = Counter()
+    for url in CAND_LISTS:
+        p = fetch(url, os.path.join(tmp, url.rsplit('/', 1)[-1]))
+        t = _Table()
+        with open(p, encoding='utf-8', errors='replace') as f:
+            t.feed(f.read())
+        hdr = None
+        for r in t.rows:
+            low = [c.lower() for c in r]
+            if 'office' in low and any('candidate' in c for c in low):
+                hdr = low
+                continue
+            if not hdr or len(r) < len(hdr):
+                continue
+            row = dict(zip(hdr, r))
+            name = row.get(next(c for c in hdr if 'candidate' in c), '')
+            off = classify_office(row.get('office', ''))
+            offices[row.get('office', '')] += 1
+            if not off or not name:
+                continue
+            dist = None
+            if off in ('State Senate', 'State House'):
+                m = re.search(r'\d+', row.get('district', ''))
+                dist = str(int(m.group())) if m else None
+            name = re.sub(r'"[^"]*"|\([^)]*\)', ' ', name)
+            parts = norm(name).split()
+            parts = [x for x in parts if x not in ('JR', 'SR', 'II', 'III', 'IV')]
+            if len(parts) < 2:
+                continue
+            out.setdefault((parts[0], parts[-1]), (off, dist, row.get('party') or None, name))
+        print(f'candidate list {url.rsplit("/", 1)[-1]}: {len(t.rows)} rows')
+    print('candidate-list office labels:', offices.most_common(20))
+    print('state-office candidates on official lists:', len(out))
+    return out
+
+
+def load_roster(root):
+    """Sitting Colorado legislators from this site's own roster (index.html), for members not on a 2026 ballot."""
+    out = {}
+    try:
+        s = open(os.path.join(root, 'index.html'), encoding='utf-8').read()
+        m = re.search(r"const LEGN=JSON\.parse\('(.*?)'\);", s)
+        raw = re.sub(r"\\(.)", lambda x: x.group(1) if x.group(1) in "\\'\"" else '\\' + x.group(1), m.group(1))
+        d = json.loads(raw)
+    except Exception as e:  # noqa: BLE001
+        print('site roster not readable:', type(e).__name__, e)
+        return out
+    for k, v in d.items():
+        if k[1:3] != '08' or not v or v == 'Vacant':
+            continue
+        off = 'State Senate' if k[0] == 'U' else 'State House'
+        for nm in v.split(';'):
+            parts = [x for x in norm(re.sub(r'"[^"]*"', ' ', nm)).split() if x not in ('JR', 'SR', 'II', 'III', 'IV')]
+            if len(parts) >= 2:
+                out.setdefault((parts[0], parts[-1]), (off, str(int(k[3:])), None, nm))
+    print('sitting legislators from site roster:', len(out))
+    return out
 
 
 def fetch(url, dest, tries=4):
@@ -179,6 +285,34 @@ def main():
     tmp = tempfile.mkdtemp(prefix='co_money_')
     today = dt.date.today().isoformat()
 
+    clist = load_candidate_lists(tmp)
+    roster = load_roster(root)
+    by_last = defaultdict(list)
+    for (f, l), v in clist.items():
+        by_last[l].append((f, v))
+
+    def office_for(cand, cname):
+        if LOCAL_RE.search(cname or ''):
+            return None
+        keys = []
+        if cand:
+            f, l = split_name(cand)
+            keys.append((f, l))
+        for k in keys:
+            if k in clist:
+                return clist[k]
+            if k in roster:
+                return roster[k]
+            hits = [v for f, v in by_last.get(k[1], []) if f[:1] == k[0][:1]]
+            if len(hits) == 1:
+                return hits[0]
+        u = ' ' + norm(cname) + ' '
+        hits = {v for (f, l), v in list(clist.items()) + list(roster.items())
+                if f' {f} ' in u and f' {l} ' in u}
+        if len(hits) == 1:
+            return hits.pop()
+        return None
+
     paths = {}
     for yr, (cu, eu) in FILES.items():
         paths[yr] = (fetch(cu, os.path.join(tmp, f'{yr}_c.zip')), fetch(eu, os.path.join(tmp, f'{yr}_e.zip')))
@@ -205,6 +339,7 @@ def main():
     agg = {}
     ctypes, ktypes, contypes, unmapped, juris = Counter(), Counter(), Counter(), Counter(), Counter()
     cand_cmte_names = defaultdict(set)
+    office_cache = {}
     rows_total = 0
     through = None
     for yr in FILES:
@@ -227,6 +362,13 @@ def main():
             if off in ('State Senate', 'State House'):
                 m = re.search(r'(\d+)', off_raw)
                 dist = str(int(m.group(1))) if m else None
+            party = None
+            if not off:
+                hit = office_cache.get(cid, 0)
+                if hit == 0:
+                    hit = office_cache[cid] = office_for(cand, cname)
+                if hit:
+                    off, dist, party = hit[0], hit[1], hit[2]
             if not off:
                 off, dist = office_from_name(cname)
             if not off:
@@ -241,12 +383,12 @@ def main():
                 continue  # superseded by a later amendment record
             contype = pick(r, 'CONTRIBUTIONTYPE')
             contypes[contype] += 1
-            if re.search(r'loan|refund|return', contype, re.I):
+            if re.search(r'loan|refund|return|\bNSF\b|other receipt', contype, re.I):
                 continue
             amt = money(pick(r, 'CONTRIBUTIONAMOUNT'))
             if amt <= 0:
                 continue
-            a = agg.setdefault(cid, {'cand': cand, 'dist': dist, 'office': off, 'committee': cname,
+            a = agg.setdefault(cid, {'cand': cand, 'dist': dist, 'party': party, 'office': off, 'committee': cname,
                                      'total': 0.0, 'n': 0, 'by': Counter(), 'groups': defaultdict(float),
                                      'gname': {}})
             ktype = pick(r, 'CONTRIBUTORTYPE')
@@ -258,7 +400,7 @@ def main():
             nf = norm(first).split()
             is_self = bool(first) and cl and nf[:1] == [cf] and norm(last).split()[-1:] == [cl]
             group = None
-            if is_self:
+            if is_self or kl == 'candidate':
                 kind = 'self'
             elif 'individual' in kl:
                 kind = 'individuals'
@@ -301,7 +443,7 @@ def main():
         top = sorted(a['groups'].items(), key=lambda x: -x[1])[:5]
         filers.append({
             'cand': a['cand'] or None, 'office': a['office'], 'district': dist,
-            'committee': a['committee'], 'committee_id': cid, 'party': None,
+            'committee': a['committee'], 'committee_id': cid, 'party': a['party'],
             'total': round(a['total'], 2), 'n_contrib': a['n'],
             'by_type': {k: round(a['by'].get(k, 0.0), 2) for k in ('individuals', 'pacs_orgs', 'party', 'self', 'other')},
             'top_groups': [{'n': a['gname'][g], 'amt': round(v, 2)} for g, v in top],
