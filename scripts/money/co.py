@@ -277,6 +277,22 @@ def pick(r, *names):
     return ''
 
 
+SUFFIX = ('JR', 'SR', 'II', 'III', 'IV', 'V')
+
+
+def name_parts(n):
+    """(given-name tokens, last name) from 'LAST, FIRST MIDDLE' or 'FIRST MIDDLE LAST [SUFFIX]'."""
+    n = re.sub(r'"[^"]*"|\([^)]*\)', ' ', n or '')
+    if ',' in n:
+        last, first = n.split(',', 1)
+        g = [x for x in norm(first).split() if x not in SUFFIX]
+        l = [x for x in norm(last).split() if x not in SUFFIX]
+    else:
+        t = [x for x in norm(n).split() if x not in SUFFIX]
+        g, l = t[:-1], t[-1:]
+    return g, (l[-1] if l else '')
+
+
 def split_name(n):
     n = (n or '').strip()
     if ',' in n:
@@ -284,8 +300,8 @@ def split_name(n):
     else:
         parts = n.split()
         first, last = (' '.join(parts[:-1]), parts[-1]) if len(parts) > 1 else ('', n)
-    f = norm(first).split()
-    return (f[0] if f else '', norm(last).split()[-1] if norm(last) else '')
+    g, l = name_parts(n)
+    return (g[0] if g else '', l)
 
 
 def main():
@@ -299,27 +315,31 @@ def main():
     for (f, l), v in clist.items():
         by_last[l].append((f, v))
 
-    def office_for(cand, cname):
+    people = defaultdict(list)   # last name -> [(first, (office, district, party, name), from_list)]
+    for (f, l), v in clist.items():
+        people[l].append((f, v, True))
+    for (f, l), v in roster.items():
+        people[l].append((f, v, False))
+
+    def choose(hits):
+        hits_l = [h for h in hits if h[2]] or hits      # prefer the official 2026 lists
+        uniq = {(h[1][0], h[1][1]): h[1] for h in hits_l}
+        return next(iter(uniq.values())) if len(uniq) == 1 else None
+
+    def office_for(cand, cname, juris):
         if LOCAL_RE.search(cname or ''):
             return None
-        keys = []
         if cand:
-            f, l = split_name(cand)
-            keys.append((f, l))
-        for k in keys:
-            if k in clist:
-                return clist[k]
-            if k in roster:
-                return roster[k]
-            hits = [v for f, v in by_last.get(k[1], []) if f[:1] == k[0][:1]]
-            if len(hits) == 1:
-                return hits[0]
+            given, last = name_parts(cand)
+            pool = people.get(last, [])
+            hit = choose([h for h in pool if h[0] in given]) or \
+                (choose([h for h in pool if given and h[0][:1] == given[0][:1]])
+                 if juris.upper() == 'STATEWIDE' else None)
+            if hit:
+                return hit
         u = ' ' + norm(cname) + ' '
-        hits = {v for (f, l), v in list(clist.items()) + list(roster.items())
-                if f' {f} ' in u and f' {l} ' in u}
-        if len(hits) == 1:
-            return hits.pop()
-        return None
+        return choose([(f, v, fl) for l, lst in people.items() if f' {l} ' in u
+                       for f, v, fl in lst if f' {f} ' in u])
 
     paths = {}
     for yr, (cu, eu) in FILES.items():
@@ -374,7 +394,7 @@ def main():
             if not off:
                 hit = office_cache.get(cid, 0)
                 if hit == 0:
-                    hit = office_cache[cid] = office_for(cand, cname)
+                    hit = office_cache[cid] = office_for(cand, cname, pick(r, 'JURISDICTION'))
                 if hit:
                     off, dist, party = hit[0], hit[1], hit[2]
             if not off:
