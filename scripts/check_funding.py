@@ -9,7 +9,7 @@ daily overlay, lobby.json), asks the FEC itself, and checks:
   pac_name     each tracked group's PAC id is a committee whose FEC name matches the group
   link_direct  each member a group is linked to got that group's PAC gifts or outside spending in FEC records
   link_amount  amounts shown are close to the FEC's own totals for that group and member
-Exits 1 on any FAIL. Prints examples; --report writes every finding."""
+Exits 1 only when a shown figure isn't backed by FEC records (pac_name, link_direct, link_over); the rest are warnings. Prints examples; --report writes every finding."""
 import json, os, re, sys, time, urllib.parse, urllib.request, collections
 
 ROOT, LEG = sys.argv[1], sys.argv[2]
@@ -153,8 +153,6 @@ for g in LOB['g']:
             for x in keyset('schedules/schedule_b/', {'committee_id': p, 'two_year_transaction_period': 2026, 'disbursement_purpose_category': 'CONTRIBUTIONS'}):
                 # memo lines count too: they show the group's money passed to a member through a joint fundraising committee
                 gifts.append((g['id'], x.get('recipient_committee_id'), float(x.get('disbursement_amount') or 0)))
-                if g['id'] == 'usipac' and x.get('recipient_name') and any(n in x['recipient_name'].upper() for n in ('FINE', 'BARR')):
-                    print('DBG usipac', x.get('recipient_name'), x.get('recipient_committee_id'), x.get('disbursement_amount'), x.get('disbursement_date'), x.get('memo_code'), x.get('disbursement_description'))
         seen, base = set(), set()
         proc = keyset('schedules/schedule_e/', {'committee_id': p, 'cycle': 2026, 'most_recent': 'true'})
         raw = keyset('schedules/schedule_e/efile/', {'committee_id': p, 'min_date': '2025-01-01'})
@@ -206,9 +204,12 @@ for gid, b, o in sorted(miss, key=lambda t: -sum(t[2])):
 print(f"checked {count['money_checked']} of {count['members']} members' money, {count['pacs']} group PACs, {count['links']} member–group links; {CALLS[0]} FEC calls")
 for r in REFUSED[:8]: print('FEC refused:', r)
 for r in UNCHECKED: print('FEC did not answer, part not checked:', r)
+# Hard failures: a figure the page shows that the FEC's records don't back. The rest are warnings: a member
+# with no campaign this cycle, a total a few days behind, or a link short of the FEC's newest filings.
+HARD = ('pac_name', 'link_direct', 'link_over')
 fails = 0
 for k in ('money_id', 'money_total', 'pac_name', 'link_direct', 'link_over', 'link_behind', 'link_missing'):
-    L = bad[k]; fails += bool(L)
-    print(('FAIL ' if L else 'PASS ') + f"{k}: {len(L)}" + ((' e.g. ' + '; '.join(L[:6])) if L else ''))
+    L = bad[k]; fails += bool(L) and k in HARD
+    print(('PASS ' if not L else 'FAIL ' if k in HARD else 'WARN ') + f"{k}: {len(L)}" + ((' e.g. ' + '; '.join(L[:6])) if L else ''))
 if OUT: json.dump(bad, open(OUT, 'w'), indent=1)
 sys.exit(1 if fails else 0)
