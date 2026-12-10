@@ -45,6 +45,13 @@ ORG_WORDS = re.compile(
     r"group|trust|foundation|alliance|caucus|democrats|republicans|chapter|brotherhood|guild|holdings|"
     r"enterprises|ltd|lp|pc|bank|friends of|citizens for|people for|victory|ibew|afscme|seiu|ufcw|teamsters)\b", re.I)
 PARTY_RE = re.compile(r"\bparty\b|\b(democratic|republican)\b.*\bcommittee\b|\bcommittee\b.*\b(democratic|republican)\b", re.I)
+CAND_COMM_RE = re.compile(
+    r"\b(friends of|friends for|for pa|for pennsylvania|for rep|for state|for senate|for house|for governor|for lt|"
+    r"for lieutenant|committee to (re )?elect|citizens for|people for|elect|campaign|supporters of|for philly|"
+    r"for philadelphia|4pa|4 pa|for pa\d+|for \d+)\b")
+NON_CAND_RE = re.compile(
+    r"\b(pac|political action|party|cope|union|assn|association|inc|federation|council|committee|blue|red|caucus|"
+    r"fund|chamber|coalition|alliance|league)\b")
 OWN_RE = re.compile(r"\b(friends|committee|for|elect|campaign|citizens|people)\b")
 
 
@@ -241,25 +248,41 @@ def main():
     for f in targets.values():
         (seat_cands if f["type"] == "1" else seat_comms)[(f["office"], f["district"].lstrip("0"))].add(norm(f["name"]))
 
-    # a committee's candidate: the candidate filer for the same seat whose surname is in the committee name
+    # a committee's candidate: the candidate filer for the same seat whose surname (else first name) is in its name
+    def first_name(full):
+        full = (full or "").strip()
+        toks = [t for t in norm(full.split(",", 1)[1] if "," in full else full).split() if t not in SUFFIX]
+        return toks[0] if toks else ""
+
     cand_of = {}
-    for fid, f in targets.items():
+    for fid, f in list(targets.items()):
         if f["type"] == "1":
             cand_of[fid] = f["name"]
             continue
         cn = norm(f["name"])
         seat = (f["office"], f["district"].lstrip("0"))
-        opts = {c["name"] for c in targets.values() if c["type"] == "1" and (c["office"], c["district"].lstrip("0")) == seat
-                and surname(c["name"]) and has_phrase(cn, surname(c["name"]))}
+        same = [c for c in targets.values() if c["type"] == "1" and (c["office"], c["district"].lstrip("0")) == seat]
+        opts = {c["name"] for c in same if surname(c["name"]) and has_phrase(cn, surname(c["name"]))}
+        if not opts:
+            compact = cn.replace(" ", "")
+            opts = {c["name"] for c in same if len(first_name(c["name"])) >= 4 and
+                    (has_phrase(cn, first_name(c["name"])) or compact.startswith(first_name(c["name"])))}
         cand_of[fid] = opts.pop() if len(opts) == 1 else None
+        if cand_of[fid] is None and NON_CAND_RE.search(cn) and not CAND_COMM_RE.search(cn):
+            del targets[fid]  # a PAC / party / group committee that lists an office, not a candidate committee
+    print(f"candidate committees after dropping group committees: {len(targets)}", flush=True)
 
     out = {}
+    nooff = Counter()
     latest = None
     dropped_reports = dropped_own = 0
     for r in contribs:
         fid = g(r, "filerid")
         f = targets.get(fid)
         if f is None:
+            fi = finfo.get(fid)
+            if fi and not fi["office"] and fi["type"] == "2" and g(r, "campaignfinanceid") in keep_reports:
+                nooff[fid] += sum(money(g(r, k)) for k in ("contamt1", "contamt2", "contamt3"))
             continue
         if g(r, "campaignfinanceid") not in keep_reports:
             dropped_reports += 1
@@ -317,6 +340,12 @@ def main():
             if latest is None or d > latest:
                 latest = d
     print(f"rows from superseded reports skipped: {dropped_reports}; own-committee transfers skipped: {dropped_own}", flush=True)
+
+    # committees that never state an office cannot be placed on a seat; list the biggest (committee names only)
+    cc = [(fid, a) for fid, a in nooff.most_common() if CAND_COMM_RE.search(norm(finfo[fid]["name"]))]
+    print(f"candidate-style committees with no office on any filing: {len(cc)}, ${sum(a for _, a in cc):,.0f}", flush=True)
+    for fid, a in cc[:40]:
+        print(f"  no office: {fid} {finfo[fid]['name']!r} ${a:,.0f}", flush=True)
 
     filers_out = []
     for e in out.values():
