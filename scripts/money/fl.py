@@ -45,15 +45,51 @@ OFFICES = {'GOV': 'Governor', 'LTG': 'Lieutenant Governor', 'ATG': 'Attorney Gen
            'CMP': 'Comptroller', 'TRE': 'Treasurer', 'STS': 'State Senate', 'STR': 'State House'}
 QUERY_OFFICES = ['GOV', 'ATG', 'CFO', 'AGR', 'STS', 'STR']
 
-ORG_RE = re.compile(
-    r"\b(PAC|COMMITTEE|CMTE|COMM|INC|INCORPORATED|LLC|L\.L\.C|LLP|LTD|LP|PLLC|PC|P\.A|PA|UNION|ASSOCIATION|ASSN|ASSOC|"
-    r"PARTY|CORP|CORPORATION|CO|COMPANY|FUND|COUNCIL|FEDERATION|LOCAL|BROTHERHOOD|SOCIETY|CLUB|GROUP|"
-    r"PARTNERS|PARTNERSHIP|TRUST|FOUNDATION|ALLIANCE|COALITION|LEAGUE|INSTITUTE|BANK|HOLDINGS|ENTERPRISES|"
-    r"SERVICES|ORGANIZATION|CAUCUS|VICTORY|FRIENDS|CITIZENS|DEMOCRATIC|DEMOCRATS|REPUBLICAN|REPUBLICANS|GOP|"
-    r"AFL-CIO|SEIU|IBEW|TEAMSTERS|FLORIDA|FLORIDIANS|ACTION|INDUSTRIES|SYSTEMS|SOLUTIONS|MANAGEMENT|"
-    r"PROPERTIES|DEVELOPMENT|INVESTMENTS|CONSULTING|HOSPITAL|HEALTH|INSURANCE|COMPANIES|AMERICA|AMERICAN|"
-    r"NATIONAL|INTERNATIONAL|USA|PLC|LLLP|PLLC|ASSOCIATES|RESTAURANTS?|REALTY|CONSTRUCTION|ENERGY|POWER|"
-    r"TECHNOLOGIES|PHARMACY|PHARMACEUTICALS?|MEDICAL|CENTER|UNIVERSITY|CHURCH|TRIBE|SEMINOLE)\b", re.I)
+# Clear organization words, then weaker words that can also be surnames or a one-person business form.
+STRONG_RE = re.compile(
+    r"\b(PAC|COMMITTEE|COMMITTE|CMTE|COMM|INC|INCORPORATED|LLC|L\.L\.C|LLP|LTD|PLLC|PLC|LLLP|UNION|ASSOCIATION|ASSN|"
+    r"PARTY|CORP|CORPORATION|COMPANY|COMPANIES|FUND|COUNCIL|FEDERATION|BROTHERHOOD|CLUB|CAUCUS|"
+    r"PARTNERSHIP|FOUNDATION|COALITION|INSTITUTE|HOLDINGS|ENTERPRISES|SERVICES|ORGANIZATION|DEMOCRATIC|"
+    r"DEMOCRATS|REPUBLICAN|REPUBLICANS|GOP|AFL-CIO|SEIU|IBEW|TEAMSTERS|FLORIDA|FLORIDIANS|INDUSTRIES|SYSTEMS|"
+    r"SOLUTIONS|MANAGEMENT|PROPERTIES|DEVELOPMENT|INVESTMENTS|CONSULTING|HOSPITAL|INSURANCE|"
+    r"INTERNATIONAL|NATIONAL|ASSOCIATES|RESTAURANTS?|REALTY|CONSTRUCTION|ENERGY|TECHNOLOGIES|PHARMACY|"
+    r"PHARMACEUTICALS?|MEDICAL|UNIVERSITY|TRIBE|SEMINOLE|LAW FIRM|LAW GROUP|FIREFIGHTERS|"
+    r"WORKERS|EMPLOYEES|CONSERVATIVES|PROGRESS|COMMUNITIES|BANK|LOCAL \#?\d+)\b", re.I)
+WEAK_RE = re.compile(
+    r"\b(CO|LP|GROUP|PARTNERS|TRUST|ALLIANCE|LEAGUE|SOCIETY|CENTER|HEALTH|AMERICA|AMERICAN|USA|POWER|"
+    r"VICTORY|FRIENDS|CITIZENS|ACTION|CHURCH|LOCAL|ASSOC|PC|PA|P\.\s?A)\b\.?", re.I)
+PERSONAL_RE = re.compile(r"\b(REVOC\w*|REVOK\w*|LIVING TRUST|FAMILY TRUST|TRUSTEE|ESTATE OF|JR|SR|II|III|IV|MD|CPA|DDS|DMD|"
+                         r"ESQ|DO)\b", re.I)
+
+
+def org_kind(name):
+    """(is_org, may_list): is the contributor an organization, and may its name be listed as a top group.
+    The export has no contributor-type field, so this goes by the name; anything that may name a person
+    (a personal trust, a one-person professional association, a two-word name with only a weak org word)
+    is never listed."""
+    n = ' '.join((name or '').split())
+    if not n:
+        return False, False
+    tk = norm(n).split()
+    if STRONG_RE.search(n):
+        personal = bool(re.search(r"\bTRUST\b|\bP\.?\s?A\b\.?$|\bPC\b", n, re.I)) and bool(PERSONAL_RE.search(n))
+        return True, not personal
+    if WEAK_RE.search(n):
+        if re.search(r"\bTRUST\b", n, re.I):
+            return False, False  # mostly personal or family trusts
+        if re.search(r"\bP\.?\s?A\b", n, re.I):  # professional association: often one person's practice
+            return True, bool(re.search(r"&|\bAND\b", n, re.I)) and not PERSONAL_RE.search(n)
+        if PERSONAL_RE.search(n):
+            return True, False
+        if len(tk) <= 2:
+            return True, False  # e.g. a surname that is also an org word
+        return True, True
+    return False, False
+
+
+ORG_RE = STRONG_RE  # kept for the candidate self-check below
+
+
 PARTY_RE = re.compile(r"\b(PARTY|DEMOCRATIC EXECUTIVE|REPUBLICAN EXECUTIVE|DEC|REC)\b", re.I)
 ORG_OCC_RE = re.compile(r"POLITICAL (COMMITTEE|ORGANI[SZ]ATION|PARTY)|\bPAC\b|^COMMITTEE|CORPORATION|BUSINESS ENTITY|"
                         r"NON-?PROFIT ORGANI[SZ]ATION|^ORGANI[SZ]ATION", re.I)
@@ -228,13 +264,14 @@ def main():
             last, _, first = cname.partition(',')
             lt, ft = toks(last), toks(first)
             group = None
-            if lt and ft and set(lt) <= wt and ft[0] in wt and not ORG_RE.search(who):
+            is_org, may_list = org_kind(who)
+            if lt and ft and set(lt) <= wt and ft[0] in wt and not is_org:
                 kind = 'self'
-            elif PARTY_RE.search(who) and ORG_RE.search(who):
+            elif is_org and PARTY_RE.search(who) and STRONG_RE.search(who):
                 kind, group = 'party', who
-            elif ORG_RE.search(who) or ORG_OCC_RE.search(occ):
+            elif is_org or ORG_OCC_RE.search(occ):
                 kind = 'pacs_orgs'
-                group = who if ORG_RE.search(who) else None
+                group = who if (is_org and may_list) else None
             else:
                 kind = 'other'  # the export has no contributor-type field; unclassified, mostly individuals
             if group and lt and set(lt) <= set(toks(group)) and re.search(
