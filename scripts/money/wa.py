@@ -154,7 +154,7 @@ def main():
     out.sort(key=lambda f: (f["office"] or "", int(f["district"]) if (f["district"] or "").isdigit() else 0, -f["total"]))
     doc = {"st": "WA", "source": "Washington Public Disclosure Commission", "src": SRC_PAGE,
            "through": through, "cycle_from": CYCLE_FROM,
-           "notes": "All reported cash and in-kind contributions (PDC open data, includes unpaid loans and corrections); "
+           "notes": "All reported cash and in-kind contributions incl. small unitemized receipts (PDC open data; loans excluded, corrections netted); "
                     "candidate committees for legislature and statewide office; PDC: data may not be used for commercial purposes (RCW 42.56.070(9)); no individual donor names included",
            "filers": out}
     os.makedirs(os.path.join(root, "data", "state_money"), exist_ok=True)
