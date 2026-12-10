@@ -290,10 +290,15 @@ class Matcher:
         if ',' in fname and not ORG_RE.search(fname) and not CAND_CMTE_RE.search(fname):
             g, l = name_parts(fname)
             hits = [p for p in self.by_last.get(l, []) if self.first_ok(p[0], g)]
+            if not hits:   # initials only ('Stephens, James R.' for Ron Stephens), surname unique
+                same = [p for p in self.by_last.get(l, []) if not p[5]]
+                if len(same) == 1 and any(len(x) == 1 and x == same[0][0][0] for x in g[1:]):
+                    hits = same
             if len(hits) == 1:
                 return hits[0], 'person name'
-            if not hits:
+            if not norm(cname) or norm(cname) == norm(fname):
                 return None, None
+            fname = ''   # try the committee name instead
         # B. full name inside the committee name ("Burt Jones for Georgia").
         hits = [p for p in self.people if p[1] in toks and (p[0] in toks or any(self.first_ok(p[0], [t]) for t in toks if len(t) >= 3 and t != p[1]))]
         if not hits:   # a misspelled surname next to the right first name
@@ -307,17 +312,18 @@ class Matcher:
             return None, None
         if LOCAL_RE.search(norm(text)):
             return None, None
+        names = toks - CMTE_STOP - {'INC', 'LLC', 'OF', 'IN', 'NEIGHBORS', 'PEOPLE', 'CITIZENS', 'CAMPAIGN', 'FUND',
+                                    'FUNDS', 'VOTE', 'RETAIN', 'BETTER', 'NEW', 'EDUCATION', 'GOOD', 'GOVERNMENT'}
+        names = {t for t in names if not t.isdigit() and len(t) > 1}
         # C. a statewide officer by one name, statewide office words or a name no legislator shares.
         sw = [p for p in self.people if p[5] and (p[0] in toks or p[1] in toks)]
-        if len(sw) == 1:
+        if len(sw) == 1 and len(names) == 1:
             p = sw[0]
             key = p[0] if p[0] in toks else p[1]
             if (offs and all(o in STATEWIDE_OFFICES for o in offs)) or \
                     (not offs and key == p[1] and not self.firsts.get(key) and not self.lasts.get(key)):
                 return p, 'statewide name'
         # D. a legislator by last name alone (unique), or by first name with the chamber named.
-        names = toks - CMTE_STOP - {'INC', 'LLC', 'OF', 'IN', 'NEIGHBORS', 'PEOPLE', 'CITIZENS', 'CAMPAIGN', 'FUND', 'FUNDS'}
-        names = {t for t in names if not t.isdigit() and len(t) > 1}
         if len(names) != 1:
             hits = []   # another given name is present ('Heather White'): a single-name match would be a guess
         else:
@@ -330,6 +336,12 @@ class Matcher:
             hits = [p for p in self.people if not p[5] and p[2] == offs[0] and p[0] in toks]
             if len(hits) == 1 and sum(1 for p in self.people if p[2] == offs[0] and p[0] == hits[0][0]) == 1:
                 return hits[0], 'first name + chamber'
+        if not offs and len(names) == 1:   # 'Tangie for Georgia': a first name no other official has
+            key = next(iter(names))
+            hits = [p for p in self.people if p[0] == key]
+            hits = [p for p in hits if not p[5]] if len(hits) == 1 else hits
+            if len(hits) == 1 and not self.lasts.get(key) and len(key) >= 4:
+                return hits[0], 'first name only'
         # E. office named in the committee name, candidate not a sitting official.
         if len(offs) == 1:
             return (None, None, offs[0], dist, None, False), 'office in name'
@@ -455,6 +467,7 @@ def main():
     unmapped = Counter()
     office_src = Counter()
     office_cache = {}
+    tried = set()
     through = None
     months = Counter()
     for _, r in best.values():
@@ -471,11 +484,13 @@ def main():
         fid = (r.get('Filing Entity ID') or '').strip()
         fname = r.get('Filing Entity Name', '')
         cname = r.get('Campaign Committee Name', '') or fname
-        hit = office_cache.get(fid, 0)
-        if hit == 0:
+        hit = office_cache.get(fid)
+        if hit is None and (fid, fname, cname) not in tried:
+            tried.add((fid, fname, cname))
             p, how = matcher.match(fname, cname)
             hit = (p[2], p[3], None, how, p[4]) if p else None
-            office_cache[fid] = hit
+            if hit:
+                office_cache[fid] = hit
         if not hit:
             unmapped[(fid, fname)] += amt
             continue
