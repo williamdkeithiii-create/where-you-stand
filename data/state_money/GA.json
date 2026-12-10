@@ -56,10 +56,10 @@
    "total": 4512969.41,
    "n_contrib": 3343,
    "by_type": {
-    "individuals": 2093322.29,
+    "individuals": 2084922.29,
     "pacs_orgs": 2384911.74,
     "party": 0.0,
-    "self": 0.0,
+    "self": 8400.0,
     "other": 34735.38
    },
    "top_groups": [
@@ -96,10 +96,10 @@
    "total": 224961839.13,
    "n_contrib": 4520,
    "by_type": {
-    "individuals": 205748928.2,
+    "individuals": 5677179.85,
     "pacs_orgs": 19161881.05,
     "party": 200.0,
-    "self": 0.0,
+    "self": 200071748.35,
     "other": 50829.88
    },
    "top_groups": [
@@ -137,9 +137,9 @@
    "n_contrib": 259339,
    "by_type": {
     "individuals": 7852704.71,
-    "pacs_orgs": 921466.8,
+    "pacs_orgs": 929866.8,
     "party": 1301042.2,
-    "self": 8400.0,
+    "self": 0.0,
     "other": 3457850.29
    },
    "top_groups": [
@@ -217,9 +217,9 @@
    "n_contrib": 517,
    "by_type": {
     "individuals": 399972.68,
-    "pacs_orgs": 50237.52,
+    "pacs_orgs": 4000.0,
     "party": 0.0,
-    "self": 0.0,
+    "self": 46237.52,
     "other": 542.53
    },
    "top_groups": [
@@ -248,10 +248,10 @@
    "total": 179730.4,
    "n_contrib": 963,
    "by_type": {
-    "individuals": 156374.44,
+    "individuals": 154984.44,
     "pacs_orgs": 1000.0,
     "party": 0.0,
-    "self": 0.0,
+    "self": 1390.0,
     "other": 22355.96
    },
    "top_groups": [
@@ -415,9 +415,9 @@
    "n_contrib": 4,
    "by_type": {
     "individuals": 577.34,
-    "pacs_orgs": 28.19,
+    "pacs_orgs": 0.0,
     "party": 0.0,
-    "self": 0.0,
+    "self": 28.19,
     "other": 0.0
    },
    "top_groups": [],
@@ -553,10 +553,10 @@
    "total": 192798.62,
    "n_contrib": 809,
    "by_type": {
-    "individuals": 125223.18,
+    "individuals": 125203.18,
     "pacs_orgs": 67575.44,
     "party": 0.0,
-    "self": 0.0,
+    "self": 20.0,
     "other": 0.0
    },
    "top_groups": [
@@ -892,10 +892,10 @@
    "total": 67939.66,
    "n_contrib": 1363,
    "by_type": {
-    "individuals": 51372.19,
+    "individuals": 50672.19,
     "pacs_orgs": 12089.47,
     "party": 500.0,
-    "self": 0.0,
+    "self": 700.0,
     "other": 3978.0
    },
    "top_groups": [
@@ -933,9 +933,9 @@
    "n_contrib": 143,
    "by_type": {
     "individuals": 9440.0,
-    "pacs_orgs": 16203.99,
+    "pacs_orgs": 6533.99,
     "party": 0.0,
-    "self": 0.0,
+    "self": 9670.0,
     "other": 0.0
    },
    "top_groups": [],
@@ -991,20 +991,16 @@
    "total": 22585.73,
    "n_contrib": 29,
    "by_type": {
-    "individuals": 17847.73,
+    "individuals": 12650.0,
     "pacs_orgs": 4738.0,
     "party": 0.0,
-    "self": 0.0,
+    "self": 5197.73,
     "other": 0.0
    },
    "top_groups": [
     {
      "n": "Committee to Elect Terry N. Massey for Judge of Superior Court",
      "amt": 2500.0
-    },
-    {
-     "n": "Randy Bryan d/b/a Bryan's Plumbing",
-     "amt": 1000.0
     },
     {
      "n": "Investa Services",
@@ -1017,6 +1013,10 @@
     {
      "n": "Lambert, Reitman and Abney, LLC",
      "amt": 99.0
+    },
+    {
+     "n": "KeyCorp Financial, Inc.",
+     "amt": 40.0
     }
    ],
    "src": null
@@ -1071,10 +1071,10 @@
    "total": 11447.41,
    "n_contrib": 87,
    "by_type": {
-    "individuals": 4016.55,
+    "individuals": 3866.55,
     "pacs_orgs": 6914.04,
     "party": 500.0,
-    "self": 0.0,
+    "self": 150.0,
     "other": 16.82
    },
    "top_groups": [
@@ -1107,10 +1107,10 @@
    "total": 11270.0,
    "n_contrib": 50,
    "by_type": {
-    "individuals": 7970.0,
+    "individuals": 5770.0,
     "pacs_orgs": 3200.0,
     "party": 100.0,
-    "self": 0.0,
+    "self": 2200.0,
     "other": 0.0
    },
    "top_groups": [
@@ -1191,10 +1191,10 @@
    "total": 9509.01,
    "n_contrib": 47,
    "by_type": {
-    "individuals": 2815.74,
+    "individuals": 2800.22,
     "pacs_orgs": 6693.27,
     "party": 0.0,
-    "self": 0.0,
+    "self": 15.52,
     "other": 0.0
    },
    "top_groups": [
@@ -1220,9 +1220,9 @@
    "n_contrib": 73,
    "by_type": {
     "individuals": 2519.54,
-    "pacs_orgs": 5598.6,
+    "pacs_orgs": 5415.97,
     "party": 75.0,
-    "self": 0.0,
+    "self": 182.63,
     "other": 0.0
    },
    "top_groups": [
@@ -1287,10 +1287,10 @@
    "total": 2500.0,
    "n_contrib": 5,
    "by_type": {
-    "individuals": 100.0,
+    "individuals": 0.0,
     "pacs_orgs": 2000.0,
     "party": 400.0,
-    "self": 0.0,
+    "self": 100.0,
     "other": 0.0
    },
    "top_groups": [
@@ -1320,9 +1320,9 @@
    "n_contrib": 2,
    "by_type": {
     "individuals": 0.0,
-    "pacs_orgs": 1025.0,
+    "pacs_orgs": 1000.0,
     "party": 0.0,
-    "self": 0.0,
+    "self": 25.0,
     "other": 0.0
    },
    "top_groups": [
@@ -1712,9 +1712,9 @@
    "n_contrib": 181,
    "by_type": {
     "individuals": 4750.0,
-    "pacs_orgs": 174650.0,
+    "pacs_orgs": 173650.0,
     "party": 0.0,
-    "self": 0.0,
+    "self": 1000.0,
     "other": 50.0
    },
    "top_groups": [
@@ -1727,16 +1727,16 @@
      "amt": 6600.0
     },
     {
-     "n": "Uber",
-     "amt": 6600.0
-    },
-    {
      "n": "Omnitrax Holdings Combined, Inc,",
      "amt": 6000.0
     },
     {
      "n": "Ga. Wholesalers for Better Govt.",
      "amt": 5800.0
+    },
+    {
+     "n": "Southeast Permanente Medical Grp.",
+     "amt": 5300.0
     }
    ],
    "src": null
@@ -2130,10 +2130,10 @@
    "total": 94695.66,
    "n_contrib": 112,
    "by_type": {
-    "individuals": 66680.08,
+    "individuals": 66660.08,
     "pacs_orgs": 28011.03,
     "party": 0.0,
-    "self": 0.0,
+    "self": 20.0,
     "other": 4.55
    },
    "top_groups": [
@@ -2182,10 +2182,6 @@
      "amt": 3300.0
     },
     {
-     "n": "Solutionbuilt",
-     "amt": 2031.25
-    },
-    {
      "n": "Georgia Association of Realtors PAC",
      "amt": 500.0
     },
@@ -2196,6 +2192,10 @@
     {
      "n": "Cherokee County Republican Womens Club",
      "amt": 300.0
+    },
+    {
+     "n": "GeorgiaLink PAC for Good Government",
+     "amt": 250.0
     }
    ],
    "src": null
@@ -2474,7 +2474,7 @@
      "amt": 1000.0
     },
     {
-     "n": "Shiver Hamilton Campbell, Trial Attorneys",
+     "n": "The Cooper Firm",
      "amt": 1000.0
     }
    ],
@@ -2670,12 +2670,12 @@
      "amt": 3300.0
     },
     {
-     "n": "Cypress",
+     "n": "Georgians For Tomorrow Inc",
      "amt": 3300.0
     },
     {
-     "n": "Georgians For Tomorrow Inc",
-     "amt": 3300.0
+     "n": "Civil Justice PAC Inc",
+     "amt": 2000.0
     }
    ],
    "src": null
@@ -2690,10 +2690,10 @@
    "total": 45665.7,
    "n_contrib": 174,
    "by_type": {
-    "individuals": 32795.74,
+    "individuals": 19647.94,
     "pacs_orgs": 11700.0,
     "party": 0.0,
-    "self": 0.0,
+    "self": 13147.8,
     "other": 1169.96
    },
    "top_groups": [
@@ -2878,10 +2878,10 @@
    "total": 43619.56,
    "n_contrib": 139,
    "by_type": {
-    "individuals": 15370.0,
+    "individuals": 14770.0,
     "pacs_orgs": 25229.85,
     "party": 0.0,
-    "self": 0.0,
+    "self": 600.0,
     "other": 3019.71
    },
    "top_groups": [
@@ -2998,10 +2998,10 @@
    "total": 111671.42,
    "n_contrib": 925,
    "by_type": {
-    "individuals": 78606.28,
+    "individuals": 78556.28,
     "pacs_orgs": 16550.0,
     "party": 500.0,
-    "self": 0.0,
+    "self": 50.0,
     "other": 16015.14
    },
    "top_groups": [
@@ -3058,9 +3058,9 @@
    "n_contrib": 96,
    "by_type": {
     "individuals": 7180.0,
-    "pacs_orgs": 68000.0,
+    "pacs_orgs": 64700.0,
     "party": 0.0,
-    "self": 0.0,
+    "self": 3300.0,
     "other": 0.0
    },
    "top_groups": [
@@ -3325,10 +3325,10 @@
    "total": 136710.0,
    "n_contrib": 176,
    "by_type": {
-    "individuals": 30910.0,
+    "individuals": 30875.0,
     "pacs_orgs": 104700.0,
     "party": 0.0,
-    "self": 0.0,
+    "self": 35.0,
     "other": 1100.0
    },
    "top_groups": [
@@ -3449,11 +3449,11 @@
      "amt": 3300.0
     },
     {
-     "n": "Barnes Law Group",
+     "n": "EMILYs List-GA",
      "amt": 3300.0
     },
     {
-     "n": "PAC for Georgia's Youth",
+     "n": "Barnes Law Group",
      "amt": 3300.0
     }
    ],
@@ -3721,10 +3721,6 @@
      "amt": 6600.0
     },
     {
-     "n": "Uber",
-     "amt": 6600.0
-    },
-    {
      "n": "Civil Justice PAC",
      "amt": 6000.0
     },
@@ -3735,6 +3731,10 @@
     {
      "n": "Conley Griggs Partin LLP",
      "amt": 5300.0
+    },
+    {
+     "n": "Slappey & Sadd, LLC",
+     "amt": 3300.0
     }
    ],
    "src": null
@@ -3984,15 +3984,15 @@
      "amt": 2500.0
     },
     {
-     "n": "Pfizer",
-     "amt": 2000.0
-    },
-    {
      "n": "Georgia's Rural Telephone & Broadband PAC",
      "amt": 2000.0
     },
     {
      "n": "Lucky Bucks LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Georgia EMC PAC",
      "amt": 1000.0
     }
    ],
@@ -4067,10 +4067,10 @@
    "total": 12401.78,
    "n_contrib": 25,
    "by_type": {
-    "individuals": 7451.78,
+    "individuals": 1211.78,
     "pacs_orgs": 4950.0,
     "party": 0.0,
-    "self": 0.0,
+    "self": 6240.0,
     "other": 0.0
    },
    "top_groups": [
@@ -4147,16 +4147,16 @@
      "amt": 3000.0
     },
     {
-     "n": "Stripe",
-     "amt": 2000.0
-    },
-    {
      "n": "Georgia Ecommerce Auto Dealers Association, Inc.",
      "amt": 1750.0
     },
     {
      "n": "Committee of Automobile Retail Dealers of Georgia",
      "amt": 1550.0
+    },
+    {
+     "n": "Civil Justice PAC",
+     "amt": 1500.0
     }
    ],
    "src": null
@@ -4591,11 +4591,11 @@
      "amt": 500.0
     },
     {
-     "n": "Publix",
+     "n": "Publix Super Markets, Inc",
      "amt": 500.0
     },
     {
-     "n": "Publix Super Markets, Inc",
+     "n": "Georgia CUPAC",
      "amt": 500.0
     }
    ],
@@ -4853,7 +4853,7 @@
      "amt": 3000.0
     },
     {
-     "n": "Davita",
+     "n": "Georgia Assoc of Realtors",
      "amt": 2500.0
     }
    ],
@@ -4925,16 +4925,16 @@
      "amt": 1000.0
     },
     {
-     "n": "Humana",
-     "amt": 1000.0
-    },
-    {
      "n": "Wine and Spirits Wholesaler",
      "amt": 802.3
     },
     {
      "n": "Committee of Automobile Retail Dealers",
      "amt": 700.0
+    },
+    {
+     "n": "Corner Stone Government Affairs, Inc",
+     "amt": 500.0
     }
    ],
    "src": null
@@ -4961,10 +4961,6 @@
      "amt": 1500.0
     },
     {
-     "n": "Prizepicks",
-     "amt": 500.0
-    },
-    {
      "n": "GA Auto Dealers Asso",
      "amt": 500.0
     },
@@ -4975,6 +4971,10 @@
     {
      "n": "Georgia State AFL-CIO",
      "amt": 300.0
+    },
+    {
+     "n": "GeCADA",
+     "amt": 250.0
     }
    ],
    "src": null
@@ -5149,10 +5149,10 @@
    "total": 2730.61,
    "n_contrib": 17,
    "by_type": {
-    "individuals": 830.61,
+    "individuals": 400.0,
     "pacs_orgs": 1000.0,
     "party": 900.0,
-    "self": 0.0,
+    "self": 430.61,
     "other": 0.0
    },
    "top_groups": [
@@ -5393,10 +5393,10 @@
    "total": 21916.91,
    "n_contrib": 73,
    "by_type": {
-    "individuals": 9816.91,
+    "individuals": 9766.91,
     "pacs_orgs": 12100.0,
     "party": 0.0,
-    "self": 0.0,
+    "self": 50.0,
     "other": 0.0
    },
    "top_groups": [
@@ -5666,9 +5666,9 @@
    "n_contrib": 276,
    "by_type": {
     "individuals": 288546.41,
-    "pacs_orgs": 230600.0,
+    "pacs_orgs": 222200.0,
     "party": 0.0,
-    "self": 0.0,
+    "self": 8400.0,
     "other": 129.72
    },
    "top_groups": [
@@ -5741,10 +5741,10 @@
    "total": 28373.64,
    "n_contrib": 45,
    "by_type": {
-    "individuals": 22213.64,
+    "individuals": 21500.0,
     "pacs_orgs": 5950.0,
     "party": 0.0,
-    "self": 0.0,
+    "self": 713.64,
     "other": 210.0
    },
    "top_groups": [
@@ -6158,9 +6158,9 @@
    "n_contrib": 1042,
    "by_type": {
     "individuals": 628601.51,
-    "pacs_orgs": 446532.05,
+    "pacs_orgs": 444532.05,
     "party": 9400.0,
-    "self": 0.0,
+    "self": 2000.0,
     "other": 1.35
    },
    "top_groups": [
@@ -6805,10 +6805,6 @@
    },
    "top_groups": [
     {
-     "n": "Cornerstone",
-     "amt": 1500.0
-    },
-    {
      "n": "Fair Fight PAC",
      "amt": 1436.65
     },
@@ -6823,6 +6819,10 @@
     {
      "n": "Ga Power PAC",
      "amt": 400.0
+    },
+    {
+     "n": "Committee Of Auto Retail Dealers Of Ga",
+     "amt": 350.0
     }
    ],
    "src": null
@@ -6997,10 +6997,10 @@
    "total": 70060.25,
    "n_contrib": 80,
    "by_type": {
-    "individuals": 13310.25,
+    "individuals": 8510.25,
     "pacs_orgs": 56750.0,
     "party": 0.0,
-    "self": 0.0,
+    "self": 4800.0,
     "other": 0.0
    },
    "top_groups": [
@@ -7249,20 +7249,20 @@
      "amt": 3000.0
     },
     {
-     "n": "Dr Otis E Tillman Jr, Audrey B Tillman",
-     "amt": 1000.0
-    },
-    {
      "n": "Aflac Incorporated Worldwide Headquaters",
-     "amt": 1000.0
-    },
-    {
-     "n": "Synovus",
      "amt": 1000.0
     },
     {
      "n": "Publix Super Markets, Inc.",
      "amt": 750.0
+    },
+    {
+     "n": "Committee of Automobile Retail Dealers of Georgia",
+     "amt": 700.0
+    },
+    {
+     "n": "The Southeast Permanente Medical Group",
+     "amt": 500.0
     }
    ],
    "src": null
@@ -7637,10 +7637,10 @@
    "total": 60565.0,
    "n_contrib": 81,
    "by_type": {
-    "individuals": 13975.0,
-    "pacs_orgs": 46590.0,
+    "individuals": 10675.0,
+    "pacs_orgs": 45525.0,
     "party": 0.0,
-    "self": 0.0,
+    "self": 4365.0,
     "other": 0.0
    },
    "top_groups": [
@@ -8065,10 +8065,10 @@
    "total": 59369.32,
    "n_contrib": 150,
    "by_type": {
-    "individuals": 48977.59,
-    "pacs_orgs": 8127.28,
+    "individuals": 48971.59,
+    "pacs_orgs": 8102.5,
     "party": 500.0,
-    "self": 0.0,
+    "self": 30.78,
     "other": 1764.45
    },
    "top_groups": [
@@ -8551,12 +8551,7 @@
     "self": 500.0,
     "other": 0.0
    },
-   "top_groups": [
-    {
-     "n": "Sons of Allen Norman Johns / Patrick Brinson",
-     "amt": 350.0
-    }
-   ],
+   "top_groups": [],
    "src": null
   },
   {
@@ -8612,8 +8607,8 @@
      "amt": 3000.0
     },
     {
-     "n": "Reynolds",
-     "amt": 2500.0
+     "n": "Rayonier Operating Co",
+     "amt": 2000.0
     }
    ],
    "src": null
@@ -8648,7 +8643,7 @@
      "amt": 1000.0
     },
     {
-     "n": "Donald Maxey DBA St Simons Island Farmers Market",
+     "n": "St Simons Island Farmers Market",
      "amt": 1000.0
     },
     {
@@ -8748,10 +8743,10 @@
    "total": 195564.72,
    "n_contrib": 253,
    "by_type": {
-    "individuals": 131640.72,
+    "individuals": 125840.72,
     "pacs_orgs": 62050.0,
     "party": 0.0,
-    "self": 0.0,
+    "self": 5800.0,
     "other": 1874.0
    },
    "top_groups": [
@@ -8764,16 +8759,16 @@
      "amt": 3300.0
     },
     {
+     "n": "Tapley Farms",
+     "amt": 3300.0
+    },
+    {
      "n": "M25 LLC",
      "amt": 2500.0
     },
     {
      "n": "Allen Properties",
      "amt": 2300.0
-    },
-    {
-     "n": "Bruce Edwards, Atty at Law",
-     "amt": 2000.0
     }
    ],
    "src": null
@@ -8788,10 +8783,10 @@
    "total": 176252.0,
    "n_contrib": 168,
    "by_type": {
-    "individuals": 111600.0,
+    "individuals": 108300.0,
     "pacs_orgs": 61600.0,
     "party": 0.0,
-    "self": 0.0,
+    "self": 3300.0,
     "other": 3052.0
    },
    "top_groups": [
@@ -8868,10 +8863,10 @@
    "total": 151432.36,
    "n_contrib": 200,
    "by_type": {
-    "individuals": 89075.68,
+    "individuals": 87639.93,
     "pacs_orgs": 60637.25,
     "party": 0.0,
-    "self": 0.0,
+    "self": 1435.75,
     "other": 1719.43
    },
    "top_groups": [
@@ -8988,10 +8983,10 @@
    "total": 11542.0,
    "n_contrib": 166,
    "by_type": {
-    "individuals": 9802.0,
+    "individuals": 8997.0,
     "pacs_orgs": 725.0,
     "party": 1000.0,
-    "self": 0.0,
+    "self": 805.0,
     "other": 15.0
    },
    "top_groups": [
@@ -9039,10 +9034,10 @@
    "total": 469.0,
    "n_contrib": 4,
    "by_type": {
-    "individuals": 469.0,
+    "individuals": 0.0,
     "pacs_orgs": 0.0,
     "party": 0.0,
-    "self": 0.0,
+    "self": 469.0,
     "other": 0.0
    },
    "top_groups": [],
@@ -9179,9 +9174,9 @@
    "n_contrib": 240,
    "by_type": {
     "individuals": 76250.0,
-    "pacs_orgs": 183400.0,
+    "pacs_orgs": 182900.0,
     "party": 0.0,
-    "self": 0.0,
+    "self": 500.0,
     "other": 425.0
    },
    "top_groups": [
@@ -9299,12 +9294,17 @@
    "n_contrib": 9,
    "by_type": {
     "individuals": 1650.0,
-    "pacs_orgs": 0.0,
+    "pacs_orgs": 5.0,
     "party": 0.0,
-    "self": 5.0,
+    "self": 0.0,
     "other": 10.0
    },
-   "top_groups": [],
+   "top_groups": [
+    {
+     "n": "Heather Heather White for Georgia INC",
+     "amt": 5.0
+    }
+   ],
    "src": null
   },
   {
@@ -9398,9 +9398,9 @@
    "n_contrib": 8,
    "by_type": {
     "individuals": 250.0,
-    "pacs_orgs": 7750.0,
+    "pacs_orgs": 6250.0,
     "party": 0.0,
-    "self": 0.0,
+    "self": 1500.0,
     "other": 0.0
    },
    "top_groups": [
@@ -9598,9 +9598,9 @@
    "n_contrib": 61,
    "by_type": {
     "individuals": 475.0,
-    "pacs_orgs": 1570.38,
+    "pacs_orgs": 1495.38,
     "party": 0.0,
-    "self": 0.0,
+    "self": 75.0,
     "other": 2342.82
    },
    "top_groups": [
@@ -9991,10 +9991,10 @@
    "total": 49800.0,
    "n_contrib": 53,
    "by_type": {
-    "individuals": 6100.0,
+    "individuals": 3100.0,
     "pacs_orgs": 43700.0,
     "party": 0.0,
-    "self": 0.0,
+    "self": 3000.0,
     "other": 0.0
    },
    "top_groups": [
@@ -10072,9 +10072,9 @@
    "n_contrib": 10864,
    "by_type": {
     "individuals": 2166517.64,
-    "pacs_orgs": 1294974.36,
+    "pacs_orgs": 1281774.36,
     "party": 8700.0,
-    "self": 0.0,
+    "self": 13200.0,
     "other": 123853.4
    },
    "top_groups": [
@@ -10112,9 +10112,9 @@
    "n_contrib": 34,
    "by_type": {
     "individuals": 3050.0,
-    "pacs_orgs": 49250.0,
+    "pacs_orgs": 38900.0,
     "party": 0.0,
-    "self": 0.0,
+    "self": 10350.0,
     "other": 29.89
    },
    "top_groups": [
@@ -10584,9 +10584,9 @@
    "n_contrib": 274,
    "by_type": {
     "individuals": 68079.04,
-    "pacs_orgs": 216600.0,
+    "pacs_orgs": 213300.0,
     "party": 1000.0,
-    "self": 0.0,
+    "self": 3300.0,
     "other": 0.0
    },
    "top_groups": [
@@ -11096,9 +11096,9 @@
    "n_contrib": 719,
    "by_type": {
     "individuals": 657125.57,
-    "pacs_orgs": 657737.02,
+    "pacs_orgs": 636137.02,
     "party": 0.0,
-    "self": 0.0,
+    "self": 21600.0,
     "other": 4946.0
    },
    "top_groups": [
@@ -11216,9 +11216,9 @@
    "n_contrib": 107,
    "by_type": {
     "individuals": 36737.08,
-    "pacs_orgs": 45850.0,
+    "pacs_orgs": 45800.0,
     "party": 6600.0,
-    "self": 0.0,
+    "self": 50.0,
     "other": 0.0
    },
    "top_groups": [
@@ -11375,10 +11375,10 @@
    "total": 407626.0,
    "n_contrib": 173,
    "by_type": {
-    "individuals": 299801.0,
+    "individuals": 49801.0,
     "pacs_orgs": 100550.0,
     "party": 6600.0,
-    "self": 0.0,
+    "self": 250000.0,
     "other": 675.0
    },
    "top_groups": [
