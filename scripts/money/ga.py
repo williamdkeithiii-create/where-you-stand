@@ -44,27 +44,53 @@ ORG_RE = re.compile(
     r"REPUBLICANS|GOP|AFL-CIO|SEIU|IBEW|TEAMSTERS|GEORGIANS|GEORGIA|ACTION|INDUSTRIES|SYSTEMS|"
     r"HEALTH|HEALTHCARE|HOSPITAL|PHARMA|ENERGY|POWER|INSURANCE|REALTORS|BUILDERS|CONTRACTORS|"
     r"AMERICA|AMERICAN|NATIONAL|INTERNATIONAL|USA|GOOD GOVERNMENT|PROPERTIES|INVESTMENTS|CAPITAL|"
-    r"MANAGEMENT|SOLUTIONS|TECHNOLOGIES|CONSULTING|LAW|FIRM|ATTORNEYS|DEVELOPMENT|MEDICAL|DENTAL)\b", re.I)
+    r"MANAGEMENT|SOLUTIONS|TECHNOLOGIES|CONSULTING|LAW|FIRM|ATTORNEYS|DEVELOPMENT|MEDICAL|DENTAL|"
+    r"NETWORK|LIST|DEPOT|MAINTENANCE|SUPPLY|FARMS|MARKET|PHARMACY|BANCORP|MOTORS|AIRLINES)\b", re.I)
 PARTY_RE = re.compile(r"\b(PARTY|DEMOCRATIC|DEMOCRATS|REPUBLICAN|REPUBLICANS|GOP|LIBERTARIAN)\b", re.I)
 CAND_CMTE_RE = re.compile(r"\b(FOR|ELECT|RE-?ELECT|CAMPAIGN|COMMITTEE|CMTE|FRIENDS|PAC|TEAM)\b", re.I)
-STRICT_ORG_RE = re.compile(r"\b(PAC|COMMITTEE|INC|LLC|LLP|PLLC|CORP|CORPORATION|COMPANY|ASSOCIATION|UNION|FUND|"
-                           r"PARTY|FOUNDATION|COUNCIL|FEDERATION|CAUCUS|AFL-CIO)\b", re.I)
+STRICT_ORG_RE = re.compile(r"\b(PAC|COMMITTEE|INC|LLC|LLP|PLLC|LTD|CORP|CORPORATION|COMPANY|ASSOCIATION|UNION|FUND|"
+                           r"PARTY|FOUNDATION|COUNCIL|FEDERATION|CAUCUS|AFL-CIO|\w*PAC)\b|\bP\.?\s?C\.?$|,\s*CO\.?$|\bP\.C\.", re.I)
+
+
+PERSON_MARK_RE = re.compile(r"\b(DR|MR|MRS|MS|JR|SR|ATTY|ESQ|AT LAW|MD|DDS|DMD)\b")
 
 
 def org_name(full, first):
     """The contributor's name only when it is clearly an organization, never a person's name."""
     if not full:
         return None
+    m = re.search(r"\s(?:D/B/A|DBA)\s+(.+)$", full, re.I)
+    if m and not STRICT_ORG_RE.search(full[:m.start()]):   # 'Person Name DBA Business' -> the business only
+        full = m.group(1).strip()
+        first = ''
+    u = norm(full)
+    if PERSON_MARK_RE.search(u) and not STRICT_ORG_RE.search(full):
+        return None
     if first:
         return full if STRICT_ORG_RE.search(full) else None
+    if STRICT_ORG_RE.search(full):
+        return full
+    if re.search(r"[,/;]", full):
+        return None     # e.g. two people listed together
+    toks = u.split()
+    if 2 <= len(toks) <= 3 and all(t.isalpha() for t in toks):
+        # 'Georgia Brown' could be a person: the keyword must not be the first word
+        rest = ' '.join(toks[1:])
+        return full if (ORG_RE.search(rest) or CAND_CMTE_RE.search(rest)) else None
     if ORG_RE.search(full) or CAND_CMTE_RE.search(full):
         return full
-    toks = norm(full).split()
+    if len(toks) == 1:
+        # one word: only acronyms (AFLAC, GTLA) or mixed-case brand names (DaVita), not a lone surname
+        w = full.strip()
+        return full if (w.isupper() and len(w) <= 7) or re.search(r"[a-z][A-Z]", w) else None
     if 2 <= len(toks) <= 3 and all(t.isalpha() for t in toks):
         return None  # could be a person's name typed into one field
     return full
 
 
+CMTE_STOP = set('FOR TO THE OF ELECT REELECT RE COMMITTEE CMTE CAMPAIGN FRIENDS INC LLC GEORGIA GEORGIANS GA ALL '
+                'GOVERNOR LT LIEUTENANT ATTORNEY GENERAL SECRETARY STATE SENATE HOUSE PSC PUBLIC SERVICE COMMISSION '
+                'SUPERINTENDENT INSURANCE AGRICULTURE LABOR COMMISSIONER DISTRICT HD SD KEEP TEAM AND A'.split())
 SUFFIX = ('JR', 'SR', 'II', 'III', 'IV', 'V', 'MR', 'MRS', 'MS', 'DR', 'HON', 'REP', 'SEN')
 
 
@@ -456,8 +482,14 @@ def main():
         kl = ktype.lower()
         last, first = (r.get('Contributor Last Name') or '').strip(), (r.get('Contributor First Name') or '').strip()
         full = ' '.join(x for x in (first, last) if x)
-        cg, cl = name_parts(fname)
-        is_self = bool(cl) and bool(first) and norm(last).split()[-1:] == [cl] and norm(first).split()[:1] == cg[:1]
+        cg, cl = name_parts(who or fname)
+        if who or (',' in fname and not ORG_RE.search(fname)):
+            is_self = bool(cl) and bool(first) and norm(last).split()[-1:] == [cl] and \
+                Matcher.first_ok(cg[0] if cg else '', norm(first).split()[:1])
+        else:   # committee name only, e.g. 'Smith for Governor': a contributor named Smith is the candidate or family
+            ct = set(norm(cname + ' ' + fname).split()) - CMTE_STOP
+            ln = norm(last).split()[-1:]
+            is_self = bool(first) and bool(ln) and ln[0] in ct and (len(ct) == 1 or norm(first).split()[:1][0] in ct)
         group = None
         if kl == 'self' or is_self:
             kind = 'self'
