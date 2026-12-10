@@ -56,7 +56,7 @@
     onSnapshot:function(next,err){ var dead=false; load(col).then(function(d){ if(!dead) next(colSnap(d)); }); var t=setInterval(function(){ delete cache[col]; load(col).then(function(d){ if(!dead) next(colSnap(d)); }); },600000); return function(){ dead=true; clearInterval(t); }; },
     doc:function(id){ return docRef(col,id); }, where:function(){ return this; }, orderBy:function(){ return this; }, limit:function(){ return this; } }; }
   var FILEDB={ _public:true, collection:function(c){ if(/^data\/users/.test(c)) throw new Error('private'); return colRef(c); }, doc:function(path){ var i=path.indexOf('/'); return docRef(path.slice(0,i),path.slice(i+1)); } };
-  var p=null;
+  var p=null; window.WYS_FILEDB=FILEDB;
   window.WYS_DB=function(){ if(p) return p; p=new Promise(function(res){ var tries=0; (function wait(){ var c=window.claude; if(c&&typeof c.use==='function'){ c.use('db').then(function(db){ res(db||FILEDB); },function(){ res(FILEDB); }); } else if(!/claude\.ai|claudeusercontent|claude\.site/.test(location.hostname)||++tries>12){ res(FILEDB); } else setTimeout(wait,250); })(); }); return p; };
 })();
 </script>
@@ -3392,7 +3392,7 @@ if(/#congress/.test(location.hash)){ decodeView(decodeURIComponent(location.hash
   if(typeof q.onSnapshot==='function') q.onSnapshot(s=>apply(s.docs||[]),()=>{ q.get().then(s=>apply(s.docs||[])).catch(()=>{}); });
   else { const s=await q.get(); apply(s.docs||[]); }
   // live X posts (hourly)
-  try{ const SC=db.collection('social'); const take=docs=>{ let n=0; (docs||[]).forEach(d=>{ if(!/^posts_/.test(d.id)) return; let x=d.data&&d.data(); if(!x||!x.m) return; try{ x=JSON.parse(JSON.stringify(x)); }catch(e){ return; } Object.assign(XP.m,x.m); if(x.updated&&(!XP.updated||x.updated>XP.updated)) XP.updated=x.updated; n++; }); if(n) refresh(); };
+  try{ const SC=(window.WYS_FILEDB||db).collection('social'); const take=docs=>{ let n=0; (docs||[]).forEach(d=>{ if(!/^posts_/.test(d.id)) return; let x=d.data&&d.data(); if(!x||!x.m) return; try{ x=JSON.parse(JSON.stringify(x)); }catch(e){ return; } Object.assign(XP.m,x.m); if(x.updated&&(!XP.updated||x.updated>XP.updated)) XP.updated=x.updated; n++; }); if(n) refresh(); };
     window.__xpErr=''; const note=m=>{ window.__xpErr=m; window.__xpMsg='Live posts could not load ('+String(m).slice(0,80)+')'; const T=document.getElementById('cgTick'); if(T&&!Object.keys(XP.m).length){ T.hidden=false; T.innerHTML='<div class="cg-tk"><span class="note" style="padding:6px 10px">Live posts could not load ('+String(m).replace(/[<>&"]/g,'').slice(0,80)+')</span></div>'; } };
     const once=()=>SC.get().then(s=>{ const n=(s&&s.docs||[]).length; take(s&&s.docs); if(!Object.keys(XP.m).length) note('read ok, '+n+' docs, 0 posts'); }).catch(e=>note(e&&e.message||'read refused'));
     if(typeof SC.onSnapshot==='function'){ try{ SC.onSnapshot(s=>take(s&&s.docs),()=>{ once(); }); }catch(e){ once(); } setTimeout(()=>{ if(!Object.keys(XP.m).length) once(); },4000); } else await once(); }catch(e){}
