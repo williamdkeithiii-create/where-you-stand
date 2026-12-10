@@ -50,8 +50,22 @@ def chunks(a, n=100):
 html = open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()
 m = re.search(r"const CONG = JSON\.parse\('(.*?)'\);", html, re.S)
 CONG = json.loads(m.group(1).encode().decode('unicode_escape').encode('latin1').decode('utf-8'))
-m = re.search(r"const V6=JSON\.parse\('(.*?)'\);", html, re.S)
-MON = json.loads(m.group(1).replace("\\'", "'"))['MON'] if m else {}
+def mon_table():
+    m = re.search(r'"MON":\{', html)
+    if not m: return {}
+    i = j = m.end() - 1; depth = 0
+    while j < len(html):
+        ch = html[j]
+        if ch == '{': depth += 1
+        elif ch == '}':
+            depth -= 1
+            if depth == 0: break
+        elif ch == '"':
+            j += 1
+            while html[j] != '"': j += 2 if html[j] == '\\' else 1
+        j += 1
+    return json.loads(html[i:j + 1].replace("\\'", "'"))
+MON = mon_table()
 latest = json.load(open(os.path.join(ROOT, 'data', 'money.json')))['docs'].get('latest', {}).get('items', {})
 LOB = json.load(open(os.path.join(ROOT, 'lobby.json')))
 leg = {p['id']['bioguide']: p for p in json.load(open(LEG))}
