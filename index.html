@@ -1469,11 +1469,37 @@ function card(o){
 }
 /* one wording for party on state lawmaker cards: rosters write "R", "Democrat", "DFL" and so on */
 function partyWord(p){ p=String(p||'').trim(); const W={R:'Republican',D:'Democratic',I:'Independent',Democrat:'Democratic',DFL:'Democratic (DFL)','Democratic-Farmer-Labor':'Democratic (DFL)','No Party Affiliation':'Independent (no party)'}; return W[p]||p; }
+
+/* ---- state campaign money (official state filings; test branch) ---- */
+const STM_F={'06':'CA','08':'CO','17':'IL','26':'MI','27':'MN','36':'NY','42':'PA','48':'TX','53':'WA'}, STM={};
+function stMoney(st){ return STM[st]||(STM[st]=fetch('data/state_money/page/'+st+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)); }
+function stDate(s){ try{ return new Date(s+'T12:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}); }catch(e){ return s||''; } }
+function stMoneyHTML(D,M){
+  if(!D) return '<div class="note">Campaign money could not load right now.</div>';
+  const foot=`<div class="note">${esc(D.source)} filings from ${esc(stDate(D.from))} through ${esc(stDate(D.through))}. ${esc(D.notes||'')} Individual donors are not listed. ${/^https:/.test(D.src||'')?`<a href="${esc(D.src)}" target="_blank" rel="noopener">Official data</a>`:''}</div>`;
+  if(!M) return `<div class="mny"><div class="note">No campaign filings matched to this official in ${esc(D.source)} records since ${esc(stDate(D.from))}.</div>${foot}</div>`;
+  const B=M.bt||{}, parts=[B.individuals||0,B.pacs_orgs||0,B.party||0,B.self||0,0,B.other||0], tot=parts.reduce((a,b)=>a+Math.max(0,b),0)||1;
+  const bar=parts.map((v,i)=>v>0?`<i style="width:${(100*v/tot).toFixed(2)}%;background:${SRC[i][1]}" title="${SRC[i][0]}: ${usd(v)}"></i>`:'').join('');
+  const leg=parts.map((v,i)=>v>0?`<span style="--c:${SRC[i][1]}">${SRC[i][0]} <b>${money(v)}</b></span>`:'').join('');
+  return `<div class="mny">
+   <div class="row"><div><div class="mh">Raised since ${esc(stDate(D.from))}</div><div class="big">${usd(M.t)}</div></div>${M.n?`<div style="text-align:right"><div class="mh">Contributions</div><div class="big" style="color:var(--ink)">${Number(M.n).toLocaleString()}</div></div>`:''}</div>
+   ${bar?`<div><div class="mh" style="margin-bottom:4px">Where the money came from</div><div class="mbar">${bar}</div><div class="mleg" style="margin-top:5px">${leg}</div></div>`:''}
+   ${(M.g||[]).length?`<div><div class="mh" style="margin-bottom:4px">Top PAC and group donors</div><ul class="mlist">${M.g.map(x=>`<li><span>${esc(x[0])}</span><b>${usd(x[1])}</b></li>`).join('')}</ul></div>`:''}
+   <div class="note">Campaign committee: ${esc(M.c||'')}.</div>${foot}</div>`;
+}
+function stMoneyWire(wrap,st,pick){
+  wrap.dataset.tier='paid';
+  wrap.innerHTML='<button class="expand mx" aria-expanded="false">Who funds them</button><div class="mxd" hidden></div>';
+  const b=wrap.querySelector('.mx'), x=wrap.querySelector('.mxd');
+  b.onclick=()=>{ x.hidden=!x.hidden; b.setAttribute('aria-expanded',!x.hidden); if(!x.hidden&&!x.innerHTML){ x.innerHTML='<div class="note">Loading…</div>'; stMoney(st).then(D=>{ x.innerHTML=stMoneyHTML(D,D?pick(D):null); }); } };
+  return wrap;
+}
 function legCard(key,n,lbl,extra){
   let p=(typeof LEGP!=='undefined')?LEGP[key]:null; if(Array.isArray(p)) p=p.find(x=>x.n===n)||null; const ok=p&&p.n===n;
   const d=comingCard(n,lbl,(ok?'Grade coming · votes and funding later':'Grade coming')+extra);
   if(ok){ const t=d.querySelector('.tag'); if(t) t.textContent=partyWord(p.p);
     if(/^https:/.test(p.u||'')){ const a=document.createElement('a'); a.href=p.u; a.target='_blank'; a.rel='noopener'; a.textContent='Official page ↗'; const m=d.querySelector('.meta'); m.prepend(document.createTextNode(' · ')); m.prepend(a); } }
+  const stm=STM_F[String(key).slice(1,3)]; if(stm) d.appendChild(stMoneyWire(document.createElement('div'),stm,D=>D.by&&D.by[key]&&D.by[key][n]));
   return d;
 }
 function comingCard(name, office, extra, st){
@@ -2228,7 +2254,9 @@ sel.addEventListener('change',function(){
   });
   if(g.note) det.appendChild(el('p',g.note,'msrc'));
   det.appendChild(el('p','Checked Nov 9, 2026. A second, independent review confirmed these ratings.','msrc'));
-  card.appendChild(det); out.appendChild(card);
+  card.appendChild(det);
+  try{ var ab=Object.keys(NAME_BY_ABBR).filter(function(k){return NAME_BY_ABBR[k]===st;})[0]; if(ab&&Object.values(STM_F).indexOf(ab)>=0) card.appendChild(stMoneyWire(document.createElement('div'),ab,function(D){ return D.gov&&D.gov.name===g.name?D.gov:null; })); }catch(e){}
+  out.appendChild(card);
 });
 })();
 </script>
