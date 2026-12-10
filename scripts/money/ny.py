@@ -382,9 +382,9 @@ def main():
             cm, c = comms[fid], link[fid]
             d = (c.get("district") or "").strip().lstrip("0") or None
             e = out[fid] = {
-                "cand": c.get("filer_name"), "office": OFFICES[c["office_desc"]],
+                "cand": " ".join((c.get("filer_name") or "").split()), "office": OFFICES[c["office_desc"]],
                 "district": d if OFFICES[c["office_desc"]] in ("State Senate", "State House") else None,
-                "committee": cm.get("filer_name"), "committee_id": fid, "party": None,
+                "committee": " ".join((cm.get("filer_name") or "").split()), "committee_id": fid, "party": None,
                 "total": 0.0, "n_contrib": 0,
                 "by_type": {"individuals": 0.0, "pacs_orgs": 0.0, "party": 0.0, "self": 0.0, "other": 0.0},
                 "top_groups": [], "src": None, "_g": {},
