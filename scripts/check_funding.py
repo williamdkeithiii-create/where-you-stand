@@ -139,12 +139,19 @@ def keyset(path, params):
 
 
 off = collections.defaultdict(lambda: [0.0, 0.0, 0.0])  # (gid, bioguide) -> gifts, for, against
+SPEND = collections.defaultdict(list)
+for gid, ids in re.findall(r"\('([a-z0-9]+)',[^\n]*?,\[([^\]]*)\],(?:r'[^']*'|None)\),?\s*$", open(os.path.join(ROOT, 'scripts', 'build_lobby.py')).read(), re.M):
+    SPEND[gid] = re.findall(r"C9\d+", ids)
+print('own-name spenders:', {k: v for k, v in SPEND.items() if v})
 gifts = []
 for g in LOB['g']:
-    for p in g.get('pac', []):
-        for x in keyset('schedules/schedule_b/', {'committee_id': p, 'two_year_transaction_period': 2026, 'disbursement_purpose_category': 'CONTRIBUTIONS'}):
-            # memo lines count too: they show the group's money passed to a member through a joint fundraising committee
-            gifts.append((g['id'], x.get('recipient_committee_id'), float(x.get('disbursement_amount') or 0)))
+    for p in g.get('pac', []) + SPEND.get(g['id'], []):
+        if not p.startswith('C9'):   # C9 ids spend in the group's own name and give no gifts
+            for x in keyset('schedules/schedule_b/', {'committee_id': p, 'two_year_transaction_period': 2026, 'disbursement_purpose_category': 'CONTRIBUTIONS'}):
+                # memo lines count too: they show the group's money passed to a member through a joint fundraising committee
+                gifts.append((g['id'], x.get('recipient_committee_id'), float(x.get('disbursement_amount') or 0)))
+                if g['id'] == 'usipac' and x.get('recipient_name') and any(n in x['recipient_name'].upper() for n in ('FINE', 'BARR')):
+                    print('DBG usipac', x.get('recipient_name'), x.get('recipient_committee_id'), x.get('disbursement_amount'), x.get('disbursement_date'), x.get('memo_code'), x.get('disbursement_description'))
         seen, base = set(), set()
         proc = keyset('schedules/schedule_e/', {'committee_id': p, 'cycle': 2026, 'most_recent': 'true'})
         raw = keyset('schedules/schedule_e/efile/', {'committee_id': p, 'min_date': '2025-01-01'})
@@ -160,18 +167,11 @@ for g in LOB['g']:
                 if src == 'p': base.add(k0)
                 bb = f2b.get(x.get('candidate_id'))
                 if bb: off[(g['id'], bb)][1 if x.get('support_oppose_indicator') == 'S' else 2] += amt
-        if g['id'] == 'acc':
-            print('DBG acc schedule_e rows', len(proc), len(raw))
-            for c in ('H8KY02031', 'H2AL06035'):
-                for x in get('schedules/schedule_e/', {'candidate_id': c, 'cycle': 2026, 'per_page': 30}).get('results', []):
-                    print('DBG ie', c, x.get('committee_id'), (x.get('committee') or {}).get('name'), x.get('expenditure_amount'), x.get('support_oppose_indicator'))
-            for x in get('communication_costs/', {'committee_id': p, 'per_page': 30}).get('results', []):
-                print('DBG cc', x.get('candidate_id'), x.get('candidate_name'), x.get('transaction_amount'), x.get('support_oppose_indicator'), x.get('communication_date'))
 rc = sorted({r for _, r, _ in gifts if r})
 cm_cand = {}
 for ids in chunks(rc):
     for x in pages('committees/', {'committee_id': ids}):
-        cm_cand[x['committee_id']] = [c for c in (x.get('candidate_ids') or [])]
+        cm_cand[x['committee_id']] = [c for c in (x.get('candidate_ids') or [])] if x.get('designation') in ('P', 'A') else []
 for gid, r, amt in gifts:
     for c in cm_cand.get(r, []):
         bb = f2b.get(c)
