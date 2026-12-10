@@ -54,16 +54,27 @@ def map_office(o):
         if u == k or u.startswith(k): return v
     return None
 
-# PDC 'code' (contributing entity type) -> bucket
-BUCKET = {"I": "individuals", "B": "pacs_orgs", "C": "pacs_orgs", "U": "pacs_orgs",
-          "P": "party", "T": "party", "L": "party", "S": "self", "A": "other", "O": "other"}
-ORG_CODES = ("B", "C", "U", "P", "T", "L", "O")   # names fetched only for these
+# PDC 'code' (contributing entity type, as published in words) -> bucket
+BUCKET = {"INDIVIDUAL": "individuals", "BUSINESS": "pacs_orgs", "POLITICAL ACTION COMMITTEE": "pacs_orgs",
+          "UNION": "pacs_orgs", "PARTY": "party", "BONA FIDE PARTY": "party", "MINOR PARTY": "party",
+          "CAUCUS": "party", "SELF": "self", "ANONYMOUS": "other", "OTHER": "other", "LOW-COST FUNDRAISER": "other"}
+def bucket(code):
+    return BUCKET.get((code or "").upper().strip(), "other")
+# contributor names are requested only for these organization codes (never Individual/Self/Anonymous)
+ORG_CODES = ("Business", "Political Action Committee", "Union", "Party", "Bona Fide Party", "Minor Party", "Caucus", "Other")
+PERSONISH = re.compile(r"^[A-Z][A-Z.'-]*(,)?( [A-Z][A-Z.'-]*){1,2}$", re.I)
 ORG_WORDS = re.compile(r"\b(PAC|COMMITTEE|CMTE|INC|LLC|L\.L\.C|UNION|ASSOCIATION|ASSN|ASS'N|PARTY|CORP|CORPORATION|CO\.|COMPANY|FUND|COUNCIL|FEDERATION|CAUCUS|LOCAL|TRIBE|TRIBAL|NATION|INDIANS|COALITION|ALLIANCE|LEAGUE|SOCIETY|GROUP|PARTNERS|LLP|LP|PLLC|PS|FOUNDATION|INSTITUTE|BROTHERHOOD|GUILD|CHAMBER|ORGANIZATION|DEMOCRATS|REPUBLICANS|DISTRICT|WORKERS|TEAMSTERS|EMPLOYEES|NURSES|TEACHERS|BANK|CREDIT UNION|ENTERPRISES|HOLDINGS|SERVICES|CLUB|CENTER|CORP\.|INC\.)\b", re.I)
+
+def surname(filed):
+    m = re.search(r"\(([^)]*)\)", filed)
+    words = re.sub(r"\b(JR|SR|II|III|IV)\b\.?", "", (m.group(1) if m else filed), flags=re.I).replace(",", " ").split()
+    return words[-1].upper() if words else ""
 
 def main():
     root = sys.argv[1] if len(sys.argv) > 1 else "."
     probe = "--probe" in sys.argv
-    base = "type = 'Candidate' AND receipt_date >= '%sT00:00:00'" % CYCLE_FROM
+    today = time.strftime("%Y-%m-%d", time.gmtime())
+    base = ("type = 'Candidate' AND receipt_date >= '%sT00:00:00' AND receipt_date <= '%sT23:59:59'" % (CYCLE_FROM, today))
 
     # what offices / types exist in the cycle (no personal data)
     offs = q("SELECT office, jurisdiction_type, count(*) AS n, sum(amount) AS amt WHERE %s GROUP BY office, jurisdiction_type ORDER BY n DESC" % base)
@@ -79,16 +90,17 @@ def main():
     print("offices kept:", wanted)
     if not wanted: sys.exit("no matching offices")
     inlist = ", ".join("'%s'" % o.replace("'", "''") for o in wanted)
-    W = base + " AND office in (%s)" % inlist
+    # loans (reported as contributions while unpaid) are excluded by their description
+    W = base + " AND office in (%s) AND (description IS NULL OR upper(description) NOT LIKE '%%LOAN%%')" % inlist
     if probe: return
 
     filers = q("SELECT committee_id, filer_id, filer_name, office, legislative_district, party, election_year, "
                "sum(amount) AS total, count(*) AS n, max(receipt_date) AS last WHERE %s "
                "GROUP BY committee_id, filer_id, filer_name, office, legislative_district, party, election_year" % W)
     bycode = q("SELECT committee_id, code, sum(amount) AS amt, count(*) AS n WHERE %s GROUP BY committee_id, code" % W)
-    codes = ", ".join("'%s'" % c for c in ORG_CODES)
+    codes = ", ".join("'%s'" % c.replace("'", "''") for c in ORG_CODES)
     orgs = q("SELECT committee_id, contributor_name, code, sum(amount) AS amt WHERE %s AND code in (%s) "
-             "GROUP BY committee_id, contributor_name, code" % (W, codes))
+             "AND contributor_category = 'Organization' GROUP BY committee_id, contributor_name, code" % (W, codes))
     print("rows: filers", len(filers), "committee/code", len(bycode), "org donor groups", len(orgs))
 
     F = {}
@@ -108,7 +120,7 @@ def main():
         through = max(through, (r.get("last") or "")[:10])
     for r in bycode:
         f = F.get(r["committee_id"])
-        if f: f["by_type"][BUCKET.get((r.get("code") or "").upper(), "other")] += float(r.get("amt") or 0)
+        if f: f["by_type"][bucket(r.get("code"))] += float(r.get("amt") or 0)
 
     # own-committee transfers: org-coded rows whose name carries the candidate's surname + a campaign word
     groups = {}
@@ -118,12 +130,13 @@ def main():
         if not f: continue
         name = (r.get("contributor_name") or "").strip()
         amt = float(r.get("amt") or 0)
-        code = (r.get("code") or "").upper()
-        sur = (f["cand"].split() or [""])[0].upper()
+        code = (r.get("code") or "").upper().strip()
+        sur = surname(f["cand"])
         if sur and len(sur) > 2 and sur in name.upper() and re.search(r"FRIENDS|ELECT|CAMPAIGN|COMMITTEE|FOR |SURPLUS", name.upper()):
-            f["total"] -= amt; f["by_type"][BUCKET.get(code, "other")] -= amt; excluded += amt
+            f["total"] -= amt; f["by_type"][bucket(code)] -= amt; excluded += amt
             continue
-        if code == "O" and not ORG_WORDS.search(name): continue   # 'Other' only when clearly an organization
+        if code == "OTHER" and not ORG_WORDS.search(name): continue   # 'Other' only when clearly an organization
+        if code == "BUSINESS" and not ORG_WORDS.search(name) and PERSONISH.match(name): continue  # looks like a person
         if not name or amt <= 0: continue
         groups.setdefault(r["committee_id"], {}).setdefault(name, 0.0)
         groups[r["committee_id"]][name] += amt
