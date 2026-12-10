@@ -1,0 +1,146 @@
+#!/usr/bin/env python3
+"""Stress-test check: every dollar figure shown for a member of Congress matches official FEC records.
+
+Usage: check_funding.py REPO_ROOT LEGISLATORS_JSON [--report OUT.json]
+Needs FEC_API_KEY (api.data.gov). Reads what the page shows (index.html built-in money, data/money.json
+daily overlay, lobby.json), asks the FEC itself, and checks:
+  money_id     each member's FEC candidate id is one of that member's own ids, for the office they hold now
+  money_total  money raised shown = FEC 2025-26 receipts for the same coverage date (within 1%), and not behind
+  pac_name     each tracked group's PAC id is a committee whose FEC name matches the group
+  link_direct  each member a group is linked to got that group's PAC gifts or outside spending in FEC records
+  link_amount  amounts shown are close to the FEC's own totals for that group and member
+Exits 1 on any FAIL. Prints examples; --report writes every finding."""
+import json, os, re, sys, time, urllib.parse, urllib.request, collections
+
+ROOT, LEG = sys.argv[1], sys.argv[2]
+OUT = sys.argv[sys.argv.index('--report') + 1] if '--report' in sys.argv else None
+KEY = os.environ.get('FEC_API_KEY') or 'DEMO_KEY'
+CALLS = [0]
+
+
+def get(path, params):
+    q = urllib.parse.urlencode(dict(params, api_key=KEY), doseq=True)
+    url = 'https://api.open.fec.gov/v1/' + path + '?' + q
+    for i in range(6):
+        try:
+            CALLS[0] += 1
+            with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'where-you-stand-check'}), timeout=90) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            if e.code in (429, 500, 502, 503, 504): time.sleep(15 * (i + 1)); continue
+            raise
+        except Exception:
+            time.sleep(10 * (i + 1))
+    raise SystemExit('FEC API did not answer: ' + path)
+
+
+def pages(path, params):
+    out, page = [], 1
+    while True:
+        d = get(path, dict(params, per_page=100, page=page))
+        out += d.get('results', [])
+        if page >= (d.get('pagination') or {}).get('pages', 1): return out
+        page += 1
+
+
+def chunks(a, n=100):
+    for i in range(0, len(a), n): yield a[i:i + n]
+
+
+html = open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()
+m = re.search(r"const CONG = JSON\.parse\('(.*?)'\);", html, re.S)
+CONG = json.loads(m.group(1).encode().decode('unicode_escape').encode('latin1').decode('utf-8'))
+m = re.search(r"const V6=JSON\.parse\('(.*?)'\);", html, re.S)
+MON = json.loads(m.group(1).replace("\\'", "'"))['MON'] if m else {}
+latest = json.load(open(os.path.join(ROOT, 'data', 'money.json')))['docs'].get('latest', {}).get('items', {})
+LOB = json.load(open(os.path.join(ROOT, 'lobby.json')))
+leg = {p['id']['bioguide']: p for p in json.load(open(LEG))}
+bad = collections.defaultdict(list); count = collections.Counter()
+ymd = lambda s: (s[4:] + s[:4]) if len(str(s)) == 8 and not str(s).startswith('20') else str(s)
+
+# ---------- campaign money per member ----------
+rows = []
+for c in CONG:
+    f = c.get('f') or []
+    fid = f[2] if len(f) > 2 else None
+    count['members'] += 1
+    if not fid: bad['money_id'].append(f"{c['n']}: no FEC id, no money shown"); continue
+    shown = latest.get(fid) or MON.get(fid)
+    rec, end = (shown[0], ymd(shown[7])) if shown else (f[0], f[1])
+    rows.append((c, fid, rec, end))
+cand = {}
+for ids in chunks([r[1] for r in rows]):
+    for x in pages('candidates/totals/', {'candidate_id': ids, 'cycle': 2026, 'election_full': 'false'}):
+        cand[x['candidate_id']] = x
+for c, fid, rec, end in rows:
+    count['money_checked'] += 1
+    p = leg.get(c['b']); mine = (p or {}).get('id', {}).get('fec') or []
+    if fid not in mine: bad['money_id'].append(f"{c['n']}: shows FEC id {fid}, which is not one of theirs ({', '.join(mine) or 'none listed'})"); continue
+    if fid[0] != c['c']: bad['money_id'].append(f"{c['n']}: shows money for a {'House' if fid[0]=='H' else 'Senate'} campaign ({fid}) but sits in the {'Senate' if c['c']=='S' else 'House'}"); continue
+    x = cand.get(fid)
+    if not x: bad['money_total'].append(f"{c['n']}: FEC has no 2025-26 totals for {fid}, page shows ${rec:,}"); continue
+    fe = (x.get('coverage_end_date') or '')[:10].replace('-', '')
+    fr = round(float(x.get('receipts') or 0))
+    if fe and end and fe > end: bad['money_total'].append(f"{c['n']}: page shows ${rec:,} through {end}, FEC now has ${fr:,} through {fe}")
+    elif abs(fr - rec) > max(1000, 0.01 * fr): bad['money_total'].append(f"{c['n']}: page shows ${rec:,} through {end}, FEC says ${fr:,} through {fe}")
+
+# ---------- lobby groups ----------
+G = {g['id']: g for g in LOB['g']}
+pac_ids = sorted({p for g in LOB['g'] for p in g.get('pac', [])})
+names = {}
+for ids in chunks(pac_ids):
+    for x in pages('committees/', {'committee_id': ids}): names[x['committee_id']] = x.get('name') or ''
+STOP = {'the', 'of', 'for', 'and', 'inc', 'pac', 'political', 'action', 'committee', 'america', 'american', 'us', 'u', 's', 'corp', 'corporation', 'company', 'national', 'association'}
+words = lambda s: {w for w in re.findall(r'[a-z0-9]+', s.lower()) if w not in STOP and len(w) > 1}
+for g in LOB['g']:
+    for p in g.get('pac', []):
+        count['pacs'] += 1
+        n = names.get(p)
+        if n is None: bad['pac_name'].append(f"{g['n']}: PAC id {p} not found at the FEC")
+        elif not (words(g['n'].split(' (')[0]) & words(n)) and not any(w in n.lower() for w in re.findall(r'[a-z]{4,}', g.get('w', '').lower().replace('https', '').replace('www', ''))):
+            bad['pac_name'].append(f"{g['n']}: PAC id {p} is registered as \"{n}\"")
+# FEC's own per-candidate totals for each group: PAC gifts (by recipient committee) and outside spending (by candidate)
+f2b = {f: b for b, p in leg.items() for f in (p['id'].get('fec') or [])}
+cm2c = {}
+allf = sorted(f2b)
+for ids in chunks(allf):
+    for x in pages('candidates/search/', {'candidate_id': ids}):
+        for pc in x.get('principal_committees') or []: cm2c[pc['committee_id']] = x['candidate_id']
+off = collections.defaultdict(lambda: [0.0, 0.0, 0.0])  # (gid, bioguide) -> gifts, for, against
+for g in LOB['g']:
+    for p in g.get('pac', []):
+        if p.startswith('C00'):
+            for x in pages('schedules/schedule_b/by_recipient_id/', {'committee_id': p, 'cycle': 2026}):
+                c = cm2c.get(x.get('recipient_id')); b = f2b.get(c)
+                if b: off[(g['id'], b)][0] += float(x.get('total') or 0)
+        for x in pages('schedules/schedule_e/by_candidate/', {'committee_id': p, 'cycle': 2026}):
+            b = f2b.get(x.get('candidate_id'))
+            if b: off[(g['id'], b)][1 if x.get('support_oppose_indicator') == 'S' else 2] += float(x.get('total') or 0)
+EARMARK = {'aipac', 'jstreet', 'dmfi', 'rjc', 'norpac', 'pia'}
+for b, R in LOB['m'].items():
+    nm = (leg.get(b) or {}).get('name', {}).get('official_full') or b
+    for gid, ce, fr, ag in R:
+        count['links'] += 1
+        o = off.get((gid, b), [0, 0, 0]); g = G.get(gid, {'n': gid})
+        if not any(o) and not (gid in EARMARK and ce > 0):
+            bad['link_direct'].append(f"{nm} ← {g['n']}: page shows ${ce+fr:,} for / ${ag:,} against, FEC records show nothing from this group's PACs")
+            continue
+        for lbl, have, want, earm in (('gifts', ce, o[0], gid in EARMARK), ('spent for', fr, o[1], False), ('spent against', ag, o[2], False)):
+            if earm and have >= want * 0.95: continue          # bundled donor money adds to direct gifts for these groups
+            if abs(have - want) > max(1000, 0.10 * max(have, want)):
+                bad['link_amount'].append(f"{nm} ← {g['n']}: {lbl} shown ${have:,}, FEC ${round(want):,}")
+    for (gid, bb), o in off.items():
+        pass
+# money in FEC records that the page leaves out (sitting members only)
+shown = {(gid, b) for b, R in LOB['m'].items() for gid, *_ in R}
+miss = [(gid, b, o) for (gid, b), o in off.items() if (gid, b) not in shown and sum(o) >= 5000 and b in {c['b'] for c in CONG}]
+for gid, b, o in sorted(miss, key=lambda t: -sum(t[2])):
+    bad['link_missing'].append(f"{(leg.get(b) or {}).get('name', {}).get('official_full', b)} ← {G[gid]['n']}: FEC shows ${round(o[0]):,} gifts, ${round(o[1]):,} for, ${round(o[2]):,} against; page shows none")
+
+print(f"checked {count['money_checked']} of {count['members']} members' money, {count['pacs']} group PACs, {count['links']} member–group links; {CALLS[0]} FEC calls")
+fails = 0
+for k in ('money_id', 'money_total', 'pac_name', 'link_direct', 'link_amount', 'link_missing'):
+    L = bad[k]; fails += bool(L)
+    print(('FAIL ' if L else 'PASS ') + f"{k}: {len(L)}" + ((' e.g. ' + '; '.join(L[:6])) if L else ''))
+if OUT: json.dump(bad, open(OUT, 'w'), indent=1)
+sys.exit(1 if fails else 0)
