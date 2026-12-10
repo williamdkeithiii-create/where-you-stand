@@ -55,26 +55,14 @@ def show(h):
 
 
 import json, collections, csv, io
-h, _ = req(BASE + '/CFOrgLkup/CommitteeGeneralResult?name=*&useOrgName=True&useCandName=False&useInHouseName=False&useAcronym=False')
-m = re.search(r'"data":\{"Data":(\[.*?\]),"Total":(\d+)', h, re.S)
-print('wildcard committees:', (m.group(2) if m else None), re.search(r'Results Returned:\s*\d+', h))
-if m:
-    d = json.loads(m.group(1))
-    print(len(d), collections.Counter(x['StatusDesc'] for x in d).most_common(), collections.Counter((x['SBoEID'] or '')[:3] + (x['SBoEID'] or '')[-6:-4] for x in d).most_common(10))
-    print('example keys', list(d[0].keys()))
-else:
-    i = h.find('divResultCount'); print(re.sub(r'\s+', ' ', h[i:i+400]))
-c, _ = req('https://s3.amazonaws.com/dl.ncsbe.gov/Elections/2026/Candidate%20Filing/Candidate_Listing_2026.csv')
-rows = list(csv.reader(io.StringIO(c.lstrip('﻿'))))
-print('CANDLIST header', rows[0], 'rows', len(rows) - 1)
-hi = {k: i for i, k in enumerate(rows[0])}
-cn = [k for k in rows[0] if 'contest' in k.lower()][0]
-print(collections.Counter(r[hi[cn]] for r in rows[1:] if re.search(r'NC (HOUSE|STATE SENATE)|SENATE|HOUSE', r[hi[cn]])).most_common(8))
-for k in rows[0]:
-    if re.search(r'party|election|contest|has_primary|is_unexpired|vote_for|term|status', k, re.I):
-        print(' ', k, collections.Counter(r[hi[k]] for r in rows[1:]).most_common(8))
-l, _ = req('https://s3.amazonaws.com/dl.ncsbe.gov/Elections/layout_candidate_listing.txt'); print(l[:2500])
-sys.exit(0)
+for q in ['for', 'e', 'a']:
+    h, _ = req(BASE + '/CFOrgLkup/CommitteeGeneralResult?name=' + q + '&useOrgName=True&useCandName=True&useInHouseName=False&useAcronym=False')
+    m = re.search(r'"data":\{"Data":(\[.*?\]),"Total":(\d+)', h, re.S)
+    print(q, 'committees:', re.search(r'Results Returned:\s*\d+', h))
+    if m:
+        d = json.loads(m.group(1))
+        print(len(d), collections.Counter(x['StatusDesc'] for x in d).most_common(), collections.Counter((x['SBoEID'] or '')[:3] + (x['SBoEID'] or '')[-6:-4] for x in d).most_common(10))
+        print(' with candname', sum(1 for x in d if (x['CandName'] or '').strip()))
 h, _ = req(BASE + '/CFTxnLkup/AdvancedSearch')
 tok = re.search(r'name="__RequestVerificationToken"[^>]*value="([^"]+)"', h).group(1)
 form = [('Filter.ReceiptAll', 'true'), ('Filter.ReceiptAll', 'false'), ('Filter.ExpenditureAll', 'false'),
@@ -109,12 +97,14 @@ def export(offices, label):
     print('first bytes repr:', repr(b[:3]), 'lines', b.count('\n'))
     rows = list(csv.reader(io.StringIO(b.lstrip('﻿'))))
     hdr = rows[0]; print('HEADER', hdr); print('rows', len(rows) - 1)
-    safe = re.compile(r'type|form|office|party|method|report|state|committee|county|date|amount|sum', re.I)
+    print('aggregated-name rows', sum(1 for r in rows[1:] if r[0].upper().startswith('AGGREGATED')))
+    safe = re.compile(r'type|form|office|party|method|report|state|committee|county|date|amount|sum|account|declar', re.I)
     bad = re.compile(r'name|addr|street|employ|prof|job|city|zip|purpose|desc', re.I)
     for i, c in enumerate(hdr):
         vals = collections.Counter(r[i] for r in rows[1:] if len(r) > i)
-        if safe.search(c) and not bad.search(c) or c.lower() in ('committee name', 'committee sboe id'):
+        if safe.search(c) and not bad.search(c) or c.lower() in ('committee name', 'committee sboe id', 'report name'):
             print(f'  col {c!r}: distinct {len(vals)} top {vals.most_common(12)}')
         else:
             print(f'  col {c!r}: distinct {len(vals)} (values not printed)')
 
+export(['GOV '], 'GOV')
