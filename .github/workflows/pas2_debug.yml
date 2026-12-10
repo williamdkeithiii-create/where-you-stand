@@ -21,13 +21,14 @@ jobs:
           python3 - <<'PY'
           import sys; sys.argv=['x']; sys.path.insert(0,'scripts')
           import build_lobby as B
+          import yaml, urllib.request
+          leg = yaml.safe_load(B.fetch('https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml'))
+          f2b = {f: m['id']['bioguide'] for m in leg for f in (m['id'].get('fec') or [])}
+          ids = {f for f, b in f2b.items() if b in ('F000484', 'B001282')}
+          print('FEC ids', sorted(ids))
+          gid_of = {p: g[0] for g in B.GROUPS for p in g[7]}
+          print('usipac pacs', [p for p, g in gid_of.items() if g == 'usipac'])
           for r in B.zlines(B.bulk('/tmp/w', 'pas226.zip')):
-              if r[0] == 'C00127811' and (r[15] in ('C00893271', 'C00467571') or 'FINE' in r[7] or 'BARR' in r[7]):
-                  print('|'.join(r))
-          n = 0
-          for r in B.zlines(B.bulk('/tmp/w', 'indiv26.zip')):
-              if r[0] == 'C00127811' and r[5] in ('24T', '24E', '24K', '15E') or (r[0] in ('C00893271', 'C00467571') and 'ISRAEL' in (r[7] + ' ' + (r[20] if len(r) > 20 else '')).upper()):
-                  n += 1
-                  if n <= 60: print('INDIV', '|'.join(r)[:260])
-          print('INDIV rows', n)
+              if gid_of.get(r[0]) == 'usipac' and r[16] in ids:
+                  print('PAS2', r[5], '|'.join(r))
           PY
