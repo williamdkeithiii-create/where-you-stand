@@ -202,7 +202,15 @@ def load_roster(root):
             parts = [x for x in norm(re.sub(r'"[^"]*"', ' ', nm)).split() if x not in ('JR', 'SR', 'II', 'III', 'IV')]
             if len(parts) >= 2:
                 out.setdefault((parts[0], parts[-1]), (off, str(int(k[3:])), None, nm))
-    print('sitting legislators from site roster:', len(out))
+    try:
+        g = re.search(r"const GOVS = (\[.*?\]);\n", s)
+        for x in json.loads(g.group(1)):
+            if x.get('st') == 'CO' and x.get('governor'):
+                parts = norm(x['governor']).split()
+                out.setdefault((parts[0], parts[-1]), ('Governor', None, None, x['governor']))
+    except Exception as e:  # noqa: BLE001
+        print('site governor list not readable:', type(e).__name__)
+    print('sitting legislators (+ governor) from site roster:', len(out))
     return out
 
 
