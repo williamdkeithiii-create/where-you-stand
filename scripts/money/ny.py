@@ -13,6 +13,7 @@ contributor types, and aggregate everything else on the server.
 Usage: python3 -I scripts/money/ny.py <repo_root>
 """
 import datetime as dt
+import html
 import json
 import os
 import re
@@ -275,8 +276,9 @@ def main():
         else:
             # surname only: reject when another first name stands right before it ("Elect Sandra Lewis")
             def lead_ok(c):
-                m = re.search(r"(?:^|\s)(\S+)\s+" + re.escape(c["_last"]) + r"(?![a-z0-9])", cn)
-                return m is None or m.group(1) in LEAD_WORDS or m.group(1) in c["_given"]
+                base = cn.split("  ")[0]  # the name itself, without the digit-split copy
+                leads = re.findall(r"(?:^|\s)(\S+)\s+" + re.escape(c["_last"]) + r"(?![a-z0-9])", base)
+                return not leads or any(x in LEAD_WORDS or x in c["_given"] or x.isdigit() for x in leads)
             hits = [c for c in hits if lead_ok(c)]
             if not hits:
                 return None, []
@@ -308,7 +310,7 @@ def main():
         cn = norm(cm.get("filer_name"))
         split = " ".join(re.sub(r"\d+", " ", cn).split())
         if split != cn:
-            cn = cn + " " + split  # "Kuhl82AD" -> also "kuhl ad"
+            cn = cn + "  " + split  # "Kuhl82AD" -> also "kuhl ad" (two spaces mark the copy)
         if NOT_STATE.search(cn):
             continue  # judicial / local / federal committee
         hint = office_hint(cm.get("filer_name"))
@@ -390,7 +392,7 @@ def main():
         e = out.get(fid)
         if e is None:
             continue
-        name = (r.get("flng_ent_name") or "").strip()
+        name = html.unescape(r.get("flng_ent_name") or "").strip()
         ctype = r.get("cntrbr_type_desc")
         sched = r.get("filing_sched_abbrev")
         ttype = r.get("transfer_type_desc") or ""
