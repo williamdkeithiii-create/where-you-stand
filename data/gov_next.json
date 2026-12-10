@@ -39,7 +39,8 @@
    "checked": "2026-12-10",
    "open_questions": "The SOS certification release does not name the governor winner. The official results site (mvic.sos.state.mi.us) failed to load, so the winner's name as officially listed is unconfirmed and comes from news. No 2027 ceremony schedule found.",
    "date_verified": true,
-   "switch_ready": true
+   "switch_ready": true,
+   "second_check": "2026-12-10 confirmed"
   },
   {
    "st": "NM",
@@ -59,7 +60,8 @@
    "checked": "2026-12-10",
    "open_questions": "No time of day found in law or any official/news source for 2027. Constitution text read from a NM Attorney General-hosted copy (2021 SOS compilation), not the Legislature's site. The certification release doesn't name candidates; the winner comes from the official results page.",
    "date_verified": true,
-   "switch_ready": true
+   "switch_ready": true,
+   "second_check": "2026-12-10 confirmed"
   },
   {
    "st": "MN",
@@ -79,7 +81,8 @@
    "checked": "2026-12-10",
    "open_questions": "The statute does not name the governor explicitly; the Minnesota Constitution's Art. V term clause was not opened. No official or news source gives a 2027 oath time.",
    "date_verified": true,
-   "switch_ready": true
+   "switch_ready": true,
+   "second_check": "2026-12-10 confirmed"
   },
   {
    "st": "AZ",
@@ -93,13 +96,14 @@
    "tz": "America/Phoenix",
    "certified": true,
    "certified_date": "2026-11-23",
-   "certified_src": "https://azsos.gov/events/official-statewide-canvass-november-3-2026-general/921",
+   "certified_src": "https://azsos.gov/news/1092",
    "term_rule_src": "https://www.azleg.gov/const/arizona_constitution.pdf",
    "start_time_src": null,
    "checked": "2026-12-10",
    "open_questions": "No official page found confirming the canvass was completed (SOS event page is a schedule listing; 2026 election info page returned an error). No 2027 oath time found from any source. Official canvass name spelling not read.",
    "date_verified": true,
-   "switch_ready": true
+   "switch_ready": true,
+   "second_check": "2026-12-10 confirmed"
   },
   {
    "st": "ID",
@@ -119,7 +123,8 @@
    "checked": "2026-12-10",
    "open_questions": "No time of day found: law sets none and no official or news source for a 2027 oath/inauguration time was found. Official results page (results.voteidaho.gov) is a script app and returned no text, so winner name not read from official results. SOS press list showed a correction dated 12/11/2026 (after today's date) - odd stamp, unrelated to governor.",
    "date_verified": true,
-   "switch_ready": true
+   "switch_ready": true,
+   "second_check": "2026-12-10 confirmed"
   },
   {
    "st": "WY",
@@ -299,7 +304,8 @@
    "checked": "2026-12-10",
    "open_questions": "The certificate page with its date was not found in the parts of the canvass book that were read; the Nov 30 date comes from the SOS calendar plus news. The constitutional clause for the term start was not opened. No time of day found.",
    "date_verified": true,
-   "switch_ready": true
+   "switch_ready": true,
+   "second_check": "2026-12-10 confirmed"
   },
   {
    "st": "SD",
@@ -339,7 +345,8 @@
    "checked": "2026-12-10",
    "open_questions": "The winner's name is from news; Ohio's official results pages (liveresults, data.ohiosos.gov, ohiosos.gov/data, sample ballot PDF) all failed to load or showed no governor data. The release URL slug says 2026-12-04, but the page date is 12/05/2026. No 2027 oath time was found; in 2019 the predecessor took a private oath early in the morning plus a noon public oath, but that is not evidence for 202",
    "date_verified": true,
-   "switch_ready": true
+   "switch_ready": true,
+   "second_check": "2026-12-10 confirmed"
   },
   {
    "st": "IL",
@@ -379,7 +386,8 @@
    "checked": "2026-12-10",
    "open_questions": "No oath time found. SOS official results page blocked fetching (robots), so winner name not read from official results.",
    "date_verified": true,
-   "switch_ready": true
+   "switch_ready": true,
+   "second_check": "2026-12-10 confirmed"
   },
   {
    "st": "OK",
@@ -519,7 +527,8 @@
    "checked": "2026-12-10",
    "open_questions": "The official results site (enr-scvotes.org) would not load, so the name as printed in the official results is not confirmed; 'Alan Wilson' is from news and his own inaugural site. The SEC release does not name the governor winner. Henry McMaster as outgoing is from news (SC Daily Gazette).",
    "date_verified": true,
-   "switch_ready": true
+   "switch_ready": true,
+   "second_check": "2026-12-10 confirmed"
   },
   {
    "st": "TN",
@@ -559,7 +568,8 @@
    "checked": "2026-12-10",
    "open_questions": "Official name spelling not read from an official results document (certificate PDF is a scan); 'Tommy Tuberville' is from news. Term rule read on Justia, not the Legislature's site (alaleg.gov pages are JS-rendered/truncated). Minutes do not name the governor winner.",
    "date_verified": true,
-   "switch_ready": true
+   "switch_ready": true,
+   "second_check": "2026-12-10 confirmed"
   },
   {
    "st": "PA",
