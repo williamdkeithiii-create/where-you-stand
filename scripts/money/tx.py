@@ -118,6 +118,13 @@ def main():
     names = zf.namelist()
     log("zip files:", ", ".join(f"{n}({zf.getinfo(n).file_size//1_000_000}MB)" for n in names))
 
+    if os.environ.get("TX_DIAG"):
+        for n in names:
+            if os.path.basename(n).lower() == "cfs-readme.txt":
+                with zf.open(n) as fh:
+                    for line in fh.read().decode("utf-8", "replace").splitlines():
+                        if line.strip():
+                            log("README", line.rstrip()[:220])
     # ---------- filers ----------
     fname = next((n for n in names if os.path.basename(n).lower() == "filers.csv"), None)
     if not fname:
@@ -299,6 +306,25 @@ def main():
                 gk = " ".join(norm(gname))
                 a["groups"][gk] += amt
                 a["gname"].setdefault(gk, gname)
+    if diag_reps:
+        dfil = set(diag_reps.values())
+        for extra in ("cont_ss.csv", "cont_t.csv"):
+            en = next((n for n in names if os.path.basename(n).lower() == extra), None)
+            if not en:
+                continue
+            log(f"DIAG {extra} columns:", header(zf, en))
+            ec = Counter()
+            for r in rows(zf, en):
+                f_ = (r.get("filerIdent") or "").strip()
+                d_ = iso(r.get("contributionDt"))
+                if d_ >= CYCLE_FROM:
+                    ec["cycle_rows"] += 1
+                    if f_ in filers:
+                        ec["cycle_rows_target"] += 1
+                if f_ in dfil:
+                    ec[(f_, d_[:4], (r.get("infoOnlyFlag") or "")[:1])] += 1
+            for k, v in sorted(ec.items(), key=str):
+                log(f"DIAG {extra}", k, v)
     for k, v in sorted(diag_ct.items()):
         log("DIAG contribs", k, v)
     log("schedule form codes:", dict(sched_ct.most_common()))
