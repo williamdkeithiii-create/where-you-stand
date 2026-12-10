@@ -1,0 +1,23 @@
+name: Live check after the governor switch went out (test branch)
+on:
+  push:
+    branches: [gov-switch]
+    paths: ['scripts/live_gov_check.js', '.github/workflows/live_gov_check.yml']
+  workflow_dispatch: {}
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Wait until the live page has the switch
+        run: for i in $(seq 1 40); do curl -s "https://whereyoustand.app/?t=$i$RANDOM" | grep -q 'GOV-NEXT-END' && echo live && exit 0; sleep 20; done; echo "not live yet"; exit 1
+      - name: Install a browser
+        run: mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm i -s playwright@1.49.1 && npx playwright install --with-deps chromium
+      - name: Check the live page today
+        run: PW=/tmp/pw/node_modules/playwright node scripts/live_gov_check.js
