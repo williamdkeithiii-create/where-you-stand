@@ -178,7 +178,8 @@ def main():
                        "office": OFFICES[off], "district": (str(int(dist)) if dist.isdigit() else (dist or None))
                        if OFFICES[off] in ("State Senate", "State House") else None,
                        "committee": nm, "committee_id": fid, "party": party,
-                       "hold": hold, "seek": seek}
+                       "hold": hold, "seek": seek,
+                       "current": (r.get("filerFilerpersStatusCd") or "").strip() == "CURRENT_OFFICEHOLDER"}
     diag = [x.strip().upper() for x in os.environ.get("TX_DIAG", "").split(",") if x.strip()]
     diag_ids = set()
     if diag:
@@ -196,6 +197,7 @@ def main():
     # ---------- covers: drop superseded duplicates if any ----------
     keep_reports = None
     cover_tot = defaultdict(Counter)
+    blank_reports = Counter()
     diag_reps = {}
     diag_ct = Counter()
     info_rows = defaultdict(Counter)
@@ -219,6 +221,9 @@ def main():
                 if (r.get(k_fil) or "").strip() not in filers:
                     continue
                 total_reps += 1
+                if (iso(r.get(k_ps)) >= CYCLE_FROM and k_tot and not (r.get(k_tot) or "").strip()
+                        and (r.get(k_info_c) or "").strip() != "Y" and (r.get("noActivityFlag") or "").strip() != "Y"):
+                    blank_reports[r[k_fil].strip()] += 1
                 if iso(r.get(k_ps)) >= CYCLE_FROM and k_tot:
                     fl = (r.get(k_info_c) or "N").strip() or "N"
                     cover_tot[r[k_fil].strip()][fl] += money(r.get(k_tot))
@@ -341,11 +346,15 @@ def main():
             ir = info_rows.get(fid, Counter())
             log(f"QA {f['cand']} | {f['office']} {f['district'] or ''} | {a['total']:,.0f} ({a['n']}) | {cv.get('N',0):,.0f} | {cv.get('Y',0):,.0f} | {ir.get('n',0)}/{ir.get('amt',0):,.0f}")
 
+    log(f"filers with cycle reports that carry no totals or itemized rows in the bulk file: {len(blank_reports)}")
+    for fid in blank_reports:
+        if filers[fid]["current"] and fid not in agg:
+            agg[fid]["n"] += 0
     out = []
     for fid, a in agg.items():
-        if a["n"] == 0:
-            continue
         f = filers[fid]
+        if a["n"] == 0 and not (fid in blank_reports and f["current"]):
+            continue
         tops = sorted(a["groups"].items(), key=lambda kv: -kv[1])[:5]
         out.append({
             "cand": f["cand"], "office": f["office"], "district": f["district"],
@@ -354,11 +363,12 @@ def main():
             "by_type": {k: round(a["by"].get(k, 0.0), 2) for k in ("individuals", "pacs_orgs", "party", "self", "other")},
             "top_groups": [{"n": a["gname"][k], "amt": round(v, 2)} for k, v in tops if v > 0],
             "src": None,
+            **({"incomplete": True} if fid in blank_reports else {}),
         })
     out.sort(key=lambda x: (x["office"], int(x["district"]) if (x["district"] or "").isdigit() else 0, -x["total"]))
     doc = {"st": "TX", "source": "Texas Ethics Commission", "src": PAGE, "through": latest,
            "cycle_from": CYCLE_FROM,
-           "notes": "Itemized contributions on TEC Schedule A reports by candidate/officeholder filers; unitemized small gifts, loans and info-only rows excluded.",
+           "notes": "Itemized contributions on TEC Schedule A reports by candidate/officeholder filers; unitemized gifts, loans and superseded rows excluded. incomplete=true: some of this filer's 2025-26 reports have no totals or itemized rows in the TEC bulk file, so the figure undercounts.",
            "filers": out}
     od = os.path.join(root, "data", "state_money"); os.makedirs(od, exist_ok=True)
     with open(os.path.join(od, "TX.json"), "w", encoding="utf-8") as fh:
