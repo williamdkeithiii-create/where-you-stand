@@ -23,7 +23,7 @@ OFFICES = {'governor': 'Governor', 'lt. governor': 'Lieutenant Governor', 'lieut
            'secretary of state': 'Secretary of State', 'attorney general': 'Attorney General',
            'state senator': 'State Senate', 'representative in state legislature': 'State House'}
 ORGWORDS = re.compile(r"\b(PAC|COMMITTEE|CMTE|INC|INCORPORATED|LLC|LLP|LP|UNION|ASSOCIATION|ASSN|ASSOC|PARTY|CORP|CORPORATION|CO|COMPANY|FUND|COUNCIL|FEDERATION|LOCAL|TRIBE|TRIBAL|BAND|NATION|GROUP|COALITION|ALLIANCE|SOCIETY|CLUB|FOUNDATION|TRUST|PARTNERS|PARTNERSHIP|HOLDINGS|ENTERPRISES|INDUSTRIES|BANK|INSTITUTE|BROTHERHOOD|GUILD|LEAGUE|CHAMBER|DEMOCRATIC|DEMOCRATS|REPUBLICAN|REPUBLICANS|PLLC|PC|PLC|LTD|SEIU|AFSCME|IBEW|UAW|AFL|CIO|WORKERS|EMPLOYEES|CARPENTERS|LABORERS|FIREFIGHTERS|TEACHERS|NURSES|OFFICERS|REALTORS|DEALERS|HOSPITALS?|SYSTEMS|TECHNOLOGIES|SERVICES|SOLUTIONS|CONSTRUCTION|PROPERTIES|DEVELOPMENT|ENERGY|HEALTH|INTERNATIONAL|AMERICA|MICHIGAN|CAUCUS|FRIENDS|ELECT|CITIZENS|PEOPLE)\b", re.I)
-PARTYWORDS = re.compile(r'\b(PARTY|DEMOCRATIC|REPUBLICAN|DEMOCRATS|REPUBLICANS|LIBERTARIAN)\b.*\b(PARTY|COMMITTEE|CAUCUS|CLUB)\b|\bPARTY\b', re.I)
+PARTYWORDS = re.compile(r'\bPARTY\b|\b(COUNTY|DISTRICT|STATE|CONGRESSIONAL)\b.*\b(DEMOCRATS|REPUBLICANS|DEMOCRATIC|REPUBLICAN)\b|\b(DEMOCRATIC|REPUBLICAN)\b.*\b(COUNTY|DISTRICT)\b.*\bCOMMITTEE\b', re.I)
 PERSONAND = re.compile(r"^[A-Z][A-Za-z'.-]+\s+([A-Z]\.?\s+)?[A-Z][A-Za-z'.-]+(\s+(JR|SR|II|III|IV)\.?)?\s+(AND|&)\s", re.I)
 
 
@@ -65,6 +65,8 @@ def org_name(n, strict):
     m = re.search(r'\bD/?B/?A\b\.?\s*(.+)$', n, re.I)
     if m: n = m.group(1).strip()
     if not n or re.search(r'AFFILIAT', n, re.I) or PERSONAND.match(n): return None
+    if re.search(r'\b(FAMILY|LIVING|REVOCABLE|IRREVOCABLE|SURVIVORS?|DECEDENTS?)\b.*\bTRUST\b|^\S+\s+TRUST$|\bTRUSTEES?\b|\bTTEE\b|\bESTATE OF\b', n, re.I):
+        return None                                           # personal trusts and estates stand for people
     if strict and not ORGWORDS.search(n): return None
     return n
 
