@@ -1355,12 +1355,13 @@ const cm=i=>{const m=V6.MD[+i]; return m?{n:m[0],c:m[1]}:{n:'Committee',c:''}};
 const tidyC=t=>String(t||'').toLowerCase().replace(/\b(pac|usa|us|llc|inc|ii|iii|afl-cio|abc|nra|aipac|seiu|ibew|uaw)\b/g,x=>x.toUpperCase()).replace(/(^|[\s(\-\/&])([a-z])/g,(a,b,c)=>b+c.toUpperCase());
 function moneyOf(fid){const r=fid&&V6.MON[fid]; if(!r) return null;
   const [rec,ind,pac,party,self,tr,coh,dt,cats,top,iefor,ieag,ief,iea]=r;
-  const known=ind+pac+party+self+tr; return {fid,rec,ind,pac,party,self,tr,other:Math.max(0,rec-known),coh,dt,
+  let run=''; try{ const cr=(typeof CONG!=='undefined'?CONG:[]).find(x=>x.f&&x.f[2]===fid); if(cr&&cr.c!==fid[0]) run=fid[0]==='S'?'Senate':'House'; }catch(e){}
+  const known=ind+pac+party+self+tr; return {fid,run,rec,ind,pac,party,self,tr,other:Math.max(0,rec-known),coh,dt,
     cats:(cats||'').split(';').filter(Boolean).map(e=>[e[0],+e.slice(1)]).filter(c=>c[1]>0).sort((a,b)=>b[1]-a[1]),
     top:(top||'').split(',').filter(Boolean).map(e=>{const [i,a]=e.split(':');return {...cm(i),a:+a}}),
     iefor:Math.max(0,iefor),ieag:Math.max(0,ieag),ief:(ief||'').split(',').filter(Boolean).map(e=>{const [i,a]=e.split(':');return {...cm(i),a:+a}}),
     iea:(iea||'').split(',').filter(Boolean).map(e=>{const [i,a]=e.split(':');return {...cm(i),a:+a}})};}
-function moneyLine(M){ if(!M) return 'No FEC filings found'; const fo=M.iefor>=1000?M.iefor:0, ag=M.ieag>=1000?M.ieag:0; M={...M,iefor:fo,ieag:ag}; return `Raised ${money(M.rec)}${M.iefor||M.ieag?` · Outside groups ${M.iefor?money(M.iefor)+' for':''}${M.iefor&&M.ieag?', ':''}${M.ieag?money(M.ieag)+' against':''}`:''}`}
+function moneyLine(M){ if(!M) return 'No FEC filings found'; const fo=M.iefor>=1000?M.iefor:0, ag=M.ieag>=1000?M.ieag:0; M={...M,iefor:fo,ieag:ag}; return `Raised ${money(M.rec)}${M.run?' for their '+M.run+' run':''}${M.iefor||M.ieag?` · Outside groups ${M.iefor?money(M.iefor)+' for':''}${M.iefor&&M.ieag?', ':''}${M.ieag?money(M.ieag)+' against':''}`:''}`}
 function moneyHTML(M){
   if(!M) return '<div class="note">No FEC filings found for this candidate in the 2025–26 cycle.</div>';
   const parts=[M.ind,M.pac,M.party,M.self,M.tr,M.other], tot=parts.reduce((a,b)=>a+Math.max(0,b),0)||1;
@@ -1369,7 +1370,7 @@ function moneyHTML(M){
   const pacT=M.cats.reduce((a,c)=>a+c[1],0);
   const ie=(t,v,list)=>`<div><div class="mh">${t}</div><div class="big" style="font-size:15px">${v?money(v):'$0'}</div>${list.length?`<ul class="mlist">${list.map(x=>`<li><span>${esc(tidyC(x.n))}</span><b>${money(x.a)}</b></li>`).join('')}</ul>`:''}</div>`;
   return `<div class="mny">
-   <div class="row"><div><div class="mh">Raised</div><div class="big">${usd(M.rec)}</div></div><div style="text-align:right"><div class="mh">Cash on hand</div><div class="big" style="color:var(--ink)">${usd(M.coh)}</div></div></div>
+   <div class="row"><div><div class="mh">Raised${M.run?' for their 2026 '+M.run+' run':''}</div><div class="big">${usd(M.rec)}</div></div><div style="text-align:right"><div class="mh">Cash on hand</div><div class="big" style="color:var(--ink)">${usd(M.coh)}</div></div></div>
    <div><div class="mh" style="margin-bottom:4px">Where the money came from</div><div class="mbar">${bar}</div><div class="mleg" style="margin-top:5px">${leg}</div></div>
    ${M.cats.length?`<div><div class="mh" style="margin-bottom:4px">PAC money by type · ${money(pacT)}</div><ul class="mlist">${M.cats.map(c=>`<li><span>${CATN[c[0]]||c[0]}</span><b>${usd(c[1])}</b></li>`).join('')}</ul></div>`:''}
    ${M.top.length?`<div><div class="mh" style="margin-bottom:4px">Top PAC donors</div><ul class="mlist">${M.top.map(x=>`<li><span>${esc(tidyC(x.n))}${x.c&&!/^none$/i.test(x.c)?`<small>${esc(tidyC(x.c))}</small>`:''}</span><b>${usd(x.a)}</b></li>`).join('')}</ul></div>`:''}
