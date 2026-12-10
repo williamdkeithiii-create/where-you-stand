@@ -42,5 +42,5 @@ jobs:
           git add data/state_money/PA.json
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
           git commit -q -m "State money PA $(date -u +%Y-%m-%d) [skip ci]"
-          for i in 1 2 3 4 5; do git pull -q --rebase origin money-pa && git push -q origin HEAD:money-pa && exit 0; sleep $((i*7)); done
+          for i in 1 2 3 4 5; do git pull -q --rebase -X theirs origin money-pa && git push -q origin HEAD:money-pa && exit 0; git rebase --abort 2>/dev/null; sleep $((i*7)); done
           exit 1
