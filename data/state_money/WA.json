@@ -2,7 +2,7 @@
  "st": "WA",
  "source": "Washington Public Disclosure Commission",
  "src": "https://data.wa.gov/d/kv7h-kjye",
- "through": "2026-12-07",
+ "through": "2026-12-09",
  "cycle_from": "2025-01-01",
  "notes": "All reported cash and in-kind contributions (PDC open data, includes unpaid loans and corrections); candidate committees for legislature and statewide office; PDC: data may not be used for commercial purposes (RCW 42.56.070(9)); no individual donor names included",
  "filers": [
@@ -70,6 +70,74 @@
    "src": null
   },
   {
+   "cand": "Dave Upthegrove",
+   "office": "Commissioner of Public Lands",
+   "district": null,
+   "committee": "Dave Upthegrove",
+   "committee_id": "40375",
+   "party": "DEMOCRATIC",
+   "election_year": "2028",
+   "filer_id": "UPTHD  198",
+   "total": 16790.0,
+   "n_contrib": 15,
+   "by_type": {
+    "individuals": 6000.0,
+    "pacs_orgs": 10700.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 90.0
+   },
+   "top_groups": [
+    {
+     "n": "Royal Caribbean Group USA Inc",
+     "amt": 2700.0
+    },
+    {
+     "n": "AMAZON.COM SERVICES LLC",
+     "amt": 2400.0
+    },
+    {
+     "n": "Puyallup Tribe of Indians",
+     "amt": 2400.0
+    },
+    {
+     "n": "Swinomish Indian Tribal Community",
+     "amt": 1200.0
+    },
+    {
+     "n": "AirBnB",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Patrick Fine Days DePoe (Patrick DePoe)",
+   "office": "Commissioner of Public Lands",
+   "district": null,
+   "committee": "Patrick Fine Days DePoe (Patrick DePoe)",
+   "committee_id": "34818",
+   "party": "DEMOCRATIC",
+   "election_year": "2024",
+   "filer_id": "DEPOP--680",
+   "total": 3142.77,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 3142.77,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Blue Wave Political Partners, LLC",
+     "amt": 3142.77
+    }
+   ],
+   "src": null
+  },
+  {
    "cand": "Robert W. Ferguson (Bob Ferguson)",
    "office": "Governor",
    "district": null,
@@ -128,48 +196,6 @@
     "party": 0.0,
     "self": 0.0,
     "other": 0.0
-   },
-   "top_groups": [],
-   "src": null
-  },
-  {
-   "cand": "Mark Mullet",
-   "office": "Governor",
-   "district": null,
-   "committee": "Mark Mullet",
-   "committee_id": "33873",
-   "party": "DEMOCRATIC",
-   "election_year": "2024",
-   "filer_id": "MULLM2 027",
-   "total": 0.0,
-   "n_contrib": 6,
-   "by_type": {
-    "individuals": 0.0,
-    "pacs_orgs": 75.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": -75.0
-   },
-   "top_groups": [],
-   "src": null
-  },
-  {
-   "cand": "David G Reichert (Dave Reichert)",
-   "office": "Governor",
-   "district": null,
-   "committee": "David G Reichert (Dave Reichert)",
-   "committee_id": "34590",
-   "party": "REPUBLICAN",
-   "election_year": "2024",
-   "filer_id": "REICD--788",
-   "total": -0.1,
-   "n_contrib": 1,
-   "by_type": {
-    "individuals": 0.0,
-    "pacs_orgs": 0.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": -0.1
    },
    "top_groups": [],
    "src": null
@@ -4670,10 +4696,10 @@
    "src": null
   },
   {
-   "cand": "eric william pratt (Eric W.Pratt)",
+   "cand": "eric william pratt (Eric W. Pratt)",
    "office": "State House",
    "district": "24",
-   "committee": "eric william pratt (Eric W.Pratt)",
+   "committee": "eric william pratt (Eric W. Pratt)",
    "committee_id": "41811",
    "party": "REPUBLICAN",
    "election_year": "2026",
@@ -7280,27 +7306,6 @@
    "src": null
   },
   {
-   "cand": "Alexander Keo",
-   "office": "State House",
-   "district": "37",
-   "committee": "Alexander Keo",
-   "committee_id": "41037",
-   "party": "DEMOCRATIC",
-   "election_year": "2026",
-   "filer_id": "KEO-A--613",
-   "total": -110.0,
-   "n_contrib": 5,
-   "by_type": {
-    "individuals": -140.0,
-    "pacs_orgs": 0.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 30.0
-   },
-   "top_groups": [],
-   "src": null
-  },
-  {
    "cand": "Julio Cortes",
    "office": "State House",
    "district": "38",
@@ -9189,11 +9194,11 @@
    "party": "DEMOCRATIC",
    "election_year": "2026",
    "filer_id": "FORSJ  052",
-   "total": 201689.2,
-   "n_contrib": 712,
+   "total": 203114.2,
+   "n_contrib": 714,
    "by_type": {
     "individuals": 139978.26,
-    "pacs_orgs": 38249.92,
+    "pacs_orgs": 39674.92,
     "party": 18500.0,
     "self": 861.71,
     "other": 4099.31
@@ -11268,27 +11273,6 @@
    "src": null
   },
   {
-   "cand": "Laurel Kingsbury",
-   "office": "State Senate",
-   "district": "26",
-   "committee": "Laurel Kingsbury",
-   "committee_id": "37060",
-   "party": "DEMOCRATIC",
-   "election_year": "2025",
-   "filer_id": "KINGL--597",
-   "total": -600.0,
-   "n_contrib": 1,
-   "by_type": {
-    "individuals": -600.0,
-    "pacs_orgs": 0.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [],
-   "src": null
-  },
-  {
    "cand": "Yasmin A. Trudeau (Yasmin Trudeau)",
    "office": "State Senate",
    "district": "27",
@@ -11811,27 +11795,6 @@
    "src": null
   },
   {
-   "cand": "Senator Karen Keiser (KAREN KEISER)",
-   "office": "State Senate",
-   "district": "33",
-   "committee": "Senator Karen Keiser (KAREN KEISER)",
-   "committee_id": "31784",
-   "party": null,
-   "election_year": "2026",
-   "filer_id": "KEISK *032",
-   "total": -1200.0,
-   "n_contrib": 1,
-   "by_type": {
-    "individuals": 0.0,
-    "pacs_orgs": -1200.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [],
-   "src": null
-  },
-  {
    "cand": "Emily Alvarado",
    "office": "State Senate",
    "district": "34",
@@ -12005,7 +11968,7 @@
    "district": "36",
    "committee": "Noel C. Frame",
    "committee_id": "31558",
-   "party": null,
+   "party": "DEMOCRATIC",
    "election_year": "2026",
    "filer_id": "FRAMN  111",
    "total": 81671.77,
@@ -13190,10 +13153,6 @@
    },
    "top_groups": [
     {
-     "n": "MISCELLANEOUS RECEIPTS",
-     "amt": 51000.0
-    },
-    {
      "n": "IUPAT Political Action Together PAC",
      "amt": 4800.0
     },
@@ -13207,6 +13166,10 @@
     },
     {
      "n": "UAW Region 6 Western States PAC",
+     "amt": 2400.0
+    },
+    {
+     "n": "WA St Building & Construction Trades Council PAC",
      "amt": 2400.0
     }
    ],
