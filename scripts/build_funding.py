@@ -101,7 +101,7 @@ try:
     home = {}
     try:   # home-state share; its own try so PAC and small-donor shares still count if it fails
         for k in range(0, len(fids), 10):
-            for r in pages('schedules/schedule_a/by_state/by_candidate/', {'candidate_id': fids[k:k + 10], 'cycle': CYCLE}):
+            for r in pages('schedules/schedule_a/by_state/by_candidate/', {'candidate_id': fids[k:k + 10], 'cycle': CYCLE, 'election_full': 'false'}):
                 c = r.get('candidate_id'); b = by_fid.get(c)
                 if not b: continue
                 h = home.setdefault(c, [0.0, 0.0]); amt = float(r.get('total') or 0)
