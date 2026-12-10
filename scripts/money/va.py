@@ -52,6 +52,9 @@ def fetch(url, dest=None):
             if e.code == 404:
                 return None
             last = e
+            if i == 0:
+                body = e.read()[:400].decode("utf-8", "replace")
+                log(f"  HTTP {e.code} server={e.headers.get('Server')} body={' '.join(body.split())[:300]}")
         except Exception as e:  # noqa
             last = e
         log(f"  fetch try {i+1} failed for {url}: {last}")
