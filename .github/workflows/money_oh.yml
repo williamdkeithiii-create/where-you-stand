@@ -1,0 +1,50 @@
+name: State money (Ohio)
+
+on:
+  push:
+    branches: [money-oh]
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: money-oh
+  cancel-in-progress: false
+
+jobs:
+  money:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build Ohio money file from Secretary of State bulk data
+        run: python3 -I scripts/money/oh.py .
+      - name: Summary (no individual names)
+        run: |
+          python3 -I - <<'PY'
+          import json, os
+          from collections import Counter
+          p = 'data/state_money/OH.json'
+          if not os.path.exists(p):
+              print('no OH.json written'); raise SystemExit(0)
+          d = json.load(open(p))
+          f = d['filers']
+          print('through', d['through'], 'filers', len(f), 'total', round(sum(x['total'] for x in f), 2))
+          print(Counter(x['office'] for x in f))
+          for x in sorted(f, key=lambda x: -x['total'])[:10]:
+              print(x['office'], x['district'], x['cand'], x['total'], x['n_contrib'])
+          PY
+      - name: Save changes
+        run: |
+          git config user.name "where-you-stand-bot"
+          git config user.email "actions@users.noreply.github.com"
+          [ -f data/state_money/OH.json ] || { echo "nothing to save"; exit 0; }
+          git add data/state_money/OH.json
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -q -m "State money OH $(date -u +%Y-%m-%d) [skip ci]"
+          for i in 1 2 3 4 5; do git pull -q --rebase --autostash origin money-oh && git push -q origin HEAD:money-oh && exit 0; sleep $((i*7)); done
+          exit 1
