@@ -9,6 +9,7 @@ on:
       - scripts/build_classyear.py
       - scripts/check_labels.py
       - scripts/check_first_visit.py
+      - scripts/build_photos.py
       - .github/workflows/classyear.yml
   workflow_dispatch: {}
 
@@ -38,11 +39,17 @@ jobs:
         run: |
           git fetch -q --depth=1 origin ios-build && mkdir -p /tmp/appw && for f in index.html app.js; do git show FETCH_HEAD:app/www/$f > /tmp/appw/$f; done
           python3 -I scripts/check_first_visit.py . /tmp/appw
+      - name: Sharp official portraits for members who don't have one yet (ph/<id>.webp)
+        continue-on-error: true
+        timeout-minutes: 5
+        run: |
+          pip install -q pillow
+          python3 scripts/build_photos.py .
       - name: Save changes
         run: |
           git config user.name "where-you-stand-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/classyear.json index.html
+          git add data/classyear.json index.html ph
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
           git commit -m "Class years $(date -u +%Y-%m-%d)"
           git pull --rebase --autostash

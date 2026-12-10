@@ -1347,6 +1347,9 @@ function phSpan(k,size){
   if(k[0]==='f') return `<span class="ph" aria-hidden="true" style="background-image:url(${k[1]});background-size:cover;background-position:center top"></span>`;
   const S=SPR[k[0]], sc=size/S.w, rows=Math.ceil(S.n/S.cols);
   const x=(k[1]%S.cols)*S.w*sc, y=Math.floor(k[1]/S.cols)*S.h*sc;
+  /* members of Congress: sharp official portrait (ph/<id>.webp, 288x352) on top; the small tile shows first and stays if the sharp one is missing */
+  const hi=(k[0]==='c'&&/^[A-Z]\d{6}$/.test(V6.CIDX[k[1]]||''))?V6.CIDX[k[1]]:null;
+  if(hi) return `<span class="ph" aria-hidden="true" style="background-image:url(ph/${hi}.webp),url(${S.f});background-size:cover,${S.cols*S.w*sc}px ${rows*S.h*sc}px;background-position:center top,-${x.toFixed(1)}px -${(y+1).toFixed(1)}px;background-repeat:no-repeat"></span>`;
   return `<span class="ph" aria-hidden="true" style="background-image:url(${S.f});background-size:${S.cols*S.w*sc}px ${rows*S.h*sc}px;background-position:-${x.toFixed(1)}px -${(y+1).toFixed(1)}px"></span>`;
 }
 const avIn=(o,size)=>initials(o.name)+phSpan(photoKey(o.name,o.st,o.chamber?o.key:null),size);
