@@ -26,6 +26,7 @@ Sources (all already in the repo, nothing fetched):
 
 Record grade = the site's own formula (index.html recGrade):
   attendance score = clamp(100 - 4 x missed %), lawmaking Above/Meets/Below = 100/75/40,
+  funding score from data/funding.json (scripts/build_funding.py),
   average of the parts present, then A 90+, B 80+, C 70+, D 60+, else F.
 
 Run:  python3 scripts/build_app_home.py            (writes data/app.json)
@@ -81,20 +82,22 @@ def letter(pct):
     return 'A' if pct >= 90 else 'B' if pct >= 80 else 'C' if pct >= 70 else 'D' if pct >= 60 else 'F'
 
 
-def rec_grade(att_pair, law_label):
+def rec_grade(att_pair, law_label, fund=None):
     m = None
     if att_pair and att_pair[1]:
         m = round(1000 * att_pair[0] / att_pair[1]) / 10
     att = None if m is None else max(0, min(100, 100 - 4 * m))
     lg = law_label.split(' ')[0] if law_label else None
     law = {'Above': 100, 'Meets': 75, 'Below': 40}.get(lg)
-    parts = [x for x in (att, law) if isinstance(x, (int, float))]
-    if not parts:
+    parts = [x for x in (att, law, fund) if isinstance(x, (int, float))]   # funding: data/funding.json, same as the site
+    if att is None and law is None:   # funding alone doesn't make a record grade (same as the site)
         return None
     # JS Math.round rounds .5 up; Python round() rounds to even
     avg = sum(parts) / len(parts)
     pct = int(avg + 0.5)
-    return {'g': letter(pct), 'pct': pct, 'm': m, 'lg': lg}
+    out = {'g': letter(pct), 'pct': pct, 'm': m, 'lg': lg}
+    if isinstance(fund, (int, float)): out['f'] = fund
+    return out
 
 
 GOV_HOLD = ['Kansas']  # owner hold: "Grade coming" until re-checked (same list as the site)
@@ -228,6 +231,9 @@ def build():
         contact[k] = {'a': f'{r} {sb.get(b, b)} Senate Office Building, Washington, DC 20510', 'ph': f'(202) 224-{p}',
                       'cf': ('https://' + cf) if cf else '', 'w': ('https://' + w) if w else ''}
 
+    funding = {}
+    try: funding = json.load(open(os.path.join(ROOT, 'data', 'funding.json'), encoding='utf-8'))['docs']['funding']['m']
+    except Exception: pass
     members = {}
     for r in cong:
         k = r['b']
@@ -236,7 +242,7 @@ def build():
         cy = (cls.get('m') or {}).get(k) or {}
         g = grades.get(k)
         m = {'n': r['n'], 'c': r['c'], 'st': r['st'], 'g': r.get('g'), 'p': party.get(k)}
-        gr = rec_grade(att[r['c']].get(k), g and g.get('label'))
+        gr = rec_grade(att[r['c']].get(k), g and g.get('label'), (funding.get(k) or [None])[0])
         if gr:
             m['gr'] = gr
         if c.get('ph'):
@@ -261,7 +267,7 @@ def build():
         'v': 1,
         'built': dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%MZ'),
         'note': 'Free parts only: grades and contact details. Full records live on whereyoustand.app.',
-        'grade_rule': 'Record grade: attendance (100 minus 4 x missed %) and lawmaking (Above 100, Meets 75, Below 40), averaged. A 90+, B 80+, C 70+, D 60+.',
+        'grade_rule': 'Record grade: attendance (100 minus 4 x missed %), lawmaking (Above 100, Meets 75, Below 40) and funding (PAC money, small donors, home-state donors and lobby money tied to their committees, compared with their chamber), averaged. A 90+, B 80+, C 70+, D 60+.',
         'att': att_meta,
         'law_src': 'https://thelawmakers.org/',
         'members': members,
