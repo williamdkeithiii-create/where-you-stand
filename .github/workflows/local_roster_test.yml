@@ -1,0 +1,25 @@
+name: Local roster test (test branch)
+
+on:
+  push:
+    branches: [local]
+    paths: ['index.html', 'data/local/**', 'scripts/test_local_roster.js', '.github/workflows/local_roster_test.yml']
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install a browser for the rehearsal
+        run: |
+          mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm i -s playwright@1.49.1 && npx playwright install --with-deps chromium
+      - name: Test city and county lists
+        run: PW=/tmp/pw/node_modules/playwright node scripts/test_local_roster.js

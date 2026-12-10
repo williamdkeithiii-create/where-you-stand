@@ -1476,6 +1476,18 @@ function legCard(key,n,lbl,extra){
     if(/^https:/.test(p.u||'')){ const a=document.createElement('a'); a.href=p.u; a.target='_blank'; a.rel='noopener'; a.textContent='Official page ↗'; const m=d.querySelector('.meta'); m.prepend(document.createTextNode(' · ')); m.prepend(a); } }
   return d;
 }
+let LOCALR=null;
+function localRoster(){ return LOCALR||(LOCALR=fetch('data/local/roster.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)); }
+function localListCard(title,people,seats,src,checked,exec){
+  const d=document.createElement('div'); d.className='card coming lroster';
+  const row=m=>`<li style="margin:2px 0">${m.u?`<a href="${esc(m.u)}" target="_blank" rel="noopener" style="color:var(--accent)">${esc(m.n)}</a>`:esc(m.n)}${m.s?` <span class="note">· ${esc(m.s)}</span>`:''}${m.r?` <span class="note">· ${esc(m.r)}</span>`:''}</li>`;
+  const ex=exec&&exec.n?`<p class="note" style="margin:4px 0">${esc(exec.title||'County executive')}: ${esc(exec.n)}</p>`:'';
+  const gap=seats&&people.length<seats?`<p class="note" style="margin:4px 0">${people.length} of ${seats} seats listed. The rest aren't confirmed on an official page yet.</p>`:'';
+  const ck=checked?(' · checked '+new Date(checked+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})):'';
+  d.innerHTML=`<div class="ctop"><div class="who"><div style="min-width:0"><div class="cname">${esc(title)} <span class="tag">Records coming</span></div><div class="coffice">${people.length} members serving now</div></div></div><div class="pct">—</div></div><div class="meta">${ex}<ul style="margin:6px 0 4px 18px;padding:0">${people.slice(0,8).map(row).join('')}</ul><ul class="lmore" style="display:none;margin:0 0 4px 18px;padding:0">${people.slice(8).map(row).join('')}</ul>${people.length>8?`<button class="expand lmb" type="button">Show all ${people.length}</button>`:''}${gap}<p class="note" style="margin:4px 0">Votes and grades are coming. ${/^https:/.test(src||'')?`<a href="${esc(src)}" target="_blank" rel="noopener" style="color:var(--accent)">Official list</a>`:'Official list'}${ck}</p></div>`;
+  const b=d.querySelector('.lmb'); if(b) b.addEventListener('click',()=>{const m=d.querySelector('.lmore'); const open=m.style.display==='none'; m.style.display=open?'block':'none'; b.textContent=open?'Show fewer':'Show all '+people.length;});
+  return d;
+}
 function comingCard(name, office, extra, st){
   const o={name,office,coming:true,pos:{},st};
   const d=document.createElement('div'); d.className='card coming';
@@ -1541,8 +1553,12 @@ function renderOfficials(){
   } else if(c){
     const link=/^https?:/.test(c.councilUrl||'')?` · <a href="${esc(c.councilUrl)}" target="_blank" rel="noopener" style="color:var(--accent)">Council page</a>`:'';
     groups.City.push(comingCard(c.mayor+(c.mayorVerified?'':' (unconfirmed)'),`Mayor of ${c.city}`,'Votes, vetoes and budgets will be scored next'));
-    groups.City.push(comingCard(`${c.council} council members`,`${c.city} City Council`,`Pick your district once district maps load${link}`));
-    groups.County.push(comingCard(`${c.county}`,'County board','Board members and votes coming'));
+    const ccc=comingCard(`${c.council} council members`,`${c.city} City Council`,`Pick your district once district maps load${link}`);
+    const cyc=comingCard(`${c.county}`,'County board','Board members and votes coming');
+    groups.City.push(ccc); groups.County.push(cyc);
+    localRoster().then(R=>{const x=R&&R[c.city+'|'+c.st]; if(!x) return;
+      if(x.council&&x.council.length&&ccc.isConnected) ccc.replaceWith(localListCard(`${c.city} City Council`,x.council,c.council,x.src,x.checked));
+      if(x.county&&x.county.board&&x.county.board.length&&cyc.isConnected) cyc.replaceWith(localListCard(x.county.name||c.county,x.county.board,0,x.county.src,x.checked,x.county.exec));});
     head=`Officials for ${c.city}, ${c.st}`;
     note=`City and county records are next to be collected. State and federal offices ${c.st==='CA'?'use real records.':'show current officeholders, with records coming.'}`;
   } else if(rep_){
