@@ -113,7 +113,7 @@ def main():
                     rows_by_doc[(key, doc)].append((g('contribution_id'), g('cont_detail_id'), g('contribtype'), g('contributor_f_name'),
                                                     g('contributor_l_name_or_org'), ymd(g('received_date')), num(g('amount'))))
                     m = meta.get(com)
-                    if m is None or doc > m['doc']:
+                    if m is None or (len(doc), doc) > (len(m['doc']), m['doc']):
                         dist = re.sub(r'\D', '', g('can_district_sought')) or None
                         meta[com] = dict(doc=doc, cand=(g('can_first_name') + ' ' + g('can_last_name')).strip(),
                                          namf=g('can_first_name'), naml=g('can_last_name'), office=off,
