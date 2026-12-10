@@ -137,7 +137,9 @@ def main():
         if not (g and r[5] in ('24K', '24Z')): continue
         k = (r[0], r[17]) if len(r) > 18 and r[17] else (r[0], r[4], r[14], r[13], r[16])
         if k not in P or int(r[18] or 0) > int(P[k][18] or 0): P[k] = r
-    for r in P.values(): add(gid_of[r[0]], r[16], 'c', float(r[14] or 0))
+    #    Some reports tag a gift with the wrong candidate id (a gift to one campaign filed under another member),
+    #    so go by the receiving committee's own candidate when FEC links one.
+    for r in P.values(): add(gid_of[r[0]], pcc.get(r[15]) or r[16], 'c', float(r[14] or 0))
     # 2) outside spending (independent expenditures file incl. 24/48-hour reports), de-duplicated
     seen = set()
     p = bulk(work, f'independent_expenditure_{CYCLE}.csv')
