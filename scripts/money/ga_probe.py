@@ -11,7 +11,7 @@ def get(url):
             return b.decode('utf-8', 'replace'), r.status, r.headers.get('Content-Type')
     except Exception as e:
         return '', str(e), None
-KW = ('GetCandidateAndCommitteeDetails', 'getCandidateAndCommitteeDetails', 'DownloadPublicGridData', 'downloadPublicGridData', 'officeSought', 'OfficeSought', 'candidate-search', 'CandidateSearch', 'publicSearchCandidate', 'GetDistinctDistrictList')
+KW = ('getCandidateCommitteeDetails(', 'buildCandidateTableColumns(){', 'yi.Candidate', 'candidateDetailsSearch', 'CandidateSearchFilter', 'candidateSearchFilter')
 for host in ('https://peachfile.ethics.ga.gov',):
     h, st, ct = get(host + '/')
     todo = re.findall(r'(?:src|href)="([^"]+\.js)"', h)
@@ -26,8 +26,8 @@ for host in ('https://peachfile.ethics.ga.gov',):
         todo += re.findall(r'["\'(]\.?/?(chunk-[A-Z0-9]+\.js)', js)
         hits = []
         for kw in KW:
-            for m in list(re.finditer(re.escape(kw), js))[:4]:
-                hits.append((kw, js[max(0, m.start()-500):m.end()+700].replace('\n', ' ')))
+            for m in list(re.finditer(re.escape(kw), js))[:3]:
+                hits.append((kw, js[max(0, m.start()-500):m.end()+1500].replace('\n', ' ')))
         if hits:
             print(f'== {s} ({len(js)} bytes)')
             for kw, c in hits:
