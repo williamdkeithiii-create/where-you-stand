@@ -156,11 +156,14 @@ def main():
     years = list(range(CYCLE_FROM.year, today.year + 1))
     tmp = tempfile.mkdtemp(prefix="pa_money_")
 
-    filers, contribs = [], []
-    for y in years:
+    filers, contribs, older_filers = [], [], []
+    report_zip = {}  # CampaignFinanceID -> zip year whose contribution rows are used (no double counting)
+    for y in range(CYCLE_FROM.year - 3, today.year + 1):
         dest = os.path.join(tmp, f"{y}.zip")
         if not download(ZIP.format(y=y), dest):
             print(f"{y}.zip: download failed", flush=True)
+            if y in years:
+                raise SystemExit(f"could not download {y}.zip")
             continue
         zf = zipfile.ZipFile(dest)
         members = [m for m in zf.namelist() if not m.endswith("/")]
@@ -169,12 +172,19 @@ def main():
             low = m.lower().rsplit("/", 1)[-1]
             if "filer" in low:
                 rows, delim, hh = read_table(zf, m, FILER_COLS)
-                print(f"  {m}: {len(rows)} rows, delim={delim!r}, header={hh}, cols={list(rows[0].keys()) if rows else []}", flush=True)
-                filers += rows
-            elif "contrib" in low:
+                print(f"  {m}: {len(rows)} rows, delim={delim!r}, header={hh}", flush=True)
+                if y in years:
+                    filers += rows
+                else:
+                    older_filers += rows  # only used to find each committee's office and district
+            elif "contrib" in low and y in years:
                 rows, delim, hh = read_table(zf, m, CONTRIB_COLS)
-                print(f"  {m}: {len(rows)} rows, delim={delim!r}, header={hh}, cols={list(rows[0].keys()) if rows else []}", flush=True)
-                contribs += rows
+                print(f"  {m}: {len(rows)} rows, delim={delim!r}, header={hh}", flush=True)
+                for r in rows:
+                    rid = r.get("campaignfinanceid", "")
+                    if report_zip.setdefault(rid, y) == y:
+                        contribs.append(r)
+        os.remove(dest)
     if not filers or not contribs:
         raise SystemExit("missing filer or contribution file")
 
@@ -205,7 +215,21 @@ def main():
         prev = finfo.get(fid)
         if prev is None or rank > prev["_rank"]:
             finfo[fid] = {"_rank": rank, "type": g(r, "filertype"), "name": g(r, "filername"),
-                          "office": g(r, "office").upper(), "district": g(r, "district"), "party": g(r, "party")}
+                          "office": "", "district": "", "party": g(r, "party")}
+    # office / district: latest filing that states one (current years first, then the three before)
+    seen_office = {}
+    for r in filers + older_filers:
+        fid, off = g(r, "filerid"), g(r, "office").upper()
+        if fid not in finfo or not off:
+            continue
+        sd = parse_date(g(r, "submitteddate")) or dt.date(1900, 1, 1)
+        if fid not in seen_office or sd > seen_office[fid][0]:
+            seen_office[fid] = (sd, off, g(r, "district"), g(r, "party"))
+    for fid, (_, off, dist, party) in seen_office.items():
+        finfo[fid]["office"], finfo[fid]["district"] = off, dist
+        finfo[fid]["party"] = finfo[fid]["party"] or party
+    print(f"filers with an office from current-year filings: "
+          f"{len({g(r, 'filerid') for r in filers if g(r, 'office')})}; from any year: {len(seen_office)}", flush=True)
     keep_reports = {v[1] for v in best.values()}
     targets = {fid: f for fid, f in finfo.items() if f["office"] in OFFICES}
     print(f"filers: {len(finfo)} distinct; reports kept {len(keep_reports)} of {len(filers)}; "
@@ -216,6 +240,18 @@ def main():
     seat_cands = defaultdict(set)   # candidate filer names per seat
     for f in targets.values():
         (seat_cands if f["type"] == "1" else seat_comms)[(f["office"], f["district"].lstrip("0"))].add(norm(f["name"]))
+
+    # a committee's candidate: the candidate filer for the same seat whose surname is in the committee name
+    cand_of = {}
+    for fid, f in targets.items():
+        if f["type"] == "1":
+            cand_of[fid] = f["name"]
+            continue
+        cn = norm(f["name"])
+        seat = (f["office"], f["district"].lstrip("0"))
+        opts = {c["name"] for c in targets.values() if c["type"] == "1" and (c["office"], c["district"].lstrip("0")) == seat
+                and surname(c["name"]) and has_phrase(cn, surname(c["name"]))}
+        cand_of[fid] = opts.pop() if len(opts) == 1 else None
 
     out = {}
     latest = None
@@ -264,7 +300,7 @@ def main():
             if e is None:
                 dist = f["district"].lstrip("0") or None
                 e = out[fid] = {
-                    "cand": f["name"], "office": OFFICES[f["office"]],
+                    "cand": cand_of.get(fid) or f["name"], "office": OFFICES[f["office"]],
                     "district": dist if f["office"] in ("STS", "STH") else None,
                     "committee": f["name"], "committee_id": fid, "party": f["party"] or None,
                     "total": 0.0, "n_contrib": 0,
