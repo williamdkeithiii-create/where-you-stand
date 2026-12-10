@@ -3425,7 +3425,16 @@ const ME=(()=>{
         try{ const s=await ref.get(); const x=s&&(s.exists===false?null:(s.data?s.data():s)); if(x&&x.v===1){ P={...DEFP,...x}; saveLocal(); } else if(l&&l.done){ save(); } }catch(e){} } } } }catch(e){}
     try{ await recheckDist(); }catch(e){}
     paintChip(); markFollows(); ping(); 
-    tryAlerts(); }
+    tryAlerts(); firstVisit(); }
+  /* The quiz opens by itself once, on a visitor's first visit (site and the iPhone app's web view), and when a link asks for it
+     with ?quiz=1. Anyone who has been here before (any saved Where You Stand data) or already took it is not asked again;
+     the "Create My Standpoint" button stays for later. */
+  function firstVisit(){ let ask=false, fresh=false;
+    try{ ask=/[?&]quiz=1\b/.test(location.search)||location.hash==='#quiz'; }catch(e){}
+    try{ fresh=!P.done&&!localStorage.getItem('wysOnbSeen')&&!['wys2','wys_zip','wysOnbDraft','wysProfile','wys_picks'].some(k=>localStorage.getItem(k)); }catch(e){}
+    if(!ask&&!fresh) return;
+    try{ localStorage.setItem('wysOnbSeen',new Date().toISOString().slice(0,10)); }catch(e){}
+    setTimeout(()=>{ try{ if(document.querySelector('.ov:not([hidden]),#wysOnb:not([hidden])')) return; open(P.done?3:(P.zip?2:1)); }catch(e){} },400); }
   /* District lines can change with a new Congress (scripts/build_roster.py swaps in the new ZIP table on Jan 3):
      re-check a saved district against the saved ZIP once per ZIP table, and keep it if it is still one of the ZIP's districts. */
   async function recheckDist(){ if(!P.zip||typeof loadZip!=='function') return; const fp=ZIPB64.length+':'+ZIPB64.slice(-12); if(P.zv===fp) return;
