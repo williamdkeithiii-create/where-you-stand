@@ -189,6 +189,8 @@ def main():
     # ---------- covers: drop superseded duplicates if any ----------
     keep_reports = None
     cover_tot = defaultdict(Counter)
+    diag_reps = {}
+    diag_ct = Counter()
     info_rows = defaultdict(Counter)
     cname = next((n for n in names if os.path.basename(n).lower() == "cover.csv"), None)
     if cname:
@@ -203,7 +205,8 @@ def main():
             k_info_c = pick(ccols, "infoOnlyFlag"); k_tot = pick(ccols, "totalContribAmount")
             for r in rows(zf, cname):
                 if diag_ids and (r.get(k_fil) or "").strip() in diag_ids and iso(r.get(k_pe)) >= CYCLE_FROM:
-                    log("DIAG cover", r[k_fil], r[k_form], r.get("filerTypeCd"), iso(r.get(k_ps)), iso(r.get(k_pe)),
+                    diag_reps[r[k_rep].strip()] = r[k_fil].strip()
+                    log("DIAG cover", r[k_rep], r[k_fil], r[k_form], r.get("filerTypeCd"), iso(r.get(k_ps)), iso(r.get(k_pe)),
                         "tot", r.get(k_tot), "unitem", r.get("unitemizedContribAmount"), "info", r.get(k_info_c),
                         "hold", r.get("filerHoldOfficeCd"), r.get("filerHoldOfficeDistrict"))
                 if (r.get(k_fil) or "").strip() not in filers:
@@ -240,6 +243,12 @@ def main():
     for fn in cfiles:
         for r in rows(zf, fn):
             fid = (r.get(k_fil) or "").strip()
+            if diag_reps:
+                rp = (r.get(k_rep) or "").strip()
+                if rp in diag_reps:
+                    diag_ct[(rp, diag_reps[rp], fid, (r.get(k_info) or "")[:1], (r.get(k_dt) or "")[:4])] += 1
+                elif fid in diag_reps.values():
+                    diag_ct[("other-report", fid, (r.get(k_info) or "")[:1], (r.get(k_dt) or "")[:4])] += 1
             if fid not in filers:
                 continue
             d = iso(r.get(k_dt))
@@ -290,6 +299,8 @@ def main():
                 gk = " ".join(norm(gname))
                 a["groups"][gk] += amt
                 a["gname"].setdefault(gk, gname)
+    for k, v in sorted(diag_ct.items()):
+        log("DIAG contribs", k, v)
     log("schedule form codes:", dict(sched_ct.most_common()))
     log("contributor type codes:", dict(ptype_ct.most_common()))
     log("skipped:", dict(skipped))
