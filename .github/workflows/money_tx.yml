@@ -22,6 +22,8 @@ jobs:
         with:
           python-version: '3.12'
       - name: Build Texas campaign money from the TEC bulk database
+        env:
+          TX_DIAG: ABBOTT,PATRICK,HUFFMAN,BETTENCOURT,CAMPBELL,BONNEN,OLIVERSON
         run: python3 -I scripts/money/tx.py .
       - name: Summary (counts and totals only)
         run: |

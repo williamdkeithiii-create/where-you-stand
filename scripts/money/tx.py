@@ -172,6 +172,16 @@ def main():
                        if OFFICES[off] in ("State Senate", "State House") else None,
                        "committee": nm, "committee_id": fid, "party": party,
                        "hold": hold, "seek": seek}
+    diag = [x.strip().upper() for x in os.environ.get("TX_DIAG", "").split(",") if x.strip()]
+    diag_ids = set()
+    if diag:
+        for r in rows(zf, fname):
+            if (r.get(c_last) or "").strip().upper() in diag and (r.get(c_type) or "") in ("COH", "SPAC", "GPAC"):
+                diag_ids.add(r[c_id].strip())
+                log("DIAG filer", r[c_id], r[c_type], "|", r[c_name], "| hold", r.get(c_hold), r.get(c_hold_d),
+                    "| contest", r.get("contestSeekOfficeCd"), r.get("contestSeekOfficeDistrict"),
+                    "| cta", r.get("ctaSeekOfficeCd"), r.get("ctaSeekOfficeDistrict"),
+                    "| status", r.get("filerFilerpersStatusCd"), r.get("committeeStatusCd"), r.get("filerEffStopDt"))
     log("filer types:", dict(type_ct.most_common(20)))
     log("COH hold-office codes:", dict(office_ct.most_common(40)))
     log("target COH filers:", len(filers))
@@ -192,6 +202,10 @@ def main():
             total_reps = 0
             k_info_c = pick(ccols, "infoOnlyFlag"); k_tot = pick(ccols, "totalContribAmount")
             for r in rows(zf, cname):
+                if diag_ids and (r.get(k_fil) or "").strip() in diag_ids and iso(r.get(k_pe)) >= CYCLE_FROM:
+                    log("DIAG cover", r[k_fil], r[k_form], r.get("filerTypeCd"), iso(r.get(k_ps)), iso(r.get(k_pe)),
+                        "tot", r.get(k_tot), "unitem", r.get("unitemizedContribAmount"), "info", r.get(k_info_c),
+                        "hold", r.get("filerHoldOfficeCd"), r.get("filerHoldOfficeDistrict"))
                 if (r.get(k_fil) or "").strip() not in filers:
                     continue
                 total_reps += 1
