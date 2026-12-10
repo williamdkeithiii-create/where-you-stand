@@ -66,9 +66,33 @@ form = [('Filter.ReceiptAll', 'true'), ('Filter.ReceiptAll', 'false'), ('Filter.
         ('__RequestVerificationToken', tok)]
 h, r = req(BASE + '/CFTxnLkup/AdvancedSearch', form)
 show(h)
-srcs = set(re.findall(r'<script[^>]*src="(/[^"]+)"', h))
-for s in sorted(srcs):
-    if re.search(r'_amountFields|_dateFields|_isOrg|_searchReset|flatpickr|site\.|_committeeSearch|AdvancedSearch\.cshtml|jquery', s): continue
-    js, _ = req(BASE + s)
-    for k in re.finditer(r'.{0,120}(handler|export|csv|url|ajax|fetch\(|location).{0,160}', js, re.I):
-        print('  srcjs:', redact(k.group(0))[:300])
+
+import json, csv, io, collections
+def export(offices, label):
+    h, _ = req(BASE + '/CFTxnLkup/AdvancedSearch')
+    tok = re.search(r'name="__RequestVerificationToken"[^>]*value="([^"]+)"', h).group(1)
+    f = [x for x in form if x[0] not in ('Filter.SelectedOfficeTypes', '__RequestVerificationToken')]
+    f += [('Filter.SelectedOfficeTypes', o) for o in offices] + [('__RequestVerificationToken', tok)]
+    h, r = req(BASE + '/CFTxnLkup/AdvancedSearch', f)
+    sp = html.unescape(re.search(r'data-search-params="([^"]*)"', h).group(1)) if False else None
+    m = re.search(r"data-search-params='([^']*)'", h) or re.search(r'data-search-params="([^"]*)"', h)
+    import html as H
+    sp = H.unescape(m.group(1))
+    tok2 = re.search(r'id="frmExport".*?name="__RequestVerificationToken"[^>]*value="([^"]+)"', h, re.S).group(1)
+    t0 = time.time()
+    b, r = req(BASE + '/CFTxnLkup/Export', [('searchParamsJson', sp), ('__RequestVerificationToken', tok2)])
+    print(label, 'export secs', round(time.time() - t0, 1), 'cookies', [(c.name, c.value[:20]) for c in cj if 'Download' in c.name])
+    if not b: return
+    print('first bytes repr:', repr(b[:3]), 'lines', b.count('\n'))
+    rows = list(csv.reader(io.StringIO(b.lstrip('﻿'))))
+    hdr = rows[0]; print('HEADER', hdr); print('rows', len(rows) - 1)
+    safe = re.compile(r'type|form|office|party|method|report|state|committee|county|date|amount|sum', re.I)
+    bad = re.compile(r'name|addr|street|employ|prof|job|city|zip|purpose|desc', re.I)
+    for i, c in enumerate(hdr):
+        vals = collections.Counter(r[i] for r in rows[1:] if len(r) > i)
+        if safe.search(c) and not bad.search(c) or c.lower() in ('committee name', 'committee sboe id'):
+            print(f'  col {c!r}: distinct {len(vals)} top {vals.most_common(12)}')
+        else:
+            print(f'  col {c!r}: distinct {len(vals)} (values not printed)')
+export(['GOV '], 'GOV')
+export(['NCSN', 'NSHS'], 'LEG')
