@@ -1,33 +1,40 @@
 #!/usr/bin/env python3
-"""Discovery only: read the official PeachFile / records-search front pages and their JS bundles,
-and print API paths related to public data download. No data is downloaded."""
-import re, sys, urllib.request, time
+"""Discovery only: crawl the official PeachFile web app's JS chunks and print API paths and
+config related to the public Data Download page. No data is downloaded."""
+import re, urllib.request, time
 UA = 'where-you-stand-data/1.0 (public voter guide; GitHub Actions)'
 def get(url):
     try:
         req = urllib.request.Request(url, headers={'User-Agent': UA})
         with urllib.request.urlopen(req, timeout=60) as r:
             b = r.read()
-            print(f'GET {url} -> {r.status} {len(b)} bytes {r.headers.get("Content-Type")}', flush=True)
-            return b.decode('utf-8', 'replace')
+            return b.decode('utf-8', 'replace'), r.status, r.headers.get('Content-Type')
     except Exception as e:
-        print(f'GET {url} -> {type(e).__name__}: {e}', flush=True)
-        return ''
-for host in ('https://peachfile.ethics.ga.gov', 'https://recordsearch.ethics.ga.gov'):
-    print('=' * 20, host)
-    rb = get(host + '/robots.txt'); print(rb[:1500])
-    h = get(host + '/')
-    print(h[:3000])
-    srcs = re.findall(r'(?:src|href)="([^"]+\.(?:js|json))"', h)
-    print('scripts:', srcs)
-    for s in srcs:
-        u = s if s.startswith('http') else host + '/' + s.lstrip('/')
-        js = get(u); time.sleep(1)
-        urls = sorted(set(re.findall(r'https?://[A-Za-z0-9.\-]+(?:/[A-Za-z0-9_./\-]*)?', js)))
-        print('  absolute urls:', [x for x in urls if 'ethics' in x or 'api' in x.lower()][:80])
-        paths = sorted(set(re.findall(r'["\'`](/?(?:api/)?[A-Za-z]+/[A-Za-z0-9_/\-]*(?:Download|Export|DataDownload|Transaction|Search|Filer|Candidate|Committee)[A-Za-z0-9_/\-]*)["\'`]', js)))
-        print('  api-ish paths:', paths[:300])
-        for kw in ('DataDownload', 'ExportPublic', 'GetDataDownloadDetails', 'apiUrl', 'baseUrl', 'BASE_URL', 'apiBase'):
-            for m in re.finditer(kw, js):
-                print(f'  ctx[{kw}]:', js[max(0, m.start()-200):m.end()+300].replace('\n', ' '))
-                break
+        return '', str(e), None
+KW = ('DataDownload', 'ExportPublic', 'PublicFiledReport', 'GetExportPublicDownloadData', 'apiUrl', 'apiURL',
+      'baseUrl', 'BaseUrl', 'apiBase', 'environment', 'assets/config', 'appsettings', 'Data Download',
+      'transactionTypeCode', 'PublicTransaction', 'GetTransactionDetails')
+for host in ('https://peachfile.ethics.ga.gov',):
+    h, st, ct = get(host + '/')
+    todo = re.findall(r'(?:src|href)="([^"]+\.js)"', h)
+    seen = set()
+    while todo:
+        s = todo.pop(0).lstrip('./')
+        if s in seen or 'wave-fix' in s or 'scripts-' in s or 'polyfills' in s:
+            continue
+        seen.add(s)
+        js, st, ct = get(host + '/' + s)
+        time.sleep(0.5)
+        todo += re.findall(r'["\'(]\.?/?(chunk-[A-Z0-9]+\.js)', js)
+        hits = []
+        for kw in KW:
+            for m in list(re.finditer(re.escape(kw), js))[:3]:
+                hits.append((kw, js[max(0, m.start()-250):m.end()+350].replace('\n', ' ')))
+        if hits:
+            print(f'== {s} ({len(js)} bytes)')
+            for kw, c in hits:
+                print(f'  [{kw}] {c}')
+    print('chunks crawled:', len(seen))
+    for p in ('assets/config.json', 'assets/appsettings.json', 'assets/env.json', 'config.json'):
+        b, st, ct = get(host + '/' + p)
+        print(p, st, ct, b[:400].replace('\n', ' ') if 'json' in str(ct) else '')
