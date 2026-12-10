@@ -54,16 +54,15 @@ def show(h):
 
 
 h, _ = req(BASE + '/CFTxnLkup/AdvancedSearch')
-for m in re.finditer(r'<script(?![^>]*src)[^>]*>(.*?)</script>', h, re.S):
-    if 'KendoLicensing' in m.group(1) or 'sitesUrl' in m.group(1): continue
-    print('INLINE', redact(m.group(1))[:3000])
+i = h.find('commSearchWindow'); print('TXNPAGE', re.sub(r'\s+', ' ', h[i-200:i+6000]))
 js, _ = req(BASE + '/js/CFTxnLkup/_committeeSearch.btu9z8kfpg.js')
-for k in re.finditer(r'.{0,200}(Data\b|Total|field|columns|read|url|handler|OGID|Cand|Party|Office).{0,200}', js):
-    print('  cjs:', k.group(0)[:400])
+for k in re.finditer(r'.{0,200}(kendoGrid|transport|/CF|getKendoGrid|dataSource|\.ajax|\$\.(get|post)).{0,300}', js):
+    print('  cjs:', k.group(0)[:500])
 h, _ = req(BASE + '/CFOrgLkup/')
 tok = re.search(r'name="__RequestVerificationToken"[^>]*value="([^"]+)"', h).group(1)
 h, r = req(BASE + '/CFOrgLkup/', [('Filter.UseCandName', 'true'), ('Filter.UseCandName', 'false'), ('Filter.UseOrgName', 'false'),
        ('Filter.UseInHouseName', 'false'), ('Filter.UseAcronym', 'false'), ('Filter.Name', 'Stein'), ('__RequestVerificationToken', tok)])
+i = h.find('divResultCount'); print('ORGPAGE', re.sub(r'\s+', ' ', h[i-100:i+8000]))
 show(h)
 for m in re.finditer(r'<script(?![^>]*src)[^>]*>(.*?)</script>', h, re.S):
     if 'KendoLicensing' in m.group(1) or 'sitesUrl' in m.group(1): continue
