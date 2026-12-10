@@ -2,7 +2,7 @@
  "st": "GA",
  "source": "Georgia Government Transparency and Campaign Finance Commission (PeachFile)",
  "src": "https://peachfile.ethics.ga.gov/",
- "through": "2026-11-25",
+ "through": "2026-11-22",
  "cycle_from": "2025-01-01",
  "notes": "PeachFile public bulk contribution files (filing years 2025, 2026, extracted 2026-12-09), candidate committees only; itemized (over $100), unitemized, in-kind and anonymous contributions; excludes loans, interest, returned contributions and transfers from the candidate's own committee. Reports filed in the Commission's earlier e-filing system (most of 2025) are not in these files. Unitemized contributions are counted under other. The bulk file has no office field: office and district are this site's roster of sitting officials matched to the filer's registered names, else the office named in the committee name (sitting officials are listed under their current office).",
  "filers": [
@@ -17,8 +17,8 @@
    "n_contrib": 1077,
    "by_type": {
     "individuals": 791166.08,
-    "pacs_orgs": 534200.0,
-    "party": 9600.0,
+    "pacs_orgs": 542600.0,
+    "party": 1200.0,
     "self": 0.0,
     "other": 8833.0
    },
@@ -137,8 +137,8 @@
    "n_contrib": 259339,
    "by_type": {
     "individuals": 7852704.71,
-    "pacs_orgs": 929866.8,
-    "party": 1301042.2,
+    "pacs_orgs": 2230909.0,
+    "party": 0.0,
     "self": 0.0,
     "other": 3457850.29
    },
@@ -514,8 +514,8 @@
    "n_contrib": 297,
    "by_type": {
     "individuals": 199688.0,
-    "pacs_orgs": 153025.0,
-    "party": 2000.0,
+    "pacs_orgs": 155025.0,
+    "party": 0.0,
     "self": 0.0,
     "other": 10566.08
    },
@@ -843,6 +843,46 @@
    "src": null
   },
   {
+   "cand": "Chris Dockery for House",
+   "office": "State House",
+   "district": null,
+   "committee": "Chris Dockery for House",
+   "committee_id": "102293",
+   "party": null,
+   "total": 122299.85,
+   "n_contrib": 203,
+   "by_type": {
+    "individuals": 71119.5,
+    "pacs_orgs": 50330.35,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 350.0
+   },
+   "top_groups": [
+    {
+     "n": "North Georgia Concrete",
+     "amt": 3300.0
+    },
+    {
+     "n": "North Georgia Pipeline",
+     "amt": 3300.0
+    },
+    {
+     "n": "Conservatives for McCollum LLC",
+     "amt": 3000.0
+    },
+    {
+     "n": "Montaluce Winery & Resturant",
+     "amt": 2955.96
+    },
+    {
+     "n": "Cook Real Estate Services",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
    "cand": "Bingham for State House 31",
    "office": "State House",
    "district": null,
@@ -923,6 +963,25 @@
    "src": null
   },
   {
+   "cand": "Timoria McQueen Saba for State Representative",
+   "office": "State House",
+   "district": null,
+   "committee": "Timoria McQueen Saba for State Representative",
+   "committee_id": "100531",
+   "party": null,
+   "total": 45255.25,
+   "n_contrib": 72,
+   "by_type": {
+    "individuals": 45255.25,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
    "cand": "Joshua Pressley for State Representative",
    "office": "State House",
    "district": null,
@@ -952,8 +1011,8 @@
    "n_contrib": 138,
    "by_type": {
     "individuals": 7766.97,
-    "pacs_orgs": 7404.04,
-    "party": 7600.0,
+    "pacs_orgs": 14504.04,
+    "party": 500.0,
     "self": 0.0,
     "other": 1953.0
    },
@@ -1032,8 +1091,8 @@
    "n_contrib": 116,
    "by_type": {
     "individuals": 14149.75,
-    "pacs_orgs": 6964.04,
-    "party": 575.0,
+    "pacs_orgs": 7039.04,
+    "party": 500.0,
     "self": 0.0,
     "other": 0.0
    },
@@ -1220,8 +1279,8 @@
    "n_contrib": 73,
    "by_type": {
     "individuals": 2519.54,
-    "pacs_orgs": 5415.97,
-    "party": 75.0,
+    "pacs_orgs": 5490.97,
+    "party": 0.0,
     "self": 182.63,
     "other": 0.0
    },
@@ -1422,6 +1481,25 @@
    "src": null
   },
   {
+   "cand": "Neal Howell Georgia House District 1",
+   "office": "State House",
+   "district": "1",
+   "committee": "Neal Howell Georgia House District 1",
+   "committee_id": "102117",
+   "party": null,
+   "total": 960.6,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 960.6,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
    "cand": "Steve Tarvin",
    "office": "State House",
    "district": "2",
@@ -1592,8 +1670,8 @@
    "n_contrib": 391,
    "by_type": {
     "individuals": 96160.0,
-    "pacs_orgs": 190717.18,
-    "party": 3800.0,
+    "pacs_orgs": 194017.18,
+    "party": 500.0,
     "self": 0.0,
     "other": 4507.0
    },
@@ -1617,46 +1695,6 @@
     {
      "n": "Apollo Behavior Services LLC",
      "amt": 4300.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Will Wade",
-   "office": "State House",
-   "district": "9",
-   "committee": "Committee to Elect J. Wade Padgett",
-   "committee_id": "100766",
-   "party": null,
-   "total": 153766.25,
-   "n_contrib": 216,
-   "by_type": {
-    "individuals": 59514.24,
-    "pacs_orgs": 93219.01,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 1033.0
-   },
-   "top_groups": [
-    {
-     "n": "Smith Hulsey, LLC",
-     "amt": 8400.0
-    },
-    {
-     "n": "The Barnes Law Group, LLC",
-     "amt": 5000.0
-    },
-    {
-     "n": "Burnside Law Firm",
-     "amt": 2500.0
-    },
-    {
-     "n": "Peak Wooten McDaniel & Colwell LLP",
-     "amt": 2500.0
-    },
-    {
-     "n": "Klosinski Overstreet, LLP",
-     "amt": 2002.5
     }
    ],
    "src": null
@@ -1942,25 +1980,6 @@
    "src": null
   },
   {
-   "cand": "Trey Kelley",
-   "office": "State House",
-   "district": "16",
-   "committee": "Committee to Elect Stephen D. Kelley",
-   "committee_id": "101447",
-   "party": null,
-   "total": 3.5,
-   "n_contrib": 6,
-   "by_type": {
-    "individuals": 0.0,
-    "pacs_orgs": 0.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 3.5
-   },
-   "top_groups": [],
-   "src": null
-  },
-  {
    "cand": "Martin Momtahan",
    "office": "State House",
    "district": "17",
@@ -2076,46 +2095,6 @@
     {
      "n": "Georgia eCommerce Auto Dealers Association",
      "amt": 2050.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Charlice Byrd",
-   "office": "State House",
-   "district": "20",
-   "committee": "Vote for Byrd",
-   "committee_id": "100203",
-   "party": null,
-   "total": 115168.49,
-   "n_contrib": 318,
-   "by_type": {
-    "individuals": 64549.49,
-    "pacs_orgs": 37200.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 13419.0
-   },
-   "top_groups": [
-    {
-     "n": "CIVIL JUSTICE PAC, LLC",
-     "amt": 3000.0
-    },
-    {
-     "n": "Civil Justice PAC",
-     "amt": 3000.0
-    },
-    {
-     "n": "Civil Justice PAC, Inc.",
-     "amt": 3000.0
-    },
-    {
-     "n": "BevPAC",
-     "amt": 1500.0
-    },
-    {
-     "n": "GRA-PAC",
-     "amt": 1250.0
     }
    ],
    "src": null
@@ -2441,46 +2420,6 @@
    "src": null
   },
   {
-   "cand": "Derrick McCollum",
-   "office": "State House",
-   "district": "30",
-   "committee": "Conservatives for McCollum, LLC",
-   "committee_id": "103595",
-   "party": null,
-   "total": 51760.0,
-   "n_contrib": 67,
-   "by_type": {
-    "individuals": 21910.0,
-    "pacs_orgs": 29250.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 600.0
-   },
-   "top_groups": [
-    {
-     "n": "Civil Justice PAC",
-     "amt": 3000.0
-    },
-    {
-     "n": "Atlanta Game World LLC",
-     "amt": 2000.0
-    },
-    {
-     "n": "Realtors PAC",
-     "amt": 1500.0
-    },
-    {
-     "n": "Chestnut Mountain Cattle Co",
-     "amt": 1000.0
-    },
-    {
-     "n": "The Cooper Firm",
-     "amt": 1000.0
-    }
-   ],
-   "src": null
-  },
-  {
    "cand": "Emory Dunahoo",
    "office": "State House",
    "district": "31",
@@ -2516,46 +2455,6 @@
     {
      "n": "Lucky Coin, Inc.",
      "amt": 3000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Chris Erwin",
-   "office": "State House",
-   "district": "32",
-   "committee": "Chris Dockery for House",
-   "committee_id": "102293",
-   "party": null,
-   "total": 122299.85,
-   "n_contrib": 203,
-   "by_type": {
-    "individuals": 71119.5,
-    "pacs_orgs": 50330.35,
-    "party": 500.0,
-    "self": 0.0,
-    "other": 350.0
-   },
-   "top_groups": [
-    {
-     "n": "North Georgia Concrete",
-     "amt": 3300.0
-    },
-    {
-     "n": "North Georgia Pipeline",
-     "amt": 3300.0
-    },
-    {
-     "n": "Conservatives for McCollum LLC",
-     "amt": 3000.0
-    },
-    {
-     "n": "Montaluce Winery & Resturant",
-     "amt": 2955.96
-    },
-    {
-     "n": "Cook Real Estate Services",
-     "amt": 2500.0
     }
    ],
    "src": null
@@ -2716,34 +2615,6 @@
     {
      "n": "Committee of Automobile Retail Dealers of Georgia",
      "amt": 700.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Lisa Campbell",
-   "office": "State House",
-   "district": "35",
-   "committee": "Lisa Maria for Georgia House District 112",
-   "committee_id": "103904",
-   "party": null,
-   "total": 6956.02,
-   "n_contrib": 65,
-   "by_type": {
-    "individuals": 3012.95,
-    "pacs_orgs": 2525.0,
-    "party": 500.0,
-    "self": 0.0,
-    "other": 918.07
-   },
-   "top_groups": [
-    {
-     "n": "Fighting Fifty PAC",
-     "amt": 2525.0
-    },
-    {
-     "n": "Democratic Party of Georgia",
-     "amt": 500.0
     }
    ],
    "src": null
@@ -2919,8 +2790,8 @@
    "n_contrib": 126,
    "by_type": {
     "individuals": 13632.16,
-    "pacs_orgs": 69004.99,
-    "party": 800.0,
+    "pacs_orgs": 69504.99,
+    "party": 300.0,
     "self": 0.0,
     "other": 2887.47
    },
@@ -2999,8 +2870,8 @@
    "n_contrib": 925,
    "by_type": {
     "individuals": 78556.28,
-    "pacs_orgs": 16550.0,
-    "party": 500.0,
+    "pacs_orgs": 17050.0,
+    "party": 0.0,
     "self": 50.0,
     "other": 16015.14
    },
@@ -3026,25 +2897,6 @@
      "amt": 500.0
     }
    ],
-   "src": null
-  },
-  {
-   "cand": "Gabriel Sanchez",
-   "office": "State House",
-   "district": "42",
-   "committee": "Committee to Elect Michelle \"Michi\" Sanchez",
-   "committee_id": "102269",
-   "party": null,
-   "total": 18957.01,
-   "n_contrib": 176,
-   "by_type": {
-    "individuals": 18157.01,
-    "pacs_orgs": 800.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [],
    "src": null
   },
   {
@@ -3123,46 +2975,6 @@
     {
      "n": "Georgia Orthopaedic Society PAC Acct",
      "amt": 3300.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Sharon Cooper",
-   "office": "State House",
-   "district": "45",
-   "committee": "Elect Dave Cooper GA",
-   "committee_id": "104250",
-   "party": null,
-   "total": 37726.17,
-   "n_contrib": 180,
-   "by_type": {
-    "individuals": 22800.0,
-    "pacs_orgs": 250.0,
-    "party": 8600.0,
-    "self": 0.0,
-    "other": 6076.17
-   },
-   "top_groups": [
-    {
-     "n": "Rabun County Democratic Executive Committee",
-     "amt": 6600.0
-    },
-    {
-     "n": "Democratic Party of Georgia",
-     "amt": 1000.0
-    },
-    {
-     "n": "Habersham County Democratic Committee",
-     "amt": 750.0
-    },
-    {
-     "n": "Ninth District Federation of Democratic Women",
-     "amt": 250.0
-    },
-    {
-     "n": "White County Democratic Party",
-     "amt": 250.0
     }
    ],
    "src": null
@@ -3356,30 +3168,6 @@
    "src": null
   },
   {
-   "cand": "Chuck Martin",
-   "office": "State House",
-   "district": "49",
-   "committee": "Committee to Elect Gabriel Martin",
-   "committee_id": "103812",
-   "party": null,
-   "total": 5426.35,
-   "n_contrib": 53,
-   "by_type": {
-    "individuals": 0.0,
-    "pacs_orgs": 2494.07,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 2932.28
-   },
-   "top_groups": [
-    {
-     "n": "Major Creations Studios, LLC",
-     "amt": 2400.0
-    }
-   ],
-   "src": null
-  },
-  {
    "cand": "Michelle Au",
    "office": "State House",
    "district": "50",
@@ -3550,8 +3338,8 @@
    "n_contrib": 407,
    "by_type": {
     "individuals": 147150.0,
-    "pacs_orgs": 205139.87,
-    "party": 500.0,
+    "pacs_orgs": 205639.87,
+    "party": 0.0,
     "self": 0.0,
     "other": 0.0
    },
@@ -3863,25 +3651,6 @@
    "cand": "Mekyah McQueen",
    "office": "State House",
    "district": "61",
-   "committee": "Timoria McQueen Saba for State Representative",
-   "committee_id": "100531",
-   "party": null,
-   "total": 45255.25,
-   "n_contrib": 72,
-   "by_type": {
-    "individuals": 45255.25,
-    "pacs_orgs": 0.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [],
-   "src": null
-  },
-  {
-   "cand": "Mekyah McQueen",
-   "office": "State House",
-   "district": "61",
    "committee": "The Committee to Elect Mekyah McQueen",
    "committee_id": "103512",
    "party": null,
@@ -3914,46 +3683,6 @@
     {
      "n": "SIDEPRIZE, LLC",
      "amt": 1000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Tanya Miller",
-   "office": "State House",
-   "district": "62",
-   "committee": "Friends of Jack Miller",
-   "committee_id": "103950",
-   "party": null,
-   "total": 222985.14,
-   "n_contrib": 261,
-   "by_type": {
-    "individuals": 136072.54,
-    "pacs_orgs": 81199.6,
-    "party": 3300.0,
-    "self": 0.0,
-    "other": 2413.0
-   },
-   "top_groups": [
-    {
-     "n": "Civil Justice PAC Inc",
-     "amt": 6000.0
-    },
-    {
-     "n": "Old Breed PAC",
-     "amt": 5800.0
-    },
-    {
-     "n": "Georgia Association of Realtors PAC",
-     "amt": 5500.0
-    },
-    {
-     "n": "Orkin & Associates LLC",
-     "amt": 3900.0
-    },
-    {
-     "n": "GeorgiaCAN Action Fund PAC",
-     "amt": 3800.0
     }
    ],
    "src": null
@@ -4093,30 +3822,6 @@
     {
      "n": "Georgia EMC PAC",
      "amt": 500.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Kimberly Alexander",
-   "office": "State House",
-   "district": "66",
-   "committee": "Dr Alexander for Georgia Inc",
-   "committee_id": "103828",
-   "party": null,
-   "total": 32085.0,
-   "n_contrib": 116,
-   "by_type": {
-    "individuals": 31140.0,
-    "pacs_orgs": 200.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 745.0
-   },
-   "top_groups": [
-    {
-     "n": "I A Wilson Consulting",
-     "amt": 200.0
     }
    ],
    "src": null
@@ -4485,86 +4190,6 @@
    "cand": "Sandra Scott",
    "office": "State House",
    "district": "76",
-   "committee": "Committee to Elect Scott Soracco",
-   "committee_id": "100429",
-   "party": null,
-   "total": 19597.89,
-   "n_contrib": 96,
-   "by_type": {
-    "individuals": 12542.89,
-    "pacs_orgs": 6305.0,
-    "party": 750.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Fighting Fifty PAC",
-     "amt": 5755.0
-    },
-    {
-     "n": "Democratic Party of Georgia",
-     "amt": 500.0
-    },
-    {
-     "n": "Hall County Democrats",
-     "amt": 300.0
-    },
-    {
-     "n": "Rabun County Democratic Committee",
-     "amt": 250.0
-    },
-    {
-     "n": "Northeast Georgia Federation of Democratic Women",
-     "amt": 250.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Sandra Scott",
-   "office": "State House",
-   "district": "76",
-   "committee": "Committee to Elect D. Scott Smith",
-   "committee_id": "101293",
-   "party": null,
-   "total": 11400.0,
-   "n_contrib": 15,
-   "by_type": {
-    "individuals": 2500.0,
-    "pacs_orgs": 8900.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Phoenix Air Group, Inc.",
-     "amt": 2500.0
-    },
-    {
-     "n": "Pritchard Injury Firm",
-     "amt": 2500.0
-    },
-    {
-     "n": "The Bratcher Firm, LLC",
-     "amt": 1000.0
-    },
-    {
-     "n": "White & Choate, LLC",
-     "amt": 1000.0
-    },
-    {
-     "n": "RTW Law, PC",
-     "amt": 600.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Sandra Scott",
-   "office": "State House",
-   "district": "76",
    "committee": "Committee to Elect Sandra G Scott",
    "committee_id": "100046",
    "party": null,
@@ -4599,57 +4224,6 @@
      "amt": 500.0
     }
    ],
-   "src": null
-  },
-  {
-   "cand": "Sandra Scott",
-   "office": "State House",
-   "district": "76",
-   "committee": "Scott Tippetts for Georgia",
-   "committee_id": "104805",
-   "party": null,
-   "total": 5651.38,
-   "n_contrib": 58,
-   "by_type": {
-    "individuals": 3105.38,
-    "pacs_orgs": 1001.0,
-    "party": 1200.0,
-    "self": 0.0,
-    "other": 345.0
-   },
-   "top_groups": [
-    {
-     "n": "Democratic Party of Georgia",
-     "amt": 1000.0
-    },
-    {
-     "n": "Nick Alex for Congress 2026",
-     "amt": 501.0
-    },
-    {
-     "n": "Barrow County Democratic Committee",
-     "amt": 200.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Sandra Scott",
-   "office": "State House",
-   "district": "76",
-   "committee": "SCOTT T JACKSON FOR GA",
-   "committee_id": "103459",
-   "party": null,
-   "total": 375.53,
-   "n_contrib": 4,
-   "by_type": {
-    "individuals": 350.0,
-    "pacs_orgs": 0.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 25.53
-   },
-   "top_groups": [],
    "src": null
   },
   {
@@ -4758,25 +4332,6 @@
      "amt": 250.0
     }
    ],
-   "src": null
-  },
-  {
-   "cand": "Yasmin Neal",
-   "office": "State House",
-   "district": "79",
-   "committee": "Neal Howell Georgia House District 1",
-   "committee_id": "102117",
-   "party": null,
-   "total": 960.6,
-   "n_contrib": 1,
-   "by_type": {
-    "individuals": 960.6,
-    "pacs_orgs": 0.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [],
    "src": null
   },
   {
@@ -5150,8 +4705,8 @@
    "n_contrib": 17,
    "by_type": {
     "individuals": 400.0,
-    "pacs_orgs": 1000.0,
-    "party": 900.0,
+    "pacs_orgs": 1500.0,
+    "party": 400.0,
     "self": 430.61,
     "other": 0.0
    },
@@ -5299,46 +4854,6 @@
     {
      "n": "GAE Fund for Public Education     100 Crescent Center Parkway",
      "amt": 1000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Doreen Carter",
-   "office": "State House",
-   "district": "93",
-   "committee": "Carter Patterson for Georgia",
-   "committee_id": "100028",
-   "party": null,
-   "total": 69633.63,
-   "n_contrib": 62,
-   "by_type": {
-    "individuals": 36308.75,
-    "pacs_orgs": 32074.48,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 1250.4
-   },
-   "top_groups": [
-    {
-     "n": "Bluehawk Management LLC",
-     "amt": 3300.0
-    },
-    {
-     "n": "Mount Oread Financial Services LLC",
-     "amt": 3300.0
-    },
-    {
-     "n": "Jayhawk Development LLC",
-     "amt": 3300.0
-    },
-    {
-     "n": "Jayhawk Development Partners LLC",
-     "amt": 3300.0
-    },
-    {
-     "n": "Jayhawk Sports LLC",
-     "amt": 3300.0
     }
    ],
    "src": null
@@ -6084,6 +5599,34 @@
    "src": null
   },
   {
+   "cand": "Lisa Maria for Georgia House District 112",
+   "office": "State House",
+   "district": "112",
+   "committee": "Lisa Maria for Georgia House District 112",
+   "committee_id": "103904",
+   "party": null,
+   "total": 6956.02,
+   "n_contrib": 65,
+   "by_type": {
+    "individuals": 3012.95,
+    "pacs_orgs": 2525.0,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 918.07
+   },
+   "top_groups": [
+    {
+     "n": "Fighting Fifty PAC",
+     "amt": 2525.0
+    },
+    {
+     "n": "Democratic Party of Georgia",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
    "cand": "Sharon Henderson",
    "office": "State House",
    "district": "113",
@@ -6124,42 +5667,18 @@
    "src": null
   },
   {
-   "cand": "Sharon Henderson",
-   "office": "State House",
-   "district": "113",
-   "committee": "Demetria Henderson Campaign Committee",
-   "committee_id": "104145",
-   "party": null,
-   "total": 2643.66,
-   "n_contrib": 15,
-   "by_type": {
-    "individuals": 2143.66,
-    "pacs_orgs": 0.0,
-    "party": 500.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Democratic Party of Georgia",
-     "amt": 500.0
-    }
-   ],
-   "src": null
-  },
-  {
    "cand": "Tim Fleming",
    "office": "State House",
    "district": "114",
    "committee": "Fleming for Georgia",
    "committee_id": "100059",
    "party": null,
-   "total": 1084534.91,
-   "n_contrib": 1042,
+   "total": 1079534.91,
+   "n_contrib": 1041,
    "by_type": {
     "individuals": 628601.51,
-    "pacs_orgs": 444532.05,
-    "party": 9400.0,
+    "pacs_orgs": 447932.05,
+    "party": 1000.0,
     "self": 2000.0,
     "other": 1.35
    },
@@ -6183,86 +5702,6 @@
     {
      "n": "Community Development and Health PAC of Georgia, Inc",
      "amt": 8400.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Regina Lewis-Ward",
-   "office": "State House",
-   "district": "115",
-   "committee": "Vote Ward Black",
-   "committee_id": "102920",
-   "party": null,
-   "total": 221879.0,
-   "n_contrib": 376,
-   "by_type": {
-    "individuals": 121491.0,
-    "pacs_orgs": 92599.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 7789.0
-   },
-   "top_groups": [
-    {
-     "n": "Triple H Transport Inc",
-     "amt": 6000.0
-    },
-    {
-     "n": "GFB State Impact Fund",
-     "amt": 4500.0
-    },
-    {
-     "n": "Georgia Association of Realtors PAC",
-     "amt": 4500.0
-    },
-    {
-     "n": "On Point Strategies Inc",
-     "amt": 3300.0
-    },
-    {
-     "n": "R.W. Griffin Agribusiness Services LLC",
-     "amt": 3300.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Regina Lewis-Ward",
-   "office": "State House",
-   "district": "115",
-   "committee": "Lewis-Ward for Georgia Families",
-   "committee_id": "101128",
-   "party": null,
-   "total": 31423.89,
-   "n_contrib": 84,
-   "by_type": {
-    "individuals": 3651.96,
-    "pacs_orgs": 26793.72,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 978.21
-   },
-   "top_groups": [
-    {
-     "n": "Civil Justice PAC",
-     "amt": 2500.0
-    },
-    {
-     "n": "Georgia Power Company State Employee PAC Inc.",
-     "amt": 1500.0
-    },
-    {
-     "n": "GA Alliance of Comm. Hospitals, Inc. ALLPAC Fund",
-     "amt": 1500.0
-    },
-    {
-     "n": "Civil Justice PAC, Inc.",
-     "amt": 1500.0
-    },
-    {
-     "n": "Committee of Automobile Retail Dealers of Georgia",
-     "amt": 1100.0
     }
    ],
    "src": null
@@ -6438,8 +5877,8 @@
    "n_contrib": 2835,
    "by_type": {
     "individuals": 123504.75,
-    "pacs_orgs": 41442.46,
-    "party": 5300.0,
+    "pacs_orgs": 46742.46,
+    "party": 0.0,
     "self": 0.0,
     "other": 11878.21
    },
@@ -6623,46 +6062,6 @@
     {
      "n": "Georgia Association of Realtors PAC",
      "amt": 2000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "L.C. Myles",
-   "office": "State House",
-   "district": "126",
-   "committee": "Committee to Elect LC Myles Jr.",
-   "committee_id": "102733",
-   "party": null,
-   "total": 13000.0,
-   "n_contrib": 27,
-   "by_type": {
-    "individuals": 3850.0,
-    "pacs_orgs": 9150.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Civil Justice PAC",
-     "amt": 3000.0
-    },
-    {
-     "n": "Sports Betting Alliance",
-     "amt": 1000.0
-    },
-    {
-     "n": "Georgia Amusement & Music",
-     "amt": 550.0
-    },
-    {
-     "n": "Georgia Society Of CPA's PAC",
-     "amt": 500.0
-    },
-    {
-     "n": "PAC",
-     "amt": 500.0
     }
    ],
    "src": null
@@ -7598,8 +6997,8 @@
    "n_contrib": 286,
    "by_type": {
     "individuals": 117185.57,
-    "pacs_orgs": 152194.0,
-    "party": 3850.0,
+    "pacs_orgs": 153994.0,
+    "party": 2050.0,
     "self": 0.0,
     "other": 1687.0
    },
@@ -8824,8 +8223,8 @@
    "n_contrib": 930,
    "by_type": {
     "individuals": 136951.08,
-    "pacs_orgs": 20704.33,
-    "party": 1500.0,
+    "pacs_orgs": 21204.33,
+    "party": 1000.0,
     "self": 0.0,
     "other": 0.0
    },
@@ -8894,6 +8293,46 @@
    "src": null
   },
   {
+   "cand": "Larry Johnson for Senate",
+   "office": "State Senate",
+   "district": null,
+   "committee": "Larry Johnson for Senate",
+   "committee_id": "100024",
+   "party": null,
+   "total": 145027.07,
+   "n_contrib": 332,
+   "by_type": {
+    "individuals": 98400.0,
+    "pacs_orgs": 38767.07,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 7860.0
+   },
+   "top_groups": [
+    {
+     "n": "larry Johnson friends",
+     "amt": 4692.07
+    },
+    {
+     "n": "FEPCO Container, Inc.",
+     "amt": 4625.0
+    },
+    {
+     "n": "Master Life International Inc.",
+     "amt": 3300.0
+    },
+    {
+     "n": "g & w properties",
+     "amt": 2525.0
+    },
+    {
+     "n": "friends of Mark poloncarz",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
    "cand": "Boddie for Georgia Senate",
    "office": "State Senate",
    "district": null,
@@ -8944,8 +8383,8 @@
    "n_contrib": 51,
    "by_type": {
     "individuals": 3236.78,
-    "pacs_orgs": 1064.58,
-    "party": 21700.0,
+    "pacs_orgs": 12764.58,
+    "party": 10000.0,
     "self": 0.0,
     "other": 0.0
    },
@@ -9044,6 +8483,25 @@
    "src": null
   },
   {
+   "cand": "Marty Brown for Senate 54",
+   "office": "State Senate",
+   "district": null,
+   "committee": "Marty Brown for Senate 54",
+   "committee_id": "103821",
+   "party": null,
+   "total": 200.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 200.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
    "cand": "Ben Watson",
    "office": "State Senate",
    "district": "1",
@@ -9054,8 +8512,8 @@
    "n_contrib": 265,
    "by_type": {
     "individuals": 55550.0,
-    "pacs_orgs": 253350.0,
-    "party": 6600.0,
+    "pacs_orgs": 259950.0,
+    "party": 0.0,
     "self": 0.0,
     "other": 0.0
    },
@@ -9254,8 +8712,8 @@
    "n_contrib": 362,
    "by_type": {
     "individuals": 37700.0,
-    "pacs_orgs": 383100.0,
-    "party": 6600.0,
+    "pacs_orgs": 389700.0,
+    "party": 0.0,
     "self": 0.0,
     "other": 1600.0
    },
@@ -9284,30 +8742,6 @@
    "src": null
   },
   {
-   "cand": "Adrienne White",
-   "office": "State Senate",
-   "district": "7",
-   "committee": "Heather White for Georgia INC",
-   "committee_id": "100417",
-   "party": null,
-   "total": 1665.0,
-   "n_contrib": 9,
-   "by_type": {
-    "individuals": 1650.0,
-    "pacs_orgs": 5.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 10.0
-   },
-   "top_groups": [
-    {
-     "n": "Heather Heather White for Georgia INC",
-     "amt": 5.0
-    }
-   ],
-   "src": null
-  },
-  {
    "cand": "Russ Goodman",
    "office": "State Senate",
    "district": "8",
@@ -9318,8 +8752,8 @@
    "n_contrib": 176,
    "by_type": {
     "individuals": 60649.0,
-    "pacs_orgs": 103350.0,
-    "party": 3300.0,
+    "pacs_orgs": 106650.0,
+    "party": 0.0,
     "self": 0.0,
     "other": 405.0
    },
@@ -9624,25 +9058,6 @@
    "src": null
   },
   {
-   "cand": "Marty Harbin",
-   "office": "State Senate",
-   "district": "16",
-   "committee": "Marty Brown for Senate 54",
-   "committee_id": "103821",
-   "party": null,
-   "total": 200.0,
-   "n_contrib": 2,
-   "by_type": {
-    "individuals": 200.0,
-    "pacs_orgs": 0.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [],
-   "src": null
-  },
-  {
    "cand": "Gail Davenport",
    "office": "State Senate",
    "district": "17",
@@ -9693,8 +9108,8 @@
    "n_contrib": 733,
    "by_type": {
     "individuals": 473868.65,
-    "pacs_orgs": 226550.0,
-    "party": 4300.0,
+    "pacs_orgs": 229850.0,
+    "party": 1000.0,
     "self": 0.0,
     "other": 4248.0
    },
@@ -9729,11 +9144,11 @@
    "committee": "Tillery for Georgia, Inc.",
    "committee_id": "100007",
    "party": null,
-   "total": 3478674.57,
-   "n_contrib": 1658,
+   "total": 3457074.57,
+   "n_contrib": 1655,
    "by_type": {
     "individuals": 1974521.07,
-    "pacs_orgs": 1491003.5,
+    "pacs_orgs": 1469403.5,
     "party": 0.0,
     "self": 0.0,
     "other": 13150.0
@@ -9742,10 +9157,6 @@
     {
      "n": "Tyrone Law",
      "amt": 26400.0
-    },
-    {
-     "n": "Friends of Blake Tillery-Senate",
-     "amt": 21600.0
     },
     {
      "n": "Katherine L. McArthur LLC",
@@ -9757,6 +9168,10 @@
     },
     {
      "n": "Piasta Walker Hagenbush, LLC",
+     "amt": 13400.0
+    },
+    {
+     "n": "Kitchen & Bath Design Group LL",
      "amt": 13400.0
     }
    ],
@@ -9843,46 +9258,6 @@
    "src": null
   },
   {
-   "cand": "Larry Walker",
-   "office": "State Senate",
-   "district": "20",
-   "committee": "Larry Johnson for Senate",
-   "committee_id": "100024",
-   "party": null,
-   "total": 145027.07,
-   "n_contrib": 332,
-   "by_type": {
-    "individuals": 98400.0,
-    "pacs_orgs": 38767.07,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 7860.0
-   },
-   "top_groups": [
-    {
-     "n": "larry Johnson friends",
-     "amt": 4692.07
-    },
-    {
-     "n": "FEPCO Container, Inc.",
-     "amt": 4625.0
-    },
-    {
-     "n": "Master Life International Inc.",
-     "amt": 3300.0
-    },
-    {
-     "n": "g & w properties",
-     "amt": 2525.0
-    },
-    {
-     "n": "friends of Mark poloncarz",
-     "amt": 2000.0
-    }
-   ],
-   "src": null
-  },
-  {
    "cand": "Jason Dickerson",
    "office": "State Senate",
    "district": "21",
@@ -9952,8 +9327,8 @@
    "n_contrib": 86,
    "by_type": {
     "individuals": 47900.0,
-    "pacs_orgs": 64350.0,
-    "party": 3300.0,
+    "pacs_orgs": 67650.0,
+    "party": 0.0,
     "self": 0.0,
     "other": 0.0
    },
@@ -10068,12 +9443,12 @@
    "committee": "Dolezal for Georgia",
    "committee_id": "100021",
    "party": null,
-   "total": 3594045.4,
-   "n_contrib": 10864,
+   "total": 3585645.4,
+   "n_contrib": 10863,
    "by_type": {
     "individuals": 2166517.64,
     "pacs_orgs": 1281774.36,
-    "party": 8700.0,
+    "party": 300.0,
     "self": 13200.0,
     "other": 123853.4
    },
@@ -10145,46 +9520,6 @@
    "cand": "Donzella James",
    "office": "State Senate",
    "district": "28",
-   "committee": "James Wolfe for Georgia, Inc.",
-   "committee_id": "101034",
-   "party": null,
-   "total": 110520.01,
-   "n_contrib": 2076,
-   "by_type": {
-    "individuals": 88800.01,
-    "pacs_orgs": 20450.0,
-    "party": 1250.0,
-    "self": 0.0,
-    "other": 20.0
-   },
-   "top_groups": [
-    {
-     "n": "PAC for Georgia's Youth",
-     "amt": 5100.0
-    },
-    {
-     "n": "Speak Up PAC",
-     "amt": 3800.0
-    },
-    {
-     "n": "FPE - Georgia Association of Educators",
-     "amt": 1800.0
-    },
-    {
-     "n": "411 FT LP",
-     "amt": 1000.0
-    },
-    {
-     "n": "Historic Woodfin Inc",
-     "amt": 750.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Donzella James",
-   "office": "State Senate",
-   "district": "28",
    "committee": "Committee to Elect Donzella James for Senate",
    "committee_id": "100063",
    "party": null,
@@ -10224,8 +9559,8 @@
    "n_contrib": 265,
    "by_type": {
     "individuals": 81213.42,
-    "pacs_orgs": 229400.0,
-    "party": 3300.0,
+    "pacs_orgs": 232700.0,
+    "party": 0.0,
     "self": 0.0,
     "other": 427.84
    },
@@ -10264,8 +9599,8 @@
    "n_contrib": 242,
    "by_type": {
     "individuals": 98075.0,
-    "pacs_orgs": 119767.0,
-    "party": 7400.0,
+    "pacs_orgs": 126867.0,
+    "party": 300.0,
     "self": 0.0,
     "other": 885.0
    },
@@ -10304,8 +9639,8 @@
    "n_contrib": 389,
    "by_type": {
     "individuals": 47250.0,
-    "pacs_orgs": 483200.0,
-    "party": 6600.0,
+    "pacs_orgs": 489800.0,
+    "party": 0.0,
     "self": 0.0,
     "other": 105.62
    },
@@ -10344,8 +9679,8 @@
    "n_contrib": 242,
    "by_type": {
     "individuals": 50901.0,
-    "pacs_orgs": 175650.0,
-    "party": 6600.0,
+    "pacs_orgs": 182250.0,
+    "party": 0.0,
     "self": 0.0,
     "other": 1020.0
    },
@@ -10504,8 +9839,8 @@
    "n_contrib": 168,
    "by_type": {
     "individuals": 94840.0,
-    "pacs_orgs": 74950.0,
-    "party": 6600.0,
+    "pacs_orgs": 81550.0,
+    "party": 0.0,
     "self": 0.0,
     "other": 0.0
    },
@@ -10700,20 +10035,16 @@
    "committee": "BRIAN STRICKLAND FOR ATTORNEY GENERAL",
    "committee_id": "102817",
    "party": null,
-   "total": 2372520.73,
-   "n_contrib": 1419,
+   "total": 2346120.73,
+   "n_contrib": 1415,
    "by_type": {
     "individuals": 1471941.1,
-    "pacs_orgs": 890044.99,
-    "party": 9450.0,
+    "pacs_orgs": 872044.99,
+    "party": 1050.0,
     "self": 0.0,
     "other": 1084.64
    },
    "top_groups": [
-    {
-     "n": "Strickland for Georgia",
-     "amt": 26400.0
-    },
     {
      "n": "GEORGIA ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
      "amt": 26400.0
@@ -10728,6 +10059,10 @@
     },
     {
      "n": "GEORGIA BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE- STATE",
+     "amt": 16800.0
+    },
+    {
+     "n": "GREENCOURT LEGAL TECHNOLOGIES LLC",
      "amt": 16800.0
     }
    ],
@@ -10824,8 +10159,8 @@
    "n_contrib": 284,
    "by_type": {
     "individuals": 115100.0,
-    "pacs_orgs": 162039.0,
-    "party": 10250.0,
+    "pacs_orgs": 171939.0,
+    "party": 350.0,
     "self": 0.0,
     "other": 4516.25
    },
@@ -10860,11 +10195,11 @@
    "committee": "Cowsert for Georgia",
    "committee_id": "100055",
    "party": null,
-   "total": 1340909.11,
-   "n_contrib": 766,
+   "total": 1332509.11,
+   "n_contrib": 765,
    "by_type": {
     "individuals": 718120.11,
-    "pacs_orgs": 618050.0,
+    "pacs_orgs": 609650.0,
     "party": 0.0,
     "self": 0.0,
     "other": 4739.0
@@ -10944,8 +10279,8 @@
    "n_contrib": 183,
    "by_type": {
     "individuals": 32650.0,
-    "pacs_orgs": 128376.0,
-    "party": 6600.0,
+    "pacs_orgs": 134976.0,
+    "party": 0.0,
     "self": 0.0,
     "other": 2400.0
    },
@@ -10984,8 +10319,8 @@
    "n_contrib": 237,
    "by_type": {
     "individuals": 47306.09,
-    "pacs_orgs": 227450.0,
-    "party": 6600.0,
+    "pacs_orgs": 234050.0,
+    "party": 0.0,
     "self": 0.0,
     "other": 402.04
    },
@@ -11024,8 +10359,8 @@
    "n_contrib": 304,
    "by_type": {
     "individuals": 117950.0,
-    "pacs_orgs": 174884.68,
-    "party": 3300.0,
+    "pacs_orgs": 178184.68,
+    "party": 0.0,
     "self": 0.0,
     "other": 3196.55
    },
@@ -11049,38 +10384,6 @@
     {
      "n": "Georgia Association of Realtors PAC",
      "amt": 4000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Drew Echols",
-   "office": "State Senate",
-   "district": "49",
-   "committee": "Friends for Tim G Echols",
-   "committee_id": "100700",
-   "party": null,
-   "total": 14104.0,
-   "n_contrib": 25,
-   "by_type": {
-    "individuals": 7054.0,
-    "pacs_orgs": 6300.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 750.0
-   },
-   "top_groups": [
-    {
-     "n": "Friends for Tim Echols (PSC Acct)",
-     "amt": 3300.0
-    },
-    {
-     "n": "The Shaddix Family Trust",
-     "amt": 1000.0
-    },
-    {
-     "n": "Indigo Energy",
-     "amt": 1000.0
     }
    ],
    "src": null
@@ -11132,20 +10435,16 @@
    "committee": "Friends Of Steve Gooch",
    "committee_id": "103716",
    "party": null,
-   "total": 31250.0,
-   "n_contrib": 16,
+   "total": 18050.0,
+   "n_contrib": 15,
    "by_type": {
     "individuals": 0.0,
-    "pacs_orgs": 31250.0,
+    "pacs_orgs": 18050.0,
     "party": 0.0,
     "self": 0.0,
     "other": 0.0
    },
    "top_groups": [
-    {
-     "n": "Gooch for Georgia, Inc.",
-     "amt": 13200.0
-    },
     {
      "n": "Apollo Behavior Services LLC",
      "amt": 3300.0
@@ -11160,6 +10459,10 @@
     },
     {
      "n": "Georgia Food Industry Association",
+     "amt": 1000.0
+    },
+    {
+     "n": "Delta Air Lines Georgia",
      "amt": 1000.0
     }
    ],
@@ -11216,8 +10519,8 @@
    "n_contrib": 107,
    "by_type": {
     "individuals": 36737.08,
-    "pacs_orgs": 45800.0,
-    "party": 6600.0,
+    "pacs_orgs": 52400.0,
+    "party": 0.0,
     "self": 50.0,
     "other": 0.0
    },
@@ -11249,46 +10552,6 @@
    "cand": "Chuck Payne",
    "office": "State Senate",
    "district": "54",
-   "committee": "Committee to Elect Alexia Payne",
-   "committee_id": "103678",
-   "party": null,
-   "total": 81930.0,
-   "n_contrib": 165,
-   "by_type": {
-    "individuals": 59650.0,
-    "pacs_orgs": 16200.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 6080.0
-   },
-   "top_groups": [
-    {
-     "n": "Committee for a New Georgia",
-     "amt": 3300.0
-    },
-    {
-     "n": "Fails & Wilson LLC",
-     "amt": 3300.0
-    },
-    {
-     "n": "Law Office of Samuel Emas",
-     "amt": 1000.0
-    },
-    {
-     "n": "Property Brothers & Sisters Holdings Inc.",
-     "amt": 1000.0
-    },
-    {
-     "n": "Godley Properties, LLC",
-     "amt": 1000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Chuck Payne",
-   "office": "State Senate",
-   "district": "54",
    "committee": "Chuck Payne for Senate",
    "committee_id": "101890",
    "party": null,
@@ -11296,8 +10559,8 @@
    "n_contrib": 51,
    "by_type": {
     "individuals": 5000.0,
-    "pacs_orgs": 30800.0,
-    "party": 3300.0,
+    "pacs_orgs": 34100.0,
+    "party": 0.0,
     "self": 0.0,
     "other": 0.0
    },
@@ -11376,8 +10639,8 @@
    "n_contrib": 173,
    "by_type": {
     "individuals": 49801.0,
-    "pacs_orgs": 100550.0,
-    "party": 6600.0,
+    "pacs_orgs": 107150.0,
+    "party": 0.0,
     "self": 250000.0,
     "other": 675.0
    },
