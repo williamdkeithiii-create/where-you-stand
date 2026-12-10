@@ -145,7 +145,16 @@ def name_toks(n):
     if ',' in n:
         a, b = n.split(',', 1)
         n = b + ' ' + a
-    return [x for x in norm(n).split() if x not in SUFFIX]
+    return [x for x in norm(n).split() if x not in SUFFIX and not x.isdigit()]
+
+
+def given_names(n):
+    """Given-name tokens of a filed candidate name (nicknames in quotes or parentheses included), and the last name."""
+    t = name_toks(n)
+    nick = set()
+    for q, p in re.findall(r'"([^"]*)"|\(([^)]*)\)', n or ''):
+        nick |= set(norm(q or p).split())
+    return set(t[:-1]) | nick, (t[-1] if t else '')
 
 
 def first_last(n):
@@ -285,6 +294,8 @@ def main():
             a = agg.get(sid)
             if a is None:
                 cand = directory.get(sid, ('', ''))[1] or (r.get('candidatereferendumname') or '').strip()
+                if cand.upper() in ('UNKNOWN', 'N/A', 'NONE'):
+                    cand = ''
                 a = agg[sid] = {'cand': cand, 'office': label, 'committee': cname, 'total': 0.0, 'n': 0,
                                 'by': Counter(), 'groups': defaultdict(float), 'gname': {}}
             cf, cl = first_last(a['cand'])
@@ -293,7 +304,8 @@ def main():
             own = cand_cmtes.get((cf, cl), set()) | {norm(cname)}
             group = None
             if tt == 'Individual':
-                if cf and cl and cl in wt and cf in wt[:-1] + wt[:1]:
+                cg, _ = given_names(a['cand'])
+                if cl and cl in wt and (set(wt) - {cl}) & (cg | {cf}):
                     kind = 'self'
                 else:
                     kind = 'individuals'
@@ -329,19 +341,25 @@ def main():
             continue
         dist, party = None, party_of.get(sid)
         if a['office'] in ('State Senate', 'State House'):
-            f, l = first_last(a['cand'])
-            hits = {v for v in cands.get((f, l), set()) if v[0] == a['office']}
-            if not hits:   # first-initial match when the last name is unique in that chamber's 2026 list
-                hits = {v for (ff, ll), vs in cands.items() if ll == l and ff[:1] == f[:1] for v in vs
-                        if v[0] == a['office']}
-            seats = {(v[0], v[1]) for v in hits}
-            if len(seats) == 1:
-                dist = next(iter(seats))[1]
-                party = party or next(iter(hits))[2]
-            else:
-                rs = {v for v in roster.get((f, l), set()) if v[0] == a['office']}
+            given, l = given_names(a['cand'])
+            f = first_last(a['cand'])[0]
+            ct = set(norm(a['committee']).split())
+            tries = [
+                lambda ff, ll: ll == l and ff in given,                      # last name + a given name or nickname
+                lambda ff, ll: ll == l and ff[:1] == f[:1],                  # last name + first initial
+                lambda ff, ll: ll in ct and ff in ct,                        # both names in the committee name
+            ]
+            for test in tries:
+                hits = {v for (ff, ll), vs in cands.items() if test(ff, ll) for v in vs if v[0] == a['office']}
+                seats = {(v[0], v[1]) for v in hits}
+                if len(seats) == 1:
+                    dist = next(iter(seats))[1]
+                    party = party or next(iter(hits))[2]
+                    break
+                rs = {v for (ff, ll), vs in roster.items() if test(ff, ll) for v in vs if v[0] == a['office']}
                 if len(rs) == 1:
                     dist = next(iter(rs))[1]
+                    break
             if dist is None:
                 unplaced.append((sid, a['committee'], a['cand'], round(a['total'])))
         top = sorted(a['groups'].items(), key=lambda x: -x[1])[:5]
