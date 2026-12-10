@@ -108,6 +108,8 @@ def org_name(naml, strict):
     if not n: return None
     if re.search(r'AFFILIAT', n, re.I): return None          # "<person> and affiliated entities"
     if PERSONAND.match(n): return None                        # "<first last> and <company>"
+    if re.search(r'\b(FAMILY|LIVING|REVOCABLE|IRREVOCABLE|SURVIVORS?|DECEDENTS?)\b.*\bTRUST\b|^\S+\s+TRUST$|\bTRUSTEES?\b|\bTTEE\b|\bESTATE OF\b', n, re.I):
+        return None                                           # personal trusts and estates stand for people
     if strict and not ORGWORDS.search(n): return None
     return n
 
@@ -162,6 +164,9 @@ def main():
         diag[(v['ent'], v['ctype'], (v['ocd'] or '').upper()[:4], (v['juris'] or '').upper()[:4], bool(v['naml']))] += 1
         cn = v['cname'].upper()
         m = re.match(r"^(.+?)\s+FOR\s+(STATE\s+)?(ASSEMBLY|SENATE)\b", cn)
+        if m and (re.search(r' - |SUPPORT|OPPOS|INDEPENDENT|CALIFORNIANS|COALITION|ALLIANCE|\bPAC\b|COMMITTEE|CAUCUS|PARTY|FRIENDS|\bIE\b', m.group(1))
+                  or len(m.group(1).split()) > 4 or ORGWORDS.search(m.group(1))):
+            m = None                                          # not "<candidate> for Assembly/Senate"
         if not off and m and v['ent'] in ('CTL', 'CAO', 'RCP', '') and (v['juris'] or '').upper() not in ('CIT', 'CTY', 'LOC'):
             off = 'State Assembly' if m.group(3) == 'ASSEMBLY' else 'State Senate'; diag['office from committee name'] += 1
         if off and not v['naml'] and m and not re.search(r'\b(PAC|COMMITTEE|CAUCUS|PARTY|FRIENDS)\b', m.group(1)):
