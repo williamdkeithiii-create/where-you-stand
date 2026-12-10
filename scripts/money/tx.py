@@ -178,6 +178,8 @@ def main():
 
     # ---------- covers: drop superseded duplicates if any ----------
     keep_reports = None
+    cover_tot = defaultdict(Counter)
+    info_rows = defaultdict(Counter)
     cname = next((n for n in names if os.path.basename(n).lower() == "cover.csv"), None)
     if cname:
         ccols = header(zf, cname)
@@ -188,10 +190,14 @@ def main():
         if all([k_rep, k_fil, k_form, k_ps, k_pe, k_rcv]):
             best = {}
             total_reps = 0
+            k_info_c = pick(ccols, "infoOnlyFlag"); k_tot = pick(ccols, "totalContribAmount")
             for r in rows(zf, cname):
                 if (r.get(k_fil) or "").strip() not in filers:
                     continue
                 total_reps += 1
+                if iso(r.get(k_ps)) >= CYCLE_FROM and k_tot:
+                    fl = (r.get(k_info_c) or "N").strip() or "N"
+                    cover_tot[r[k_fil].strip()][fl] += money(r.get(k_tot))
                 key = (r[k_fil].strip(), r[k_form].strip(), r[k_ps].strip(), r[k_pe].strip())
                 val = (r[k_rcv].strip(), int(re.sub(r"\D", "", r[k_rep]) or 0), r[k_rep].strip())
                 if key not in best or val > best[key]:
@@ -226,7 +232,9 @@ def main():
             if not d or d < CYCLE_FROM:
                 continue
             if k_info and (r.get(k_info) or "").strip().upper() == "Y":
-                skipped["info_only"] += 1; continue
+                skipped["info_only"] += 1
+                info_rows[fid]["n"] += 1; info_rows[fid]["amt"] += money(r.get(k_amt))
+                continue
             if keep_reports is not None and k_rep and (r.get(k_rep) or "").strip() not in keep_reports:
                 skipped["superseded_report"] += 1; continue
             if k_cid:
@@ -271,6 +279,16 @@ def main():
     log("schedule form codes:", dict(sched_ct.most_common()))
     log("contributor type codes:", dict(ptype_ct.most_common()))
     log("skipped:", dict(skipped))
+
+    # QA: compare itemized sums with cover-sheet totals (reports whose period starts in the cycle)
+    log("QA filer | office | itemized | cover total (N) | cover total (infoOnly Y) | info-only rows/amt")
+    for fid, f in filers.items():
+        a = agg.get(fid, {"total": 0.0, "n": 0})
+        cv = cover_tot.get(fid, Counter())
+        big = cv.get("N", 0) > 100000 or a["total"] > 100000
+        if f["office"] not in ("State House", "State Senate") or (big and a["total"] < 0.6 * cv.get("N", 0)):
+            ir = info_rows.get(fid, Counter())
+            log(f"QA {f['cand']} | {f['office']} {f['district'] or ''} | {a['total']:,.0f} ({a['n']}) | {cv.get('N',0):,.0f} | {cv.get('Y',0):,.0f} | {ir.get('n',0)}/{ir.get('amt',0):,.0f}")
 
     out = []
     for fid, a in agg.items():
