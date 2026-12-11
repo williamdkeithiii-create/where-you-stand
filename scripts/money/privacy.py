@@ -8,6 +8,7 @@ Run: python3 -I scripts/money/privacy.py data/state_money/<ST>.json
 Prints only counts and the filer committee ids it flags, never the flagged names.
 """
 import json
+import os
 import re
 import sys
 
@@ -85,6 +86,12 @@ def check(path):
             if person_like(g.get('n')):
                 bad.append(f.get('committee_id'))
     print(f'privacy check {path}: {n} top_groups entries, {len(bad)} likely person names')
+    if os.environ.get('MONEY_DRY') == '1':   # review aid on dry runs: org names lacking a strong organization word
+        strong = re.compile(r'\b(PAC|COMMITTEE|INC|LLC|CORP|CORPORATION|COMPANY|ASSOCIATION|UNION|PARTY|FUND|COUNCIL|'
+                            r'FEDERATION|BANK|GROUP|FRIENDS|FOR|LLP|CO|ASSN|TRIBE|NATION|LOCAL)\b', re.I)
+        weak = sorted({g['n'] for f in d.get('filers', []) for g in f.get('top_groups', [])
+                       if not strong.search(g['n']) and not person_like(g['n'])})
+        print('dry-run review, top_groups names without a strong organization word:', weak)
     if bad:
         print('flagged in filer committee ids:', sorted(set(map(str, bad)))[:50])
         return 1

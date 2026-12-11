@@ -417,7 +417,7 @@ def main():
         top = sorted(a['groups'].items(), key=lambda x: -x[1])[:5]
         filers.append({
             'cand': a['cand'] or None, 'office': off, 'district': dist,
-            'committee': a['committee'], 'committee_id': oid, 'party': party or (a['party'] or None),
+            'committee': a['committee'] or None, 'committee_id': oid, 'party': party or (a['party'] or None),
             'total': round(a['total'], 2), 'n_contrib': a['n'],
             'by_type': {k: round(a['by'].get(k, 0.0), 2) for k in ('individuals', 'pacs_orgs', 'party', 'self', 'other')},
             'top_groups': [{'n': a['gname'][g], 'amt': round(v, 2)} for g, v in top],
