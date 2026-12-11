@@ -149,22 +149,32 @@ def main():
                 rows.append(r)
     print('rows read:', len(rows))
 
-    # Amended reports: keep only the latest report (highest report id) for a committee's report name and period.
-    latest = {}
+    # Amended reports: the files keep both an original report and its amended copies. Within one committee's
+    # report (same report name and period), a transaction listed in several versions counts once: keep each
+    # distinct transaction as many times as it appears in the single version that lists it most often.
+    def gkey(r):
+        return (r.get('Committee ID'), r.get('Report Name'), r.get('Period Start'), r.get('Period End'))
+
+    def tkey(r):
+        return tuple((r.get(c) or '').strip().upper() for c in (
+            'Receipt Type', 'Contributor Name', 'Contributor First Name', 'Contributor Last Name', 'Street Address',
+            'Transaction Date', 'Amount'))
+    per = defaultdict(Counter)
     for r in rows:
-        k = (r.get('Committee ID'), r.get('Report Name'), r.get('Period Start'), r.get('Period End'))
-        latest[k] = max(latest.get(k, 0), rid(r.get('Report ID')))
-    # Diagnostics on amendments (aggregate numbers only)
-    gsum = defaultdict(lambda: defaultdict(float))
+        per[(gkey(r), rid(r.get('Report ID')))][tkey(r)] += 1
+    need = defaultdict(int)
+    for (g, _), c in per.items():
+        for t, n in c.items():
+            need[(g, t)] = max(need[(g, t)], n)
+    seen = defaultdict(int)
+    kept = []
     for r in rows:
-        k = (r.get('Committee ID'), r.get('Report Name'), r.get('Period Start'), r.get('Period End'))
-        gsum[k][rid(r.get('Report ID'))] += money(r.get('Amount'))
-    multi = {k: v for k, v in gsum.items() if len(v) > 1}
-    full = sum(1 for k, v in multi.items() if v[max(v)] >= 0.9 * max(x for i, x in v.items() if i != max(v)))
-    print('report names:', Counter(r.get('Report Name') for r in rows).most_common(40))
-    print(f'report groups: {len(gsum)}, with more than one report id: {len(multi)}, '
-          f'latest >= 90% of an earlier version: {full}')
-    print('sections:', Counter((r.get('Section Letter'), r.get('Section Name')) for r in rows).most_common(25))
+        k = (gkey(r), tkey(r))
+        if seen[k] < need[k]:
+            seen[k] += 1
+            kept.append(r)
+    print(f'rows: {len(rows)}, after removing copies repeated across amended versions: {len(kept)}')
+    rows = kept
     stats, rtypes, offices = Counter(), Counter(), Counter()
     # Committee names per candidate (to skip transfers between the same candidate's committees)
     cand_cmtes = defaultdict(set)
@@ -173,10 +183,6 @@ def main():
 
     agg, through = {}, None
     for r in rows:
-        k = (r.get('Committee ID'), r.get('Report Name'), r.get('Period Start'), r.get('Period End'))
-        if rid(r.get('Report ID')) != latest[k]:
-            stats['rows in superseded (amended) reports skipped'] += 1
-            continue
         offices[r.get('Office Sought', '')] += 1
         office = OFFICE.get((r.get('Office Sought') or '').strip())
         if not office or (r.get('Committee Type') or '').strip() != 'Candidate Committee':
