@@ -2,8 +2,9134 @@
  "st": "TN",
  "source": "Tennessee Registry of Election Finance",
  "src": "https://apps.tn.gov/tncamp/public/cesearch.htm",
- "through": null,
+ "through": "2026-10-27",
  "cycle_from": "2025-01-01",
  "notes": "Contributions to candidates for Governor and the General Assembly (2026 and 2028 election years) from the Registry's public contribution search CSV exports, report years 2025-2026, as filed (itemized contributions; monetary and in-kind). Contributor kind from the search's \"From\" filter. Office, district and party from the Registry's candidate search.",
- "filers": []
+ "filers": [
+  {
+   "cand": "BLACKBURN, MARSHA",
+   "office": "Governor",
+   "district": null,
+   "committee": "BLACKBURN, MARSHA",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 13720289.15,
+   "n_contrib": 52940,
+   "by_type": {
+    "individuals": 10871401.97,
+    "pacs_orgs": 2845337.18,
+    "party": 3550.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "NEEL-SCHAFFER, INC. TENNESSEE PAC COMMITTEE",
+     "amt": 32800.0
+    },
+    {
+     "n": "DELTA DENTAL OF TENNESSEE PAC",
+     "amt": 30800.0
+    },
+    {
+     "n": "HCA TRISTAR FUND",
+     "amt": 30800.0
+    },
+    {
+     "n": "HNTB TENNESSEE PAC",
+     "amt": 30800.0
+    },
+    {
+     "n": "THE BIPARTISAN NETWORK PAC",
+     "amt": 30800.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "GREEN, JERRI",
+   "office": "Governor",
+   "district": null,
+   "committee": "GREEN, JERRI",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 2557351.54,
+   "n_contrib": 37061,
+   "by_type": {
+    "individuals": 2135328.22,
+    "pacs_orgs": 127979.54,
+    "party": 293960.16,
+    "self": 83.62,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE DEMOCRATIC PARTY",
+     "amt": 266896.16
+    },
+    {
+     "n": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS",
+     "amt": 28300.0
+    },
+    {
+     "n": "THE PROGRESS FUND",
+     "amt": 15400.0
+    },
+    {
+     "n": "PLUMBERS & PIPEFITTERS LOCAL 572 EDUCATIONAL COMM.",
+     "amt": 14000.0
+    },
+    {
+     "n": "TENNESSEE PIPE TRADES ASSOCIATION",
+     "amt": 10000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "ROSE, JOHN",
+   "office": "Governor",
+   "district": null,
+   "committee": "ROSE, JOHN",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 2112952.83,
+   "n_contrib": 2354,
+   "by_type": {
+    "individuals": 1837559.83,
+    "pacs_orgs": 275325.0,
+    "party": 0.0,
+    "self": 68.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "DRIVING TENNESSEE PAC",
+     "amt": 30800.0
+    },
+    {
+     "n": "SEVIER COUNTY GOOD GOVERNMENT PAC",
+     "amt": 30800.0
+    },
+    {
+     "n": "TENNESSEE HOSPITALITY AND TOURISM - PAC",
+     "amt": 15400.0
+    },
+    {
+     "n": "MCNABB FAMILY PROPERTIES",
+     "amt": 10600.0
+    },
+    {
+     "n": "HAYES AND ASSOCIATES",
+     "amt": 10600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "PINKSTON, LAUREN",
+   "office": "Governor",
+   "district": null,
+   "committee": "PINKSTON, LAUREN",
+   "committee_id": null,
+   "party": "Independent",
+   "total": 454320.25,
+   "n_contrib": 2580,
+   "by_type": {
+    "individuals": 416918.39,
+    "pacs_orgs": 32401.86,
+    "party": 5000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "THOMPSON BURTON PAC",
+     "amt": 5500.0
+    },
+    {
+     "n": "THE BOOTH ANDREWS COMPANY, LLC",
+     "amt": 5300.0
+    },
+    {
+     "n": "WHITE DDS PLLC",
+     "amt": 5300.0
+    },
+    {
+     "n": "YM PROPERTIES LLC",
+     "amt": 5300.0
+    },
+    {
+     "n": "MGW LLC",
+     "amt": 5300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "FRITTS (GOVERNOR), MONTY",
+   "office": "Governor",
+   "district": null,
+   "committee": "FRITTS (GOVERNOR), MONTY",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 339499.18,
+   "n_contrib": 1191,
+   "by_type": {
+    "individuals": 273676.65,
+    "pacs_orgs": 34904.48,
+    "party": 0.0,
+    "self": 30918.05,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TN FIREARMS ASSN LEGISLATIVE ACTION COMM. (TFALAC)",
+     "amt": 15400.0
+    },
+    {
+     "n": "KNOX LIBERTY ORGANIZATION",
+     "amt": 6800.0
+    },
+    {
+     "n": "LIONHEART RESTORATION MINISTRIES",
+     "amt": 2000.0
+    },
+    {
+     "n": "MESSAGE CONCEPT MEDIA",
+     "amt": 1350.0
+    },
+    {
+     "n": "HILL'S BONDING COMPANY",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "VICK, ROBERT C.",
+   "office": "Governor",
+   "district": null,
+   "committee": "VICK, ROBERT C.",
+   "committee_id": null,
+   "party": "Independent",
+   "total": 16525.2,
+   "n_contrib": 20,
+   "by_type": {
+    "individuals": 2203.2,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 14322.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "KURTZ, ADAM (DITCH)",
+   "office": "Governor",
+   "district": null,
+   "committee": "KURTZ, ADAM (DITCH)",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 13535.2,
+   "n_contrib": 93,
+   "by_type": {
+    "individuals": 8550.2,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 4985.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "MAXWELL, STEPHEN CORTNEY",
+   "office": "Governor",
+   "district": null,
+   "committee": "MAXWELL, STEPHEN CORTNEY",
+   "committee_id": null,
+   "party": "Independent",
+   "total": 9848.63,
+   "n_contrib": 153,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 185.0,
+    "party": 0.0,
+    "self": 9663.63,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "SEEMAN, DAVID",
+   "office": "Governor",
+   "district": null,
+   "committee": "SEEMAN, DAVID",
+   "committee_id": null,
+   "party": "Independent",
+   "total": 8198.7,
+   "n_contrib": 36,
+   "by_type": {
+    "individuals": 8198.7,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "HATLEY, DAVID E.",
+   "office": "Governor",
+   "district": null,
+   "committee": "HATLEY, DAVID E.",
+   "committee_id": null,
+   "party": "Independent",
+   "total": 6140.0,
+   "n_contrib": 26,
+   "by_type": {
+    "individuals": 6140.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "WEBB TAYLOR, LARITA",
+   "office": "Governor",
+   "district": null,
+   "committee": "WEBB TAYLOR, LARITA",
+   "committee_id": null,
+   "party": "Independent",
+   "total": 2000.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 1000.0,
+    "pacs_orgs": 1000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "ATWATER, CARNITA",
+   "office": "Governor",
+   "district": null,
+   "committee": "ATWATER, CARNITA",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 1318.0,
+   "n_contrib": 17,
+   "by_type": {
+    "individuals": 1218.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 100.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "SCOGGIN, VICTOR L.",
+   "office": "Governor",
+   "district": null,
+   "committee": "SCOGGIN, VICTOR L.",
+   "committee_id": null,
+   "party": "Independent",
+   "total": 780.67,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 780.67,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "ABIDI, MISAM",
+   "office": "Governor",
+   "district": null,
+   "committee": "ABIDI, MISAM",
+   "committee_id": null,
+   "party": "Independent",
+   "total": 277.8,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 277.8,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "JACKSON, WENDELL",
+   "office": "Governor",
+   "district": null,
+   "committee": "JACKSON, WENDELL",
+   "committee_id": null,
+   "party": "Independent",
+   "total": 137.98,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 137.98,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "LOWE, J. ADAM",
+   "office": "State Senate",
+   "district": "1",
+   "committee": "LOWE, J. ADAM",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 366320.9,
+   "n_contrib": 244,
+   "by_type": {
+    "individuals": 74425.0,
+    "pacs_orgs": 220070.8,
+    "party": 71825.1,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "SENATE REPUBLICAN CAUCUS",
+     "amt": 71825.1
+    },
+    {
+     "n": "JACK - PAC",
+     "amt": 23170.8
+    },
+    {
+     "n": "DAWNPAC",
+     "amt": 17350.0
+    },
+    {
+     "n": "TENNESSEE RPAC",
+     "amt": 6500.0
+    },
+    {
+     "n": "JACK DANIEL'S PAC",
+     "amt": 5500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BEAVERS, DENNIS H.",
+   "office": "State Senate",
+   "district": "1",
+   "committee": "BEAVERS, DENNIS H.",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 20900.0,
+   "n_contrib": 23,
+   "by_type": {
+    "individuals": 12900.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 8000.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "CONGIOLOSO, TERESA D.",
+   "office": "State Senate",
+   "district": "1",
+   "committee": "CONGIOLOSO, TERESA D.",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 14775.0,
+   "n_contrib": 31,
+   "by_type": {
+    "individuals": 8775.0,
+    "pacs_orgs": 6000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "JAY MELADI INC., B&E CONVENIENCE STORE",
+     "amt": 1000.0
+    },
+    {
+     "n": "JAY AMBE MAA INC., DBA WELCOME MARKET",
+     "amt": 1000.0
+    },
+    {
+     "n": "JAY GANESHA INC., DBA FRIENDLY MARKET",
+     "amt": 1000.0
+    },
+    {
+     "n": "JAY LAXMI INC., DBA BELLS SMOKE SHOP",
+     "amt": 1000.0
+    },
+    {
+     "n": "UGTAI MELDI INC., DBA LIQUOR WAREHOUSE",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "HATCHER, TOM",
+   "office": "State Senate",
+   "district": "2",
+   "committee": "HATCHER, TOM",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 86970.2,
+   "n_contrib": 87,
+   "by_type": {
+    "individuals": 13100.0,
+    "pacs_orgs": 73870.2,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "WSWT POLITICAL ACTION COMMITTEE",
+     "amt": 10000.0
+    },
+    {
+     "n": "PB PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "TENNESSEE HIGHWAY CONTRACTORS PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "SPORTS BETTING ALLIANCE",
+     "amt": 2500.0
+    },
+    {
+     "n": "TENNESSEE FIRST",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "CROWE, RUSTY",
+   "office": "State Senate",
+   "district": "3",
+   "committee": "CROWE, RUSTY",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 292095.2,
+   "n_contrib": 198,
+   "by_type": {
+    "individuals": 78575.0,
+    "pacs_orgs": 213520.2,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "JACK - PAC",
+     "amt": 17000.0
+    },
+    {
+     "n": "PB PAC",
+     "amt": 13000.0
+    },
+    {
+     "n": "FRIENDS OF BALLAD HEALTH PAC",
+     "amt": 10750.0
+    },
+    {
+     "n": "HCA TRISTAR FUND",
+     "amt": 10000.0
+    },
+    {
+     "n": "DAWNPAC",
+     "amt": 10000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "POHLGEERS, DAN",
+   "office": "State Senate",
+   "district": "3",
+   "committee": "POHLGEERS, DAN",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 144270.0,
+   "n_contrib": 94,
+   "by_type": {
+    "individuals": 61770.0,
+    "pacs_orgs": 82500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "HIGHLANDS PHYSICIANS PAC",
+     "amt": 30800.0
+    },
+    {
+     "n": "KARING HEARTS PAC",
+     "amt": 30000.0
+    },
+    {
+     "n": "RED TENNESSEE PAC",
+     "amt": 14000.0
+    },
+    {
+     "n": "DANNY HERMAN TRUCKING INC",
+     "amt": 1900.0
+    },
+    {
+     "n": "INTEGRATED HEALTH CONCEPTS OF BRISTOL",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "HARSHBARGER, ROBERT",
+   "office": "State Senate",
+   "district": "4",
+   "committee": "HARSHBARGER, ROBERT",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 85018.23,
+   "n_contrib": 68,
+   "by_type": {
+    "individuals": 1798.03,
+    "pacs_orgs": 83220.2,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE ROOTS",
+     "amt": 5000.0
+    },
+    {
+     "n": "BUILD TN HOUSING PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "BLUE CROSS BLUE SHIELD OF TN PAC",
+     "amt": 3500.0
+    },
+    {
+     "n": "HOUSING INDUSTRY PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "MARSHA PAC",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MATLOCK, JIMMY",
+   "office": "State Senate",
+   "district": "5",
+   "committee": "MATLOCK, JIMMY",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 353410.14,
+   "n_contrib": 220,
+   "by_type": {
+    "individuals": 81821.32,
+    "pacs_orgs": 164650.0,
+    "party": 106938.82,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE SENATE REPUBLICAN CAUCUS",
+     "amt": 106938.82
+    },
+    {
+     "n": "JACK - PAC",
+     "amt": 27500.0
+    },
+    {
+     "n": "PB PAC",
+     "amt": 12500.0
+    },
+    {
+     "n": "DAWNPAC",
+     "amt": 10000.0
+    },
+    {
+     "n": "MCPAC",
+     "amt": 10000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MCNALLY, RANDY",
+   "office": "State Senate",
+   "district": "5",
+   "committee": "MCNALLY, RANDY",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 80050.0,
+   "n_contrib": 27,
+   "by_type": {
+    "individuals": 250.0,
+    "pacs_orgs": 79800.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE RPAC",
+     "amt": 10000.0
+    },
+    {
+     "n": "TOTAL WINE POLITICAL ACTION COMMITTEE",
+     "amt": 10000.0
+    },
+    {
+     "n": "TENNESSEE HIGHWAY CONTRACTORS PAC",
+     "amt": 10000.0
+    },
+    {
+     "n": "AMAZON.COM SERVICES LLC",
+     "amt": 5000.0
+    },
+    {
+     "n": "TENNESSEE HOSPITALITY AND TOURISM - PAC",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MILLER, DAVID",
+   "office": "State Senate",
+   "district": "5",
+   "committee": "MILLER, DAVID",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 18150.0,
+   "n_contrib": 42,
+   "by_type": {
+    "individuals": 10100.0,
+    "pacs_orgs": 2000.0,
+    "party": 1550.0,
+    "self": 4500.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "HOLD THE LINE PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "ANDERSON COUNTY DEMOCRATIC WOMEN'S CLUB",
+     "amt": 700.0
+    },
+    {
+     "n": "LOUDON COUNTY DEMOCRATIC PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "DEMOCRATIC WOMEN OF KNOXVILLE",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MASSEY, REBECCA DUNCAN",
+   "office": "State Senate",
+   "district": "6",
+   "committee": "MASSEY, REBECCA DUNCAN",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 97713.0,
+   "n_contrib": 73,
+   "by_type": {
+    "individuals": 3500.0,
+    "pacs_orgs": 94213.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "CONCERNED AUTOMOTIVE RETAILERS PAC",
+     "amt": 5500.0
+    },
+    {
+     "n": "TENNESSEE TRUCK PAC",
+     "amt": 5500.0
+    },
+    {
+     "n": "TENNESSEE OIL MARKETERS PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "TENNESSEE HIGHWAY CONTRACTORS PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "TENNESSEE BANKERS ASSN PAC",
+     "amt": 4000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BRIGGS, RICHARD",
+   "office": "State Senate",
+   "district": "7",
+   "committee": "BRIGGS, RICHARD",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 386877.28,
+   "n_contrib": 249,
+   "by_type": {
+    "individuals": 74973.45,
+    "pacs_orgs": 311903.83,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "JACK - PAC",
+     "amt": 30400.0
+    },
+    {
+     "n": "WSWT POLITICAL ACTION COMMITTEE",
+     "amt": 10000.0
+    },
+    {
+     "n": "DAWNPAC",
+     "amt": 10000.0
+    },
+    {
+     "n": "TENNESSEE RPAC",
+     "amt": 9000.0
+    },
+    {
+     "n": "JACK DANIEL'S PAC",
+     "amt": 8500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MORRELL, KENT A.",
+   "office": "State Senate",
+   "district": "7",
+   "committee": "MORRELL, KENT A.",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 46643.95,
+   "n_contrib": 111,
+   "by_type": {
+    "individuals": 39969.64,
+    "pacs_orgs": 6674.31,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "DE-FLOCK TENN PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "KNOX LIBERTY ORGANIZATION",
+     "amt": 850.0
+    },
+    {
+     "n": "WIND CONSULTING",
+     "amt": 783.33
+    },
+    {
+     "n": "ELECT STEVE HALL",
+     "amt": 540.98
+    },
+    {
+     "n": "MELODY WATTS CAMPAIGN",
+     "amt": 350.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "LANGAN, BRYAN",
+   "office": "State Senate",
+   "district": "7",
+   "committee": "LANGAN, BRYAN",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 3047.65,
+   "n_contrib": 64,
+   "by_type": {
+    "individuals": 2797.65,
+    "pacs_orgs": 0.0,
+    "party": 250.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "DEMOCRATIC WOMEN OF KNOXVILLE",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "SEAL, JESSIE",
+   "office": "State Senate",
+   "district": "8",
+   "committee": "SEAL, JESSIE",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 64107.0,
+   "n_contrib": 61,
+   "by_type": {
+    "individuals": 5700.0,
+    "pacs_orgs": 58407.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "BUILD TN HOUSING PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "WSWT POLITICAL ACTION COMMITTEE",
+     "amt": 5000.0
+    },
+    {
+     "n": "FAISON FREEDOM PAC",
+     "amt": 3857.0
+    },
+    {
+     "n": "HOUSING INDUSTRY PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "TENNESSEE HIGHWAY CONTRACTORS PAC",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "SOUTHERLAND, STEVE",
+   "office": "State Senate",
+   "district": "9",
+   "committee": "SOUTHERLAND, STEVE",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 108256.02,
+   "n_contrib": 82,
+   "by_type": {
+    "individuals": 2000.0,
+    "pacs_orgs": 106149.42,
+    "party": 0.0,
+    "self": 106.6,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "STATE OF TN (MILEAGE REIMBURSEMENT)",
+     "amt": 18108.76
+    },
+    {
+     "n": "BLUE CROSS BLUE SHIELD OF TN PAC",
+     "amt": 12500.0
+    },
+    {
+     "n": "CVS HEALTH",
+     "amt": 5000.0
+    },
+    {
+     "n": "DAWNPAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "CIGNA CORPORATION EMPLOYEE PAC",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "GARDENHIRE, TODD",
+   "office": "State Senate",
+   "district": "10",
+   "committee": "GARDENHIRE, TODD",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 67650.0,
+   "n_contrib": 56,
+   "by_type": {
+    "individuals": 7350.0,
+    "pacs_orgs": 60300.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "WSWT POLITICAL ACTION COMMITTEE",
+     "amt": 5000.0
+    },
+    {
+     "n": "TOTAL WINE POLITICAL ACTION COMMITTEE",
+     "amt": 5000.0
+    },
+    {
+     "n": "TN VALLEY WATER ALLIANCE",
+     "amt": 2500.0
+    },
+    {
+     "n": "AMAZON.COM SERVICES LLC",
+     "amt": 2500.0
+    },
+    {
+     "n": "THE BIPARTISAN NETWORK PAC",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "WATSON, BO",
+   "office": "State Senate",
+   "district": "11",
+   "committee": "WATSON, BO",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 401803.51,
+   "n_contrib": 348,
+   "by_type": {
+    "individuals": 166443.78,
+    "pacs_orgs": 235359.73,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "HCA TRISTAR FUND",
+     "amt": 20000.0
+    },
+    {
+     "n": "BLUE CROSS BLUE SHIELD OF TN PAC",
+     "amt": 12500.0
+    },
+    {
+     "n": "TENNESSEE HIGHWAY CONTRACTORS PAC",
+     "amt": 10000.0
+    },
+    {
+     "n": "TENNESSEE OIL MARKETERS PAC",
+     "amt": 10000.0
+    },
+    {
+     "n": "MARSHA PAC",
+     "amt": 10000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "ROBERTS, TIM",
+   "office": "State Senate",
+   "district": "11",
+   "committee": "ROBERTS, TIM",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 5702.76,
+   "n_contrib": 22,
+   "by_type": {
+    "individuals": 3740.33,
+    "pacs_orgs": 1766.08,
+    "party": 0.0,
+    "self": 196.35,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "EVERY STATE BLUE",
+     "amt": 1566.08
+    },
+    {
+     "n": "BLUE SKY RESTAURANT GROUP, LLC",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "YAGER, KEN",
+   "office": "State Senate",
+   "district": "12",
+   "committee": "YAGER, KEN",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 88536.5,
+   "n_contrib": 88,
+   "by_type": {
+    "individuals": 18189.7,
+    "pacs_orgs": 70346.8,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE HIGHWAY CONTRACTORS PAC",
+     "amt": 7500.0
+    },
+    {
+     "n": "AMAZON.COM SERVICES LLC",
+     "amt": 3500.0
+    },
+    {
+     "n": "ENERGYSOLUTIONS INC.",
+     "amt": 3000.0
+    },
+    {
+     "n": "TENNESSEE BANKERS ASSN PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "CIGNA CORPORATION EMPLOYEE PAC",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "WHITE, DAWN",
+   "office": "State Senate",
+   "district": "13",
+   "committee": "WHITE, DAWN",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 239820.2,
+   "n_contrib": 153,
+   "by_type": {
+    "individuals": 30100.0,
+    "pacs_orgs": 207820.2,
+    "party": 0.0,
+    "self": 1900.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "JACK - PAC",
+     "amt": 20400.0
+    },
+    {
+     "n": "WSWT POLITICAL ACTION COMMITTEE",
+     "amt": 11000.0
+    },
+    {
+     "n": "TENNESSEE RPAC",
+     "amt": 6500.0
+    },
+    {
+     "n": "MIDDLE TENNESSEE BUSINESS LEADERS FOR COMMON SENSE",
+     "amt": 6000.0
+    },
+    {
+     "n": "HCA TRISTAR FUND",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "WYNN, ANGELA",
+   "office": "State Senate",
+   "district": "13",
+   "committee": "WYNN, ANGELA",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 13446.92,
+   "n_contrib": 64,
+   "by_type": {
+    "individuals": 11382.06,
+    "pacs_orgs": 0.0,
+    "party": 1838.86,
+    "self": 226.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "SENATE DEMOCRATIC CAUCUS",
+     "amt": 1454.66
+    },
+    {
+     "n": "RUTHERFORD COUNTY DEMOCRATIC WOMEN",
+     "amt": 384.2
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "REEVES, WILLIAM S.",
+   "office": "State Senate",
+   "district": "14",
+   "committee": "REEVES, WILLIAM S.",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 195570.2,
+   "n_contrib": 164,
+   "by_type": {
+    "individuals": 34550.0,
+    "pacs_orgs": 161020.2,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "HCA TRISTAR FUND",
+     "amt": 10000.0
+    },
+    {
+     "n": "TENNESSEE ACTION COMMITTEE FOR RURAL ELECTRIFICATION",
+     "amt": 5000.0
+    },
+    {
+     "n": "TENNESSEE BANKERS ASSN PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "AMAZON.COM SERVICES LLC",
+     "amt": 3500.0
+    },
+    {
+     "n": "ASSOCIATED BUILDERS AND CONTRACTORS, INC. PAC",
+     "amt": 3000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BAILEY, PAUL",
+   "office": "State Senate",
+   "district": "15",
+   "committee": "BAILEY, PAUL",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 422615.0,
+   "n_contrib": 293,
+   "by_type": {
+    "individuals": 165465.0,
+    "pacs_orgs": 256650.0,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "BLUE CROSS BLUE SHIELD OF TN PAC",
+     "amt": 25000.0
+    },
+    {
+     "n": "TENNESSEE BANKERS ASSN PAC",
+     "amt": 18000.0
+    },
+    {
+     "n": "WSWT POLITICAL ACTION COMMITTEE",
+     "amt": 10000.0
+    },
+    {
+     "n": "CIGNA CORPORATION EMPLOYEE PAC",
+     "amt": 8000.0
+    },
+    {
+     "n": "TENNESSEE HIGHWAY CONTRACTORS PAC",
+     "amt": 7500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "STRODE, TRENTON",
+   "office": "State Senate",
+   "district": "15",
+   "committee": "STRODE, TRENTON",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 7158.62,
+   "n_contrib": 49,
+   "by_type": {
+    "individuals": 3726.03,
+    "pacs_orgs": 3432.59,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "BLUE TENNESSEE",
+     "amt": 2432.59
+    },
+    {
+     "n": "UAW",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BOWLING, JANICE",
+   "office": "State Senate",
+   "district": "16",
+   "committee": "BOWLING, JANICE",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 9750.0,
+   "n_contrib": 9,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 9750.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "BUILD TN HOUSING PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "LAWYERS INVOLVED FOR TN",
+     "amt": 2000.0
+    },
+    {
+     "n": "TENNESSEE RPAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "TENNESSEE TELPAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "HOUSING INDUSTRY PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "PODY, MARK",
+   "office": "State Senate",
+   "district": "17",
+   "committee": "PODY, MARK",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 602210.81,
+   "n_contrib": 482,
+   "by_type": {
+    "individuals": 262751.43,
+    "pacs_orgs": 241220.2,
+    "party": 98239.18,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE SENATE REPUBLICAN CAUCUS",
+     "amt": 95739.18
+    },
+    {
+     "n": "JACK - PAC",
+     "amt": 20400.0
+    },
+    {
+     "n": "PB PAC",
+     "amt": 12500.0
+    },
+    {
+     "n": "TENNESSEE BANKERS ASSN PAC",
+     "amt": 11000.0
+    },
+    {
+     "n": "FRIENDS OF POLICE PAC",
+     "amt": 10000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "PATRICK-WRIGHT, LINDSEY",
+   "office": "State Senate",
+   "district": "17",
+   "committee": "PATRICK-WRIGHT, LINDSEY",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 122816.37,
+   "n_contrib": 964,
+   "by_type": {
+    "individuals": 102066.37,
+    "pacs_orgs": 3500.0,
+    "party": 17250.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "WILSON COUNTY DEMOCRATIC PARTY",
+     "amt": 12000.0
+    },
+    {
+     "n": "SENATE DEMOCRATIC CAUCUS",
+     "amt": 2500.0
+    },
+    {
+     "n": "TENNESSEE STATE UAW PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "DAVIDSON COUNTY YOUNG DEMOCRATS",
+     "amt": 1750.0
+    },
+    {
+     "n": "SERVICE EMPLOYEES LOCAL 205 COPE ACCT.",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BAKER, BUTCH",
+   "office": "State Senate",
+   "district": "17",
+   "committee": "BAKER, BUTCH",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 61500.0,
+   "n_contrib": 115,
+   "by_type": {
+    "individuals": 61500.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "COCHRAN, JONI",
+   "office": "State Senate",
+   "district": "17",
+   "committee": "COCHRAN, JONI",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 28966.23,
+   "n_contrib": 281,
+   "by_type": {
+    "individuals": 28866.23,
+    "pacs_orgs": 100.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "LYNCH TREE SERVICE",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "HAILE, FERRELL",
+   "office": "State Senate",
+   "district": "18",
+   "committee": "HAILE, FERRELL",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 125269.8,
+   "n_contrib": 145,
+   "by_type": {
+    "individuals": 28024.6,
+    "pacs_orgs": 97245.2,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "WSWT POLITICAL ACTION COMMITTEE",
+     "amt": 10000.0
+    },
+    {
+     "n": "TENNESSEE HIGHWAY CONTRACTORS PAC",
+     "amt": 7500.0
+    },
+    {
+     "n": "BLUE CROSS BLUE SHIELD OF TN PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "AMAZON.COM SERVICES LLC",
+     "amt": 5000.0
+    },
+    {
+     "n": "MIDDLE TENNESSEE BUSINESS LEADERS FOR COMMON SENSE",
+     "amt": 3000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "OLIVER, CHARLANE",
+   "office": "State Senate",
+   "district": "19",
+   "committee": "OLIVER, CHARLANE",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 161858.74,
+   "n_contrib": 1494,
+   "by_type": {
+    "individuals": 141681.54,
+    "pacs_orgs": 19760.0,
+    "party": 300.0,
+    "self": 117.2,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "THE EQUITY ALLIANCE FUND PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "TENNESSEE STATE COUNCIL - SEIU",
+     "amt": 4000.0
+    },
+    {
+     "n": "MARCH ON PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "TENNESSEE DENTAL PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "MIDDLE TENNESSEE BUSINESS LEADERS FOR COMMON SENSE",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "CAMPBELL, HEIDI",
+   "office": "State Senate",
+   "district": "20",
+   "committee": "CAMPBELL, HEIDI",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 68120.0,
+   "n_contrib": 581,
+   "by_type": {
+    "individuals": 52120.0,
+    "pacs_orgs": 16000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE HIGHWAY CONTRACTORS PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "AMAZON.COM SERVICES LLC",
+     "amt": 1500.0
+    },
+    {
+     "n": "HCA TRISTAR FUND",
+     "amt": 1500.0
+    },
+    {
+     "n": "TOMPAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "TENNESSEE RPAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "YARBRO, JEFF",
+   "office": "State Senate",
+   "district": "21",
+   "committee": "YARBRO, JEFF",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 70355.0,
+   "n_contrib": 70,
+   "by_type": {
+    "individuals": 1105.0,
+    "pacs_orgs": 69250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "AMAZON.COM SERVICES LLC",
+     "amt": 10000.0
+    },
+    {
+     "n": "TOTAL WINE POLITICAL ACTION COMMITTEE",
+     "amt": 3000.0
+    },
+    {
+     "n": "TENNESSEE RPAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "HCA TRISTAR FUND",
+     "amt": 2500.0
+    },
+    {
+     "n": "BLUE CROSS BLUE SHIELD OF TN PAC",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "DOCKERY, RUEBEN",
+   "office": "State Senate",
+   "district": "21",
+   "committee": "DOCKERY, RUEBEN",
+   "committee_id": null,
+   "party": "Independent",
+   "total": 12733.44,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 12733.44,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE COALITION OF INDEPENDENT VOTERS PAC",
+     "amt": 12733.44
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "POWERS, BILL",
+   "office": "State Senate",
+   "district": "22",
+   "committee": "POWERS, BILL",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 106150.0,
+   "n_contrib": 86,
+   "by_type": {
+    "individuals": 2000.0,
+    "pacs_orgs": 104150.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE BANKERS ASSN PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "DAWNPAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "TN ADVANCE FINANCIAL PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "TENNESSEE HIGHWAY CONTRACTORS PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "WHOLESALERS ASSN PAC",
+     "amt": 3500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "ROBERTS, KERRY",
+   "office": "State Senate",
+   "district": "23",
+   "committee": "ROBERTS, KERRY",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 96800.0,
+   "n_contrib": 63,
+   "by_type": {
+    "individuals": 7400.0,
+    "pacs_orgs": 89400.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "JACK - PAC",
+     "amt": 20400.0
+    },
+    {
+     "n": "WSWT POLITICAL ACTION COMMITTEE",
+     "amt": 5000.0
+    },
+    {
+     "n": "JACK DANIEL'S PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "HCA TRISTAR FUND",
+     "amt": 5000.0
+    },
+    {
+     "n": "DAWNPAC",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "STEVENS, JOHN",
+   "office": "State Senate",
+   "district": "24",
+   "committee": "STEVENS, JOHN",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 145198.8,
+   "n_contrib": 101,
+   "by_type": {
+    "individuals": 4300.0,
+    "pacs_orgs": 140898.8,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "BLUE CROSS BLUE SHIELD OF TN PAC",
+     "amt": 15000.0
+    },
+    {
+     "n": "INSURORS OF TN PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "GLOBAL MEDICAL RESPONSE INC.",
+     "amt": 5000.0
+    },
+    {
+     "n": "TENNESSEE BANKERS ASSN PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "UNITEDHEALTH GROUP INC.",
+     "amt": 4000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JACKSON, EDWARD S.",
+   "office": "State Senate",
+   "district": "25",
+   "committee": "JACKSON, EDWARD S.",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 97320.2,
+   "n_contrib": 80,
+   "by_type": {
+    "individuals": 5600.0,
+    "pacs_orgs": 91720.2,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "PB PAC",
+     "amt": 8500.0
+    },
+    {
+     "n": "JACK - PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "WSWT POLITICAL ACTION COMMITTEE",
+     "amt": 5000.0
+    },
+    {
+     "n": "DAWNPAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "AMAZON.COM SERVICES LLC",
+     "amt": 3500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "WALLEY, PAGE",
+   "office": "State Senate",
+   "district": "26",
+   "committee": "WALLEY, PAGE",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 109250.0,
+   "n_contrib": 81,
+   "by_type": {
+    "individuals": 1500.0,
+    "pacs_orgs": 107750.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "WSWT POLITICAL ACTION COMMITTEE",
+     "amt": 10000.0
+    },
+    {
+     "n": "TENNESSEE ROOTS",
+     "amt": 5000.0
+    },
+    {
+     "n": "SPORTS BETTING ALLIANCE",
+     "amt": 5000.0
+    },
+    {
+     "n": "TENNESSEE WINE & SPIRITS RETAILERS GOOD GOV'T FUND",
+     "amt": 5000.0
+    },
+    {
+     "n": "TOTAL WINE POLITICAL ACTION COMMITTEE",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JOHNSON, JACK",
+   "office": "State Senate",
+   "district": "27",
+   "committee": "JOHNSON, JACK",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 728169.34,
+   "n_contrib": 1024,
+   "by_type": {
+    "individuals": 388572.7,
+    "pacs_orgs": 339596.64,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TOTAL WINE POLITICAL ACTION COMMITTEE",
+     "amt": 14000.0
+    },
+    {
+     "n": "MARSHA PAC",
+     "amt": 10000.0
+    },
+    {
+     "n": "TRACTOR SUPPLY COMPANY POLITICAL ACTION COMMITTEE",
+     "amt": 10000.0
+    },
+    {
+     "n": "CHS/COMMUNITY HEALTH SYSTEMS, INC.",
+     "amt": 10000.0
+    },
+    {
+     "n": "BRIGHTSTAR GLOBAL SOLUTIONS CORPORATION PAC - TN",
+     "amt": 10000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "HUMBLE, GARY",
+   "office": "State Senate",
+   "district": "27",
+   "committee": "HUMBLE, GARY",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 53641.33,
+   "n_contrib": 143,
+   "by_type": {
+    "individuals": 53341.33,
+    "pacs_orgs": 200.0,
+    "party": 0.0,
+    "self": 100.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "EL MASON RESTAURANT",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "HARDY, DAVID",
+   "office": "State Senate",
+   "district": "27",
+   "committee": "HARDY, DAVID",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 10586.92,
+   "n_contrib": 168,
+   "by_type": {
+    "individuals": 7399.51,
+    "pacs_orgs": 250.0,
+    "party": 1250.0,
+    "self": 1687.41,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "WILLIAMSON COUNTY DEMOCRATIC PARTY",
+     "amt": 1250.0
+    },
+    {
+     "n": "READY PAC",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "HENSLEY, JOEY",
+   "office": "State Senate",
+   "district": "28",
+   "committee": "HENSLEY, JOEY",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 35520.2,
+   "n_contrib": 33,
+   "by_type": {
+    "individuals": 4000.0,
+    "pacs_orgs": 30520.2,
+    "party": 1000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE MEDICAL ASSOCIATIONS PAC (TMA PAC)",
+     "amt": 4000.0
+    },
+    {
+     "n": "HCA TRISTAR FUND",
+     "amt": 2000.0
+    },
+    {
+     "n": "TENNESSEE ASSN OF NURSE ANESTHETISTS PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "TENNESSEE RPAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "TENNESSEE OPTOMETRISTS PAC",
+     "amt": 1020.2
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "AKBARI, RAUMESH",
+   "office": "State Senate",
+   "district": "29",
+   "committee": "AKBARI, RAUMESH",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 5500.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 500.0,
+    "pacs_orgs": 5000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "BLUE CROSS BLUE SHIELD OF TN PAC",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "KYLE, SARA P.",
+   "office": "State Senate",
+   "district": "30",
+   "committee": "KYLE, SARA P.",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 34400.0,
+   "n_contrib": 29,
+   "by_type": {
+    "individuals": 200.0,
+    "pacs_orgs": 34200.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "WSWT POLITICAL ACTION COMMITTEE",
+     "amt": 7000.0
+    },
+    {
+     "n": "SPORTS BETTING ALLIANCE",
+     "amt": 2500.0
+    },
+    {
+     "n": "TOTAL WINE POLITICAL ACTION COMMITTEE",
+     "amt": 2500.0
+    },
+    {
+     "n": "AMAZON.COM SERVICES LLC",
+     "amt": 1500.0
+    },
+    {
+     "n": "TENNESSEE RPAC",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "TAYLOR, BRENT",
+   "office": "State Senate",
+   "district": "31",
+   "committee": "TAYLOR, BRENT",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 444851.79,
+   "n_contrib": 406,
+   "by_type": {
+    "individuals": 217560.0,
+    "pacs_orgs": 227041.79,
+    "party": 250.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "JACK - PAC",
+     "amt": 21746.79
+    },
+    {
+     "n": "MARSHA PAC",
+     "amt": 10000.0
+    },
+    {
+     "n": "HCA TRISTAR FUND",
+     "amt": 10000.0
+    },
+    {
+     "n": "BLUE CROSS BLUE SHIELD OF TN PAC",
+     "amt": 7500.0
+    },
+    {
+     "n": "TENNESSEE BANKERS ASSN PAC",
+     "amt": 6000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "WEATHERSPOON, DAVID",
+   "office": "State Senate",
+   "district": "31",
+   "committee": "WEATHERSPOON, DAVID",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 114653.09,
+   "n_contrib": 522,
+   "by_type": {
+    "individuals": 106003.09,
+    "pacs_orgs": 6400.0,
+    "party": 1500.0,
+    "self": 750.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "FUTURE901",
+     "amt": 2000.0
+    },
+    {
+     "n": "SENATE DEMOCRATIC CAUCUS",
+     "amt": 1500.0
+    },
+    {
+     "n": "MEMPHIS BUILDING TRADES POLITICAL FUND",
+     "amt": 1000.0
+    },
+    {
+     "n": "FRIENDS OF AC WHARTON",
+     "amt": 500.0
+    },
+    {
+     "n": "FRIENDS OF AMBER HUETT-GARCIA",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "ROSE, PAUL",
+   "office": "State Senate",
+   "district": "32",
+   "committee": "ROSE, PAUL",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 36605.0,
+   "n_contrib": 38,
+   "by_type": {
+    "individuals": 2000.0,
+    "pacs_orgs": 34605.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "HOUSING INDUSTRY PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "TENNESSEE HIGHWAY CONTRACTORS PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "WEST TENN. ABC",
+     "amt": 2000.0
+    },
+    {
+     "n": "HCA TRISTAR FUND",
+     "amt": 2000.0
+    },
+    {
+     "n": "COMMUNITY MENTAL HEALTH COMMITTEE PAC",
+     "amt": 1750.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "LAMAR, LONDON",
+   "office": "State Senate",
+   "district": "33",
+   "committee": "LAMAR, LONDON",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 88607.12,
+   "n_contrib": 117,
+   "by_type": {
+    "individuals": 12955.0,
+    "pacs_orgs": 71400.0,
+    "party": 487.22,
+    "self": 3764.9,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "WSWT POLITICAL ACTION COMMITTEE",
+     "amt": 5000.0
+    },
+    {
+     "n": "FRIENDS OF THA",
+     "amt": 5000.0
+    },
+    {
+     "n": "TOTAL WINE POLITICAL ACTION COMMITTEE",
+     "amt": 4000.0
+    },
+    {
+     "n": "TENNESSEE MEDICAL ASSOCIATIONS PAC (TMA PAC)",
+     "amt": 3500.0
+    },
+    {
+     "n": "TENNESSEE RPAC",
+     "amt": 3000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "CRAWFORD, JOHN",
+   "office": "State House",
+   "district": "1",
+   "committee": "CRAWFORD, JOHN",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 164796.61,
+   "n_contrib": 131,
+   "by_type": {
+    "individuals": 5930.0,
+    "pacs_orgs": 158650.0,
+    "party": 216.61,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE WINE & SPIRITS RETAILERS GOOD GOV'T FUND",
+     "amt": 7500.0
+    },
+    {
+     "n": "TENNESSEE FIRST",
+     "amt": 7500.0
+    },
+    {
+     "n": "GO NETN PAC",
+     "amt": 6500.0
+    },
+    {
+     "n": "TENNESSEE HOSPITALITY AND TOURISM - PAC",
+     "amt": 6500.0
+    },
+    {
+     "n": "TENNESSEE RPAC",
+     "amt": 6000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MEANS, JESSICA",
+   "office": "State House",
+   "district": "1",
+   "committee": "MEANS, JESSICA",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 102543.14,
+   "n_contrib": 271,
+   "by_type": {
+    "individuals": 62563.9,
+    "pacs_orgs": 37913.99,
+    "party": 979.05,
+    "self": 1086.2,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "WSWT POLITICAL ACTION COMMITTEE",
+     "amt": 5000.0
+    },
+    {
+     "n": "MARSHA PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "CAM PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "JCB PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "TIM PAC",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "STIDHAM, GARY",
+   "office": "State House",
+   "district": "2",
+   "committee": "STIDHAM, GARY",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 35550.0,
+   "n_contrib": 54,
+   "by_type": {
+    "individuals": 11300.0,
+    "pacs_orgs": 23500.0,
+    "party": 750.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE MANUFACTURED HOUSING ASSN PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "LAMBERTH PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "CAM PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "WSWT POLITICAL ACTION COMMITTEE",
+     "amt": 2000.0
+    },
+    {
+     "n": "JCB PAC",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "HILL, TIMOTHY",
+   "office": "State House",
+   "district": "3",
+   "committee": "HILL, TIMOTHY",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 87365.86,
+   "n_contrib": 91,
+   "by_type": {
+    "individuals": 3400.0,
+    "pacs_orgs": 83520.2,
+    "party": 445.66,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE EMPLOYEES ACTION MOVEMENT",
+     "amt": 8000.0
+    },
+    {
+     "n": "HCA TRISTAR FUND",
+     "amt": 7500.0
+    },
+    {
+     "n": "TENNESSEE BANKERS ASSN PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "TENNESSEE ANESTHESIOLOGISTS PAC",
+     "amt": 3500.0
+    },
+    {
+     "n": "TENNESSEE HIGHWAY CONTRACTORS PAC",
+     "amt": 3000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "LOVE, LORI",
+   "office": "State House",
+   "district": "3",
+   "committee": "LOVE, LORI",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 2760.79,
+   "n_contrib": 12,
+   "by_type": {
+    "individuals": 2260.79,
+    "pacs_orgs": 0.0,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "SULLIVAN COUNTY DEMOCRATIC PARTY",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JONES, RENEA",
+   "office": "State House",
+   "district": "4",
+   "committee": "JONES, RENEA",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 87150.0,
+   "n_contrib": 113,
+   "by_type": {
+    "individuals": 33700.0,
+    "pacs_orgs": 53450.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE HIGHWAY CONTRACTORS PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "FRIENDS OF THA",
+     "amt": 2500.0
+    },
+    {
+     "n": "THE BIPARTISAN NETWORK PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "TENNESSEE FIRST",
+     "amt": 2000.0
+    },
+    {
+     "n": "BUTLER SNOW GOOD TO GREAT TENNESSEE PAC",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "HAWK, DAVID",
+   "office": "State House",
+   "district": "5",
+   "committee": "HAWK, DAVID",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 90750.0,
+   "n_contrib": 90,
+   "by_type": {
+    "individuals": 7400.0,
+    "pacs_orgs": 83350.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "HCA TRISTAR FUND",
+     "amt": 7500.0
+    },
+    {
+     "n": "TENNESSEE TRUCK PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "TENNESSEE HIGHWAY CONTRACTORS PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "TN ADVANCE FINANCIAL PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "CONCERNED AUTOMOTIVE RETAILERS PAC",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BACON, CATHERINE",
+   "office": "State House",
+   "district": "5",
+   "committee": "BACON, CATHERINE",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 5431.78,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 249.71,
+    "party": 0.0,
+    "self": 5182.07,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "HICKS, TIM",
+   "office": "State House",
+   "district": "6",
+   "committee": "HICKS, TIM",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 69470.2,
+   "n_contrib": 76,
+   "by_type": {
+    "individuals": 1950.0,
+    "pacs_orgs": 67520.2,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "HCA TRISTAR FUND",
+     "amt": 5000.0
+    },
+    {
+     "n": "WSWT POLITICAL ACTION COMMITTEE",
+     "amt": 5000.0
+    },
+    {
+     "n": "TENNESSEE FIRST",
+     "amt": 4000.0
+    },
+    {
+     "n": "TENNESSEE MANUFACTURED HOUSING ASSN PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "AT&T TENNESSEE PAC",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BATT, BRAD",
+   "office": "State House",
+   "district": "6",
+   "committee": "BATT, BRAD",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 2050.0,
+   "n_contrib": 8,
+   "by_type": {
+    "individuals": 1250.0,
+    "pacs_orgs": 0.0,
+    "party": 800.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "DEMOCRATIC PARTY OF WASHINGTON COUNTY",
+     "amt": 800.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BROADWATER, RODGER",
+   "office": "State House",
+   "district": "6",
+   "committee": "BROADWATER, RODGER",
+   "committee_id": null,
+   "party": "Independent",
+   "total": 1104.42,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 105.42,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 999.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "ALEXANDER, REBECCA KEEFAUVER",
+   "office": "State House",
+   "district": "7",
+   "committee": "ALEXANDER, REBECCA KEEFAUVER",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 61308.0,
+   "n_contrib": 71,
+   "by_type": {
+    "individuals": 1650.0,
+    "pacs_orgs": 59658.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "WSWT POLITICAL ACTION COMMITTEE",
+     "amt": 5000.0
+    },
+    {
+     "n": "TENNESSEE MANUFACTURED HOUSING ASSN PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "HOUSING INDUSTRY PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "TENNESSEE HIGHWAY CONTRACTORS PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "BUTLER SNOW GOOD TO GREAT TENNESSEE PAC",
+     "amt": 2550.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "VECCHIA, SARAH JAYNE DELLA",
+   "office": "State House",
+   "district": "7",
+   "committee": "VECCHIA, SARAH JAYNE DELLA",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 4691.0,
+   "n_contrib": 24,
+   "by_type": {
+    "individuals": 3721.0,
+    "pacs_orgs": 150.0,
+    "party": 700.0,
+    "self": 120.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "WASHINGTON COUNTY DEMOCRATIC PARTY",
+     "amt": 700.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "CRISP, TONY JAY",
+   "office": "State House",
+   "district": "8",
+   "committee": "CRISP, TONY JAY",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 149192.56,
+   "n_contrib": 220,
+   "by_type": {
+    "individuals": 105692.56,
+    "pacs_orgs": 43500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "WSWT POLITICAL ACTION COMMITTEE",
+     "amt": 10000.0
+    },
+    {
+     "n": "TENNESSEE EDUC ASSN FUND FOR CHILDREN & PUBLIC EDU",
+     "amt": 10000.0
+    },
+    {
+     "n": "SMITH & WESSON BRANDS, INC PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "TENNESSEE MANUFACTURED HOUSING ASSN PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "FRATERNAL ORDER OF POLICE TN STATE LODGE",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "HENDERSON, JORDAN",
+   "office": "State House",
+   "district": "8",
+   "committee": "HENDERSON, JORDAN",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 79918.77,
+   "n_contrib": 214,
+   "by_type": {
+    "individuals": 38874.63,
+    "pacs_orgs": 40125.0,
+    "party": 729.05,
+    "self": 190.09,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEANS FOR STUDENT SUCCESS ACTION",
+     "amt": 10000.0
+    },
+    {
+     "n": "WSWT POLITICAL ACTION COMMITTEE",
+     "amt": 5000.0
+    },
+    {
+     "n": "CAM PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "JCB PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "TIM PAC",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MOON, JEROME F.",
+   "office": "State House",
+   "district": "8",
+   "committee": "MOON, JEROME F.",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 24324.25,
+   "n_contrib": 27,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 24025.0,
+    "party": 299.25,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TOTAL WINE POLITICAL ACTION COMMITTEE",
+     "amt": 3000.0
+    },
+    {
+     "n": "TN ADVANCE FINANCIAL PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "ARDA ROC PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "JACK DANIEL'S PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "FRIENDS OF THA",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "TRUDELL, HILARY",
+   "office": "State House",
+   "district": "8",
+   "committee": "TRUDELL, HILARY",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 6815.24,
+   "n_contrib": 22,
+   "by_type": {
+    "individuals": 3569.58,
+    "pacs_orgs": 2935.66,
+    "party": 300.0,
+    "self": 10.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "BLUE TENNESSEE",
+     "amt": 2585.66
+    },
+    {
+     "n": "TRAVER FOR TENNESSEE",
+     "amt": 350.0
+    },
+    {
+     "n": "BLOUNT COUNTY DEMOCRATIC PARTY",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "HICKS, JR., GARY",
+   "office": "State House",
+   "district": "9",
+   "committee": "HICKS, JR., GARY",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 232170.2,
+   "n_contrib": 161,
+   "by_type": {
+    "individuals": 14300.0,
+    "pacs_orgs": 213570.2,
+    "party": 4300.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "WSWT POLITICAL ACTION COMMITTEE",
+     "amt": 10000.0
+    },
+    {
+     "n": "AMAZON.COM SERVICES LLC",
+     "amt": 10000.0
+    },
+    {
+     "n": "AT&T TENNESSEE PAC",
+     "amt": 8000.0
+    },
+    {
+     "n": "HCA TRISTAR FUND",
+     "amt": 7500.0
+    },
+    {
+     "n": "TENNESSEE RPAC",
+     "amt": 6500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "ELDRIDGE, RICK",
+   "office": "State House",
+   "district": "10",
+   "committee": "ELDRIDGE, RICK",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 110099.25,
+   "n_contrib": 72,
+   "by_type": {
+    "individuals": 3250.0,
+    "pacs_orgs": 106550.0,
+    "party": 299.25,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "WSWT POLITICAL ACTION COMMITTEE",
+     "amt": 20000.0
+    },
+    {
+     "n": "TENNESSEE WINE & SPIRITS RETAILERS GOOD GOV'T FUND",
+     "amt": 10000.0
+    },
+    {
+     "n": "JACK DANIEL'S PAC",
+     "amt": 8000.0
+    },
+    {
+     "n": "SPORTS BETTING ALLIANCE",
+     "amt": 7500.0
+    },
+    {
+     "n": "TENNESSEE FIRST",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "FAISON, JEREMY",
+   "office": "State House",
+   "district": "11",
+   "committee": "FAISON, JEREMY",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 110227.04,
+   "n_contrib": 39,
+   "by_type": {
+    "individuals": 1500.0,
+    "pacs_orgs": 48750.0,
+    "party": 0.0,
+    "self": 59977.04,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TOTAL WINE POLITICAL ACTION COMMITTEE",
+     "amt": 10000.0
+    },
+    {
+     "n": "TENNESSEE ROOTS",
+     "amt": 5000.0
+    },
+    {
+     "n": "GLOBAL MEDICAL RESPONSE INC. PAC - TENNESSEE",
+     "amt": 2500.0
+    },
+    {
+     "n": "AMAZON.COM SERVICES LLC",
+     "amt": 2000.0
+    },
+    {
+     "n": "RENAISSANCE LIFE & HEALTH INSURANCE CO. OF AMERICA",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "CODY, KENNY",
+   "office": "State House",
+   "district": "11",
+   "committee": "CODY, KENNY",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 94040.75,
+   "n_contrib": 158,
+   "by_type": {
+    "individuals": 37144.36,
+    "pacs_orgs": 45487.5,
+    "party": 2229.05,
+    "self": 9179.84,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "LAMBERTH PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "WSWT POLITICAL ACTION COMMITTEE",
+     "amt": 5000.0
+    },
+    {
+     "n": "TENNESSEE MANUFACTURED HOUSING ASSN PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "FAISON FREEDOM PAC",
+     "amt": 2537.5
+    },
+    {
+     "n": "CAM PAC",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MCMAHAN, SHEILA",
+   "office": "State House",
+   "district": "11",
+   "committee": "MCMAHAN, SHEILA",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 24748.12,
+   "n_contrib": 342,
+   "by_type": {
+    "individuals": 21846.12,
+    "pacs_orgs": 1935.0,
+    "party": 800.0,
+    "self": 167.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "HAMBLEN CO. DEMOCRAT EXECUTIVE COMMITTEE",
+     "amt": 1150.0
+    },
+    {
+     "n": "JEFFERSON COUNTY DEMOCRATIC PARTY",
+     "amt": 500.0
+    },
+    {
+     "n": "ELA ENTERTAINMENT",
+     "amt": 300.0
+    },
+    {
+     "n": "COCKE COUNTY DEMOCRATIC PARTY",
+     "amt": 300.0
+    },
+    {
+     "n": "HAMBLEN CO FEDERATION OF DEMOCRATI WOMEN",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "FANCHER, JEFFREY CURTIS",
+   "office": "State House",
+   "district": "11",
+   "committee": "FANCHER, JEFFREY CURTIS",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 4350.0,
+   "n_contrib": 9,
+   "by_type": {
+    "individuals": 3350.0,
+    "pacs_orgs": 1000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MORRISTOWN IRON AND METAL",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "ATCHLEY, FRED",
+   "office": "State House",
+   "district": "12",
+   "committee": "ATCHLEY, FRED",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 74028.3,
+   "n_contrib": 106,
+   "by_type": {
+    "individuals": 26900.0,
+    "pacs_orgs": 46600.0,
+    "party": 528.3,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE BANKERS ASSN PAC",
+     "amt": 6000.0
+    },
+    {
+     "n": "TENNESSEE HIGHWAY CONTRACTORS PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "FRIENDS OF THA",
+     "amt": 2000.0
+    },
+    {
+     "n": "SEAGLE LANDSCAPING SUPPLY CO.",
+     "amt": 1800.0
+    },
+    {
+     "n": "RESTORATION HOUSE CROSSOVER CONSTRUCTION",
+     "amt": 1800.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "STEVENS, ROBERT",
+   "office": "State House",
+   "district": "13",
+   "committee": "STEVENS, ROBERT",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 100128.3,
+   "n_contrib": 131,
+   "by_type": {
+    "individuals": 30775.0,
+    "pacs_orgs": 67225.0,
+    "party": 2128.3,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE BANKERS ASSN PAC",
+     "amt": 8000.0
+    },
+    {
+     "n": "LAMBERTH PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "TN ADVANCE FINANCIAL PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "TENNESSEANS FOR STUDENT SUCCESS ACTION",
+     "amt": 3000.0
+    },
+    {
+     "n": "TENNESSEE HIGHWAY CONTRACTORS PAC",
+     "amt": 3000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "WINDROW, BRETT",
+   "office": "State House",
+   "district": "13",
+   "committee": "WINDROW, BRETT",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 35391.47,
+   "n_contrib": 286,
+   "by_type": {
+    "individuals": 30841.47,
+    "pacs_orgs": 4550.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE STATE COUNCIL- SEIU",
+     "amt": 1500.0
+    },
+    {
+     "n": "SOUTHEAST REGIONAL CARPENTERS",
+     "amt": 1000.0
+    },
+    {
+     "n": "UAW REGION 8 STATE CAP COUNCIL",
+     "amt": 500.0
+    },
+    {
+     "n": "READY PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "ZACHARY, JASON",
+   "office": "State House",
+   "district": "14",
+   "committee": "ZACHARY, JASON",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 120186.0,
+   "n_contrib": 106,
+   "by_type": {
+    "individuals": 40530.0,
+    "pacs_orgs": 79656.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "HOUSING INDUSTRY PAC",
+     "amt": 6500.0
+    },
+    {
+     "n": "TENNESSEE RPAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "TENNESSEE REYNOLDS AMERICAN INC. PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "MARSHA PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "CAM PAC",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "HONAKER, LINDSAY YOUNG",
+   "office": "State House",
+   "district": "14",
+   "committee": "HONAKER, LINDSAY YOUNG",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 30339.46,
+   "n_contrib": 153,
+   "by_type": {
+    "individuals": 23731.5,
+    "pacs_orgs": 3615.26,
+    "party": 2992.7,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TN HOUSE DEMOCRATIC CAUCUS",
+     "amt": 2942.7
+    },
+    {
+     "n": "MARCH ON PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "KNOX COUNTY DEMOCRATIC WOMEN'S CLUB",
+     "amt": 50.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MCKENZIE, SAM",
+   "office": "State House",
+   "district": "15",
+   "committee": "MCKENZIE, SAM",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 39030.2,
+   "n_contrib": 78,
+   "by_type": {
+    "individuals": 4860.0,
+    "pacs_orgs": 34170.2,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "HCA TRISTAR FUND",
+     "amt": 3000.0
+    },
+    {
+     "n": "TOTAL WINE POLITICAL ACTION COMMITTEE",
+     "amt": 2500.0
+    },
+    {
+     "n": "AMAZON.COM SERVICES LLC",
+     "amt": 2000.0
+    },
+    {
+     "n": "TENNESSEE PODIATRIC MEDICAL ASSN PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "TENNESSEE MEDICAL ASSOCIATIONS PAC (TMA PAC)",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "CARRINGER, MICHELE",
+   "office": "State House",
+   "district": "16",
+   "committee": "CARRINGER, MICHELE",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 132769.45,
+   "n_contrib": 107,
+   "by_type": {
+    "individuals": 15550.0,
+    "pacs_orgs": 116920.2,
+    "party": 299.25,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "WSWT POLITICAL ACTION COMMITTEE",
+     "amt": 20000.0
+    },
+    {
+     "n": "TENNESSEE WINE & SPIRITS RETAILERS GOOD GOV'T FUND",
+     "amt": 10000.0
+    },
+    {
+     "n": "TENNESSEE FIRST",
+     "amt": 7500.0
+    },
+    {
+     "n": "FRIENDS OF THA",
+     "amt": 7000.0
+    },
+    {
+     "n": "SPORTS BETTING ALLIANCE",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BOLES, ELIZA",
+   "office": "State House",
+   "district": "16",
+   "committee": "BOLES, ELIZA",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 2940.0,
+   "n_contrib": 20,
+   "by_type": {
+    "individuals": 1990.0,
+    "pacs_orgs": 250.0,
+    "party": 700.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "DAVIDSON COUNTY DEMOCRATIC WOMEN GWEN MCFARLAND",
+     "amt": 500.0
+    },
+    {
+     "n": "DEMOCRATIC WOMEN OF KNOXVILLE",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "FARMER, ANDREW ELLIS",
+   "office": "State House",
+   "district": "17",
+   "committee": "FARMER, ANDREW ELLIS",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 67270.2,
+   "n_contrib": 50,
+   "by_type": {
+    "individuals": 1500.0,
+    "pacs_orgs": 65770.2,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE FIRST",
+     "amt": 7500.0
+    },
+    {
+     "n": "TENNESSEE BANKERS ASSN PAC",
+     "amt": 6000.0
+    },
+    {
+     "n": "HCA TRISTAR FUND",
+     "amt": 5000.0
+    },
+    {
+     "n": "AMAZON.COM SERVICES LLC",
+     "amt": 5000.0
+    },
+    {
+     "n": "LAWYERS INVOLVED FOR TN",
+     "amt": 3000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "GOLDBERG, BRYAN",
+   "office": "State House",
+   "district": "18",
+   "committee": "GOLDBERG, BRYAN",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 281006.77,
+   "n_contrib": 4581,
+   "by_type": {
+    "individuals": 182101.09,
+    "pacs_orgs": 11500.35,
+    "party": 87405.33,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "HOUSE DEMOCRATIC CAUCUS",
+     "amt": 77610.33
+    },
+    {
+     "n": "TENNESSEE DEMOCRATIC PARTY",
+     "amt": 8145.0
+    },
+    {
+     "n": "THE PROGRESS FUND",
+     "amt": 5000.0
+    },
+    {
+     "n": "TENNESSEANS FOR CLEAN ENERGY",
+     "amt": 2500.0
+    },
+    {
+     "n": "READY PAC",
+     "amt": 1900.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "DAVIS, ELAINE",
+   "office": "State House",
+   "district": "18",
+   "committee": "DAVIS, ELAINE",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 171013.0,
+   "n_contrib": 192,
+   "by_type": {
+    "individuals": 29170.19,
+    "pacs_orgs": 136566.35,
+    "party": 5276.46,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEANS FOR STUDENT SUCCESS ACTION",
+     "amt": 16000.0
+    },
+    {
+     "n": "LAMBERTH PAC",
+     "amt": 12500.0
+    },
+    {
+     "n": "TENNESSEE BANKERS ASSN PAC",
+     "amt": 8000.0
+    },
+    {
+     "n": "CAM PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "JCB PAC",
+     "amt": 3500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JONES, BRENT",
+   "office": "State House",
+   "district": "18",
+   "committee": "JONES, BRENT",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 76710.0,
+   "n_contrib": 120,
+   "by_type": {
+    "individuals": 74810.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 1900.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "SCHUCHARDT, ELLIOTT J.",
+   "office": "State House",
+   "district": "18",
+   "committee": "SCHUCHARDT, ELLIOTT J.",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 8373.5,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 600.0,
+    "pacs_orgs": 1200.0,
+    "party": 0.0,
+    "self": 6573.5,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "LEADERSHIP INSTITUTE",
+     "amt": 1200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "WRIGHT, DAVE",
+   "office": "State House",
+   "district": "19",
+   "committee": "WRIGHT, DAVE",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 34550.0,
+   "n_contrib": 38,
+   "by_type": {
+    "individuals": 1800.0,
+    "pacs_orgs": 32750.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "HOUSING INDUSTRY PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "WSWT POLITICAL ACTION COMMITTEE",
+     "amt": 3000.0
+    },
+    {
+     "n": "TENNESSEE RPAC",
+     "amt": 2750.0
+    },
+    {
+     "n": "TENNESSEE HIGHWAY CONTRACTORS PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "TOTAL WINE POLITICAL ACTION COMMITTEE",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "FOWLER, JENNY",
+   "office": "State House",
+   "district": "19",
+   "committee": "FOWLER, JENNY",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 18657.36,
+   "n_contrib": 104,
+   "by_type": {
+    "individuals": 17507.36,
+    "pacs_orgs": 400.0,
+    "party": 750.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "DAVIDSON COUNTY DEMOCRATIC WOMEN GWEN MCFARLAND",
+     "amt": 500.0
+    },
+    {
+     "n": "DEMOCRATIC WOMEN OF KNOXVILLE",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "STINNETT, TOMMY L.",
+   "office": "State House",
+   "district": "20",
+   "committee": "STINNETT, TOMMY L.",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 65925.0,
+   "n_contrib": 77,
+   "by_type": {
+    "individuals": 16000.0,
+    "pacs_orgs": 49925.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE BANKERS ASSN PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "TN ADVANCE FINANCIAL PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "BUILD TN HOUSING PAC",
+     "amt": 3500.0
+    },
+    {
+     "n": "HOUSING INDUSTRY PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "TENNESSEE HIGHWAY CONTRACTORS PAC",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "GERTZ, KAREN",
+   "office": "State House",
+   "district": "20",
+   "committee": "GERTZ, KAREN",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 2218.66,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 2218.66,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "BLUE TENNESSEE",
+     "amt": 2218.66
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "RUSSELL, LARRY LOWELL",
+   "office": "State House",
+   "district": "21",
+   "committee": "RUSSELL, LARRY LOWELL",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 95026.83,
+   "n_contrib": 186,
+   "by_type": {
+    "individuals": 18741.23,
+    "pacs_orgs": 76285.6,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "HCA TRISTAR FUND",
+     "amt": 7500.0
+    },
+    {
+     "n": "TENNESSEE BANKERS ASSN PAC",
+     "amt": 6000.0
+    },
+    {
+     "n": "MCPAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "LAWYERS INVOLVED FOR TN",
+     "amt": 4500.0
+    },
+    {
+     "n": "TN ADVANCE FINANCIAL PAC",
+     "amt": 4000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "HOWELL, DAN",
+   "office": "State House",
+   "district": "22",
+   "committee": "HOWELL, DAN",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 148999.25,
+   "n_contrib": 149,
+   "by_type": {
+    "individuals": 41100.0,
+    "pacs_orgs": 107600.0,
+    "party": 299.25,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE TRUCK PAC",
+     "amt": 7500.0
+    },
+    {
+     "n": "TENNESSEE HIGHWAY CONTRACTORS PAC",
+     "amt": 7500.0
+    },
+    {
+     "n": "UNITED PARCEL SERVICE INC. PAC (UPSPAC)",
+     "amt": 5000.0
+    },
+    {
+     "n": "JOHNSON POSS KIRBY GOVERNMENT RELATIONS",
+     "amt": 5000.0
+    },
+    {
+     "n": "D2 PAC, LLC",
+     "amt": 4000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "COCHRAN, MARK",
+   "office": "State House",
+   "district": "23",
+   "committee": "COCHRAN, MARK",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 212122.17,
+   "n_contrib": 239,
+   "by_type": {
+    "individuals": 30434.57,
+    "pacs_orgs": 181641.02,
+    "party": 0.0,
+    "self": 46.58,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MARSHA PAC",
+     "amt": 10000.0
+    },
+    {
+     "n": "LAMBERTH PAC",
+     "amt": 7500.0
+    },
+    {
+     "n": "CAM PAC",
+     "amt": 6000.0
+    },
+    {
+     "n": "TENNESSEE HIGHWAY CONTRACTORS PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "HCA TRISTAR FUND",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BOLTON, WILLIAM",
+   "office": "State House",
+   "district": "23",
+   "committee": "BOLTON, WILLIAM",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 19228.46,
+   "n_contrib": 32,
+   "by_type": {
+    "individuals": 7841.7,
+    "pacs_orgs": 500.0,
+    "party": 0.0,
+    "self": 10886.76,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "BROMWELL, JEREMY",
+   "office": "State House",
+   "district": "23",
+   "committee": "BROMWELL, JEREMY",
+   "committee_id": null,
+   "party": "Independent",
+   "total": 7662.82,
+   "n_contrib": 88,
+   "by_type": {
+    "individuals": 7587.82,
+    "pacs_orgs": 75.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "BLUE MEDIA",
+     "amt": 75.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "RAPER, KEVIN D.",
+   "office": "State House",
+   "district": "24",
+   "committee": "RAPER, KEVIN D.",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 54974.66,
+   "n_contrib": 89,
+   "by_type": {
+    "individuals": 13700.0,
+    "pacs_orgs": 38775.0,
+    "party": 299.25,
+    "self": 2200.41,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE HIGHWAY CONTRACTORS PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "LMH WATERFRONT CONSTRUCTION LLC",
+     "amt": 2500.0
+    },
+    {
+     "n": "TENNESSEE HEALTH CARE ASSN PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "THE BIPARTISAN NETWORK PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "CHATTANOOGA GAS PAC",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JONES, DANIEL F.",
+   "office": "State House",
+   "district": "24",
+   "committee": "JONES, DANIEL F.",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 1450.0,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 150.0,
+    "pacs_orgs": 800.0,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "BRADLEY COUNTY DEMOCRATIC PARTY PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "SEXTON, CAMERON",
+   "office": "State House",
+   "district": "25",
+   "committee": "SEXTON, CAMERON",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 370995.0,
+   "n_contrib": 237,
+   "by_type": {
+    "individuals": 122045.0,
+    "pacs_orgs": 248950.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE HEALTH CARE ASSN PAC",
+     "amt": 20000.0
+    },
+    {
+     "n": "TENNESSEANS FOR STUDENT SUCCESS ACTION",
+     "amt": 10000.0
+    },
+    {
+     "n": "TENNESSEE HIGHWAY CONTRACTORS PAC",
+     "amt": 10000.0
+    },
+    {
+     "n": "FRIENDS OF BALLAD HEALTH PAC",
+     "amt": 10000.0
+    },
+    {
+     "n": "NOBLE EDUCATION INITIATIVE",
+     "amt": 10000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MOWDY, MONICA",
+   "office": "State House",
+   "district": "25",
+   "committee": "MOWDY, MONICA",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 14140.24,
+   "n_contrib": 71,
+   "by_type": {
+    "individuals": 11040.24,
+    "pacs_orgs": 100.0,
+    "party": 1000.0,
+    "self": 2000.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "CUMBERLAND COUNTY DEMOCRATIC PARTY",
+     "amt": 1000.0
+    },
+    {
+     "n": "INSPIRE AND MOTIVATE LLC",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MARTIN, GREG",
+   "office": "State House",
+   "district": "26",
+   "committee": "MARTIN, GREG",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 184923.5,
+   "n_contrib": 184,
+   "by_type": {
+    "individuals": 95650.0,
+    "pacs_orgs": 88745.2,
+    "party": 528.3,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "WSWT POLITICAL ACTION COMMITTEE",
+     "amt": 10000.0
+    },
+    {
+     "n": "TENNESSEE RPAC",
+     "amt": 7500.0
+    },
+    {
+     "n": "TENNESSEE WINE & SPIRITS RETAILERS GOOD GOV'T FUND",
+     "amt": 7500.0
+    },
+    {
+     "n": "TENNESSEE BANKERS ASSN PAC",
+     "amt": 6000.0
+    },
+    {
+     "n": "TENNESSEE FIRST",
+     "amt": 6000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "RENEAU, MICHELE",
+   "office": "State House",
+   "district": "27",
+   "committee": "RENEAU, MICHELE",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 225077.86,
+   "n_contrib": 506,
+   "by_type": {
+    "individuals": 182107.66,
+    "pacs_orgs": 27970.2,
+    "party": 15000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "HAMILTON COUNTY REPUBLICAN PARTY",
+     "amt": 15000.0
+    },
+    {
+     "n": "LAMBERTH PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "CAM PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "CHATTANOOGA GAS PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "SERVICE GROWTH GROUP LLC",
+     "amt": 1900.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "HULLENDER, TONY",
+   "office": "State House",
+   "district": "27",
+   "committee": "HULLENDER, TONY",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 66430.0,
+   "n_contrib": 98,
+   "by_type": {
+    "individuals": 58430.0,
+    "pacs_orgs": 8000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "HAZ-PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "BEVERAGE ASSOCIATION OF TENNESSEE PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "TENNESSEE CHAMBER OF COMMERCE AND INDUSTRY PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "ASSN GENERAL CONTRACTORS - CHATTANOOGA",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "HAKEEM, YUSUF A.",
+   "office": "State House",
+   "district": "28",
+   "committee": "HAKEEM, YUSUF A.",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 40950.0,
+   "n_contrib": 72,
+   "by_type": {
+    "individuals": 9050.0,
+    "pacs_orgs": 31900.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "CREATION CORPORATION",
+     "amt": 2600.0
+    },
+    {
+     "n": "TOTAL WINE POLITICAL ACTION COMMITTEE",
+     "amt": 2500.0
+    },
+    {
+     "n": "HCA TRISTAR FUND",
+     "amt": 2000.0
+    },
+    {
+     "n": "AMAZON.COM SERVICES LLC",
+     "amt": 2000.0
+    },
+    {
+     "n": "CHATTANOOGA GAS PAC",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "VITAL, GREG",
+   "office": "State House",
+   "district": "29",
+   "committee": "VITAL, GREG",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 140328.3,
+   "n_contrib": 163,
+   "by_type": {
+    "individuals": 60550.0,
+    "pacs_orgs": 79250.0,
+    "party": 528.3,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE HIGHWAY CONTRACTORS PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "TENNESSEE ACTION COMMITTEE FOR RURAL ELECTRIFICATION",
+     "amt": 5000.0
+    },
+    {
+     "n": "TENNESSEE FIRST",
+     "amt": 4500.0
+    },
+    {
+     "n": "WOLFTEVER MANAGEMENT LLC",
+     "amt": 3500.0
+    },
+    {
+     "n": "TENNESSEE MANUFACTURED HOUSING ASSN PAC",
+     "amt": 3500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "SCOFIELD, RYAN",
+   "office": "State House",
+   "district": "29",
+   "committee": "SCOFIELD, RYAN",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 1170.3,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 230.21,
+    "pacs_orgs": 940.09,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "BLUE TENNESSEE",
+     "amt": 940.09
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "HELTON-HAYNES, ESTHER",
+   "office": "State House",
+   "district": "30",
+   "committee": "HELTON-HAYNES, ESTHER",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 117848.5,
+   "n_contrib": 123,
+   "by_type": {
+    "individuals": 26800.0,
+    "pacs_orgs": 90520.2,
+    "party": 528.3,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "HCA TRISTAR FUND",
+     "amt": 7500.0
+    },
+    {
+     "n": "FRIENDS OF THA",
+     "amt": 5000.0
+    },
+    {
+     "n": "HAZ-PAC",
+     "amt": 3500.0
+    },
+    {
+     "n": "TENNESSEE PHARMACISTS PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "TENNESSEE DENTAL PAC",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "RYMER, ART",
+   "office": "State House",
+   "district": "30",
+   "committee": "RYMER, ART",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 2436.66,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 2436.66,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "BLUE TENNESSEE",
+     "amt": 2436.66
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "SWAFFORD, ANDREW",
+   "office": "State House",
+   "district": "31",
+   "committee": "SWAFFORD, ANDREW",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 75922.73,
+   "n_contrib": 81,
+   "by_type": {
+    "individuals": 9622.73,
+    "pacs_orgs": 66200.0,
+    "party": 0.0,
+    "self": 100.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEANS FOR STUDENT SUCCESS ACTION",
+     "amt": 15400.0
+    },
+    {
+     "n": "WSWT POLITICAL ACTION COMMITTEE",
+     "amt": 10000.0
+    },
+    {
+     "n": "VITAL MEDICAL TRANSPORT, LLC",
+     "amt": 6200.0
+    },
+    {
+     "n": "LAMBERTH PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "JCB PAC",
+     "amt": 4000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "WOODLEE, MICHAEL",
+   "office": "State House",
+   "district": "31",
+   "committee": "WOODLEE, MICHAEL",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 11716.4,
+   "n_contrib": 61,
+   "by_type": {
+    "individuals": 6157.65,
+    "pacs_orgs": 800.0,
+    "party": 1250.0,
+    "self": 3508.75,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RHEA COUNTY DEMOCRAT PARTY",
+     "amt": 500.0
+    },
+    {
+     "n": "BLEDSOE COUNTY DEMOCRAT PARTY",
+     "amt": 500.0
+    },
+    {
+     "n": "DELTCORP",
+     "amt": 300.0
+    },
+    {
+     "n": "SEQUATCHIE COUNTY DEMOCRAT PARTY",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "TRAVIS, RON",
+   "office": "State House",
+   "district": "31",
+   "committee": "TRAVIS, RON",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 5020.2,
+   "n_contrib": 7,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 5020.2,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "FAST PACE HEALTH",
+     "amt": 1000.0
+    },
+    {
+     "n": "BUILD TN HOUSING PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "TENNESSEE MEDICAL ASSOCIATIONS PAC (TMA PAC)",
+     "amt": 1000.0
+    },
+    {
+     "n": "TENNESSEE OPTOMETRISTS PAC",
+     "amt": 520.2
+    },
+    {
+     "n": "AMAZON.COM SERVICES LLC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MCCAWLEY, HAROLD",
+   "office": "State House",
+   "district": "31",
+   "committee": "MCCAWLEY, HAROLD",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 4089.25,
+   "n_contrib": 7,
+   "by_type": {
+    "individuals": 2089.25,
+    "pacs_orgs": 2000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "WALKER LAND AND AUCTION SVCS LLC",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "NOLAN, KEITH",
+   "office": "State House",
+   "district": "31",
+   "committee": "NOLAN, KEITH",
+   "committee_id": null,
+   "party": "Independent",
+   "total": 191.07,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 191.07,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "STOCKTON, JACK L.",
+   "office": "State House",
+   "district": "32",
+   "committee": "STOCKTON, JACK L.",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 104691.39,
+   "n_contrib": 208,
+   "by_type": {
+    "individuals": 49641.39,
+    "pacs_orgs": 53050.0,
+    "party": 2000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "LAMBERTH PAC",
+     "amt": 10000.0
+    },
+    {
+     "n": "KEYPAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "WSWT POLITICAL ACTION COMMITTEE",
+     "amt": 3000.0
+    },
+    {
+     "n": "FRATERNAL ORDER OF POLICE TN STATE LODGE",
+     "amt": 2500.0
+    },
+    {
+     "n": "CAM PAC",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BROWDER, MELISSA",
+   "office": "State House",
+   "district": "32",
+   "committee": "BROWDER, MELISSA",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 42095.0,
+   "n_contrib": 60,
+   "by_type": {
+    "individuals": 36095.0,
+    "pacs_orgs": 5000.0,
+    "party": 0.0,
+    "self": 1000.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "HAZ-PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "ROAD TO VICTORY PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "PB PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "KEYPAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "SIMPSON, ALI",
+   "office": "State House",
+   "district": "32",
+   "committee": "SIMPSON, ALI",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 16350.0,
+   "n_contrib": 24,
+   "by_type": {
+    "individuals": 14050.0,
+    "pacs_orgs": 0.0,
+    "party": 2300.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "ROANE COUNTY DEMOCRATIC EXECUTIVE COMMITTEE",
+     "amt": 1500.0
+    },
+    {
+     "n": "LOUDON COUNTY DEMOCRATIC PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "ANDERSON COUNTY DEMOCRATIC WOMEN'S CLUB",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "SUAREZ, PAUL",
+   "office": "State House",
+   "district": "32",
+   "committee": "SUAREZ, PAUL",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 2800.0,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 2000.0,
+    "party": 0.0,
+    "self": 800.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "SCARBROUGH, RICK",
+   "office": "State House",
+   "district": "33",
+   "committee": "SCARBROUGH, RICK",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 150527.1,
+   "n_contrib": 192,
+   "by_type": {
+    "individuals": 55127.1,
+    "pacs_orgs": 95400.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE FIRST",
+     "amt": 3500.0
+    },
+    {
+     "n": "TENNESSEE MANUFACTURED HOUSING ASSN PAC",
+     "amt": 3500.0
+    },
+    {
+     "n": "TENNESSEE BANKERS ASSN PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "AMAZON.COM SERVICES LLC",
+     "amt": 3000.0
+    },
+    {
+     "n": "BUTLER SNOW GOOD TO GREAT TENNESSEE PAC",
+     "amt": 3000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BACKUS, ANNE",
+   "office": "State House",
+   "district": "33",
+   "committee": "BACKUS, ANNE",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 25265.21,
+   "n_contrib": 174,
+   "by_type": {
+    "individuals": 22365.21,
+    "pacs_orgs": 0.0,
+    "party": 1300.0,
+    "self": 1600.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "ANDERSON COUNTY DEMOCRATIC WOMEN'S CLUB",
+     "amt": 700.0
+    },
+    {
+     "n": "TENNESSEE FEDERATION OF DEMOCRATIC WOMEN",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MCCAMPBELL, KELLY",
+   "office": "State House",
+   "district": "33",
+   "committee": "MCCAMPBELL, KELLY",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 2632.58,
+   "n_contrib": 28,
+   "by_type": {
+    "individuals": 2632.58,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "RUDD, TIM",
+   "office": "State House",
+   "district": "34",
+   "committee": "RUDD, TIM",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 81388.89,
+   "n_contrib": 117,
+   "by_type": {
+    "individuals": 39975.0,
+    "pacs_orgs": 41313.89,
+    "party": 100.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "LAMBERTH PAC",
+     "amt": 11000.0
+    },
+    {
+     "n": "HCA TRISTAR FUND",
+     "amt": 5000.0
+    },
+    {
+     "n": "HOUSING INDUSTRY PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "GO NETN PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "AUSTIN MAXWELL CAMPAIGN FUND",
+     "amt": 1900.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "FARNSWORTH, OWEN",
+   "office": "State House",
+   "district": "34",
+   "committee": "FARNSWORTH, OWEN",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 5891.65,
+   "n_contrib": 59,
+   "by_type": {
+    "individuals": 4149.95,
+    "pacs_orgs": 1741.7,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "BLUE TENNESSEE",
+     "amt": 1741.7
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "SLATER, WILLIAM",
+   "office": "State House",
+   "district": "35",
+   "committee": "SLATER, WILLIAM",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 122473.29,
+   "n_contrib": 202,
+   "by_type": {
+    "individuals": 64439.0,
+    "pacs_orgs": 58034.29,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "EXCELLENCE IN PUBLIC EDUCATION PAC",
+     "amt": 5250.0
+    },
+    {
+     "n": "CORECIVIC PAC",
+     "amt": 4500.0
+    },
+    {
+     "n": "TENNESSEANS FOR STUDENT SUCCESS ACTION",
+     "amt": 3500.0
+    },
+    {
+     "n": "LAMBERTH PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "TENNESSEE BANKERS ASSN PAC",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BARNES, PHILIP P.",
+   "office": "State House",
+   "district": "35",
+   "committee": "BARNES, PHILIP P.",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 4060.74,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 200.0,
+    "pacs_orgs": 2010.74,
+    "party": 1850.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "BLUE TENNESSEE",
+     "amt": 2010.74
+    },
+    {
+     "n": "TROUSDALE COUNTY DEMOCRATIC PARTY",
+     "amt": 1400.0
+    },
+    {
+     "n": "SUMNER COUNTY DEMOCRATIC PARTY",
+     "amt": 450.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "LOFTIS, LANCE",
+   "office": "State House",
+   "district": "35",
+   "committee": "LOFTIS, LANCE",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 1581.62,
+   "n_contrib": 10,
+   "by_type": {
+    "individuals": 289.5,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 1292.12,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "SMITH, NOAH",
+   "office": "State House",
+   "district": "36",
+   "committee": "SMITH, NOAH",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 146943.0,
+   "n_contrib": 153,
+   "by_type": {
+    "individuals": 80875.0,
+    "pacs_orgs": 65600.0,
+    "party": 468.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE EDUC ASSN FUND FOR CHILDREN & PUBLIC EDU",
+     "amt": 15400.0
+    },
+    {
+     "n": "WSWT POLITICAL ACTION COMMITTEE",
+     "amt": 5000.0
+    },
+    {
+     "n": "TENNESSEE MANUFACTURED HOUSING ASSN PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "AYERS AUCTION & REALTY",
+     "amt": 2900.0
+    },
+    {
+     "n": "CAM PAC",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "POWERS, DENNIS",
+   "office": "State House",
+   "district": "36",
+   "committee": "POWERS, DENNIS",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 140472.7,
+   "n_contrib": 141,
+   "by_type": {
+    "individuals": 14250.0,
+    "pacs_orgs": 122992.7,
+    "party": 1900.0,
+    "self": 1330.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE BANKERS ASSN PAC",
+     "amt": 8000.0
+    },
+    {
+     "n": "TN ADVANCE FINANCIAL PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "MARSHA PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "CAM PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "LAMBERTH PAC",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BAUM, CHARLIE",
+   "office": "State House",
+   "district": "37",
+   "committee": "BAUM, CHARLIE",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 91200.0,
+   "n_contrib": 144,
+   "by_type": {
+    "individuals": 21450.0,
+    "pacs_orgs": 69650.0,
+    "party": 100.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE BANKERS ASSN PAC",
+     "amt": 7000.0
+    },
+    {
+     "n": "HCA TRISTAR FUND",
+     "amt": 5000.0
+    },
+    {
+     "n": "LAWYERS INVOLVED FOR TN",
+     "amt": 4500.0
+    },
+    {
+     "n": "TENNESSEANS FOR STUDENT SUCCESS ACTION",
+     "amt": 3000.0
+    },
+    {
+     "n": "TN ADVANCE FINANCIAL PAC",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "YOUNG, MARY ANN",
+   "office": "State House",
+   "district": "37",
+   "committee": "YOUNG, MARY ANN",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 6151.43,
+   "n_contrib": 76,
+   "by_type": {
+    "individuals": 4686.0,
+    "pacs_orgs": 1265.43,
+    "party": 200.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "BLUE TENNESSEE",
+     "amt": 855.66
+    },
+    {
+     "n": "RUTHERFORD COUNTY DEMOCRATIC WOMEN",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "TREGO, MARLAYNA",
+   "office": "State House",
+   "district": "37",
+   "committee": "TREGO, MARLAYNA",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 3700.0,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 150.0,
+    "pacs_orgs": 2550.0,
+    "party": 0.0,
+    "self": 1000.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "GROUP EFFORT OF TN",
+     "amt": 1900.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "KEISLING, KELLY",
+   "office": "State House",
+   "district": "38",
+   "committee": "KEISLING, KELLY",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 73366.61,
+   "n_contrib": 89,
+   "by_type": {
+    "individuals": 11650.0,
+    "pacs_orgs": 61000.0,
+    "party": 716.61,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE BANKERS ASSN PAC",
+     "amt": 7000.0
+    },
+    {
+     "n": "TENNESSEE HIGHWAY CONTRACTORS PAC",
+     "amt": 3500.0
+    },
+    {
+     "n": "TENNESSEE RPAC",
+     "amt": 2750.0
+    },
+    {
+     "n": "TN ADVANCE FINANCIAL PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "FRIENDS OF THA",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MCMILLAN, SETH",
+   "office": "State House",
+   "district": "38",
+   "committee": "MCMILLAN, SETH",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 4250.0,
+   "n_contrib": 8,
+   "by_type": {
+    "individuals": 1700.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 2550.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "COX, CODY",
+   "office": "State House",
+   "district": "38",
+   "committee": "COX, CODY",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 200.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 200.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "RUDDER, IRIS",
+   "office": "State House",
+   "district": "39",
+   "committee": "RUDDER, IRIS",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 64119.45,
+   "n_contrib": 71,
+   "by_type": {
+    "individuals": 1000.0,
+    "pacs_orgs": 63119.45,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "FRIENDS OF THA",
+     "amt": 5000.0
+    },
+    {
+     "n": "HCA TRISTAR FUND",
+     "amt": 3000.0
+    },
+    {
+     "n": "TENNESSEE RPAC",
+     "amt": 2750.0
+    },
+    {
+     "n": "CAM PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "THE BIPARTISAN NETWORK PAC",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "HALE, MICHAEL",
+   "office": "State House",
+   "district": "40",
+   "committee": "HALE, MICHAEL",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 113275.55,
+   "n_contrib": 147,
+   "by_type": {
+    "individuals": 31866.9,
+    "pacs_orgs": 81179.6,
+    "party": 229.05,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE BANKERS ASSN PAC",
+     "amt": 8000.0
+    },
+    {
+     "n": "HCA TRISTAR FUND",
+     "amt": 4000.0
+    },
+    {
+     "n": "TENNESSEE HIGHWAY CONTRACTORS PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "HOUSING INDUSTRY PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "TENNESSEE RPAC",
+     "amt": 2750.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "HAWTHORNE, DANIEL T.",
+   "office": "State House",
+   "district": "40",
+   "committee": "HAWTHORNE, DANIEL T.",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 2086.75,
+   "n_contrib": 9,
+   "by_type": {
+    "individuals": 480.61,
+    "pacs_orgs": 1606.14,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "BLUE TENNESSEE",
+     "amt": 1606.14
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BUTLER, ED",
+   "office": "State House",
+   "district": "41",
+   "committee": "BUTLER, ED",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 120566.61,
+   "n_contrib": 109,
+   "by_type": {
+    "individuals": 52150.0,
+    "pacs_orgs": 67200.0,
+    "party": 1216.61,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "LAMBERTH PAC",
+     "amt": 10000.0
+    },
+    {
+     "n": "WSWT POLITICAL ACTION COMMITTEE",
+     "amt": 5000.0
+    },
+    {
+     "n": "TENNESSEE HIGHWAY CONTRACTORS PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "TOTAL WINE POLITICAL ACTION COMMITTEE",
+     "amt": 4000.0
+    },
+    {
+     "n": "CONCERNED AUTOMOTIVE RETAILERS PAC",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "GOODMAN, RALPH JASON",
+   "office": "State House",
+   "district": "41",
+   "committee": "GOODMAN, RALPH JASON",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 2645.66,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 700.0,
+    "pacs_orgs": 1445.66,
+    "party": 0.0,
+    "self": 500.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "BLUE TENNESSEE",
+     "amt": 1445.66
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "WILLIAMS, RYAN",
+   "office": "State House",
+   "district": "42",
+   "committee": "WILLIAMS, RYAN",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 153070.2,
+   "n_contrib": 120,
+   "by_type": {
+    "individuals": 20950.0,
+    "pacs_orgs": 132120.2,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE RPAC",
+     "amt": 9000.0
+    },
+    {
+     "n": "AMAZON.COM SERVICES LLC",
+     "amt": 6000.0
+    },
+    {
+     "n": "BRIGHTSTAR GLOBAL SOLUTIONS CORPORATION PAC - TN",
+     "amt": 5000.0
+    },
+    {
+     "n": "TENNESSEE HIGHWAY CONTRACTORS PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "FRIENDS OF THA",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "SHERRELL, PAUL",
+   "office": "State House",
+   "district": "43",
+   "committee": "SHERRELL, PAUL",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 73394.45,
+   "n_contrib": 92,
+   "by_type": {
+    "individuals": 4400.0,
+    "pacs_orgs": 68695.2,
+    "party": 299.25,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "LAMBERTH PAC",
+     "amt": 7500.0
+    },
+    {
+     "n": "WSWT POLITICAL ACTION COMMITTEE",
+     "amt": 3000.0
+    },
+    {
+     "n": "CAM PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "WHOLESALERS ASSN PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "FRIENDS OF THA",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "HOWARD, HAROLD (DEWAYNE)",
+   "office": "State House",
+   "district": "43",
+   "committee": "HOWARD, HAROLD (DEWAYNE)",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 14319.9,
+   "n_contrib": 44,
+   "by_type": {
+    "individuals": 1250.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 13069.9,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "PETIT, SAMANTHA",
+   "office": "State House",
+   "district": "43",
+   "committee": "PETIT, SAMANTHA",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 4912.72,
+   "n_contrib": 15,
+   "by_type": {
+    "individuals": 2667.0,
+    "pacs_orgs": 495.72,
+    "party": 1750.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "WARREN COUNTY DEMOCRATIC PARTY",
+     "amt": 1000.0
+    },
+    {
+     "n": "WHITE COUNTY DEMOCRATIC PARTY",
+     "amt": 750.0
+    },
+    {
+     "n": "BLUE TENNESSEE",
+     "amt": 495.72
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "LAMBERTH, II, WILLIAM G.",
+   "office": "State House",
+   "district": "44",
+   "committee": "LAMBERTH, II, WILLIAM G.",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 249044.6,
+   "n_contrib": 276,
+   "by_type": {
+    "individuals": 55044.6,
+    "pacs_orgs": 194000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE BANKERS ASSN PAC",
+     "amt": 16000.0
+    },
+    {
+     "n": "TOTAL WINE POLITICAL ACTION COMMITTEE",
+     "amt": 15000.0
+    },
+    {
+     "n": "TENNESSEE HIGHWAY CONTRACTORS PAC",
+     "amt": 10000.0
+    },
+    {
+     "n": "TEAM KID PAC",
+     "amt": 7500.0
+    },
+    {
+     "n": "HOLLAND & KNIGHT TENNESSEE PAC",
+     "amt": 7500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "HOLCOMB, LATOYA",
+   "office": "State House",
+   "district": "44",
+   "committee": "HOLCOMB, LATOYA",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 2954.66,
+   "n_contrib": 8,
+   "by_type": {
+    "individuals": 600.0,
+    "pacs_orgs": 1754.66,
+    "party": 0.0,
+    "self": 600.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "BLUE TENNESSEE",
+     "amt": 1754.66
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "STEWART, CHRISTOPHER BRIAN",
+   "office": "State House",
+   "district": "45",
+   "committee": "STEWART, CHRISTOPHER BRIAN",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 122539.34,
+   "n_contrib": 159,
+   "by_type": {
+    "individuals": 51589.34,
+    "pacs_orgs": 68950.0,
+    "party": 2000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "LAMBERTH PAC",
+     "amt": 10000.0
+    },
+    {
+     "n": "WSWT POLITICAL ACTION COMMITTEE",
+     "amt": 6000.0
+    },
+    {
+     "n": "TENNESSEE RPAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "TENNESSEANS FOR STUDENT SUCCESS ACTION",
+     "amt": 5000.0
+    },
+    {
+     "n": "TENNESSEE MANUFACTURED HOUSING ASSN PAC",
+     "amt": 3000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "COOK, MANDY",
+   "office": "State House",
+   "district": "45",
+   "committee": "COOK, MANDY",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 33687.98,
+   "n_contrib": 331,
+   "by_type": {
+    "individuals": 30959.58,
+    "pacs_orgs": 2410.86,
+    "party": 100.0,
+    "self": 217.54,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "INVICTUS PAC",
+     "amt": 1900.0
+    },
+    {
+     "n": "CAMPAIGN TO ELECT HOLLY CRUZ",
+     "amt": 360.86
+    },
+    {
+     "n": "SUMNER COUNTY DEMOCRATIC PARTY",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "GARRETT, JOHNNY",
+   "office": "State House",
+   "district": "45",
+   "committee": "GARRETT, JOHNNY",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 27500.0,
+   "n_contrib": 22,
+   "by_type": {
+    "individuals": 1250.0,
+    "pacs_orgs": 26250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE BANKERS ASSN PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "TOTAL WINE POLITICAL ACTION COMMITTEE",
+     "amt": 3000.0
+    },
+    {
+     "n": "AMAZON.COM SERVICES LLC",
+     "amt": 2000.0
+    },
+    {
+     "n": "TENNESSEE TELPAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "TENNESSEE CHIROPRACTIC ASSN PAC",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "HUGHES, CHRIS",
+   "office": "State House",
+   "district": "45",
+   "committee": "HUGHES, CHRIS",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 20750.0,
+   "n_contrib": 23,
+   "by_type": {
+    "individuals": 18750.0,
+    "pacs_orgs": 2000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "ROGERS GROUP INC. PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "DAWNPAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "GENTRY, JOHN ANTHONY",
+   "office": "State House",
+   "district": "45",
+   "committee": "GENTRY, JOHN ANTHONY",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 4902.0,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 3902.0,
+    "pacs_orgs": 1000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "POWELL, JESSE",
+   "office": "State House",
+   "district": "45",
+   "committee": "POWELL, JESSE",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 2000.0,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 2000.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "BOYD, CLARK",
+   "office": "State House",
+   "district": "46",
+   "committee": "BOYD, CLARK",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 178750.0,
+   "n_contrib": 196,
+   "by_type": {
+    "individuals": 76950.0,
+    "pacs_orgs": 101800.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE BANKERS ASSN PAC",
+     "amt": 6000.0
+    },
+    {
+     "n": "TENNESSEE MANUFACTURED HOUSING ASSN PAC",
+     "amt": 4500.0
+    },
+    {
+     "n": "TENNESSEE TELPAC",
+     "amt": 3500.0
+    },
+    {
+     "n": "TENNESSEE DENTAL PAC",
+     "amt": 3500.0
+    },
+    {
+     "n": "TENNESSEE FIRST",
+     "amt": 3500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "HOWARD, DOMINIC",
+   "office": "State House",
+   "district": "46",
+   "committee": "HOWARD, DOMINIC",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 2475.05,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 2475.05,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "BLUE TENNESSEE",
+     "amt": 2475.05
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BRICKEN, RUSH",
+   "office": "State House",
+   "district": "47",
+   "committee": "BRICKEN, RUSH",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 39300.0,
+   "n_contrib": 51,
+   "by_type": {
+    "individuals": 1650.0,
+    "pacs_orgs": 37650.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TOTAL WINE POLITICAL ACTION COMMITTEE",
+     "amt": 3500.0
+    },
+    {
+     "n": "TENNESSEE RPAC",
+     "amt": 2750.0
+    },
+    {
+     "n": "AMAZON.COM SERVICES LLC",
+     "amt": 2000.0
+    },
+    {
+     "n": "TENNESSEE BANKERS ASSN PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "TENNESSEE CERTIFIED PUBLIC ACCOUNTANTS PAC",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "STEIN, MIKE",
+   "office": "State House",
+   "district": "47",
+   "committee": "STEIN, MIKE",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 6361.86,
+   "n_contrib": 199,
+   "by_type": {
+    "individuals": 6361.86,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "TERRY, GREGORY BRYAN",
+   "office": "State House",
+   "district": "48",
+   "committee": "TERRY, GREGORY BRYAN",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 115474.25,
+   "n_contrib": 113,
+   "by_type": {
+    "individuals": 3000.0,
+    "pacs_orgs": 112145.2,
+    "party": 329.05,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "HCA TRISTAR FUND",
+     "amt": 7500.0
+    },
+    {
+     "n": "FRIENDS OF THA",
+     "amt": 7000.0
+    },
+    {
+     "n": "FAST PACE HEALTH",
+     "amt": 5500.0
+    },
+    {
+     "n": "TENNESSEE MEDICAL ASSOCIATIONS PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "TENNESSEE ANESTHESIOLOGISTS PAC",
+     "amt": 4000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "FERRY, MATT H.",
+   "office": "State House",
+   "district": "48",
+   "committee": "FERRY, MATT H.",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 6119.69,
+   "n_contrib": 71,
+   "by_type": {
+    "individuals": 5319.69,
+    "pacs_orgs": 300.0,
+    "party": 0.0,
+    "self": 500.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "SPARKS, MICHAEL",
+   "office": "State House",
+   "district": "49",
+   "committee": "SPARKS, MICHAEL",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 49280.0,
+   "n_contrib": 66,
+   "by_type": {
+    "individuals": 6825.0,
+    "pacs_orgs": 38000.0,
+    "party": 1600.0,
+    "self": 2855.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "HCA TRISTAR FUND",
+     "amt": 9500.0
+    },
+    {
+     "n": "TENNESSEE RPAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "LAMBERTH PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "FRIENDS OF THA",
+     "amt": 2000.0
+    },
+    {
+     "n": "JCB PAC",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "CASHA, CONNIE",
+   "office": "State House",
+   "district": "49",
+   "committee": "CASHA, CONNIE",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 27060.9,
+   "n_contrib": 316,
+   "by_type": {
+    "individuals": 24435.9,
+    "pacs_orgs": 1900.0,
+    "party": 700.0,
+    "self": 25.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "INVICTUS PAC",
+     "amt": 1900.0
+    },
+    {
+     "n": "DAVIDSON COUNTY DEMOCRATIC WOMEN, DAVIDSON CO DEM WOMEN",
+     "amt": 500.0
+    },
+    {
+     "n": "RUTHERFORD COUNTY DEMOCRATIC WOMEN, RCDW",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MITCHELL, BO",
+   "office": "State House",
+   "district": "50",
+   "committee": "MITCHELL, BO",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 64615.2,
+   "n_contrib": 91,
+   "by_type": {
+    "individuals": 5045.0,
+    "pacs_orgs": 59570.2,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "HCA TRISTAR FUND",
+     "amt": 7500.0
+    },
+    {
+     "n": "WSWT POLITICAL ACTION COMMITTEE",
+     "amt": 6500.0
+    },
+    {
+     "n": "TENNESSEE HIGHWAY CONTRACTORS PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "TENNESSEE RPAC",
+     "amt": 2750.0
+    },
+    {
+     "n": "TN ADVANCE FINANCIAL PAC",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BEHN, AFTYN",
+   "office": "State House",
+   "district": "51",
+   "committee": "BEHN, AFTYN",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 78412.34,
+   "n_contrib": 1655,
+   "by_type": {
+    "individuals": 77412.34,
+    "pacs_orgs": 1000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "LAWYERS INVOLVED FOR TENNESSEE",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JONES, JUSTIN",
+   "office": "State House",
+   "district": "52",
+   "committee": "JONES, JUSTIN",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 85570.89,
+   "n_contrib": 2803,
+   "by_type": {
+    "individuals": 85320.89,
+    "pacs_orgs": 0.0,
+    "party": 250.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "DAVIDSON COUNTY DEMOCRATIC WOMEN",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "VETTER, MICHELE",
+   "office": "State House",
+   "district": "52",
+   "committee": "VETTER, MICHELE",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 13762.12,
+   "n_contrib": 25,
+   "by_type": {
+    "individuals": 7212.12,
+    "pacs_orgs": 3250.0,
+    "party": 3000.0,
+    "self": 300.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "DAVIDSON COUNTY REPUBLICAN PARTY",
+     "amt": 3000.0
+    },
+    {
+     "n": "FRIENDS OF POLICE PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "NAT'L FED. OF INDEPENDENT BUSINESS TENNESSEE PAC",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "COLEMAN, MARTEZ",
+   "office": "State House",
+   "district": "52",
+   "committee": "COLEMAN, MARTEZ",
+   "committee_id": null,
+   "party": "Independent",
+   "total": 3005.0,
+   "n_contrib": 9,
+   "by_type": {
+    "individuals": 2900.0,
+    "pacs_orgs": 100.0,
+    "party": 0.0,
+    "self": 5.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "POWELL, JASON",
+   "office": "State House",
+   "district": "53",
+   "committee": "POWELL, JASON",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 33262.19,
+   "n_contrib": 35,
+   "by_type": {
+    "individuals": 500.0,
+    "pacs_orgs": 32762.19,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE RPAC",
+     "amt": 3500.0
+    },
+    {
+     "n": "WSWT POLITICAL ACTION COMMITTEE",
+     "amt": 3000.0
+    },
+    {
+     "n": "SPORTS BETTING ALLIANCE",
+     "amt": 2500.0
+    },
+    {
+     "n": "TOTAL WINE POLITICAL ACTION COMMITTEE",
+     "amt": 2000.0
+    },
+    {
+     "n": "TENNESSEE FIRST",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "DIXIE, VINCENT",
+   "office": "State House",
+   "district": "54",
+   "committee": "DIXIE, VINCENT",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 38875.0,
+   "n_contrib": 53,
+   "by_type": {
+    "individuals": 21625.0,
+    "pacs_orgs": 17250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "WSWT POLITICAL ACTION COMMITTEE",
+     "amt": 3000.0
+    },
+    {
+     "n": "AMAZON.COM SERVICES LLC",
+     "amt": 2000.0
+    },
+    {
+     "n": "HCA TRISTAR FUND",
+     "amt": 1500.0
+    },
+    {
+     "n": "TOTAL WINE POLITICAL ACTION COMMITTEE",
+     "amt": 1500.0
+    },
+    {
+     "n": "MIDDLE TENNESSEE BUSINESS LEADERS FOR COMMON SENSE",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "CLEMMONS, JOHN RAY",
+   "office": "State House",
+   "district": "55",
+   "committee": "CLEMMONS, JOHN RAY",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 185546.8,
+   "n_contrib": 271,
+   "by_type": {
+    "individuals": 104490.0,
+    "pacs_orgs": 67850.0,
+    "party": 13206.8,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE DEMOCRATIC PARTY",
+     "amt": 12956.8
+    },
+    {
+     "n": "TENNESSEE MEDICAL ASSOCIATIONS PAC (TMA PAC)",
+     "amt": 6000.0
+    },
+    {
+     "n": "AMAZON.COM SERVICES LLC",
+     "amt": 5000.0
+    },
+    {
+     "n": "FRIENDS OF THA",
+     "amt": 5000.0
+    },
+    {
+     "n": "TENNESSEE RPAC",
+     "amt": 4000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "THOMAS, JAYLA",
+   "office": "State House",
+   "district": "55",
+   "committee": "THOMAS, JAYLA",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 18362.79,
+   "n_contrib": 104,
+   "by_type": {
+    "individuals": 14718.59,
+    "pacs_orgs": 1000.0,
+    "party": 2500.0,
+    "self": 144.2,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "DAVIDSON COUNTY REPUBLICAN PARTY",
+     "amt": 2500.0
+    },
+    {
+     "n": "FRIENDS OF POLICE PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "FREEMAN, BOB",
+   "office": "State House",
+   "district": "56",
+   "committee": "FREEMAN, BOB",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 164975.2,
+   "n_contrib": 388,
+   "by_type": {
+    "individuals": 99275.2,
+    "pacs_orgs": 65700.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "AMAZON.COM SERVICES LLC",
+     "amt": 4000.0
+    },
+    {
+     "n": "WSWT POLITICAL ACTION COMMITTEE",
+     "amt": 3000.0
+    },
+    {
+     "n": "HCA TRISTAR FUND",
+     "amt": 3000.0
+    },
+    {
+     "n": "AT&T TENNESSEE PAC",
+     "amt": 2750.0
+    },
+    {
+     "n": "MIDDLE TENNESSEE BUSINESS LEADERS FOR COMMON SENSE",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "LYNN, SUSAN",
+   "office": "State House",
+   "district": "57",
+   "committee": "LYNN, SUSAN",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 27749.25,
+   "n_contrib": 41,
+   "by_type": {
+    "individuals": 1000.0,
+    "pacs_orgs": 26520.2,
+    "party": 229.05,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE HIGHWAY CONTRACTORS PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "TENNESSEE RPAC",
+     "amt": 2250.0
+    },
+    {
+     "n": "HCA TRISTAR FUND",
+     "amt": 2000.0
+    },
+    {
+     "n": "TENNESSEE MANUFACTURED HOUSING ASSN PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "JOHNSON POSS KIRBY GOVERNMENT RELATIONS",
+     "amt": 1250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BURCHFIELD, MATT",
+   "office": "State House",
+   "district": "57",
+   "committee": "BURCHFIELD, MATT",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 15507.97,
+   "n_contrib": 80,
+   "by_type": {
+    "individuals": 7585.21,
+    "pacs_orgs": 922.76,
+    "party": 7000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "WILSON COUNTY DEMOCRATIC PARTY",
+     "amt": 7000.0
+    },
+    {
+     "n": "BLUE TENNESSEE",
+     "amt": 922.76
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "LOVE, JR., HAROLD M.",
+   "office": "State House",
+   "district": "58",
+   "committee": "LOVE, JR., HAROLD M.",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 18000.0,
+   "n_contrib": 24,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 18000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MIDDLE TENNESSEE BUSINESS LEADERS FOR COMMON SENSE",
+     "amt": 1500.0
+    },
+    {
+     "n": "TENNESSEE RPAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "BUTLER SNOW GOOD TO GREAT TENNESSEE PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "HCA TRISTAR FUND",
+     "amt": 1500.0
+    },
+    {
+     "n": "INGRAM INDUSTRIES PAC",
+     "amt": 1250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "PROCTOR, MARK",
+   "office": "State House",
+   "district": "59",
+   "committee": "PROCTOR, MARK",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 524883.69,
+   "n_contrib": 1002,
+   "by_type": {
+    "individuals": 266196.63,
+    "pacs_orgs": 69900.0,
+    "party": 188787.06,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "HOUSE DEMOCRATIC CAUCUS",
+     "amt": 116200.0
+    },
+    {
+     "n": "TENNESSEE DEMOCRATIC PARTY",
+     "amt": 69437.06
+    },
+    {
+     "n": "TENNESSEE EDUC ASSN FUND FOR CHILDREN & PUBLIC EDU",
+     "amt": 15400.0
+    },
+    {
+     "n": "IRON WORKERS L.U. 492 PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "PLUMBERS & PIPEFITTERS LOCAL 572 EDUCATIONAL COMM.",
+     "amt": 3000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "HANCOCK, BILL",
+   "office": "State House",
+   "district": "59",
+   "committee": "HANCOCK, BILL",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 317761.0,
+   "n_contrib": 407,
+   "by_type": {
+    "individuals": 294161.0,
+    "pacs_orgs": 21600.0,
+    "party": 2000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "LAMBERTH PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "GRANT GROUP LLC",
+     "amt": 3800.0
+    },
+    {
+     "n": "TODD FOR A BETTER TENNESSEE PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "DAVIDSON COUNTY REPUBLICAN PARTY",
+     "amt": 2000.0
+    },
+    {
+     "n": "JCB PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "EWING, RICK",
+   "office": "State House",
+   "district": "59",
+   "committee": "EWING, RICK",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 94445.66,
+   "n_contrib": 319,
+   "by_type": {
+    "individuals": 93695.66,
+    "pacs_orgs": 750.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "BUFFALO PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "READY PAC",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "LAWLESS, ANGIE",
+   "office": "State House",
+   "district": "59",
+   "committee": "LAWLESS, ANGIE",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 82385.84,
+   "n_contrib": 195,
+   "by_type": {
+    "individuals": 78385.84,
+    "pacs_orgs": 3000.0,
+    "party": 0.0,
+    "self": 1000.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "DRIVING TENNESSEE PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "HOME BUILDERS POLITICAL ACTION COMMITTEE (HBPAC)",
+     "amt": 1000.0
+    },
+    {
+     "n": "GNAR PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "WEST, BETH",
+   "office": "State House",
+   "district": "59",
+   "committee": "WEST, BETH",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 68552.67,
+   "n_contrib": 287,
+   "by_type": {
+    "individuals": 65750.41,
+    "pacs_orgs": 2000.0,
+    "party": 750.0,
+    "self": 52.26,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE DENTAL PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "DAVIDSON COUNTY YOUNG DEMOCRATS",
+     "amt": 750.0
+    },
+    {
+     "n": "PHILIP SNYDER FOUNDATION",
+     "amt": 500.0
+    },
+    {
+     "n": "PLUMBERS & PIPEFITTERS LOCAL 572 EDUCATIONAL COMM.",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "HEMMER, CALEB",
+   "office": "State House",
+   "district": "59",
+   "committee": "HEMMER, CALEB",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 20866.2,
+   "n_contrib": 54,
+   "by_type": {
+    "individuals": 1346.0,
+    "pacs_orgs": 19520.2,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "AMAZON.COM SERVICES LLC",
+     "amt": 2000.0
+    },
+    {
+     "n": "MIDDLE TENNESSEE BUSINESS LEADERS FOR COMMON SENSE",
+     "amt": 1500.0
+    },
+    {
+     "n": "AT&T TENNESSEE PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "TENNESSEE OPTOMETRISTS PAC",
+     "amt": 1020.2
+    },
+    {
+     "n": "ROCKET STATE PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "ROMERO, EVA",
+   "office": "State House",
+   "district": "60",
+   "committee": "ROMERO, EVA",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 117903.5,
+   "n_contrib": 199,
+   "by_type": {
+    "individuals": 94603.5,
+    "pacs_orgs": 23300.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "LATINOS FOR TENNESSEE",
+     "amt": 3500.0
+    },
+    {
+     "n": "FRIENDS OF POLICE PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "LAMBERTH PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "PUEBLA INC",
+     "amt": 1000.0
+    },
+    {
+     "n": "ZARAGOZA INC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BROOKS, SHAUNDELLE",
+   "office": "State House",
+   "district": "60",
+   "committee": "BROOKS, SHAUNDELLE",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 72694.49,
+   "n_contrib": 296,
+   "by_type": {
+    "individuals": 34615.0,
+    "pacs_orgs": 23555.95,
+    "party": 14523.54,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE DEMOCRATIC PARTY",
+     "amt": 13273.54
+    },
+    {
+     "n": "IRONWORKERS LOCAL UNION 492 PAC FUND",
+     "amt": 2000.0
+    },
+    {
+     "n": "DCDW GWEN MCFARLAND PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "DAVIDSON COUNTY DEMOCRATIC WOMEN",
+     "amt": 1250.0
+    },
+    {
+     "n": "HCA TRISTAR FUND",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BULSO, JR., EUGENE N. (GINO)",
+   "office": "State House",
+   "district": "61",
+   "committee": "BULSO, JR., EUGENE N. (GINO)",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 29750.0,
+   "n_contrib": 24,
+   "by_type": {
+    "individuals": 4000.0,
+    "pacs_orgs": 25750.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "LAWYERS INVOLVED FOR TN",
+     "amt": 4500.0
+    },
+    {
+     "n": "THE BIPARTISAN NETWORK PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "TOTAL WINE POLITICAL ACTION COMMITTEE",
+     "amt": 3000.0
+    },
+    {
+     "n": "TN ADVANCE FINANCIAL PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "HOUSING INDUSTRY PAC",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "RIPLEY, BECCA",
+   "office": "State House",
+   "district": "61",
+   "committee": "RIPLEY, BECCA",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 6010.0,
+   "n_contrib": 11,
+   "by_type": {
+    "individuals": 5410.0,
+    "pacs_orgs": 0.0,
+    "party": 600.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "DAVIDSON COUNTY DEMOCRATIC WOMEN GWEN MCFARLAND",
+     "amt": 500.0
+    },
+    {
+     "n": "WILLIAMSON COUNTY DEMOCRATIC WOMEN",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MARSH, PAT",
+   "office": "State House",
+   "district": "62",
+   "committee": "MARSH, PAT",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 98750.0,
+   "n_contrib": 76,
+   "by_type": {
+    "individuals": 1500.0,
+    "pacs_orgs": 97250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE RPAC",
+     "amt": 12000.0
+    },
+    {
+     "n": "TENNESSEE HIGHWAY CONTRACTORS PAC",
+     "amt": 7500.0
+    },
+    {
+     "n": "AMAZON.COM SERVICES LLC",
+     "amt": 6000.0
+    },
+    {
+     "n": "TENNESSEE BANKERS ASSN PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "TENNESSEE HEALTH CARE ASSN PAC",
+     "amt": 3500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "AKERS, BRIEANNA L.",
+   "office": "State House",
+   "district": "62",
+   "committee": "AKERS, BRIEANNA L.",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 6908.91,
+   "n_contrib": 151,
+   "by_type": {
+    "individuals": 4973.8,
+    "pacs_orgs": 0.0,
+    "party": 600.0,
+    "self": 1335.11,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "BEDFORD COUNTY DEMOCRATIC EXECUTIVE COMM",
+     "amt": 500.0
+    },
+    {
+     "n": "BEDFORD COUNTY DEMOCRATIC WOMEN",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MCCALMON, JACOB",
+   "office": "State House",
+   "district": "63",
+   "committee": "MCCALMON, JACOB",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 125224.7,
+   "n_contrib": 227,
+   "by_type": {
+    "individuals": 53404.7,
+    "pacs_orgs": 71820.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE BANKERS ASSN PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "TOTAL WINE POLITICAL ACTION COMMITTEE",
+     "amt": 4200.0
+    },
+    {
+     "n": "TN ADVANCE FINANCIAL PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "FRIENDS OF THA",
+     "amt": 2000.0
+    },
+    {
+     "n": "MIDDLE TENNESSEE BUSINESS LEADERS FOR COMMON SENSE",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "ANDRESON, LAURA",
+   "office": "State House",
+   "district": "63",
+   "committee": "ANDRESON, LAURA",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 12759.0,
+   "n_contrib": 91,
+   "by_type": {
+    "individuals": 6509.0,
+    "pacs_orgs": 3400.0,
+    "party": 2850.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "WILLIAMSON COUNTY DEMOCRATIC PARTY",
+     "amt": 2000.0
+    },
+    {
+     "n": "INVICTUS PAC",
+     "amt": 1900.0
+    },
+    {
+     "n": "UAW REGION 9",
+     "amt": 1000.0
+    },
+    {
+     "n": "DAVIDSON COUNTY REPUBLICAN PARTY",
+     "amt": 750.0
+    },
+    {
+     "n": "RADPAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "CEPICKY, SCOTT",
+   "office": "State House",
+   "district": "64",
+   "committee": "CEPICKY, SCOTT",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 75795.1,
+   "n_contrib": 93,
+   "by_type": {
+    "individuals": 24166.6,
+    "pacs_orgs": 51100.2,
+    "party": 528.3,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE CHIROPRACTIC ASSN PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "HOUSING INDUSTRY PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "TENNESSEANS FOR STUDENT SUCCESS ACTION",
+     "amt": 3000.0
+    },
+    {
+     "n": "FRIENDS OF THA",
+     "amt": 2500.0
+    },
+    {
+     "n": "THE BIPARTISAN NETWORK PAC",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "D'APOLITO, CRAIG",
+   "office": "State House",
+   "district": "64",
+   "committee": "D'APOLITO, CRAIG",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 200.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 200.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "REEVES, LEE",
+   "office": "State House",
+   "district": "65",
+   "committee": "REEVES, LEE",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 206175.33,
+   "n_contrib": 189,
+   "by_type": {
+    "individuals": 89925.33,
+    "pacs_orgs": 116250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "JACK - PAC",
+     "amt": 19000.0
+    },
+    {
+     "n": "LAMBERTH PAC",
+     "amt": 15000.0
+    },
+    {
+     "n": "CAM PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "TN ADVANCE FINANCIAL PAC",
+     "amt": 4500.0
+    },
+    {
+     "n": "TENNESSEE HIGHWAY CONTRACTORS PAC",
+     "amt": 4000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "FOREMAN, MICHELLE",
+   "office": "State House",
+   "district": "65",
+   "committee": "FOREMAN, MICHELLE",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 14676.59,
+   "n_contrib": 28,
+   "by_type": {
+    "individuals": 14176.59,
+    "pacs_orgs": 500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "PIERRE-GRIFFIN, JULIAN",
+   "office": "State House",
+   "district": "65",
+   "committee": "PIERRE-GRIFFIN, JULIAN",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 6787.4,
+   "n_contrib": 13,
+   "by_type": {
+    "individuals": 2700.0,
+    "pacs_orgs": 3000.0,
+    "party": 950.0,
+    "self": 137.4,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "THOMPSON BURTON PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "WILLIAMSON COUNTY DEMOCRATIC PARTY",
+     "amt": 500.0
+    },
+    {
+     "n": "TENNESSEE DEMOCRATIC PARTY",
+     "amt": 450.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "KUMAR, SABI (DOC)",
+   "office": "State House",
+   "district": "66",
+   "committee": "KUMAR, SABI (DOC)",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 59020.2,
+   "n_contrib": 56,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 59020.2,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "HCA TRISTAR FUND",
+     "amt": 5000.0
+    },
+    {
+     "n": "TENNESSEE MEDICAL ASSOCIATIONS PAC (TMA PAC)",
+     "amt": 4000.0
+    },
+    {
+     "n": "BUTLER SNOW GOOD TO GREAT TENNESSEE PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "MERCK SHARP & DOHME LLC",
+     "amt": 2500.0
+    },
+    {
+     "n": "TENNESSEE DENTAL PAC",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BAVENDAM, TAMARA",
+   "office": "State House",
+   "district": "66",
+   "committee": "BAVENDAM, TAMARA",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 31772.0,
+   "n_contrib": 163,
+   "by_type": {
+    "individuals": 28852.0,
+    "pacs_orgs": 0.0,
+    "party": 1250.0,
+    "self": 1670.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "ROBERTSON COUNTY DEMOCRATIC PARTY",
+     "amt": 1250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "GLYNN, RONNIE L.",
+   "office": "State House",
+   "district": "67",
+   "committee": "GLYNN, RONNIE L.",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 255912.64,
+   "n_contrib": 1396,
+   "by_type": {
+    "individuals": 90816.16,
+    "pacs_orgs": 85676.43,
+    "party": 78954.05,
+    "self": 466.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "HOUSE DEMOCRATIC CAUCUS",
+     "amt": 50279.0
+    },
+    {
+     "n": "TENNESSEE DEMOCRATIC PARTY",
+     "amt": 28175.05
+    },
+    {
+     "n": "TENNESSEE EDUC ASSN FUND FOR CHILDREN & PUBLIC EDU",
+     "amt": 15900.0
+    },
+    {
+     "n": "IRON WORKERS L.U. 492 PAC",
+     "amt": 7500.0
+    },
+    {
+     "n": "INVICTUS PAC",
+     "amt": 6300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "LANIER, CHRIS",
+   "office": "State House",
+   "district": "67",
+   "committee": "LANIER, CHRIS",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 58700.58,
+   "n_contrib": 76,
+   "by_type": {
+    "individuals": 24150.58,
+    "pacs_orgs": 22800.0,
+    "party": 11750.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "LAMBERTH PAC",
+     "amt": 10000.0
+    },
+    {
+     "n": "MONTGOMERY COUNTY REPUBLICAN EXECUTIVE COMMITTEE",
+     "amt": 5750.0
+    },
+    {
+     "n": "RED RIVER REPUBLICAN WOMEN",
+     "amt": 4000.0
+    },
+    {
+     "n": "HENLEY ACCOUNTING & TAX CPA PC",
+     "amt": 1900.0
+    },
+    {
+     "n": "JCB PAC",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MABERRY, ARON",
+   "office": "State House",
+   "district": "68",
+   "committee": "MABERRY, ARON",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 132281.57,
+   "n_contrib": 179,
+   "by_type": {
+    "individuals": 73590.52,
+    "pacs_orgs": 57962.0,
+    "party": 729.05,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "HCA TRISTAR FUND",
+     "amt": 7000.0
+    },
+    {
+     "n": "MOORE CONSTRUCTION COMPANY INC.",
+     "amt": 3800.0
+    },
+    {
+     "n": "TENNESSEE HIGHWAY CONTRACTORS PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "CAMP PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "TENNESSEANS FOR STUDENT SUCCESS ACTION",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "SCOTT, GARFIELD",
+   "office": "State House",
+   "district": "68",
+   "committee": "SCOTT, GARFIELD",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 2761.56,
+   "n_contrib": 29,
+   "by_type": {
+    "individuals": 2761.56,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "BARRETT, JOSEPH M.",
+   "office": "State House",
+   "district": "69",
+   "committee": "BARRETT, JOSEPH M.",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 44939.14,
+   "n_contrib": 89,
+   "by_type": {
+    "individuals": 24289.14,
+    "pacs_orgs": 20250.0,
+    "party": 400.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "HCA TRISTAR FUND",
+     "amt": 7000.0
+    },
+    {
+     "n": "TENNESSEE TELPAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "NATIONAL HEALTH CORP. PAC (NHCPAC)",
+     "amt": 1000.0
+    },
+    {
+     "n": "ASSOCIATED BUILDERS AND CONTRACTORS, INC. PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "TENNESSEE EMPLOYEES ACTION MOVEMENT",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MURRAY, RACHAEL",
+   "office": "State House",
+   "district": "69",
+   "committee": "MURRAY, RACHAEL",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 3561.26,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 1000.0,
+    "pacs_orgs": 2561.26,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "BLUE TENNESSEE",
+     "amt": 2561.26
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "DOGGETT, CLAY",
+   "office": "State House",
+   "district": "70",
+   "committee": "DOGGETT, CLAY",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 66519.45,
+   "n_contrib": 78,
+   "by_type": {
+    "individuals": 3640.4,
+    "pacs_orgs": 62650.0,
+    "party": 229.05,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE BANKERS ASSN PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "TENNESSEE MANUFACTURED HOUSING ASSN PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "TENNESSEE HIGHWAY CONTRACTORS PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "HOUSING INDUSTRY PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "TENNESSEE VOLUNTEER PAC",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MOOS, RAYANNE",
+   "office": "State House",
+   "district": "70",
+   "committee": "MOOS, RAYANNE",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 1906.97,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 1806.97,
+    "party": 0.0,
+    "self": 100.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "BLUE TENNESSEE",
+     "amt": 1806.97
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "CAPLEY, KIP",
+   "office": "State House",
+   "district": "71",
+   "committee": "CAPLEY, KIP",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 101327.21,
+   "n_contrib": 109,
+   "by_type": {
+    "individuals": 11390.4,
+    "pacs_orgs": 89720.2,
+    "party": 216.61,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "GO NETN PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "HCA TRISTAR FUND",
+     "amt": 4500.0
+    },
+    {
+     "n": "KEVPAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "TENNESSEE FIRST",
+     "amt": 3500.0
+    },
+    {
+     "n": "LAMBERTH PAC",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "COTHREN, CADE",
+   "office": "State House",
+   "district": "71",
+   "committee": "COTHREN, CADE",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 11319.15,
+   "n_contrib": 13,
+   "by_type": {
+    "individuals": 11319.15,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "DAY, MATT",
+   "office": "State House",
+   "district": "71",
+   "committee": "DAY, MATT",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 10495.38,
+   "n_contrib": 37,
+   "by_type": {
+    "individuals": 3948.38,
+    "pacs_orgs": 734.6,
+    "party": 5500.0,
+    "self": 312.4,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MAURY COUNTY DEMOCRATIC PARTY",
+     "amt": 4500.0
+    },
+    {
+     "n": "WAYNE COUNTY DEMOCRATIC PARTY",
+     "amt": 1000.0
+    },
+    {
+     "n": "CUSTOMINK",
+     "amt": 22.1
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "HASTON, KIRK",
+   "office": "State House",
+   "district": "72",
+   "committee": "HASTON, KIRK",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 33481.45,
+   "n_contrib": 41,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 32800.0,
+    "party": 229.05,
+    "self": 452.4,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE HIGHWAY CONTRACTORS PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "HOUSING INDUSTRY PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "TENNESSEE MANUFACTURED HOUSING ASSN PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "TENNESSEE FIRST",
+     "amt": 2000.0
+    },
+    {
+     "n": "TENNESSEE EDUC ASSN FUND FOR CHILDREN & PUBLIC EDU",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "TODD, CHRISTOPHER",
+   "office": "State House",
+   "district": "73",
+   "committee": "TODD, CHRISTOPHER",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 64400.0,
+   "n_contrib": 69,
+   "by_type": {
+    "individuals": 8400.0,
+    "pacs_orgs": 56000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "BUILD TN HOUSING PAC",
+     "amt": 7500.0
+    },
+    {
+     "n": "HOUSING INDUSTRY PAC",
+     "amt": 4500.0
+    },
+    {
+     "n": "D2 PAC, LLC",
+     "amt": 3500.0
+    },
+    {
+     "n": "TENNESSEE BANKERS ASSN PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "TENNESSEE CHAMBER OF COMMERCE AND INDUSTRY PAC",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "REEDY, JAY D.",
+   "office": "State House",
+   "district": "74",
+   "committee": "REEDY, JAY D.",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 22600.0,
+   "n_contrib": 24,
+   "by_type": {
+    "individuals": 600.0,
+    "pacs_orgs": 22000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "HCA TRISTAR FUND",
+     "amt": 5000.0
+    },
+    {
+     "n": "CAM PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "HOUSING INDUSTRY PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "TENNESSEE VETERINARY PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "TENNESSEE RPAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "PHILLIPS, ALLIE",
+   "office": "State House",
+   "district": "75",
+   "committee": "PHILLIPS, ALLIE",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 307494.68,
+   "n_contrib": 7854,
+   "by_type": {
+    "individuals": 230493.17,
+    "pacs_orgs": 28050.0,
+    "party": 48951.51,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE DEMOCRATIC PARTY",
+     "amt": 24659.95
+    },
+    {
+     "n": "HOUSE DEMOCRATIC CAUCUS",
+     "amt": 23041.56
+    },
+    {
+     "n": "PLUMBERS AND PIPEFITTERS LOCAL 572 EDUCATIONAL COMMITTEE",
+     "amt": 6500.0
+    },
+    {
+     "n": "NASHVILLE BUILDING & CONSTRUCTION TRADES COUNCIL",
+     "amt": 4000.0
+    },
+    {
+     "n": "IRON WORKERS L.U. 492 PAC",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "LANKFORD, MICHAEL",
+   "office": "State House",
+   "district": "75",
+   "committee": "LANKFORD, MICHAEL",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 153920.0,
+   "n_contrib": 200,
+   "by_type": {
+    "individuals": 39170.0,
+    "pacs_orgs": 102000.0,
+    "party": 12750.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "WSWT POLITICAL ACTION COMMITTEE",
+     "amt": 10000.0
+    },
+    {
+     "n": "LAMBERTH PAC",
+     "amt": 7500.0
+    },
+    {
+     "n": "MONTGOMERY COUNTY REPUBLICAN EXECUTIVE COMMITTEE",
+     "amt": 5750.0
+    },
+    {
+     "n": "TENNESSEE MANUFACTURED HOUSING ASSN PAC",
+     "amt": 4500.0
+    },
+    {
+     "n": "TN ADVANCE FINANCIAL PAC",
+     "amt": 4500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BURKHART, JEFF",
+   "office": "State House",
+   "district": "75",
+   "committee": "BURKHART, JEFF",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 39150.0,
+   "n_contrib": 27,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 39150.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "WSWT POLITICAL ACTION COMMITTEE",
+     "amt": 10000.0
+    },
+    {
+     "n": "TENNESSEE BANKERS ASSN PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "TENNESSEE RPAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "TENNESSEE WINE & SPIRITS RETAILERS GOOD GOV'T FUND",
+     "amt": 2500.0
+    },
+    {
+     "n": "TENNESSEE FIRST",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "DARBY, TANDY",
+   "office": "State House",
+   "district": "76",
+   "committee": "DARBY, TANDY",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 99500.0,
+   "n_contrib": 77,
+   "by_type": {
+    "individuals": 1000.0,
+    "pacs_orgs": 98500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE BANKERS ASSN PAC",
+     "amt": 6000.0
+    },
+    {
+     "n": "TN ADVANCE FINANCIAL PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "WSWT POLITICAL ACTION COMMITTEE",
+     "amt": 5000.0
+    },
+    {
+     "n": "TENNESSEE FIRST",
+     "amt": 4500.0
+    },
+    {
+     "n": "TENNESSEE CONSUMER FINANCE POLITICAL CAMPAIGN COMMITTE",
+     "amt": 4000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "GRILLS, RUSTY",
+   "office": "State House",
+   "district": "77",
+   "committee": "GRILLS, RUSTY",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 97600.0,
+   "n_contrib": 96,
+   "by_type": {
+    "individuals": 2100.0,
+    "pacs_orgs": 95500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "POET, LLC",
+     "amt": 5000.0
+    },
+    {
+     "n": "TENNESSEE BANKERS ASSN PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "TENNESSEE MANUFACTURED HOUSING ASSN PAC",
+     "amt": 3500.0
+    },
+    {
+     "n": "TENNESSEE FIRST",
+     "amt": 3500.0
+    },
+    {
+     "n": "TENNESSEE DENTAL PAC",
+     "amt": 3500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "KEENAN, PERRY",
+   "office": "State House",
+   "district": "78",
+   "committee": "KEENAN, PERRY",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 119970.02,
+   "n_contrib": 110,
+   "by_type": {
+    "individuals": 68690.97,
+    "pacs_orgs": 50650.0,
+    "party": 629.05,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "LAMBERTH PAC",
+     "amt": 15000.0
+    },
+    {
+     "n": "TENNESSEANS FOR STUDENT SUCCESS ACTION",
+     "amt": 5000.0
+    },
+    {
+     "n": "TENNESSEE MANUFACTURED HOUSING ASSN PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "CAM PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "KDB ASSOCIATES",
+     "amt": 1900.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "LOUALLEN, JOHN",
+   "office": "State House",
+   "district": "78",
+   "committee": "LOUALLEN, JOHN",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 73466.94,
+   "n_contrib": 367,
+   "by_type": {
+    "individuals": 56395.94,
+    "pacs_orgs": 2651.0,
+    "party": 0.0,
+    "self": 14420.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "NASHVILLE TENT & AWNING",
+     "amt": 650.0
+    },
+    {
+     "n": "FACEBOOK",
+     "amt": 1.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "LITTLETON, MARY",
+   "office": "State House",
+   "district": "78",
+   "committee": "LITTLETON, MARY",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 48050.0,
+   "n_contrib": 42,
+   "by_type": {
+    "individuals": 400.0,
+    "pacs_orgs": 47650.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "HCA TRISTAR FUND",
+     "amt": 10000.0
+    },
+    {
+     "n": "TN ADVANCE FINANCIAL PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "TENNESSEE BANKERS ASSN PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "TENNESSEE VOLUNTEER PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "TOTAL WINE POLITICAL ACTION COMMITTEE",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "GREER, JOHN",
+   "office": "State House",
+   "district": "78",
+   "committee": "GREER, JOHN",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 4800.0,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 4800.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "CAPES-GWINN, HILLARY",
+   "office": "State House",
+   "district": "78",
+   "committee": "CAPES-GWINN, HILLARY",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 3757.87,
+   "n_contrib": 8,
+   "by_type": {
+    "individuals": 1182.21,
+    "pacs_orgs": 2575.66,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "BLUE TENNESSEE",
+     "amt": 2575.66
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "FARMER, ANIYA",
+   "office": "State House",
+   "district": "78",
+   "committee": "FARMER, ANIYA",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 2049.99,
+   "n_contrib": 16,
+   "by_type": {
+    "individuals": 1989.99,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 60.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "MARTIN, WILLIAM BROCK",
+   "office": "State House",
+   "district": "79",
+   "committee": "MARTIN, WILLIAM BROCK",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 136366.06,
+   "n_contrib": 183,
+   "by_type": {
+    "individuals": 19100.0,
+    "pacs_orgs": 116820.2,
+    "party": 445.86,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE BANKERS ASSN PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "FRIENDS OF THA",
+     "amt": 4500.0
+    },
+    {
+     "n": "HCA TRISTAR FUND",
+     "amt": 4500.0
+    },
+    {
+     "n": "TENNESSEE CHIROPRACTIC ASSN PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "TENNESSEE MEDICAL ASSOCIATIONS PAC (TMA PAC)",
+     "amt": 3000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MCTIZIC, SR., JULIAN A.",
+   "office": "State House",
+   "district": "80",
+   "committee": "MCTIZIC, SR., JULIAN A.",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 91700.0,
+   "n_contrib": 90,
+   "by_type": {
+    "individuals": 45100.0,
+    "pacs_orgs": 37600.0,
+    "party": 9000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MARSHA PAC",
+     "amt": 10000.0
+    },
+    {
+     "n": "MADISON COUNTY REPUBLICAN PARTY PAC",
+     "amt": 9000.0
+    },
+    {
+     "n": "PBW-PAC",
+     "amt": 7500.0
+    },
+    {
+     "n": "LAMBERTH PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "JCB PAC",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JOHNSON, ANDREA BOND",
+   "office": "State House",
+   "district": "80",
+   "committee": "JOHNSON, ANDREA BOND",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 79928.75,
+   "n_contrib": 276,
+   "by_type": {
+    "individuals": 67930.0,
+    "pacs_orgs": 10048.75,
+    "party": 1950.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MADISON UNITED PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "TN4UPAC",
+     "amt": 2250.0
+    },
+    {
+     "n": "TENNESSEE STATE COUNCIL - SEIU",
+     "amt": 2000.0
+    },
+    {
+     "n": "READY PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "DAVIDSON COUNTY DEMOCRATIC WOMEN GWEN MCFARLAND",
+     "amt": 750.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MILLER, BETHANY",
+   "office": "State House",
+   "district": "80",
+   "committee": "MILLER, BETHANY",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 19477.7,
+   "n_contrib": 160,
+   "by_type": {
+    "individuals": 16397.32,
+    "pacs_orgs": 800.0,
+    "party": 0.0,
+    "self": 2280.38,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "SHAW, JOHNNY",
+   "office": "State House",
+   "district": "80",
+   "committee": "SHAW, JOHNNY",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 11500.0,
+   "n_contrib": 14,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 11500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "AT&T TENNESSEE PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "CORECIVIC PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "FORD MOTOR COMPANY CIVIC ACTION FUND",
+     "amt": 1000.0
+    },
+    {
+     "n": "MERCK SHARP & DOHME LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "HOUSING INDUSTRY PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "GIANNINI, BRETT",
+   "office": "State House",
+   "district": "81",
+   "committee": "GIANNINI, BRETT",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 35553.42,
+   "n_contrib": 71,
+   "by_type": {
+    "individuals": 14900.0,
+    "pacs_orgs": 15453.42,
+    "party": 5000.0,
+    "self": 200.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TIPTON COUNTY REPUBLICAN PARTY",
+     "amt": 5000.0
+    },
+    {
+     "n": "WSWT PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "CAMPC",
+     "amt": 2500.0
+    },
+    {
+     "n": "JCB PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "TIMPAC",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "FLEMING, ALFRED JASON",
+   "office": "State House",
+   "district": "81",
+   "committee": "FLEMING, ALFRED JASON",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 16985.0,
+   "n_contrib": 42,
+   "by_type": {
+    "individuals": 14775.0,
+    "pacs_orgs": 2210.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "FRIENDS OF DEBRA MOODY",
+     "amt": 1000.0
+    },
+    {
+     "n": "A & J MCINTYRE FARM PARTNERSHIP",
+     "amt": 1000.0
+    },
+    {
+     "n": "TURNER ANGUS FARM",
+     "amt": 110.0
+    },
+    {
+     "n": "HENSLEY INVESTMENTS",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MOODY, DEBRA",
+   "office": "State House",
+   "district": "81",
+   "committee": "MOODY, DEBRA",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 8270.2,
+   "n_contrib": 13,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 8270.2,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE OPTOMETRISTS PAC",
+     "amt": 1020.2
+    },
+    {
+     "n": "TENNESSEE HEALTH CARE ASSN PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "TENNESSEE HIGHWAY CONTRACTORS PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "TENNESSEE RPAC",
+     "amt": 750.0
+    },
+    {
+     "n": "TENNESSEE REYNOLDS AMERICAN INC. PAC",
+     "amt": 750.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "HURT, CHRIS",
+   "office": "State House",
+   "district": "82",
+   "committee": "HURT, CHRIS",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 27096.06,
+   "n_contrib": 33,
+   "by_type": {
+    "individuals": 596.06,
+    "pacs_orgs": 26500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE RPAC",
+     "amt": 3500.0
+    },
+    {
+     "n": "BUILD TN HOUSING PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "JCB PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "AMAZON.COM SERVICES LLC",
+     "amt": 1500.0
+    },
+    {
+     "n": "KEVPAC",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "WHITE, MARK",
+   "office": "State House",
+   "district": "83",
+   "committee": "WHITE, MARK",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 191000.2,
+   "n_contrib": 207,
+   "by_type": {
+    "individuals": 77980.0,
+    "pacs_orgs": 112020.2,
+    "party": 1000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "AMAZON.COM SERVICES LLC",
+     "amt": 6000.0
+    },
+    {
+     "n": "EXCELLENCE IN PUBLIC EDUCATION PAC",
+     "amt": 5500.0
+    },
+    {
+     "n": "TENNESSEANS FOR STUDENT SUCCESS ACTION",
+     "amt": 5000.0
+    },
+    {
+     "n": "LAMBERTH PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "CAM PAC",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "PRICE, MARGARET",
+   "office": "State House",
+   "district": "83",
+   "committee": "PRICE, MARGARET",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 6076.74,
+   "n_contrib": 15,
+   "by_type": {
+    "individuals": 4850.0,
+    "pacs_orgs": 726.74,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "DAVIDSON COUNTY DEMOCRATIC WOMEN GWEN MCFARLAND",
+     "amt": 500.0
+    },
+    {
+     "n": "BLUE TENNESSEE",
+     "amt": 376.74
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "GILKEY, KYLER",
+   "office": "State House",
+   "district": "84",
+   "committee": "GILKEY, KYLER",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 21957.0,
+   "n_contrib": 126,
+   "by_type": {
+    "individuals": 21957.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "SZALAJ, MATTHEW",
+   "office": "State House",
+   "district": "84",
+   "committee": "SZALAJ, MATTHEW",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 1212.0,
+   "n_contrib": 11,
+   "by_type": {
+    "individuals": 712.0,
+    "pacs_orgs": 500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE DENTAL PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "CHISM, JESSE",
+   "office": "State House",
+   "district": "85",
+   "committee": "CHISM, JESSE",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 73741.16,
+   "n_contrib": 63,
+   "by_type": {
+    "individuals": 3780.0,
+    "pacs_orgs": 66650.0,
+    "party": 0.0,
+    "self": 3311.16,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "WSWT POLITICAL ACTION COMMITTEE",
+     "amt": 13000.0
+    },
+    {
+     "n": "EDUCATION REFORM NOW",
+     "amt": 10000.0
+    },
+    {
+     "n": "SPORTS BETTING ALLIANCE",
+     "amt": 7500.0
+    },
+    {
+     "n": "TENNESSEE WINE & SPIRITS RETAILERS GOOD GOV'T FUND",
+     "amt": 7500.0
+    },
+    {
+     "n": "TENNESSEE FIRST",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "PEARSON, JUSTIN J.",
+   "office": "State House",
+   "district": "86",
+   "committee": "PEARSON, JUSTIN J.",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 11370.72,
+   "n_contrib": 321,
+   "by_type": {
+    "individuals": 11370.72,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "PAGE, DAVID",
+   "office": "State House",
+   "district": "86",
+   "committee": "PAGE, DAVID",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 500.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "NFIB TENNESSEE PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "CAMPER, KAREN",
+   "office": "State House",
+   "district": "87",
+   "committee": "CAMPER, KAREN",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 47320.2,
+   "n_contrib": 47,
+   "by_type": {
+    "individuals": 700.0,
+    "pacs_orgs": 46370.2,
+    "party": 250.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE HIGHWAY CONTRACTORS PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "TENNESSEE BANKERS ASSN PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "TENNESSEE RPAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "AMAZON.COM SERVICES LLC",
+     "amt": 3000.0
+    },
+    {
+     "n": "BLUE CROSS BLUE SHIELD OF TN PAC",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MILLER, LARRY",
+   "office": "State House",
+   "district": "88",
+   "committee": "MILLER, LARRY",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 34700.0,
+   "n_contrib": 26,
+   "by_type": {
+    "individuals": 1200.0,
+    "pacs_orgs": 33500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "WSWT POLITICAL ACTION COMMITTEE",
+     "amt": 8000.0
+    },
+    {
+     "n": "AMAZON.COM SERVICES LLC",
+     "amt": 4000.0
+    },
+    {
+     "n": "TENNESSEE RPAC",
+     "amt": 2750.0
+    },
+    {
+     "n": "TENNESSEE WINE & SPIRITS RETAILERS GOOD GOV'T FUND",
+     "amt": 2500.0
+    },
+    {
+     "n": "TENNESSEE FIRST",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "LAFFERTY, JUSTIN",
+   "office": "State House",
+   "district": "89",
+   "committee": "LAFFERTY, JUSTIN",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 56250.0,
+   "n_contrib": 67,
+   "by_type": {
+    "individuals": 9000.0,
+    "pacs_orgs": 47250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "HCA TRISTAR FUND",
+     "amt": 5000.0
+    },
+    {
+     "n": "TOTAL WINE POLITICAL ACTION COMMITTEE",
+     "amt": 3000.0
+    },
+    {
+     "n": "TENNESSEE RPAC",
+     "amt": 2750.0
+    },
+    {
+     "n": "TENNESSEE CERTIFIED PUBLIC ACCOUNTANTS PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "LAMBERTH PAC",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "DEBORD, RANDY",
+   "office": "State House",
+   "district": "89",
+   "committee": "DEBORD, RANDY",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 2992.66,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 450.0,
+    "pacs_orgs": 2342.66,
+    "party": 200.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "BLUE TENNESSEE",
+     "amt": 2342.66
+    },
+    {
+     "n": "DEMOCRATIC WOMEN OF KNOXVILLE",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JOHNSON, GLORIA",
+   "office": "State House",
+   "district": "90",
+   "committee": "JOHNSON, GLORIA",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 25785.5,
+   "n_contrib": 693,
+   "by_type": {
+    "individuals": 25630.5,
+    "pacs_orgs": 0.0,
+    "party": 150.0,
+    "self": 5.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MCMINN COUNTY DEMOCRATIC EXECUTIVE",
+     "amt": 150.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "HARRIS, TORREY",
+   "office": "State House",
+   "district": "91",
+   "committee": "HARRIS, TORREY",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 6050.0,
+   "n_contrib": 14,
+   "by_type": {
+    "individuals": 2550.0,
+    "pacs_orgs": 3500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "JOHNSON POSS KIRBY GOVERNMENT RELATIONS",
+     "amt": 500.0
+    },
+    {
+     "n": "CONCERNED AUTOMOTIVE RETAILERS PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "LAWYERS INVOLVED FOR TN",
+     "amt": 500.0
+    },
+    {
+     "n": "FRIENDS OF THE EXCEL CENTER POLITICAL ACTION COMM.",
+     "amt": 500.0
+    },
+    {
+     "n": "LAW PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "GIPSON-MARTIN, ARRIELL",
+   "office": "State House",
+   "district": "91",
+   "committee": "GIPSON-MARTIN, ARRIELL",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 5298.35,
+   "n_contrib": 40,
+   "by_type": {
+    "individuals": 4037.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 1261.35,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "WARNER, TODD",
+   "office": "State House",
+   "district": "92",
+   "committee": "WARNER, TODD",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 37140.4,
+   "n_contrib": 53,
+   "by_type": {
+    "individuals": 25490.4,
+    "pacs_orgs": 10650.0,
+    "party": 1000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MARSHALL COUNTY REPUBLICAN PARTY",
+     "amt": 1000.0
+    },
+    {
+     "n": "JOHNSON PROPERTIES",
+     "amt": 1000.0
+    },
+    {
+     "n": "HOUSING INDUSTRY PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "JACK DANIEL'S PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "TIMPAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MAI, TERI",
+   "office": "State House",
+   "district": "92",
+   "committee": "MAI, TERI",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 16393.19,
+   "n_contrib": 164,
+   "by_type": {
+    "individuals": 10483.19,
+    "pacs_orgs": 1400.0,
+    "party": 3550.0,
+    "self": 960.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "WILLIAMSON COUNTY DEMOCRATIC PARTY",
+     "amt": 2450.0
+    },
+    {
+     "n": "UNITED AUTO WORKERS TENNESSEE POLITICAL",
+     "amt": 1000.0
+    },
+    {
+     "n": "MAURY COUNTY DEMOCRATIC PARTY",
+     "amt": 1000.0
+    },
+    {
+     "n": "WILLIAMSON COUNTY DEMOCRATIC WOMEN",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "WHITE, CHADWICK L.",
+   "office": "State House",
+   "district": "92",
+   "committee": "WHITE, CHADWICK L.",
+   "committee_id": null,
+   "party": "Independent",
+   "total": 2058.34,
+   "n_contrib": 22,
+   "by_type": {
+    "individuals": 2058.34,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "CUEVAS, VINCENT",
+   "office": "State House",
+   "district": "92",
+   "committee": "CUEVAS, VINCENT",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 866.45,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 866.45,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "LATINOS FOR TENNESSEE",
+     "amt": 500.0
+    },
+    {
+     "n": "MOMS FOR TENNESSEE",
+     "amt": 366.45
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BRADLEY, JOHN",
+   "office": "State House",
+   "district": "93",
+   "committee": "BRADLEY, JOHN",
+   "committee_id": null,
+   "party": "Independent",
+   "total": 18350.0,
+   "n_contrib": 9,
+   "by_type": {
+    "individuals": 1350.0,
+    "pacs_orgs": 5150.0,
+    "party": 11850.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "HOUSE DEMOCRATIC CAUCUS",
+     "amt": 10000.0
+    },
+    {
+     "n": "LEE FUND",
+     "amt": 2750.0
+    },
+    {
+     "n": "INVICTUS PAC",
+     "amt": 1900.0
+    },
+    {
+     "n": "TENNESSEE DEMOCRATIC PARTY",
+     "amt": 1850.0
+    },
+    {
+     "n": "FRIENDS OF PAUL YOUNG",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MORRISON, MITCHELL",
+   "office": "State House",
+   "district": "93",
+   "committee": "MORRISON, MITCHELL",
+   "committee_id": null,
+   "party": "Independent",
+   "total": 8043.72,
+   "n_contrib": 17,
+   "by_type": {
+    "individuals": 6937.72,
+    "pacs_orgs": 1106.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "HERBI-SYSTEMS",
+     "amt": 1106.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "THORNTON, BRITNEY",
+   "office": "State House",
+   "district": "93",
+   "committee": "THORNTON, BRITNEY",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 1673.35,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 505.0,
+    "pacs_orgs": 1168.35,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "LEE",
+     "amt": 1000.0
+    },
+    {
+     "n": "LEE FUND",
+     "amt": 168.35
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "HARDAWAY, T.J.",
+   "office": "State House",
+   "district": "93",
+   "committee": "HARDAWAY, T.J.",
+   "committee_id": null,
+   "party": "Independent",
+   "total": 1433.35,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 1433.35,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "GANT, RON",
+   "office": "State House",
+   "district": "94",
+   "committee": "GANT, RON",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 150093.79,
+   "n_contrib": 289,
+   "by_type": {
+    "individuals": 68323.59,
+    "pacs_orgs": 81770.2,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "HOUSING INDUSTRY PAC",
+     "amt": 6000.0
+    },
+    {
+     "n": "HCA TRISTAR FUND",
+     "amt": 5000.0
+    },
+    {
+     "n": "BLUE CROSS BLUE SHIELD OF TN PAC",
+     "amt": 3500.0
+    },
+    {
+     "n": "AT&T TENNESSEE PAC",
+     "amt": 2750.0
+    },
+    {
+     "n": "TENNESSEE BANKERS ASSN PAC",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "VAUGHAN, KEVIN",
+   "office": "State House",
+   "district": "95",
+   "committee": "VAUGHAN, KEVIN",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 121900.0,
+   "n_contrib": 67,
+   "by_type": {
+    "individuals": 2000.0,
+    "pacs_orgs": 119900.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE BANKERS ASSN PAC",
+     "amt": 14000.0
+    },
+    {
+     "n": "TOTAL WINE POLITICAL ACTION COMMITTEE",
+     "amt": 12500.0
+    },
+    {
+     "n": "COMCAST CORPORATION",
+     "amt": 10000.0
+    },
+    {
+     "n": "BRIGHTSTAR GLOBAL SOLUTIONS CORPORATION PAC - TN",
+     "amt": 5000.0
+    },
+    {
+     "n": "CONCERNED AUTOMOTIVE RETAILERS PAC",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "SALINAS, GABBY",
+   "office": "State House",
+   "district": "96",
+   "committee": "SALINAS, GABBY",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 73400.0,
+   "n_contrib": 99,
+   "by_type": {
+    "individuals": 47000.0,
+    "pacs_orgs": 23400.0,
+    "party": 3000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "FUERZA DEMOCRATS TENNESSEE",
+     "amt": 3000.0
+    },
+    {
+     "n": "MEMPHIS BUILDING TRADES POLITICAL FUND",
+     "amt": 2000.0
+    },
+    {
+     "n": "IRON WORKERS LOCAL 167 POLITICAL ACTION LEAGUE",
+     "amt": 2000.0
+    },
+    {
+     "n": "FUTURE 901",
+     "amt": 2000.0
+    },
+    {
+     "n": "PLANNED PARENTHOOD TENNESSEE ACTION FUND",
+     "amt": 1900.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "FRANKLIN, TELISA",
+   "office": "State House",
+   "district": "96",
+   "committee": "FRANKLIN, TELISA",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 18517.0,
+   "n_contrib": 114,
+   "by_type": {
+    "individuals": 14067.0,
+    "pacs_orgs": 4450.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE RPAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "MEMPHIS CITY EMPLOYEES CREDIT UNION",
+     "amt": 500.0
+    },
+    {
+     "n": "VOGEL PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "TENNESSEE DENTAL PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "ASHAUN LLC",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "HUSETH, JESSE",
+   "office": "State House",
+   "district": "97",
+   "committee": "HUSETH, JESSE",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 286806.22,
+   "n_contrib": 5574,
+   "by_type": {
+    "individuals": 135328.53,
+    "pacs_orgs": 41150.0,
+    "party": 110327.69,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "HOUSE DEMOCRATIC CAUCUS",
+     "amt": 74521.05
+    },
+    {
+     "n": "TENNESSEE DEMOCRATIC PARTY",
+     "amt": 34506.64
+    },
+    {
+     "n": "TENNESSEE EDUC ASSN FUND FOR CHILDREN & PUBLIC EDU",
+     "amt": 15400.0
+    },
+    {
+     "n": "THE PROGRESS FUND",
+     "amt": 5000.0
+    },
+    {
+     "n": "D.R.I.V.E. (DC PAC)",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "GILLESPIE, JOHN",
+   "office": "State House",
+   "district": "97",
+   "committee": "GILLESPIE, JOHN",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 205975.0,
+   "n_contrib": 211,
+   "by_type": {
+    "individuals": 118825.0,
+    "pacs_orgs": 84750.0,
+    "party": 500.0,
+    "self": 1900.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "LAMBERTH PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "TENNESSEE MORTGAGE BANKERS PAC",
+     "amt": 3500.0
+    },
+    {
+     "n": "TENNESSEE RPAC",
+     "amt": 3250.0
+    },
+    {
+     "n": "EXCELLENCE IN PUBLIC EDUCATION PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "CAM PAC",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "PARKINSON, ANTONIO '2 SHAY'",
+   "office": "State House",
+   "district": "98",
+   "committee": "PARKINSON, ANTONIO '2 SHAY'",
+   "committee_id": null,
+   "party": "Democrat",
+   "total": 28197.8,
+   "n_contrib": 55,
+   "by_type": {
+    "individuals": 5285.0,
+    "pacs_orgs": 22912.8,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TENNESSEE EMPLOYEES ACTION MOVEMENT",
+     "amt": 2000.0
+    },
+    {
+     "n": "METRO MEMPHIS HOTEL & LODGING ASSN PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "MEMPHIS RESTAURANT ASSOCIATION PAC (MRA PAC)",
+     "amt": 1500.0
+    },
+    {
+     "n": "TENNESSEE CERTIFIED PUBLIC ACCOUNTANTS PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "HARRIS FRAZIER PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "LEATHERWOOD, TOM",
+   "office": "State House",
+   "district": "99",
+   "committee": "LEATHERWOOD, TOM",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 76946.81,
+   "n_contrib": 97,
+   "by_type": {
+    "individuals": 10960.0,
+    "pacs_orgs": 65770.2,
+    "party": 216.61,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "LAMBERTH PAC",
+     "amt": 10000.0
+    },
+    {
+     "n": "HCA TRISTAR FUND",
+     "amt": 7500.0
+    },
+    {
+     "n": "CAM PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "TENNESSEE RPAC",
+     "amt": 2250.0
+    },
+    {
+     "n": "TENNESSEE MEDICAL ASSOCIATIONS PAC (TMA PAC)",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MILLS, AMBER",
+   "office": "State House",
+   "district": "99",
+   "committee": "MILLS, AMBER",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 43766.84,
+   "n_contrib": 122,
+   "by_type": {
+    "individuals": 40516.84,
+    "pacs_orgs": 3250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "BICO ASSOCIATES SPECIAL ACCOUNT",
+     "amt": 1500.0
+    },
+    {
+     "n": "METRO MEMPHIS HOTEL & LODGING ASSN PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "COMMITTEE TO ELECT MARK BILLINGSLEY",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  }
+ ]
 }
