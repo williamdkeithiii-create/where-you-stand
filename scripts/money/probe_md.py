@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Probe the Maryland campaign finance public site's script bundles for public API endpoint names (no data). Exits 1."""
+"""Probe Maryland campaign finance public site: where the public contribution grid / data download endpoints are used
+and whether reCAPTCHA gates them (no data requested). Exits 1."""
 import re, sys, time, urllib.request
 UA = 'where-you-stand-data/1.0 (public voter guide; GitHub Actions)'
 B = 'https://campaignfinance.maryland.gov/'
@@ -9,19 +10,21 @@ def get(u):
 h = get(B)
 main = [s for s in re.findall(r'<script[^>]*src="([^"]+)"', h) if s.startswith('main-')][0]
 js = get(B + main)
-for k in ('GetPublicDownloadFile:', 'GetPublicDownloadFile="', 'https://', 'apiUrl', '/api'):
-    for m in list(re.finditer(re.escape(k), js))[:6]:
-        print('CTX', k, '|', js[max(0, m.start()-200): m.start()+400].replace('\n', ' '))
 chunks = sorted(set(re.findall(r'(chunk-[A-Z0-9]+\.js)', js)))
-print('CHUNKS', len(chunks))
-seen = 0
-for c in chunks:
-    cj = get(B + c)
-    hits = sorted(set(re.findall(r'[A-Za-z]+:"(api/[^"]+|/api/[^"]+|[A-Za-z]+/[A-Za-z]+(?:Public|Contribut|Receipt|Export|Download|Search)[A-Za-z/]*)"', cj)))
-    pub = [x for x in hits if re.search(r'Public|Contribut|Receipt|Export|Download|Search', x)]
-    if pub:
-        print('CHUNK', c, pub[:80]); seen += 1
-    for k in ('captcha', 'Captcha', 'Terms of', 'termsAccepted'):
-        for m in list(re.finditer(k, cj))[:2]:
-            print('CTXC', c, k, cj[max(0, m.start()-150): m.start()+150].replace('\n', ' '))
+allj = {c: get(B + c) for c in chunks}
+allj['main'] = js
+# endpoint constant names
+ep = allj['chunk-ZQB5ICH3.js']
+for k in ('PublicGrid/GetContributionList', 'PublicGrid/DownloadPublicGridData', 'PublicFiledReportAndDownload/GetDataDownloadInfo',
+          'PublicFiledReportAndDownload/GetDataDownloadDetails', 'ExportPublicData/GetExportPublicDownloadData'):
+    m = re.search(r'([A-Za-z0-9_$]+):"' + re.escape(k) + '"', ep)
+    print('CONST', k, m and m.group(1))
+    if m:
+        name = m.group(1)
+        for c, cj in allj.items():
+            for mm in list(re.finditer(r'\.' + re.escape(name) + r'\b', cj))[:3]:
+                print('  USE', c, cj[max(0, mm.start()-700): mm.start()+500].replace('\n', ' '))
+for c, cj in allj.items():
+    for mm in list(re.finditer(r'recaptcha|grecaptcha|Recaptcha|captchaToken|CaptchaToken', cj))[:4]:
+        print('RC', c, cj[max(0, mm.start()-250): mm.start()+250].replace('\n', ' '))
 sys.exit(1)
