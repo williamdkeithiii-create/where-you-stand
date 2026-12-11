@@ -11,7 +11,8 @@ const targets = JSON.parse(fs.readFileSync(listFile, 'utf8'));
   const one = async (t) => {
     const host = new URL(t.url).host; if (blocked.has(host)) { summary.push({ id: t.id, url: t.url, skipped: 'host blocked earlier' }); return; }
     const p = await ctx.newPage(); let rec = { id: t.id, url: t.url }; const bad = [];
-    p.on('response', x => { if (x.status() >= 400 && bad.length < 20) bad.push(x.status() + ' ' + x.url().slice(0, 150)); }); p.on('requestfailed', x => { if (bad.length < 20) bad.push('failed ' + x.url().slice(0, 150)); }); p.on('console', m => { if (m.type() === 'error' && bad.length < 20) bad.push('console ' + m.text().slice(0, 150)); });
+    p.on('response', x => { if (x.status() >= 400 && bad.length < 20) bad.push(x.status() + ' ' + x.url().slice(0, 150)); }); p.on('requestfailed', x => { if (bad.length < 20) bad.push('failed ' + x.url().slice(0, 150)); }); p.on('pageerror', e => { if (bad.length < 20) bad.push('pageerror ' + String(e).slice(0, 150)); }); if (t.netlog) { rec.net = []; p.on('response', x => { if (rec.net.length < 60) rec.net.push(x.status() + ' ' + x.url().slice(0, 150)); }); }
+    p.on('console', m => { if (m.type() === 'error' && bad.length < 20) bad.push('console ' + m.text().slice(0, 150)); });
     try {
       const r = await p.goto(t.url, { waitUntil: 'domcontentloaded', timeout: 45000 });
       if (!t.fast) { try { await p.waitForLoadState('networkidle', { timeout: 12000 }); } catch (e) {} }
@@ -22,7 +23,7 @@ const targets = JSON.parse(fs.readFileSync(listFile, 'utf8'));
       rec.links = await p.evaluate(() => [...document.querySelectorAll('a[href]')].map(a => { const lt = (a.innerText || a.title || a.getAttribute('aria-label') || '').trim().replace(/\s+/g, ' ').slice(0, 200);
         let ctx = '', el = a; for (let i = 0; i < 8 && el.parentElement; i++) { el = el.parentElement; const t = (el.innerText || '').trim().replace(/\s+/g, ' '); if (t.length > 700) break; if (/\d/.test(t) && t.length > lt.length + 3) { ctx = t; break; } }
         return [a.href, lt, ctx]; }));
-      if (t.checks) { const fold = x => x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); const body = fold(rec.text || '');
+      if (t.checks) { const fold = x => x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); const body = fold(t.full ? await p.evaluate(() => document.body ? document.body.textContent : '') : (rec.text || ''));
         rec.checks = t.checks.map(([id, lasts, dre]) => { const hit = lasts.find(l => body.includes(fold(l))); const i = hit ? body.indexOf(fold(hit)) : -1;
           return [id, !!hit, dre ? new RegExp(dre, 'i').test(body) : null, i >= 0 ? (rec.text || '').slice(Math.max(0, i - 60), i + 90).replace(/\s+/g, ' ') : '']; });
         delete rec.text; delete rec.links; }
@@ -38,7 +39,7 @@ const targets = JSON.parse(fs.readFileSync(listFile, 'utf8'));
       if (rec.status === 403 || rec.status === 429 || rec.botcheck) blocked.add(host);
     } catch (e) { rec.error = String(e).slice(0, 300); }
     rec.bad = bad; await p.close(); fs.writeFileSync(path.join(outDir, t.id + '.json'), JSON.stringify(rec));
-    summary.push({ id: t.id, url: t.url, status: rec.status, final: rec.final, title: rec.title, links: (rec.links || []).length, textlen: (rec.text || '').length, botcheck: rec.botcheck, error: rec.error, bad: (rec.bad || []).slice(0, 6), hasLast: rec.hasLast, distHit: rec.distHit, checks: (rec.checks || []).map(c => c[0] + ':' + (c[1] ? 'name' : 'NONAME') + (c[2] === null ? '' : c[2] ? '+dist' : ' NODIST')).join(' ') });
+    summary.push({ id: t.id, url: t.url, net: rec.net, status: rec.status, final: rec.final, title: rec.title, links: (rec.links || []).length, textlen: (rec.text || '').length, botcheck: rec.botcheck, error: rec.error, bad: (rec.bad || []).slice(0, 6), hasLast: rec.hasLast, distHit: rec.distHit, checks: (rec.checks || []).map(c => c[0] + ':' + (c[1] ? 'name' : 'NONAME') + (c[2] === null ? '' : c[2] ? '+dist' : ' NODIST')).join(' ') });
     console.log(JSON.stringify(summary[summary.length - 1]));
     await new Promise(r => setTimeout(r, 1500));
   };

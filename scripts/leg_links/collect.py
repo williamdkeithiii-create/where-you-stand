@@ -27,7 +27,7 @@ for cid, v in sorted(found.items()):
     c = res.get(cid)
     if not c:
         unchecked.append(cid); continue
-    if not (c['page'] and c['name']):
+    if not (c['page'] and c['name']) or ('page must show the district' in v['how'] and c['dist'] is not True):
         fails.append((cid, c)); continue
     if c['dist'] is False:
         nodist.append((cid, c['url']))

@@ -236,7 +236,12 @@ def ex_KS():
     return out
 
 def ex_LA():
-    return rows_from_ctx('LA_H', 'L', r'members\.aspx\?ID=\d+', r'District (\d+)')
+    return rows_from_ctx('LA_H', 'L', r'members\.aspx\?ID=\d+', r'District (\d+)') + \
+           [r for r in rows_from_ctx('LA_S', 'U', r'^https://senate\.la\.gov/smembers\.aspx\?ID=\d+$', r'District (\d+)') if r[2]]
+
+def ex_MS():
+    """Mississippi House member list (billstatus.ls.state.ms.us, Legislative Services): names and each member's own page, no districts."""
+    return [('L', None, t, u, 'MS_HX') for u, t, c in links('MS_HX', r'^https://billstatus\.ls\.state\.ms\.us/members/house/[A-Za-z]+\.xml$') if t]
 
 def ex_AR():
     out = []
@@ -329,7 +334,7 @@ def ex_MI():
         out.append(('L', m.group(3), m.group(2) + ' ' + m.group(1), 'https://www.house.mi.gov/AllRepresentatives', 'MI_H'))
     return out
 
-EX = {'26': ex_MI, '01': ex_AL, '30': ex_MT, '10': ex_DE, '72': ex_PR, '54': ex_WV, '38': ex_ND, '44': ex_RI, '46': ex_SD, '35': ex_NM, '49': ex_UT, '41': ex_OR, '36': ex_NY, '56': ex_WY, '02': ex_AK,
+EX = {'28': ex_MS, '26': ex_MI, '01': ex_AL, '30': ex_MT, '10': ex_DE, '72': ex_PR, '54': ex_WV, '38': ex_ND, '44': ex_RI, '46': ex_SD, '35': ex_NM, '49': ex_UT, '41': ex_OR, '36': ex_NY, '56': ex_WY, '02': ex_AK,
       '31': ex_NE, '32': ex_NV, '24': ex_MD, '20': ex_KS, '22': ex_LA, '05': ex_AR, '17': ex_IL, '08': ex_CO, '13': ex_GA}
 
 def run(states=None):
@@ -372,6 +377,13 @@ def run(states=None):
                 if len(set(norm(c[0]) for c in sur)) == 1:
                     c = sur[0]
                     found[k + '|' + nm] = {'u': c[1], 'off': c[0], 'src': c[2], 'how': 'surname+district; given name differs on the official list'}
+                    continue
+            if not named and how != 'name+district':
+                last = norm(nm).split()[-1]
+                sur = [c for c in cands if c[0] and last in split_name(c[0])[1]]
+                if len(set(norm(c[0]) for c in sur)) == 1 and len(set(c[1] for c in sur)) == 1:
+                    c = sur[0]
+                    found[k + '|' + nm] = {'u': c[1], 'off': c[0], 'src': c[2], 'how': 'surname only; given name differs and the list shows no district, so the page must show the district'}
                     continue
             notes[k + '|' + nm] = {'cands': sorted(set((c[0] or '?') for c in cands))[:6], 'n_named': len(named)}
     return found, notes, {s: len(v) for s, v in miss.items()}

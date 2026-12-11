@@ -40,6 +40,7 @@ for k, v in cands.items():
         continue
     byurl.setdefault(v['u'], []).append([k, lasts(name, v.get('off')), dre(key)])
 SPA = ('legislators.legmt.gov', 'sdlegislature.gov', 'wyoleg.gov')
-T = [dict({'id': 'V%s%04d' % (states[0], i), 'url': u, 'checks': c}, **({'wait': 5000} if any(x in u for x in SPA) else {'fast': 1})) for i, (u, c) in enumerate(sorted(byurl.items()))]
+ROSTER = ('https://www.house.mi.gov/AllRepresentatives',)  # member lists: names can sit in collapsed rows, so the whole page text is read
+T = [dict({'id': 'V%s%04d' % (states[0], i), 'url': u, 'checks': c}, **({'wait': 5000} if any(x in u for x in SPA) else {'fast': 1}), **({'full': 1} if u in ROSTER else {})) for i, (u, c) in enumerate(sorted(byurl.items()))]
 json.dump(T, open(out, 'w'), indent=0, ensure_ascii=False)
 print(len(T), 'pages', sum(len(t['checks']) for t in T), 'checks')
