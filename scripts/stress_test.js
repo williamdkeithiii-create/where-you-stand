@@ -310,7 +310,17 @@ async function openPage(browser, base, opts = {}) {
     if (typeof LEGN !== 'undefined') for (const k in LEGN) of.state += LEGN[k].split(';').filter(x => x.trim()).length;
     return { n, of }; });
   ok('R2', 'Same rules', lv.n.state > 0 && lv.n.mayor > 0, 'Officials at every level are graded (Congress, governors, state lawmakers, mayors)', Object.keys(lv.n).map(k => k + ' ' + lv.n[k] + ' of ' + lv.of[k]).join(', '));
-  ok('R3', 'Same rules', false, 'Every level is graded by the same method', 'Congress uses the record grade (attendance, lawmaking, funding); governors use Said vs. Done (promises kept). The About page describes these as two methods on one scale. State and local have no method yet.');
+  const kinds = await V.p.evaluate(() => {
+    const SVD = /said\s*vs\.?\s*done/i, out = { congress: {}, gov: {}, state: {}, mayor: {} };
+    const add = (lv, k) => { k = SVD.test(k || '') ? 'Said vs. Done' : (k || 'unlabeled'); out[lv][k] = (out[lv][k] || 0) + 1; };
+    CONGO.forEach(o => { let g = null; try { g = HOME.gradeOf(o); } catch (e) { } if (g && g.g) add('congress', g.k); });
+    (window.WYS_GOV || []).forEach(g => { if (g.grade) add('gov', 'Said vs. Done'); });
+    try { (window.WYS_STATE_GRADES || []).forEach(g => add('state', g.k || g.kind)); } catch (e) { }
+    try { (typeof CITIES !== 'undefined' ? CITIES : []).forEach(c => { if (c.grade || c.gr) add('mayor', (c.grade || c.gr).k || (c.grade || c.gr).kind); }); } catch (e) { }
+    return out; });
+  // Will, Dec 11, 2026: one method for every official, Said vs. Done
+  const lvOk = Object.keys(kinds).every(l => Object.keys(kinds[l]).length === 1 && kinds[l]['Said vs. Done'] > 0);
+  ok('R3', 'Same rules', lvOk, 'Every level is graded by one method, Said vs. Done (your pick, Dec 11)', Object.keys(kinds).map(l => l + ': ' + (Object.entries(kinds[l]).map(([k, n]) => n + ' ' + k).join(', ') || 'no grades yet')).join('; '));
   ok('R4', 'Same rules', /Every rule on this page is applied the same way to every official/.test(about), 'About page states that its rules apply the same way to every official');
   await V.ctx.close();
   });
