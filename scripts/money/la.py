@@ -243,6 +243,12 @@ def main():
         elif len(hits) > 1:
             print('ambiguous filer (skipped):', fn, '->', [h[:2] for h in hits])
     print('filer records matched to sitting officials:', len(match))
+    got = set(match.values())
+    for pp in people:
+        if pp not in got:
+            pl = toks(pp[2])[-1]
+            near = [(fn, n) for fn, n in filers.items() if toks(fn) and toks(fn)[-1] == pl]
+            print('no filer for', pp[:2], pp[2], '| same-last-name filer records:', near[:6])
 
     agg = {}
     stats = Counter()
