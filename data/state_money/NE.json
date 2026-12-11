@@ -12,7 +12,7 @@
    "district": null,
    "committee": "JIM PILLEN FOR GOVERNOR",
    "committee_id": "7688",
-   "party": null,
+   "party": "Republican",
    "total": 14281115.15,
    "n_contrib": 1549,
    "by_type": {
@@ -32,16 +32,16 @@
      "amt": 375000.0
     },
     {
+     "n": "POET, LLC",
+     "amt": 250000.0
+    },
+    {
      "n": "KAAPA ETHANOL HOLDINGS, LLC",
      "amt": 225000.0
     },
     {
      "n": "FOOTE CATTLE COMPANY LLC",
      "amt": 225000.0
-    },
-    {
-     "n": "SIOUXLAND ETHANOL LLC",
-     "amt": 200000.0
     }
    ],
    "src": null
@@ -52,7 +52,7 @@
    "district": null,
    "committee": "LYNNE WALZ FOR NEBRASKA",
    "committee_id": "7640",
-   "party": null,
+   "party": "Democratic",
    "total": 6857844.36,
    "n_contrib": 4487,
    "by_type": {
@@ -92,7 +92,7 @@
    "district": null,
    "committee": "GARY ROGGE FOR GOVERNOR",
    "committee_id": "10188",
-   "party": null,
+   "party": "Republican",
    "total": 37627.67,
    "n_contrib": 5,
    "by_type": {
@@ -106,12 +106,52 @@
    "src": null
   },
   {
+   "cand": "MICHAEL HILGERS",
+   "office": "Attorney General",
+   "district": null,
+   "committee": "FRIENDS OF MIKE HILGERS",
+   "committee_id": "7425",
+   "party": "Republican",
+   "total": 1715964.32,
+   "n_contrib": 331,
+   "by_type": {
+    "individuals": 365684.6,
+    "pacs_orgs": 1349279.72,
+    "party": 1000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RAGA ACTION FUND",
+     "amt": 300000.0
+    },
+    {
+     "n": "REPUBLICAN ATTORNEYS GENERAL ASSOCIATION",
+     "amt": 100000.0
+    },
+    {
+     "n": "REYNOLDS AMERICAN INC. / RAI SERVICES",
+     "amt": 50000.0
+    },
+    {
+     "n": "FANDUEL INC",
+     "amt": 50000.0
+    },
+    {
+     "n": "KAAPA ETHANOL HOLDINGS, LLC",
+     "amt": 47500.0
+    }
+   ],
+   "src": null
+  },
+  {
    "cand": "JOCELYN BRASHER",
    "office": "Attorney General",
    "district": null,
    "committee": "BRASHER FOR NE AG",
    "committee_id": "10252",
-   "party": null,
+   "party": "Democratic",
    "total": 777345.18,
    "n_contrib": 273,
    "by_type": {
@@ -146,12 +186,52 @@
    "src": null
   },
   {
+   "cand": "ROBERT EVNEN",
+   "office": "Secretary of State",
+   "district": null,
+   "committee": "BOB EVNEN FOR NEBRASKA",
+   "committee_id": "7381",
+   "party": "Republican",
+   "total": 350734.21,
+   "n_contrib": 172,
+   "by_type": {
+    "individuals": 157890.0,
+    "pacs_orgs": 157844.21,
+    "party": 35000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "NEBRASKA REALTORS PAC",
+     "amt": 45000.0
+    },
+    {
+     "n": "REPUBLICAN STATE LEADERSHIP COMMITTEE (C30002067)",
+     "amt": 35000.0
+    },
+    {
+     "n": "KISSEL KOHOUT ES ASSOCIATES LLC",
+     "amt": 17800.0
+    },
+    {
+     "n": "DIEGO FOR INDIANA",
+     "amt": 5000.0
+    },
+    {
+     "n": "AGTAC SERVICES LLC",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
    "cand": "SCOTT PETERSEN",
    "office": "Secretary of State",
    "district": null,
    "committee": "PETERSEN FOR NEBRASKA",
    "committee_id": "10243",
-   "party": null,
+   "party": "Republican",
    "total": 196491.14,
    "n_contrib": 155,
    "by_type": {
@@ -191,7 +271,7 @@
    "district": null,
    "committee": "SLATTERY FOR NEBRASKA",
    "committee_id": "7621",
-   "party": null,
+   "party": "Democratic",
    "total": 191983.33,
    "n_contrib": 250,
    "by_type": {
@@ -231,7 +311,7 @@
    "district": null,
    "committee": "SPELLERBERG FOR NEBRASKA",
    "committee_id": "10114",
-   "party": null,
+   "party": "Republican",
    "total": 1239508.31,
    "n_contrib": 153,
    "by_type": {
@@ -251,16 +331,16 @@
      "amt": 15000.0
     },
     {
-     "n": "ALL METALS MARKET, INC",
-     "amt": 10000.0
-    },
-    {
      "n": "WHOLESTONE FARM II, LLC",
      "amt": 10000.0
     },
     {
      "n": "FREMONT BEEF COMPANY",
      "amt": 10000.0
+    },
+    {
+     "n": "NEBRASKA HIGHWATER PAC (C00832568)",
+     "amt": 7500.0
     }
    ],
    "src": null
@@ -330,7 +410,7 @@
    "district": null,
    "committee": "FOLEY FOR THE PEOPLE- AUDITOR (2022)",
    "committee_id": "7383",
-   "party": null,
+   "party": "Republican",
    "total": 22618.06,
    "n_contrib": 21,
    "by_type": {
@@ -384,6 +464,46 @@
     {
      "n": "PACIFIC LIFE INSURANCE COMPANY",
      "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "STANLEY CLOUSE",
+   "office": "State Senate",
+   "district": null,
+   "committee": "CLOUSE FOR LEGISLATURE",
+   "committee_id": "9192",
+   "party": null,
+   "total": 18157.78,
+   "n_contrib": 61,
+   "by_type": {
+    "individuals": 1403.0,
+    "pacs_orgs": 16754.78,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "CARE PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "ALTRIA CLIENT SERVICES LLC & ITS AFFILIATES",
+     "amt": 1000.0
+    },
+    {
+     "n": "INVENERGY, LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "KAAPA ETHANOL HOLDINGS, LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "PEETZ & COMPANY",
+     "amt": 750.0
     }
    ],
    "src": null
@@ -1101,46 +1221,6 @@
    "src": null
   },
   {
-   "cand": "JAMES PATRICK CAVANAUGH",
-   "office": "State Senate",
-   "district": "9",
-   "committee": "NEIGHBORS FOR CAVANAUGH",
-   "committee_id": "7411",
-   "party": null,
-   "total": 31989.32,
-   "n_contrib": 20,
-   "by_type": {
-    "individuals": 8739.32,
-    "pacs_orgs": 23250.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "FRATERNAL ORDER OF POLICE #8",
-     "amt": 7000.0
-    },
-    {
-     "n": "FIREFIGHTERS FOR BETTER GOVERNMENT",
-     "amt": 5000.0
-    },
-    {
-     "n": "WORKING CLASS HEROES FUND",
-     "amt": 5000.0
-    },
-    {
-     "n": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS (IBEW) PAC VOLUNTARY FUND C00027342",
-     "amt": 4000.0
-    },
-    {
-     "n": "NEBRASKA REALTORS PAC",
-     "amt": 2250.0
-    }
-   ],
-   "src": null
-  },
-  {
    "cand": "JOHN CAVANAUGH",
    "office": "State Senate",
    "district": "9",
@@ -1465,15 +1545,15 @@
      "amt": 2000.0
     },
     {
-     "n": "MOLINA HEALTHCARE INC",
-     "amt": 2000.0
-    },
-    {
      "n": "COX COMMUNICATIONS, INC.",
      "amt": 1000.0
     },
     {
      "n": "FIRST NATIONAL OF NEBRASKA PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "PACIFIC LIFE INSURANCE COMPANY",
      "amt": 500.0
     }
    ],
@@ -1713,8 +1793,8 @@
      "amt": 2000.0
     },
     {
-     "n": "JENSEN ROGERT ASSOCIATES, INC.",
-     "amt": 1000.0
+     "n": "CONSOLIDATED COMPANIES, INC.",
+     "amt": 750.0
     }
    ],
    "src": null
@@ -1757,25 +1837,6 @@
      "amt": 1000.0
     }
    ],
-   "src": null
-  },
-  {
-   "cand": "BYRON D HANSEN",
-   "office": "State Senate",
-   "district": "16",
-   "committee": "CITIZENS FOR BYRON HANSEN",
-   "committee_id": "10682",
-   "party": null,
-   "total": 2675.0,
-   "n_contrib": 10,
-   "by_type": {
-    "individuals": 2675.0,
-    "pacs_orgs": 0.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [],
    "src": null
   },
   {
@@ -2151,8 +2212,8 @@
      "amt": 2000.0
     },
     {
-     "n": "MOLINA HEALTHCARE INC",
-     "amt": 2000.0
+     "n": "CARE PAC",
+     "amt": 1546.22
     }
    ],
    "src": null
@@ -2311,8 +2372,8 @@
      "amt": 2000.0
     },
     {
-     "n": "MOLINA HEALTHCARE INC",
-     "amt": 2000.0
+     "n": "COX COMMUNICATIONS",
+     "amt": 1600.0
     }
    ],
    "src": null
@@ -2507,11 +2568,11 @@
      "amt": 2500.0
     },
     {
-     "n": "MOLINA HEALTHCARE INC",
-     "amt": 2000.0
+     "n": "NEBRASKA INSURANCE FEDERATION PAC",
+     "amt": 1000.0
     },
     {
-     "n": "NEBRASKA INSURANCE FEDERATION PAC",
+     "n": "COPIC INSURANCE COMPANY",
      "amt": 1000.0
     }
    ],
@@ -2891,12 +2952,12 @@
      "amt": 2500.0
     },
     {
-     "n": "MOLINA HEALTHCARE INC",
-     "amt": 2000.0
-    },
-    {
      "n": "CARE PAC",
      "amt": 1500.0
+    },
+    {
+     "n": "NEBRASKA CATTLEMEN INC NC STATE PAC",
+     "amt": 1000.0
     }
    ],
    "src": null
@@ -2982,46 +3043,6 @@
    "src": null
   },
   {
-   "cand": "STANLEY CLOUSE",
-   "office": "State Senate",
-   "district": "37",
-   "committee": "CLOUSE FOR LEGISLATURE",
-   "committee_id": "9192",
-   "party": null,
-   "total": 18157.78,
-   "n_contrib": 61,
-   "by_type": {
-    "individuals": 1403.0,
-    "pacs_orgs": 16754.78,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "CARE PAC",
-     "amt": 1000.0
-    },
-    {
-     "n": "ALTRIA CLIENT SERVICES LLC & ITS AFFILIATES",
-     "amt": 1000.0
-    },
-    {
-     "n": "MOLINA HEALTHCARE INC",
-     "amt": 1000.0
-    },
-    {
-     "n": "KAAPA ETHANOL HOLDINGS, LLC",
-     "amt": 1000.0
-    },
-    {
-     "n": "PEETZ & COMPANY",
-     "amt": 750.0
-    }
-   ],
-   "src": null
-  },
-  {
    "cand": "TIM ANDERSON",
    "office": "State Senate",
    "district": "38",
@@ -3083,6 +3104,10 @@
      "amt": 4000.0
     },
     {
+     "n": "INVENERGY, LLC",
+     "amt": 3000.0
+    },
+    {
      "n": "NEXTERA ENERGY RESOURCES, LLC",
      "amt": 2500.0
     },
@@ -3092,10 +3117,6 @@
     },
     {
      "n": "KALSHI INC",
-     "amt": 2500.0
-    },
-    {
-     "n": "NEBRASKA STATE EDUCATION ASSOCIATION PAC",
      "amt": 2500.0
     }
    ],
@@ -3299,6 +3320,10 @@
      "amt": 21750.0
     },
     {
+     "n": "INVENERGY, LLC",
+     "amt": 20000.0
+    },
+    {
      "n": "PAC MANAGEMENT SERVICES, LLC",
      "amt": 6000.0
     },
@@ -3308,10 +3333,6 @@
     },
     {
      "n": "HORSEMEN'S EXPOSITION & RACING INC. DBA HORSEMENS PARK",
-     "amt": 5000.0
-    },
-    {
-     "n": "WARHORSE GAMING LLC",
      "amt": 5000.0
     }
    ],
@@ -3427,12 +3448,12 @@
      "amt": 8000.0
     },
     {
-     "n": "MOLINA HEALTHCARE INC",
-     "amt": 7500.0
-    },
-    {
      "n": "NEBRASKA HOSPITAL ASSOCIATION PAC NHAPAC",
      "amt": 7000.0
+    },
+    {
+     "n": "NEBRASKA REALTORS PAC",
+     "amt": 6000.0
     }
    ],
    "src": null
@@ -3499,10 +3520,6 @@
      "amt": 7000.0
     },
     {
-     "n": "CONNIE LAPASEOTES, LTD",
-     "amt": 5000.0
-    },
-    {
      "n": "LA VACA CATTLE CO",
      "amt": 5000.0
     },
@@ -3513,6 +3530,10 @@
     {
      "n": "KAAPA ETHANOL HOLDINGS, LLC",
      "amt": 4000.0
+    },
+    {
+     "n": "CENTENE CORPORATION (63105)",
+     "amt": 3500.0
     }
    ],
    "src": null
@@ -3536,10 +3557,6 @@
    "top_groups": [
     {
      "n": "ASSOCIATED BUILDERS & CONTRACTORS (ABC PAC)",
-     "amt": 500.0
-    },
-    {
-     "n": "PETER KIEWIT SONS' INC.",
      "amt": 500.0
     }
    ],
@@ -3619,8 +3636,8 @@
      "amt": 2000.0
     },
     {
-     "n": "MOLINA HEALTHCARE INC",
-     "amt": 2000.0
+     "n": "CARE PAC",
+     "amt": 1500.0
     }
    ],
    "src": null
@@ -3643,10 +3660,6 @@
    },
    "top_groups": [
     {
-     "n": "MOLINA HEALTHCARE INC",
-     "amt": 7500.0
-    },
-    {
      "n": "NEBRASKA HOSPITAL ASSOCIATION PAC NHAPAC",
      "amt": 6500.0
     },
@@ -3661,6 +3674,10 @@
     {
      "n": "CARE PAC",
      "amt": 5138.72
+    },
+    {
+     "n": "NEBRASKA INSURANCE FEDERATION PAC",
+     "amt": 4500.0
     }
    ],
    "src": null
