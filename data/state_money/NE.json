@@ -1,0 +1,3737 @@
+{
+ "st": "NE",
+ "source": "Nebraska Accountability and Disclosure Commission",
+ "src": "https://nadc-e.nebraska.gov/PublicSite/DataDownload.aspx",
+ "through": "2026-11-06",
+ "cycle_from": "2025-01-01",
+ "notes": "Receipts reported to candidate committees for the Legislature and statewide executive offices, from the NADC contributions and loans bulk extracts (as filed). Excludes loans, refunds, pledges not yet paid, interest and other non-contribution receipts, and transfers from the candidate's own committees. Office and district from the Secretary of State 2026 primary candidate filing list; the Legislature is nonpartisan.",
+ "filers": [
+  {
+   "cand": "JIM PILLEN",
+   "office": "Governor",
+   "district": null,
+   "committee": "JIM PILLEN FOR GOVERNOR",
+   "committee_id": "7688",
+   "party": null,
+   "total": 14281115.15,
+   "n_contrib": 1549,
+   "by_type": {
+    "individuals": 6542187.82,
+    "pacs_orgs": 7728427.33,
+    "party": 10500.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RGA RIGHT DIRECTION PAC",
+     "amt": 2000000.0
+    },
+    {
+     "n": "UNION PACIFIC RAILROAD COMPANY",
+     "amt": 375000.0
+    },
+    {
+     "n": "KAAPA ETHANOL HOLDINGS, LLC",
+     "amt": 225000.0
+    },
+    {
+     "n": "FOOTE CATTLE COMPANY LLC",
+     "amt": 225000.0
+    },
+    {
+     "n": "SIOUXLAND ETHANOL LLC",
+     "amt": 200000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "LYNNE WALZ",
+   "office": "Governor",
+   "district": null,
+   "committee": "LYNNE WALZ FOR NEBRASKA",
+   "committee_id": "7640",
+   "party": null,
+   "total": 6857844.36,
+   "n_contrib": 4487,
+   "by_type": {
+    "individuals": 4131314.66,
+    "pacs_orgs": 2721873.93,
+    "party": 4655.77,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "GOVERNMENT THAT WORKS PAC",
+     "amt": 800000.0
+    },
+    {
+     "n": "DEMOCRATIC GOVERNORS ASSOCIATION",
+     "amt": 707500.0
+    },
+    {
+     "n": "WAY BACK PAC",
+     "amt": 498000.0
+    },
+    {
+     "n": "DEMOCRACY NEBRASKA",
+     "amt": 351000.0
+    },
+    {
+     "n": "NEBRASKA STATE EDUCATION ASSOCIATION PAC",
+     "amt": 50000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "GARY ROGGE",
+   "office": "Governor",
+   "district": null,
+   "committee": "GARY ROGGE FOR GOVERNOR",
+   "committee_id": "10188",
+   "party": null,
+   "total": 37627.67,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 37627.67,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "JOCELYN BRASHER",
+   "office": "Attorney General",
+   "district": null,
+   "committee": "BRASHER FOR NE AG",
+   "committee_id": "10252",
+   "party": null,
+   "total": 777345.18,
+   "n_contrib": 273,
+   "by_type": {
+    "individuals": 554785.95,
+    "pacs_orgs": 218549.11,
+    "party": 3881.12,
+    "self": 129.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "DEMOCRACY NEBRASKA",
+     "amt": 125400.0
+    },
+    {
+     "n": "NEBRASKA GROUNDSWELL",
+     "amt": 70655.95
+    },
+    {
+     "n": "GROUNDSWELL",
+     "amt": 13317.16
+    },
+    {
+     "n": "WOMEN WHO RUN NEBRASKA PAC",
+     "amt": 3156.0
+    },
+    {
+     "n": "OTOE COUNTY DEMOCRATIC CENTRAL COMMITTEE",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "SCOTT PETERSEN",
+   "office": "Secretary of State",
+   "district": null,
+   "committee": "PETERSEN FOR NEBRASKA",
+   "committee_id": "10243",
+   "party": null,
+   "total": 196491.14,
+   "n_contrib": 155,
+   "by_type": {
+    "individuals": 131825.5,
+    "pacs_orgs": 11100.0,
+    "party": 10750.0,
+    "self": 42815.64,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "REPUBLICAN STATE LEADERSHIP COMMITTEE (C30002067)",
+     "amt": 10000.0
+    },
+    {
+     "n": "NEBRASKA FARM BUREAU FEDERATION PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "MAPCO, INC.",
+     "amt": 2000.0
+    },
+    {
+     "n": "NEBRASKA BANKERS STATE POLITICAL ACTION COMMITTEE",
+     "amt": 1500.0
+    },
+    {
+     "n": "PENNER PATIENT CARE INC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "SARAH SLATTERY",
+   "office": "Secretary of State",
+   "district": null,
+   "committee": "SLATTERY FOR NEBRASKA",
+   "committee_id": "7621",
+   "party": null,
+   "total": 191983.33,
+   "n_contrib": 250,
+   "by_type": {
+    "individuals": 70710.01,
+    "pacs_orgs": 83788.16,
+    "party": 37475.16,
+    "self": 10.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "DEMOCRACY NEBRASKA",
+     "amt": 40000.0
+    },
+    {
+     "n": "NEBRASKA DEMOCRATIC PARTY",
+     "amt": 34175.16
+    },
+    {
+     "n": "NEBRASKA GROUNDSWELL",
+     "amt": 20915.51
+    },
+    {
+     "n": "CAVANAUGH FOR NEBRASKA",
+     "amt": 10000.0
+    },
+    {
+     "n": "WOMEN WHO RUN NEBRASKA PAC",
+     "amt": 3122.65
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JOEY SPELLERBERG",
+   "office": "Treasurer",
+   "district": null,
+   "committee": "SPELLERBERG FOR NEBRASKA",
+   "committee_id": "10114",
+   "party": null,
+   "total": 1239508.31,
+   "n_contrib": 153,
+   "by_type": {
+    "individuals": 143185.0,
+    "pacs_orgs": 1095823.31,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "COMMON SENSE NEBRASKA",
+     "amt": 965000.0
+    },
+    {
+     "n": "THE GOVERNOR HEINEMAN COMMITTEE",
+     "amt": 15000.0
+    },
+    {
+     "n": "ALL METALS MARKET, INC",
+     "amt": 10000.0
+    },
+    {
+     "n": "WHOLESTONE FARM II, LLC",
+     "amt": 10000.0
+    },
+    {
+     "n": "FREMONT BEEF COMPANY",
+     "amt": 10000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "CHRISTIAN ESPINOSA TORRES",
+   "office": "Treasurer",
+   "district": null,
+   "committee": "CHRISTIAN FOR TREASURER",
+   "committee_id": "10056",
+   "party": null,
+   "total": 46074.0,
+   "n_contrib": 48,
+   "by_type": {
+    "individuals": 37199.0,
+    "pacs_orgs": 6125.0,
+    "party": 500.0,
+    "self": 2250.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "HAWKINS CONSTRUCTION COMPANY",
+     "amt": 2000.0
+    },
+    {
+     "n": "I.B.E.W. LOCAL UNION NO. 22 ( IBEW LOCAL 22 )",
+     "amt": 1000.0
+    },
+    {
+     "n": "STEAMFITTERS AND PLUMBERS LU 464 PAC FUND",
+     "amt": 1000.0
+    },
+    {
+     "n": "OTHERS (NON-INDIVIDUALS) WHO HAVE CONTRIBUTED DURING PERIOD, BUT EACH $250 OR LESS FOR CALENDAR YEAR",
+     "amt": 625.0
+    },
+    {
+     "n": "NEBRASKA DEMOCRATIC PARTY",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JASMINE GIBSON",
+   "office": "Treasurer",
+   "district": null,
+   "committee": "JASMINE FOR TREASURER",
+   "committee_id": "10378",
+   "party": null,
+   "total": 4008.21,
+   "n_contrib": 19,
+   "by_type": {
+    "individuals": 3700.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 308.21,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "MICHAEL FOLEY",
+   "office": "Auditor",
+   "district": null,
+   "committee": "FOLEY FOR THE PEOPLE- AUDITOR (2022)",
+   "committee_id": "7383",
+   "party": null,
+   "total": 22618.06,
+   "n_contrib": 21,
+   "by_type": {
+    "individuals": 22118.06,
+    "pacs_orgs": 0.0,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "SAUNDERS COUNTY NEBRASKA REPUBLICAN PARTY",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "DAVE WORDEKEMPER",
+   "office": "State Senate",
+   "district": null,
+   "committee": "DAVE WORDEKEMPER FOR LEGISLATURE",
+   "committee_id": "9310",
+   "party": null,
+   "total": 18938.1,
+   "n_contrib": 75,
+   "by_type": {
+    "individuals": 883.27,
+    "pacs_orgs": 18054.83,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "NEBRASKA REALTORS PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "REYNOLDS AMERICAN INC. / RAI SERVICES",
+     "amt": 1500.0
+    },
+    {
+     "n": "NEBRASKA STATE EDUCATION ASSOCIATION PAC",
+     "amt": 1043.27
+    },
+    {
+     "n": "NEBRASKA CATTLEMEN INC NC STATE PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "PACIFIC LIFE INSURANCE COMPANY",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MIKE ALBRECHT",
+   "office": "State Senate",
+   "district": null,
+   "committee": "MIKE ALBRECHT FOR LEGISLATURE",
+   "committee_id": "9283",
+   "party": null,
+   "total": 3139.25,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 3139.25,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "JONI ALBRECHT FOR LEGISLATURE",
+     "amt": 3139.25
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "ANDREW SAKALOSKY",
+   "office": "State Senate",
+   "district": null,
+   "committee": "SAKALOSKY FOR LEGISLATURE",
+   "committee_id": "7684",
+   "party": null,
+   "total": 2262.15,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 2262.15,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "JOHN LOWE",
+   "office": "State Senate",
+   "district": null,
+   "committee": "JOHN LOWE FOR LEGISLATURE",
+   "committee_id": "7456",
+   "party": null,
+   "total": 177.93,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 177.93,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "ANNA WISHART",
+   "office": "State Senate",
+   "district": null,
+   "committee": "ANNA WISHART FOR LEGISLATURE",
+   "committee_id": "7699",
+   "party": null,
+   "total": 116.93,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 116.93,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "WILLIAM RUSS BARGER",
+   "office": "State Senate",
+   "district": null,
+   "committee": "FRIENDS OF BARGER FOR LEGISLATURE",
+   "committee_id": "8024",
+   "party": null,
+   "total": 56.44,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 56.44,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "BOB HALLSTROM",
+   "office": "State Senate",
+   "district": "1",
+   "committee": "BOB HALLSTROM FOR LEGISLATURE",
+   "committee_id": "9293",
+   "party": null,
+   "total": 57866.14,
+   "n_contrib": 132,
+   "by_type": {
+    "individuals": 7000.0,
+    "pacs_orgs": 50866.14,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "NEBRASKA REALTORS PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "AT & T SERVICES INC",
+     "amt": 2500.0
+    },
+    {
+     "n": "NEBRASKA INSURANCE FEDERATION PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "CENTENE MANAGEMENT COMPANY (68508)",
+     "amt": 2000.0
+    },
+    {
+     "n": "NEBRASKA BANKERS STATE POLITICAL ACTION COMMITTEE",
+     "amt": 1800.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "CAITLIN KNUTSON",
+   "office": "State Senate",
+   "district": "2",
+   "committee": "KNUTSON FOR LEGISLATURE",
+   "committee_id": "10031",
+   "party": null,
+   "total": 217112.66,
+   "n_contrib": 153,
+   "by_type": {
+    "individuals": 50370.84,
+    "pacs_orgs": 165175.34,
+    "party": 1211.36,
+    "self": 355.12,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "IBEW PAC VOLUNTARY FUND",
+     "amt": 38000.0
+    },
+    {
+     "n": "DEMOCRACY NEBRASKA",
+     "amt": 25000.0
+    },
+    {
+     "n": "NEBRASKA STATE EDUCATION ASSOCIATION PAC",
+     "amt": 17500.0
+    },
+    {
+     "n": "NECA-IBEW LMCC, LINCOLN, INC.",
+     "amt": 15000.0
+    },
+    {
+     "n": "INTERNATIONAL ASSN OF FIRE FIGHTERS (LINCOLN FIRE FIGHTERS ASSN.) LOCAL 644",
+     "amt": 10000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "DEAN WILLIAM HELMICK",
+   "office": "State Senate",
+   "district": "2",
+   "committee": "HELMICK FOR LEGISLATURE",
+   "committee_id": "9781",
+   "party": null,
+   "total": 207122.34,
+   "n_contrib": 335,
+   "by_type": {
+    "individuals": 93604.92,
+    "pacs_orgs": 111991.72,
+    "party": 750.0,
+    "self": 775.7,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "NEBRASKA CHAMBER OF COMMERCE AND INDUSTRY PAC",
+     "amt": 9500.0
+    },
+    {
+     "n": "ROB CLEMENTS FOR LEGISLATURE",
+     "amt": 7314.0
+    },
+    {
+     "n": "NEBRASKA BANKERS STATE POLITICAL ACTION COMMITTEE",
+     "amt": 6000.0
+    },
+    {
+     "n": "NEBRASKA LEADERSHIP FUND PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "NEBRASKA HIGHWATER PAC",
+     "amt": 4000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JAYDEN LLOYD SPEED",
+   "office": "State Senate",
+   "district": "2",
+   "committee": "SPEED FOR NEBRASKA",
+   "committee_id": "9865",
+   "party": null,
+   "total": 36072.98,
+   "n_contrib": 61,
+   "by_type": {
+    "individuals": 32469.28,
+    "pacs_orgs": 3450.0,
+    "party": 0.0,
+    "self": 153.7,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "NEBRASKA GREAT PLAINS LABORERS DISTRICT COUNCIL PAC FUND (GPLDC PAC)",
+     "amt": 1500.0
+    },
+    {
+     "n": "FRIENDS FOR MAGGIE DOUGLAS",
+     "amt": 1200.0
+    },
+    {
+     "n": "MARGO JUAREZ FOR NEBRASKA LEGISLATURE",
+     "amt": 500.0
+    },
+    {
+     "n": "NAPE AFSCME PEOPLE",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "ROBERT CLEMENTS",
+   "office": "State Senate",
+   "district": "2",
+   "committee": "ROB CLEMENTS FOR LEGISLATURE",
+   "committee_id": "7360",
+   "party": null,
+   "total": 1000.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 1000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "COX COMMUNICATIONS",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "VICTOR ROUNTREE",
+   "office": "State Senate",
+   "district": "3",
+   "committee": "ROUNTREE FOR LEGISLATURE",
+   "committee_id": "9245",
+   "party": null,
+   "total": 11530.0,
+   "n_contrib": 23,
+   "by_type": {
+    "individuals": 1930.0,
+    "pacs_orgs": 9600.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "OTHERS (NON-INDIVIDUALS) WHO HAVE CONTRIBUTED DURING PERIOD, BUT EACH $250 OR LESS FOR CALENDAR YEAR",
+     "amt": 3800.0
+    },
+    {
+     "n": "REYNOLDS AMERICAN INC. / RAI SERVICES",
+     "amt": 2000.0
+    },
+    {
+     "n": "NEBRASKA REALTORS PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "ASSOCIATED BEVERAGE DISTRIBUTORS OF NEBRASKA - BPAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "PEETZ & COMPANY",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BRAD VON GILLERN",
+   "office": "State Senate",
+   "district": "4",
+   "committee": "VON GILLERN FOR NEBRASKA",
+   "committee_id": "7627",
+   "party": null,
+   "total": 754773.22,
+   "n_contrib": 385,
+   "by_type": {
+    "individuals": 229322.77,
+    "pacs_orgs": 525450.45,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "NEBRASKA CHAMBER OF COMMERCE AND INDUSTRY PAC",
+     "amt": 35000.0
+    },
+    {
+     "n": "GREATER OMAHA CHAMBER PAC",
+     "amt": 25035.18
+    },
+    {
+     "n": "AGC HIGHWAY IMPROVEMENT PAC",
+     "amt": 20035.18
+    },
+    {
+     "n": "NEBRASKA BANKERS STATE POLITICAL ACTION COMMITTEE",
+     "amt": 13235.18
+    },
+    {
+     "n": "NEBRASKA REALTORS PAC",
+     "amt": 13000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "CINDY MAXWELL-OSTDIEK",
+   "office": "State Senate",
+   "district": "4",
+   "committee": "FRIENDS OF CINDY MAXWELL-OSTDIEK",
+   "committee_id": "7576",
+   "party": null,
+   "total": 508236.78,
+   "n_contrib": 201,
+   "by_type": {
+    "individuals": 137089.68,
+    "pacs_orgs": 371147.1,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "DEMOCRACY NEBRASKA",
+     "amt": 110000.0
+    },
+    {
+     "n": "NEBRASKANS FOR A STRONGER FUTURE",
+     "amt": 101700.0
+    },
+    {
+     "n": "PLANNED PARENTHOOD ADVOCATES OF NEBRASKA",
+     "amt": 27864.2
+    },
+    {
+     "n": "WAY BACK PAC",
+     "amt": 25000.0
+    },
+    {
+     "n": "NEBRASKA STATE EDUCATION ASSOCIATION PAC",
+     "amt": 17500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MARGO JUAREZ",
+   "office": "State Senate",
+   "district": "5",
+   "committee": "MARGO JUAREZ FOR NEBRASKA LEGISLATURE",
+   "committee_id": "8270",
+   "party": null,
+   "total": 9877.46,
+   "n_contrib": 11,
+   "by_type": {
+    "individuals": 600.0,
+    "pacs_orgs": 7104.55,
+    "party": 0.0,
+    "self": 2172.91,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "CARPENTERS UNION #1306",
+     "amt": 2000.0
+    },
+    {
+     "n": "EDUCATION COMMISSION OF THE STATES",
+     "amt": 1080.72
+    },
+    {
+     "n": "COUNCIL OF STATE GOVERNMENTS",
+     "amt": 1058.71
+    },
+    {
+     "n": "NEBRASKA REALTORS PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "COX COMMUNICATIONS",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "PATRICK LEAHY",
+   "office": "State Senate",
+   "district": "6",
+   "committee": "LEAHY FOR NEBRASKA",
+   "committee_id": "10131",
+   "party": null,
+   "total": 264579.12,
+   "n_contrib": 240,
+   "by_type": {
+    "individuals": 61199.46,
+    "pacs_orgs": 197458.66,
+    "party": 5921.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "CONSERVATION PAC",
+     "amt": 45000.0
+    },
+    {
+     "n": "WAY BACK PAC",
+     "amt": 22500.0
+    },
+    {
+     "n": "FIREFIGHTERS FOR BETTER GOVERNMENT",
+     "amt": 10000.0
+    },
+    {
+     "n": "GREATER OMAHA CHAMBER PAC",
+     "amt": 8500.0
+    },
+    {
+     "n": "NEBRASKA CHAMBER OF COMMERCE AND INDUSTRY PAC",
+     "amt": 7500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "NATE OSTDIEK",
+   "office": "State Senate",
+   "district": "6",
+   "committee": "NATE OSTDIEK FOR NEBRASKA LEGISLATURE",
+   "committee_id": "10036",
+   "party": null,
+   "total": 95513.39,
+   "n_contrib": 86,
+   "by_type": {
+    "individuals": 63813.0,
+    "pacs_orgs": 28194.78,
+    "party": 1905.61,
+    "self": 1600.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS (IBEW) PAC VOLUNTARY FUND C00027342",
+     "amt": 25000.0
+    },
+    {
+     "n": "NEBRASKA DEMOCRATIC PARTY",
+     "amt": 1711.36
+    },
+    {
+     "n": "NAPE AFSCME PEOPLE",
+     "amt": 1000.0
+    },
+    {
+     "n": "MARGO JUAREZ FOR NEBRASKA LEGISLATURE",
+     "amt": 750.0
+    },
+    {
+     "n": "CAMPAIGN FOR A HEALTHY NEBRASKA",
+     "amt": 750.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MACHAELA CAVANAUGH",
+   "office": "State Senate",
+   "district": "6",
+   "committee": "MACHAELA CAVANAUGH FOR LEGISLATURE",
+   "committee_id": "7357",
+   "party": null,
+   "total": 15123.56,
+   "n_contrib": 81,
+   "by_type": {
+    "individuals": 5102.92,
+    "pacs_orgs": 10020.64,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "CARE PAC",
+     "amt": 1680.16
+    },
+    {
+     "n": "CONSOLIDATED COMPANIES, INC.",
+     "amt": 580.16
+    },
+    {
+     "n": "KISSEL KOHOUT ES ASSOCIATES LLC",
+     "amt": 580.16
+    },
+    {
+     "n": "NEBRASKA TELECOMMUNICATIONS ASSOCIATION PAC",
+     "amt": 580.16
+    },
+    {
+     "n": "NEBRASKA STATE EDUCATION ASSOCIATION PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "DUNIXI GUERECA",
+   "office": "State Senate",
+   "district": "7",
+   "committee": "NEIGHBORS FOR GUERECA",
+   "committee_id": "9071",
+   "party": null,
+   "total": 26020.0,
+   "n_contrib": 48,
+   "by_type": {
+    "individuals": 1020.0,
+    "pacs_orgs": 25000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "OTHERS (NON-INDIVIDUALS) WHO HAVE CONTRIBUTED DURING PERIOD, BUT EACH $250 OR LESS FOR CALENDAR YEAR",
+     "amt": 3950.0
+    },
+    {
+     "n": "NEBRASKA REALTORS PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "NEBRASKA STATE EDUCATION ASSOCIATION PAC",
+     "amt": 1250.0
+    },
+    {
+     "n": "COX COMMUNICATIONS",
+     "amt": 1100.0
+    },
+    {
+     "n": "CARPENTERS UNION #1306",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "ERIN FEICHTINGER",
+   "office": "State Senate",
+   "district": "8",
+   "committee": "ERIN FOR NEBRASKA",
+   "committee_id": "9949",
+   "party": null,
+   "total": 150305.27,
+   "n_contrib": 165,
+   "by_type": {
+    "individuals": 102324.2,
+    "pacs_orgs": 47981.07,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "I.B.E.W. LOCAL UNION NO. 22 ( IBEW LOCAL 22 )",
+     "amt": 5000.0
+    },
+    {
+     "n": "FIREFIGHTERS FOR BETTER GOVERNMENT",
+     "amt": 5000.0
+    },
+    {
+     "n": "IBEW PAC VOLUNTARY FUND",
+     "amt": 5000.0
+    },
+    {
+     "n": "NEXTERA ENERGY RESOURCES, LLC",
+     "amt": 2500.0
+    },
+    {
+     "n": "NEBRASKA COOPERATIVE COUNCIL - POLITICAL ACTION COMMITTEE",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JOSH LIVINGSTON",
+   "office": "State Senate",
+   "district": "8",
+   "committee": "LIVINGSTON FOR NEBRASKA",
+   "committee_id": "9950",
+   "party": null,
+   "total": 121135.08,
+   "n_contrib": 65,
+   "by_type": {
+    "individuals": 80535.08,
+    "pacs_orgs": 19825.0,
+    "party": 75.0,
+    "self": 20700.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "LIVINGSTON HOLDINGS, INC",
+     "amt": 15000.0
+    },
+    {
+     "n": "SMART TD PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "OTHERS (NON-INDIVIDUALS) WHO HAVE CONTRIBUTED DURING PERIOD, BUT EACH $250 OR LESS FOR CALENDAR YEAR",
+     "amt": 850.0
+    },
+    {
+     "n": "TEAMSTERS LOCAL 554 PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "CONSOLIDATED COMPANIES, INC.",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MEGAN HUNT",
+   "office": "State Senate",
+   "district": "8",
+   "committee": "NEIGHBORS FOR MEGAN HUNT",
+   "committee_id": "7431",
+   "party": null,
+   "total": 6033.0,
+   "n_contrib": 46,
+   "by_type": {
+    "individuals": 3583.0,
+    "pacs_orgs": 2450.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "NEBRASKA STATE EDUCATION ASSOCIATION PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "COX COMMUNICATIONS, INC.",
+     "amt": 1000.0
+    },
+    {
+     "n": "POP PAC (NEBRASKA BEVERAGE ASSOCIATION)",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JAMES PATRICK CAVANAUGH",
+   "office": "State Senate",
+   "district": "9",
+   "committee": "NEIGHBORS FOR CAVANAUGH",
+   "committee_id": "7411",
+   "party": null,
+   "total": 31989.32,
+   "n_contrib": 20,
+   "by_type": {
+    "individuals": 8739.32,
+    "pacs_orgs": 23250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "FRATERNAL ORDER OF POLICE #8",
+     "amt": 7000.0
+    },
+    {
+     "n": "FIREFIGHTERS FOR BETTER GOVERNMENT",
+     "amt": 5000.0
+    },
+    {
+     "n": "WORKING CLASS HEROES FUND",
+     "amt": 5000.0
+    },
+    {
+     "n": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS (IBEW) PAC VOLUNTARY FUND C00027342",
+     "amt": 4000.0
+    },
+    {
+     "n": "NEBRASKA REALTORS PAC",
+     "amt": 2250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JOHN CAVANAUGH",
+   "office": "State Senate",
+   "district": "9",
+   "committee": "CAVANAUGH FOR NEBRASKA",
+   "committee_id": "7356",
+   "party": null,
+   "total": 250.0,
+   "n_contrib": 7,
+   "by_type": {
+    "individuals": 250.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "CINDY JOHNSON",
+   "office": "State Senate",
+   "district": "10",
+   "committee": "CINDY JOHNSON FOR NEBRASKA",
+   "committee_id": "10093",
+   "party": null,
+   "total": 444326.61,
+   "n_contrib": 230,
+   "by_type": {
+    "individuals": 105892.03,
+    "pacs_orgs": 337073.22,
+    "party": 1211.36,
+    "self": 150.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "DEMOCRACY NEBRASKA",
+     "amt": 100000.0
+    },
+    {
+     "n": "NEBRASKANS FOR A STRONGER FUTURE",
+     "amt": 83700.0
+    },
+    {
+     "n": "PLANNED PARENTHOOD ADVOCATES OF NEBRASKA",
+     "amt": 27685.9
+    },
+    {
+     "n": "WAY BACK PAC",
+     "amt": 15000.0
+    },
+    {
+     "n": "NEBRASKA & SOUTHWEST IOWA BUILDING & CONSTRUCTION TRADES COUNCIL",
+     "amt": 7500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "REBECCA RENS",
+   "office": "State Senate",
+   "district": "10",
+   "committee": "REBECCA FOR NEBRASKA",
+   "committee_id": "10089",
+   "party": null,
+   "total": 100855.1,
+   "n_contrib": 112,
+   "by_type": {
+    "individuals": 45789.89,
+    "pacs_orgs": 50065.21,
+    "party": 0.0,
+    "self": 5000.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "UP RAILROAD COMPANY",
+     "amt": 6000.0
+    },
+    {
+     "n": "NEBRASKA BANKERS STATE POLITICAL ACTION COMMITTEE",
+     "amt": 3500.0
+    },
+    {
+     "n": "AGC HIGHWAY IMPROVEMENT PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "ALLIANCE OMAHA SOCCER LLC DBA UNION OMAHA",
+     "amt": 2500.0
+    },
+    {
+     "n": "HDR, INC. EMPLOYEE OWNERS PAC C00103903",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "WENDY DEBOER",
+   "office": "State Senate",
+   "district": "10",
+   "committee": "WENDY DEBOER FOR NEBRASKA",
+   "committee_id": "7620",
+   "party": null,
+   "total": 61598.69,
+   "n_contrib": 91,
+   "by_type": {
+    "individuals": 19747.17,
+    "pacs_orgs": 41851.52,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "CHARTER COMMUNICATIONS",
+     "amt": 10000.0
+    },
+    {
+     "n": "OTHERS (NON-INDIVIDUALS) WHO HAVE CONTRIBUTED DURING PERIOD, BUT EACH $250 OR LESS FOR CALENDAR YEAR",
+     "amt": 4700.0
+    },
+    {
+     "n": "GREAT PLAINS COMMUNICATIONS, INC.",
+     "amt": 3632.6
+    },
+    {
+     "n": "ASSOCIATED BEVERAGE DISTRIBUTORS OF NEBRASKA - BPAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "CONSOLIDATED COMPANIES, INC.",
+     "amt": 1801.92
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "TERRELL M MCKINNEY",
+   "office": "State Senate",
+   "district": "11",
+   "committee": "PEOPLE FOR TERRELL MCKINNEY",
+   "committee_id": "7461",
+   "party": null,
+   "total": 15654.25,
+   "n_contrib": 60,
+   "by_type": {
+    "individuals": 1850.0,
+    "pacs_orgs": 13804.25,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "JULIAN YOUNG BUSINESS ADVISORS",
+     "amt": 5000.0
+    },
+    {
+     "n": "CARE PAC",
+     "amt": 1046.17
+    },
+    {
+     "n": "NEBRASKA HEALTHCARE ASSOCIATION CARE PAC",
+     "amt": 1046.17
+    },
+    {
+     "n": "KISSEL KOHOUT ES ASSOCIATES LLC",
+     "amt": 546.17
+    },
+    {
+     "n": "CENTENE MANAGEMENT COMPANY LLC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "CHRISTY KNORR",
+   "office": "State Senate",
+   "district": "12",
+   "committee": "NEIGHBORS FOR CHRISTY KNORR",
+   "committee_id": "10038",
+   "party": null,
+   "total": 223635.38,
+   "n_contrib": 165,
+   "by_type": {
+    "individuals": 13433.17,
+    "pacs_orgs": 154707.22,
+    "party": 51174.68,
+    "self": 4320.31,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "DEMOCRACY NEBRASKA",
+     "amt": 100000.0
+    },
+    {
+     "n": "NEBRASKA DEMOCRATIC PARTY",
+     "amt": 43049.68
+    },
+    {
+     "n": "FIREFIGHTERS FOR BETTER GOVERNMENT",
+     "amt": 10000.0
+    },
+    {
+     "n": "DEMOCRATIC LEGISLATIVE CAMPAIGN COMMITTEE(C00608380)",
+     "amt": 7500.0
+    },
+    {
+     "n": "PLANNED PARENTHOOD ADVOCATES OF NEBRASKA",
+     "amt": 5694.84
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MERV RIEPE",
+   "office": "State Senate",
+   "district": "12",
+   "committee": "RIEPE FOR NEBRASKA",
+   "committee_id": "8007",
+   "party": null,
+   "total": 176848.34,
+   "n_contrib": 230,
+   "by_type": {
+    "individuals": 9310.51,
+    "pacs_orgs": 167537.83,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "NEBRASKA ASSOCIATION OF TRIAL ATTORNEYS PAC",
+     "amt": 15000.0
+    },
+    {
+     "n": "NEBRASKA CHAMBER OF COMMERCE AND INDUSTRY PAC",
+     "amt": 10750.0
+    },
+    {
+     "n": "NEBRASKA BANKERS STATE POLITICAL ACTION COMMITTEE",
+     "amt": 9660.51
+    },
+    {
+     "n": "NEBRASKA REALTORS PAC",
+     "amt": 7000.0
+    },
+    {
+     "n": "NEBRASKA INSURANCE FEDERATION PAC",
+     "amt": 6000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "THOMAS KASTRUP",
+   "office": "State Senate",
+   "district": "12",
+   "committee": "KASTRUP FOR NEBRASKA",
+   "committee_id": "10259",
+   "party": null,
+   "total": 83352.92,
+   "n_contrib": 39,
+   "by_type": {
+    "individuals": 34925.0,
+    "pacs_orgs": 35749.0,
+    "party": 12258.92,
+    "self": 420.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "WAY BACK PAC",
+     "amt": 15000.0
+    },
+    {
+     "n": "NEBRASKA DEMOCRATIC PARTY",
+     "amt": 12258.92
+    },
+    {
+     "n": "HANSEN FOR LANCASTER",
+     "amt": 10000.0
+    },
+    {
+     "n": "NEBRASKANS FOR A STRONGER FUTURE",
+     "amt": 10000.0
+    },
+    {
+     "n": "NAPE AFSCME PEOPLE",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "ASHLEI SPIVEY",
+   "office": "State Senate",
+   "district": "13",
+   "committee": "ASHLEI FOR NEBRASKA",
+   "committee_id": "9259",
+   "party": null,
+   "total": 9550.0,
+   "n_contrib": 12,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 9550.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "NEBRASKA REALTORS PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "NEBRASKA STATE EDUCATION ASSOCIATION PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "MOLINA HEALTHCARE INC",
+     "amt": 2000.0
+    },
+    {
+     "n": "COX COMMUNICATIONS, INC.",
+     "amt": 1000.0
+    },
+    {
+     "n": "FIRST NATIONAL OF NEBRASKA PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "SUANN WITT",
+   "office": "State Senate",
+   "district": "14",
+   "committee": "SUANN WITT FOR NEBRASKA",
+   "committee_id": "10201",
+   "party": null,
+   "total": 436240.25,
+   "n_contrib": 144,
+   "by_type": {
+    "individuals": 84136.66,
+    "pacs_orgs": 337895.64,
+    "party": 10107.95,
+    "self": 4100.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "NEBRASKANS FOR A STRONGER FUTURE",
+     "amt": 123700.0
+    },
+    {
+     "n": "DEMOCRACY NEBRASKA",
+     "amt": 110000.0
+    },
+    {
+     "n": "WAY BACK PAC",
+     "amt": 22500.0
+    },
+    {
+     "n": "NEBRASKA STATE EDUCATION ASSOCIATION PAC",
+     "amt": 15000.0
+    },
+    {
+     "n": "PLANNED PARENTHOOD ADVOCATES OF NEBRASKA",
+     "amt": 12690.14
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BILL BOWES",
+   "office": "State Senate",
+   "district": "14",
+   "committee": "CITIZENS FOR BILL BOWES",
+   "committee_id": "9891",
+   "party": null,
+   "total": 213565.79,
+   "n_contrib": 437,
+   "by_type": {
+    "individuals": 108955.0,
+    "pacs_orgs": 103330.92,
+    "party": 0.0,
+    "self": 1279.87,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "CITIZENS TO ELECT JOHN ARCH",
+     "amt": 5750.0
+    },
+    {
+     "n": "FIREFIGHTERS FOR BETTER GOVERNMENT",
+     "amt": 5000.0
+    },
+    {
+     "n": "NEBRASKA LEADERSHIP FUND PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "NEBRASKA BANKERS STATE POLITICAL ACTION COMMITTEE",
+     "amt": 4500.0
+    },
+    {
+     "n": "NEBRASKA HIGHWATER PAC",
+     "amt": 3500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JAY JACKSON",
+   "office": "State Senate",
+   "district": "14",
+   "committee": "JAY JACKSON FOR LEGISLATURE",
+   "committee_id": "9763",
+   "party": null,
+   "total": 88890.9,
+   "n_contrib": 209,
+   "by_type": {
+    "individuals": 53518.29,
+    "pacs_orgs": 34372.61,
+    "party": 0.0,
+    "self": 1000.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "PAPILLION PROFESSIONAL FIREFIGHTERS IAFF LOCAL 3767",
+     "amt": 5100.0
+    },
+    {
+     "n": "WITH HONOR FUND",
+     "amt": 5000.0
+    },
+    {
+     "n": "BELLEVUE FIRE IAFF LOCAL #4906",
+     "amt": 2500.0
+    },
+    {
+     "n": "NEBRASKA ASSOCIATION OF TRIAL ATTORNEYS PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "GREAT PLAINS COMMUNICATIONS, INC.",
+     "amt": 2074.87
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JOHN ARCH",
+   "office": "State Senate",
+   "district": "14",
+   "committee": "CITIZENS TO ELECT JOHN ARCH",
+   "committee_id": "7325",
+   "party": null,
+   "total": 15250.0,
+   "n_contrib": 11,
+   "by_type": {
+    "individuals": 2500.0,
+    "pacs_orgs": 12750.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "CARE PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "VALERO PAC C00109546",
+     "amt": 2500.0
+    },
+    {
+     "n": "CHARTER COMMUNICATIONS",
+     "amt": 1000.0
+    },
+    {
+     "n": "COX COMMUNICATIONS",
+     "amt": 1000.0
+    },
+    {
+     "n": "KIEWIT CORPORATION",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "TED JAPP",
+   "office": "State Senate",
+   "district": "16",
+   "committee": "TED JAPP FOR LEGISLATURE",
+   "committee_id": "10169",
+   "party": null,
+   "total": 121052.05,
+   "n_contrib": 133,
+   "by_type": {
+    "individuals": 52041.41,
+    "pacs_orgs": 69010.64,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "NEBRASKA CHIROPRACTIC PHYSICIANS ASSOCIATION, INC",
+     "amt": 14000.0
+    },
+    {
+     "n": "NEBRASKA BANKERS STATE POLITICAL ACTION COMMITTEE",
+     "amt": 4000.0
+    },
+    {
+     "n": "NEBRASKA REALTORS PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "NEBRASKA HIGHWATER PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "NEBRASKA FARM BUREAU FEDERATION PAC",
+     "amt": 2181.28
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "CINDY CHATT",
+   "office": "State Senate",
+   "district": "16",
+   "committee": "CHATT FOR NEBRASKA",
+   "committee_id": "10305",
+   "party": null,
+   "total": 54744.77,
+   "n_contrib": 111,
+   "by_type": {
+    "individuals": 22834.31,
+    "pacs_orgs": 28548.26,
+    "party": 3362.2,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "NEBRASKA STATE EDUCATION ASSOCIATION PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "WOMEN WHO RUN NEBRASKA PAC",
+     "amt": 3421.55
+    },
+    {
+     "n": "NEBRASKA DEMOCRATIC PARTY",
+     "amt": 3362.2
+    },
+    {
+     "n": "ALTRIA CLIENT SERVICES, INC. (VA)",
+     "amt": 2000.0
+    },
+    {
+     "n": "JENSEN ROGERT ASSOCIATES, INC.",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BENJAMIN HANSEN",
+   "office": "State Senate",
+   "district": "16",
+   "committee": "BEN HANSEN FOR LEGISLATURE",
+   "committee_id": "7405",
+   "party": null,
+   "total": 13661.24,
+   "n_contrib": 23,
+   "by_type": {
+    "individuals": 1000.0,
+    "pacs_orgs": 12661.24,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "CENTENE MANAGEMENT COMPANY LLC",
+     "amt": 1500.0
+    },
+    {
+     "n": "CARE PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "ALTRIA CLIENT SERVICES, INC. (VA)",
+     "amt": 1000.0
+    },
+    {
+     "n": "COX COMMUNICATIONS",
+     "amt": 1000.0
+    },
+    {
+     "n": "NEBRASKA INSURANCE FEDERATION PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BYRON D HANSEN",
+   "office": "State Senate",
+   "district": "16",
+   "committee": "CITIZENS FOR BYRON HANSEN",
+   "committee_id": "10682",
+   "party": null,
+   "total": 2675.0,
+   "n_contrib": 10,
+   "by_type": {
+    "individuals": 2675.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "GLEN MEYER",
+   "office": "State Senate",
+   "district": "17",
+   "committee": "GLEN MEYER FOR LEGISLATURE",
+   "committee_id": "9164",
+   "party": null,
+   "total": 14102.0,
+   "n_contrib": 40,
+   "by_type": {
+    "individuals": 1252.0,
+    "pacs_orgs": 12850.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RAI SERVICES COMPANY",
+     "amt": 1500.0
+    },
+    {
+     "n": "CARE PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "SIOUXLAND ETHANOL LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "TYSON FOODS, INC.",
+     "amt": 1000.0
+    },
+    {
+     "n": "NEBRASKA REALTORS PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JESS GOLDONI",
+   "office": "State Senate",
+   "district": "18",
+   "committee": "JESS GOLDONI FOR LEGISLATURE",
+   "committee_id": "10075",
+   "party": null,
+   "total": 459546.3,
+   "n_contrib": 228,
+   "by_type": {
+    "individuals": 97349.07,
+    "pacs_orgs": 348276.51,
+    "party": 13920.72,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "NEBRASKA DONOR ALLIANCE",
+     "amt": 75000.0
+    },
+    {
+     "n": "NEBRASKANS FOR A STRONGER FUTURE",
+     "amt": 47200.0
+    },
+    {
+     "n": "PLANNED PARENTHOOD ADVOCATES OF NEBRASKA",
+     "amt": 38191.26
+    },
+    {
+     "n": "DEMOCRACY NEBRASKA",
+     "amt": 35000.0
+    },
+    {
+     "n": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS (IBEW) PAC VOLUNTARY FUND C00027342",
+     "amt": 30000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "TAYLOR ROYAL",
+   "office": "State Senate",
+   "district": "18",
+   "committee": "TAYLOR ROYAL FOR LEGISLATURE",
+   "committee_id": "9995",
+   "party": null,
+   "total": 227051.62,
+   "n_contrib": 227,
+   "by_type": {
+    "individuals": 92858.0,
+    "pacs_orgs": 114093.62,
+    "party": 0.0,
+    "self": 20100.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "FRIENDS OF MIKE HILGERS",
+     "amt": 10000.0
+    },
+    {
+     "n": "NEBRASKA BANKERS STATE POLITICAL ACTION COMMITTEE",
+     "amt": 6000.0
+    },
+    {
+     "n": "FIREFIGHTERS FOR BETTER GOVERNMENT",
+     "amt": 5000.0
+    },
+    {
+     "n": "WARHORSE GAMING",
+     "amt": 5000.0
+    },
+    {
+     "n": "UP RAILROAD COMPANY",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "DEREK SCHWARTZ",
+   "office": "State Senate",
+   "district": "18",
+   "committee": "SCHWARTZ FOR NEBRASKA",
+   "committee_id": "10166",
+   "party": null,
+   "total": 22510.87,
+   "n_contrib": 80,
+   "by_type": {
+    "individuals": 18260.87,
+    "pacs_orgs": 4250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "DILLON BROTHERS HARLEY-DAVIDSON, INC.",
+     "amt": 1000.0
+    },
+    {
+     "n": "NEBRASKA STATE HOME BUILDERS ASSOCIATION PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "COMMUNITY ORGANIZATION FOR PUBLIC SAFETY PAC (COPS PAC)",
+     "amt": 500.0
+    },
+    {
+     "n": "FRATERAL ORDER OF POLICE 28",
+     "amt": 500.0
+    },
+    {
+     "n": "NEBRASKA HOSPITAL ASSOCIATION PAC NHAPAC",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "CHRISTY ARMENDARIZ",
+   "office": "State Senate",
+   "district": "18",
+   "committee": "FRIENDS OF CHRISTY ARMENDARIZ",
+   "committee_id": "7369",
+   "party": null,
+   "total": 8275.94,
+   "n_contrib": 49,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 8275.94,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "CARE PAC",
+     "amt": 1537.54
+    },
+    {
+     "n": "CENTENE CORPORATION (63105)",
+     "amt": 500.0
+    },
+    {
+     "n": "NEBRASKA HOSPITAL ASSOCIATION PAC NHAPAC",
+     "amt": 500.0
+    },
+    {
+     "n": "UNITEDHEALTH GROUP INC. PAC C00274431",
+     "amt": 500.0
+    },
+    {
+     "n": "NEBRASKA BANKERS STATE POLITICAL ACTION COMMITTEE",
+     "amt": 337.54
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "ROBERT DOVER",
+   "office": "State Senate",
+   "district": "19",
+   "committee": "ROBERT DOVER FOR NEBRASKA",
+   "committee_id": "8471",
+   "party": null,
+   "total": 29600.0,
+   "n_contrib": 58,
+   "by_type": {
+    "individuals": 1250.0,
+    "pacs_orgs": 28350.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "NEBRASKA CATTLEMEN INC NC STATE PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "BNSF RAILWAY COMPANY",
+     "amt": 2500.0
+    },
+    {
+     "n": "HAWKINS CONSTRUCTION COMPANY",
+     "amt": 2000.0
+    },
+    {
+     "n": "UNITED HEALTH GROUP PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "CARE PAC",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JOHN FREDRICKSON",
+   "office": "State Senate",
+   "district": "20",
+   "committee": "FRIENDS FOR JOHN FREDRICKSON",
+   "committee_id": "7645",
+   "party": null,
+   "total": 495286.81,
+   "n_contrib": 381,
+   "by_type": {
+    "individuals": 153646.71,
+    "pacs_orgs": 341140.1,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "DEMOCRACY NEBRASKA",
+     "amt": 120000.0
+    },
+    {
+     "n": "PLANNED PARENTHOOD ADVOCATES OF NEBRASKA",
+     "amt": 20633.08
+    },
+    {
+     "n": "NEBRASKA ASSOCIATION OF TRIAL ATTORNEYS PAC",
+     "amt": 12500.0
+    },
+    {
+     "n": "NEBRASKA MEDICAL PAC",
+     "amt": 9000.0
+    },
+    {
+     "n": "NEXTERA ENERGY RESOURCES, LLC",
+     "amt": 7500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "CHRIS ANDERSON",
+   "office": "State Senate",
+   "district": "20",
+   "committee": "ANDERSON FOR NEBRASKA",
+   "committee_id": "10122",
+   "party": null,
+   "total": 51108.38,
+   "n_contrib": 76,
+   "by_type": {
+    "individuals": 41833.38,
+    "pacs_orgs": 5775.0,
+    "party": 0.0,
+    "self": 3500.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RICHLAND HOMES LLC",
+     "amt": 1500.0
+    },
+    {
+     "n": "COMMITTEE TO ELECT KATHLEEN KAUTH",
+     "amt": 1000.0
+    },
+    {
+     "n": "OTHERS (NON-INDIVIDUALS) WHO HAVE CONTRIBUTED DURING PERIOD, BUT EACH $250 OR LESS FOR CALENDAR YEAR",
+     "amt": 775.0
+    },
+    {
+     "n": "HARDING FOR COUNCIL",
+     "amt": 750.0
+    },
+    {
+     "n": "CROSSPARTISAN PAC II",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "DAN WITT",
+   "office": "State Senate",
+   "district": "20",
+   "committee": "DAN WITT FOR LEGISLATURE",
+   "committee_id": "10303",
+   "party": null,
+   "total": 14300.0,
+   "n_contrib": 34,
+   "by_type": {
+    "individuals": 13300.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 1000.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "BEAU BALLARD",
+   "office": "State Senate",
+   "district": "21",
+   "committee": "BALLARD FOR NEBRASKA",
+   "committee_id": "8722",
+   "party": null,
+   "total": 41985.74,
+   "n_contrib": 67,
+   "by_type": {
+    "individuals": 1046.22,
+    "pacs_orgs": 40939.52,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "CHARTER COMMUNICATIONS",
+     "amt": 10000.0
+    },
+    {
+     "n": "ASSOCIATED BEVERAGE DISTRIBUTORS OF NEBRASKA - BPAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "ALTRIA CLIENT SERVICES, INC. (VA)",
+     "amt": 2000.0
+    },
+    {
+     "n": "NEBRASKA INSURANCE FEDERATION PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "MOLINA HEALTHCARE INC",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "DAWSON BRUNSWICK",
+   "office": "State Senate",
+   "district": "22",
+   "committee": "BRUNSWICK FOR LEGISLATURE",
+   "committee_id": "10283",
+   "party": null,
+   "total": 74108.41,
+   "n_contrib": 121,
+   "by_type": {
+    "individuals": 5350.0,
+    "pacs_orgs": 68758.37,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.04
+   },
+   "top_groups": [
+    {
+     "n": "NEBRASKA REALTORS PAC",
+     "amt": 3500.0
+    },
+    {
+     "n": "HUSKER GAMING LLC",
+     "amt": 3000.0
+    },
+    {
+     "n": "NEBRASKA BANKERS STATE POLITICAL ACTION COMMITTEE",
+     "amt": 2500.0
+    },
+    {
+     "n": "NEXTERA ENERGY RESOURCES, LLC",
+     "amt": 2500.0
+    },
+    {
+     "n": "KALSHI INC",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JARED STORM",
+   "office": "State Senate",
+   "district": "23",
+   "committee": "STORM FOR LEGISLATURE",
+   "committee_id": "9039",
+   "party": null,
+   "total": 34139.95,
+   "n_contrib": 76,
+   "by_type": {
+    "individuals": 16050.0,
+    "pacs_orgs": 18089.95,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "NEBRASKA REALTORS PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "TYSON FOODS, INC.",
+     "amt": 1000.0
+    },
+    {
+     "n": "BNSF RAILWAY COMPANY",
+     "amt": 1000.0
+    },
+    {
+     "n": "ALTRIA CLIENT SERVICES, INC. (VA)",
+     "amt": 1000.0
+    },
+    {
+     "n": "KAAPA ETHANOL HOLDINGS, LLC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JANA JO HUGHES",
+   "office": "State Senate",
+   "district": "24",
+   "committee": "JANA HUGHES FOR LEGISLATURE",
+   "committee_id": "7413",
+   "party": null,
+   "total": 111602.2,
+   "n_contrib": 307,
+   "by_type": {
+    "individuals": 27206.23,
+    "pacs_orgs": 84395.97,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "NEXTERA ENERGY RESOURCES, LLC",
+     "amt": 7500.0
+    },
+    {
+     "n": "NEBRASKA BANKERS STATE POLITICAL ACTION COMMITTEE",
+     "amt": 5771.16
+    },
+    {
+     "n": "NEBRASKA HOSPITAL ASSOCIATION PAC NHAPAC",
+     "amt": 4200.0
+    },
+    {
+     "n": "NEBRASKA REALTORS PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "NEBRASKA OPTOMETRIC ASSOCIATION PAC",
+     "amt": 2536.23
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "CAROLYN BOSN",
+   "office": "State Senate",
+   "district": "25",
+   "committee": "BOSN FOR LEGISLATURE",
+   "committee_id": "8854",
+   "party": null,
+   "total": 45539.95,
+   "n_contrib": 89,
+   "by_type": {
+    "individuals": 1100.0,
+    "pacs_orgs": 44439.95,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "CHARTER COMMUNICATIONS",
+     "amt": 10000.0
+    },
+    {
+     "n": "NEBRASKA REALTORS PAC",
+     "amt": 5500.0
+    },
+    {
+     "n": "ASSOCIATED BEVERAGE DISTRIBUTORS OF NEBRASKA - BPAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "NEBRASKA INSURANCE FEDERATION PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "MOLINA HEALTHCARE INC",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "GEORGE DUNGAN III",
+   "office": "State Senate",
+   "district": "26",
+   "committee": "GEORGE FOR NEBRASKA",
+   "committee_id": "7669",
+   "party": null,
+   "total": 357742.1,
+   "n_contrib": 296,
+   "by_type": {
+    "individuals": 55439.84,
+    "pacs_orgs": 293744.12,
+    "party": 6558.14,
+    "self": 2000.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "DEMOCRACY NEBRASKA",
+     "amt": 60000.0
+    },
+    {
+     "n": "BOLD ALLIANCE",
+     "amt": 20000.0
+    },
+    {
+     "n": "NEBRASKA ASSOCIATION OF TRIAL ATTORNEYS PAC",
+     "amt": 12500.0
+    },
+    {
+     "n": "OTHERS (NON-INDIVIDUALS) WHO HAVE CONTRIBUTED DURING PERIOD, BUT EACH $250 OR LESS FOR CALENDAR YEAR",
+     "amt": 12184.4
+    },
+    {
+     "n": "CAVANAUGH FOR NEBRASKA",
+     "amt": 11000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JASON PROKOP",
+   "office": "State Senate",
+   "district": "27",
+   "committee": "PROKOP FOR LEGISLATURE",
+   "committee_id": "9114",
+   "party": null,
+   "total": 47645.67,
+   "n_contrib": 77,
+   "by_type": {
+    "individuals": 5419.83,
+    "pacs_orgs": 42225.84,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "AGC HIGHWAY IMPROVEMENT PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "OTHERS (NON-INDIVIDUALS) WHO HAVE CONTRIBUTED DURING PERIOD, BUT EACH $250 OR LESS FOR CALENDAR YEAR",
+     "amt": 3779.4
+    },
+    {
+     "n": "NEBRASKA REALTORS PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "WARHORSE GAMING LLC",
+     "amt": 2500.0
+    },
+    {
+     "n": "HORSEMEN'S EXPOSITION & RACING D.B.A. LEGACY DOWNS",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "PATRICIA PANSING BROOKS",
+   "office": "State Senate",
+   "district": "28",
+   "committee": "PANSING BROOKS FOR LEGISLATURE",
+   "committee_id": "7491",
+   "party": null,
+   "total": 303599.29,
+   "n_contrib": 1027,
+   "by_type": {
+    "individuals": 243929.5,
+    "pacs_orgs": 56958.43,
+    "party": 2711.36,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "NEBRASKA REALTORS PAC",
+     "amt": 6000.0
+    },
+    {
+     "n": "NEBRASKA BANKERS STATE POLITICAL ACTION COMMITTEE",
+     "amt": 3300.0
+    },
+    {
+     "n": "BROTHERHOOD OF LOCOMOTIVE ENGINEERS & TRAINMEN PAC FUND (BLET) C00099234",
+     "amt": 3000.0
+    },
+    {
+     "n": "CITIZENS FOR ROBAK",
+     "amt": 3000.0
+    },
+    {
+     "n": "WOMEN WHO RUN NEBRASKA PAC",
+     "amt": 2750.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JANE RAYBOULD",
+   "office": "State Senate",
+   "district": "28",
+   "committee": "JANE RAYBOULD FOR LEGISLATURE",
+   "committee_id": "7675",
+   "party": null,
+   "total": 8167.7,
+   "n_contrib": 14,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 8167.7,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "OTHERS (NON-INDIVIDUALS) WHO HAVE CONTRIBUTED DURING PERIOD, BUT EACH $250 OR LESS FOR CALENDAR YEAR",
+     "amt": 4888.25
+    },
+    {
+     "n": "CARE PAC",
+     "amt": 1045.89
+    },
+    {
+     "n": "NEBRASKA GROCERY INDUSTRY ASSOCIATION PAC",
+     "amt": 545.89
+    },
+    {
+     "n": "CENTENE MANAGEMENT COMPANY LLC",
+     "amt": 500.0
+    },
+    {
+     "n": "NEBRASKA BANKERS STATE POLITICAL ACTION COMMITTEE",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "ELIOT BOSTAR",
+   "office": "State Senate",
+   "district": "29",
+   "committee": "ELIOT BOSTAR FOR LEGISLATURE",
+   "committee_id": "7586",
+   "party": null,
+   "total": 95750.0,
+   "n_contrib": 16,
+   "by_type": {
+    "individuals": 6500.0,
+    "pacs_orgs": 89250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "ALLIANCE OMAHA SOCCER LLC DBA UNION OMAHA",
+     "amt": 75000.0
+    },
+    {
+     "n": "CHARTER COMMUNICATIONS",
+     "amt": 2500.0
+    },
+    {
+     "n": "ASSOCIATED BEVERAGE DISTRIBUTORS OF NEBRASKA - BPAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "MOLINA HEALTHCARE INC",
+     "amt": 2000.0
+    },
+    {
+     "n": "NEBRASKA INSURANCE FEDERATION PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "CALLY IDEUS",
+   "office": "State Senate",
+   "district": "30",
+   "committee": "IDEUS FOR NEBRASKA",
+   "committee_id": "9903",
+   "party": null,
+   "total": 165603.63,
+   "n_contrib": 204,
+   "by_type": {
+    "individuals": 46044.73,
+    "pacs_orgs": 114568.15,
+    "party": 100.0,
+    "self": 4890.75,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "NAIFA PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "NEBRASKA LEADERSHIP FUND PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "NEBRASKA REALTORS PAC",
+     "amt": 4500.0
+    },
+    {
+     "n": "NATIONAL ASSOCIATION OF BENEFITS & INSURANCE PROFESSIONALS NABIP",
+     "amt": 4500.0
+    },
+    {
+     "n": "ALTRIA CLIENT SERVICES, INC. (VA)",
+     "amt": 4500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JANET BOCK",
+   "office": "State Senate",
+   "district": "30",
+   "committee": "JANET BOCK FOR LEGISLATURE",
+   "committee_id": "10364",
+   "party": null,
+   "total": 123035.82,
+   "n_contrib": 35,
+   "by_type": {
+    "individuals": 14674.45,
+    "pacs_orgs": 72250.0,
+    "party": 3111.37,
+    "self": 33000.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "DEMOCRACY NEBRASKA",
+     "amt": 50000.0
+    },
+    {
+     "n": "WAY BACK PAC",
+     "amt": 10000.0
+    },
+    {
+     "n": "CONRAD FOR LEGISLATURE",
+     "amt": 5000.0
+    },
+    {
+     "n": "WOMEN WHO RUN NEBRASKA PAC",
+     "amt": 2750.0
+    },
+    {
+     "n": "NEBRASKA STATE EDUCATION ASSOCIATION PAC",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MYRON DORN",
+   "office": "State Senate",
+   "district": "30",
+   "committee": "DORN FOR LEGISLATURE",
+   "committee_id": "7374",
+   "party": null,
+   "total": 1500.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 1500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "CARE PAC",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "KATHLEEN KAUTH",
+   "office": "State Senate",
+   "district": "31",
+   "committee": "COMMITTEE TO ELECT KATHLEEN KAUTH",
+   "committee_id": "8325",
+   "party": null,
+   "total": 23974.92,
+   "n_contrib": 75,
+   "by_type": {
+    "individuals": 3916.33,
+    "pacs_orgs": 20058.59,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "CARE PAC",
+     "amt": 2062.27
+    },
+    {
+     "n": "ALLIANCE OMAHA SOCCER LLC DBA UNION OMAHA",
+     "amt": 1500.0
+    },
+    {
+     "n": "NEBRASKA INSURANCE FEDERATION PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "NEBRASKA HOSPITAL ASSOCIATION PAC NHAPAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "TYSON FOODS, INC.",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MARK SCHOENROCK",
+   "office": "State Senate",
+   "district": "32",
+   "committee": "SCHOENROCK FOR LEGISLATURE",
+   "committee_id": "9956",
+   "party": null,
+   "total": 142255.95,
+   "n_contrib": 242,
+   "by_type": {
+    "individuals": 41135.0,
+    "pacs_orgs": 90070.95,
+    "party": 0.0,
+    "self": 11000.0,
+    "other": 50.0
+   },
+   "top_groups": [
+    {
+     "n": "WESTIN FOODS INC",
+     "amt": 6500.0
+    },
+    {
+     "n": "NEBRASKA LEADERSHIP FUND PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "NEBRASKA BANKERS STATE POLITICAL ACTION COMMITTEE",
+     "amt": 3800.0
+    },
+    {
+     "n": "NEBRASKA CHAMBER OF COMMERCE AND INDUSTRY PAC",
+     "amt": 3400.0
+    },
+    {
+     "n": "NEBRASKA COOPERATIVE COUNCIL - POLITICAL ACTION COMMITTEE",
+     "amt": 3000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "THOMAS J BRANDT",
+   "office": "State Senate",
+   "district": "32",
+   "committee": "BRANDT FOR LEGISLATURE",
+   "committee_id": "7345",
+   "party": null,
+   "total": 9868.82,
+   "n_contrib": 43,
+   "by_type": {
+    "individuals": 450.0,
+    "pacs_orgs": 9418.82,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "NEBRASKA RURAL BROADBAND PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Nebraska HEALTH CARE ASSOCIATION",
+     "amt": 500.0
+    },
+    {
+     "n": "PROFESSIONAL INSURANCE AGENTS OF NEBRASKA PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "CARE PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "VALERO ENERGY CORPORATION (TX)",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "DAN LONOWSKI",
+   "office": "State Senate",
+   "district": "33",
+   "committee": "LONOWSKIFORLEGISLATURE.COM",
+   "committee_id": "9228",
+   "party": null,
+   "total": 14285.98,
+   "n_contrib": 60,
+   "by_type": {
+    "individuals": 850.0,
+    "pacs_orgs": 13435.98,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "NEBRASKA OPTOMETRIC ASSOCIATION PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "CARE PAC",
+     "amt": 1067.42
+    },
+    {
+     "n": "KAAPA ETHANOL HOLDINGS, LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "PEETZ & COMPANY",
+     "amt": 567.42
+    },
+    {
+     "n": "CENTENE CORPORATION (63105)",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "LOREN LIPPINCOTT",
+   "office": "State Senate",
+   "district": "34",
+   "committee": "NEBRASKANS FOR LOREN LIPPINCOTT",
+   "committee_id": "7668",
+   "party": null,
+   "total": 85719.71,
+   "n_contrib": 233,
+   "by_type": {
+    "individuals": 24053.04,
+    "pacs_orgs": 61666.67,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "NEBRASKA BANKERS STATE POLITICAL ACTION COMMITTEE",
+     "amt": 6226.25
+    },
+    {
+     "n": "KAAPA ETHANOL HOLDINGS, LLC",
+     "amt": 3000.0
+    },
+    {
+     "n": "Nebraska BANKERS ASSOCIATION",
+     "amt": 2614.21
+    },
+    {
+     "n": "CENTENE CORPORATION (63105)",
+     "amt": 2500.0
+    },
+    {
+     "n": "CARE PAC",
+     "amt": 2139.38
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BEN BLODGETT",
+   "office": "State Senate",
+   "district": "34",
+   "committee": "BLODGETT FOR 34",
+   "committee_id": "10332",
+   "party": null,
+   "total": 72529.94,
+   "n_contrib": 48,
+   "by_type": {
+    "individuals": 5205.0,
+    "pacs_orgs": 64075.0,
+    "party": 2499.94,
+    "self": 750.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "IBEW PAC VOLUNTARY FUND",
+     "amt": 25000.0
+    },
+    {
+     "n": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS (IBEW) PAC VOLUNTARY FUND C00027342",
+     "amt": 10000.0
+    },
+    {
+     "n": "NEBRASKA & SOUTHWEST IOWA BUILDING & CONSTRUCTION TRADES COUNCIL",
+     "amt": 7500.0
+    },
+    {
+     "n": "BOLD ALLIANCE",
+     "amt": 6000.0
+    },
+    {
+     "n": "I.B.E.W. LOCAL UNION NO. 22 ( IBEW LOCAL 22 )",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "DAN QUICK",
+   "office": "State Senate",
+   "district": "35",
+   "committee": "QUICK FOR LEGISLATURE",
+   "committee_id": "9004",
+   "party": null,
+   "total": 28099.7,
+   "n_contrib": 27,
+   "by_type": {
+    "individuals": 2750.0,
+    "pacs_orgs": 25349.7,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "OTHERS (NON-INDIVIDUALS) WHO HAVE CONTRIBUTED DURING PERIOD, BUT EACH $250 OR LESS FOR CALENDAR YEAR",
+     "amt": 6161.46
+    },
+    {
+     "n": "NEBRASKA REALTORS PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "NEXTERA ENERGY RESOURCES, LLC",
+     "amt": 2500.0
+    },
+    {
+     "n": "MOLINA HEALTHCARE INC",
+     "amt": 2000.0
+    },
+    {
+     "n": "CARE PAC",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "DARIN TOMPKINS",
+   "office": "State Senate",
+   "district": "36",
+   "committee": "TOMPKINS FOR NEBRASKA",
+   "committee_id": "10112",
+   "party": null,
+   "total": 433114.59,
+   "n_contrib": 398,
+   "by_type": {
+    "individuals": 46617.57,
+    "pacs_orgs": 357321.28,
+    "party": 8500.0,
+    "self": 20675.74,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "NEBRASKANS FOR A STRONGER FUTURE",
+     "amt": 117700.0
+    },
+    {
+     "n": "DEMOCRACY NEBRASKA",
+     "amt": 100000.0
+    },
+    {
+     "n": "WAY BACK PAC",
+     "amt": 20000.0
+    },
+    {
+     "n": "NEBRASKA STATE EDUCATION ASSOCIATION PAC",
+     "amt": 20000.0
+    },
+    {
+     "n": "IBEW PAC VOLUNTARY FUND",
+     "amt": 10000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "RICK HOLDCROFT",
+   "office": "State Senate",
+   "district": "36",
+   "committee": "RICK HOLDCROFT FOR LEGISLATURE DISTRICT 36",
+   "committee_id": "7409",
+   "party": null,
+   "total": 332360.0,
+   "n_contrib": 357,
+   "by_type": {
+    "individuals": 126535.0,
+    "pacs_orgs": 176775.0,
+    "party": 0.0,
+    "self": 29050.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "NEBRASKA BANKERS STATE POLITICAL ACTION COMMITTEE",
+     "amt": 9100.0
+    },
+    {
+     "n": "OTHERS (NON-INDIVIDUALS) WHO HAVE CONTRIBUTED DURING PERIOD, BUT EACH $250 OR LESS FOR CALENDAR YEAR",
+     "amt": 8050.0
+    },
+    {
+     "n": "NEBRASKA REALTORS PAC",
+     "amt": 8000.0
+    },
+    {
+     "n": "ASSOCIATED BEVERAGE DISTRIBUTORS OF NEBRASKA - BPAC",
+     "amt": 6500.0
+    },
+    {
+     "n": "COMMUNITY ORGANIZATION FOR PUBLIC SAFETY PAC (COPS PAC)",
+     "amt": 5250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "STANLEY CLOUSE",
+   "office": "State Senate",
+   "district": "37",
+   "committee": "CLOUSE FOR LEGISLATURE",
+   "committee_id": "9192",
+   "party": null,
+   "total": 18157.78,
+   "n_contrib": 61,
+   "by_type": {
+    "individuals": 1403.0,
+    "pacs_orgs": 16754.78,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "CARE PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "ALTRIA CLIENT SERVICES LLC & ITS AFFILIATES",
+     "amt": 1000.0
+    },
+    {
+     "n": "MOLINA HEALTHCARE INC",
+     "amt": 1000.0
+    },
+    {
+     "n": "KAAPA ETHANOL HOLDINGS, LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "PEETZ & COMPANY",
+     "amt": 750.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "TIM ANDERSON",
+   "office": "State Senate",
+   "district": "38",
+   "committee": "TIM ANDERSON FOR LEGISLATURE",
+   "committee_id": "9967",
+   "party": null,
+   "total": 888356.92,
+   "n_contrib": 106,
+   "by_type": {
+    "individuals": 89635.0,
+    "pacs_orgs": 790700.0,
+    "party": 0.0,
+    "self": 8021.92,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TAX RELIEF NEBRASKA",
+     "amt": 750000.0
+    },
+    {
+     "n": "SMART TD PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "AGC HIGHWAY IMPROVEMENT PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "NATIONAL SHOOTING SPORTS FOUNDATION",
+     "amt": 2500.0
+    },
+    {
+     "n": "HAWKINS CONSTRUCTION COMPANY",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JANELL L ANDERSON EHRKE",
+   "office": "State Senate",
+   "district": "38",
+   "committee": "ANDERSON EHRKE FOR LEGISLATURE",
+   "committee_id": "10173",
+   "party": null,
+   "total": 107943.35,
+   "n_contrib": 129,
+   "by_type": {
+    "individuals": 32730.0,
+    "pacs_orgs": 75106.99,
+    "party": 0.0,
+    "self": 106.36,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "NEBRASKA COOPERATIVE COUNCIL - POLITICAL ACTION COMMITTEE",
+     "amt": 4000.0
+    },
+    {
+     "n": "NEXTERA ENERGY RESOURCES, LLC",
+     "amt": 2500.0
+    },
+    {
+     "n": "ALTRIA CLIENT SERVICES LLC & ITS AFFILIATES",
+     "amt": 2500.0
+    },
+    {
+     "n": "KALSHI INC",
+     "amt": 2500.0
+    },
+    {
+     "n": "NEBRASKA STATE EDUCATION ASSOCIATION PAC",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "WES WILMOT",
+   "office": "State Senate",
+   "district": "38",
+   "committee": "WES WILMOT FOR LEGISLATURE",
+   "committee_id": "9994",
+   "party": null,
+   "total": 18493.08,
+   "n_contrib": 27,
+   "by_type": {
+    "individuals": 11138.18,
+    "pacs_orgs": 1250.0,
+    "party": 0.0,
+    "self": 6104.9,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "EAGLE FORUM PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "OTHERS (NON-INDIVIDUALS) WHO HAVE CONTRIBUTED DURING PERIOD, BUT EACH $250 OR LESS FOR CALENDAR YEAR",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JON CAPPS SR",
+   "office": "State Senate",
+   "district": "38",
+   "committee": "CAPPS FOR NEBRASKA",
+   "committee_id": "10009",
+   "party": null,
+   "total": 13626.03,
+   "n_contrib": 15,
+   "by_type": {
+    "individuals": 195.7,
+    "pacs_orgs": 1000.0,
+    "party": 0.0,
+    "self": 12430.33,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "NEBRASKA BANKERS STATE POLITICAL ACTION COMMITTEE",
+     "amt": 500.0
+    },
+    {
+     "n": "NAPE AFSCME PEOPLE",
+     "amt": 250.0
+    },
+    {
+     "n": "Nebraska ASSOCIATION OF PUBLIC EMPLOYEES/AFSCME LOCAL 61",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MELANIE KNIGHT",
+   "office": "State Senate",
+   "district": "38",
+   "committee": "ELECT MELANIE KNIGHT",
+   "committee_id": "10212",
+   "party": null,
+   "total": 9964.22,
+   "n_contrib": 13,
+   "by_type": {
+    "individuals": 2311.57,
+    "pacs_orgs": 2250.0,
+    "party": 4637.1,
+    "self": 765.55,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "NEBRASKA DEMOCRATIC PARTY",
+     "amt": 4602.1
+    },
+    {
+     "n": "WOMEN WHO RUN NEBRASKA PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "NAPE AFSCME PEOPLE",
+     "amt": 250.0
+    },
+    {
+     "n": "SOUTH CENTRAL NEBRASKA DEMOCRATIC WOMEN",
+     "amt": 35.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "DAVID MURMAN",
+   "office": "State Senate",
+   "district": "38",
+   "committee": "DAVE MURMAN FOR LEGISLATURE",
+   "committee_id": "7476",
+   "party": null,
+   "total": 9915.3,
+   "n_contrib": 54,
+   "by_type": {
+    "individuals": 1350.0,
+    "pacs_orgs": 8565.3,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "COX COMMUNICATIONS",
+     "amt": 1000.0
+    },
+    {
+     "n": "NCSL",
+     "amt": 699.3
+    },
+    {
+     "n": "CARE PAC",
+     "amt": 570.8
+    },
+    {
+     "n": "NEBRASKA BANKERS STATE POLITICAL ACTION COMMITTEE",
+     "amt": 370.8
+    },
+    {
+     "n": "RADCLIFFE & ASSOCIATES (RADCLIFFE GILBERTSON & BRADY)",
+     "amt": 320.8
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "TONY SORRENTINO",
+   "office": "State Senate",
+   "district": "39",
+   "committee": "SORRENTINO FOR NEBRASKA",
+   "committee_id": "9062",
+   "party": null,
+   "total": 25719.23,
+   "n_contrib": 86,
+   "by_type": {
+    "individuals": 2600.0,
+    "pacs_orgs": 23119.23,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "NEBRASKA REALTORS PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "ALLIANCE OMAHA SOCCER LLC DBA UNION OMAHA",
+     "amt": 1500.0
+    },
+    {
+     "n": "CARE PAC",
+     "amt": 1039.33
+    },
+    {
+     "n": "NEBRASKA INSURANCE FEDERATION PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "TENASKA, INC.",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BARRY DEKAY",
+   "office": "State Senate",
+   "district": "40",
+   "committee": "RURAL NEBRASKANS FOR BARRY DEKAY",
+   "committee_id": "7370",
+   "party": null,
+   "total": 131458.83,
+   "n_contrib": 156,
+   "by_type": {
+    "individuals": 6150.0,
+    "pacs_orgs": 125308.83,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "OTHERS (NON-INDIVIDUALS) WHO HAVE CONTRIBUTED DURING PERIOD, BUT EACH $250 OR LESS FOR CALENDAR YEAR",
+     "amt": 21750.0
+    },
+    {
+     "n": "PAC MANAGEMENT SERVICES, LLC",
+     "amt": 6000.0
+    },
+    {
+     "n": "NEBRASKA REALTORS PAC",
+     "amt": 5500.0
+    },
+    {
+     "n": "HORSEMEN'S EXPOSITION & RACING INC. DBA HORSEMENS PARK",
+     "amt": 5000.0
+    },
+    {
+     "n": "WARHORSE GAMING LLC",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JOE JOHNSON",
+   "office": "State Senate",
+   "district": "41",
+   "committee": "JOHNSON FOR LEGISLTURE",
+   "committee_id": "10250",
+   "party": null,
+   "total": 62485.48,
+   "n_contrib": 90,
+   "by_type": {
+    "individuals": 3968.48,
+    "pacs_orgs": 57517.0,
+    "party": 0.0,
+    "self": 1000.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "NEBRASKA REALTORS PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "NEBRASKA BANKERS STATE POLITICAL ACTION COMMITTEE",
+     "amt": 3000.0
+    },
+    {
+     "n": "NEBRASKA FARM BUREAU FEDERATION PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "KALSHI INC",
+     "amt": 2500.0
+    },
+    {
+     "n": "HUSKER GAMING LLC",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JEREMY HENEGER",
+   "office": "State Senate",
+   "district": "41",
+   "committee": "COMMITTEE TO ELECT JEREMY HENEGER FOR LEGISLATURE",
+   "committee_id": "10422",
+   "party": null,
+   "total": 24191.74,
+   "n_contrib": 47,
+   "by_type": {
+    "individuals": 11597.55,
+    "pacs_orgs": 4950.0,
+    "party": 6677.31,
+    "self": 966.88,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "NEBRASKA DEMOCRATIC PARTY",
+     "amt": 6577.31
+    },
+    {
+     "n": "NEBRASKA STATE EDUCATION ASSOCIATION PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "CAMPAIGN FOR A HEALTHY NEBRASKA",
+     "amt": 750.0
+    },
+    {
+     "n": "Nebraska ASSOCIATION OF PUBLIC EMPLOYEES/AFSCME LOCAL 61",
+     "amt": 500.0
+    },
+    {
+     "n": "NAPE AFSCME PEOPLE",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MIKE JACOBSON",
+   "office": "State Senate",
+   "district": "42",
+   "committee": "MIKE JACOBSON FOR LEGISLATURE",
+   "committee_id": "8037",
+   "party": null,
+   "total": 236608.31,
+   "n_contrib": 290,
+   "by_type": {
+    "individuals": 22728.06,
+    "pacs_orgs": 213880.25,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "NEBRASKA BANKERS STATE POLITICAL ACTION COMMITTEE",
+     "amt": 10618.06
+    },
+    {
+     "n": "PACIFIC LIFE INSURANCE COMPANY",
+     "amt": 10000.0
+    },
+    {
+     "n": "NEBRASKA INSURANCE FEDERATION PAC",
+     "amt": 8000.0
+    },
+    {
+     "n": "MOLINA HEALTHCARE INC",
+     "amt": 7500.0
+    },
+    {
+     "n": "NEBRASKA HOSPITAL ASSOCIATION PAC NHAPAC",
+     "amt": 7000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "TANYA D STORER",
+   "office": "State Senate",
+   "district": "43",
+   "committee": "TANYA STORER FOR LEGISLATURE",
+   "committee_id": "7661",
+   "party": null,
+   "total": 23650.0,
+   "n_contrib": 53,
+   "by_type": {
+    "individuals": 450.0,
+    "pacs_orgs": 23200.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "CHARTER COMMUNICATIONS",
+     "amt": 2500.0
+    },
+    {
+     "n": "CARE PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "ALTRIA CLIENT SERVICES, INC. (VA)",
+     "amt": 1500.0
+    },
+    {
+     "n": "COX COMMUNICATIONS",
+     "amt": 1000.0
+    },
+    {
+     "n": "NEBRASKA INSURANCE FEDERATION PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "TERESA IBACH",
+   "office": "State Senate",
+   "district": "44",
+   "committee": "TERESA IBACH FOR LEGISLATURE",
+   "committee_id": "8090",
+   "party": null,
+   "total": 126216.43,
+   "n_contrib": 228,
+   "by_type": {
+    "individuals": 33660.1,
+    "pacs_orgs": 92556.33,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "NEBRASKA REALTORS PAC",
+     "amt": 7000.0
+    },
+    {
+     "n": "CONNIE LAPASEOTES, LTD",
+     "amt": 5000.0
+    },
+    {
+     "n": "LA VACA CATTLE CO",
+     "amt": 5000.0
+    },
+    {
+     "n": "NEBRASKA BANKERS STATE POLITICAL ACTION COMMITTEE",
+     "amt": 4074.38
+    },
+    {
+     "n": "KAAPA ETHANOL HOLDINGS, LLC",
+     "amt": 4000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "RITA SANDERS",
+   "office": "State Senate",
+   "district": "45",
+   "committee": "SANDERS FOR LEGISLATURE",
+   "committee_id": "7513",
+   "party": null,
+   "total": 2000.0,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 1000.0,
+    "pacs_orgs": 1000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "ASSOCIATED BUILDERS & CONTRACTORS (ABC PAC)",
+     "amt": 500.0
+    },
+    {
+     "n": "PETER KIEWIT SONS' INC.",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "DANIELLE CONRAD",
+   "office": "State Senate",
+   "district": "46",
+   "committee": "CONRAD FOR LEGISLATURE",
+   "committee_id": "8036",
+   "party": null,
+   "total": 196367.78,
+   "n_contrib": 194,
+   "by_type": {
+    "individuals": 47260.0,
+    "pacs_orgs": 148448.78,
+    "party": 0.0,
+    "self": 659.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "NEBRASKA ASSOCIATION OF TRIAL ATTORNEYS PAC",
+     "amt": 12500.0
+    },
+    {
+     "n": "NEBRASKA STATE EDUCATION ASSOCIATION PAC",
+     "amt": 10000.0
+    },
+    {
+     "n": "NEBRASKA REALTORS PAC",
+     "amt": 7500.0
+    },
+    {
+     "n": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS (IBEW) PAC VOLUNTARY FUND C00027342",
+     "amt": 6000.0
+    },
+    {
+     "n": "ALTRIA CLIENT SERVICES, INC. (VA)",
+     "amt": 5500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "PAUL STROMMEN",
+   "office": "State Senate",
+   "district": "47",
+   "committee": "PAUL STROMMEN FOR LEGISLATURE",
+   "committee_id": "9214",
+   "party": null,
+   "total": 45678.76,
+   "n_contrib": 80,
+   "by_type": {
+    "individuals": 6200.0,
+    "pacs_orgs": 39478.76,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "OLSON FARMS, INC.",
+     "amt": 5000.0
+    },
+    {
+     "n": "THE STATE LEGISLATIVE LEADERS FOUNDATION",
+     "amt": 3566.94
+    },
+    {
+     "n": "NEBRASKA ASSOCIATION OF NURSE ANESTHETISTS PAC",
+     "amt": 2750.0
+    },
+    {
+     "n": "NEBRASKA REALTORS PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "MOLINA HEALTHCARE INC",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BRIAN HARDIN",
+   "office": "State Senate",
+   "district": "48",
+   "committee": "HARDIN FOR LEGISLATURE",
+   "committee_id": "7909",
+   "party": null,
+   "total": 122855.42,
+   "n_contrib": 234,
+   "by_type": {
+    "individuals": 14604.85,
+    "pacs_orgs": 108250.57,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MOLINA HEALTHCARE INC",
+     "amt": 7500.0
+    },
+    {
+     "n": "NEBRASKA HOSPITAL ASSOCIATION PAC NHAPAC",
+     "amt": 6500.0
+    },
+    {
+     "n": "CENTENE CORPORATION (63105)",
+     "amt": 6500.0
+    },
+    {
+     "n": "NEBRASKA BANKERS STATE POLITICAL ACTION COMMITTEE",
+     "amt": 6498.1
+    },
+    {
+     "n": "CARE PAC",
+     "amt": 5138.72
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "KURT ZADINA",
+   "office": "State Senate",
+   "district": "48",
+   "committee": "ZADINA FOR LEGISLATURE",
+   "committee_id": "10423",
+   "party": null,
+   "total": 8250.0,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 500.0,
+    "pacs_orgs": 7750.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "NEBRASKA STATE EDUCATION ASSOCIATION PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "Nebraska ASSOCIATION OF PUBLIC EMPLOYEES/AFSCME LOCAL 61",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BOB ANDERSEN",
+   "office": "State Senate",
+   "district": "49",
+   "committee": "BOB ANDERSEN FOR LEGISLATURE",
+   "committee_id": "8874",
+   "party": null,
+   "total": 27751.0,
+   "n_contrib": 70,
+   "by_type": {
+    "individuals": 4550.0,
+    "pacs_orgs": 23201.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "NEBRASKA REALTORS PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "NEBRASKA HORSEMENS & BENEVOLENT PROTECTIVE ASSN. (HBPA)",
+     "amt": 2000.0
+    },
+    {
+     "n": "REYNOLDS AMERICAN INC. / RAI SERVICES",
+     "amt": 1500.0
+    },
+    {
+     "n": "COX COMMUNICATIONS, INC.",
+     "amt": 1200.0
+    },
+    {
+     "n": "AMERICAN COUNCIL OF ENGINEERING COMPANIES",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  }
+ ]
+}
