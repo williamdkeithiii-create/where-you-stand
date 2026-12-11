@@ -134,6 +134,15 @@ def receipts(cpf, end):
     return items, count, float((first.get('summary') or {}).get('total') or 0)
 
 
+def iso(s):
+    s = (s or '').strip()
+    m = re.match(r'(\d{4})-(\d{2})-(\d{2})', s)
+    if m:
+        return m.group(0)
+    m = re.match(r'(\d{1,2})/(\d{1,2})/(\d{4})', s)
+    return f'{m.group(3)}-{int(m.group(1)):02d}-{int(m.group(2)):02d}' if m else ''
+
+
 def norm(s):
     return re.sub(r'[^a-z]', '', (s or '').lower())
 
@@ -179,7 +188,7 @@ def main():
                 amt = float(it.get('amount') or 0)
             except ValueError:
                 continue
-            d = (it.get('date') or '')[:10]
+            d = iso(it.get('date'))
             if d and d < CYCLE_FROM:
                 continue
             if rt in SKIP or rt is None:
