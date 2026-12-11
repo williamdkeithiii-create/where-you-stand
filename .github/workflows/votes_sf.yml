@@ -1,0 +1,25 @@
+name: SF Board of Supervisors votes (test branch)
+
+on:
+  push:
+    branches: [votes-sf]
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: votes-sf
+  cancel-in-progress: false
+
+jobs:
+  sf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Probe
+        run: python3 -I scripts/local_votes/sf_probe.py
