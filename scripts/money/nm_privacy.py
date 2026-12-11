@@ -54,6 +54,11 @@ def _looks_personal(name):
             return True
     if ts & STRONG:
         return False
+    if ts & {'ACCOUNT', 'ACCT'}:  # e.g. a person's 'business account' or 'rental account'
+        rest = [x for x in t if x not in WEAK and x not in CONNECT
+                and x not in ('ACCOUNT', 'ACCT', 'BUSINESS', 'RENTAL', 'PERSONAL', 'CHECKING', 'SAVINGS') and len(x) > 1]
+        if len(rest) <= 4:
+            return True
     core = [x for x in t if x not in WEAK and x not in CONNECT and x not in ('TRUST', 'TRUSTS')]
     if not core:
         return True
