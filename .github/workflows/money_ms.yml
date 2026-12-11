@@ -1,0 +1,25 @@
+name: State money (Mississippi)
+
+on:
+  push:
+    branches: [money-ms]
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: money-ms
+  cancel-in-progress: false
+
+jobs:
+  money:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Probe Mississippi campaign finance search (structure only)
+        run: python3 -I scripts/money/ms.py .
