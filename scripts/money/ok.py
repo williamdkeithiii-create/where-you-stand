@@ -211,6 +211,7 @@ def load_book(tmp):
         return []
     out, office, dist, party = [], None, None, None
     known = sorted(BOOK_OFFICES, key=len, reverse=True)
+    other_hdrs = Counter()
     for line in txt.splitlines():
         s = line.strip()
         u = re.sub(r'\s+', ' ', s.upper())
@@ -223,6 +224,13 @@ def load_book(tmp):
             if m:
                 dist = str(int(m.group(1)))
             continue
+        if (s == s.upper() and re.fullmatch(r"[A-Z][A-Z ,&.'/()-]{3,}", u) and u not in PARTY_HDR
+                and re.search(r'JUDGE|JUSTICE|ATTORNEY|COUNTY|COMMISSIONER|SHERIFF|CLERK|ASSESSOR|COURT|BOARD|'
+                              r'MEMBER|COUNCIL|MAYOR|REPRESENTATIVE|SENATOR|RETENTION|OFFICE|TREASURER|SUPERINTENDENT',
+                              u)):
+            other_hdrs[u] += 1
+            office, dist, party = 'OTHER:' + u, None, None
+            continue
         m = re.match(r'DISTRICT\s+(?:NO\.?\s*)?(\d+)\b', u)
         if m:
             dist, party = str(int(m.group(1))), None
@@ -233,6 +241,7 @@ def load_book(tmp):
         m = re.match(r'^\d{5}\s+(.+?)\s{2,}', s) or re.match(r'^\d{5}\s+(.+?)\s+[A-Z][A-Za-z .\'-]+,\s*OK\b', s)
         if m and office:
             out.append((m.group(1).strip(), BOOK_OFFICES.get(office), dist, party))
+    print('other office headers in the book (excluded):', other_hdrs.most_common(40))
     print('candidate list book entries:', len(out), Counter(o for _, o, _, _ in out).most_common(15))
     return out
 
@@ -362,7 +371,7 @@ def main():
             fn = norm(r.get('first')).split()[:1]
             ln = norm(r.get('last')).split()[-1:]
             kind = 'self' if (l and ln == [l] and fn and (fn[0] in given or fn[0] == cf)) else 'individuals'
-        elif re.search(r'SELF|CANDIDATE \(|^CANDIDATE$', st, re.I) and not re.search(r'COMMITTEE', st, re.I):
+        elif re.search(r'SELF|SPOUSE|^CANDIDATE$', st, re.I) and not re.search(r'COMMITTEE', st, re.I):
             kind = 'self'
         else:
             who = ' '.join(x for x in (r.get('last'), r.get('first')) if x)
