@@ -1,0 +1,293 @@
+// Where You Stand: full stress test of the site and the phone app's first screen, in real browsers.
+//   node scripts/stress_test.js SITE_ROOT [APP_WWW] [OUT_JSON]
+// SITE_ROOT is a checkout of the site (index.html, about.html, data/). APP_WWW is app/www from the ios-build branch.
+// Each check prints "ok", "FAIL" or "SKIP" with its id. Nothing outside 127.0.0.1 is fetched except where a check says so.
+const fs = require('fs'), path = require('path'), http = require('http');
+const PW = require(process.env.PW || 'playwright');
+const SITE = path.resolve(process.argv[2] || '.');
+const APP = process.argv[3] ? path.resolve(process.argv[3]) : null;
+const OUT = process.argv[4] || '/tmp/stress.json';
+const R = [];
+const ok = (id, area, c, what, detail) => { R.push({ id, area, pass: !!c, what, detail: detail || '' }); console.log((c ? '  ok   ' : '  FAIL ') + id + ' ' + what + (detail ? ' :: ' + String(detail).slice(0, 400) : '')); };
+const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.json': 'application/json', '.css': 'text/css', '.webp': 'image/webp', '.jpg': 'image/jpeg', '.png': 'image/png', '.svg': 'image/svg+xml', '.txt': 'text/plain' };
+const TRACKERS = /google-analytics|googletagmanager|doubleclick|facebook\.net|connect\.facebook|hotjar|segment\.(io|com)|mixpanel|tiktok|clarity\.ms|amplitude/i;
+
+function serve(dir) {
+  return new Promise(res => {
+    const s = http.createServer((req, rsp) => {
+      let u = decodeURIComponent(req.url.split('?')[0]); if (u.endsWith('/')) u += 'index.html';
+      const f = path.join(dir, u); if (!f.startsWith(dir) || !fs.existsSync(f) || fs.statSync(f).isDirectory()) { rsp.writeHead(404); return rsp.end(); }
+      rsp.writeHead(200, { 'content-type': MIME[path.extname(f)] || 'application/octet-stream' }); fs.createReadStream(f).pipe(rsp);
+    }).listen(0, '127.0.0.1', () => res(s));
+  });
+}
+
+async function openPage(browser, base, opts = {}) {
+  const ctx = await browser.newContext(opts.ctx || {});
+  if (opts.storage) await ctx.addInitScript(s => { try { for (const k in s) localStorage.setItem(k, s[k]); } catch (e) { } }, opts.storage);
+  const p = await ctx.newPage(); const errs = [], outside = [];
+  p.on('pageerror', e => errs.push(String(e).slice(0, 200)));
+  await p.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => { outside.push(r.request().url()); r.abort(); });
+  const t0 = Date.now();
+  await p.goto(base + (opts.path || '/'), { waitUntil: 'load', timeout: 60000 });
+  const loadMs = Date.now() - t0;
+  await p.waitForTimeout(opts.wait || 1200);
+  return { ctx, p, errs, outside, loadMs };
+}
+
+(async () => {
+  const chromium = PW.chromium;
+  const browser = await chromium.launch();
+  const srv = await serve(SITE), base = 'http://127.0.0.1:' + srv.address().port;
+  const RETURNING = { wysOnbSeen: '2026-12-01' };
+
+  // ---------------- 1. Load, layout, privacy of requests ----------------
+  console.log('Load and layout');
+  let A = await openPage(browser, base, { ctx: { viewport: { width: 1280, height: 900 } }, storage: RETURNING });
+  ok('L1', 'Load', A.errs.length === 0, 'Desktop: no script errors on load', A.errs.join(' | '));
+  ok('L2', 'Load', A.loadMs < 8000, 'Desktop: page loads in under 8 seconds on the test server', A.loadMs + ' ms');
+  const hosts = [...new Set(A.outside.map(u => { try { return new URL(u).host; } catch (e) { return u; } }))];
+  ok('L3', 'Privacy', !A.outside.some(u => TRACKERS.test(u)), 'No ad or tracking scripts requested (Cloudflare visit count is the only analytics)', 'outside hosts: ' + hosts.join(', '));
+  const size = fs.statSync(path.join(SITE, 'index.html')).size;
+  ok('L4', 'Load', size < 6.5e6, 'Main page file under 6.5 MB', (size / 1e6).toFixed(2) + ' MB');
+  await A.ctx.close();
+
+  const M = await openPage(browser, base, { ctx: { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, deviceScaleFactor: 2 }, storage: RETURNING });
+  ok('L5', 'Load', M.errs.length === 0, 'Phone (390 px): no script errors on load', M.errs.join(' | '));
+  const ov = await M.p.evaluate(() => { const w = document.documentElement.clientWidth; const wide = []; document.querySelectorAll('body *').forEach(e => { const r = e.getBoundingClientRect(); if (r.width > 0 && r.right > w + 2 && getComputedStyle(e).position !== 'fixed') { const s = e.closest('[style*="overflow"],.cg-scroll,.tscroll,svg'); if (!s) wide.push((e.id ? '#' + e.id : e.tagName.toLowerCase() + '.' + (e.className && e.className.baseVal === undefined ? String(e.className).split(' ')[0] : ''))); } }); return { sw: document.documentElement.scrollWidth, w, wide: [...new Set(wide)].slice(0, 8) }; });
+  ok('L6', 'Load', ov.sw <= ov.w + 1, 'Phone: no sideways scrolling', 'page ' + ov.sw + ' px vs screen ' + ov.w + ' px; wide: ' + ov.wide.join(' '));
+  const tapSmall = await M.p.evaluate(() => [...document.querySelectorAll('button,a.btn,[role=tab]')].filter(e => { const r = e.getBoundingClientRect(); return r.width > 0 && r.height > 0 && (r.height < 24 || r.width < 24); }).length);
+  ok('L7', 'Load', tapSmall < 25, 'Phone: buttons big enough to tap (fewer than 25 under 24 px)', tapSmall + ' small');
+  await M.ctx.close();
+
+  // ---------------- 2. First visit ----------------
+  console.log('First visit');
+  let F = await openPage(browser, base, { wait: 2200 });
+  let onb = await F.p.evaluate(() => { const d = document.getElementById('wysOnb'); return !!(d && !d.hidden && d.offsetParent !== null); });
+  ok('F1', 'First visit', onb && F.errs.length === 0, 'New visitor gets the quiz and ZIP sheet', F.errs.join(' | '));
+  // step through: ZIP 90012 in the sheet
+  let onbZip = await F.p.evaluate(async () => { const i = document.getElementById('onbZip'); if (!i) return 'no ZIP box on first step'; i.value = '90012'; i.dispatchEvent(new Event('input', { bubbles: true })); const b = [...document.querySelectorAll('#wysOnb button')].find(x => /continue|next|find|go|see/i.test(x.textContent)); if (b) b.click(); else i.form && i.form.requestSubmit && i.form.requestSubmit(); await new Promise(r => setTimeout(r, 1500)); const m = document.getElementById('onbZipMsg'); return (m && m.textContent) || document.getElementById('wysOnb').textContent.slice(0, 200); });
+  ok('F2', 'First visit', !/no district|enter a 5|not found/i.test(onbZip), 'First-visit sheet accepts ZIP 90012', onbZip.slice(0, 160));
+  await F.ctx.close();
+  F = await openPage(browser, base, { storage: RETURNING, wait: 2200 });
+  onb = await F.p.evaluate(() => { const d = document.getElementById('wysOnb'); return !!(d && !d.hidden && d.offsetParent !== null); });
+  ok('F3', 'First visit', !onb, 'Returning visitor is not shown the sheet again');
+  await F.ctx.close();
+  F = await openPage(browser, base, { storage: RETURNING, path: '/?quiz=1', wait: 2200 });
+  onb = await F.p.evaluate(() => { const d = document.getElementById('wysOnb'); return !!(d && !d.hidden); });
+  ok('F4', 'First visit', onb, 'Quiz link (?quiz=1) opens the quiz');
+  await F.ctx.close();
+
+  // ---------------- 3. ZIP lookups ----------------
+  console.log('ZIP lookups');
+  const Z = await openPage(browser, base, { ctx: { viewport: { width: 1280, height: 900 } }, storage: RETURNING });
+  const zipTry = z => Z.p.evaluate(async z => { const i = document.getElementById('zip'), m = document.getElementById('zipMsg'); i.value = z; document.getElementById('zipBtn').click(); for (let t = 0; t < 40 && /Looking up/.test(m.textContent); t++) await new Promise(r => setTimeout(r, 100)); await new Promise(r => setTimeout(r, 150)); return m.textContent; }, z);
+  let t = await zipTry('90012'); ok('Z1', 'ZIP', /90012/.test(t) && !/No district/.test(t), 'ZIP 90012 finds downtown LA', t);
+  t = await zipTry('99999'); ok('Z2', 'ZIP', /No district found/.test(t), 'ZIP 99999 is refused with a clear message', t);
+  t = await zipTry('00100'); ok('Z3', 'ZIP', /No district found/.test(t), 'ZIP 00100 (not a real ZIP) is refused', t);
+  t = await zipTry('abc12'); ok('Z4', 'ZIP', /5-digit/.test(t), 'Letters are refused with "Enter a 5-digit ZIP code"', t);
+  const fx = await Z.p.evaluate(async () => {
+    const X = await loadZip(); const K = X.CD.K, V = X.CD.V; let split = null, vac = {}, tested = 0, bad = [], tooSlow = 0; const t0 = performance.now();
+    const pf = {}; ZPFX_S.split(',').forEach(e => pf[e.slice(0, 3)] = 1);
+    for (let i = 0; i < K.length; i++) {
+      const n = K[i]; if (n < 501 || n > 99950) continue; const z = String(n).padStart(5, '0'); if (!pf[z.slice(0, 3)]) continue;
+      const a = performance.now(); const h = zipLook(X, z); if (performance.now() - a > 50) tooSlow++;
+      if (!h || !h.CD) continue; tested++;
+      const cds = [...new Set(h.CD.map(g => /98$/.test(g) ? g.slice(0, 2) + '00' : g))];
+      cds.forEach(g => { if (VACANT[g]) { vac[g] = vac[g] || z; return; } if (!REP_BY_G[g] && !CDS[g]) bad.push(z + '>' + g); });
+      if (!split && cds.length > 1 && cds.every(g => REP_BY_G[g])) split = z;
+    }
+    return { tested, bad: bad.slice(0, 10), nbad: bad.length, split, vac, ms: Math.round(performance.now() - t0), tooSlow };
+  });
+  ok('Z5', 'ZIP', fx.tested > 15000 && fx.nbad === 0, 'Every ZIP area in the table leads to a member of Congress or a vacancy', fx.tested + ' ZIP areas checked; ' + fx.nbad + ' with no member: ' + fx.bad.join(' '));
+  ok('Z6', 'ZIP', fx.tooSlow === 0, 'Each ZIP lookup takes under 50 ms', fx.ms + ' ms for all; ' + fx.tooSlow + ' slow');
+  if (fx.split) { t = await zipTry(fx.split); ok('Z7', 'ZIP', /crosses \d+ House districts/.test(t), 'A ZIP that crosses districts lets you pick yours (' + fx.split + ')', t); }
+  else ok('Z7', 'ZIP', false, 'Found a ZIP that crosses districts to test', 'none found');
+  const vz = Object.entries(fx.vac);
+  if (vz.length) {
+    const res = [];
+    for (const [g, z] of vz) { const s = await zipTry(z); const page = await Z.p.evaluate(() => document.body.innerText); res.push([g, z, /vacant/i.test(s + ' ' + page)]); }
+    ok('Z8', 'ZIP', res.every(x => x[2]), 'ZIPs in vacant seats say the seat is vacant', res.map(x => x[1] + '>' + x[0] + (x[2] ? ' ok' : ' MISSING')).join(', '));
+  } else ok('Z8', 'ZIP', false, 'Vacant-seat ZIPs found to test', 'none found');
+  const mr = await Z.p.evaluate(async () => { const i = document.getElementById('mrZip'); if (!i) return { n: -1 }; await lookup('90012'); await new Promise(r => setTimeout(r, 800)); return { n: document.querySelectorAll('#mrList > *').length, msg: (document.getElementById('mrMsg') || {}).textContent || '' }; });
+  ok('Z9', 'ZIP', mr.n > 0, 'My races for ZIP 90012 lists races', mr.n + ' cards ' + (mr.msg || '').slice(0, 80));
+  ok('Z10', 'ZIP', Z.errs.length === 0, 'No script errors during ZIP lookups', Z.errs.join(' | '));
+  await Z.ctx.close();
+
+  // ---------------- 4. Members of Congress ----------------
+  console.log('Members');
+  const C = await openPage(browser, base, { storage: RETURNING });
+  const mem = await C.p.evaluate(() => {
+    const out = { n: CONGO.length, nog: [], noc: [], rend: [], nomon: [], conmoney: 0, link: [], cls: [] };
+    CONGO.forEach(o => {
+      let g = null, h0 = ''; try { g = HOME.gradeOf(o); } catch (e) { out.nog.push(o.name + ' (error)'); }
+      try { h0 = memHTML(o) || ''; } catch (e) { }
+      if (!(g && g.g) && !/Not enough record|no record grade|Sworn in after|Delegates cannot/i.test(h0 + ' ' + (o.note || ''))) out.nog.push(o.name);
+      let c = ''; try { c = contactHTML(o) || ''; } catch (e) { }
+      if (!/tel:|https:\/\//.test(c) && !(GONE[o.key])) out.noc.push(o.name);
+      try { const h = memHTML(o); if (!h || h.length < 200) out.rend.push(o.name); (h.match(/href="([^"]+)"/g) || []).forEach(x => { const u = x.slice(6, -1); if (/^(http:|javascript:)/i.test(u)) out.link.push(o.name + ' ' + u.slice(0, 60)); }); } catch (e) { out.rend.push(o.name + ' (' + String(e).slice(0, 60) + ')'); }
+      const fid = o.funds && o.funds.fid; if (fid && /^[HSP]\d[A-Z]{2}\d{5}$/.test(fid)) { out.conmoney++; if (!moneyOf(fid)) out.nomon.push(o.name); }
+    });
+    return out;
+  });
+  ok('M1', 'Members', mem.n >= 535 && mem.n <= 541, 'Full Congress listed (535 seats plus delegates, minus vacancies)', mem.n + ' members');
+  ok('M2', 'Members', mem.nog.length === 0, 'Every member shows a grade or "Not enough record yet"', mem.nog.length + ' without: ' + mem.nog.slice(0, 8).join(', '));
+  ok('M3', 'Members', mem.noc.length === 0, 'Every member has a phone number or official contact link', mem.noc.length + ' without: ' + mem.noc.slice(0, 8).join(', '));
+  ok('M4', 'Members', mem.rend.length === 0, 'Every member page opens without an error', mem.rend.length + ' failed: ' + mem.rend.slice(0, 6).join(', '));
+  ok('M5', 'Members', mem.nomon.length === 0, 'Every member with a campaign committee shows campaign money', mem.conmoney + ' with a committee; ' + mem.nomon.length + ' missing: ' + mem.nomon.slice(0, 8).join(', '));
+  ok('M6', 'Members', mem.link.length === 0, 'Member pages link only to secure (https) sources', mem.link.slice(0, 5).join(' | '));
+  // personal grade needs 2 issues with a record
+  const pg = await C.p.evaluate(() => { const o = CONGO.find(x => x.chamber === 'S'); const s = HOME.gradeOf(o); return { rec: s && s.k, src: String(HOME.gradeOf).slice(0, 60) }; });
+  ok('M7', 'Members', !!pg.rec, 'With no quiz answers, members show the record grade', JSON.stringify(pg).slice(0, 120));
+  const cy = await C.p.evaluate(() => CONGO.filter(o => !(CLS.m[o.key] && CLS.m[o.key].y)).map(o => o.name));
+  ok('M8', 'Members', cy.length === 0, 'Every member has a class year', cy.length + ' without: ' + cy.slice(0, 8).join(', '));
+  ok('M9', 'Members', C.errs.length === 0, 'No script errors while opening every member', C.errs.join(' | '));
+  await C.ctx.close();
+
+  // ---------------- 5. Governors (Said vs. Done) ----------------
+  console.log('Governors');
+  const G = await openPage(browser, base, { storage: RETURNING });
+  const gv = await G.p.evaluate(() => { const sel = document.getElementById('rcState'), o = document.getElementById('rcOut'); const res = { n: GOVS.length, bad: [], graded: 0, coming: 0, ver: GOVS.filter(g => g.verified).length };
+    if (!sel || !o) return { err: 'no report-card picker' };
+    GOVS.forEach(g => { sel.value = NAME_BY_ABBR[g.st]; sel.dispatchEvent(new Event('change')); const t = o.textContent; if (!t.includes(g.governor.split(' ').pop())) res.bad.push(g.st + ' name'); if (/Grade coming|Not enough record/i.test(t)) res.coming++; else if (/\b[ABCDF][+-]?\b/.test(t) && /promise/i.test(t)) res.graded++; else res.bad.push(g.st + ' no grade'); });
+    return res; });
+  ok('G1', 'Governors', gv.n === 50 && gv.ver === 50, 'All 50 governors listed and checked against official pages', JSON.stringify({ n: gv.n, verified: gv.ver }));
+  ok('G2', 'Governors', gv.bad && gv.bad.length === 0, 'Every governor report card shows the right name and a grade or "Grade coming"', gv.err || ((gv.graded + ' graded, ' + gv.coming + ' coming; problems: ' + (gv.bad || []).join(', '))));
+  ok('G3', 'Governors', G.errs.length === 0, 'No script errors on report cards', G.errs.join(' | '));
+  await G.ctx.close();
+
+  // ---------------- 6. Headlines ----------------
+  console.log('Headlines');
+  const H = await openPage(browser, base, { storage: RETURNING });
+  const hd = await H.p.evaluate(async () => { const res = { states: 0, items: 0, old: [], http: [], nodate: 0, empty: [] };
+    for (const s of STATES) { try { pickState(s.id); } catch (e) { } await new Promise(r => setTimeout(r, 20)); const box = document.getElementById('newsBox'); if (!box) continue; const links = [...box.querySelectorAll('a[href]')]; if (links.length) res.states++; else res.empty.push(s.n);
+      links.forEach(a => { res.items++; if (!/^https:\/\//.test(a.href)) res.http.push(a.href.slice(0, 50)); }); }
+    // the 7-day rule on the data itself
+    for (const k in NEWS) (NEWS[k] || []).forEach(x => { if (!x.d) { res.nodate++; return; } });
+    const shown = []; for (const k in NEWS) shown.push(...fresh7(NEWS[k])); shown.forEach(x => { const t = Date.parse(x.d); if (!isNaN(t) && Date.now() - t > 7 * 864e5) res.old.push(x.d); });
+    return res; });
+  ok('N1', 'Headlines', hd.states >= 45, 'State headlines show for most states', hd.states + ' of 51 have headlines; none for: ' + hd.empty.join(', '));
+  ok('N2', 'Headlines', hd.old.length === 0, 'No headline older than 7 days is shown', hd.old.length + ' old');
+  ok('N3', 'Headlines', hd.http.length === 0, 'Every headline links to a secure (https) source', hd.http.slice(0, 4).join(' '));
+  ok('N4', 'Headlines', hd.nodate === 0, 'Every headline carries a date', hd.nodate + ' without a date');
+  ok('N5', 'Headlines', H.errs.length === 0, 'No script errors while switching states', H.errs.join(' | '));
+  await H.ctx.close();
+
+  // ---------------- 7. Help resources ----------------
+  console.log('Help resources');
+  const S = await openPage(browser, base, { storage: RETURNING });
+  const hr = await S.p.evaluate(async () => { const r = {};
+    const st = document.getElementById('reSt'); r.re = st ? st.options.length - 1 : 0;
+    const sd = document.getElementById('wysSdoh'), zi = document.getElementById('sdZip');
+    if (sd && zi) { sd.open = true; zi.value = '90012'; const f = sd.querySelector('form'); f.requestSubmit ? f.requestSubmit() : f.dispatchEvent(new Event('submit')); for (let i = 0; i < 50; i++) { await new Promise(x => setTimeout(x, 100)); if (sd.querySelectorAll('a[href]').length > 5) break; }
+      const L = [...sd.querySelectorAll('a[href]')]; r.sdLinks = L.length; r.sdHttp = L.filter(a => !/^(https:|tel:|mailto:|sms:)/.test(a.getAttribute('href'))).map(a => a.getAttribute('href')).slice(0, 5); r.sdText = sd.innerText.length; r.after = /After prison/.test(sd.innerText); r.n988 = /988/.test(sd.innerText); r.n211 = /211/.test(sd.innerText); }
+    if (st) { const R = document.getElementById('wysReentry'); R.open = true; const bad = []; for (const o of [...st.options].slice(1)) { st.value = o.value; st.form.requestSubmit ? st.form.requestSubmit() : 0; await new Promise(x => setTimeout(x, 15)); if (!/Voting rights in/.test(R.innerText)) bad.push(o.value); } r.reBad = bad; }
+    return r; });
+  ok('H1', 'Help', hr.re === 51, 'Help after prison covers all 50 states and DC', hr.re + ' states');
+  ok('H2', 'Help', hr.reBad && hr.reBad.length === 0, 'Every state in Help after prison shows its voting-rights rule', (hr.reBad || []).join(', '));
+  ok('H3', 'Help', hr.sdLinks > 5 && hr.sdText > 400, 'Needs by ZIP (90012) shows local help with links', (hr.sdLinks || 0) + ' links');
+  ok('H4', 'Help', (hr.sdHttp || []).length === 0, 'Needs by ZIP links are secure (https, phone or email)', (hr.sdHttp || []).join(' '));
+  ok('H5', 'Help', hr.n988 && hr.n211, 'Crisis lines 988 and 211 are shown', JSON.stringify({ n988: hr.n988, n211: hr.n211 }));
+  const sdj = JSON.parse(fs.readFileSync(path.join(SITE, 'data/sdoh.json'), 'utf8'));
+  const sdAge = (Date.now() - Date.parse(sdj.checked)) / 864e5;
+  ok('H6', 'Help', sdAge < 35, 'Needs-by-ZIP numbers checked in the last 35 days', 'checked ' + sdj.checked);
+  ok('H7', 'Help', S.errs.length === 0, 'No script errors in help sections', S.errs.join(' | '));
+  await S.ctx.close();
+
+  // ---------------- 8. About, privacy, share ----------------
+  console.log('About, privacy and sharing');
+  const ab = fs.readFileSync(path.join(SITE, 'about.html'), 'utf8');
+  ok('P1', 'About', /mailto:current\.hue83@gmail\.com/.test(ab), 'About page has the report-an-error email');
+  ok('P2', 'About', /Nonpartisan/i.test(ab) && /Free/.test(ab) && /No account/i.test(ab), 'About page says nonpartisan, free and no account');
+  ok('P3', 'About', /Cloudflare Web Analytics/.test(ab), 'Privacy section discloses Cloudflare visit counting');
+  const SH = await openPage(browser, base, { storage: Object.assign({ wys_zip: '90012' }, RETURNING) });
+  const sv = await SH.p.evaluate(() => { try { return encodeView(); } catch (e) { return 'ERR ' + e; } });
+  ok('P4', 'Share', !/90012/.test(sv) && !/^ERR/.test(sv), 'Share links never carry your ZIP', String(sv).slice(0, 120));
+  const ls = await SH.p.evaluate(() => Object.keys(localStorage));
+  const ck = await SH.ctx.cookies();
+  ok('P5', 'Privacy', ck.length === 0, 'Site sets no cookies', ck.map(c => c.name).join(','));
+  const abp = await SH.p.goto(base + '/about.html').then(r => r.status());
+  ok('P6', 'About', abp === 200, 'About page opens', 'HTTP ' + abp);
+  await SH.ctx.close();
+
+  // ---------------- 9. Map, tabs, Tally ----------------
+  console.log('Map, tabs and Tally');
+  const T = await openPage(browser, base, { ctx: { viewport: { width: 1280, height: 900 } }, storage: RETURNING });
+  const mp = await T.p.evaluate(async () => { const r = {}; const m = document.getElementById('map'); r.paths = m ? m.querySelectorAll('path').length : 0;
+    const tabs = [...document.querySelectorAll('#mapTabs [role=tab]')]; r.tabs = tabs.length; r.tabBad = [];
+    for (const b of tabs) { b.click(); await new Promise(x => setTimeout(x, 150)); if (b.getAttribute('aria-selected') !== 'true') r.tabBad.push(b.textContent); }
+    if (tabs[0]) tabs[0].click();
+    try { pickState('06'); await new Promise(x => setTimeout(x, 200)); r.ca = /California/.test(document.getElementById('officials').innerText); } catch (e) { r.ca = 'ERR ' + e; }
+    return r; });
+  ok('T1', 'Map', mp.paths >= 51, 'Map draws all states', mp.paths + ' shapes');
+  ok('T2', 'Map', mp.tabs >= 4 && mp.tabBad.length === 0, 'Every map tab opens', mp.tabs + ' tabs; stuck: ' + mp.tabBad.join(', '));
+  ok('T3', 'Map', mp.ca === true, 'Picking a state on the map shows its officials', String(mp.ca));
+  const tl = await T.p.evaluate(() => { const r = { H: null, S: null };
+    ['H', 'S'].forEach(ch => { const L = (RL[ch] || [])[0]; if (!L) return; const vm = vmOf(L); const c = { Y: 0, N: 0, NV: 0, P: 0 }; Object.values(vm).forEach(v => { if (c[v] != null) c[v]++; });
+      r[ch] = { id: L.id, counted: c, official: L.tot || null }; });
+    return r; });
+  const tallyOk = ch => { const x = tl[ch]; if (!x || !x.official) return null; const o = x.official; return o.Y == null ? null : (o.Y === x.counted.Y && o.N === x.counted.N && (o.NV == null || o.NV === x.counted.NV)); };
+  const th = tallyOk('H'), ts = tallyOk('S');
+  ok('T4', 'Tally', th !== false && ts !== false && (tl.H || tl.S), 'Latest House and Senate vote counts match the official totals', JSON.stringify(tl).slice(0, 300));
+  ok('T5', 'Map', T.errs.length === 0, 'No script errors on map, tabs and Tally', T.errs.join(' | '));
+  await T.ctx.close();
+
+  // ---------------- 10. State lawmakers ----------------
+  console.log('State lawmakers');
+  const SL = await openPage(browser, base, { storage: RETURNING });
+  const sl = await SL.p.evaluate(async () => { const X = await loadZip(); const pf = {}; ZPFX_S.split(',').forEach(e => pf[e.slice(0, 3)] = 1);
+    let n = 0, hit = 0, named = 0, coming = 0; const K = X.CD.K;
+    for (let i = 0; i < K.length; i += 3) { const z = String(K[i]).padStart(5, '0'); if (!pf[z.slice(0, 3)]) continue; const h = zipLook(X, z); if (!h || !h.CD || h.CD[0].slice(0, 2) === '11') continue; n++;
+      const keys = [...(h.SU || []).map(g => 'U' + g), ...(h.SL || []).map(g => 'L' + g)]; if (keys.length) hit++;
+      if (keys.length && keys.every(k => typeof LEGN !== 'undefined' && LEGN[k])) named++; }
+    const L = typeof LEGN !== 'undefined' ? Object.keys(LEGN).length : 0; const P = typeof LEGP !== 'undefined' ? Object.keys(LEGP).length : 0;
+    return { n, hit, named, L, P }; });
+  ok('S1', 'State', sl.hit / sl.n >= 0.95, 'ZIPs find their state lawmakers (95% or more)', sl.hit + ' of ' + sl.n + ' (' + (100 * sl.hit / sl.n).toFixed(1) + '%)');
+  ok('S2', 'State', sl.named / sl.n >= 0.97, 'State lawmakers for a ZIP are named, not "Name coming" (97% or more)', sl.named + ' of ' + sl.n + ' (' + (100 * sl.named / sl.n).toFixed(1) + '%); districts with names ' + sl.L);
+  ok('S3', 'State', sl.P >= 0.9 * sl.L, 'Named state lawmakers are checked against official pages (90% or more)', sl.P + ' checked of ' + sl.L + ' districts');
+  ok('S4', 'State', SL.errs.length === 0, 'No script errors in state lawmaker lookups', SL.errs.join(' | '));
+  await SL.ctx.close();
+  await browser.close(); srv.close();
+
+  // ---------------- 11. Phone app first screen ----------------
+  if (APP && fs.existsSync(path.join(APP, 'index.html'))) {
+    console.log('Phone app (first screen, in WebKit at iPhone size)');
+    const wk = await PW.webkit.launch(); const asrv = await serve(APP), abase = 'http://127.0.0.1:' + asrv.address().port;
+    const iph = { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, deviceScaleFactor: 3, userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148' };
+    let P = await openPage(wk, abase, { ctx: iph, wait: 2500 });
+    ok('A1', 'App', P.errs.length === 0, 'App opens with no script errors (first launch)', P.errs.join(' | '));
+    const q = await P.p.evaluate(() => { const a = document.getElementById('quizAsk'); return !!(a && !a.hidden); });
+    ok('A2', 'App', q, 'App offers the quiz on first launch');
+    const zr = await P.p.evaluate(async () => { const a = document.getElementById('quizLater'); if (a) a.click(); const i = document.getElementById('zip'); i.value = '90012'; document.getElementById('zipf').requestSubmit(); for (let t = 0; t < 60; t++) { await new Promise(r => setTimeout(r, 100)); if (document.querySelectorAll('#reps .card').length) break; } const cards = [...document.querySelectorAll('#reps .card')]; return { n: cards.length, names: cards.map(c => (c.querySelector('b') || {}).textContent).slice(0, 8), grades: cards.filter(c => c.querySelector('.grade')).length, text: document.getElementById('reps').innerText.slice(0, 400) }; });
+    ok('A3', 'App', zr.n >= 3, 'App: ZIP 90012 shows your reps', zr.n + ' cards: ' + zr.names.join(', '));
+    ok('A4', 'App', zr.grades === zr.n && zr.n > 0, 'App: every rep card shows a grade or "No grade yet"', zr.grades + ' of ' + zr.n);
+    const bad = await P.p.evaluate(async () => { const i = document.getElementById('zip'); i.value = '99999'; document.getElementById('zipf').requestSubmit(); await new Promise(r => setTimeout(r, 800)); const e = document.getElementById('ziperr'); return e && !e.hidden ? e.textContent : ''; });
+    ok('A5', 'App', !!bad, 'App: ZIP 99999 is refused with a message', bad);
+    const aw = await P.p.evaluate(() => ({ sw: document.documentElement.scrollWidth, w: document.documentElement.clientWidth }));
+    ok('A6', 'App', aw.sw <= aw.w + 1, 'App: no sideways scrolling on an iPhone screen', JSON.stringify(aw));
+    const asked = await P.p.evaluate(() => typeof Notification !== 'undefined' ? Notification.permission : 'n/a');
+    ok('A7', 'App', asked !== 'granted', 'App does not ask for alert permission before you follow someone', asked);
+    await P.ctx.close();
+    // offline: the bundled data works with no network (all outside requests are already blocked), and the "offline" note shows
+    P = await openPage(wk, abase, { ctx: iph, storage: { wys_zip: '90012' }, wait: 3000 });
+    const off = await P.p.evaluate(() => ({ off: !document.getElementById('off').hidden, cards: document.querySelectorAll('#reps .card').length }));
+    ok('A8', 'App', off.cards >= 3, 'App works with no signal using the saved grades', JSON.stringify(off));
+    await P.ctx.close();
+    const AD = JSON.parse(fs.readFileSync(path.join(APP, 'app-data.json'), 'utf8'));
+    const mk = Object.keys(AD.members || {}).length;
+    ok('A9', 'App', mk >= 535, 'App data has the full Congress', mk + ' members');
+    ok('A10', 'App', (AD.gov ? Object.keys(AD.gov).length : 0) === 50, 'App data has all 50 governors', String(AD.gov ? Object.keys(AD.gov).length : 0));
+    const built = Date.parse(AD.built), age = (Date.now() - built) / 864e5;
+    ok('A11', 'App', age < 2, 'App data was built in the last 2 days', AD.built);
+    // parity with the site: same members, same record letter
+    const site = fs.readFileSync(path.join(SITE, 'data/app.json'), 'utf8'); let SD = null; try { SD = JSON.parse(site); } catch (e) { }
+    if (SD) { const keys = Object.keys(SD.members); const diff = keys.filter(k => !AD.members[k] || ((AD.members[k].gr || {}).g !== (SD.members[k].gr || {}).g)); ok('A12', 'App', diff.length <= Math.ceil(keys.length * 0.02), 'App grades match the site (98% or more)', diff.length + ' differ of ' + keys.length + ': ' + diff.slice(0, 8).join(', ')); }
+    else ok('A12', 'App', false, 'Site has a data/app.json to compare with the app', 'missing');
+    await wk.close(); asrv.close();
+  } else console.log('  SKIP phone app (no app folder given)');
+
+  const pass = R.filter(r => r.pass).length;
+  console.log('\nRESULT ' + pass + ' of ' + R.length + ' passed');
+  R.filter(r => !r.pass).forEach(r => console.log('  STILL FAILS ' + r.id + ' ' + r.what + ' :: ' + r.detail.slice(0, 300)));
+  fs.writeFileSync(OUT, JSON.stringify({ pass, total: R.length, at: new Date().toISOString(), results: R }, null, 1));
+})().catch(e => { console.log('CRASH ' + (e.stack || e)); process.exit(2); });

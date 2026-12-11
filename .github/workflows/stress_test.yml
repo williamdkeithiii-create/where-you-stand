@@ -1,0 +1,81 @@
+name: Full stress test (test branch, changes nothing)
+# Runs every check of the site and the phone app's first screen in real browsers, plus the existing tests.
+# Run by hand: Actions > this workflow > Run workflow. Pick the site branch and the phone-app branch to test.
+on:
+  workflow_dispatch:
+    inputs:
+      site_ref: { description: 'Site branch to test', default: 'main' }
+      app_ref: { description: 'Phone app branch to test', default: 'ios-build' }
+      label: { description: 'Run name', default: 'run' }
+  push:
+    branches: [stress-test]
+    paths: ['scripts/stress_test.js', '.github/workflows/stress_test.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  stress:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: { path: runner }
+      - uses: actions/checkout@v4
+        with: { ref: '${{ inputs.site_ref || ''main'' }}', path: site }
+      - uses: actions/checkout@v4
+        with: { ref: '${{ inputs.app_ref || ''ios-build'' }}', path: ios }
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Install browsers (Chrome engine and Safari engine)
+        run: mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm i -s playwright@1.49.1 && npx playwright install --with-deps chromium webkit
+      - name: Phone app files as they ship (newest grades copied in, like the cloud build)
+        run: cp ios/data/app.json ios/app/www/app-data.json
+      - name: Browser checks (site and phone app)
+        id: br
+        continue-on-error: true
+        run: PW=/tmp/pw/node_modules/playwright node runner/scripts/stress_test.js site ios/app/www /tmp/stress.json 2>&1 | tee /tmp/browser.txt
+      - name: Existing tests
+        continue-on-error: true
+        env:
+          FEC_API_KEY: ${{ secrets.FEC_API_KEY }}
+        run: |
+          cd site; mkdir -p /tmp/appw; cp ../ios/app/www/index.html ../ios/app/www/app.js /tmp/appw/
+          curl -sS --retry 3 -o /tmp/leg.json https://unitedstates.github.io/congress-legislators/legislators-current.json
+          t(){ n="$1"; shift; if timeout 1500 "$@" > "/tmp/t_$n.txt" 2>&1; then echo "PASS $n"; else echo "FAIL $n"; tail -25 "/tmp/t_$n.txt"; fi; }
+          {
+          t zip_districts python3 -I scripts/test_zip_cd.py .
+          t jan3_roster_switch python3 -I scripts/test_roster_switch.py .
+          t vote_alerts python3 -I scripts/test_vote_alerts.py
+          t member_labels python3 -I scripts/check_labels.py . /tmp/leg.json
+          t first_visit_quiz python3 -I scripts/check_first_visit.py . /tmp/appw
+          t help_links_hotlines python3 -I scripts/check_resources.py .
+          t data_freshness python3 -I scripts/freshness_check.py .
+          t funding_vs_fec python3 -I scripts/check_funding.py . /tmp/leg.json --report /tmp/funding.json
+          if [ -f scripts/test_gov_switch.js ]; then [ -f data/gov_next.json ] && python3 -I scripts/gov_next_apply.py . >/dev/null; t governor_switch env PW=/tmp/pw/node_modules/playwright node scripts/test_gov_switch.js .; fi
+          } | tee /tmp/existing.txt
+      - name: Summary
+        if: always()
+        run: |
+          python3 - <<'PY' | tee -a "$GITHUB_STEP_SUMMARY"
+          import json, re
+          b = json.load(open('/tmp/stress.json')) if __import__('os').path.exists('/tmp/stress.json') else {'pass': 0, 'total': 0, 'results': []}
+          ex = [l.split(' ', 1) for l in open('/tmp/existing.txt').read().splitlines() if re.match(r'^(PASS|FAIL) ', l)]
+          ep = sum(1 for s, _ in ex if s == 'PASS')
+          P, T = b['pass'] + ep, b['total'] + len(ex)
+          print(f"## Stress test: {P} of {T} passed ({round(100*P/max(T,1))}%)")
+          print(f"Browser checks {b['pass']} of {b['total']} · existing tests {ep} of {len(ex)}\n")
+          print("### Still failing")
+          for r in b['results']:
+              if not r['pass']: print(f"- {r['id']} {r['what']}: {r['detail'][:300]}")
+          for s, n in ex:
+              if s == 'FAIL': print(f"- {n}")
+          json.dump({'pass': P, 'total': T, 'browser': b, 'existing': ex}, open('/tmp/summary.json', 'w'))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: stress-${{ inputs.label || 'run' }}
+          path: /tmp/*.json
