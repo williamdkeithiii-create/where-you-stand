@@ -9,10 +9,11 @@ on:
       label: { description: 'Run name', default: 'run' }
   push:
     branches: [stress-test]
-    paths: ['scripts/stress_test.js', '.github/workflows/stress_test.yml']
+    paths: ['scripts/stress_test.js', 'scripts/stress_freshness.py', '.github/workflows/stress_test.yml']
 
 permissions:
   contents: read
+  actions: read
 
 jobs:
   stress:
@@ -22,7 +23,7 @@ jobs:
       - uses: actions/checkout@v4
         with: { path: runner }
       - uses: actions/checkout@v4
-        with: { ref: '${{ inputs.site_ref || ''main'' }}', path: site }
+        with: { ref: '${{ inputs.site_ref || ''main'' }}', path: site, fetch-depth: 0 }
       - uses: actions/checkout@v4
         with: { ref: '${{ inputs.app_ref || ''ios-build'' }}', path: ios }
       - uses: actions/setup-node@v4
@@ -37,6 +38,12 @@ jobs:
         id: br
         continue-on-error: true
         run: PW=/tmp/pw/node_modules/playwright node runner/scripts/stress_test.js site ios/app/www /tmp/stress.json 2>&1 | tee /tmp/browser.txt
+      - name: Live freshness (how fast new actions reach the site and the app)
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: python3 -I runner/scripts/stress_freshness.py site ios/app/www/app.js /tmp/fresh.json 2>&1 | tee /tmp/fresh.txt
       - name: Existing tests
         continue-on-error: true
         env:
@@ -72,7 +79,13 @@ jobs:
               if not r['pass']: print(f"- {r['id']} {r['what']}: {r['detail'][:300]}")
           for s, n in ex:
               if s == 'FAIL': print(f"- {n}")
-          json.dump({'pass': P, 'total': T, 'browser': b, 'existing': ex}, open('/tmp/summary.json', 'w'))
+          import os
+          f = json.load(open('/tmp/fresh.json')) if os.path.exists('/tmp/fresh.json') else {'results': [], 'summary': {}}
+          fp = sum(1 for r in f['results'] if r['ok'])
+          print(f"\n### Live freshness: {fp} of {len(f['results'])} passed (counted apart from the total above)")
+          for r in f['results']:
+              if not r['ok']: print(f"- {r['id']} {r['name']}: {r['detail'][:300]}")
+          json.dump({'pass': P, 'total': T, 'browser': b, 'existing': ex, 'fresh': f}, open('/tmp/summary.json', 'w'))
           PY
       - uses: actions/upload-artifact@v4
         if: always()
