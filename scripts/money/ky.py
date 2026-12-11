@@ -20,12 +20,15 @@ def get(u):
         return ''
 
 
-for u in ('https://secure.kentucky.gov/kref/publicsearch/CandidateSearch', 'https://secure.kentucky.gov/robots.txt'):
+K = 'https://secure.kentucky.gov/kref/publicsearch/'
+js = get(K + 'js/kref.js')
+print('== kref.js', len(js))
+for m in re.findall(r'[^\n]*(?:url|ajax|Export|export|csv|Csv|download|Download|href)[^\n]*', js)[:80]:
+    print('  js:', m.strip()[:220])
+print('election dates:', get(K + 'GetAllElectionDates')[:1500])
+for u in (K + 'AllContributors', K + 'ToCandidateSearch', K + 'OfficeSearch'):
     h = get(u)
     print('==', u, len(h))
-    if u.endswith('robots.txt'):
-        print(h[:1500])
-        continue
     print('forms:', re.findall(r'<form[^>]*>', h)[:6])
     for t in re.findall(r'<(?:input|button)[^>]*>', h)[:80]:
         print('input:', t[:200])
@@ -36,5 +39,8 @@ for u in ('https://secure.kentucky.gov/kref/publicsearch/CandidateSearch', 'http
         if not m.endswith(('.css', '.png', '.gif', '.jpg', '.ico', '.svg')):
             print('link:', m[:200])
     for m in sorted(set(re.findall(r'["\'](/kref/[^"\'\s]+)["\']', h)))[:80]:
-        print('path:', m)
+        if 'assets' not in m and 'css' not in m:
+            print('path:', m)
+    for m in re.findall(r'<script>(.*?)</script>', h, re.S)[:5]:
+        print('inline script:', ' '.join(m.split())[:1500])
 sys.exit(3)
