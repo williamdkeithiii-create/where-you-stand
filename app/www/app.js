@@ -165,10 +165,10 @@
 
   async function show(z, quiet) {
     var err = $('ziperr'); err.hidden = true;
-    if (!/^\d{5}$/.test(z)) { err.textContent = 'Enter a 5-digit ZIP code.'; err.hidden = false; return; }
+    if (!/^\d{5}$/.test(z)) { err.textContent = 'Enter a 5-digit ZIP code.'; err.hidden = false; if (!quiet) $('reps').innerHTML = ''; return; }
     var X; try { X = await loadZip(); } catch (e) { err.textContent = 'ZIP lookup isn\'t working on this phone. Open the full Where You Stand to pick your district on the map.'; err.hidden = false; return; }
     var h = zipLook(X, z);
-    if (!h) { if (!quiet) { err.textContent = 'No district found for ' + z + '. It may be a PO box or business ZIP. Try your home ZIP.'; err.hidden = false; } return; }
+    if (!h) { if (!quiet) { err.textContent = 'No district found for ' + z + '. It may be a PO box or business ZIP. Try your home ZIP.'; err.hidden = false; $('reps').innerHTML = ''; /* don't leave the last ZIP's reps under the error */ } return; }
     lastZip = z; put(K.zip, z);
     var r = repsFor(h.CD), html = '';
     html += '<h2>' + (r.house.length || r.vac.length ? 'Your House member' : '') + '</h2>';
