@@ -1,13 +1,27 @@
 #!/usr/bin/env python3
 """Probe APOC exports: header row and counts only (no donor names)."""
-import csv, html, http.cookiejar, io, re, sys, time, urllib.parse, urllib.request
+import csv, html, urllib.error, http.cookiejar, io, re, sys, time, urllib.parse, urllib.request
 from collections import Counter
 UA = 'where-you-stand-data/1.0 (public voter guide; GitHub Actions)'
 op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
 def get(u, data=None):
     time.sleep(3)
-    r = op.open(urllib.request.Request(u, data=urllib.parse.urlencode(data).encode() if data is not None else None,
-                headers={'User-Agent': UA, 'Referer': u}), timeout=600)
+    h = {'User-Agent': UA, 'Referer': u, 'Accept': 'text/html,application/xhtml+xml,*/*;q=0.8',
+         'Accept-Language': 'en-US,en;q=0.9'}
+    if data is not None:
+        h['Origin'] = 'https://aws.state.ak.us'
+        h['Content-Type'] = 'application/x-www-form-urlencoded'
+        data = dict({'__EVENTTARGET': '', '__EVENTARGUMENT': ''}, **data)
+    try:
+        r = op.open(urllib.request.Request(u, data=urllib.parse.urlencode(data).encode() if data is not None else None,
+                    headers=h), timeout=600)
+    except urllib.error.HTTPError as e:
+        b = e.read()
+        print('HTTP', e.code, 'server', e.headers.get('Server'), 'type', e.headers.get('Content-Type'))
+        t = b.decode('utf-8', 'replace')
+        print('  body title:', re.findall(r'<title>(.*?)</title>', t, re.S)[:1], ' '.join(re.sub('<[^>]+>', ' ', t).split())[:400])
+        print('  field names sent:', sorted(data)[:40] if data else None)
+        raise SystemExit(1)
     return r, r.read()
 def fields(h):
     f = {}
