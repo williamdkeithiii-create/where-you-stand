@@ -22,6 +22,8 @@ const base = process.argv[2] || 'http://127.0.0.1:8000/';
     await page.click('#wysOnb [data-qa="' + (q % 2 ? '-1' : '2') + '"]'); await page.waitForTimeout(150);
   }
   ok(seen.every(Boolean), 'Sheet: each of 10 questions shows its number and both sides', JSON.stringify(seen));
+  const done = await page.evaluate(() => { const x = document.querySelector('#wysOnb .onb-next'); if (!x || x.disabled) return false; x.click(); return true; });
+  ok(done, 'Last step has a working Done button');
   await page.waitForTimeout(500);
   const got = await page.evaluate(() => { const a = (JSON.parse(localStorage.getItem('wys2') || '{}') || {}).a || answers || {}; return ISSUES.filter(i => typeof a[i.k] === 'number' || typeof answers[i.k] === 'number').length; });
   ok(got === 10, 'All 10 answers saved', got);
