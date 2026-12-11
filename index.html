@@ -1485,8 +1485,8 @@ function partyWord(p){ p=String(p||'').trim(); const W={R:'Republican',D:'Democr
 function legCard(key,n,lbl,extra){
   let p=(typeof LEGP!=='undefined')?LEGP[key]:null; if(Array.isArray(p)) p=p.find(x=>x.n===n)||null; const ok=p&&p.n===n;
   const d=comingCard(n,lbl,(ok?'Grade coming · votes and funding later':'Grade coming')+extra);
-  if(ok){ const t=d.querySelector('.tag'); if(t) t.textContent=partyWord(p.p);
-    if(/^https:/.test(p.u||'')){ const a=document.createElement('a'); a.href=p.u; a.target='_blank'; a.rel='noopener'; a.textContent='Official page ↗'; const m=d.querySelector('.meta'); m.prepend(document.createTextNode(' · ')); m.prepend(a); } }
+  if(ok){ const t=d.querySelector('.tag'); if(t&&p.p) t.textContent=partyWord(p.p);
+    if(/^https:/.test(p.u||'')){ const a=document.createElement('a'); a.href=p.u; a.target='_blank'; a.rel='noopener'; a.textContent=p.r?'Official member list ↗':'Official page ↗'; const m=d.querySelector('.meta'); m.prepend(document.createTextNode(' · ')); m.prepend(a); } }
   return d;
 }
 function comingCard(name, office, extra, st){

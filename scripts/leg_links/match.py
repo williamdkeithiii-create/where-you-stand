@@ -121,7 +121,7 @@ def ex_ND():
     for f in ['ND_H70'] + ['ND_H70p%d' % i for i in range(1, 7)] + ['ND_S70', 'ND_S70p1', 'ND_S70p2', 'ND_H69'] + ['ND_H69p%d' % i for i in range(1, 7)] + ['ND_S69', 'ND_S69p1', 'ND_S69p2']:
         ch = 'L' if '_H' in f else 'U'
         for u, t, c in links(f, r'/biography/'):
-            m = re.search(r'(Representative|Senator) (.+?) District (\d+)', c)
+            m = re.search(r'(Representative|Senator) (.+?) District (\d+[AB]?)\b', c)
             if m and m.group(1) == ('Representative' if ch == 'L' else 'Senator'):
                 out.append((ch, m.group(3), m.group(2), u, f))
     return out
@@ -132,10 +132,11 @@ def ex_RI():
 
 def ex_SD():
     out = []
-    for u, t, c in links('SD_L', r'/Legislators/Profile/\d+$'):
-        m = re.search(r'(House|Senate)\s+(\d+[AB]?)', c)
-        if m:
-            out.append(('L' if m.group(1) == 'House' else 'U', m.group(2), t, u, 'SD_L'))
+    for f in ('SD_173', 'SD_L'):
+        for u, t, c in links(f, r'/Legislators/Profile/\d+$'):
+            m = re.search(r'(House|Senate)\s+(\d+[AB]?)', c)
+            if m:
+                out.append(('L' if m.group(1) == 'House' else 'U', m.group(2), t, u, f))
     return out
 
 def ex_NM():
@@ -164,7 +165,7 @@ def ex_OR():
         byname = {}
         for u, t, c in r['links']:
             m = re.match(title + r'\s+(.+)$', t.replace('​', ''))
-            if m and re.match(r'https://www\.oregonlegislature\.gov/[a-z\-]+/?$', u):
+            if m and re.match(r'https://www\.oregonlegislature\.gov/[A-Za-z\-]+/?$', u):
                 byname[m.group(1).strip()] = u
         for m in re.finditer(r'(?:' + title + r'|Speaker|President|Senate President|House Speaker)\s+([^\n]+?)\s*\n\s*Party:[^\n]*\n\s*District:\s*(\d+)', txt):
             nm = m.group(1).replace('\u200b', '').strip()
@@ -265,9 +266,10 @@ def ex_CO():
 def ex_GA():
     out = []
     for u, t, c in links('GA_H', r'/members/house/\d+'):
-        m = re.search(r'(?:Democrat|Republican|Independent)\s+(\d+)\s', c + ' ') or re.search(r'Party: \w+ District: (\d+)', c)
-        if m and t:
-            out.append(('L', m.group(1), t, u, 'GA_H'))
+        m = re.search(r'(?:Democrat|Republican|Independent)\s+(\d+)\s', c + ' ')
+        nm = t or re.split(r' \(| Democrat| Republican| Independent', c)[0]
+        if m and nm:
+            out.append(('L', m.group(1), nm, u, 'GA_H'))
     return out
 
 def ex_MT():

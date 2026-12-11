@@ -1,9 +1,3265 @@
 [
 {
-"id": "MT_clickall",
-"url": "https://legislators.legmt.gov/",
-"wait": 8000,
-"rowsel": "table tbody tr",
-"maxrows": 160
+"id": "V0000",
+"url": "https://alaleg.gov/house/leaders-and-members/adline-clarke",
+"checks": [
+[
+"L01097|Adline Clarke",
+[
+"clarke"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*97\\b"
+]
+]
+},
+{
+"id": "V0001",
+"url": "https://alaleg.gov/house/leaders-and-members/alan-baker",
+"checks": [
+[
+"L01066|Alan Baker",
+[
+"baker"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*66\\b"
+]
+]
+},
+{
+"id": "V0002",
+"url": "https://alaleg.gov/house/leaders-and-members/allen-treadaway",
+"checks": [
+[
+"L01051|Allen Treadaway",
+[
+"treadaway"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*51\\b"
+]
+]
+},
+{
+"id": "V0003",
+"url": "https://alaleg.gov/house/leaders-and-members/andy-whitt",
+"checks": [
+[
+"L01006|Andy Whitt",
+[
+"whitt"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*6\\b"
+]
+]
+},
+{
+"id": "V0004",
+"url": "https://alaleg.gov/house/leaders-and-members/anthony-daniels",
+"checks": [
+[
+"L01053|Anthony Daniels",
+[
+"daniels"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*53\\b"
+]
+]
+},
+{
+"id": "V0005",
+"url": "https://alaleg.gov/house/leaders-and-members/arnold-mooney",
+"checks": [
+[
+"L01043|Arnold Mooney",
+[
+"mooney"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*43\\b"
+]
+]
+},
+{
+"id": "V0006",
+"url": "https://alaleg.gov/house/leaders-and-members/artis-a-j-mccampbell",
+"checks": [
+[
+"L01071|A.J. McCampbell",
+[
+"mccampbell"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*71\\b"
+]
+]
+},
+{
+"id": "V0007",
+"url": "https://alaleg.gov/house/leaders-and-members/barbara-drummond",
+"checks": [
+[
+"L01103|Barbara Drummond",
+[
+"drummond"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*103\\b"
+]
+]
+},
+{
+"id": "V0008",
+"url": "https://alaleg.gov/house/leaders-and-members/ben-harrison",
+"checks": [
+[
+"L01002|Ben Harrison",
+[
+"harrison"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*2\\b"
+]
+]
+},
+{
+"id": "V0009",
+"url": "https://alaleg.gov/house/leaders-and-members/ben-robbins",
+"checks": [
+[
+"L01033|Ben Robbins",
+[
+"robbins"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*33\\b"
+]
+]
+},
+{
+"id": "V0010",
+"url": "https://alaleg.gov/house/leaders-and-members/berry-forte",
+"checks": [
+[
+"L01084|Berry Forte",
+[
+"forte"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*84\\b"
+]
+]
+},
+{
+"id": "V0011",
+"url": "https://alaleg.gov/house/leaders-and-members/bill-lamb",
+"checks": [
+[
+"L01062|Bill Lamb",
+[
+"lamb"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*62\\b"
+]
+]
+},
+{
+"id": "V0012",
+"url": "https://alaleg.gov/house/leaders-and-members/brock-colvin",
+"checks": [
+[
+"L01026|Brock Colvin",
+[
+"colvin"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*26\\b"
+]
+]
+},
+{
+"id": "V0013",
+"url": "https://alaleg.gov/house/leaders-and-members/bryan-brinyark",
+"checks": [
+[
+"L01016|Bryan Brinyark",
+[
+"brinyark"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*16\\b"
+]
+]
+},
+{
+"id": "V0014",
+"url": "https://alaleg.gov/house/leaders-and-members/chad-robertson",
+"checks": [
+[
+"L01040|Chad Robertson",
+[
+"robertson"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*40\\b"
+]
+]
+},
+{
+"id": "V0015",
+"url": "https://alaleg.gov/house/leaders-and-members/chip-brown",
+"checks": [
+[
+"L01105|Chip Brown",
+[
+"brown"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*105\\b"
+]
+]
+},
+{
+"id": "V0016",
+"url": "https://alaleg.gov/house/leaders-and-members/chris-blackshear",
+"checks": [
+[
+"L01080|Chris Blackshear",
+[
+"blackshear"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*80\\b"
+]
+]
+},
+{
+"id": "V0017",
+"url": "https://alaleg.gov/house/leaders-and-members/chris-england",
+"checks": [
+[
+"L01070|Chris England",
+[
+"england"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*70\\b"
+]
+]
+},
+{
+"id": "V0018",
+"url": "https://alaleg.gov/house/leaders-and-members/chris-pringle",
+"checks": [
+[
+"L01101|Chris Pringle",
+[
+"pringle"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*101\\b"
+]
+]
+},
+{
+"id": "V0019",
+"url": "https://alaleg.gov/house/leaders-and-members/chris-sells",
+"checks": [
+[
+"L01090|Chris Sells",
+[
+"sells"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*90\\b"
+]
+]
+},
+{
+"id": "V0020",
+"url": "https://alaleg.gov/house/leaders-and-members/cindy-myrex",
+"checks": [
+[
+"L01012|Cindy Myrex",
+[
+"myrex"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*12\\b"
+]
+]
+},
+{
+"id": "V0021",
+"url": "https://alaleg.gov/house/leaders-and-members/corley-ellis",
+"checks": [
+[
+"L01041|Corley Ellis",
+[
+"ellis"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*41\\b"
+]
+]
+},
+{
+"id": "V0022",
+"url": "https://alaleg.gov/house/leaders-and-members/craig-lipscomb",
+"checks": [
+[
+"L01030|Craig Lipscomb",
+[
+"lipscomb"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*30\\b"
+]
+]
+},
+{
+"id": "V0023",
+"url": "https://alaleg.gov/house/leaders-and-members/curtis-travis",
+"checks": [
+[
+"L01072|Curtis Travis",
+[
+"travis"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*72\\b"
+]
+]
+},
+{
+"id": "V0024",
+"url": "https://alaleg.gov/house/leaders-and-members/danny-crawford",
+"checks": [
+[
+"L01005|Danny Crawford",
+[
+"crawford"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*5\\b"
+]
+]
+},
+{
+"id": "V0025",
+"url": "https://alaleg.gov/house/leaders-and-members/danny-garrett",
+"checks": [
+[
+"L01044|Danny Garrett",
+[
+"garrett"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*44\\b"
+]
+]
+},
+{
+"id": "V0026",
+"url": "https://alaleg.gov/house/leaders-and-members/david-faulkner",
+"checks": [
+[
+"L01046|David Faulkner",
+[
+"faulkner"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*46\\b"
+]
+]
+},
+{
+"id": "V0027",
+"url": "https://alaleg.gov/house/leaders-and-members/david-standridge",
+"checks": [
+[
+"L01034|David Standridge",
+[
+"standridge"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*34\\b"
+]
+]
+},
+{
+"id": "V0028",
+"url": "https://alaleg.gov/house/leaders-and-members/donna-givens",
+"checks": [
+[
+"L01064|Donna Givens",
+[
+"givens"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*64\\b"
+]
+]
+},
+{
+"id": "V0029",
+"url": "https://alaleg.gov/house/leaders-and-members/ed-oliver",
+"checks": [
+[
+"L01081|Ed Oliver",
+[
+"oliver"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*81\\b"
+]
+]
+},
+{
+"id": "V0030",
+"url": "https://alaleg.gov/house/leaders-and-members/ernie-yarbrough",
+"checks": [
+[
+"L01007|Ernie Yarbrough",
+[
+"yarbrough"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*7\\b"
+]
+]
+},
+{
+"id": "V0031",
+"url": "https://alaleg.gov/house/leaders-and-members/frances-holk-jones",
+"checks": [
+[
+"L01095|Frances Holk-Jones",
+[
+"holk-jones"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*95\\b"
+]
+]
+},
+{
+"id": "V0032",
+"url": "https://alaleg.gov/house/leaders-and-members/ginny-shaver",
+"checks": [
+[
+"L01039|Ginny Shaver",
+[
+"shaver"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*39\\b"
+]
+]
+},
+{
+"id": "V0033",
+"url": "https://alaleg.gov/house/leaders-and-members/heath-allbright",
+"checks": [
+[
+"L01011|Heath Allbright",
+[
+"allbright"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*11\\b"
+]
+]
+},
+{
+"id": "V0034",
+"url": "https://alaleg.gov/house/leaders-and-members/ivan-smith",
+"checks": [
+[
+"L01042|Van Smith",
+[
+"smith"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*42\\b"
+]
+]
+},
+{
+"id": "V0035",
+"url": "https://alaleg.gov/house/leaders-and-members/james-lomax",
+"checks": [
+[
+"L01020|James Lomax",
+[
+"lomax"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*20\\b"
+]
+]
+},
+{
+"id": "V0036",
+"url": "https://alaleg.gov/house/leaders-and-members/jamie-kiel",
+"checks": [
+[
+"L01018|Jamie Kiel",
+[
+"kiel"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*18\\b"
+]
+]
+},
+{
+"id": "V0037",
+"url": "https://alaleg.gov/house/leaders-and-members/jeana-ross",
+"checks": [
+[
+"L01027|Jeana Ross",
+[
+"ross"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*27\\b"
+]
+]
+},
+{
+"id": "V0038",
+"url": "https://alaleg.gov/house/leaders-and-members/jeff-sorrells",
+"checks": [
+[
+"L01087|Jeff Sorrells",
+[
+"sorrells"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*87\\b"
+]
+]
+},
+{
+"id": "V0039",
+"url": "https://alaleg.gov/house/leaders-and-members/jennifer-fidler",
+"checks": [
+[
+"L01094|Jennifer Fidler",
+[
+"fidler"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*94\\b"
+]
+]
+},
+{
+"id": "V0040",
+"url": "https://alaleg.gov/house/leaders-and-members/jeremy-gray",
+"checks": [
+[
+"L01083|Jeremy Gray",
+[
+"gray"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*83\\b"
+]
+]
+},
+{
+"id": "V0041",
+"url": "https://alaleg.gov/house/leaders-and-members/jerry-starnes",
+"checks": [
+[
+"L01088|Jerry Starnes",
+[
+"starnes"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*88\\b"
+]
+]
+},
+{
+"id": "V0042",
+"url": "https://alaleg.gov/house/leaders-and-members/joe-lovvorn",
+"checks": [
+[
+"L01079|Joe Lovvorn",
+[
+"lovvorn"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*79\\b"
+]
+]
+},
+{
+"id": "V0043",
+"url": "https://alaleg.gov/house/leaders-and-members/kelvin-lawrence",
+"checks": [
+[
+"L01069|Kelvin Lawrence",
+[
+"lawrence"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*69\\b"
+]
+]
+},
+{
+"id": "V0044",
+"url": "https://alaleg.gov/house/leaders-and-members/kenneth-paschal",
+"checks": [
+[
+"L01073|Kenneth Paschal",
+[
+"paschal"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*73\\b"
+]
+]
+},
+{
+"id": "V0045",
+"url": "https://alaleg.gov/house/leaders-and-members/kenyatt-hassell",
+"checks": [
+[
+"L01078|Kenyatté Hassell",
+[
+"hassell"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*78\\b"
+]
+]
+},
+{
+"id": "V0046",
+"url": "https://alaleg.gov/house/leaders-and-members/kerry-bubba-underwood",
+"checks": [
+[
+"L01003|Bubba Underwood",
+[
+"underwood"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*3\\b"
+]
+]
+},
+{
+"id": "V0047",
+"url": "https://alaleg.gov/house/leaders-and-members/kristin-nelson",
+"checks": [
+[
+"L01038|Kristin Nelson",
+[
+"nelson"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*38\\b"
+]
+]
+},
+{
+"id": "V0048",
+"url": "https://alaleg.gov/house/leaders-and-members/laura-hall",
+"checks": [
+[
+"L01019|Laura Hall",
+[
+"hall"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*19\\b"
+]
+]
+},
+{
+"id": "V0049",
+"url": "https://alaleg.gov/house/leaders-and-members/mack-butler",
+"checks": [
+[
+"L01028|Mack Butler",
+[
+"butler"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*28\\b"
+]
+]
+},
+{
+"id": "V0050",
+"url": "https://alaleg.gov/house/leaders-and-members/marcus-paramore",
+"checks": [
+[
+"L01089|Marcus Paramore",
+[
+"paramore"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*89\\b"
+]
+]
+},
+{
+"id": "V0051",
+"url": "https://alaleg.gov/house/leaders-and-members/margie-wilcox",
+"checks": [
+[
+"L01104|Margie Wilcox",
+[
+"wilcox"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*104\\b"
+]
+]
+},
+{
+"id": "V0052",
+"url": "https://alaleg.gov/house/leaders-and-members/marilyn-lands",
+"checks": [
+[
+"L01010|Marilyn Lands",
+[
+"lands"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*10\\b"
+]
+]
+},
+{
+"id": "V0053",
+"url": "https://alaleg.gov/house/leaders-and-members/mark-gidley",
+"checks": [
+[
+"L01029|Mark Gidley",
+[
+"gidley"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*29\\b"
+]
+]
+},
+{
+"id": "V0054",
+"url": "https://alaleg.gov/house/leaders-and-members/mark-shirey",
+"checks": [
+[
+"L01100|Mark Shirey",
+[
+"shirey"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*100\\b"
+]
+]
+},
+{
+"id": "V0055",
+"url": "https://alaleg.gov/house/leaders-and-members/mary-moore",
+"checks": [
+[
+"L01059|Mary Moore",
+[
+"moore"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*59\\b"
+]
+]
+},
+{
+"id": "V0056",
+"url": "https://alaleg.gov/house/leaders-and-members/matthew-hammett",
+"checks": [
+[
+"L01092|Matthew Hammett",
+[
+"hammett"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*92\\b"
+]
+]
+},
+{
+"id": "V0057",
+"url": "https://alaleg.gov/house/leaders-and-members/mike-kirkland",
+"checks": [
+[
+"L01023|Mike Kirkland",
+[
+"kirkland"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*23\\b"
+]
+]
+},
+{
+"id": "V0058",
+"url": "https://alaleg.gov/house/leaders-and-members/mike-shaw",
+"checks": [
+[
+"L01047|Mike Shaw",
+[
+"shaw"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*47\\b"
+]
+]
+},
+{
+"id": "V0059",
+"url": "https://alaleg.gov/house/leaders-and-members/napoleon-bracy",
+"checks": [
+[
+"L01098|Napoleon Bracy",
+[
+"bracy"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*98\\b"
+]
+]
+},
+{
+"id": "V0060",
+"url": "https://alaleg.gov/house/leaders-and-members/nathaniel-ledbetter",
+"checks": [
+[
+"L01024|Nathaniel Ledbetter",
+[
+"ledbetter"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*24\\b"
+]
+]
+},
+{
+"id": "V0061",
+"url": "https://alaleg.gov/house/leaders-and-members/neil-rafferty",
+"checks": [
+[
+"L01054|Neil Rafferty",
+[
+"rafferty"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*54\\b"
+]
+]
+},
+{
+"id": "V0062",
+"url": "https://alaleg.gov/house/leaders-and-members/norman-crow",
+"checks": [
+[
+"L01063|Norman Crow",
+[
+"crow"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*63\\b"
+]
+]
+},
+{
+"id": "V0063",
+"url": "https://alaleg.gov/house/leaders-and-members/ontario-tillman",
+"checks": [
+[
+"L01056|Ontario Tillman",
+[
+"tillman"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*56\\b"
+]
+]
+},
+{
+"id": "V0064",
+"url": "https://alaleg.gov/house/leaders-and-members/parker-moore",
+"checks": [
+[
+"L01004|Parker Moore",
+[
+"moore"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*4\\b"
+]
+]
+},
+{
+"id": "V0065",
+"url": "https://alaleg.gov/house/leaders-and-members/patrice-mcclammy",
+"checks": [
+[
+"L01076|Penni McClammy",
+[
+"mcclammy"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*76\\b"
+]
+]
+},
+{
+"id": "V0066",
+"url": "https://alaleg.gov/house/leaders-and-members/patrick-sellers",
+"checks": [
+[
+"L01057|Patrick Sellers",
+[
+"sellers"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*57\\b"
+]
+]
+},
+{
+"id": "V0067",
+"url": "https://alaleg.gov/house/leaders-and-members/paul-w-lee",
+"checks": [
+[
+"L01086|Paul Lee",
+[
+"lee"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*86\\b"
+]
+]
+},
+{
+"id": "V0068",
+"url": "https://alaleg.gov/house/leaders-and-members/pebblin-w-warren",
+"checks": [
+[
+"L01082|Pebblin Warren",
+[
+"warren"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*82\\b"
+]
+]
+},
+{
+"id": "V0069",
+"url": "https://alaleg.gov/house/leaders-and-members/prince-chestnut",
+"checks": [
+[
+"L01067|Prince Chestnut",
+[
+"chestnut"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*67\\b"
+]
+]
+},
+{
+"id": "V0070",
+"url": "https://alaleg.gov/house/leaders-and-members/randy-wood",
+"checks": [
+[
+"L01036|Randy Wood",
+[
+"wood"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*36\\b"
+]
+]
+},
+{
+"id": "V0071",
+"url": "https://alaleg.gov/house/leaders-and-members/reed-ingram",
+"checks": [
+[
+"L01075|Reed Ingram",
+[
+"ingram"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*75\\b"
+]
+]
+},
+{
+"id": "V0072",
+"url": "https://alaleg.gov/house/leaders-and-members/rex-reynolds",
+"checks": [
+[
+"L01021|Rex Reynolds",
+[
+"reynolds"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*21\\b"
+]
+]
+},
+{
+"id": "V0073",
+"url": "https://alaleg.gov/house/leaders-and-members/rick-rehm",
+"checks": [
+[
+"L01085|Rick Rehm",
+[
+"rehm"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*85\\b"
+]
+]
+},
+{
+"id": "V0074",
+"url": "https://alaleg.gov/house/leaders-and-members/ritchie-whorton",
+"checks": [
+[
+"L01022|Ritchie Whorton",
+[
+"whorton"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*22\\b"
+]
+]
+},
+{
+"id": "V0075",
+"url": "https://alaleg.gov/house/leaders-and-members/rolanda-hollis",
+"checks": [
+[
+"L01058|Rolanda Hollis",
+[
+"hollis"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*58\\b"
+]
+]
+},
+{
+"id": "V0076",
+"url": "https://alaleg.gov/house/leaders-and-members/ron-bolton",
+"checks": [
+[
+"L01061|Ron Bolton",
+[
+"bolton"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*61\\b"
+]
+]
+},
+{
+"id": "V0077",
+"url": "https://alaleg.gov/house/leaders-and-members/russell-bedsole",
+"checks": [
+[
+"L01049|Russell Bedsole",
+[
+"bedsole"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*49\\b"
+]
+]
+},
+{
+"id": "V0078",
+"url": "https://alaleg.gov/house/leaders-and-members/sam-jones",
+"checks": [
+[
+"L01099|Sam Jones",
+[
+"jones"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*99\\b"
+]
+]
+},
+{
+"id": "V0079",
+"url": "https://alaleg.gov/house/leaders-and-members/scott-stadthagen",
+"checks": [
+[
+"L01009|Scott Stadthagen",
+[
+"stadthagen"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*9\\b"
+]
+]
+},
+{
+"id": "V0080",
+"url": "https://alaleg.gov/house/leaders-and-members/shane-stringer",
+"checks": [
+[
+"L01102|Shane Stringer",
+[
+"stringer"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*102\\b"
+]
+]
+},
+{
+"id": "V0081",
+"url": "https://alaleg.gov/house/leaders-and-members/steve-clouse",
+"checks": [
+[
+"L01093|Steve Clouse",
+[
+"clouse"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*93\\b"
+]
+]
+},
+{
+"id": "V0082",
+"url": "https://alaleg.gov/house/leaders-and-members/steve-hurst",
+"checks": [
+[
+"L01035|Steve Hurst",
+[
+"hurst"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*35\\b"
+]
+]
+},
+{
+"id": "V0083",
+"url": "https://alaleg.gov/house/leaders-and-members/susan-dubose",
+"checks": [
+[
+"L01045|Susan DuBose",
+[
+"dubose"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*45\\b"
+]
+]
+},
+{
+"id": "V0084",
+"url": "https://alaleg.gov/house/leaders-and-members/tashina-morris",
+"checks": [
+[
+"L01077|TaShina Morris",
+[
+"morris"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*77\\b"
+]
+]
+},
+{
+"id": "V0085",
+"url": "https://alaleg.gov/house/leaders-and-members/thomas-jackson",
+"checks": [
+[
+"L01068|Thomas Jackson",
+[
+"jackson"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*68\\b"
+]
+]
+},
+{
+"id": "V0086",
+"url": "https://alaleg.gov/house/leaders-and-members/tim-wadsworth",
+"checks": [
+[
+"L01014|Tim Wadsworth",
+[
+"wadsworth"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*14\\b"
+]
+]
+},
+{
+"id": "V0087",
+"url": "https://alaleg.gov/house/leaders-and-members/travis-hendrix",
+"checks": [
+[
+"L01055|Travis Hendrix",
+[
+"hendrix"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*55\\b"
+]
+]
+},
+{
+"id": "V0088",
+"url": "https://alaleg.gov/house/leaders-and-members/troy-stubbs",
+"checks": [
+[
+"L01031|Troy Stubbs",
+[
+"stubbs"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*31\\b"
+]
+]
+},
+{
+"id": "V0089",
+"url": "https://alaleg.gov/senate/leaders-and-members/april-weaver",
+"checks": [
+[
+"U01014|April Weaver",
+[
+"weaver"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*14\\b"
+]
+]
+},
+{
+"id": "V0090",
+"url": "https://alaleg.gov/senate/leaders-and-members/arthur-orr",
+"checks": [
+[
+"U01003|Arthur Orr",
+[
+"orr"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*3\\b"
+]
+]
+},
+{
+"id": "V0091",
+"url": "https://alaleg.gov/senate/leaders-and-members/bobby-d-singleton",
+"checks": [
+[
+"U01024|Bobby Singleton",
+[
+"singleton"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*24\\b"
+]
+]
+},
+{
+"id": "V0092",
+"url": "https://alaleg.gov/senate/leaders-and-members/chris-elliott",
+"checks": [
+[
+"U01032|Chris Elliott",
+[
+"elliott"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*32\\b"
+]
+]
+},
+{
+"id": "V0093",
+"url": "https://alaleg.gov/senate/leaders-and-members/clyde-chambliss",
+"checks": [
+[
+"U01030|Clyde Chambliss",
+[
+"chambliss"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*30\\b"
+]
+]
+},
+{
+"id": "V0094",
+"url": "https://alaleg.gov/senate/leaders-and-members/david-sessions",
+"checks": [
+[
+"U01035|David Sessions",
+[
+"sessions"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*35\\b"
+]
+]
+},
+{
+"id": "V0095",
+"url": "https://alaleg.gov/senate/leaders-and-members/donnie-chesteen",
+"checks": [
+[
+"U01029|Donnie Chesteen",
+[
+"chesteen"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*29\\b"
+]
+]
+},
+{
+"id": "V0096",
+"url": "https://alaleg.gov/senate/leaders-and-members/garlan-gudger",
+"checks": [
+[
+"U01004|Garlan Gudger",
+[
+"gudger"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*4\\b"
+]
+]
+},
+{
+"id": "V0097",
+"url": "https://alaleg.gov/senate/leaders-and-members/gerald-h-allen",
+"checks": [
+[
+"U01021|Gerald Allen",
+[
+"allen"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*21\\b"
+]
+]
+},
+{
+"id": "V0098",
+"url": "https://alaleg.gov/senate/leaders-and-members/j-t-jabo-waggoner",
+"checks": [
+[
+"U01016|Jabo Waggoner",
+[
+"waggoner"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*16\\b"
+]
+]
+},
+{
+"id": "V0099",
+"url": "https://alaleg.gov/senate/leaders-and-members/jay-hovey",
+"checks": [
+[
+"U01027|Jay Hovey",
+[
+"hovey"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*27\\b"
+]
+]
+},
+{
+"id": "V0100",
+"url": "https://alaleg.gov/senate/leaders-and-members/josh-carnley",
+"checks": [
+[
+"U01031|Josh Carnley",
+[
+"carnley"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*31\\b"
+]
+]
+},
+{
+"id": "V0101",
+"url": "https://alaleg.gov/senate/leaders-and-members/keith-kelley",
+"checks": [
+[
+"U01012|Keith Kelley",
+[
+"kelley"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*12\\b"
+]
+]
+},
+{
+"id": "V0102",
+"url": "https://alaleg.gov/senate/leaders-and-members/kirk-hatcher",
+"checks": [
+[
+"U01026|Kirk Hatcher",
+[
+"hatcher"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*26\\b"
+]
+]
+},
+{
+"id": "V0103",
+"url": "https://alaleg.gov/senate/leaders-and-members/lance-bell",
+"checks": [
+[
+"U01011|Lance Bell",
+[
+"bell"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*11\\b"
+]
+]
+},
+{
+"id": "V0104",
+"url": "https://alaleg.gov/senate/leaders-and-members/larry-stutts",
+"checks": [
+[
+"U01006|Larry Stutts",
+[
+"stutts"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*6\\b"
+]
+]
+},
+{
+"id": "V0105",
+"url": "https://alaleg.gov/senate/leaders-and-members/linda-coleman-madison",
+"checks": [
+[
+"U01020|Linda Coleman-Madison",
+[
+"coleman-madison"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*20\\b"
+]
+]
+},
+{
+"id": "V0106",
+"url": "https://alaleg.gov/senate/leaders-and-members/matt-woods",
+"checks": [
+[
+"U01005|Matt Woods",
+[
+"woods"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*5\\b"
+]
+]
+},
+{
+"id": "V0107",
+"url": "https://alaleg.gov/senate/leaders-and-members/merika-coleman",
+"checks": [
+[
+"U01019|Merika Coleman",
+[
+"coleman"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*19\\b"
+]
+]
+},
+{
+"id": "V0108",
+"url": "https://alaleg.gov/senate/leaders-and-members/randy-price",
+"checks": [
+[
+"U01013|Randy Price",
+[
+"price"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*13\\b"
+]
+]
+},
+{
+"id": "V0109",
+"url": "https://alaleg.gov/senate/leaders-and-members/robert-stewart",
+"checks": [
+[
+"U01023|Rob Stewart",
+[
+"stewart"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*23\\b"
+]
+]
+},
+{
+"id": "V0110",
+"url": "https://alaleg.gov/senate/leaders-and-members/rodger-m-smitherman",
+"checks": [
+[
+"U01018|Rodger Smitherman",
+[
+"smitherman"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*18\\b"
+]
+]
+},
+{
+"id": "V0111",
+"url": "https://alaleg.gov/senate/leaders-and-members/shay-shelnutt",
+"checks": [
+[
+"U01017|Shay Shelnutt",
+[
+"shelnutt"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*17\\b"
+]
+]
+},
+{
+"id": "V0112",
+"url": "https://alaleg.gov/senate/leaders-and-members/steve-livingston",
+"checks": [
+[
+"U01008|Steve Livingston",
+[
+"livingston"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*8\\b"
+]
+]
+},
+{
+"id": "V0113",
+"url": "https://alaleg.gov/senate/leaders-and-members/tim-melson",
+"checks": [
+[
+"U01001|Tim Melson",
+[
+"melson"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*1\\b"
+]
+]
+},
+{
+"id": "V0114",
+"url": "https://alaleg.gov/senate/leaders-and-members/vivian-davis-figures",
+"checks": [
+[
+"U01033|Vivian Figures",
+[
+"figures"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*33\\b"
+]
+]
+},
+{
+"id": "V0115",
+"url": "https://alaleg.gov/senate/leaders-and-members/wes-kitchens",
+"checks": [
+[
+"U01009|Wes Kitchens",
+[
+"kitchens"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*9\\b"
+]
+]
+},
+{
+"id": "V0116",
+"url": "https://alaleg.gov/senate/leaders-and-members/will-barfoot",
+"checks": [
+[
+"U01025|Will Barfoot",
+[
+"barfoot"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*25\\b"
+]
+]
+},
+{
+"id": "V0117",
+"url": "https://alaleg.gov/senate/leaders-and-members/william-m-beasley",
+"checks": [
+[
+"U01028|Billy Beasley",
+[
+"beasley"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*28\\b"
+]
+]
+},
+{
+"id": "V0118",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Adkins",
+"checks": [
+[
+"L54049|Stan Adkins",
+[
+"adkins"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*49\\b"
+]
+]
+},
+{
+"id": "V0119",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Akers",
+"checks": [
+[
+"L54055|J.B. Akers",
+[
+"akers"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*55\\b"
+]
+]
+},
+{
+"id": "V0120",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Amos",
+"checks": [
+[
+"L54027|Michael Amos",
+[
+"amos"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*27\\b"
+]
+]
+},
+{
+"id": "V0121",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Anders",
+"checks": [
+[
+"L54097|Chris Anders",
+[
+"anders"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*97\\b"
+]
+]
+},
+{
+"id": "V0122",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Anderson",
+"checks": [
+[
+"L54010|Bill Anderson",
+[
+"anderson"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*10\\b"
+]
+]
+},
+{
+"id": "V0123",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Bell",
+"checks": [
+[
+"L54008|Bill Bell",
+[
+"bell"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*8\\b"
+]
+]
+},
+{
+"id": "V0124",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Bennett",
+"checks": [
+[
+"L54094|Donald Bennett",
+[
+"bennett"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*94\\b"
+]
+]
+},
+{
+"id": "V0125",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Bridges",
+"checks": [
+[
+"L54033|Jordan Bridges",
+[
+"bridges"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*33\\b"
+]
+]
+},
+{
+"id": "V0126",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Brooks",
+"checks": [
+[
+"L54045|Eric Brooks",
+[
+"brooks"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*45\\b"
+]
+]
+},
+{
+"id": "V0127",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Browning",
+"checks": [
+[
+"L54028|Ryan Browning",
+[
+"browning"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*28\\b"
+]
+]
+},
+{
+"id": "V0128",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Burkhammer",
+"checks": [
+[
+"L54064|Adam Burkhammer",
+[
+"burkhammer"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*64\\b"
+]
+]
+},
+{
+"id": "V0129",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Butler",
+"checks": [
+[
+"L54018|Jim Butler",
+[
+"butler"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*18\\b"
+]
+]
+},
+{
+"id": "V0130",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Campbell",
+"checks": [
+[
+"L54046|Jeff Campbell",
+[
+"campbell"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*46\\b"
+]
+]
+},
+{
+"id": "V0131",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Cannon,%20D.",
+"checks": [
+[
+"L54089|David Cannon",
+[
+"cannon"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*89\\b"
+]
+]
+},
+{
+"id": "V0132",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Cannon,%20J.",
+"checks": [
+[
+"L54021|Jarred Cannon",
+[
+"cannon"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*21\\b"
+]
+]
+},
+{
+"id": "V0133",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Canterbury",
+"checks": [
+[
+"L54047|Ray Canterbury",
+[
+"canterbury"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*47\\b"
+]
+]
+},
+{
+"id": "V0134",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Chiarelli",
+"checks": [
+[
+"L54078|Geno Chiarelli",
+[
+"chiarelli"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*78\\b"
+]
+]
+},
+{
+"id": "V0135",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Clark,%20W.",
+"checks": [
+[
+"L54099|Wayne Clark",
+[
+"clark"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*99\\b"
+]
+]
+},
+{
+"id": "V0136",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Clay",
+"checks": [
+[
+"L54051|Marshall Clay",
+[
+"clay"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*51\\b"
+]
+]
+},
+{
+"id": "V0137",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Coop-Gonzalez",
+"checks": [
+[
+"L54067|Elías Coop-González",
+[
+"coop-gonzalez"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*67\\b"
+]
+]
+},
+{
+"id": "V0138",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Cooper",
+"checks": [
+[
+"L54040|Roy Cooper",
+[
+"cooper"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*40\\b"
+]
+]
+},
+{
+"id": "V0139",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Criss",
+"checks": [
+[
+"L54012|Vernon Criss",
+[
+"criss"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*12\\b"
+]
+]
+},
+{
+"id": "V0140",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Crouse",
+"checks": [
+[
+"L54019|Kathie Hess Crouse",
+[
+"crouse"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*19\\b"
+]
+]
+},
+{
+"id": "V0141",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Dean",
+"checks": [
+[
+"L54034|Mark Dean",
+[
+"dean"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*34\\b"
+]
+]
+},
+{
+"id": "V0142",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Dillon",
+"checks": [
+[
+"L54029|Corby Dillon",
+[
+"dillon"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*29\\b"
+]
+]
+},
+{
+"id": "V0143",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Dittman",
+"checks": [
+[
+"L54063|Lori Dittman",
+[
+"dittman"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*63\\b"
+]
+]
+},
+{
+"id": "V0144",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Drennan",
+"checks": [
+[
+"L54020|Sarah Drennan",
+[
+"drennan"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*20\\b"
+]
+]
+},
+{
+"id": "V0145",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Eldridge",
+"checks": [
+[
+"L54030|Jeff Eldridge",
+[
+"eldridge"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*30\\b"
+]
+]
+},
+{
+"id": "V0146",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Ellington",
+"checks": [
+[
+"L54038|Joe Ellington",
+[
+"ellington"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*38\\b"
+]
+]
+},
+{
+"id": "V0147",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Fehrenbacher",
+"checks": [
+[
+"L54011|Bob Fehrenbacher",
+[
+"fehrenbacher"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*11\\b"
+]
+]
+},
+{
+"id": "V0148",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Ferrell",
+"checks": [
+[
+"L54060|Dana Ferrell",
+[
+"ferrell"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*60\\b"
+]
+]
+},
+{
+"id": "V0149",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Foggin",
+"checks": [
+[
+"L54014|Dave Foggin",
+[
+"foggin"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*14\\b"
+]
+]
+},
+{
+"id": "V0150",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Funkhouser",
+"checks": [
+[
+"L54098|Joe Funkhouser",
+[
+"funkhouser"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*98\\b"
+]
+]
+},
+{
+"id": "V0151",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Garcia",
+"checks": [
+[
+"L54076|Rick Garcia",
+[
+"garcia"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*76\\b"
+]
+]
+},
+{
+"id": "V0152",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Gearheart",
+"checks": [
+[
+"L54037|Marty Gearheart",
+[
+"gearheart"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*37\\b"
+]
+]
+},
+{
+"id": "V0153",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Green",
+"checks": [
+[
+"L54036|David Green",
+[
+"green"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*36\\b"
+]
+]
+},
+{
+"id": "V0154",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Hall",
+"checks": [
+[
+"L54058|Walter Hall",
+[
+"hall"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*58\\b"
+]
+]
+},
+{
+"id": "V0155",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Hamilton",
+"checks": [
+[
+"L54081|Anitra Hamilton",
+[
+"hamilton"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*81\\b"
+]
+]
+},
+{
+"id": "V0156",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Hansen",
+"checks": [
+[
+"L54079|Evan Hansen",
+[
+"hansen"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*79\\b"
+]
+]
+},
+{
+"id": "V0157",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Heckert",
+"checks": [
+[
+"L54013|Scot Heckert",
+[
+"heckert"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*13\\b"
+]
+]
+},
+{
+"id": "V0158",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Hillenbrand",
+"checks": [
+[
+"L54088|Rick Hillenbrand",
+[
+"hillenbrand"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*88\\b"
+]
+]
+},
+{
+"id": "V0159",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Hite",
+"checks": [
+[
+"L54092|Mike Hite",
+[
+"hite"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*92\\b"
+]
+]
+},
+{
+"id": "V0160",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Holley",
+"checks": [
+[
+"L54022|Aaron Holley",
+[
+"holley"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*22\\b"
+]
+]
+},
+{
+"id": "V0161",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Holstein",
+"checks": [
+[
+"L54032|Josh Holstein",
+[
+"holstein"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*32\\b"
+]
+]
+},
+{
+"id": "V0162",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Hornbuckle",
+"checks": [
+[
+"L54025|Sean Hornbuckle",
+[
+"hornbuckle"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*25\\b"
+]
+]
+},
+{
+"id": "V0163",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Hornby",
+"checks": [
+[
+"L54093|Mike Hornby",
+[
+"hornby"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*93\\b"
+]
+]
+},
+{
+"id": "V0164",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Horst",
+"checks": [
+[
+"L54095|Chuck Horst",
+[
+"horst"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*95\\b"
+]
+]
+},
+{
+"id": "V0165",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Hott",
+"checks": [
+[
+"L54085|John Paul Hott",
+[
+"hott"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*85\\b"
+]
+]
+},
+{
+"id": "V0166",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Howell,%20G.",
+"checks": [
+[
+"L54087|Gary Howell",
+[
+"howell"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*87\\b"
+]
+]
+},
+{
+"id": "V0167",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Howell,%20T.",
+"checks": [
+[
+"L54052|Tresa Howell",
+[
+"howell"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*52\\b"
+]
+]
+},
+{
+"id": "V0168",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Jeffries",
+"checks": [
+[
+"L54061|Dean Jeffries",
+[
+"jeffries"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*61\\b"
+]
+]
+},
+{
+"id": "V0169",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Jennings",
+"checks": [
+[
+"L54084|Buck Jennings",
+[
+"jennings"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*84\\b"
+]
+]
+},
+{
+"id": "V0170",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Jordan",
+"checks": [
+[
+"L54042|John Jordan",
+[
+"jordan"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*42\\b"
+]
+]
+},
+{
+"id": "V0171",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Kelly",
+"checks": [
+[
+"L54009|Betsy Kelly",
+[
+"kelly"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*9\\b"
+]
+]
+},
+{
+"id": "V0172",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Kimble",
+"checks": [
+[
+"L54071|Laura Kimble",
+[
+"kimble"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*71\\b"
+]
+]
+},
+{
+"id": "V0173",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Kyle",
+"checks": [
+[
+"L54066|Jonathan Kyle",
+[
+"kyle"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*66\\b"
+]
+]
+},
+{
+"id": "V0174",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Leavitt",
+"checks": [
+[
+"L54053|Tristan Leavitt",
+[
+"leavitt"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*53\\b"
+]
+]
+},
+{
+"id": "V0175",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Lewis",
+"checks": [
+[
+"L54057|Hollis Lewis",
+[
+"lewis"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*57\\b"
+]
+]
+},
+{
+"id": "V0176",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Lucas",
+"checks": [
+[
+"L54024|Patrick Lucas",
+[
+"lucas"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*24\\b"
+]
+]
+},
+{
+"id": "V0177",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Mallow",
+"checks": [
+[
+"L54075|Phil Mallow",
+[
+"mallow"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*75\\b"
+]
+]
+},
+{
+"id": "V0178",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Marple",
+"checks": [
+[
+"L54069|Keith Marple",
+[
+"marple"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*69\\b"
+]
+]
+},
+{
+"id": "V0179",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Martin",
+"checks": [
+[
+"L54065|Robbie Martin",
+[
+"martin"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*65\\b"
+]
+]
+},
+{
+"id": "V0180",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Masters",
+"checks": [
+[
+"L54091|Ian Masters",
+[
+"masters"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*91\\b"
+]
+]
+},
+{
+"id": "V0181",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Maynor",
+"checks": [
+[
+"L54041|Jordan Maynor",
+[
+"maynor"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*41\\b"
+]
+]
+},
+{
+"id": "V0182",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Mazzocchi",
+"checks": [
+[
+"L54031|Margitta Mazzocchi",
+[
+"mazzocchi"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*31\\b"
+]
+]
+},
+{
+"id": "V0183",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20McCormick",
+"checks": [
+[
+"L54082|Dave McCormick",
+[
+"mccormick"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*82\\b"
+]
+]
+},
+{
+"id": "V0184",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20McGeehan",
+"checks": [
+[
+"L54001|Pat McGeehan",
+[
+"mcgeehan"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*1\\b"
+]
+]
+},
+{
+"id": "V0185",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Miller",
+"checks": [
+[
+"L54090|George Miller",
+[
+"miller"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*90\\b"
+]
+]
+},
+{
+"id": "V0186",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Moore",
+"checks": [
+[
+"L54015|Erica Moore",
+[
+"moore"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*15\\b"
+]
+]
+},
+{
+"id": "V0187",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Parsons",
+"checks": [
+[
+"L54016|Joe Parsons",
+[
+"parsons"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*16\\b"
+]
+]
+},
+{
+"id": "V0188",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Petitto",
+"checks": [
+[
+"L54070|Mickey Petitto",
+[
+"petitto"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*70\\b"
+]
+]
+},
+{
+"id": "V0189",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Phillips",
+"checks": [
+[
+"L54068|Chris Phillips",
+[
+"phillips"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*68\\b"
+]
+]
+},
+{
+"id": "V0190",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Pinson",
+"checks": [
+[
+"L54017|Jonathan Pinson",
+[
+"pinson"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*17\\b"
+]
+]
+},
+{
+"id": "V0191",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Pushkin",
+"checks": [
+[
+"L54054|Mike Pushkin",
+[
+"pushkin"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*54\\b"
+]
+]
+},
+{
+"id": "V0192",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Ridenour",
+"checks": [
+[
+"L54100|Bill Ridenour",
+[
+"ridenour"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*100\\b"
+]
+]
+},
+{
+"id": "V0193",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Riley",
+"checks": [
+[
+"L54072|Clay Riley",
+[
+"riley"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*72\\b"
+]
+]
+},
+{
+"id": "V0194",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Rohrbach",
+"checks": [
+[
+"L54026|Matthew Rohrbach",
+[
+"rohrbach"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*26\\b"
+]
+]
+},
+{
+"id": "V0195",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Roop",
+"checks": [
+[
+"L54044|Bill Roop",
+[
+"roop"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*44\\b"
+]
+]
+},
+{
+"id": "V0196",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Shamblin",
+"checks": [
+[
+"L54059|Andy Shamblin",
+[
+"shamblin"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*59\\b"
+]
+]
+},
+{
+"id": "V0197",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Sheedy",
+"checks": [
+[
+"L54007|Chuck Sheedy",
+[
+"sheedy"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*7\\b"
+]
+]
+},
+{
+"id": "V0198",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Smith,%20B.",
+"checks": [
+[
+"L54073|Bryan Smith",
+[
+"smith"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*73\\b"
+]
+]
+},
+{
+"id": "V0199",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Smith,%20D.",
+"checks": [
+[
+"L54039|Doug Smith",
+[
+"smith"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*39\\b"
+]
+]
+},
+{
+"id": "V0200",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Stack",
+"checks": [
+[
+"L54004|Shane Stack",
+[
+"stack"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*4\\b"
+]
+]
+},
+{
+"id": "V0201",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Statler",
+"checks": [
+[
+"L54077|Joe Statler",
+[
+"statler"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*77\\b"
+]
+]
+},
+{
+"id": "V0202",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Stephens",
+"checks": [
+[
+"L54006|Jeff Stephens",
+[
+"stephens"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*6\\b"
+]
+]
+},
+{
+"id": "V0203",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Street",
+"checks": [
+[
+"L54083|George Street",
+[
+"street"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*83\\b"
+]
+]
+},
+{
+"id": "V0204",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Toney",
+"checks": [
+[
+"L54043|Chris Toney",
+[
+"toney"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*43\\b"
+]
+]
+},
+{
+"id": "V0205",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Vance",
+"checks": [
+[
+"L54035|Adam Vance",
+[
+"vance"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*35\\b"
+]
+]
+},
+{
+"id": "V0206",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Vest",
+"checks": [
+[
+"L54050|Bill Vest",
+[
+"vest"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*50\\b"
+]
+]
+},
+{
+"id": "V0207",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Ward,%20B.",
+"checks": [
+[
+"L54086|Bryan Ward",
+[
+"ward"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*86\\b"
+]
+]
+},
+{
+"id": "V0208",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Ward,%20G.",
+"checks": [
+[
+"L54074|Guy Ward",
+[
+"ward"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*74\\b"
+]
+]
+},
+{
+"id": "V0209",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Watt",
+"checks": [
+[
+"L54048|Greg Watt",
+[
+"watt"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*48\\b"
+]
+]
+},
+{
+"id": "V0210",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20White",
+"checks": [
+[
+"L54096|Lisa White",
+[
+"white"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*96\\b"
+]
+]
+},
+{
+"id": "V0211",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Williams",
+"checks": [
+[
+"L54080|John Williams",
+[
+"williams"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*80\\b"
+]
+]
+},
+{
+"id": "V0212",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Willis",
+"checks": [
+[
+"L54003|Jimmy Willis",
+[
+"willis"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*3\\b"
+]
+]
+},
+{
+"id": "V0213",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Worrell",
+"checks": [
+[
+"L54023|Evan Worrell",
+[
+"worrell"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*23\\b"
+]
+]
+},
+{
+"id": "V0214",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Young",
+"checks": [
+[
+"L54056|Kayla Young",
+[
+"young"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*56\\b"
+]
+]
+},
+{
+"id": "V0215",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Zatezalo",
+"checks": [
+[
+"L54002|Mark Zatezalo",
+[
+"zatezalo"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*2\\b"
+]
+]
+},
+{
+"id": "V0216",
+"url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Speaker%20Hanshaw",
+"checks": [
+[
+"L54062|Roger Hanshaw",
+[
+"hanshaw"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*62\\b"
+]
+]
+},
+{
+"id": "V0217",
+"url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=President%20Smith",
+"checks": [
+[
+"U54014|Randy Smith",
+[
+"smith"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*14\\b"
+]
+]
+},
+{
+"id": "V0218",
+"url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Azinger",
+"checks": [
+[
+"U54003|Mike Azinger",
+[
+"azinger"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*3\\b"
+]
+]
+},
+{
+"id": "V0219",
+"url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Barnhart",
+"checks": [
+[
+"U54003|Trenton Barnhart",
+[
+"barnhart"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*3\\b"
+]
+]
+},
+{
+"id": "V0220",
+"url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Barrett",
+"checks": [
+[
+"U54016|Jason Barrett",
+[
+"barrett"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*16\\b"
+]
+]
+},
+{
+"id": "V0221",
+"url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Bartlett",
+"checks": [
+[
+"U54008|Kevan Bartlett",
+[
+"bartlett"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*8\\b"
+]
+]
+},
+{
+"id": "V0222",
+"url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Chapman",
+"checks": [
+[
+"U54001|Laura Chapman",
+[
+"chapman"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*1\\b"
+]
+]
+},
+{
+"id": "V0223",
+"url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Charnock",
+"checks": [
+[
+"U54017|Anne Charnock",
+[
+"charnock"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*17\\b"
+]
+]
+},
+{
+"id": "V0224",
+"url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Clements",
+"checks": [
+[
+"U54002|Charles Clements",
+[
+"clements"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*2\\b"
+]
+]
+},
+{
+"id": "V0225",
+"url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Deeds",
+"checks": [
+[
+"U54010|Vince Deeds",
+[
+"deeds"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*10\\b"
+]
+]
+},
+{
+"id": "V0226",
+"url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Fuller",
+"checks": [
+[
+"U54005|Scott Fuller",
+[
+"fuller"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*5\\b"
+]
+]
+},
+{
+"id": "V0227",
+"url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Garcia",
+"checks": [
+[
+"U54013|Joey Garcia",
+[
+"garcia"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*13\\b"
+]
+]
+},
+{
+"id": "V0228",
+"url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Grady",
+"checks": [
+[
+"U54004|Amy Grady",
+[
+"grady"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*4\\b"
+]
+]
+},
+{
+"id": "V0229",
+"url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Hamilton",
+"checks": [
+[
+"U54011|Bill Hamilton",
+[
+"hamilton"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*11\\b"
+]
+]
+},
+{
+"id": "V0230",
+"url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Hart",
+"checks": [
+[
+"U54006|Craig Hart",
+[
+"hart"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*6\\b"
+]
+]
+},
+{
+"id": "V0231",
+"url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Helton",
+"checks": [
+[
+"U54009|Brian Helton",
+[
+"helton"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*9\\b"
+]
+]
+},
+{
+"id": "V0232",
+"url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Jeffries",
+"checks": [
+[
+"U54008|Glenn Jeffries",
+[
+"jeffries"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*8\\b"
+]
+]
+},
+{
+"id": "V0233",
+"url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Martin",
+"checks": [
+[
+"U54012|Patrick Martin",
+[
+"martin"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*12\\b"
+]
+]
+},
+{
+"id": "V0234",
+"url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Maynard,%20M.",
+"checks": [
+[
+"U54006|Mark Maynard",
+[
+"maynard"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*6\\b"
+]
+]
+},
+{
+"id": "V0235",
+"url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Maynard,%20Z.",
+"checks": [
+[
+"U54007|Zack Maynard",
+[
+"maynard"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*7\\b"
+]
+]
+},
+{
+"id": "V0236",
+"url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Morris",
+"checks": [
+[
+"U54011|Robbie Morris",
+[
+"morris"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*11\\b"
+]
+]
+},
+{
+"id": "V0237",
+"url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Oliverio",
+"checks": [
+[
+"U54013|Mike Oliverio",
+[
+"oliverio"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*13\\b"
+]
+]
+},
+{
+"id": "V0238",
+"url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Phillips",
+"checks": [
+[
+"U54007|Rupie Phillips",
+[
+"phillips"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*7\\b"
+]
+]
+},
+{
+"id": "V0239",
+"url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Queen",
+"checks": [
+[
+"U54012|Ben Queen",
+[
+"queen"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*12\\b"
+]
+]
+},
+{
+"id": "V0240",
+"url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Roberts",
+"checks": [
+[
+"U54009|Rollan Roberts",
+[
+"roberts"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*9\\b"
+]
+]
+},
+{
+"id": "V0241",
+"url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Rose",
+"checks": [
+[
+"U54002|Chris Rose",
+[
+"rose"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*2\\b"
+]
+]
+},
+{
+"id": "V0242",
+"url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Rucker",
+"checks": [
+[
+"U54016|Patricia Rucker",
+[
+"rucker"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*16\\b"
+]
+]
+},
+{
+"id": "V0243",
+"url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Takubo",
+"checks": [
+[
+"U54017|Tom Takubo",
+[
+"takubo"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*17\\b"
+]
+]
+},
+{
+"id": "V0244",
+"url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Tarr",
+"checks": [
+[
+"U54004|Eric Tarr",
+[
+"tarr"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*4\\b"
+]
+]
+},
+{
+"id": "V0245",
+"url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Taylor",
+"checks": [
+[
+"U54014|Jay Taylor",
+[
+"taylor"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*14\\b"
+]
+]
+},
+{
+"id": "V0246",
+"url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Thorne",
+"checks": [
+[
+"U54015|Darren Thorne",
+[
+"thorne"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*15\\b"
+]
+]
+},
+{
+"id": "V0247",
+"url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Weld",
+"checks": [
+[
+"U54001|Ryan Weld",
+[
+"weld"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*1\\b"
+]
+]
+},
+{
+"id": "V0248",
+"url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Willis",
+"checks": [
+[
+"U54015|Tom Willis",
+[
+"willis"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*15\\b"
+]
+]
+},
+{
+"id": "V0249",
+"url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Woelfel",
+"checks": [
+[
+"U54005|Mike Woelfel",
+[
+"woelfel"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*5\\b"
+]
+]
+},
+{
+"id": "V0250",
+"url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Woodrum",
+"checks": [
+[
+"U54010|Jack Woodrum",
+[
+"woodrum"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*:?\\s*(no\\.\\s*)?0*10\\b"
+]
+]
 }
 ]

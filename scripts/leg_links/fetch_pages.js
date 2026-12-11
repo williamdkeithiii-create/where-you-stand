@@ -18,6 +18,10 @@ const targets = JSON.parse(fs.readFileSync(listFile, 'utf8'));
       rec.links = await p.evaluate(() => [...document.querySelectorAll('a[href]')].map(a => { const lt = (a.innerText || a.title || a.getAttribute('aria-label') || '').trim().replace(/\s+/g, ' ').slice(0, 200);
         let ctx = '', el = a; for (let i = 0; i < 8 && el.parentElement; i++) { el = el.parentElement; const t = (el.innerText || '').trim().replace(/\s+/g, ' '); if (t.length > 700) break; if (/\d/.test(t) && t.length > lt.length + 3) { ctx = t; break; } }
         return [a.href, lt, ctx]; }));
+      if (t.checks) { const fold = x => x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); const body = fold(rec.text || '');
+        rec.checks = t.checks.map(([id, lasts, dre]) => { const hit = lasts.find(l => body.includes(fold(l))); const i = hit ? body.indexOf(fold(hit)) : -1;
+          return [id, !!hit, dre ? new RegExp(dre, 'i').test(body) : null, i >= 0 ? (rec.text || '').slice(Math.max(0, i - 60), i + 90).replace(/\s+/g, ' ') : '']; });
+        delete rec.text; delete rec.links; }
       if (t.last) { const body = rec.text; const low = body.toLowerCase(); rec.hasLast = low.includes(t.last.toLowerCase());
         rec.distHit = t.dist ? new RegExp(t.dist, 'i').test(body) : null; const i = low.indexOf(t.last.toLowerCase()); rec.snip = i >= 0 ? body.slice(Math.max(0, i - 80), i + 120).replace(/\s+/g, ' ') : '';
         delete rec.text; delete rec.links; }
@@ -31,7 +35,7 @@ const targets = JSON.parse(fs.readFileSync(listFile, 'utf8'));
       if (rec.status === 403 || rec.status === 429 || rec.botcheck) blocked.add(host);
     } catch (e) { rec.error = String(e).slice(0, 300); }
     rec.bad = bad; await p.close(); fs.writeFileSync(path.join(outDir, t.id + '.json'), JSON.stringify(rec));
-    summary.push({ id: t.id, url: t.url, status: rec.status, final: rec.final, title: rec.title, links: (rec.links || []).length, textlen: (rec.text || '').length, botcheck: rec.botcheck, error: rec.error, bad: (rec.bad || []).slice(0, 6), hasLast: rec.hasLast, distHit: rec.distHit });
+    summary.push({ id: t.id, url: t.url, status: rec.status, final: rec.final, title: rec.title, links: (rec.links || []).length, textlen: (rec.text || '').length, botcheck: rec.botcheck, error: rec.error, bad: (rec.bad || []).slice(0, 6), hasLast: rec.hasLast, distHit: rec.distHit, checks: (rec.checks || []).map(c => c[0] + ':' + (c[1] ? 'name' : 'NONAME') + (c[2] === null ? '' : c[2] ? '+dist' : ' NODIST')).join(' ') });
     console.log(JSON.stringify(summary[summary.length - 1]));
     await new Promise(r => setTimeout(r, 1500));
   }
