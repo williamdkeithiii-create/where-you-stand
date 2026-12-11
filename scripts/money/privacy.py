@@ -46,11 +46,23 @@ def _toks(name):
     return [t for t in s.split() if t]
 
 
+DBA = re.compile(r'\s+(?:D\.?\s?B\.?\s?A\.?|D/B/A|DOING BUSINESS AS)\s+', re.I)
+
+
+def clean_org(name):
+    """'<owner> DBA <business>' -> '<business>' (the owner may be a person)."""
+    parts = DBA.split(name or '', maxsplit=1)
+    return parts[1].strip() if len(parts) == 2 and parts[1].strip() else (name or '').strip()
+
+
 def person_like(name):
     """True if the name may be a person (so it must not be listed)."""
     raw = (name or '').strip()
     if not raw:
         return True
+    parts = DBA.split(raw, maxsplit=1)
+    if len(parts) == 2:
+        return person_like(parts[0]) or person_like(parts[1])
     up = raw.upper()
     m = re.match(r"^[A-Za-z'\-]+,\s*([A-Za-z]+)", raw)
     if m and m.group(1).upper() not in PRACTICE and not set(_toks(raw)) & (ORG_WORDS - {'TRUST'}):

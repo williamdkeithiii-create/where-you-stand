@@ -27,7 +27,7 @@ import zipfile
 from collections import Counter, defaultdict
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from privacy import person_like  # noqa: E402
+from privacy import clean_org, person_like  # noqa: E402
 
 ST, FIPS, STATE_NAME = 'OK', '40', 'Oklahoma'
 SOURCE = 'Oklahoma Ethics Commission'
@@ -385,6 +385,7 @@ def main():
                 kind = 'pacs_orgs'
             else:
                 kind = 'other'
+            who = clean_org(who)
             if not person_like(who) and (kind != 'other' or ORG_KW.search(norm(who))):
                 group = who
             elif kind != 'other':
