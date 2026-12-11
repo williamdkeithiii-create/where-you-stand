@@ -1,0 +1,22 @@
+name: State money (Idaho)
+
+on:
+  push:
+    branches: [money-id]
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: money-id
+  cancel-in-progress: false
+
+jobs:
+  money:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Probe public site (structure only)
+        run: python3 -I scripts/money/id_probe.py
