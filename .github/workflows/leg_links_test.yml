@@ -7,7 +7,7 @@ on:
   workflow_dispatch: {}
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: leg-links
@@ -31,9 +31,12 @@ jobs:
       - name: Check the page's state lawmaker cards
         if: always()
         run: if [ -f scripts/test_leg_links.js ]; then PW=/tmp/pw/node_modules/playwright node scripts/test_leg_links.js .; fi
-      - uses: actions/upload-artifact@v4
+      - name: Keep what the pages showed on this test branch (for matching; removed before the branch is offered)
         if: always()
-        with:
-          name: pages
-          path: /tmp/out
-          retention-days: 5
+        run: |
+          rm -rf data/leg_links_raw && mkdir -p data/leg_links_raw && cp -r /tmp/out/. data/leg_links_raw/ || true
+          git config user.name "where-you-stand-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/leg_links_raw
+          git commit -qm "Test branch: official pages as opened (run ${{ github.run_id }})" || exit 0
+          for i in 1 2 3; do git pull -q --rebase origin leg-links && git push -q origin HEAD:leg-links && break; sleep 5; done
