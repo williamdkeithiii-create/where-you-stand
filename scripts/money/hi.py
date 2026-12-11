@@ -94,6 +94,7 @@ def main():
     rs = rows(f"date >= '{CYCLE_FROM}T00:00:00' AND office in({offices})",
               'candidate_name,contributor_type,contributor_name,date,amount,non_monetary_yes_or_no,office,district,party,reg_no,election_period',
               'date,reg_no')
+    print('district values', Counter(bool(r.get('district')) for r in rs), 'party values', Counter(r.get('party') for r in rs).most_common(8))
     print('rows', len(rs), 'types', Counter(r.get('contributor_type') for r in rs).most_common())
     cnames = committee_names()
     agg = {}
@@ -120,14 +121,18 @@ def main():
             kind = 'pacs_orgs'
         a = agg.get(reg)
         if a is None:
-            a = agg[reg] = {'cand': '', 'office': '', 'district': None, 'party': None, 'period': '',
+            a = agg[reg] = {'cand': '', 'offc': Counter(), 'distc': Counter(), 'partyc': Counter(), 'period': '',
                             'total': 0.0, 'n': 0, 'by': Counter(), 'groups': defaultdict(float), 'gname': {}}
-        # latest row wins for office/district/party (a candidate may change office within the cycle)
+        # office/district/party: the latest non-blank value (a candidate may change office within the cycle)
         a['cand'] = r.get('candidate_name') or a['cand']
-        a['office'] = OFFICES.get(r.get('office'), a['office'])
-        dist = (r.get('district') or '').strip()
-        a['district'] = str(int(dist)) if dist.isdigit() else (dist or None)
-        a['party'] = PARTY.get((r.get('party') or '').strip(), a['party'])
+        if r.get('office') in OFFICES:
+            a['offc'][OFFICES[r['office']]] = d
+        dm = re.search(r'(\d+)', r.get('district') or '')
+        if dm:
+            a['distc'][str(int(dm.group(1)))] = d
+        p = PARTY.get((r.get('party') or '').strip())
+        if p:
+            a['partyc'][p] = d
         a['total'] += amt
         a['n'] += 1
         a['by'][kind] += amt
@@ -144,15 +149,19 @@ def main():
     print('stats', dict(stats))
 
     def cand_name(n):
-        n = ' '.join((n or '').split())
+        n = ' '.join((n or '').replace('*', ' ').split())
         if ',' in n:
             last, first = n.split(',', 1)
             n = f'{first.strip()} {last.strip()}'
         return n or None
 
+    def latest(c):
+        return max(c.items(), key=lambda x: x[1])[0] if c else None
+
     order = list(OFFICES.values())
     filers = []
     for reg, a in agg.items():
+        a['office'], a['district'], a['party'] = latest(a['offc']), latest(a['distc']), latest(a['partyc'])
         if a['office'] in ('Governor', 'Lieutenant Governor'):
             a['district'] = None
         top = sorted(a['groups'].items(), key=lambda x: -x[1])[:5]
