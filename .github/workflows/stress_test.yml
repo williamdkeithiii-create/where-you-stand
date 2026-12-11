@@ -6,6 +6,7 @@ on:
     inputs:
       site_ref: { description: 'Site branch to test', default: 'main' }
       app_ref: { description: 'Phone app branch to test', default: 'ios-build' }
+      app_checks: { description: 'Also run the iPhone app checks (off: Will took app development off the list, Dec 11)', default: 'no' }
       label: { description: 'Run name', default: 'run' }
   push:
     branches: [stress-test]
@@ -37,13 +38,13 @@ jobs:
       - name: Browser checks (site and phone app)
         id: br
         continue-on-error: true
-        run: PW=/tmp/pw/node_modules/playwright node runner/scripts/stress_test.js site ios/app/www /tmp/stress.json 2>&1 | tee /tmp/browser.txt
+        run: PW=/tmp/pw/node_modules/playwright node runner/scripts/stress_test.js site "$([ '${{ inputs.app_checks }}' = yes ] && echo ios/app/www || echo none)" /tmp/stress.json 2>&1 | tee /tmp/browser.txt
       - name: Live freshness (how fast new actions reach the site and the app)
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
-        run: python3 -I runner/scripts/stress_freshness.py site ios/app/www/app.js /tmp/fresh.json 2>&1 | tee /tmp/fresh.txt
+        run: python3 -I runner/scripts/stress_freshness.py site "$([ '${{ inputs.app_checks }}' = yes ] && echo ios/app/www/app.js || echo none)" /tmp/fresh.json 2>&1 | tee /tmp/fresh.txt
       - name: Existing tests
         continue-on-error: true
         env:
