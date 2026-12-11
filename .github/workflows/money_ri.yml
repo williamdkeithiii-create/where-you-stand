@@ -12,6 +12,9 @@ concurrency:
   group: money-ri
   cancel-in-progress: false
 
+env:
+  COMMIT_DATA: 'no'
+
 jobs:
   money:
     runs-on: ubuntu-latest
@@ -21,5 +24,39 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Probe site
-        run: python3 -I scripts/money/ri_probe7.py
+      - name: Build Rhode Island money file from the Board of Elections public site
+        run: python3 -I scripts/money/ri.py .
+      - name: Privacy check (no person names in top_groups)
+        run: python3 -I scripts/money/ri_privacy.py data/state_money/RI.json
+      - name: Summary (no individual names)
+        run: |
+          python3 -I - <<'PY'
+          import json
+          from collections import Counter
+          d = json.load(open('data/state_money/RI.json'))
+          f = d['filers']
+          print('through', d['through'], 'filers', len(f), 'total', round(sum(x['total'] for x in f), 2))
+          print(Counter(x['office'] for x in f))
+          print('party', Counter(x['party'] for x in f))
+          print('legislative filers with district', sum(1 for x in f if x['district']))
+          bt = Counter()
+          for x in f:
+              bt.update(x['by_type'])
+          print('by_type totals', {k: round(v) for k, v in bt.items()})
+          print('filers with top_groups', sum(1 for x in f if x['top_groups']))
+          for x in sorted(f, key=lambda x: -x['total'])[:10]:
+              print(x['office'], x['district'], x['cand'], x['total'], x['n_contrib'])
+          for x in f:
+              if x['office'] not in ('State Senate', 'State House'):
+                  print('statewide:', x['office'], x['cand'], x['party'], x['total'])
+          PY
+      - name: Save changes
+        if: env.COMMIT_DATA == 'yes'
+        run: |
+          git config user.name "where-you-stand-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/state_money/RI.json
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -q -m "State money RI $(date -u +%Y-%m-%d) [skip ci]"
+          for i in 1 2 3 4 5; do git pull -q --rebase --autostash origin money-ri && git push -q origin HEAD:money-ri && exit 0; sleep $((i*7)); done
+          exit 1
