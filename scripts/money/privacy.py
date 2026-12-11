@@ -68,7 +68,7 @@ def person_like(name):
     if m and m.group(1).upper() not in PRACTICE and not set(_toks(raw)) & (ORG_WORDS - {'TRUST'}):
         return True                                   # "Last, First"
     t = _toks(raw)
-    if TRUST_PERSONAL.search(up) or re.search(r'\bTRU\b|\bTR\b|\bTRST\b|\bU/?A\b|\bU/?T/?A\b', up):
+    if TRUST_PERSONAL.search(up) or re.search(r'\bTRU\b|\bTR\b|\bTRST\b|\bU/A\b|\bU/T/A\b|\bUTA\b|\bUTD\b', up):
         return True                                   # personal / family trusts, trustees, estates
     if 'TRUST' in t or 'TRUSTS' in t:
         rest = [x for x in t if x not in ('TRUST', 'TRUSTS', 'THE', 'AND', '&') and not x.isdigit()]
