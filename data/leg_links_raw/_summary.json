@@ -1,0 +1,422 @@
+[
+ {
+  "id": "IN_leg",
+  "url": "https://iga.in.gov/legislative/2026/legislators",
+  "status": 200,
+  "final": "https://iga.in.gov/legislative/2026/legislators",
+  "title": "Indiana General Assembly",
+  "links": 0,
+  "textlen": 0,
+  "botcheck": false
+ },
+ {
+  "id": "AL_home",
+  "url": "https://alison.legislature.state.al.us/",
+  "status": 200,
+  "final": "https://alaleg.gov/",
+  "title": "The Alabama Legislature",
+  "links": 260,
+  "textlen": 3204,
+  "botcheck": false
+ },
+ {
+  "id": "WV_H",
+  "url": "https://www.wvlegislature.gov/House/roster.cfm",
+  "status": 200,
+  "final": "https://www.wvlegislature.gov/House/roster.cfm",
+  "title": "House of Delegates Roster",
+  "links": 408,
+  "textlen": 14435,
+  "botcheck": false
+ },
+ {
+  "id": "WV_S",
+  "url": "https://www.wvlegislature.gov/Senate1/roster.cfm",
+  "status": 200,
+  "final": "https://www.wvlegislature.gov/Senate1/roster.cfm",
+  "title": "Senate Roster",
+  "links": 197,
+  "textlen": 7208,
+  "botcheck": false
+ },
+ {
+  "id": "ND_H",
+  "url": "https://ndlegis.gov/assembly/69-2025/regular/members/house",
+  "status": 200,
+  "final": "https://ndlegis.gov/assembly/69-2025/regular/members/house",
+  "title": "69th Legislative Assembly Members | North Dakota Legislative Branch",
+  "links": 187,
+  "textlen": 3413,
+  "botcheck": false
+ },
+ {
+  "id": "ND_S",
+  "url": "https://ndlegis.gov/assembly/69-2025/regular/members/senate",
+  "status": 200,
+  "final": "https://ndlegis.gov/assembly/69-2025/regular/members/senate",
+  "title": "69th Legislative Assembly Members | North Dakota Legislative Branch",
+  "links": 183,
+  "textlen": 3180,
+  "botcheck": false
+ },
+ {
+  "id": "RI_S",
+  "url": "https://www.rilegislature.gov/senators/default.aspx",
+  "status": 200,
+  "final": "https://www.rilegislature.gov/senators/default.aspx",
+  "title": "State of Rhode Island General Assembly",
+  "links": 128,
+  "textlen": 3598,
+  "botcheck": false
+ },
+ {
+  "id": "RI_H",
+  "url": "https://www.rilegislature.gov/representatives/default.aspx",
+  "status": 200,
+  "final": "https://www.rilegislature.gov/representatives/default.aspx",
+  "title": "State of Rhode Island General Assembly",
+  "links": 212,
+  "textlen": 5951,
+  "botcheck": false
+ },
+ {
+  "id": "NM_H",
+  "url": "https://www.nmlegis.gov/Members/Legislator_List?T=R",
+  "status": 200,
+  "final": "https://www.nmlegis.gov/Members/Legislator_List?T=R",
+  "title": "Legislators Listing - New Mexico Legislature",
+  "links": 208,
+  "textlen": 4384,
+  "botcheck": false
+ },
+ {
+  "id": "NM_S",
+  "url": "https://www.nmlegis.gov/Members/Legislator_List?T=S",
+  "status": 200,
+  "final": "https://www.nmlegis.gov/Members/Legislator_List?T=S",
+  "title": "Legislators Listing - New Mexico Legislature",
+  "links": 181,
+  "textlen": 2821,
+  "botcheck": false
+ },
+ {
+  "id": "UT_H",
+  "url": "https://house.utleg.gov/house-members/",
+  "status": 200,
+  "final": "https://house.utleg.gov/house-members/",
+  "title": "House Members – Utah House of Representatives",
+  "links": 251,
+  "textlen": 2407,
+  "botcheck": false
+ },
+ {
+  "id": "UT_le",
+  "url": "https://le.utah.gov/",
+  "status": 200,
+  "final": "https://le.utah.gov/",
+  "title": "Home | Utah Legislature",
+  "links": 161,
+  "textlen": 2219,
+  "botcheck": false
+ },
+ {
+  "id": "OR_H",
+  "url": "https://www.oregonlegislature.gov/house/Pages/RepresentativesAll.aspx",
+  "status": 200,
+  "final": "https://www.oregonlegislature.gov/house/Pages/RepresentativesAll.aspx",
+  "title": "House All Representatives",
+  "links": 416,
+  "textlen": 19952,
+  "botcheck": false
+ },
+ {
+  "id": "OR_S",
+  "url": "https://www.oregonlegislature.gov/senate/Pages/SenatorsAll.aspx",
+  "status": 200,
+  "final": "https://www.oregonlegislature.gov/senate/Pages/SenatorsAll.aspx",
+  "title": "Senate All Senators",
+  "links": 294,
+  "textlen": 11730,
+  "botcheck": false
+ },
+ {
+  "id": "NY_A",
+  "url": "https://nyassembly.gov/mem/",
+  "status": 200,
+  "final": "https://nyassembly.gov/mem/",
+  "title": "Assembly Member Directory | New York State Assembly",
+  "links": 566,
+  "textlen": 27033,
+  "botcheck": false
+ },
+ {
+  "id": "DE_home",
+  "url": "https://legis.delaware.gov/",
+  "status": 200,
+  "final": "https://legis.delaware.gov/",
+  "title": "Home - Delaware General Assembly",
+  "links": 488,
+  "textlen": 21126,
+  "botcheck": false
+ },
+ {
+  "id": "WY_H",
+  "url": "https://wyoleg.gov/Legislators/2026/H",
+  "status": 200,
+  "final": "https://wyoleg.gov/Legislators/2026/H",
+  "title": "2026 Representatives",
+  "links": 220,
+  "textlen": 3492,
+  "botcheck": false
+ },
+ {
+  "id": "WY_S",
+  "url": "https://wyoleg.gov/Legislators/2026/S",
+  "status": 200,
+  "final": "https://wyoleg.gov/Legislators/2026/S",
+  "title": "2026 Senators",
+  "links": 158,
+  "textlen": 2123,
+  "botcheck": false
+ },
+ {
+  "id": "PR_S",
+  "url": "https://senado.pr.gov/",
+  "status": 200,
+  "final": "https://senado.pr.gov/",
+  "title": "Senado de Puerto Rico",
+  "links": 112,
+  "textlen": 7052,
+  "botcheck": false
+ },
+ {
+  "id": "PR_H",
+  "url": "https://www.camara.pr.gov/",
+  "status": 200,
+  "final": "https://www.camara.pr.gov/",
+  "title": "Cámara de Representantes – Compromiso, Progreso y Futuro",
+  "links": 130,
+  "textlen": 5127,
+  "botcheck": false
+ },
+ {
+  "id": "NE",
+  "url": "https://nebraskalegislature.gov/senators/senator_list.php",
+  "status": 200,
+  "final": "https://nebraskalegislature.gov/senators/senator_list.php",
+  "title": "Nebraska Legislature - Senator Listing",
+  "links": 193,
+  "textlen": 3273,
+  "botcheck": false
+ },
+ {
+  "id": "NV_A",
+  "url": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/District/asc",
+  "status": 200,
+  "final": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current",
+  "title": "Assembly Current",
+  "links": 237,
+  "textlen": 9307,
+  "botcheck": false
+ },
+ {
+  "id": "NV_S",
+  "url": "https://www.leg.state.nv.us/App/Legislator/A/Senate/Current/District/asc",
+  "status": 200,
+  "final": "https://www.leg.state.nv.us/App/Legislator/A/Senate/Current",
+  "title": "Senate Current",
+  "links": 132,
+  "textlen": 5121,
+  "botcheck": false
+ },
+ {
+  "id": "MD_H",
+  "url": "https://mgaleg.maryland.gov/mgawebsite/Members/Index/house",
+  "status": 200,
+  "final": "https://mgaleg.maryland.gov/mgawebsite/Members/Index/house",
+  "title": "Members - House",
+  "links": 495,
+  "textlen": 21952,
+  "botcheck": false
+ },
+ {
+  "id": "MD_S",
+  "url": "https://mgaleg.maryland.gov/mgawebsite/Members/Index/senate",
+  "status": 200,
+  "final": "https://mgaleg.maryland.gov/mgawebsite/Members/Index/senate",
+  "title": "Members - Senate",
+  "links": 303,
+  "textlen": 10392,
+  "botcheck": false
+ },
+ {
+  "id": "LA_H",
+  "url": "https://house.louisiana.gov/H_Reps/H_Reps_FullInfo",
+  "status": 200,
+  "final": "https://house.louisiana.gov/H_Reps/H_Reps_FullInfo",
+  "title": "Louisiana House Members",
+  "links": 411,
+  "textlen": 17357,
+  "botcheck": false
+ },
+ {
+  "id": "AR",
+  "url": "https://arkleg.state.ar.us/Legislators/List",
+  "status": 200,
+  "final": "https://arkleg.state.ar.us/Legislators/List",
+  "title": "Legislators List - Arkansas State Legislature",
+  "links": 463,
+  "textlen": 14897,
+  "botcheck": false
+ },
+ {
+  "id": "IL_H",
+  "url": "https://ilga.gov/House/Members/List",
+  "status": 200,
+  "final": "https://ilga.gov/House/Members/List",
+  "title": "Illinois General Assembly - Members",
+  "links": 278,
+  "textlen": 4649,
+  "botcheck": false
+ },
+ {
+  "id": "IL_S",
+  "url": "https://ilga.gov/Senate/Members/List",
+  "status": 200,
+  "final": "https://ilga.gov/Senate/Members/List",
+  "title": "Illinois General Assembly - Members",
+  "links": 219,
+  "textlen": 3303,
+  "botcheck": false
+ },
+ {
+  "id": "CO",
+  "url": "https://leg.colorado.gov/legislators",
+  "status": 200,
+  "final": "https://leg.colorado.gov/legislators",
+  "title": "Legislators | Colorado General Assembly",
+  "links": 425,
+  "textlen": 11621,
+  "botcheck": false
+ },
+ {
+  "id": "MS_H",
+  "url": "https://www.legislature.ms.gov/legislators/representatives/",
+  "status": 200,
+  "final": "https://www.legislature.ms.gov/legislators/representatives/",
+  "title": "Representatives | MISSISSIPPI LEGISLATURE",
+  "links": 76,
+  "textlen": 1697,
+  "botcheck": false
+ },
+ {
+  "id": "GA_H",
+  "url": "https://www.legis.ga.gov/members/house",
+  "status": 200,
+  "final": "https://www.legis.ga.gov/members/house",
+  "title": "Representatives - Georgia General Assembly",
+  "links": 838,
+  "textlen": 8844,
+  "botcheck": false
+ },
+ {
+  "id": "MI_H",
+  "url": "https://www.house.mi.gov/AllRepresentatives",
+  "status": 200,
+  "final": "https://www.house.mi.gov/AllRepresentatives",
+  "title": "Michigan House - Michigan Representatives",
+  "links": 1045,
+  "textlen": 1478,
+  "botcheck": false
+ },
+ {
+  "id": "IN_leg25",
+  "url": "https://iga.in.gov/legislative/2025/legislators",
+  "status": 200,
+  "final": "https://iga.in.gov/legislative/2025/legislators",
+  "title": "Indiana General Assembly",
+  "links": 0,
+  "textlen": 0,
+  "botcheck": false
+ },
+ {
+  "id": "MT_new",
+  "url": "https://www.legmt.gov/",
+  "status": 200,
+  "final": "https://www.legmt.gov/",
+  "title": "Home - Montana Legislature",
+  "links": 448,
+  "textlen": 3786,
+  "botcheck": false
+ },
+ {
+  "id": "MT_arch",
+  "url": "https://archive.legmt.gov/legislator-information/",
+  "status": 200,
+  "final": "https://archive.legmt.gov/legislator-information/",
+  "title": "- Montana State Legislature",
+  "links": 122,
+  "textlen": 1997,
+  "botcheck": false
+ },
+ {
+  "id": "SD_home",
+  "url": "https://sdlegislature.gov/",
+  "status": 200,
+  "final": "https://sdlegislature.gov/",
+  "title": "Home | South Dakota Legislature",
+  "links": 19,
+  "textlen": 565,
+  "botcheck": false
+ },
+ {
+  "id": "SD_leg",
+  "url": "https://sdlegislature.gov/Legislators",
+  "status": 200,
+  "final": "https://sdlegislature.gov/Legislators/Listing/174",
+  "title": "2027 Legislator Listing | South Dakota Legislature",
+  "links": 131,
+  "textlen": 4328,
+  "botcheck": false
+ },
+ {
+  "id": "UT_Shome",
+  "url": "https://senate.utah.gov/",
+  "status": 200,
+  "final": "https://senate.utah.gov/",
+  "title": "Utah Senate",
+  "links": 63,
+  "textlen": 2957,
+  "botcheck": false
+ },
+ {
+  "id": "AK_home",
+  "url": "https://www.akleg.gov/",
+  "status": 200,
+  "final": "https://w3.akleg.gov/index.php",
+  "title": "Alaska State Legislature",
+  "links": 157,
+  "textlen": 8053,
+  "botcheck": false
+ },
+ {
+  "id": "KS_home",
+  "url": "https://kslegislature.gov/b2025_26/",
+  "status": 200,
+  "final": "https://kslegislature.gov/b2025_26/",
+  "title": "Kansas Legislature",
+  "links": 123,
+  "textlen": 2135,
+  "botcheck": false
+ },
+ {
+  "id": "NE_home",
+  "url": "https://nebraskalegislature.gov/",
+  "status": 200,
+  "final": "https://nebraskalegislature.gov/",
+  "title": "Nebraska Legislature - Home",
+  "links": 153,
+  "textlen": 3067,
+  "botcheck": false
+ }
+]
