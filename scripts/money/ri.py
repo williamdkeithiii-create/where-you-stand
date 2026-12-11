@@ -31,7 +31,7 @@ PAGE = 'https://www.ricampaignfinance.com/RIPublic/Contributions.aspx'
 CYCLE_FROM = '2025-01-01'
 UA = 'where-you-stand-data/1.0 (public voter guide; GitHub Actions)'
 PAUSE = 2.0
-MAX_REQ = 500
+MAX_REQ = 520
 NREQ = 0
 OFFICES = [('1', 'Governor'), ('2', 'Lieutenant Governor'), ('3', 'Secretary of State'), ('5', 'Attorney General'),
            ('4', 'Treasurer'), ('6', 'State Senate'), ('7', 'State House')]
@@ -75,7 +75,7 @@ def privacy_flag(name):
 OP = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
 
 
-def fetch(url, data=None, tries=3):
+def fetch(url, data=None, tries=2):
     global NREQ
     if NREQ >= MAX_REQ:
         raise RuntimeError('request budget used up')
@@ -94,7 +94,7 @@ def fetch(url, data=None, tries=3):
             err = e
         except Exception as e:
             err = e
-        time.sleep(8 * (i + 1))
+        time.sleep(30 * (i + 1))     # the site sometimes answers 522 (origin busy); give it time
     raise RuntimeError(str(err))
 
 
@@ -218,25 +218,42 @@ def main():
                 party_of[(code, r['name'])] = pname
         print('office', office, 'organizations listed', len(org_rows(t)))
 
-    chosen, unmatched = [], []
-    for code, office in OFFICES:
+    chosen, unmatched, leg_names = [], [], set()
+    for code, office in OFFICES[5:]:
         orgs = org_rows(pickers[code])
-        if office in ('State Senate', 'State House'):
-            pre = 'U44' if office == 'State Senate' else 'L44'
-            for key, name in sitting:
-                if not key.startswith(pre):
-                    continue
-                hits = [o for o in orgs if same_person(o['name'], name)]
-                act = [o for o in hits if o['status'].lower() == 'active'] or hits[:1]
-                if not act:
-                    unmatched.append(key)
-                for o in act[:1]:
-                    chosen.append((code, office, str(int(key[3:])), o))
-        else:
-            for o in orgs:
-                sw = any(s['role'] == office and same_person(o['name'], s['n']) for s in statewide)
-                if o['status'].lower() == 'active' or sw:
-                    chosen.append((code, office, None, o))
+        pre = 'U44' if office == 'State Senate' else 'L44'
+        for key, name in sitting:
+            if not key.startswith(pre):
+                continue
+            hits = [o for o in orgs if same_person(o['name'], name)]
+            act = [o for o in hits if o['status'].lower() == 'active'] or hits[:1]
+            if not act:
+                unmatched.append(key)
+            for o in act[:1]:
+                chosen.append((code, office, str(int(key[3:])), o))
+                leg_names.add(o['name'])
+    # Statewide: the sitting officer's organization, and every active organization listed for exactly one
+    # statewide office (an organization listed under several statewide offices, with no sitting officer to
+    # say which, is left out, since the list does not say which office it now seeks). Sitting legislators'
+    # organizations are counted once, under their seat.
+    where = defaultdict(list)
+    for code, office in OFFICES[:5]:
+        for o in org_rows(pickers[code]):
+            where[o['name']].append((code, office, o))
+    ambiguous = 0
+    for name, places in where.items():
+        if name in leg_names or re.search(r'\bTEST\b', name, re.I):
+            continue
+        sw = [(c, off, o) for c, off, o in places if any(x['role'] == off and same_person(name, x['n']) for x in statewide)]
+        if sw:
+            chosen.append((sw[0][0], sw[0][1], None, sw[0][2]))
+            continue
+        act = [(c, off, o) for c, off, o in places if o['status'].lower() == 'active']
+        if len({off for _, off, _ in act}) == 1:
+            chosen.append((act[0][0], act[0][1], None, act[0][2]))
+        elif act:
+            ambiguous += 1
+    print('active statewide organizations left out as listed under several offices', ambiguous)
     print('organizations to read', len(chosen), Counter(c[1] for c in chosen), 'sitting legislators without an organization',
           len(unmatched))
 
@@ -267,7 +284,7 @@ def main():
                 u2, t2 = fetch(u, f)
                 head, rows = report_rows(t2)
         except RuntimeError as e:
-            print('could not read one organization:', str(e)[:80])
+            print('could not read one organization (', office, '):', str(e)[:60])
             failed += 1
             continue
         bt, groups, n = defaultdict(float), defaultdict(float), 0
