@@ -2,6 +2,32 @@
  "rule": "Mayor grade: Said vs. Done score, the share of testable promises kept from the first major address of the mayor's current term (partly kept counts half). A 90+, B 80+, C 70+, D 60+. Fewer than 5 testable promises: Not enough record.",
  "built": "2026-12-11",
  "cities": {
+  "Austin|TX": {
+   "city": "Austin",
+   "st": "TX",
+   "name": "Kirk Watson",
+   "party": "Democrat (office is nonpartisan; Axios, Nov 6, 2024)",
+   "speech": "State of the City remarks, Jan 6, 2026, Headliners Club (first speech titled State of the City found for the term that began Jan 6, 2025; no official text found)",
+   "ssrc": "https://communityimpact.com/austin/south-central-austin/government/2026/01/06/watson-calls-for-long-term-vision-fiscal-discipline-for-austin-in-state-of-the-city-remarks",
+   "n": 3,
+   "total": 4,
+   "checked": "2026-12-11",
+   "status": "not_enough_record",
+   "nr": "Not enough record. The State of the City remarks of Jan 6, 2026, Headliners Club had only 4 specific, checkable promises, and only 3 can be tested yet. The rules need at least 5 testable promises before a grade is given."
+  },
+  "Charlotte|NC": {
+   "city": "Charlotte",
+   "st": "NC",
+   "name": "Rob Harrington (interim)",
+   "party": "Not stated on pages opened in this run",
+   "speech": "Swearing-in remarks, Jul 1, 2026 (no State of the City given yet)",
+   "ssrc": "https://www.wfae.org/politics/2026-07-01/rob-harrington-sworn-in-as-charlottes-interim-mayor",
+   "n": 0,
+   "total": 0,
+   "checked": "2026-12-11",
+   "status": "not_enough_record",
+   "nr": "Not enough record. The Swearing-in remarks of Jul 1, 2026 had only 0 specific, checkable promises. The rules need at least 5 testable promises before a grade is given."
+  },
   "Chicago|IL": {
    "city": "Chicago",
    "st": "IL",
@@ -14,6 +40,95 @@
    "checked": "2026-12-11",
    "status": "not_enough_record",
    "nr": "Not enough record. The inaugural address of May 15, 2023 had only 4 specific, checkable promises. The rules need at least 5 testable promises before a grade is given."
+  },
+  "Columbus|OH": {
+   "city": "Columbus",
+   "st": "OH",
+   "name": "Andrew J. Ginther",
+   "party": "Not confirmed on a page opened in this run (city elections are nonpartisan in form)",
+   "speech": "2024 State of the City address, Lincoln Theatre (first of the term that began January 2024; full text on the city site, which does not show the date)",
+   "ssrc": "https://www.columbus.gov/Government/Mayors-Office/State-of-the-City/2024-State-of-the-City/2024-State-of-the-City-Address-Full-Text",
+   "n": 10,
+   "total": 10,
+   "checked": "2026-12-11",
+   "status": "graded",
+   "pct": 70,
+   "grade": "C",
+   "p": [
+    {
+     "r": "partly",
+     "s": "Keep graduating three police recruit classes every year",
+     "why": "The city budgeted three recruit classes in 2024 and 2025 but two in 2026, according to ABC 6 reporting from March 2026.",
+     "src": "https://abc6onyourside.com/news/local/columbus-ohio-misses-mayor-andrew-ginther-hope-police-recruiting-efforts-continue-attract-officers"
+    },
+    {
+     "r": "kept",
+     "s": "Start construction of the new Hilltop police substation on Sullivant Avenue in 2025",
+     "why": "The city broke ground on the $13.9 million Hilltop substation on September 9, 2025.",
+     "src": "https://www.columbus.gov/News-articles/Construction-Begins-on-Hilltop-Police-Substation"
+    },
+    {
+     "r": "partly",
+     "s": "Complete the Real Time Crime Center and Public Safety Campus in about three years",
+     "why": "A city project sheet dated May 28, 2026 lists construction starting in October 2026 and the Real Time Crime Center operational in 2028.",
+     "src": "https://www.columbus.gov/files/sharedassets/city/v/1/finance/fact-sheets/public-safety-campus.pdf"
+    },
+    {
+     "r": "partly",
+     "s": "Support centralized monitoring of hundreds of downtown security cameras by early 2025",
+     "why": "Downtown Columbus Inc. launched a 24/7 camera monitoring partnership with the city and police on April 22, 2025, a little after early 2025, and the report gives no camera count.",
+     "src": "https://www.wosu.org/news/2025-04-22/columbus-nonprofit-partners-with-businesses-police-to-create-safer-downtown-surveillance-program"
+    },
+    {
+     "r": "kept",
+     "s": "Have the Office of Violence Prevention manage the Columbus Violence Reduction initiative",
+     "why": "The city's Office of Violence Prevention page lists Columbus Violence Reduction among its programs and calls the office the city's main coordinating body for violence prevention.",
+     "src": "https://www.columbus.gov/Government/Mayors-Office/Initiatives/ViolencePrevention"
+    },
+    {
+     "r": "partly",
+     "s": "Install at least five rapid transit lines under LinkUS, starting with West Broad, East Main and Olentangy River Road",
+     "why": "Voters approved the LinkUS sales tax in November 2024 to fund five bus rapid transit routes, starting with West Broad and East Main, which are not yet built.",
+     "src": "https://wosu.org/politics-government/2024-11-05/linkus-sales-tax-levy-increase-passes"
+    },
+    {
+     "r": "partly",
+     "s": "Build more than 500 miles of bikeways, sidewalks and trails across central Ohio",
+     "why": "The LinkUS measure approved in November 2024 funds about 150 miles of sidewalk and bike trail projects.",
+     "src": "https://wosu.org/politics-government/2024-11-05/linkus-sales-tax-levy-increase-passes"
+    },
+    {
+     "r": "kept",
+     "s": "Put LinkUS funding before voters on the November 2024 ballot",
+     "why": "Issue 47 passed on November 5, 2024, with about 344,000 votes for and 207,000 against in unofficial results.",
+     "src": "https://wosu.org/politics-government/2024-11-05/linkus-sales-tax-levy-increase-passes"
+    },
+    {
+     "r": "partly",
+     "s": "Replace the zoning code with new zoning districts, starting with major corridors",
+     "why": "Council unanimously approved corridor zoning changes on July 29, 2024, and the citywide Phase II code was sent to council in December 2026 with hearings set that month.",
+     "src": "https://content.govdelivery.com/accounts/OHCCC/bulletins/4350126"
+    },
+    {
+     "r": "kept",
+     "s": "Tie the right to build taller buildings to including affordable units",
+     "why": "The July 2024 zoning changes give two to four extra stories to projects that meet an affordability requirement.",
+     "src": "https://www.planetizen.com/news/2024/07/130670-its-unanimous-columbus-approves-density-friendly-zoning-changes"
+    }
+   ]
+  },
+  "Fort Worth|TX": {
+   "city": "Fort Worth",
+   "st": "TX",
+   "name": "Mattie Parker",
+   "party": "Republican (office is nonpartisan; Fort Worth Report via The Texas Tribune, Dec 3, 2026)",
+   "speech": "2025 State of the City address, Oct 16, 2025, Dickies Arena (first of the term that began after the May 2025 election; no official transcript or city release found)",
+   "ssrc": "https://www.keranews.org/government/2025-10-17/film-is-fort-worths-next-great-industry-mayor-says-during-state-of-the-city",
+   "n": 1,
+   "total": 2,
+   "checked": "2026-12-11",
+   "status": "not_enough_record",
+   "nr": "Not enough record. The 2025 State of the City address of Oct 16, 2025, Dickies Arena had only 2 specific, checkable promises, and only 1 can be tested yet. The rules need at least 5 testable promises before a grade is given."
   },
   "Houston|TX": {
    "city": "Houston",
@@ -298,6 +413,19 @@
      "src": "https://www.sandiego.gov/sites/default/files/2025-12/12-10-2025-mayor-gloria-launches-new-initiative-to-build-housing-for-families-first-time-buyers.pdf"
     }
    ]
+  },
+  "San Jose|CA": {
+   "city": "San Jose",
+   "st": "CA",
+   "name": "Matt Mahan",
+   "party": "Democratic (office is nonpartisan; KQED, Feb 17, 2026, calls him the Democratic candidate for governor)",
+   "speech": "2025 State of the City address, May 17, 2025 (his third; first of the term that began January 2025; no official text found, the mayor's office release lists no specifics)",
+   "ssrc": "https://www.cbsnews.com/sanfrancisco/news/san-jose-mayor-homeless-crisis-public-safety-state-of-the-city",
+   "n": 2,
+   "total": 4,
+   "checked": "2026-12-11",
+   "status": "not_enough_record",
+   "nr": "Not enough record. The 2025 State of the City address of May 17, 2025 had only 4 specific, checkable promises, and only 2 can be tested yet. The rules need at least 5 testable promises before a grade is given."
   }
  }
 }
