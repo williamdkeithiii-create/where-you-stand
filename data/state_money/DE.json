@@ -1,0 +1,5357 @@
+{
+ "st": "DE",
+ "source": "Delaware Department of Elections, Campaign Finance Reporting System",
+ "src": "https://cfrs.elections.delaware.gov/Public/ViewReceiptsMain",
+ "through": "2026-10-26",
+ "cycle_from": "2025-01-01",
+ "notes": "Receipts dated on or after 2025-01-01 to committees whose filings name a state office, from the CFRS \"View Contributions\" CSV export (as filed; contributions of $100 or less may be reported as one total). Excludes loans, refunds, reimbursements and other income. The export has no candidate column: sitting legislators are matched by district and last name in the committee name, other names are read from the committee name. Committees whose receipts never name an office (for example, annual reports only) are not included. Party is not in the export.",
+ "filers": [
+  {
+   "cand": "Meyer",
+   "office": "Governor",
+   "district": null,
+   "committee": "Meyer for Delaware",
+   "committee_id": "01005311",
+   "party": null,
+   "total": 75171.1,
+   "n_contrib": 1282,
+   "by_type": {
+    "individuals": 73971.1,
+    "pacs_orgs": 1200.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Barnes & Thornburg LLP",
+     "amt": 1200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Ramone",
+   "office": "Governor",
+   "district": null,
+   "committee": "Ramone for Delaware",
+   "committee_id": "01006089",
+   "party": null,
+   "total": 225.0,
+   "n_contrib": 9,
+   "by_type": {
+    "individuals": 225.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Kyle Evans Gay",
+   "office": "Lieutenant Governor",
+   "district": null,
+   "committee": "Friends of Kyle Evans Gay",
+   "committee_id": "01005847",
+   "party": null,
+   "total": 111397.33,
+   "n_contrib": 250,
+   "by_type": {
+    "individuals": 103772.33,
+    "pacs_orgs": 7625.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "J.P. Morgan Chase & Co. Pac (Formerly Bank One Corporation Pac)",
+     "amt": 1200.0
+    },
+    {
+     "n": "Delaware Asian American Business Association Political Action Committee",
+     "amt": 1200.0
+    },
+    {
+     "n": "Delaware Healthcare Association Political Action Committee (DHAPAC)",
+     "amt": 700.0
+    },
+    {
+     "n": "Delaware Bankers Association DELBANK",
+     "amt": 600.0
+    },
+    {
+     "n": "Anheuser Busch Companies",
+     "amt": 400.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Ruth Briggs King",
+   "office": "Lieutenant Governor",
+   "district": null,
+   "committee": "Ruth Briggs King for Delaware",
+   "committee_id": "01006091",
+   "party": null,
+   "total": 50.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 50.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Kathy Jennings",
+   "office": "Attorney General",
+   "district": null,
+   "committee": "Friends of Kathy Jennings",
+   "committee_id": "01004199",
+   "party": null,
+   "total": 610060.74,
+   "n_contrib": 847,
+   "by_type": {
+    "individuals": 514744.0,
+    "pacs_orgs": 94316.74,
+    "party": 1000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Blue Hen Federal PAC",
+     "amt": 2400.0
+    },
+    {
+     "n": "Saul Ewing Arnstein & Lehr LLP",
+     "amt": 2400.0
+    },
+    {
+     "n": "Barnes & Thornburg LLP",
+     "amt": 1500.0
+    },
+    {
+     "n": "Brownstein Hyatt Farber Schreck LLP",
+     "amt": 1200.0
+    },
+    {
+     "n": "IGT Global Solutions",
+     "amt": 1200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Dwayne J. Bensing",
+   "office": "Attorney General",
+   "district": null,
+   "committee": "Friends of Dwayne J. Bensing",
+   "committee_id": "01006219",
+   "party": null,
+   "total": 145467.0,
+   "n_contrib": 858,
+   "by_type": {
+    "individuals": 138867.0,
+    "pacs_orgs": 5400.0,
+    "party": 0.0,
+    "self": 1200.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Klein LLC",
+     "amt": 1200.0
+    },
+    {
+     "n": "Delaware Stonewall PAC",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Graham of Delaware LLC",
+   "office": "Attorney General",
+   "district": null,
+   "committee": "Graham of Delaware LLC",
+   "committee_id": "01006709",
+   "party": null,
+   "total": 7602.0,
+   "n_contrib": 14,
+   "by_type": {
+    "individuals": 5551.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 2051.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Rickman",
+   "office": "Attorney General",
+   "district": null,
+   "committee": "Rickman For All Committee",
+   "committee_id": "01006708",
+   "party": null,
+   "total": 975.0,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 975.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Lauzen",
+   "office": "Treasurer",
+   "district": null,
+   "committee": "Lauzen for Delaware",
+   "committee_id": "01006457",
+   "party": null,
+   "total": 385378.71,
+   "n_contrib": 778,
+   "by_type": {
+    "individuals": 341768.71,
+    "pacs_orgs": 42500.0,
+    "party": 1110.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Delaware Asian American Business Association Political Action Committee",
+     "amt": 2300.0
+    },
+    {
+     "n": "Nottingham Property Management LLC",
+     "amt": 1200.0
+    },
+    {
+     "n": "Lewis Commercial Solutions LLC",
+     "amt": 1200.0
+    },
+    {
+     "n": "A B. C. Merit Shop Pac",
+     "amt": 1200.0
+    },
+    {
+     "n": "Fusco Properties LP",
+     "amt": 1200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Michael Smith",
+   "office": "Treasurer",
+   "district": null,
+   "committee": "Friends of Michael Smith",
+   "committee_id": "01006478",
+   "party": null,
+   "total": 178559.97,
+   "n_contrib": 501,
+   "by_type": {
+    "individuals": 176309.97,
+    "pacs_orgs": 2250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "DSEA Advocacy Fund For Children & Public Education",
+     "amt": 1200.0
+    },
+    {
+     "n": "Delaware Stonewall PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "Delaware Bankers Association DELBANK",
+     "amt": 400.0
+    },
+    {
+     "n": "Friends for Jody Sweeney",
+     "amt": 50.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Ramone",
+   "office": "Treasurer",
+   "district": null,
+   "committee": "Ramone For Treasurer",
+   "committee_id": "01006696",
+   "party": null,
+   "total": 26515.0,
+   "n_contrib": 59,
+   "by_type": {
+    "individuals": 16615.0,
+    "pacs_orgs": 7050.0,
+    "party": 2850.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Western New Castle Region Republicans",
+     "amt": 1500.0
+    },
+    {
+     "n": "MSC Labor Relations and Legislative Consulting LLC",
+     "amt": 1200.0
+    },
+    {
+     "n": "Supercritical Fluid Technologies Inc.",
+     "amt": 1200.0
+    },
+    {
+     "n": "Fusco Properties L.P.",
+     "amt": 1200.0
+    },
+    {
+     "n": "Fusco Enterprises L.P.",
+     "amt": 1200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Micheal Miller",
+   "office": "Treasurer",
+   "district": null,
+   "committee": "Micheal Miller for State Treasurer",
+   "committee_id": "01006645",
+   "party": null,
+   "total": 15675.0,
+   "n_contrib": 13,
+   "by_type": {
+    "individuals": 15675.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "York",
+   "office": "Auditor",
+   "district": null,
+   "committee": "York for Delaware",
+   "committee_id": "01005540",
+   "party": null,
+   "total": 31613.0,
+   "n_contrib": 175,
+   "by_type": {
+    "individuals": 25813.0,
+    "pacs_orgs": 5800.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Navarro for Insurance Commissioner",
+     "amt": 1200.0
+    },
+    {
+     "n": "Delaware Asian American Business Association Political Action Committee",
+     "amt": 1200.0
+    },
+    {
+     "n": "Delaware Stonewall PAC",
+     "amt": 1200.0
+    },
+    {
+     "n": "Bethany Hall-Long for Governor",
+     "amt": 600.0
+    },
+    {
+     "n": "Friends for Hansen",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Cassidy",
+   "office": "Auditor",
+   "district": null,
+   "committee": "Cassidy for Auditor",
+   "committee_id": "01006711",
+   "party": null,
+   "total": 3100.0,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 3100.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "April Callaway",
+   "office": "Auditor",
+   "district": null,
+   "committee": "April Callaway for Auditor",
+   "committee_id": "01006726",
+   "party": null,
+   "total": 2073.03,
+   "n_contrib": 9,
+   "by_type": {
+    "individuals": 1473.03,
+    "pacs_orgs": 0.0,
+    "party": 600.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "33rd Republican District Committee",
+     "amt": 500.0
+    },
+    {
+     "n": "Delaware District 28 Republican Committee",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Navarro",
+   "office": "Insurance Commissioner",
+   "district": null,
+   "committee": "Navarro for Insurance Commissioner",
+   "committee_id": "01003501",
+   "party": null,
+   "total": 1200.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 1200.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Dan Cruce",
+   "office": "State Senate",
+   "district": "1",
+   "committee": "Dan Cruce for State Senate",
+   "committee_id": "01006227",
+   "party": null,
+   "total": 265367.89,
+   "n_contrib": 647,
+   "by_type": {
+    "individuals": 189427.89,
+    "pacs_orgs": 67440.0,
+    "party": 8500.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Democratic City Committee",
+     "amt": 6000.0
+    },
+    {
+     "n": "New Castle County Democratic Committee",
+     "amt": 1900.0
+    },
+    {
+     "n": "Townsend for Delaware Senate",
+     "amt": 1800.0
+    },
+    {
+     "n": "Democrats 2024",
+     "amt": 1800.0
+    },
+    {
+     "n": "Democratic Legislative Campaign Committee",
+     "amt": 1800.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Adriana Leela Bohm",
+   "office": "State Senate",
+   "district": "1",
+   "committee": "Friends of Adriana Leela Bohm",
+   "committee_id": "01006435",
+   "party": null,
+   "total": 64988.8,
+   "n_contrib": 394,
+   "by_type": {
+    "individuals": 61189.0,
+    "pacs_orgs": 3799.8,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Delaware Stonewall PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "Dorsey Walker For Delaware",
+     "amt": 600.0
+    },
+    {
+     "n": "Progressive Voters of America",
+     "amt": 600.0
+    },
+    {
+     "n": "DSEA Advocacy Fund For Children & Public Education",
+     "amt": 600.0
+    },
+    {
+     "n": "United Food and Commercial Workers",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Steve Washington",
+   "office": "State Senate",
+   "district": "1",
+   "committee": "Friends to Elect Steve Washington",
+   "committee_id": "01004822",
+   "party": null,
+   "total": 6448.8,
+   "n_contrib": 27,
+   "by_type": {
+    "individuals": 4548.8,
+    "pacs_orgs": 1900.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "SENATE R PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "Friends To Elect Gerald Hocker",
+     "amt": 600.0
+    },
+    {
+     "n": "Friends for Dave Lawson",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Riley Figliola",
+   "office": "State Senate",
+   "district": "1",
+   "committee": "Committee to Elect Riley Figliola",
+   "committee_id": "01006218",
+   "party": null,
+   "total": 632.0,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 550.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 82.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Darius Brown",
+   "office": "State Senate",
+   "district": "2",
+   "committee": "Darius Brown for State Senate",
+   "committee_id": "01004370",
+   "party": null,
+   "total": 14925.0,
+   "n_contrib": 49,
+   "by_type": {
+    "individuals": 8325.0,
+    "pacs_orgs": 6600.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Harrington Raceway & Casino",
+     "amt": 600.0
+    },
+    {
+     "n": "Polaris Healthcare and Rehabilitation Center",
+     "amt": 600.0
+    },
+    {
+     "n": "J.P. Morgan Chase & Co. Pac (Formerly Bank One Corporation Pac)",
+     "amt": 600.0
+    },
+    {
+     "n": "Barnes & Thornburg LLP",
+     "amt": 300.0
+    },
+    {
+     "n": "Delaware Healthcare Association Political Action Committee (DHAPAC)",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Tizzy Lockman",
+   "office": "State Senate",
+   "district": "3",
+   "committee": "Friends of Elizabeth Lockman",
+   "committee_id": "01004150",
+   "party": null,
+   "total": 8855.0,
+   "n_contrib": 31,
+   "by_type": {
+    "individuals": 2895.0,
+    "pacs_orgs": 5960.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "BARNES & THORHBURG LLP",
+     "amt": 900.0
+    },
+    {
+     "n": "HARRINGTON CASINO OPERATING ACCOUNT",
+     "amt": 600.0
+    },
+    {
+     "n": "JPMorgan Chase & Co. PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "Friends of Kerri Evelyn Harris",
+     "amt": 560.0
+    },
+    {
+     "n": "Asbestos Workers Local 42 Political Action Fund",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Laura Sturgeon",
+   "office": "State Senate",
+   "district": "4",
+   "committee": "Friends of Laura Sturgeon",
+   "committee_id": "01004053",
+   "party": null,
+   "total": 15809.0,
+   "n_contrib": 46,
+   "by_type": {
+    "individuals": 13559.0,
+    "pacs_orgs": 2250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Delaware Asian American Business Association Political Action Committee",
+     "amt": 600.0
+    },
+    {
+     "n": "Polaris Healthcare & Rehabilitation Center",
+     "amt": 600.0
+    },
+    {
+     "n": "Harrington Raceway & Casino",
+     "amt": 600.0
+    },
+    {
+     "n": "Pilots Assn for Bay & River Delaware",
+     "amt": 200.0
+    },
+    {
+     "n": "National Communications Inc",
+     "amt": 125.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Ray Seigfried",
+   "office": "State Senate",
+   "district": "5",
+   "committee": "Ray Seigfried for Delaware Senate",
+   "committee_id": "01006191",
+   "party": null,
+   "total": 96010.43,
+   "n_contrib": 342,
+   "by_type": {
+    "individuals": 51210.43,
+    "pacs_orgs": 39900.0,
+    "party": 4900.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "New Castle County Democratic Committee 6th Representative Distri",
+     "amt": 4900.0
+    },
+    {
+     "n": "Delaware Senate Majority Caucus Campaign Committee",
+     "amt": 1200.0
+    },
+    {
+     "n": "Friends of Elizabeth Lockman",
+     "amt": 1200.0
+    },
+    {
+     "n": "Friends for Hansen",
+     "amt": 1200.0
+    },
+    {
+     "n": "Delaware Building & Constructon Trades/ PAC (DBTC PAC)",
+     "amt": 1200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Shay Frisby",
+   "office": "State Senate",
+   "district": "5",
+   "committee": "Shay Frisby for Delaware",
+   "committee_id": "01006187",
+   "party": null,
+   "total": 58063.85,
+   "n_contrib": 688,
+   "by_type": {
+    "individuals": 47850.19,
+    "pacs_orgs": 4403.66,
+    "party": 5800.0,
+    "self": 10.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "New Castle County Democratic Committee",
+     "amt": 4800.0
+    },
+    {
+     "n": "Progressive Voters of America",
+     "amt": 1200.0
+    },
+    {
+     "n": "7th Representative District Democratic Committee",
+     "amt": 800.0
+    },
+    {
+     "n": "Friends of Kyle Evans Gay",
+     "amt": 600.0
+    },
+    {
+     "n": "Delaware Senate Majority Caucus Campaign Committee",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Burdge",
+   "office": "State Senate",
+   "district": "5",
+   "committee": "Burdge for Change - Senate",
+   "committee_id": "01006202",
+   "party": null,
+   "total": 17649.76,
+   "n_contrib": 65,
+   "by_type": {
+    "individuals": 10303.26,
+    "pacs_orgs": 3070.0,
+    "party": 4276.5,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Northern New Castle County Region Republican Committee",
+     "amt": 4000.0
+    },
+    {
+     "n": "Citizens For Lavelle",
+     "amt": 600.0
+    },
+    {
+     "n": "Friends To Elect Gerald Hocker",
+     "amt": 600.0
+    },
+    {
+     "n": "SENATE R PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "Friends for Dave Lawson",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Burdge",
+   "office": "State Senate",
+   "district": "5",
+   "committee": "Burdge for Change",
+   "committee_id": "01006733",
+   "party": null,
+   "total": 3325.0,
+   "n_contrib": 9,
+   "by_type": {
+    "individuals": 2125.0,
+    "pacs_orgs": 200.0,
+    "party": 0.0,
+    "self": 1000.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Delaware REALTORS PAC",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Carolyn Frank",
+   "office": "State Senate",
+   "district": "5",
+   "committee": "Friends of Carolyn Frank",
+   "committee_id": "01006717",
+   "party": null,
+   "total": 2360.0,
+   "n_contrib": 16,
+   "by_type": {
+    "individuals": 2155.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 205.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Russ Huxtable",
+   "office": "State Senate",
+   "district": "6",
+   "committee": "Friends For Russ Huxtable",
+   "committee_id": "01005346",
+   "party": null,
+   "total": 8748.95,
+   "n_contrib": 34,
+   "by_type": {
+    "individuals": 3750.0,
+    "pacs_orgs": 4998.95,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "J.P. Morgan Chase & Co. Pac (Formerly Bank One Corporation Pac)",
+     "amt": 600.0
+    },
+    {
+     "n": "Harrington Raceway and Casino",
+     "amt": 600.0
+    },
+    {
+     "n": "AmeriHealth Caritas Services LLC",
+     "amt": 600.0
+    },
+    {
+     "n": "The Pilots' Association For The Bay And River Delaware PAC",
+     "amt": 300.0
+    },
+    {
+     "n": "Delaware Bankers Association DELBANK",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Spiros Mantzavinos",
+   "office": "State Senate",
+   "district": "7",
+   "committee": "Spiros Mantzavinos for the 7th",
+   "committee_id": "01004772",
+   "party": null,
+   "total": 135800.0,
+   "n_contrib": 342,
+   "by_type": {
+    "individuals": 72700.0,
+    "pacs_orgs": 63050.0,
+    "party": 50.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Delaware Asian American Business Association Political Action Committee",
+     "amt": 1200.0
+    },
+    {
+     "n": "Friends for Hansen",
+     "amt": 1200.0
+    },
+    {
+     "n": "Blue Hen Federal PAC",
+     "amt": 1200.0
+    },
+    {
+     "n": "Troopers PAC (TROOPAC)",
+     "amt": 1200.0
+    },
+    {
+     "n": "Friends of Kyle Evans Gay",
+     "amt": 1200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jose Lopez",
+   "office": "State Senate",
+   "district": "7",
+   "committee": "Friends of Jose Lopez",
+   "committee_id": "01006674",
+   "party": null,
+   "total": 23643.25,
+   "n_contrib": 63,
+   "by_type": {
+    "individuals": 22443.25,
+    "pacs_orgs": 1200.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Delaware Restaurant Association Political Action Committee",
+     "amt": 600.0
+    },
+    {
+     "n": "Delaware Stonewall PAC",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Christopher Rowe",
+   "office": "State Senate",
+   "district": "7",
+   "committee": "Christopher Rowe for Delaware",
+   "committee_id": "01006699",
+   "party": null,
+   "total": 13539.08,
+   "n_contrib": 28,
+   "by_type": {
+    "individuals": 9889.08,
+    "pacs_orgs": 2150.0,
+    "party": 1500.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Western New Castle Region Republicans",
+     "amt": 1500.0
+    },
+    {
+     "n": "DELAWARE FOUNDATION FOR LEGISLATIVE ACTION",
+     "amt": 600.0
+    },
+    {
+     "n": "GEMINI BUILDING SYSTEMS",
+     "amt": 500.0
+    },
+    {
+     "n": "HOLLY & MORTON LP",
+     "amt": 500.0
+    },
+    {
+     "n": "Friends of Rich Collins",
+     "amt": 400.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Mara Gorman",
+   "office": "State Senate",
+   "district": "8",
+   "committee": "Friends of Mara Gorman",
+   "committee_id": "01006741",
+   "party": null,
+   "total": 77563.64,
+   "n_contrib": 351,
+   "by_type": {
+    "individuals": 51063.64,
+    "pacs_orgs": 16300.0,
+    "party": 10200.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "New Castle County Democratic Committee",
+     "amt": 8800.0
+    },
+    {
+     "n": "Delaware Stonewall PAC",
+     "amt": 1200.0
+    },
+    {
+     "n": "Friends of Cyndie Romer",
+     "amt": 1200.0
+    },
+    {
+     "n": "Democratic Legislative Campaign Committee",
+     "amt": 1200.0
+    },
+    {
+     "n": "DSEA Advocacy Fund For Children & Public Education",
+     "amt": 1200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Shane Cavanaugh",
+   "office": "State Senate",
+   "district": "8",
+   "committee": "Shane Cavanaugh for Senate 8",
+   "committee_id": "01006742",
+   "party": null,
+   "total": 23095.96,
+   "n_contrib": 102,
+   "by_type": {
+    "individuals": 16395.96,
+    "pacs_orgs": 4900.0,
+    "party": 1800.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Western New Castle Region Republicans",
+     "amt": 1800.0
+    },
+    {
+     "n": "ABC Merit Shop PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "Friends To Elect Gerald Hocker",
+     "amt": 600.0
+    },
+    {
+     "n": "Delaware Foundation for Legislative Action",
+     "amt": 600.0
+    },
+    {
+     "n": "GFP Cement Contractors",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Dave Sokola",
+   "office": "State Senate",
+   "district": "8",
+   "committee": "Sokola For Senate",
+   "committee_id": "01000015",
+   "party": null,
+   "total": 7563.59,
+   "n_contrib": 50,
+   "by_type": {
+    "individuals": 2563.59,
+    "pacs_orgs": 5000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Harrington Raceway & Casino",
+     "amt": 600.0
+    },
+    {
+     "n": "Troopers PAC (TROOPAC)",
+     "amt": 600.0
+    },
+    {
+     "n": "JP Morgan Chase & Co PSC",
+     "amt": 600.0
+    },
+    {
+     "n": "Delaware Bankers Association DELBANK",
+     "amt": 400.0
+    },
+    {
+     "n": "Barnes & Thornburg LLP",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jack Walsh",
+   "office": "State Senate",
+   "district": "9",
+   "committee": "Walsh for the 9th",
+   "committee_id": "01003818",
+   "party": null,
+   "total": 49586.21,
+   "n_contrib": 121,
+   "by_type": {
+    "individuals": 10011.21,
+    "pacs_orgs": 39475.0,
+    "party": 100.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Democrats 2024",
+     "amt": 1200.0
+    },
+    {
+     "n": "Law PAC of Delaware",
+     "amt": 1200.0
+    },
+    {
+     "n": "Westport Maven Group LLC",
+     "amt": 1200.0
+    },
+    {
+     "n": "Delaware Stonewall PAC",
+     "amt": 900.0
+    },
+    {
+     "n": "The Leadership & Economic Alliance",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Dawn Briggs",
+   "office": "State Senate",
+   "district": "9",
+   "committee": "Dawn Briggs for Senate District 9",
+   "committee_id": "01006694",
+   "party": null,
+   "total": 1950.0,
+   "n_contrib": 7,
+   "by_type": {
+    "individuals": 1950.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Stephanie Hansen",
+   "office": "State Senate",
+   "district": "10",
+   "committee": "Friends for Hansen",
+   "committee_id": "01003898",
+   "party": null,
+   "total": 16550.0,
+   "n_contrib": 55,
+   "by_type": {
+    "individuals": 13650.0,
+    "pacs_orgs": 2900.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Harrington Raceway and Casino",
+     "amt": 600.0
+    },
+    {
+     "n": "Darrell J. Baker Esquire PA",
+     "amt": 600.0
+    },
+    {
+     "n": "Polaris Healthcare and Rehabilitation Center",
+     "amt": 600.0
+    },
+    {
+     "n": "The Pilots' Association For The Bay And River Delaware PAC",
+     "amt": 200.0
+    },
+    {
+     "n": "National Communications Inc.",
+     "amt": 125.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Bryan Townsend",
+   "office": "State Senate",
+   "district": "11",
+   "committee": "Townsend for Delaware Senate",
+   "committee_id": "01002581",
+   "party": null,
+   "total": 6750.0,
+   "n_contrib": 14,
+   "by_type": {
+    "individuals": 4050.0,
+    "pacs_orgs": 2700.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "JPMorgan Chase & Co. PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "Zeneca Inc.",
+     "amt": 600.0
+    },
+    {
+     "n": "Barnes & Thornburg LLP",
+     "amt": 300.0
+    },
+    {
+     "n": "CVS Health",
+     "amt": 300.0
+    },
+    {
+     "n": "Insulators & Allied Workers Union Local 42",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Nicole Poore",
+   "office": "State Senate",
+   "district": "12",
+   "committee": "Friends of Nicole Poore",
+   "committee_id": "01002709",
+   "party": null,
+   "total": 130691.0,
+   "n_contrib": 417,
+   "by_type": {
+    "individuals": 81790.0,
+    "pacs_orgs": 48651.0,
+    "party": 250.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Delaware Building & Constructon Trades/ PAC (DBTC PAC)",
+     "amt": 1200.0
+    },
+    {
+     "n": "Friends for Hansen",
+     "amt": 1200.0
+    },
+    {
+     "n": "Delaware Senate Majority Caucus Campaign Committee",
+     "amt": 1200.0
+    },
+    {
+     "n": "Democrats 2024",
+     "amt": 1200.0
+    },
+    {
+     "n": "Democratic Legislative Campaign Committee",
+     "amt": 1200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Keonna Watson",
+   "office": "State Senate",
+   "district": "12",
+   "committee": "Friends of Keonna Watson",
+   "committee_id": "01006640",
+   "party": null,
+   "total": 14802.3,
+   "n_contrib": 39,
+   "by_type": {
+    "individuals": 13717.87,
+    "pacs_orgs": 1084.43,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Delaware Stonewall PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "Working Families Party National PAC",
+     "amt": 484.43
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Marie Pinkney",
+   "office": "State Senate",
+   "district": "13",
+   "committee": "Friends of Marie Pinkney",
+   "committee_id": "01004789",
+   "party": null,
+   "total": 20925.0,
+   "n_contrib": 77,
+   "by_type": {
+    "individuals": 7825.0,
+    "pacs_orgs": 13100.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Law PAC of Delaware",
+     "amt": 1200.0
+    },
+    {
+     "n": "National Conference of State Legislatures",
+     "amt": 1000.0
+    },
+    {
+     "n": "Optometry Eye PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "E. I. DuPont de Nemours and Company",
+     "amt": 600.0
+    },
+    {
+     "n": "Harrington Race & Casino",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kyra Hoffner",
+   "office": "State Senate",
+   "district": "14",
+   "committee": "Friends to Elect Kyra Hoffner",
+   "committee_id": "01004748",
+   "party": null,
+   "total": 83468.0,
+   "n_contrib": 268,
+   "by_type": {
+    "individuals": 37568.0,
+    "pacs_orgs": 40600.0,
+    "party": 5300.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "New Castle County Democratic Committee",
+     "amt": 3000.0
+    },
+    {
+     "n": "Kent County Democrat Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "Townsend for Delaware Senate",
+     "amt": 1200.0
+    },
+    {
+     "n": "Democratic Legislative Campaign Committee",
+     "amt": 1200.0
+    },
+    {
+     "n": "Sokola For Senate",
+     "amt": 1200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Mark Pugh",
+   "office": "State Senate",
+   "district": "14",
+   "committee": "Friends of Mark Pugh for Senate",
+   "committee_id": "01006291",
+   "party": null,
+   "total": 56475.4,
+   "n_contrib": 258,
+   "by_type": {
+    "individuals": 41175.4,
+    "pacs_orgs": 10300.0,
+    "party": 5000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Kent County Republican Committee",
+     "amt": 2500.0
+    },
+    {
+     "n": "Friends To Elect Gerald Hocker",
+     "amt": 1200.0
+    },
+    {
+     "n": "11th GOP Representative District",
+     "amt": 1000.0
+    },
+    {
+     "n": "28th District Republican Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Ruth Briggs King for Delaware",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Beardsley",
+   "office": "State Senate",
+   "district": "14",
+   "committee": "Beardsley for Delaware",
+   "committee_id": "01006632",
+   "party": null,
+   "total": 5451.0,
+   "n_contrib": 64,
+   "by_type": {
+    "individuals": 5451.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Nisha Lodhavia",
+   "office": "State Senate",
+   "district": "15",
+   "committee": "Friends of Nisha Lodhavia",
+   "committee_id": "01006458",
+   "party": null,
+   "total": 159228.19,
+   "n_contrib": 296,
+   "by_type": {
+    "individuals": 130319.24,
+    "pacs_orgs": 25908.95,
+    "party": 3000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Kent County Democrat Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "New Castle County Democratic Committee",
+     "amt": 1400.0
+    },
+    {
+     "n": "20th Representative District Democratic Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "DIYA Corporation",
+     "amt": 600.0
+    },
+    {
+     "n": "Rukmani LLC",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Thompson",
+   "office": "State Senate",
+   "district": "15",
+   "committee": "Thompson For Delaware",
+   "committee_id": "01006529",
+   "party": null,
+   "total": 62178.0,
+   "n_contrib": 221,
+   "by_type": {
+    "individuals": 41728.0,
+    "pacs_orgs": 16250.0,
+    "party": 4200.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Kent County Republican Committee",
+     "amt": 2500.0
+    },
+    {
+     "n": "11th GOP Representative District",
+     "amt": 1000.0
+    },
+    {
+     "n": "Friends for Jeff Spiegelman",
+     "amt": 600.0
+    },
+    {
+     "n": "National Communications Inc.",
+     "amt": 600.0
+    },
+    {
+     "n": "Friends for Dave Lawson",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Dave Lawson",
+   "office": "State Senate",
+   "district": "15",
+   "committee": "Friends for Dave Lawson",
+   "committee_id": "01002283",
+   "party": null,
+   "total": 5025.0,
+   "n_contrib": 17,
+   "by_type": {
+    "individuals": 2400.0,
+    "pacs_orgs": 2625.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Polaris Healthcare and Rehabilitation Center",
+     "amt": 600.0
+    },
+    {
+     "n": "Delaware Foundation For Legislative Action",
+     "amt": 400.0
+    },
+    {
+     "n": "National Communications Inc.",
+     "amt": 225.0
+    },
+    {
+     "n": "The Pilots' Association For The Bay And River Delaware PAC",
+     "amt": 200.0
+    },
+    {
+     "n": "EDIS Administrative Services",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Eric Buckson",
+   "office": "State Senate",
+   "district": "16",
+   "committee": "Eric Buckson for State Senate",
+   "committee_id": "01005554",
+   "party": null,
+   "total": 9423.62,
+   "n_contrib": 42,
+   "by_type": {
+    "individuals": 4883.62,
+    "pacs_orgs": 4540.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Polaris Healthcare and Rehabilitation Center",
+     "amt": 600.0
+    },
+    {
+     "n": "Harrington Raceway & Casino",
+     "amt": 600.0
+    },
+    {
+     "n": "AmeriHealth Caritas Services LLC",
+     "amt": 600.0
+    },
+    {
+     "n": "Delaware Foundation For Legislative Action",
+     "amt": 300.0
+    },
+    {
+     "n": "Brownpt Properties LLC",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Trey Paradee",
+   "office": "State Senate",
+   "district": "17",
+   "committee": "Committee To Elect Paradee",
+   "committee_id": "01004148",
+   "party": null,
+   "total": 8300.0,
+   "n_contrib": 34,
+   "by_type": {
+    "individuals": 2300.0,
+    "pacs_orgs": 6000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "AmeriHealth Caritas Services LLC",
+     "amt": 600.0
+    },
+    {
+     "n": "J.P. Morgan Chase & Co. Pac (Formerly Bank One Corporation Pac)",
+     "amt": 600.0
+    },
+    {
+     "n": "Sheet Metal Workers LU#19",
+     "amt": 600.0
+    },
+    {
+     "n": "Plumbers & Pipefitters Local No. 74 PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "Anheuser-Busch Companies",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Dave Wilson",
+   "office": "State Senate",
+   "district": "18",
+   "committee": "Friends to Elect Dave Wilson II",
+   "committee_id": "01004288",
+   "party": null,
+   "total": 3475.0,
+   "n_contrib": 22,
+   "by_type": {
+    "individuals": 1700.0,
+    "pacs_orgs": 1775.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Harrington Raceway & Casino",
+     "amt": 600.0
+    },
+    {
+     "n": "National Communications Inc.",
+     "amt": 225.0
+    },
+    {
+     "n": "The Pilots' Association For The Bay And River Delaware PAC",
+     "amt": 200.0
+    },
+    {
+     "n": "Highmark PAC of Highmark INC",
+     "amt": 150.0
+    },
+    {
+     "n": "Parkowski Guerke & Swayze PA",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Brian Pettyjohn",
+   "office": "State Senate",
+   "district": "19",
+   "committee": "Friends for Brian Pettyjohn",
+   "committee_id": "01002827",
+   "party": null,
+   "total": 23958.3,
+   "n_contrib": 81,
+   "by_type": {
+    "individuals": 8008.3,
+    "pacs_orgs": 15950.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "FirstStateFirst PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "Amerihealth Caritas Services LLC",
+     "amt": 600.0
+    },
+    {
+     "n": "ABC Merit Shop PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "Hammer & Nails Club",
+     "amt": 600.0
+    },
+    {
+     "n": "Delaware Racing Association",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "HarryGold4Delaware",
+   "office": "State Senate",
+   "district": "20",
+   "committee": "HarryGold4Delaware",
+   "committee_id": "01006724",
+   "party": null,
+   "total": 17382.0,
+   "n_contrib": 79,
+   "by_type": {
+    "individuals": 11582.0,
+    "pacs_orgs": 1800.0,
+    "party": 4000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RD20 Democratic Committee",
+     "amt": 1500.0
+    },
+    {
+     "n": "38th District Democratic Committee",
+     "amt": 600.0
+    },
+    {
+     "n": "Madden for Delaware",
+     "amt": 600.0
+    },
+    {
+     "n": "Shore Democrats",
+     "amt": 600.0
+    },
+    {
+     "n": "Eastern Sussex Democrats",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Gerald Hocker",
+   "office": "State Senate",
+   "district": "20",
+   "committee": "Friends To Elect Gerald Hocker",
+   "committee_id": "01000408",
+   "party": null,
+   "total": 10750.0,
+   "n_contrib": 40,
+   "by_type": {
+    "individuals": 3200.0,
+    "pacs_orgs": 7550.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Delaware Racing Association",
+     "amt": 600.0
+    },
+    {
+     "n": "A B C Merit Shop PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "Troopers PAC (TROOPAC)",
+     "amt": 600.0
+    },
+    {
+     "n": "GFP Mobile Mix Supply LLC",
+     "amt": 600.0
+    },
+    {
+     "n": "Delaware Foundation For Legisative Action",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Bryant Richardson",
+   "office": "State Senate",
+   "district": "21",
+   "committee": "Richardson for State Senate",
+   "committee_id": "01002741",
+   "party": null,
+   "total": 3675.0,
+   "n_contrib": 23,
+   "by_type": {
+    "individuals": 1200.0,
+    "pacs_orgs": 2475.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Harrington Raceway & Casino",
+     "amt": 600.0
+    },
+    {
+     "n": "Delaware Foundation For Legislative Action",
+     "amt": 300.0
+    },
+    {
+     "n": "National Communications Inc.",
+     "amt": 225.0
+    },
+    {
+     "n": "The Pilots' Association For The Bay And River Delaware PAC",
+     "amt": 200.0
+    },
+    {
+     "n": "EDIS Administrative Services",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Nnamdi Chukwuocha",
+   "office": "State House",
+   "district": "1",
+   "committee": "Friends of Nnamdi Chukwuocha - State Representative 1st",
+   "committee_id": "01004439",
+   "party": null,
+   "total": 88523.0,
+   "n_contrib": 269,
+   "by_type": {
+    "individuals": 44473.0,
+    "pacs_orgs": 44050.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Amerihealth Caritas Services LLC",
+     "amt": 1200.0
+    },
+    {
+     "n": "House Democrats",
+     "amt": 1200.0
+    },
+    {
+     "n": "Democratic Legislative Campaign Committee",
+     "amt": 1200.0
+    },
+    {
+     "n": "Democrats 2024",
+     "amt": 1200.0
+    },
+    {
+     "n": "Young Conaway Stargatt & Taylor LLP Political Action Committee Inc",
+     "amt": 1200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Shane Nicole Darby",
+   "office": "State House",
+   "district": "1",
+   "committee": "Friends of Shane Nicole Darby",
+   "committee_id": "01006436",
+   "party": null,
+   "total": 29285.66,
+   "n_contrib": 114,
+   "by_type": {
+    "individuals": 26604.09,
+    "pacs_orgs": 2681.57,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Delaware Building & Constructon Trades/ PAC (DBTC PAC)",
+     "amt": 600.0
+    },
+    {
+     "n": "United Food and Commercial Workers Local Union 27",
+     "amt": 600.0
+    },
+    {
+     "n": "Working Families Party National PAC",
+     "amt": 142.09
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "LisaMcInnis4RepDist1",
+   "office": "State House",
+   "district": "1",
+   "committee": "LisaMcInnis4RepDist1",
+   "committee_id": "01006735",
+   "party": null,
+   "total": 200.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 200.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Stephanie Bolden",
+   "office": "State House",
+   "district": "2",
+   "committee": "Friends Of Stephanie T. Bolden",
+   "committee_id": "01000078",
+   "party": null,
+   "total": 32995.0,
+   "n_contrib": 85,
+   "by_type": {
+    "individuals": 20695.0,
+    "pacs_orgs": 12300.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "DTHA Winners Circle PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "DSEA Advocacy Fund For Children & Public Education",
+     "amt": 600.0
+    },
+    {
+     "n": "The Leadership and Economic Alliance",
+     "amt": 600.0
+    },
+    {
+     "n": "Democratic Legislative Campaign Committee",
+     "amt": 600.0
+    },
+    {
+     "n": "Democrats 2024",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Michelle Booker",
+   "office": "State House",
+   "district": "2",
+   "committee": "Friends of Michelle Booker",
+   "committee_id": "01006662",
+   "party": null,
+   "total": 6567.96,
+   "n_contrib": 20,
+   "by_type": {
+    "individuals": 5792.17,
+    "pacs_orgs": 775.79,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Progressive Democrats for Delaware Inc.",
+     "amt": 600.0
+    },
+    {
+     "n": "Working Families Party National PAC",
+     "amt": 175.79
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Committe to Elect Branden Fletcher",
+   "office": "State House",
+   "district": "3",
+   "committee": "Committe to Elect Branden Fletcher",
+   "committee_id": "01005829",
+   "party": null,
+   "total": 18692.84,
+   "n_contrib": 85,
+   "by_type": {
+    "individuals": 10092.84,
+    "pacs_orgs": 7200.0,
+    "party": 1400.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "DSEA Advocacy Fund for Children & Public Education",
+     "amt": 1200.0
+    },
+    {
+     "n": "Delaware Building & Construction Trades",
+     "amt": 1200.0
+    },
+    {
+     "n": "Democratic City Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Progressive Democrats for Delaware Inc.",
+     "amt": 600.0
+    },
+    {
+     "n": "Democratic Legislative Campaign Committee",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Yolanda McCoy",
+   "office": "State House",
+   "district": "3",
+   "committee": "Yolanda McCoy for State Rep",
+   "committee_id": "01006703",
+   "party": null,
+   "total": 8626.0,
+   "n_contrib": 38,
+   "by_type": {
+    "individuals": 7126.0,
+    "pacs_orgs": 1500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "First State Manufactured Housing PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "Friends of Michelle Harlee",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Shawn Dottery",
+   "office": "State House",
+   "district": "3",
+   "committee": "Shawn Dottery for Delaware",
+   "committee_id": "01006732",
+   "party": null,
+   "total": 6984.0,
+   "n_contrib": 14,
+   "by_type": {
+    "individuals": 1624.0,
+    "pacs_orgs": 2260.0,
+    "party": 1000.0,
+    "self": 2100.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Northern New Castle County Region Republican Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "State of Delaware Republican Party",
+     "amt": 500.0
+    },
+    {
+     "n": "Reimoldprinting Inc",
+     "amt": 485.0
+    },
+    {
+     "n": "City of Wilmington",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Josue Ortega",
+   "office": "State House",
+   "district": "3",
+   "committee": "Committee to Elect Josue Ortega",
+   "committee_id": "01006162",
+   "party": null,
+   "total": 3875.0,
+   "n_contrib": 17,
+   "by_type": {
+    "individuals": 3275.0,
+    "pacs_orgs": 600.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "The Chemours Company",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Dan Zitofsky",
+   "office": "State House",
+   "district": "4",
+   "committee": "Friends For Dan Zitofsky",
+   "committee_id": "01006654",
+   "party": null,
+   "total": 33797.77,
+   "n_contrib": 100,
+   "by_type": {
+    "individuals": 21497.77,
+    "pacs_orgs": 8700.0,
+    "party": 3600.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Sussex County Republican Committee",
+     "amt": 3000.0
+    },
+    {
+     "n": "Nikki Miller for Delaware",
+     "amt": 600.0
+    },
+    {
+     "n": "Tim Dukes for State Representative",
+     "amt": 600.0
+    },
+    {
+     "n": "Friends for Morris",
+     "amt": 600.0
+    },
+    {
+     "n": "Friends to Elect Jeff Hilovsky",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Lindner4Delaware",
+   "office": "State House",
+   "district": "4",
+   "committee": "Lindner4Delaware",
+   "committee_id": "01006069",
+   "party": null,
+   "total": 32877.54,
+   "n_contrib": 206,
+   "by_type": {
+    "individuals": 24021.54,
+    "pacs_orgs": 5400.0,
+    "party": 3300.0,
+    "self": 156.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "14th District Democratic Committee",
+     "amt": 1050.0
+    },
+    {
+     "n": "20th Representative District Democratic Committee",
+     "amt": 1050.0
+    },
+    {
+     "n": "Shore Democrats",
+     "amt": 600.0
+    },
+    {
+     "n": "Delaware Stonewall PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "Trinidad Navarro for New Castle County Sheriff",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jeff Hilovsky",
+   "office": "State House",
+   "district": "4",
+   "committee": "Friends to Elect Jeff Hilovsky",
+   "committee_id": "01005552",
+   "party": null,
+   "total": 5500.0,
+   "n_contrib": 27,
+   "by_type": {
+    "individuals": 1200.0,
+    "pacs_orgs": 4300.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Harrington Casino",
+     "amt": 600.0
+    },
+    {
+     "n": "Delaware REALTORS PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "The Pilots' Association For The Bay And River Delaware PAC",
+     "amt": 400.0
+    },
+    {
+     "n": "DE Foundation for Leg. Action - DelCollo",
+     "amt": 300.0
+    },
+    {
+     "n": "Parkowski Guerke & Swayze",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kendra Johnson",
+   "office": "State House",
+   "district": "5",
+   "committee": "Friends of Kendra Johnson",
+   "committee_id": "01004213",
+   "party": null,
+   "total": 15798.23,
+   "n_contrib": 61,
+   "by_type": {
+    "individuals": 5609.56,
+    "pacs_orgs": 10188.67,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Harrington Raceway Casino",
+     "amt": 600.0
+    },
+    {
+     "n": "Shipra LLC",
+     "amt": 600.0
+    },
+    {
+     "n": "Delaware REALTORS PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "Blue Hen PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "Delaware Racing Association",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Rachel Krantz",
+   "office": "State House",
+   "district": "6",
+   "committee": "Friends of Rachel Krantz",
+   "committee_id": "01006444",
+   "party": null,
+   "total": 50063.06,
+   "n_contrib": 425,
+   "by_type": {
+    "individuals": 41198.51,
+    "pacs_orgs": 5864.55,
+    "party": 3000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "New Castle County Democratic Committee",
+     "amt": 3000.0
+    },
+    {
+     "n": "DSEA Advocacy Fund For Children & Public Education",
+     "amt": 1200.0
+    },
+    {
+     "n": "Delaware Stonewall PAC",
+     "amt": 900.0
+    },
+    {
+     "n": "Progressive Voters of America",
+     "amt": 600.0
+    },
+    {
+     "n": "Democratic Legislative Campaign Committee",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Edward Mulvihill",
+   "office": "State House",
+   "district": "6",
+   "committee": "Committee To Elect Edward Mulvihill",
+   "committee_id": "01006637",
+   "party": null,
+   "total": 46944.0,
+   "n_contrib": 165,
+   "by_type": {
+    "individuals": 27244.0,
+    "pacs_orgs": 19700.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Darrell J Baker Esquire PA",
+     "amt": 600.0
+    },
+    {
+     "n": "Jc Contractors LLC",
+     "amt": 600.0
+    },
+    {
+     "n": "Delaware Restaurant Association PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "Delaware Spirits and Wine Inc",
+     "amt": 600.0
+    },
+    {
+     "n": "Pristine Yacht Services",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Debra Heffernan",
+   "office": "State House",
+   "district": "6",
+   "committee": "Friends for Debra Heffernan",
+   "committee_id": "01002175",
+   "party": null,
+   "total": 31850.0,
+   "n_contrib": 109,
+   "by_type": {
+    "individuals": 19725.0,
+    "pacs_orgs": 12125.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "D.A.A.B.A. PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "Dan Cruce for State Senate",
+     "amt": 600.0
+    },
+    {
+     "n": "Leon N. Weiner & Associates Inc.",
+     "amt": 600.0
+    },
+    {
+     "n": "DE Alcoholic Beverage Wholesalers Assoc",
+     "amt": 600.0
+    },
+    {
+     "n": "AmeriHealth Caritas Services LLC",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Dr. Tanya Hettler",
+   "office": "State House",
+   "district": "6",
+   "committee": "Friends to elect Dr. Tanya Hettler",
+   "committee_id": "01006731",
+   "party": null,
+   "total": 2275.0,
+   "n_contrib": 8,
+   "by_type": {
+    "individuals": 1875.0,
+    "pacs_orgs": 400.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Delaware REALTORS PAC",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Ralf Santana-Rivera",
+   "office": "State House",
+   "district": "6",
+   "committee": "Ralf Santana-Rivera for State Representative",
+   "committee_id": "01006668",
+   "party": null,
+   "total": 35.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 35.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Larry Lambert",
+   "office": "State House",
+   "district": "7",
+   "committee": "Larry Lambert for State Representative",
+   "committee_id": "01004369",
+   "party": null,
+   "total": 10059.82,
+   "n_contrib": 25,
+   "by_type": {
+    "individuals": 6409.82,
+    "pacs_orgs": 3650.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Minor-Brown for 17th District",
+     "amt": 600.0
+    },
+    {
+     "n": "House Democrats",
+     "amt": 600.0
+    },
+    {
+     "n": "Democrats 2024",
+     "amt": 600.0
+    },
+    {
+     "n": "Delaware Racing Association",
+     "amt": 600.0
+    },
+    {
+     "n": "Democratic Legislative Campaign Committee",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Shane Stoneman",
+   "office": "State House",
+   "district": "7",
+   "committee": "Shane Stoneman for RD7",
+   "committee_id": "01006734",
+   "party": null,
+   "total": 200.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 200.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Delaware REALTORS PAC",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Gary Taylor",
+   "office": "State House",
+   "district": "8",
+   "committee": "Friends for Gary Taylor",
+   "committee_id": "01006541",
+   "party": null,
+   "total": 25525.0,
+   "n_contrib": 67,
+   "by_type": {
+    "individuals": 18925.0,
+    "pacs_orgs": 6000.0,
+    "party": 600.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Delaware Colonial Region Republicans",
+     "amt": 600.0
+    },
+    {
+     "n": "Friends of Kevin Hensley",
+     "amt": 600.0
+    },
+    {
+     "n": "FOP LODGE 5 NCCPD",
+     "amt": 600.0
+    },
+    {
+     "n": "Delaware Association of Realtors DEL-PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "FOP STATE PAC",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Shane Cavanaugh",
+   "office": "State House",
+   "district": "8",
+   "committee": "Shane Cavanaugh for Senate",
+   "committee_id": "01006671",
+   "party": null,
+   "total": 20781.61,
+   "n_contrib": 94,
+   "by_type": {
+    "individuals": 14081.61,
+    "pacs_orgs": 4900.0,
+    "party": 1800.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Western New Castle Region Republicans",
+     "amt": 1800.0
+    },
+    {
+     "n": "GFP Cement Contractors LLC",
+     "amt": 600.0
+    },
+    {
+     "n": "Mike Smith for Delaware",
+     "amt": 600.0
+    },
+    {
+     "n": "Delaware Foundation for Legislative Action",
+     "amt": 600.0
+    },
+    {
+     "n": "Friends To Elect Gerald Hocker",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Rae Moore",
+   "office": "State House",
+   "district": "8",
+   "committee": "Neighbors for Moore",
+   "committee_id": "01004978",
+   "party": null,
+   "total": 15114.2,
+   "n_contrib": 39,
+   "by_type": {
+    "individuals": 8214.2,
+    "pacs_orgs": 2700.0,
+    "party": 3000.0,
+    "self": 1200.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "New Castle County Democratic Committee",
+     "amt": 3000.0
+    },
+    {
+     "n": "Zeneca Inc.",
+     "amt": 600.0
+    },
+    {
+     "n": "Delaware Stonewall PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "DSEA Advocacy Fund For Children & Public Education",
+     "amt": 600.0
+    },
+    {
+     "n": "Friends of William Bush",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Lissa Brutus",
+   "office": "State House",
+   "district": "8",
+   "committee": "Friends of Lissa Brutus",
+   "committee_id": "01006704",
+   "party": null,
+   "total": 1720.0,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 1120.0,
+    "pacs_orgs": 600.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Delaware Bankers Association DELBANK",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Matt Powell",
+   "office": "State House",
+   "district": "8",
+   "committee": "Friends of Matt Powell",
+   "committee_id": "01006681",
+   "party": null,
+   "total": 1550.0,
+   "n_contrib": 7,
+   "by_type": {
+    "individuals": 1150.0,
+    "pacs_orgs": 400.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "General Teamsters Local #326",
+     "amt": 400.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Michelle Wall",
+   "office": "State House",
+   "district": "9",
+   "committee": "Friends of Michelle Wall",
+   "committee_id": "01006418",
+   "party": null,
+   "total": 31940.52,
+   "n_contrib": 227,
+   "by_type": {
+    "individuals": 29540.52,
+    "pacs_orgs": 2400.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Delaware Restaurant Association Political Action Committee",
+     "amt": 600.0
+    },
+    {
+     "n": "DSEA Advocacy Fund For Children & Public Education",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Ayanna Khan-Flowers",
+   "office": "State House",
+   "district": "9",
+   "committee": "Ayanna Khan-Flowers",
+   "committee_id": "01006710",
+   "party": null,
+   "total": 28930.36,
+   "n_contrib": 124,
+   "by_type": {
+    "individuals": 21730.0,
+    "pacs_orgs": 7200.36,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "DE Racing Association",
+     "amt": 600.0
+    },
+    {
+     "n": "Committee To Elect Madinah",
+     "amt": 600.0
+    },
+    {
+     "n": "Back on Track PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "House Democrats",
+     "amt": 600.0
+    },
+    {
+     "n": "Democrats 2006",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kevin Hensley",
+   "office": "State House",
+   "district": "9",
+   "committee": "Friends of Kevin Hensley",
+   "committee_id": "01003129",
+   "party": null,
+   "total": 26720.0,
+   "n_contrib": 82,
+   "by_type": {
+    "individuals": 26720.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Friend(s) of Gemma Lowery",
+   "office": "State House",
+   "district": "9",
+   "committee": "Friend(s) of Gemma Lowery",
+   "committee_id": "01006300",
+   "party": null,
+   "total": 23219.54,
+   "n_contrib": 78,
+   "by_type": {
+    "individuals": 21819.54,
+    "pacs_orgs": 1400.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Delaware Stonewall PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "DSEA Advocacy Fund For Children and Public Education",
+     "amt": 600.0
+    },
+    {
+     "n": "Friends of Mara Gorman",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jamar Money",
+   "office": "State House",
+   "district": "9",
+   "committee": "Jamar Money for Delaware",
+   "committee_id": "01006672",
+   "party": null,
+   "total": 13712.99,
+   "n_contrib": 33,
+   "by_type": {
+    "individuals": 10112.99,
+    "pacs_orgs": 3200.0,
+    "party": 400.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Mike Smith for Delaware",
+     "amt": 600.0
+    },
+    {
+     "n": "Friends of Kevin Hensley",
+     "amt": 600.0
+    },
+    {
+     "n": "Delaware's Future PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "Friends For Vanderwende",
+     "amt": 600.0
+    },
+    {
+     "n": "Delaware Colonial Region Republicans",
+     "amt": 400.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Monique Johns",
+   "office": "State House",
+   "district": "9",
+   "committee": "Monique Johns",
+   "committee_id": "01005026",
+   "party": null,
+   "total": 1800.0,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 1800.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Melanie Ross Levin",
+   "office": "State House",
+   "district": "10",
+   "committee": "Friends of Melanie Ross Levin",
+   "committee_id": "01006025",
+   "party": null,
+   "total": 69573.0,
+   "n_contrib": 410,
+   "by_type": {
+    "individuals": 53323.0,
+    "pacs_orgs": 16250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Harrington Raceway & Casino",
+     "amt": 600.0
+    },
+    {
+     "n": "Zeneca Inc.",
+     "amt": 600.0
+    },
+    {
+     "n": "J.P. Morgan Chase & Co. Pac (Formerly Bank One Corporation Pac)",
+     "amt": 600.0
+    },
+    {
+     "n": "Barnes & Thornburg LLP",
+     "amt": 600.0
+    },
+    {
+     "n": "Friends of Laura Sturgeon",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jeff Spiegelman",
+   "office": "State House",
+   "district": "11",
+   "committee": "Friends for Jeff Spiegelman",
+   "committee_id": "01002700",
+   "party": null,
+   "total": 33850.0,
+   "n_contrib": 106,
+   "by_type": {
+    "individuals": 15550.0,
+    "pacs_orgs": 16700.0,
+    "party": 1600.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Kent County Republican Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Delaware Healthcare Association Political Action Committee (DHAPAC)",
+     "amt": 600.0
+    },
+    {
+     "n": "Harrington Raceway Casino Operating Account",
+     "amt": 600.0
+    },
+    {
+     "n": "Delaware Foundation For Legislative Action",
+     "amt": 600.0
+    },
+    {
+     "n": "Hammers & Nails Club",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Parker",
+   "office": "State House",
+   "district": "11",
+   "committee": "Parker for Delaware",
+   "committee_id": "01006738",
+   "party": null,
+   "total": 10914.12,
+   "n_contrib": 20,
+   "by_type": {
+    "individuals": 3500.0,
+    "pacs_orgs": 2400.0,
+    "party": 3000.0,
+    "self": 2014.12,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "New Castle County Democratic Committee",
+     "amt": 3000.0
+    },
+    {
+     "n": "Democratic Legislative Campaign Committee",
+     "amt": 600.0
+    },
+    {
+     "n": "House Democrats",
+     "amt": 600.0
+    },
+    {
+     "n": "Committee for Ramona Bracy Election",
+     "amt": 600.0
+    },
+    {
+     "n": "Democrats 2024",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Krista Griffith",
+   "office": "State House",
+   "district": "12",
+   "committee": "Krista Griffith For Delaware",
+   "committee_id": "01004153",
+   "party": null,
+   "total": 214775.0,
+   "n_contrib": 712,
+   "by_type": {
+    "individuals": 181800.0,
+    "pacs_orgs": 32975.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "DSEA Advocacy Fund For Children & Public Education",
+     "amt": 1200.0
+    },
+    {
+     "n": "Young Conaway Stargatt & Taylor LLP Political Action Committee Inc",
+     "amt": 1200.0
+    },
+    {
+     "n": "First State Manufactured Housing PAC",
+     "amt": 1200.0
+    },
+    {
+     "n": "Troopers PAC (TROOPAC)",
+     "amt": 900.0
+    },
+    {
+     "n": "Harrington Raceway and Casino",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Robert Bahnsen",
+   "office": "State House",
+   "district": "12",
+   "committee": "Robert Bahnsen for Delaware",
+   "committee_id": "01006434",
+   "party": null,
+   "total": 80161.24,
+   "n_contrib": 417,
+   "by_type": {
+    "individuals": 80161.24,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Steve Pickering",
+   "office": "State House",
+   "district": "12",
+   "committee": "Friends of Steve Pickering",
+   "committee_id": "01006174",
+   "party": null,
+   "total": 22209.05,
+   "n_contrib": 40,
+   "by_type": {
+    "individuals": 18134.05,
+    "pacs_orgs": 1075.0,
+    "party": 3000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Northern New Castle County Region Republican Committee",
+     "amt": 3000.0
+    },
+    {
+     "n": "Breaking Free Services LLC",
+     "amt": 575.0
+    },
+    {
+     "n": "Friends of Kevin Hensley",
+     "amt": 300.0
+    },
+    {
+     "n": "Kent County Republican Women Club",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "DeShanna Neal",
+   "office": "State House",
+   "district": "13",
+   "committee": "DeShanna Neal for District 13",
+   "committee_id": "01005375",
+   "party": null,
+   "total": 7364.4,
+   "n_contrib": 32,
+   "by_type": {
+    "individuals": 3621.2,
+    "pacs_orgs": 3743.2,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "DSEA Advocacy Fund For Children & Public Education",
+     "amt": 600.0
+    },
+    {
+     "n": "Delaware Stonewall PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "CVS Health",
+     "amt": 500.0
+    },
+    {
+     "n": "Townsend for Delaware Senate",
+     "amt": 300.0
+    },
+    {
+     "n": "Friends of KamelaSmith",
+     "amt": 212.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Claire Snyder-Hall",
+   "office": "State House",
+   "district": "14",
+   "committee": "Friends of Claire Snyder-Hall for Delaware",
+   "committee_id": "01005971",
+   "party": null,
+   "total": 135476.53,
+   "n_contrib": 992,
+   "by_type": {
+    "individuals": 112976.53,
+    "pacs_orgs": 18900.0,
+    "party": 3600.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "14th District Democratic Committee",
+     "amt": 3000.0
+    },
+    {
+     "n": "DSEA Advocacy Fund For Children & Public Education",
+     "amt": 600.0
+    },
+    {
+     "n": "Harrington Raceway and Casino",
+     "amt": 600.0
+    },
+    {
+     "n": "Shore Democrats",
+     "amt": 600.0
+    },
+    {
+     "n": "Committee to Elect Kowalko",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Mike Simpler",
+   "office": "State House",
+   "district": "14",
+   "committee": "Friends of Mike Simpler",
+   "committee_id": "01006633",
+   "party": null,
+   "total": 12771.74,
+   "n_contrib": 26,
+   "by_type": {
+    "individuals": 4800.0,
+    "pacs_orgs": 7371.74,
+    "party": 600.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Sussex County Republican Women''s Club. INC",
+     "amt": 600.0
+    },
+    {
+     "n": "Nikki Miller for Delaware",
+     "amt": 600.0
+    },
+    {
+     "n": "Blue Gold PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "Tim Dukes for State Representative",
+     "amt": 600.0
+    },
+    {
+     "n": "Friends to Elect Jeff Hilovsky",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "KamelaSmith",
+   "office": "State House",
+   "district": "15",
+   "committee": "Friends of KamelaSmith",
+   "committee_id": "01005886",
+   "party": null,
+   "total": 9545.0,
+   "n_contrib": 32,
+   "by_type": {
+    "individuals": 3445.0,
+    "pacs_orgs": 6100.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Centene Corp",
+     "amt": 600.0
+    },
+    {
+     "n": "Harrington Casino",
+     "amt": 600.0
+    },
+    {
+     "n": "E.I. Dupont de Nemours and Company",
+     "amt": 600.0
+    },
+    {
+     "n": "Hammer and Nails Club",
+     "amt": 600.0
+    },
+    {
+     "n": "De Racing Assoc",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Frank Cooke",
+   "office": "State House",
+   "district": "16",
+   "committee": "Citizens for Frank Cooke",
+   "committee_id": "01004371",
+   "party": null,
+   "total": 41950.0,
+   "n_contrib": 111,
+   "by_type": {
+    "individuals": 28125.0,
+    "pacs_orgs": 13225.0,
+    "party": 600.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Delaware Bankers Association DELBANK",
+     "amt": 600.0
+    },
+    {
+     "n": "Laborer''s Political League of Delaware P.A.C.",
+     "amt": 600.0
+    },
+    {
+     "n": "Zeneca Inc",
+     "amt": 600.0
+    },
+    {
+     "n": "Sheet Metal Workers LU#19",
+     "amt": 600.0
+    },
+    {
+     "n": "Blue Hen Federal PAC",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Pamela Salaam",
+   "office": "State House",
+   "district": "16",
+   "committee": "Friends of Pamela Salaam",
+   "committee_id": "01006451",
+   "party": null,
+   "total": 31986.42,
+   "n_contrib": 115,
+   "by_type": {
+    "individuals": 24486.42,
+    "pacs_orgs": 5300.0,
+    "party": 2200.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "New Castle County Democratic Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "Elected Leadership Partnership (LEE Inc.)",
+     "amt": 600.0
+    },
+    {
+     "n": "House Democrats",
+     "amt": 600.0
+    },
+    {
+     "n": "Democratic Legislative Campaign Committee",
+     "amt": 600.0
+    },
+    {
+     "n": "Back on Track PAC",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "ENALA MWASHITETE",
+   "office": "State House",
+   "district": "16",
+   "committee": "ENALA MWASHITETE FOR CHANGE",
+   "committee_id": "01006736",
+   "party": null,
+   "total": 1342.25,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 1242.25,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 100.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Melissa Minor-Brown",
+   "office": "State House",
+   "district": "17",
+   "committee": "Minor-Brown for 17th District",
+   "committee_id": "01004342",
+   "party": null,
+   "total": 87093.89,
+   "n_contrib": 297,
+   "by_type": {
+    "individuals": 33493.89,
+    "pacs_orgs": 53600.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "JPMorgan Chase & CO PAC",
+     "amt": 1200.0
+    },
+    {
+     "n": "Delaware Building & Constructon Trades/ PAC (DBTC PAC)",
+     "amt": 600.0
+    },
+    {
+     "n": "D.A.A.B.A. PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "Chesapeake Utilities Corporation",
+     "amt": 600.0
+    },
+    {
+     "n": "Delaware Healthcare Association Political Action Committee (DHAPAC)",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Sophie Phillips",
+   "office": "State House",
+   "district": "18",
+   "committee": "Friends of Sophie Phillips",
+   "committee_id": "01005517",
+   "party": null,
+   "total": 5084.0,
+   "n_contrib": 12,
+   "by_type": {
+    "individuals": 3884.0,
+    "pacs_orgs": 1200.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Delaware Asian American Business Association Political Action Committee",
+     "amt": 600.0
+    },
+    {
+     "n": "Committee to Elect Kowalko",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kim Williams",
+   "office": "State House",
+   "district": "19",
+   "committee": "Kim Williams for State Representative",
+   "committee_id": "01001986",
+   "party": null,
+   "total": 104012.0,
+   "n_contrib": 364,
+   "by_type": {
+    "individuals": 48737.0,
+    "pacs_orgs": 55275.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Sheet Metal Workers LU#19",
+     "amt": 1200.0
+    },
+    {
+     "n": "DE Alcoholic Beverage Wholesales Assoc.",
+     "amt": 1200.0
+    },
+    {
+     "n": "AmeriHealth Caritas Services LLC",
+     "amt": 1200.0
+    },
+    {
+     "n": "House Democrats",
+     "amt": 1200.0
+    },
+    {
+     "n": "Friends of Claire Snyder-Hall for Delaware",
+     "amt": 1200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Will Imbrie-Moore",
+   "office": "State House",
+   "district": "19",
+   "committee": "Friends of Will Imbrie-Moore",
+   "committee_id": "01006595",
+   "party": null,
+   "total": 12804.51,
+   "n_contrib": 90,
+   "by_type": {
+    "individuals": 12151.87,
+    "pacs_orgs": 152.64,
+    "party": 0.0,
+    "self": 500.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Working Families Party National PAC",
+     "amt": 152.64
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JANYCE COLMERY",
+   "office": "State House",
+   "district": "19",
+   "committee": "JANYCE COLMERY FOR DELAWARE",
+   "committee_id": "01006698",
+   "party": null,
+   "total": 3425.0,
+   "n_contrib": 10,
+   "by_type": {
+    "individuals": 2425.0,
+    "pacs_orgs": 0.0,
+    "party": 1000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Western New Castle Region Republicans",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Alonna Berry",
+   "office": "State House",
+   "district": "20",
+   "committee": "Friends of Alonna Berry",
+   "committee_id": "01006426",
+   "party": null,
+   "total": 171053.65,
+   "n_contrib": 797,
+   "by_type": {
+    "individuals": 121871.15,
+    "pacs_orgs": 40132.5,
+    "party": 9050.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "20th Representative District Democratic Committee",
+     "amt": 7250.0
+    },
+    {
+     "n": "Democrats 2024",
+     "amt": 1800.0
+    },
+    {
+     "n": "Friends For Russ Huxtable",
+     "amt": 1800.0
+    },
+    {
+     "n": "Eastern Sussex Democrats",
+     "amt": 1800.0
+    },
+    {
+     "n": "House Democrats",
+     "amt": 1800.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Nikki Miller",
+   "office": "State House",
+   "district": "20",
+   "committee": "Nikki Miller for Delaware",
+   "committee_id": "01005989",
+   "party": null,
+   "total": 103258.17,
+   "n_contrib": 327,
+   "by_type": {
+    "individuals": 72658.17,
+    "pacs_orgs": 26700.0,
+    "party": 3900.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Sussex County Republican Committee",
+     "amt": 3000.0
+    },
+    {
+     "n": "Western Sussex Concerned Citizens PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "Friends of Kevin Hensley",
+     "amt": 600.0
+    },
+    {
+     "n": "Friends to Elect Jeff Hilovsky",
+     "amt": 600.0
+    },
+    {
+     "n": "Friends of Ron Gray",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Gene Dvornick",
+   "office": "State House",
+   "district": "20",
+   "committee": "Friends To Elect Gene Dvornick",
+   "committee_id": "01006684",
+   "party": null,
+   "total": 36085.0,
+   "n_contrib": 128,
+   "by_type": {
+    "individuals": 23235.0,
+    "pacs_orgs": 9250.0,
+    "party": 3600.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Sussex County Republican Committee",
+     "amt": 3000.0
+    },
+    {
+     "n": "Friends of Rich Collins",
+     "amt": 600.0
+    },
+    {
+     "n": "Friends to Elect Jeff Hilovsky",
+     "amt": 600.0
+    },
+    {
+     "n": "Sussex County Republican Women''s Club. INC",
+     "amt": 600.0
+    },
+    {
+     "n": "Tim Dukes for State Representative",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Ruby Keeler Schaeffer",
+   "office": "State House",
+   "district": "20",
+   "committee": "Friends of Ruby Keeler Schaeffer",
+   "committee_id": "01006442",
+   "party": null,
+   "total": 12348.0,
+   "n_contrib": 67,
+   "by_type": {
+    "individuals": 8048.0,
+    "pacs_orgs": 4300.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Schaeffer for Sussex",
+     "amt": 600.0
+    },
+    {
+     "n": "National Communications Inc.",
+     "amt": 600.0
+    },
+    {
+     "n": "United Food and Commercial Workers Union Local 27",
+     "amt": 600.0
+    },
+    {
+     "n": "Delaware Building & Construction Trades",
+     "amt": 600.0
+    },
+    {
+     "n": "First State Manufactured Housing PAC",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Frank Burns",
+   "office": "State House",
+   "district": "21",
+   "committee": "Elect Frank Burns Change for the 21st",
+   "committee_id": "01005582",
+   "party": null,
+   "total": 15819.0,
+   "n_contrib": 71,
+   "by_type": {
+    "individuals": 13119.0,
+    "pacs_orgs": 2700.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Committee to Elect Kowalko",
+     "amt": 600.0
+    },
+    {
+     "n": "Friends for Hansen",
+     "amt": 600.0
+    },
+    {
+     "n": "Delaware Acre Fund",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Mike Smith",
+   "office": "State House",
+   "district": "22",
+   "committee": "Mike Smith for Delaware",
+   "committee_id": "01003160",
+   "party": null,
+   "total": 90130.0,
+   "n_contrib": 335,
+   "by_type": {
+    "individuals": 60155.0,
+    "pacs_orgs": 29675.0,
+    "party": 300.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Addiction Wellness Center OK LLC",
+     "amt": 1200.0
+    },
+    {
+     "n": "Addiction Wellness Center IN LLC",
+     "amt": 600.0
+    },
+    {
+     "n": "Abrian Enterprises Inc",
+     "amt": 600.0
+    },
+    {
+     "n": "Addiction Wellness Center NH LLC",
+     "amt": 600.0
+    },
+    {
+     "n": "Addiction Wellness Center OH LLC",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Alexander Green",
+   "office": "State House",
+   "district": "22",
+   "committee": "Alexander Green for Delaware",
+   "committee_id": "01006677",
+   "party": null,
+   "total": 10720.69,
+   "n_contrib": 44,
+   "by_type": {
+    "individuals": 5100.69,
+    "pacs_orgs": 2600.0,
+    "party": 3000.0,
+    "self": 20.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "New Castle County Democratic Committee",
+     "amt": 2800.0
+    },
+    {
+     "n": "Delaware Stonewall PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "Democrats 2024",
+     "amt": 600.0
+    },
+    {
+     "n": "House Democrats",
+     "amt": 600.0
+    },
+    {
+     "n": "Democratic Legislative Campaign Committee",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "David Redlawsk",
+   "office": "State House",
+   "district": "23",
+   "committee": "Committee to Elect David Redlawsk",
+   "committee_id": "01006627",
+   "party": null,
+   "total": 29704.23,
+   "n_contrib": 155,
+   "by_type": {
+    "individuals": 20853.23,
+    "pacs_orgs": 5851.0,
+    "party": 3000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "New Castle County Democratic Committee",
+     "amt": 2400.0
+    },
+    {
+     "n": "DSEA Advocacy Fund For Children & Public Education",
+     "amt": 600.0
+    },
+    {
+     "n": "Delaware Stonewall PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "McBride for Delaware Inc",
+     "amt": 600.0
+    },
+    {
+     "n": "Democrats 2024",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Dan Seador",
+   "office": "State House",
+   "district": "23",
+   "committee": "Friends of Dan Seador",
+   "committee_id": "01006591",
+   "party": null,
+   "total": 16215.24,
+   "n_contrib": 71,
+   "by_type": {
+    "individuals": 12621.24,
+    "pacs_orgs": 3594.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Newark Propery Association",
+     "amt": 600.0
+    },
+    {
+     "n": "Private Property Rights PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "Delaware REALTORS PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "15 Elkton Road Associates LLC",
+     "amt": 99.0
+    },
+    {
+     "n": "104 East Main Associates LLC",
+     "amt": 99.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Luann DAgostino",
+   "office": "State House",
+   "district": "23",
+   "committee": "Elect Luann DAgostino",
+   "committee_id": "01006523",
+   "party": null,
+   "total": 4479.0,
+   "n_contrib": 34,
+   "by_type": {
+    "individuals": 3629.0,
+    "pacs_orgs": 850.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Delaware Stonewall PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "The Center For Freethought Equality PAC",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Joe Jasper",
+   "office": "State House",
+   "district": "23",
+   "committee": "Joe Jasper For 23",
+   "committee_id": "01006655",
+   "party": null,
+   "total": 1955.0,
+   "n_contrib": 13,
+   "by_type": {
+    "individuals": 1705.0,
+    "pacs_orgs": 250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "The Center For FreeThought Equality PAC",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Ed Osienski",
+   "office": "State House",
+   "district": "24",
+   "committee": "Campaign to Elect Osienski",
+   "committee_id": "01002132",
+   "party": null,
+   "total": 28458.61,
+   "n_contrib": 98,
+   "by_type": {
+    "individuals": 6883.61,
+    "pacs_orgs": 21475.0,
+    "party": 100.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Troopers PAC (TROOPAC)",
+     "amt": 600.0
+    },
+    {
+     "n": "Delaware Bankers Association DELBANK",
+     "amt": 600.0
+    },
+    {
+     "n": "Barnes & Thornburg LLP",
+     "amt": 600.0
+    },
+    {
+     "n": "Friends of Kyle Evans Gay",
+     "amt": 600.0
+    },
+    {
+     "n": "Onix Group LLC",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Stephen P Ondich",
+   "office": "State House",
+   "district": "24",
+   "committee": "Stephen P Ondich For RD-24 Representative",
+   "committee_id": "01006697",
+   "party": null,
+   "total": 472.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 100.0,
+    "party": 372.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Northern New Castle County Region Republican Committee",
+     "amt": 372.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Cyndie Romer",
+   "office": "State House",
+   "district": "25",
+   "committee": "Friends of Cyndie Romer",
+   "committee_id": "01005478",
+   "party": null,
+   "total": 31237.0,
+   "n_contrib": 142,
+   "by_type": {
+    "individuals": 21212.0,
+    "pacs_orgs": 9825.0,
+    "party": 200.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Harrington Raceway and Casino",
+     "amt": 1200.0
+    },
+    {
+     "n": "Committee to Elect Kowalko",
+     "amt": 600.0
+    },
+    {
+     "n": "J.P. Morgan Chase & Co. Pac (Formerly Bank One Corporation Pac)",
+     "amt": 600.0
+    },
+    {
+     "n": "Chemours Company",
+     "amt": 600.0
+    },
+    {
+     "n": "Delaware Racing Association",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Madinah Wilson-Anton",
+   "office": "State House",
+   "district": "26",
+   "committee": "Committee to Elect Madinah Wilson-Anton",
+   "committee_id": "01004725",
+   "party": null,
+   "total": 33120.68,
+   "n_contrib": 558,
+   "by_type": {
+    "individuals": 28170.68,
+    "pacs_orgs": 4950.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Committee to Elect Kowalko",
+     "amt": 600.0
+    },
+    {
+     "n": "Delaware Asian American Business Association Political Action Committee",
+     "amt": 600.0
+    },
+    {
+     "n": "Tomorrow PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "Delaware People",
+     "amt": 600.0
+    },
+    {
+     "n": "RAI Services Company",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Tim Conrad",
+   "office": "State House",
+   "district": "26",
+   "committee": "Tim Conrad for Delaware",
+   "committee_id": "01005023",
+   "party": null,
+   "total": 364.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 364.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Eric Morrison",
+   "office": "State House",
+   "district": "27",
+   "committee": "Friends of Eric Morrison",
+   "committee_id": "01004636",
+   "party": null,
+   "total": 37581.27,
+   "n_contrib": 268,
+   "by_type": {
+    "individuals": 24831.27,
+    "pacs_orgs": 12750.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Democrats 2024",
+     "amt": 1200.0
+    },
+    {
+     "n": "Democratic Legislative Campaign Committee",
+     "amt": 1200.0
+    },
+    {
+     "n": "Delaware Stonewall PAC",
+     "amt": 1200.0
+    },
+    {
+     "n": "House Democrats",
+     "amt": 1200.0
+    },
+    {
+     "n": "DSEA Advocacy Fund For Children & Public Education",
+     "amt": 1200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Mary \"Penny\" Kubin",
+   "office": "State House",
+   "district": "27",
+   "committee": "Friends of Mary \"Penny\" Kubin",
+   "committee_id": "01006679",
+   "party": null,
+   "total": 21835.13,
+   "n_contrib": 102,
+   "by_type": {
+    "individuals": 16435.13,
+    "pacs_orgs": 3500.0,
+    "party": 1900.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Western New Castle Region Republicans",
+     "amt": 1500.0
+    },
+    {
+     "n": "Friends of Rich Collins",
+     "amt": 600.0
+    },
+    {
+     "n": "Tim Dukes for State Representative",
+     "amt": 600.0
+    },
+    {
+     "n": "JPM Group Inc",
+     "amt": 600.0
+    },
+    {
+     "n": "Troopers PAC (TROOPAC)",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Muntz",
+   "office": "State House",
+   "district": "27",
+   "committee": "Muntz For NCC RD 27",
+   "committee_id": "01006705",
+   "party": null,
+   "total": 8310.27,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 1853.53,
+    "pacs_orgs": 6456.74,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Muntz For NCC",
+     "amt": 6456.74
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Bill Carson",
+   "office": "State House",
+   "district": "28",
+   "committee": "Committee to Elect Bill Carson",
+   "committee_id": "01001609",
+   "party": null,
+   "total": 64332.37,
+   "n_contrib": 141,
+   "by_type": {
+    "individuals": 33220.0,
+    "pacs_orgs": 31112.37,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Fletcher Plumbing Heating & Air",
+     "amt": 1100.0
+    },
+    {
+     "n": "J.P. Morgan Chase & Co. Pac (Formerly Bank One Corporation Pac)",
+     "amt": 600.0
+    },
+    {
+     "n": "National Communications Inc",
+     "amt": 600.0
+    },
+    {
+     "n": "Artesian Water Company Inc",
+     "amt": 600.0
+    },
+    {
+     "n": "Friends for Pete Schwartzkopf",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Tyeisha Grier",
+   "office": "State House",
+   "district": "28",
+   "committee": "Friends of Tyeisha Grier",
+   "committee_id": "01006700",
+   "party": null,
+   "total": 6550.0,
+   "n_contrib": 17,
+   "by_type": {
+    "individuals": 2950.0,
+    "pacs_orgs": 3600.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Progressive Democrats for Delaware Inc.",
+     "amt": 600.0
+    },
+    {
+     "n": "Democratic Legislative Campaign Committee",
+     "amt": 600.0
+    },
+    {
+     "n": "Democrats 2024",
+     "amt": 600.0
+    },
+    {
+     "n": "Minor-Brown for 17th District",
+     "amt": 600.0
+    },
+    {
+     "n": "House Democrats",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Bill Bush",
+   "office": "State House",
+   "district": "29",
+   "committee": "Friends of William Bush",
+   "committee_id": "01004162",
+   "party": null,
+   "total": 25354.36,
+   "n_contrib": 107,
+   "by_type": {
+    "individuals": 4854.36,
+    "pacs_orgs": 20500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Barnes & Thornburg LLP",
+     "amt": 600.0
+    },
+    {
+     "n": "Blue Hen Federal PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "American Property Casualty Insurance Association",
+     "amt": 600.0
+    },
+    {
+     "n": "Troopers PAC (TROOPAC)",
+     "amt": 600.0
+    },
+    {
+     "n": "JPMorgan Chase & Co. PAC",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MARC WIENNER",
+   "office": "State House",
+   "district": "29",
+   "committee": "FRIENDS OF MARC WIENNER",
+   "committee_id": "01005512",
+   "party": null,
+   "total": 22.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 22.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Shannon Morris",
+   "office": "State House",
+   "district": "30",
+   "committee": "Friends for Morris",
+   "committee_id": "01004210",
+   "party": null,
+   "total": 9562.36,
+   "n_contrib": 50,
+   "by_type": {
+    "individuals": 1586.0,
+    "pacs_orgs": 7976.36,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Delaware Foundation For Legislative Action",
+     "amt": 600.0
+    },
+    {
+     "n": "ABC Merit Shop PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "Nikki Miller for Delaware",
+     "amt": 600.0
+    },
+    {
+     "n": "The Pilots' Association For The Bay And River Delaware PAC",
+     "amt": 400.0
+    },
+    {
+     "n": "Yearick for Delaware",
+     "amt": 350.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Sean Lynn",
+   "office": "State House",
+   "district": "31",
+   "committee": "Friends of Sean Lynn",
+   "committee_id": "01003091",
+   "party": null,
+   "total": 12310.0,
+   "n_contrib": 38,
+   "by_type": {
+    "individuals": 5950.0,
+    "pacs_orgs": 6250.0,
+    "party": 110.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Committee to Elect Kowalko",
+     "amt": 600.0
+    },
+    {
+     "n": "Roma's Italian Restaurant",
+     "amt": 600.0
+    },
+    {
+     "n": "Minor-Brown for 17th District",
+     "amt": 600.0
+    },
+    {
+     "n": "Democrats 2024",
+     "amt": 600.0
+    },
+    {
+     "n": "House Democrats",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "David Anderson",
+   "office": "State House",
+   "district": "31",
+   "committee": "Committee to elect David Anderson",
+   "committee_id": "01004217",
+   "party": null,
+   "total": 4758.0,
+   "n_contrib": 8,
+   "by_type": {
+    "individuals": 4758.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Anton Brogden",
+   "office": "State House",
+   "district": "31",
+   "committee": "People for Anton Brogden",
+   "committee_id": "01006718",
+   "party": null,
+   "total": 4020.0,
+   "n_contrib": 17,
+   "by_type": {
+    "individuals": 1520.0,
+    "pacs_orgs": 1000.0,
+    "party": 1500.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Kent County Republican Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Breaking Free Services LLC",
+     "amt": 600.0
+    },
+    {
+     "n": "Delaware District 28 Republican Committee",
+     "amt": 500.0
+    },
+    {
+     "n": "Kent County Republican Women Club",
+     "amt": 300.0
+    },
+    {
+     "n": "32nd Representative district",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kerri Harris",
+   "office": "State House",
+   "district": "32",
+   "committee": "Friends of Kerri Evelyn Harris",
+   "committee_id": "01005348",
+   "party": null,
+   "total": 85910.25,
+   "n_contrib": 231,
+   "by_type": {
+    "individuals": 36862.0,
+    "pacs_orgs": 49048.25,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Harrington Casino Operating Account",
+     "amt": 1198.25
+    },
+    {
+     "n": "AmeriHealth Caritas Services LLC",
+     "amt": 600.0
+    },
+    {
+     "n": "Altria Client Servic600es LLC",
+     "amt": 600.0
+    },
+    {
+     "n": "Barnes & Thornburg LLP",
+     "amt": 600.0
+    },
+    {
+     "n": "Centene Management Company LLC",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Lachelle Paul",
+   "office": "State House",
+   "district": "32",
+   "committee": "Friends Of Lachelle Paul",
+   "committee_id": "01006648",
+   "party": null,
+   "total": 3878.7,
+   "n_contrib": 12,
+   "by_type": {
+    "individuals": 3878.7,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Morgan Hudson",
+   "office": "State House",
+   "district": "33",
+   "committee": "Friends of Morgan Hudson",
+   "committee_id": "01006466",
+   "party": null,
+   "total": 41500.0,
+   "n_contrib": 77,
+   "by_type": {
+    "individuals": 22600.0,
+    "pacs_orgs": 7400.0,
+    "party": 1500.0,
+    "self": 10000.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Kent County Republican Committee",
+     "amt": 1500.0
+    },
+    {
+     "n": "Delaware REALTORS PAC",
+     "amt": 1200.0
+    },
+    {
+     "n": "Calkins Rental Properties LLC",
+     "amt": 600.0
+    },
+    {
+     "n": "FirstStateFirst PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "Kent County Republican Women Club",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Matt Bucher",
+   "office": "State House",
+   "district": "33",
+   "committee": "Friends of Matt Bucher",
+   "committee_id": "01006456",
+   "party": null,
+   "total": 12425.0,
+   "n_contrib": 45,
+   "by_type": {
+    "individuals": 10325.0,
+    "pacs_orgs": 2100.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Breaking Free Services LLC",
+     "amt": 600.0
+    },
+    {
+     "n": "Tri-State Carpet Inc",
+     "amt": 600.0
+    },
+    {
+     "n": "Delaware REALTORS PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "Friends of Kevin Hensley",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Charles Postles",
+   "office": "State House",
+   "district": "33",
+   "committee": "Friends for Charles Postles",
+   "committee_id": "01003148",
+   "party": null,
+   "total": 5600.0,
+   "n_contrib": 27,
+   "by_type": {
+    "individuals": 2300.0,
+    "pacs_orgs": 3300.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Harrington Raceway & Casino",
+     "amt": 600.0
+    },
+    {
+     "n": "Polaris Healthcare & Rehab Center",
+     "amt": 600.0
+    },
+    {
+     "n": "The Pilots' Association For The Bay And River Delaware PAC",
+     "amt": 400.0
+    },
+    {
+     "n": "Delaware Foundation For Legislative Action",
+     "amt": 300.0
+    },
+    {
+     "n": "Delaware Thoroughbred Horsemen's Association",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Joshua Pennington",
+   "office": "State House",
+   "district": "33",
+   "committee": "Joshua Pennington for District 33",
+   "committee_id": "01006607",
+   "party": null,
+   "total": 4432.78,
+   "n_contrib": 51,
+   "by_type": {
+    "individuals": 1372.78,
+    "pacs_orgs": 2860.0,
+    "party": 200.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Delaware Stonewall PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "House Democrats",
+     "amt": 600.0
+    },
+    {
+     "n": "Democratic Legislative Campaign Committee",
+     "amt": 600.0
+    },
+    {
+     "n": "Democrats 2024",
+     "amt": 600.0
+    },
+    {
+     "n": "33rd District Democrat Committee",
+     "amt": 260.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Lyndon Yearick",
+   "office": "State House",
+   "district": "34",
+   "committee": "Yearick for Delaware",
+   "committee_id": "01003090",
+   "party": null,
+   "total": 72931.0,
+   "n_contrib": 160,
+   "by_type": {
+    "individuals": 49756.0,
+    "pacs_orgs": 21475.0,
+    "party": 1700.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Friends of Kevin Hensley",
+     "amt": 1200.0
+    },
+    {
+     "n": "Kent County Republican Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Delaware Thoroughbred Horsemen's Association",
+     "amt": 900.0
+    },
+    {
+     "n": "Dover Electric Supply Co.",
+     "amt": 600.0
+    },
+    {
+     "n": "Delaware Foundation For Legislative Action",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Norman",
+   "office": "State House",
+   "district": "34",
+   "committee": "Norman",
+   "committee_id": "01006673",
+   "party": null,
+   "total": 17882.0,
+   "n_contrib": 37,
+   "by_type": {
+    "individuals": 9382.0,
+    "pacs_orgs": 5500.0,
+    "party": 3000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "New Castle County Democratic Committee",
+     "amt": 2400.0
+    },
+    {
+     "n": "Kent County Democrat Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "House Democrats",
+     "amt": 600.0
+    },
+    {
+     "n": "Democratic Legislative Campaign Committee",
+     "amt": 600.0
+    },
+    {
+     "n": "Democrats 2024",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jesse Vanderwende",
+   "office": "State House",
+   "district": "35",
+   "committee": "Friends For Vanderwende",
+   "committee_id": "01004236",
+   "party": null,
+   "total": 6000.0,
+   "n_contrib": 33,
+   "by_type": {
+    "individuals": 1200.0,
+    "pacs_orgs": 4800.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Delaware Foundation For Legislative Action",
+     "amt": 600.0
+    },
+    {
+     "n": "Harrington Raceway & Casino",
+     "amt": 600.0
+    },
+    {
+     "n": "ABC Merit Shop PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "The Pilots' Association For The Bay And River Delaware PAC",
+     "amt": 400.0
+    },
+    {
+     "n": "Delaware Thoroughbred Horsemen's Association",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Bryan Shupe",
+   "office": "State House",
+   "district": "36",
+   "committee": "Committee to Elect Bryan Shupe",
+   "committee_id": "01004274",
+   "party": null,
+   "total": 34040.19,
+   "n_contrib": 181,
+   "by_type": {
+    "individuals": 19140.19,
+    "pacs_orgs": 13550.0,
+    "party": 600.0,
+    "self": 750.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Troopers PAC (TROOPAC)",
+     "amt": 1200.0
+    },
+    {
+     "n": "FirstStateFirst PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "Delaware Foundation For Legislative Action",
+     "amt": 600.0
+    },
+    {
+     "n": "Yearick for Delaware",
+     "amt": 600.0
+    },
+    {
+     "n": "Nikki Miller for Delaware",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Patrick Smith",
+   "office": "State House",
+   "district": "36",
+   "committee": "Patrick Smith For Delaware",
+   "committee_id": "01006657",
+   "party": null,
+   "total": 12775.0,
+   "n_contrib": 34,
+   "by_type": {
+    "individuals": 10625.0,
+    "pacs_orgs": 2150.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Liguori & Morris",
+     "amt": 500.0
+    },
+    {
+     "n": "Brendon T Warfel Construction",
+     "amt": 500.0
+    },
+    {
+     "n": "Delaware Realtors PAC",
+     "amt": 300.0
+    },
+    {
+     "n": "Shang Hai Restaurant",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Andy Gorlich",
+   "office": "State House",
+   "district": "36",
+   "committee": "Friends for Andy Gorlich",
+   "committee_id": "01006685",
+   "party": null,
+   "total": 8301.75,
+   "n_contrib": 27,
+   "by_type": {
+    "individuals": 1501.75,
+    "pacs_orgs": 2600.0,
+    "party": 4200.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "14th District Democratic Committee",
+     "amt": 1500.0
+    },
+    {
+     "n": "20th Representative District Democratic Committee",
+     "amt": 1500.0
+    },
+    {
+     "n": "36th Democratic Representative District Committee",
+     "amt": 600.0
+    },
+    {
+     "n": "House Democrats",
+     "amt": 600.0
+    },
+    {
+     "n": "Democratic Legislative Campaign Committee",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Valerie Giltner",
+   "office": "State House",
+   "district": "37",
+   "committee": "Committee To Elect Valerie Jones Giltner",
+   "committee_id": "01005874",
+   "party": null,
+   "total": 8050.0,
+   "n_contrib": 40,
+   "by_type": {
+    "individuals": 1800.0,
+    "pacs_orgs": 6250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Delaware Foundation For Legislative Action",
+     "amt": 600.0
+    },
+    {
+     "n": "Nikki Miller for Delaware",
+     "amt": 600.0
+    },
+    {
+     "n": "ABC Merit Shop PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "The Pilots' Association For The Bay And River Delaware PAC",
+     "amt": 400.0
+    },
+    {
+     "n": "FirstStateFirst PAC",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Madden",
+   "office": "State House",
+   "district": "38",
+   "committee": "Madden for Delaware",
+   "committee_id": "01006391",
+   "party": null,
+   "total": 73537.11,
+   "n_contrib": 520,
+   "by_type": {
+    "individuals": 63337.11,
+    "pacs_orgs": 5400.0,
+    "party": 4800.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "38th District Democratic Committee",
+     "amt": 1200.0
+    },
+    {
+     "n": "14th District Democratic Committee",
+     "amt": 900.0
+    },
+    {
+     "n": "20th Representative District Democratic Committee",
+     "amt": 900.0
+    },
+    {
+     "n": "Shore Democrats",
+     "amt": 600.0
+    },
+    {
+     "n": "Friends of Sarah McBride",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Carlie Carey",
+   "office": "State House",
+   "district": "38",
+   "committee": "Friends of Carlie Carey",
+   "committee_id": "01006635",
+   "party": null,
+   "total": 35410.7,
+   "n_contrib": 80,
+   "by_type": {
+    "individuals": 18759.3,
+    "pacs_orgs": 14051.4,
+    "party": 2600.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Sussex County Republican Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "Nikki Miller for Delaware",
+     "amt": 600.0
+    },
+    {
+     "n": "Delaware Foundation for Legislative Action",
+     "amt": 600.0
+    },
+    {
+     "n": "Tim Dukes for State Representative",
+     "amt": 600.0
+    },
+    {
+     "n": "Friends To Elect Gerald Hocker",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Ron Gray",
+   "office": "State House",
+   "district": "38",
+   "committee": "Friends of Ron Gray",
+   "committee_id": "01002711",
+   "party": null,
+   "total": 3800.0,
+   "n_contrib": 20,
+   "by_type": {
+    "individuals": 500.0,
+    "pacs_orgs": 3300.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Delaware Foundation For Legislative Action",
+     "amt": 300.0
+    },
+    {
+     "n": "DTHA Winners Circle PAC",
+     "amt": 250.0
+    },
+    {
+     "n": "Pilots Assn for Bay & River Delaware",
+     "amt": 200.0
+    },
+    {
+     "n": "National Communications Inc",
+     "amt": 200.0
+    },
+    {
+     "n": "Delaware Veterinary Medical Association PAC",
+     "amt": 150.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Danny Short",
+   "office": "State House",
+   "district": "39",
+   "committee": "Friends to Elect Danny Short",
+   "committee_id": "01001340",
+   "party": null,
+   "total": 10075.0,
+   "n_contrib": 39,
+   "by_type": {
+    "individuals": 3325.0,
+    "pacs_orgs": 6750.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Delaware Foundation For Legislative Action",
+     "amt": 600.0
+    },
+    {
+     "n": "Polaris Healthcare and Rehabilitation Center",
+     "amt": 600.0
+    },
+    {
+     "n": "Delaware REALTORS PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "Nikki Miller for Delaware",
+     "amt": 600.0
+    },
+    {
+     "n": "ABC Merit Shop PAC",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Tim Dukes",
+   "office": "State House",
+   "district": "40",
+   "committee": "Tim Dukes for State Representative",
+   "committee_id": "01002690",
+   "party": null,
+   "total": 28375.0,
+   "n_contrib": 99,
+   "by_type": {
+    "individuals": 7000.0,
+    "pacs_orgs": 21375.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Delaware REALTORS PAC",
+     "amt": 1200.0
+    },
+    {
+     "n": "Nikki Miller for Delaware",
+     "amt": 1200.0
+    },
+    {
+     "n": "Delaware Acre Fund",
+     "amt": 1200.0
+    },
+    {
+     "n": "The Chemours Company",
+     "amt": 1200.0
+    },
+    {
+     "n": "DELAWARE RACING ASSOCIATION",
+     "amt": 1200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Ryan Stuckey",
+   "office": "State House",
+   "district": "41",
+   "committee": "Friends of Ryan Stuckey",
+   "committee_id": "01006453",
+   "party": null,
+   "total": 28244.78,
+   "n_contrib": 163,
+   "by_type": {
+    "individuals": 17694.78,
+    "pacs_orgs": 6950.0,
+    "party": 3600.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "20th Representative District Democratic Committee",
+     "amt": 1050.0
+    },
+    {
+     "n": "14th District Democratic Committee",
+     "amt": 1050.0
+    },
+    {
+     "n": "41st Representative District Democratic Committee",
+     "amt": 600.0
+    },
+    {
+     "n": "Eastern Sussex Democrats",
+     "amt": 600.0
+    },
+    {
+     "n": "Shore Democrats",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "John Atkins",
+   "office": "State House",
+   "district": "41",
+   "committee": "Friends to Elect John Atkins",
+   "committee_id": "01006558",
+   "party": null,
+   "total": 21875.0,
+   "n_contrib": 62,
+   "by_type": {
+    "individuals": 15425.0,
+    "pacs_orgs": 5850.0,
+    "party": 600.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Pilots Assn. For Bay & River DE",
+     "amt": 600.0
+    },
+    {
+     "n": "Friends of Quinn Johnson",
+     "amt": 600.0
+    },
+    {
+     "n": "Correctional Officers Association PAC Fund",
+     "amt": 600.0
+    },
+    {
+     "n": "Blue Gold PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "Tim Dukes For State Representative",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Douglas Conaway",
+   "office": "State House",
+   "district": "41",
+   "committee": "Douglas Conaway",
+   "committee_id": "01006471",
+   "party": null,
+   "total": 14762.42,
+   "n_contrib": 39,
+   "by_type": {
+    "individuals": 10563.42,
+    "pacs_orgs": 4199.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Friends of Rich Collins",
+     "amt": 1200.0
+    },
+    {
+     "n": "Mike Smith for Delaware",
+     "amt": 600.0
+    },
+    {
+     "n": "Tim Dukes for State Representative",
+     "amt": 600.0
+    },
+    {
+     "n": "Correctional Officer's Assn. Of Delaware P.A.C.",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Rich Collins",
+   "office": "State House",
+   "district": "41",
+   "committee": "Friends of Rich Collins",
+   "committee_id": "01002739",
+   "party": null,
+   "total": 7600.0,
+   "n_contrib": 40,
+   "by_type": {
+    "individuals": 1600.0,
+    "pacs_orgs": 6000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "HARRINGTON RACEWAY & CASINO",
+     "amt": 1200.0
+    },
+    {
+     "n": "DTHA Winners Circle PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Pilots ASSN. for Bay & River DE",
+     "amt": 400.0
+    },
+    {
+     "n": "National communications INC",
+     "amt": 400.0
+    },
+    {
+     "n": "Delaware Foundation for Legislative Action",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jacki Slonin Finance",
+   "office": "State House",
+   "district": "41",
+   "committee": "Jacki Slonin Finance Campaign",
+   "committee_id": "01006487",
+   "party": null,
+   "total": 2201.83,
+   "n_contrib": 12,
+   "by_type": {
+    "individuals": 2198.83,
+    "pacs_orgs": 3.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Town of Dagsboro Notary Services",
+     "amt": 3.0
+    }
+   ],
+   "src": null
+  }
+ ]
+}
