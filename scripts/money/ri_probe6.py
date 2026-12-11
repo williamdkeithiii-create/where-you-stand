@@ -69,7 +69,27 @@ try:
     u, t = fetch(URL, f)
 except urllib.error.HTTPError as e:
     print('SEARCH HTTPError', e.code, e.url.split('?')[0], 'query keys', [kv.split('=')[0] for kv in e.url.split('?', 1)[-1].split('&')][:30])
-    raise SystemExit(0)
+    page = raw.decode('utf-8', 'replace')
+    for a in re.finditer(r'<(a|input)\b([^>]*)>', page, re.I):
+        print('  DL TAG', a.group(1), ' '.join(a.group(2).split())[:300])
+    f2 = fields(page)
+    print('  DL FIELDS', list(f2))
+    btns = re.findall(r'<input[^>]*type="submit"[^>]*name="([^"]+)"[^>]*value="([^"]*)"', page)
+    lk = re.findall(r"__doPostBack\('([^']+)'", page)
+    print('  DL BUTTONS', btns, 'POSTBACKS', lk)
+    if btns or lk:
+        if btns: f2[btns[0][0]] = btns[0][1]
+        else: f2['__EVENTTARGET'] = lk[0]; f2['__EVENTARGUMENT'] = ''
+        time.sleep(2)
+        r = op.open(urllib.request.Request(r.geturl(), data=urllib.parse.urlencode(f2).encode(), headers={'User-Agent': UA}), timeout=120)
+        raw = r.read()
+        print('CSV2', r.headers.get('Content-Type'), r.headers.get('Content-Disposition'), len(raw))
+        lines = raw.decode('utf-8', 'replace').splitlines()
+        if 'html' in (r.headers.get('Content-Type') or ''):
+            print('HTML2', ' '.join(html.unescape(re.sub(r'<script.*?</script>|<[^>]+>', ' ', raw.decode('utf-8','replace'), flags=re.S|re.I)).split())[:500]); raise SystemExit(0)
+    else:
+        raise SystemExit(0)
+print('CSV lines', len(lines), 'HEADER', lines[0][:800] if lines else None)
 print('REPORT URL path', u.split('?')[0], 'has OrgID', 'OrgID=' in u)
 summ = re.search(r'Summary Totals(.*?)</table>', t, re.S)
 if summ:
