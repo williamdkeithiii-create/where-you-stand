@@ -5,6 +5,7 @@ Prints only page structure (form fields, script and service URLs). Exits non-zer
 """
 import re
 import sys
+import urllib.error
 import urllib.request
 
 UA = 'where-you-stand-data/1.0 (public voter guide; GitHub Actions)'
@@ -16,7 +17,13 @@ def get(u):
     return r.read().decode('utf-8', 'replace')
 
 
-h = get(PAGE)
+try:
+    h = get(PAGE)
+except urllib.error.HTTPError as e:
+    body = e.read().decode('utf-8', 'replace')
+    print('HTTP', e.code, 'server:', e.headers.get('Server'), '| headers:', [k for k in e.headers.keys()])
+    print('body title:', re.findall(r'<title>(.*?)</title>', body, re.S)[:1], '| body start:', ' '.join(re.sub(r'<[^>]+>', ' ', body).split())[:300])
+    sys.exit(4)
 print('page bytes', len(h))
 print('forms:', re.findall(r'<form[^>]*>', h)[:5])
 print('inputs:', sorted(set(re.findall(r'<(?:input|select|textarea)[^>]*?(?:name|id)="([^"]+)"', h)))[:200])
