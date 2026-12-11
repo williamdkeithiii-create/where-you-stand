@@ -5,7 +5,7 @@
 const fs = require('fs'), path = require('path'), http = require('http');
 const PW = require(process.env.PW || 'playwright');
 const SITE = path.resolve(process.argv[2] || '.');
-const APP = process.argv[3] ? path.resolve(process.argv[3]) : null;
+const APP = process.argv[3] && fs.existsSync(path.resolve(process.argv[3])) ? path.resolve(process.argv[3]) : null;
 const OUT = process.argv[4] || '/tmp/stress.json';
 const R = [];
 const ok = (id, area, c, what, detail) => { R.push({ id, area, pass: !!c, what, detail: detail || '' }); console.log((c ? '  ok   ' : '  FAIL ') + id + ' ' + what + (detail ? ' :: ' + String(detail).slice(0, 400) : '')); };
