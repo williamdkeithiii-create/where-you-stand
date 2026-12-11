@@ -313,11 +313,11 @@ def main():
             m = re.search(r'(\d{1,3})', rg.get('district', '') or '') or \
                 re.search(r'(?:DISTRICT|HD|SD|DIST)\s*#?\s*0*(\d{1,3})\b', a['committee'].upper())
             dist = str(int(m.group(1))) if m else None
-            if not dist or not rg.get('cand'):
-                nm, d2 = roster_seat(roster, a['office'], rg.get('cand'), a['committee'])
-                if d2 and (not dist or dist == d2):
-                    dist = d2
-                    rg = dict(rg, cand=rg.get('cand') or nm)
+            # A sitting member's current seat wins: the register's district can predate redistricting.
+            nm, d2 = roster_seat(roster, a['office'], rg.get('cand'), a['committee'])
+            if d2 and (rg.get('cand') or not dist or dist == d2):
+                dist = d2
+                rg = dict(rg, cand=rg.get('cand') or nm)
         party = rg.get('party') or None
         if party in ('Not Available', 'Other', 'None'):
             party = None
