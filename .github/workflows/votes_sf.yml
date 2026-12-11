@@ -21,5 +21,17 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Probe
-        run: python3 -I scripts/local_votes/sf_probe.py
+      - name: Download full-Board votes since 2025-01-01 from the LRC
+        run: |
+          python3 -I scripts/local_votes/sf.py /tmp/sf.json 2025-01-01
+          python3 -c "import json;d=json.load(open('/tmp/sf.json'));print('through',d['through'],'roll calls',d['roll_calls_total'],'members',len(d['members']));[print(k,v['votes'],v['yes'],v['no'],v['abstain'],v['absent'],v['missed_pct']) for k,v in d['members'].items()]"
+          mkdir -p data/local/votes && mv /tmp/sf.json data/local/votes/sf.json
+      - name: Save changes
+        run: |
+          git config user.name "where-you-stand-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/local/votes/sf.json
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -q -m "SF Board of Supervisors votes $(date -u +%Y-%m-%d) [skip ci]"
+          for i in 1 2 3 4 5; do git pull -q --rebase --autostash origin votes-sf && git push -q origin HEAD:votes-sf && exit 0; sleep $((i*7)); done
+          exit 1
