@@ -33,7 +33,7 @@ NICK = [('william', 'bill', 'will', 'billy', 'willie', 'liam'), ('robert', 'bob'
         ('gabriel', 'gabe'), ('jacob', 'jake'), ('judith', 'judy'), ('cameron', 'cam'), ('emmanuel', 'manny'), ('manuel', 'manny'), ('frank', 'francis'),
         ('randall', 'randy'), ('kimberly', 'kim'), ('rodney', 'rod'), ('roderick', 'rod'), ('bradley', 'brad'), ('clifford', 'cliff'), ('edwin', 'ed'), ('stanley', 'stan'),
         ('harold', 'hal'), ('russell', 'russ'), ('louis', 'lou'), ('gwendolyn', 'gwen'), ('valerie', 'val'), ('herbert', 'herb'), ('jonathan', 'jon'), ('melvin', 'mel'),
-        ('sylvester', 'sly'), ('abraham', 'abe'), ('leslie', 'les'), ('dennis', 'denny'), ('suzanne', 'sue'), ('christine', 'chris'), ('kristopher', 'kris'), ('kristin', 'kris'), ('rafael', 'rafy', 'rafa'), ('wanda', 'wandy'), ('gabriel', 'gaby', 'gabe'), ('debra', 'debbie', 'deb')]
+        ('sylvester', 'sly'), ('abraham', 'abe'), ('leslie', 'les'), ('dennis', 'denny'), ('suzanne', 'sue'), ('christine', 'chris'), ('kristopher', 'kris'), ('kristin', 'kris'), ('rafael', 'rafy', 'rafa'), ('martha', 'marti', 'marty'), ('nicholas', 'nicky', 'nicki'), ('jacquelyn', 'jackie', 'jacqueline'), ('angela', 'angie'), ('anissa', 'nissa'), ('emerson', 'em'), ('wanda', 'wandy'), ('gabriel', 'gaby', 'gabe'), ('debra', 'debbie', 'deb')]
 NK = collections.defaultdict(set)
 for g in NICK:
     for a in g:
