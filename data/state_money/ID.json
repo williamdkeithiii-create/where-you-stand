@@ -1,0 +1,9440 @@
+{
+ "st": "ID",
+ "source": "Idaho Secretary of State (Sunshine Portal)",
+ "src": "https://sunshine.voteidaho.gov/",
+ "through": "2026-12-10",
+ "cycle_from": "2025-01-01",
+ "notes": "Contributions reported by candidates for state legislative and statewide executive offices, from the Sunshine Portal public Data Download (Contributions and Loans, 2025 and 2026 files), as filed. Excludes loans, loan forgiveness, returned contributions and interest. Unitemized and anonymous contributions are counted as individuals. Office, district and party from the portal's public candidate search, matched by filer entity ID.",
+ "filers": [
+  {
+   "cand": "Brad Little",
+   "office": "Governor",
+   "district": null,
+   "committee": "Brad Little for Governor",
+   "committee_id": "392",
+   "party": "Republican",
+   "total": 2531348.2,
+   "n_contrib": 3470,
+   "by_type": {
+    "individuals": 1303037.06,
+    "pacs_orgs": 1226061.14,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 2250.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Power",
+     "amt": 10000.0
+    },
+    {
+     "n": "Idaho Association Of Realtors",
+     "amt": 10000.0
+    },
+    {
+     "n": "PNW PhRMA PAC",
+     "amt": 10000.0
+    },
+    {
+     "n": "PacifiCorp",
+     "amt": 10000.0
+    },
+    {
+     "n": "Staker Parson Companies",
+     "amt": 10000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "John Stegner",
+   "office": "Governor",
+   "district": null,
+   "committee": "Stegner for Idaho",
+   "committee_id": "3587",
+   "party": "Unaffiliated",
+   "total": 562989.51,
+   "n_contrib": 1087,
+   "by_type": {
+    "individuals": 538420.71,
+    "pacs_orgs": 23145.4,
+    "party": 0.0,
+    "self": 1373.4,
+    "other": 50.0
+   },
+   "top_groups": [
+    {
+     "n": "CDASSE",
+     "amt": 2875.0
+    },
+    {
+     "n": "Wynn Mosman Business Account",
+     "amt": 1000.0
+    },
+    {
+     "n": "R and L Lezamiz, Inc",
+     "amt": 1000.0
+    },
+    {
+     "n": "Rossman Law Group, PLLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Lake City Law Group PLLC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Terri Pickens",
+   "office": "Governor",
+   "district": null,
+   "committee": "Terri For Idaho",
+   "committee_id": "219",
+   "party": "Democratic",
+   "total": 262443.29,
+   "n_contrib": 2978,
+   "by_type": {
+    "individuals": 240363.29,
+    "pacs_orgs": 14110.0,
+    "party": 6825.0,
+    "self": 0.0,
+    "other": 1145.0
+   },
+   "top_groups": [
+    {
+     "n": "District 18 Democrats",
+     "amt": 1575.0
+    },
+    {
+     "n": "Idaho County Democratic Party",
+     "amt": 1200.0
+    },
+    {
+     "n": "Bonner County Democratic Central Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Ada County Democrats",
+     "amt": 1000.0
+    },
+    {
+     "n": "Valley County Democratic Central Committee",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Mark Fitzpatrick",
+   "office": "Governor",
+   "district": null,
+   "committee": "Fitzpatrick For Idaho",
+   "committee_id": "3605",
+   "party": "Republican",
+   "total": 207329.1,
+   "n_contrib": 791,
+   "by_type": {
+    "individuals": 137969.1,
+    "pacs_orgs": 6250.0,
+    "party": 3000.0,
+    "self": 60110.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Old State Gastropub",
+     "amt": 4229.0
+    },
+    {
+     "n": "Boise County Republican Central Committee INC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Winred (Corp HQ)",
+     "amt": 1611.0
+    },
+    {
+     "n": "Adams County Republican Central Committee",
+     "amt": 500.0
+    },
+    {
+     "n": "Nez Perce County Republican Central Committee",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Maxine Durand",
+   "office": "Governor",
+   "district": null,
+   "committee": "Committee to Elect Maxine Durand",
+   "committee_id": "2645",
+   "party": "Democratic",
+   "total": 9715.0,
+   "n_contrib": 22,
+   "by_type": {
+    "individuals": 9715.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Jill Kirkham",
+   "office": "Governor",
+   "district": null,
+   "committee": "Kirkham, Jill",
+   "committee_id": "3601",
+   "party": "Democratic",
+   "total": 6196.92,
+   "n_contrib": 26,
+   "by_type": {
+    "individuals": 3260.0,
+    "pacs_orgs": 2936.92,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Ramshorn Transport",
+     "amt": 400.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Sean Crystal",
+   "office": "Governor",
+   "district": null,
+   "committee": "Sean Crystal Elevate Idaho",
+   "committee_id": "3709",
+   "party": "Republican",
+   "total": 5595.51,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 595.51,
+    "pacs_orgs": 5000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Justin Plante",
+   "office": "Governor",
+   "district": null,
+   "committee": "Justin Plante for Governor",
+   "committee_id": "3483",
+   "party": "Republican",
+   "total": 4626.62,
+   "n_contrib": 43,
+   "by_type": {
+    "individuals": 1338.28,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 3288.34,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Paul Sand",
+   "office": "Governor",
+   "district": null,
+   "committee": "Paul Sand",
+   "committee_id": "3870",
+   "party": "Libertarian",
+   "total": 310.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 310.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Melissa Robinson",
+   "office": "Governor",
+   "district": null,
+   "committee": "The Comittee to Elect Melissa Sue Robinson for Governor of Idaho",
+   "committee_id": "3572",
+   "party": "Libertarian",
+   "total": 300.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 300.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Jacob Burnett",
+   "office": "Governor",
+   "district": null,
+   "committee": "Jacob Burnett for Idaho",
+   "committee_id": "3725",
+   "party": "Unaffiliated",
+   "total": 144.88,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 25.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 119.88,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Scott Bedke",
+   "office": "Lieutenant Governor",
+   "district": null,
+   "committee": "BedkeforIdaho",
+   "committee_id": "468",
+   "party": "Republican",
+   "total": 343811.0,
+   "n_contrib": 236,
+   "by_type": {
+    "individuals": 85361.0,
+    "pacs_orgs": 254150.0,
+    "party": 800.0,
+    "self": 0.0,
+    "other": 3500.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Power",
+     "amt": 10000.0
+    },
+    {
+     "n": "Simplot",
+     "amt": 10000.0
+    },
+    {
+     "n": "Micron Technology",
+     "amt": 10000.0
+    },
+    {
+     "n": "Elevance Health",
+     "amt": 10000.0
+    },
+    {
+     "n": "Idaho REALTORS PAC",
+     "amt": 7500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "William Myricks II",
+   "office": "Lieutenant Governor",
+   "district": null,
+   "committee": "Eric for Idaho",
+   "committee_id": "3323",
+   "party": "Democratic",
+   "total": 5284.59,
+   "n_contrib": 218,
+   "by_type": {
+    "individuals": 4984.59,
+    "pacs_orgs": 300.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Twin Falls Democratic Central Committee",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Raul Labrador",
+   "office": "Attorney General",
+   "district": null,
+   "committee": "Labrador for Idaho",
+   "committee_id": "124",
+   "party": "Republican",
+   "total": 826880.58,
+   "n_contrib": 647,
+   "by_type": {
+    "individuals": 473453.64,
+    "pacs_orgs": 349076.94,
+    "party": 3300.0,
+    "self": 0.0,
+    "other": 1050.0
+   },
+   "top_groups": [
+    {
+     "n": "Silverwood Inc.",
+     "amt": 10000.0
+    },
+    {
+     "n": "J.M. AULD RENTAL ACCOUNT",
+     "amt": 10000.0
+    },
+    {
+     "n": "Freedom Northwest Credit Union",
+     "amt": 10000.0
+    },
+    {
+     "n": "Coeur D'Alene Tribe",
+     "amt": 10000.0
+    },
+    {
+     "n": "Altria Client Services LLC",
+     "amt": 10000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Lori Hickman",
+   "office": "Attorney General",
+   "district": null,
+   "committee": "Lori for Idaho",
+   "committee_id": "3794",
+   "party": "Democratic",
+   "total": 261863.64,
+   "n_contrib": 1926,
+   "by_type": {
+    "individuals": 251607.61,
+    "pacs_orgs": 300.0,
+    "party": 4000.0,
+    "self": 0.0,
+    "other": 5956.03
+   },
+   "top_groups": [
+    {
+     "n": "District 18 Democrats",
+     "amt": 1500.0
+    },
+    {
+     "n": "District 19 Democrats",
+     "amt": 1000.0
+    },
+    {
+     "n": "Valley County Democratic Central Committee",
+     "amt": 500.0
+    },
+    {
+     "n": "Idaho County Democratic Party",
+     "amt": 500.0
+    },
+    {
+     "n": "District 17 Democrats",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Phil McGrane",
+   "office": "Secretary of State",
+   "district": null,
+   "committee": "McGrane for Idaho",
+   "committee_id": "1",
+   "party": "Republican",
+   "total": 417319.22,
+   "n_contrib": 792,
+   "by_type": {
+    "individuals": 256365.0,
+    "pacs_orgs": 155554.22,
+    "party": 800.0,
+    "self": 0.0,
+    "other": 4600.0
+   },
+   "top_groups": [
+    {
+     "n": "Micron Technology, Inc.",
+     "amt": 10000.0
+    },
+    {
+     "n": "JR Simplot Company",
+     "amt": 7500.0
+    },
+    {
+     "n": "Idaho REALTORS PAC",
+     "amt": 7500.0
+    },
+    {
+     "n": "Idaho Forest Group",
+     "amt": 5000.0
+    },
+    {
+     "n": "Stimson Lumber Company",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Julie Ellsworth",
+   "office": "Treasurer",
+   "district": null,
+   "committee": "Ellsworth for Idaho",
+   "committee_id": "548",
+   "party": "Republican",
+   "total": 3800.0,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 1000.0,
+    "pacs_orgs": 2800.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Bankers Association",
+     "amt": 2000.0
+    },
+    {
+     "n": "Bonneville County Republican Party",
+     "amt": 500.0
+    },
+    {
+     "n": "Valley County Central Committee",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Brandon Woolf",
+   "office": "Controller",
+   "district": null,
+   "committee": "Brandon Woolf for State Controller",
+   "committee_id": "44",
+   "party": "Republican",
+   "total": 197749.0,
+   "n_contrib": 299,
+   "by_type": {
+    "individuals": 80932.0,
+    "pacs_orgs": 111317.0,
+    "party": 800.0,
+    "self": 0.0,
+    "other": 4700.0
+   },
+   "top_groups": [
+    {
+     "n": "Micron",
+     "amt": 10000.0
+    },
+    {
+     "n": "Bennett Lumber Products Inc",
+     "amt": 7000.0
+    },
+    {
+     "n": "JR Simplot Company",
+     "amt": 6500.0
+    },
+    {
+     "n": "St Luke's Health Plan",
+     "amt": 6000.0
+    },
+    {
+     "n": "BayerPAC",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Rakesh Mohan",
+   "office": "Controller",
+   "district": null,
+   "committee": "Rakesh Mohan for State Controller",
+   "committee_id": "3653",
+   "party": "Democratic",
+   "total": 12898.74,
+   "n_contrib": 102,
+   "by_type": {
+    "individuals": 11498.74,
+    "pacs_orgs": 0.0,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 900.0
+   },
+   "top_groups": [
+    {
+     "n": "District 17 Democrats",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Deborah Critchfield",
+   "office": "Superintendent of Public Instruction",
+   "district": null,
+   "committee": "Debbie For Idaho Students",
+   "committee_id": "377",
+   "party": "Republican",
+   "total": 195663.68,
+   "n_contrib": 227,
+   "by_type": {
+    "individuals": 79713.06,
+    "pacs_orgs": 111817.28,
+    "party": 800.0,
+    "self": 0.0,
+    "other": 3333.34
+   },
+   "top_groups": [
+    {
+     "n": "Micron Technology Inc.",
+     "amt": 10000.0
+    },
+    {
+     "n": "Richard and Peggy Larsen Farms",
+     "amt": 10000.0
+    },
+    {
+     "n": "Tamarack Food and Beverage, LLC",
+     "amt": 5000.0
+    },
+    {
+     "n": "Bennett Lumber Products, Inc.",
+     "amt": 5000.0
+    },
+    {
+     "n": "Riley Stegner and Associates, LLC",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Becky Mitchell",
+   "office": "Superintendent of Public Instruction",
+   "district": null,
+   "committee": "Becky4Idaho",
+   "committee_id": "3800",
+   "party": "Democratic",
+   "total": 26237.74,
+   "n_contrib": 291,
+   "by_type": {
+    "individuals": 24017.74,
+    "pacs_orgs": 520.0,
+    "party": 1700.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho County Democratic Party",
+     "amt": 1000.0
+    },
+    {
+     "n": "District 17 Democrats",
+     "amt": 500.0
+    },
+    {
+     "n": "Idaho State Democratic Party",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Scott Herndon",
+   "office": "State Senate",
+   "district": "1",
+   "committee": "Herndon, Scott",
+   "committee_id": "167",
+   "party": "Republican",
+   "total": 143039.31,
+   "n_contrib": 844,
+   "by_type": {
+    "individuals": 130882.49,
+    "pacs_orgs": 11100.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1056.82
+   },
+   "top_groups": [
+    {
+     "n": "Rhino Hunters of the Inland Northwest",
+     "amt": 2000.0
+    },
+    {
+     "n": "Forward Freight, Inc.",
+     "amt": 1000.0
+    },
+    {
+     "n": "SMC Properties LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Tree Top Ranches LP",
+     "amt": 1000.0
+    },
+    {
+     "n": "Giannini Properties LLC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "James Woodward",
+   "office": "State Senate",
+   "district": "1",
+   "committee": "Woodward for Senate",
+   "committee_id": "109",
+   "party": "Republican",
+   "total": 131246.37,
+   "n_contrib": 394,
+   "by_type": {
+    "individuals": 68616.37,
+    "pacs_orgs": 59130.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 3500.0
+   },
+   "top_groups": [
+    {
+     "n": "Cost and Capital Partners LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "R&S Properties",
+     "amt": 1000.0
+    },
+    {
+     "n": "JR Simplot Company",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Cattle PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "UHFG Insurance Political Action Committee",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Steven 'Steve' Johnson",
+   "office": "State Senate",
+   "district": "1",
+   "committee": "Steve Johnson",
+   "committee_id": "653",
+   "party": "Unaffiliated",
+   "total": 42515.0,
+   "n_contrib": 256,
+   "by_type": {
+    "individuals": 31700.0,
+    "pacs_orgs": 8150.0,
+    "party": 0.0,
+    "self": 1665.0,
+    "other": 1000.0
+   },
+   "top_groups": [
+    {
+     "n": "Political Action Committee for Education",
+     "amt": 1000.0
+    },
+    {
+     "n": "Cost and Capital Partners, LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Gem State Victory Fund",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Hospital Association PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "PAC for Public Lands",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Phil Hart",
+   "office": "State Senate",
+   "district": "2",
+   "committee": "Phil Hart for Senate",
+   "committee_id": "574",
+   "party": "Republican",
+   "total": 12699.0,
+   "n_contrib": 21,
+   "by_type": {
+    "individuals": 2272.0,
+    "pacs_orgs": 6200.0,
+    "party": 4000.0,
+    "self": 0.0,
+    "other": 227.0
+   },
+   "top_groups": [
+    {
+     "n": "Shoshone County Republican Central Committee",
+     "amt": 3000.0
+    },
+    {
+     "n": "Clearwater County Republican Central Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Senate Republican PAC of Idaho",
+     "amt": 1000.0
+    },
+    {
+     "n": "SMC Properties LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Rhino Hunters of the Inland Northwest",
+     "amt": 750.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Valerie Wade",
+   "office": "State Senate",
+   "district": "2",
+   "committee": "Valerie Wade for Idaho",
+   "committee_id": "3739",
+   "party": "Democratic",
+   "total": 12517.02,
+   "n_contrib": 111,
+   "by_type": {
+    "individuals": 8331.82,
+    "pacs_orgs": 1795.2,
+    "party": 2390.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Kootenai County Democratic Central Committee",
+     "amt": 1500.0
+    },
+    {
+     "n": "Shoshone County Democratic Central Committee",
+     "amt": 640.0
+    },
+    {
+     "n": "Idaho Democratic Legislative Campaign Committee",
+     "amt": 500.0
+    },
+    {
+     "n": "Wit's End Gift Baskets",
+     "amt": 450.0
+    },
+    {
+     "n": "Clearwater County Democratic Central Committee",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Douglas Okuniewicz",
+   "office": "State Senate",
+   "district": "3",
+   "committee": "Doug Okuniewicz for Idaho",
+   "committee_id": "75",
+   "party": "Republican",
+   "total": 27495.82,
+   "n_contrib": 54,
+   "by_type": {
+    "individuals": 3972.91,
+    "pacs_orgs": 23522.91,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Power Company",
+     "amt": 1722.91
+    },
+    {
+     "n": "ICUA PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Altria Client Services, LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho AGC State Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Automobile Dealers Assn AUTOPAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Brian Seguin",
+   "office": "State Senate",
+   "district": "3",
+   "committee": "Brian for Idaho",
+   "committee_id": "819",
+   "party": "Democratic",
+   "total": 1723.56,
+   "n_contrib": 20,
+   "by_type": {
+    "individuals": 1123.56,
+    "pacs_orgs": 0.0,
+    "party": 500.0,
+    "self": 100.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Kootenai County Democratic Central Committee",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Benjamin Toews",
+   "office": "State Senate",
+   "district": "4",
+   "committee": "Ben Toews for Senate",
+   "committee_id": "258",
+   "party": "Republican",
+   "total": 36347.71,
+   "n_contrib": 81,
+   "by_type": {
+    "individuals": 5947.71,
+    "pacs_orgs": 30400.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Micron Technology",
+     "amt": 2000.0
+    },
+    {
+     "n": "Google Client Services LLC",
+     "amt": 1500.0
+    },
+    {
+     "n": "AT&T",
+     "amt": 1000.0
+    },
+    {
+     "n": "Committee to expand the Middle Class Candidate Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Coeur d'Alene Tribe",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Carissa Brewer",
+   "office": "State Senate",
+   "district": "4",
+   "committee": "Brewer, Carissa",
+   "committee_id": "926",
+   "party": "Democratic",
+   "total": 2443.0,
+   "n_contrib": 23,
+   "by_type": {
+    "individuals": 1443.0,
+    "pacs_orgs": 0.0,
+    "party": 1000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Kootenai County Democratic Central Committee",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Carl Bjerke",
+   "office": "State Senate",
+   "district": "5",
+   "committee": "Campaign to Elect Carl Bjerke",
+   "committee_id": "76",
+   "party": "Republican",
+   "total": 19750.0,
+   "n_contrib": 42,
+   "by_type": {
+    "individuals": 1000.0,
+    "pacs_orgs": 18750.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "St. Luke's Health Plan, Inc.",
+     "amt": 1250.0
+    },
+    {
+     "n": "Altria Client Services, LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "PMI US Corporate Services, Inc.",
+     "amt": 1000.0
+    },
+    {
+     "n": "Republic Services",
+     "amt": 1000.0
+    },
+    {
+     "n": "Senate Republican PAC of Idaho",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Lori McCann",
+   "office": "State Senate",
+   "district": "6",
+   "committee": "Lori McCann for Idaho",
+   "committee_id": "33",
+   "party": "Republican",
+   "total": 80807.0,
+   "n_contrib": 209,
+   "by_type": {
+    "individuals": 46007.0,
+    "pacs_orgs": 32800.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 2000.0
+   },
+   "top_groups": [
+    {
+     "n": "St. Luke's Health Plan, Inc.",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Cattle PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Dairy Industry PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho State AFL-CIO State PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Marshall Ventures",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Daniel Foreman",
+   "office": "State Senate",
+   "district": "6",
+   "committee": "Foreman For Idaho Senate",
+   "committee_id": "70",
+   "party": "Republican",
+   "total": 40550.0,
+   "n_contrib": 59,
+   "by_type": {
+    "individuals": 12450.0,
+    "pacs_orgs": 23600.0,
+    "party": 1000.0,
+    "self": 0.0,
+    "other": 3500.0
+   },
+   "top_groups": [
+    {
+     "n": "Professional Firefighters of Idaho Political Action Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "Senate Republican PAC of Idaho",
+     "amt": 2000.0
+    },
+    {
+     "n": "Idaho Summit PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "United Heritage Insurance Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Leadership for Idaho PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Richard Gayler",
+   "office": "State Senate",
+   "district": "6",
+   "committee": "Go With Gayler for Idaho",
+   "committee_id": "3574",
+   "party": "Democratic",
+   "total": 11845.0,
+   "n_contrib": 78,
+   "by_type": {
+    "individuals": 9345.0,
+    "pacs_orgs": 300.0,
+    "party": 100.0,
+    "self": 2100.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Rob Davis Construction LLC",
+     "amt": 300.0
+    },
+    {
+     "n": "Nez Perce County Democratic Central Committee",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Cindy Carlson",
+   "office": "State Senate",
+   "district": "7",
+   "committee": "Carlson 4 Idaho",
+   "committee_id": "198",
+   "party": "Republican",
+   "total": 14939.93,
+   "n_contrib": 64,
+   "by_type": {
+    "individuals": 3265.95,
+    "pacs_orgs": 8173.98,
+    "party": 0.0,
+    "self": 3500.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Senate Republican PAC of Idaho",
+     "amt": 1000.0
+    },
+    {
+     "n": "K12 Managment Inc",
+     "amt": 1000.0
+    },
+    {
+     "n": "Gem State Legacy Political Action Committee",
+     "amt": 500.0
+    },
+    {
+     "n": "Idaho Charter School PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Airbnb",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Patrice Yeatter",
+   "office": "State Senate",
+   "district": "7",
+   "committee": "Yeatter4Idaho",
+   "committee_id": "3701",
+   "party": "Democratic",
+   "total": 9969.39,
+   "n_contrib": 84,
+   "by_type": {
+    "individuals": 6176.4,
+    "pacs_orgs": 500.0,
+    "party": 3292.99,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Nez Perce County Democratic Central Committee",
+     "amt": 1792.99
+    },
+    {
+     "n": "Idaho County Democratic Party",
+     "amt": 1500.0
+    },
+    {
+     "n": "Idaho Democratic Legislative Campaign Committee",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Megan Blanksma",
+   "office": "State Senate",
+   "district": "8",
+   "committee": "Blanksma for Idaho",
+   "committee_id": "3772",
+   "party": "Republican",
+   "total": 35625.0,
+   "n_contrib": 67,
+   "by_type": {
+    "individuals": 15425.0,
+    "pacs_orgs": 19700.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 500.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Wheat and Barley PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boise Firefighters Local 149 PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho State AFL-CIO State PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Cooperative Utilities Association PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Dairy Industry PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Christy Zito",
+   "office": "State Senate",
+   "district": "8",
+   "committee": "Zito for Idaho",
+   "committee_id": "280",
+   "party": "Republican",
+   "total": 34247.98,
+   "n_contrib": 162,
+   "by_type": {
+    "individuals": 19697.98,
+    "pacs_orgs": 9750.0,
+    "party": 4300.0,
+    "self": 0.0,
+    "other": 500.0
+   },
+   "top_groups": [
+    {
+     "n": "Valley County Republican Central Committee",
+     "amt": 2300.0
+    },
+    {
+     "n": "Boise County Republican Central Committee INC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Rhino Hunters of the Inland Northwest",
+     "amt": 1500.0
+    },
+    {
+     "n": "Terminator Engineering",
+     "amt": 1000.0
+    },
+    {
+     "n": "Reynolds America Inc",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Terry Gestrin",
+   "office": "State Senate",
+   "district": "8",
+   "committee": "Gestrin for Idaho",
+   "committee_id": "128",
+   "party": "Republican",
+   "total": 4250.0,
+   "n_contrib": 8,
+   "by_type": {
+    "individuals": 2550.0,
+    "pacs_orgs": 1700.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Tamarack Food and Beverage",
+     "amt": 1000.0
+    },
+    {
+     "n": "IBWDA PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Mile High Outfitters Of Idaho",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Brandon Shippy",
+   "office": "State Senate",
+   "district": "9",
+   "committee": "Brandon Shippy for State Senator",
+   "committee_id": "51",
+   "party": "Republican",
+   "total": 47158.91,
+   "n_contrib": 116,
+   "by_type": {
+    "individuals": 23611.0,
+    "pacs_orgs": 21047.91,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 2500.0
+   },
+   "top_groups": [
+    {
+     "n": "Senate Republican PAC of Idaho",
+     "amt": 2000.0
+    },
+    {
+     "n": "Idaho Farm Bureau Federation Political Action Committee",
+     "amt": 1750.0
+    },
+    {
+     "n": "SMC Properties LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Brent for Idaho",
+     "amt": 1000.0
+    },
+    {
+     "n": "Gem State Legacy Political Action Committee",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Tammy Nichols",
+   "office": "State Senate",
+   "district": "10",
+   "committee": "Nichols For Idaho",
+   "committee_id": "302",
+   "party": "Republican",
+   "total": 46849.92,
+   "n_contrib": 275,
+   "by_type": {
+    "individuals": 20601.62,
+    "pacs_orgs": 22705.0,
+    "party": 0.0,
+    "self": 43.3,
+    "other": 3500.0
+   },
+   "top_groups": [
+    {
+     "n": "Animal Farm",
+     "amt": 2000.0
+    },
+    {
+     "n": "19 S & S Land Co., LLP",
+     "amt": 1500.0
+    },
+    {
+     "n": "Idaho Power Company",
+     "amt": 1000.0
+    },
+    {
+     "n": "Senate Republican PAC of Idaho",
+     "amt": 1000.0
+    },
+    {
+     "n": "Rainmaker Technology Corporation",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Nancy Parker",
+   "office": "State Senate",
+   "district": "10",
+   "committee": "Parker for 10",
+   "committee_id": "3667",
+   "party": "Democratic",
+   "total": 1147.0,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 147.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 1000.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Camille Blaylock",
+   "office": "State Senate",
+   "district": "11",
+   "committee": "Blaylock, Camille",
+   "committee_id": "954",
+   "party": "Republican",
+   "total": 90298.94,
+   "n_contrib": 191,
+   "by_type": {
+    "individuals": 22798.94,
+    "pacs_orgs": 64150.0,
+    "party": 0.0,
+    "self": 600.0,
+    "other": 2750.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Health Care Association PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "Elevance Health Inc",
+     "amt": 2000.0
+    },
+    {
+     "n": "Idaho Credit Union Legislative Action Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "Senate Republican PAC of Idaho",
+     "amt": 2000.0
+    },
+    {
+     "n": "Idaho REALTORS PAC",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Chris Trakel",
+   "office": "State Senate",
+   "district": "11",
+   "committee": "Senator Trakel, District 11",
+   "committee_id": "407",
+   "party": "Republican",
+   "total": 7605.86,
+   "n_contrib": 26,
+   "by_type": {
+    "individuals": 7255.86,
+    "pacs_orgs": 350.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Trial Lawyers Association PAC",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Susan Counsil",
+   "office": "State Senate",
+   "district": "11",
+   "committee": "Susan Counsil for Idaho",
+   "committee_id": "3749",
+   "party": "Democratic",
+   "total": 675.0,
+   "n_contrib": 13,
+   "by_type": {
+    "individuals": 575.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 100.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Branden Durst",
+   "office": "State Senate",
+   "district": "11",
+   "committee": "Friends of Durst for Idaho",
+   "committee_id": "2947",
+   "party": "Republican",
+   "total": 238.67,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 238.67,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Esther Ma",
+   "office": "State Senate",
+   "district": "11",
+   "committee": "Ma, Esther",
+   "committee_id": "3792",
+   "party": "Constitution",
+   "total": 200.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 200.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Benjamin Adams",
+   "office": "State Senate",
+   "district": "12",
+   "committee": "Ben Adams for Idaho",
+   "committee_id": "413",
+   "party": "Republican",
+   "total": 44830.0,
+   "n_contrib": 86,
+   "by_type": {
+    "individuals": 6130.0,
+    "pacs_orgs": 36950.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1750.0
+   },
+   "top_groups": [
+    {
+     "n": "Senate Republican PAC of Idaho",
+     "amt": 2000.0
+    },
+    {
+     "n": "Idaho REALTORS PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "ICULAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "St. Luke's Health Plan, Inc.",
+     "amt": 1250.0
+    },
+    {
+     "n": "IDABANKPAC (Idaho Bankers Association)",
+     "amt": 1250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Krystal Flippence",
+   "office": "State Senate",
+   "district": "12",
+   "committee": "KRYSTAL FLIPPENCE NAMPA DISTRICT 12 RACE CANDIDATE FOR STATE SENATOR",
+   "committee_id": "3665",
+   "party": "Democratic",
+   "total": 793.0,
+   "n_contrib": 11,
+   "by_type": {
+    "individuals": 793.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Brian Lenney",
+   "office": "State Senate",
+   "district": "13",
+   "committee": "Brian Lenney for Idaho",
+   "committee_id": "177",
+   "party": "Republican",
+   "total": 16783.24,
+   "n_contrib": 62,
+   "by_type": {
+    "individuals": 12183.24,
+    "pacs_orgs": 3850.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 750.0
+   },
+   "top_groups": [
+    {
+     "n": "Senate Republican PAC of Idaho",
+     "amt": 1000.0
+    },
+    {
+     "n": "Winning for Idaho",
+     "amt": 500.0
+    },
+    {
+     "n": "Gem State Legacy Political Action Committee",
+     "amt": 500.0
+    },
+    {
+     "n": "Google (Corp HQ)",
+     "amt": 500.0
+    },
+    {
+     "n": "American Property Casualty Insurance Association",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Letishia Silva",
+   "office": "State Senate",
+   "district": "13",
+   "committee": "Letishia Silva of Idaho",
+   "committee_id": "764",
+   "party": "Democratic",
+   "total": 200.0,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 200.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Cecil Grow",
+   "office": "State Senate",
+   "district": "14",
+   "committee": "C Scott Grow for Idaho",
+   "committee_id": "234",
+   "party": "Republican",
+   "total": 88750.0,
+   "n_contrib": 142,
+   "by_type": {
+    "individuals": 50250.0,
+    "pacs_orgs": 37000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1500.0
+   },
+   "top_groups": [
+    {
+     "n": "Senate Republican PAC of Idaho",
+     "amt": 2000.0
+    },
+    {
+     "n": "ICULAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Micron Technology, Inc",
+     "amt": 1500.0
+    },
+    {
+     "n": "Idaho Farm Bureau Federation Political Action Committee",
+     "amt": 1500.0
+    },
+    {
+     "n": "Idaho Health Care Association PAC",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Mac Raslan",
+   "office": "State Senate",
+   "district": "14",
+   "committee": "Mac Raslan",
+   "committee_id": "3760",
+   "party": "Republican",
+   "total": 1566.52,
+   "n_contrib": 12,
+   "by_type": {
+    "individuals": 1335.3,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 231.22
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Nancy Gregory",
+   "office": "State Senate",
+   "district": "15",
+   "committee": "Committee to Elect Nancy Gregory",
+   "committee_id": "2945",
+   "party": "Democratic",
+   "total": 80438.76,
+   "n_contrib": 412,
+   "by_type": {
+    "individuals": 69338.76,
+    "pacs_orgs": 6100.0,
+    "party": 2000.0,
+    "self": 0.0,
+    "other": 3000.0
+   },
+   "top_groups": [
+    {
+     "n": "Gem State Victory Fund",
+     "amt": 2000.0
+    },
+    {
+     "n": "District 15 Democratic Party",
+     "amt": 2000.0
+    },
+    {
+     "n": "Idaho Democratic Legislative Campaign Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "PAC for Public Lands",
+     "amt": 1000.0
+    },
+    {
+     "n": "CWA-Cope PCC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Desiree Burbank",
+   "office": "State Senate",
+   "district": "15",
+   "committee": "Desi Burbank for Idaho",
+   "committee_id": "3802",
+   "party": "Republican",
+   "total": 76115.15,
+   "n_contrib": 273,
+   "by_type": {
+    "individuals": 55271.64,
+    "pacs_orgs": 20843.51,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Cattle PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "Idaho Dairy Industry PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Agriculture and Natural Resource Industry PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Dental Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Building Contractors Association of SW Idaho PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Codi Galloway",
+   "office": "State Senate",
+   "district": "15",
+   "committee": "Codi 4 idaho",
+   "committee_id": "353",
+   "party": "Republican",
+   "total": 27923.43,
+   "n_contrib": 58,
+   "by_type": {
+    "individuals": 9473.5,
+    "pacs_orgs": 17949.93,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 500.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho REALTORS PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Dairy Industry PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho AGC State Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "RAI Services Company",
+     "amt": 1000.0
+    },
+    {
+     "n": "Gem State Legacy Political Action Committee",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Sonia Galaviz",
+   "office": "State Senate",
+   "district": "16",
+   "committee": "Galaviz, Sonia",
+   "committee_id": "405",
+   "party": "Democratic",
+   "total": 53630.0,
+   "n_contrib": 313,
+   "by_type": {
+    "individuals": 21930.0,
+    "pacs_orgs": 31200.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 500.0
+   },
+   "top_groups": [
+    {
+     "n": "Coeur D'Alene Tribe",
+     "amt": 2000.0
+    },
+    {
+     "n": "Professional Firefighters of Idaho Political Action Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "Idaho Farm Bureau Federation Political Action Committee",
+     "amt": 1750.0
+    },
+    {
+     "n": "Idaho Power",
+     "amt": 1500.0
+    },
+    {
+     "n": "Micron",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Ali Rabe",
+   "office": "State Senate",
+   "district": "16",
+   "committee": "Ali for Idaho",
+   "committee_id": "415",
+   "party": "Democratic",
+   "total": 5623.58,
+   "n_contrib": 50,
+   "by_type": {
+    "individuals": 3123.58,
+    "pacs_orgs": 2500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Automobile Dealers Assn AUTOPAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Coeur d'Alene Tribe",
+     "amt": 500.0
+    },
+    {
+     "n": "St. Luke's Health Plan",
+     "amt": 500.0
+    },
+    {
+     "n": "Micron Technology",
+     "amt": 500.0
+    },
+    {
+     "n": "Maverik",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Geoffrey Surbeck",
+   "office": "State Senate",
+   "district": "16",
+   "committee": "Surbeck for Senate",
+   "committee_id": "4139",
+   "party": "Republican",
+   "total": 1765.82,
+   "n_contrib": 7,
+   "by_type": {
+    "individuals": 965.82,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 800.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Carrie Semmelroth",
+   "office": "State Senate",
+   "district": "17",
+   "committee": "Carrie for Idaho",
+   "committee_id": "403",
+   "party": "Democratic",
+   "total": 17100.0,
+   "n_contrib": 68,
+   "by_type": {
+    "individuals": 4250.0,
+    "pacs_orgs": 12350.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 500.0
+   },
+   "top_groups": [
+    {
+     "n": "Micron Technology",
+     "amt": 1500.0
+    },
+    {
+     "n": "Idaho Credit Union Legislative Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "St. Luke's Health Plan",
+     "amt": 750.0
+    },
+    {
+     "n": "Coeur d'Alene Tribe",
+     "amt": 750.0
+    },
+    {
+     "n": "Idaho Automotive Dealers Assoc., Inc.",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Janie Ward-Engelking",
+   "office": "State Senate",
+   "district": "18",
+   "committee": "War-Engelking for Senate",
+   "committee_id": "111",
+   "party": "Democratic",
+   "total": 35180.0,
+   "n_contrib": 102,
+   "by_type": {
+    "individuals": 13580.0,
+    "pacs_orgs": 21600.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "United Heritage PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Micron Technology",
+     "amt": 2000.0
+    },
+    {
+     "n": "Idaho Farm Bureau Federation PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "IDAHO ASSOCIATION OF REALTORS INC",
+     "amt": 1000.0
+    },
+    {
+     "n": "PFFI PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Melissa Wintrow",
+   "office": "State Senate",
+   "district": "19",
+   "committee": "Wintrow for Idaho Senate",
+   "committee_id": "45",
+   "party": "Democratic",
+   "total": 102874.0,
+   "n_contrib": 936,
+   "by_type": {
+    "individuals": 75124.0,
+    "pacs_orgs": 26800.0,
+    "party": 950.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Coeur d'Alene Tribe",
+     "amt": 2000.0
+    },
+    {
+     "n": "Micron Technology, Inc",
+     "amt": 1000.0
+    },
+    {
+     "n": "PacificSource",
+     "amt": 1000.0
+    },
+    {
+     "n": "United Heritage PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "United Health",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Melissa Christian",
+   "office": "State Senate",
+   "district": "19",
+   "committee": "Melissa Senate19",
+   "committee_id": "3747",
+   "party": "Republican",
+   "total": 1613.78,
+   "n_contrib": 10,
+   "by_type": {
+    "individuals": 769.0,
+    "pacs_orgs": 250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 594.78
+   },
+   "top_groups": [
+    {
+     "n": "Ada County Republican Women's Club",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Josh Keyser",
+   "office": "State Senate",
+   "district": "20",
+   "committee": "Josh Keyser for Idaho",
+   "committee_id": "514",
+   "party": "Republican",
+   "total": 51870.0,
+   "n_contrib": 107,
+   "by_type": {
+    "individuals": 17170.0,
+    "pacs_orgs": 29050.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 5650.0
+   },
+   "top_groups": [
+    {
+     "n": "Senate Republican PAC of Idaho",
+     "amt": 2000.0
+    },
+    {
+     "n": "Micron Technology, Inc.",
+     "amt": 1500.0
+    },
+    {
+     "n": "St. Luke's Health Plan, Inc.",
+     "amt": 1250.0
+    },
+    {
+     "n": "Tree Top Ranches LP",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho REALTORS PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Pam Wilson",
+   "office": "State Senate",
+   "district": "20",
+   "committee": "Pam Wilson for Senate",
+   "committee_id": "3673",
+   "party": "Democratic",
+   "total": 24163.65,
+   "n_contrib": 224,
+   "by_type": {
+    "individuals": 20301.65,
+    "pacs_orgs": 3300.0,
+    "party": 200.0,
+    "self": 0.0,
+    "other": 362.0
+   },
+   "top_groups": [
+    {
+     "n": "Gem State Victory Fund",
+     "amt": 1250.0
+    },
+    {
+     "n": "Healthcare Matters PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Democratic Legislative Campaign Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "District 19 Democrats",
+     "amt": 200.0
+    },
+    {
+     "n": "SW Idaho NOW PAC",
+     "amt": 50.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Russell Spencer",
+   "office": "State Senate",
+   "district": "20",
+   "committee": "Russ4Idaho",
+   "committee_id": "2775",
+   "party": "Republican",
+   "total": 23584.0,
+   "n_contrib": 128,
+   "by_type": {
+    "individuals": 17284.0,
+    "pacs_orgs": 6300.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Tree Top Ranches LP",
+     "amt": 1000.0
+    },
+    {
+     "n": "Leading Idaho PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Leadership for Idaho PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idahos Future PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Dairy Industry PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jacob Ball",
+   "office": "State Senate",
+   "district": "20",
+   "committee": "Jake Ball for Idaho",
+   "committee_id": "3046",
+   "party": "Republican",
+   "total": 22316.96,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 600.0,
+    "pacs_orgs": 1000.0,
+    "party": 0.0,
+    "self": 20716.96,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "PJM Consulting Group LLC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Richard Marsh",
+   "office": "State Senate",
+   "district": "20",
+   "committee": "Richard Marsh for Idaho",
+   "committee_id": "3748",
+   "party": "Republican",
+   "total": 12263.27,
+   "n_contrib": 27,
+   "by_type": {
+    "individuals": 12263.27,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Treg Bernt",
+   "office": "State Senate",
+   "district": "21",
+   "committee": "Bernt for Idaho",
+   "committee_id": "272",
+   "party": "Republican",
+   "total": 84234.94,
+   "n_contrib": 140,
+   "by_type": {
+    "individuals": 12123.7,
+    "pacs_orgs": 69014.28,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 3096.96
+   },
+   "top_groups": [
+    {
+     "n": "JR Simplot Company",
+     "amt": 2000.0
+    },
+    {
+     "n": "ICULAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "IBWDA PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Republic Services",
+     "amt": 1500.0
+    },
+    {
+     "n": "Coeur D'Alene Tribe",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Brenda Quick",
+   "office": "State Senate",
+   "district": "21",
+   "committee": "Brenda H. Quick for State Senate",
+   "committee_id": "3722",
+   "party": "Democratic",
+   "total": 5.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 5.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Lori Den Hartog",
+   "office": "State Senate",
+   "district": "22",
+   "committee": "Lori Den Hartog for Senate",
+   "committee_id": "62",
+   "party": "Republican",
+   "total": 108272.56,
+   "n_contrib": 176,
+   "by_type": {
+    "individuals": 6443.62,
+    "pacs_orgs": 97750.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 4078.94
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Power",
+     "amt": 2000.0
+    },
+    {
+     "n": "Altria Client Services",
+     "amt": 2000.0
+    },
+    {
+     "n": "Idaho REALTORS PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "ICULAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Senate Republican PAC of Idaho",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Karlie Easley",
+   "office": "State Senate",
+   "district": "22",
+   "committee": "Karlie For Idaho",
+   "committee_id": "3733",
+   "party": "Democratic",
+   "total": 21552.61,
+   "n_contrib": 258,
+   "by_type": {
+    "individuals": 19627.61,
+    "pacs_orgs": 1375.0,
+    "party": 450.0,
+    "self": 0.0,
+    "other": 100.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Democratic Legislative Campaign Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Gem State Victory Fund",
+     "amt": 250.0
+    },
+    {
+     "n": "District 17 Democrats",
+     "amt": 250.0
+    },
+    {
+     "n": "District 19 Democrats",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Todd Lakey",
+   "office": "State Senate",
+   "district": "23",
+   "committee": "Lakey for Senate",
+   "committee_id": "194",
+   "party": "Republican",
+   "total": 40400.0,
+   "n_contrib": 67,
+   "by_type": {
+    "individuals": 2100.0,
+    "pacs_orgs": 38300.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho REALTORS PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "UHFG Insurance Political Action Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "Coeur d'Alene Tribue",
+     "amt": 1500.0
+    },
+    {
+     "n": "Idaho Power Company",
+     "amt": 1500.0
+    },
+    {
+     "n": "PMI US Corporate Services",
+     "amt": 1250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Brent Reinke",
+   "office": "State Senate",
+   "district": "24",
+   "committee": "Reinke for Idaho",
+   "committee_id": "2911",
+   "party": "Republican",
+   "total": 101668.63,
+   "n_contrib": 238,
+   "by_type": {
+    "individuals": 52949.63,
+    "pacs_orgs": 45475.0,
+    "party": 2000.0,
+    "self": 0.0,
+    "other": 1244.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Land Fund",
+     "amt": 2000.0
+    },
+    {
+     "n": "Idaho Farm Bureau Federation Political Action Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "Idaho Power Company",
+     "amt": 1500.0
+    },
+    {
+     "n": "Valley Food Service, Inc.",
+     "amt": 1500.0
+    },
+    {
+     "n": "S R S G A INC.",
+     "amt": 1250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Glenneda Zuiderveld",
+   "office": "State Senate",
+   "district": "24",
+   "committee": "Glenneda Zuiderveld for Idaho State Senate",
+   "committee_id": "122",
+   "party": "Republican",
+   "total": 59862.09,
+   "n_contrib": 225,
+   "by_type": {
+    "individuals": 52562.09,
+    "pacs_orgs": 6100.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1200.0
+   },
+   "top_groups": [
+    {
+     "n": "SMC Properties LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Gellert",
+     "amt": 1000.0
+    },
+    {
+     "n": "Agri-Stor Management, Inc",
+     "amt": 1000.0
+    },
+    {
+     "n": "Rhino Hunters of the Inland Northwest",
+     "amt": 750.0
+    },
+    {
+     "n": "ID Family PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Mary Durfee",
+   "office": "State Senate",
+   "district": "24",
+   "committee": "Durfee for Senate",
+   "committee_id": "3752",
+   "party": "Democratic",
+   "total": 615.0,
+   "n_contrib": 9,
+   "by_type": {
+    "individuals": 315.0,
+    "pacs_orgs": 0.0,
+    "party": 300.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Twin Falls County Democratic Central Committee",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Casey Swensen",
+   "office": "State Senate",
+   "district": "25",
+   "committee": "Casey for Idaho",
+   "committee_id": "2910",
+   "party": "Republican",
+   "total": 62026.0,
+   "n_contrib": 119,
+   "by_type": {
+    "individuals": 23196.0,
+    "pacs_orgs": 36830.0,
+    "party": 1000.0,
+    "self": 0.0,
+    "other": 1000.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Land Fund",
+     "amt": 2000.0
+    },
+    {
+     "n": "Idaho Farm Bureau Federation Political Action Committee",
+     "amt": 1500.0
+    },
+    {
+     "n": "Idaho Power Company",
+     "amt": 1500.0
+    },
+    {
+     "n": "Idaho Hospital Association PAC",
+     "amt": 1250.0
+    },
+    {
+     "n": "SRSGA INC",
+     "amt": 1250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Joshua Kohl",
+   "office": "State Senate",
+   "district": "25",
+   "committee": "Josh Kohl for Senate",
+   "committee_id": "201",
+   "party": "Republican",
+   "total": 33750.0,
+   "n_contrib": 101,
+   "by_type": {
+    "individuals": 26288.0,
+    "pacs_orgs": 3750.0,
+    "party": 0.0,
+    "self": 212.0,
+    "other": 3500.0
+   },
+   "top_groups": [
+    {
+     "n": "Senate Republican PAC of Idaho",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Summit PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "MVLA PAC, inc.",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Automobile Dealers Assn AUTOPAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Wesley 'Lane' Startin",
+   "office": "State Senate",
+   "district": "25",
+   "committee": "W. Lane Startin for Idaho",
+   "committee_id": "834",
+   "party": "Democratic",
+   "total": 3702.84,
+   "n_contrib": 38,
+   "by_type": {
+    "individuals": 2987.84,
+    "pacs_orgs": 0.0,
+    "party": 465.0,
+    "self": 250.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Twin Falls County Democratic Central Committee",
+     "amt": 465.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Linda Wright Hartgen",
+   "office": "State Senate",
+   "district": "25",
+   "committee": "COMMITTEE TO ELECT LINDA WRIGHT HARTGEN",
+   "committee_id": "256",
+   "party": "Republican",
+   "total": 561.74,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 561.74,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Ron Taylor",
+   "office": "State Senate",
+   "district": "26",
+   "committee": "Ron Taylor for Senate",
+   "committee_id": "133",
+   "party": "Democratic",
+   "total": 60328.44,
+   "n_contrib": 198,
+   "by_type": {
+    "individuals": 29864.44,
+    "pacs_orgs": 19464.0,
+    "party": 6000.0,
+    "self": 0.0,
+    "other": 5000.0
+   },
+   "top_groups": [
+    {
+     "n": "Blaine County Democratic Central Committee",
+     "amt": 3000.0
+    },
+    {
+     "n": "Idaho Democratic Legislative Campaign Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "Jerome District Democrat Party",
+     "amt": 2000.0
+    },
+    {
+     "n": "Professional Firefighters of Idaho Political Action Committee",
+     "amt": 1500.0
+    },
+    {
+     "n": "Idaho State AFL-CIO State PAC",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Bryan Hyde",
+   "office": "State Senate",
+   "district": "26",
+   "committee": "Bryan Hyde for Senate",
+   "committee_id": "3740",
+   "party": "Republican",
+   "total": 27868.6,
+   "n_contrib": 78,
+   "by_type": {
+    "individuals": 17244.6,
+    "pacs_orgs": 2375.0,
+    "party": 5000.0,
+    "self": 0.0,
+    "other": 3249.0
+   },
+   "top_groups": [
+    {
+     "n": "Blaine County Republican Central Committee",
+     "amt": 4000.0
+    },
+    {
+     "n": "Lincoln County Republican Central Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "SMC Properties",
+     "amt": 1000.0
+    },
+    {
+     "n": "James P. Hughes D.D.S business account",
+     "amt": 1000.0
+    },
+    {
+     "n": "Confidential Solutions",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Shaila Tate",
+   "office": "State Senate",
+   "district": "26",
+   "committee": "Tate, Shaila",
+   "committee_id": "3583",
+   "party": "Unaffiliated",
+   "total": 2606.53,
+   "n_contrib": 19,
+   "by_type": {
+    "individuals": 2606.53,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Kelly Anthon",
+   "office": "State Senate",
+   "district": "27",
+   "committee": "Kelly Anthon for Idaho",
+   "committee_id": "209",
+   "party": "Republican",
+   "total": 113772.13,
+   "n_contrib": 174,
+   "by_type": {
+    "individuals": 15422.13,
+    "pacs_orgs": 97850.0,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Moss Farms Operations LLC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Amalgamated Sugar Company PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "ICULAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "United Heritage Insurance",
+     "amt": 2000.0
+    },
+    {
+     "n": "Coeur D'Alene Tribe",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Margo Saunders",
+   "office": "State Senate",
+   "district": "27",
+   "committee": "Saunders, Margo",
+   "committee_id": "3717",
+   "party": "Democratic",
+   "total": 665.09,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 665.09,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Jim Guthrie",
+   "office": "State Senate",
+   "district": "28",
+   "committee": "Guthrie for Idaho",
+   "committee_id": "326",
+   "party": "Republican",
+   "total": 149251.29,
+   "n_contrib": 238,
+   "by_type": {
+    "individuals": 36201.29,
+    "pacs_orgs": 107800.0,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 4750.0
+   },
+   "top_groups": [
+    {
+     "n": "J. R. Simplot Company",
+     "amt": 2000.0
+    },
+    {
+     "n": "Idaho Power",
+     "amt": 2000.0
+    },
+    {
+     "n": "Coeur 'Alene Tribe",
+     "amt": 2000.0
+    },
+    {
+     "n": "Altria Client Services",
+     "amt": 2000.0
+    },
+    {
+     "n": "Idaho Farm Bureau Federation Political Action Committee",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "David Worley",
+   "office": "State Senate",
+   "district": "28",
+   "committee": "David Worley for State Senate",
+   "committee_id": "606",
+   "party": "Republican",
+   "total": 59617.68,
+   "n_contrib": 224,
+   "by_type": {
+    "individuals": 45959.43,
+    "pacs_orgs": 11399.98,
+    "party": 0.0,
+    "self": 1758.27,
+    "other": 500.0
+   },
+   "top_groups": [
+    {
+     "n": "Patriot Strategies",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Summit PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "SMC Properties, LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Maple Street Sit N Sleep",
+     "amt": 1000.0
+    },
+    {
+     "n": "Smith, Driscoll & Associates, PLLC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Mandy Peace",
+   "office": "State Senate",
+   "district": "28",
+   "committee": "Peace for Idaho",
+   "committee_id": "3788",
+   "party": "Democratic",
+   "total": 6979.83,
+   "n_contrib": 24,
+   "by_type": {
+    "individuals": 1468.02,
+    "pacs_orgs": 500.0,
+    "party": 5005.45,
+    "self": 0.0,
+    "other": 6.36
+   },
+   "top_groups": [
+    {
+     "n": "Bannock County Democratic Central Committee",
+     "amt": 4000.0
+    },
+    {
+     "n": "POWER COUNTY DEMOCRATS",
+     "amt": 1005.45
+    },
+    {
+     "n": "Idaho Democratic Legislative Campaign Committee",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "James Ruchti",
+   "office": "State Senate",
+   "district": "29",
+   "committee": "Committee to Elect James Ruchti",
+   "committee_id": "230",
+   "party": "Democratic",
+   "total": 150597.38,
+   "n_contrib": 689,
+   "by_type": {
+    "individuals": 90247.38,
+    "pacs_orgs": 45350.0,
+    "party": 4500.0,
+    "self": 1000.0,
+    "other": 9500.0
+   },
+   "top_groups": [
+    {
+     "n": "Bannock County Democratic Central Committee",
+     "amt": 4000.0
+    },
+    {
+     "n": "MICRON TECHNOLOGY, INC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Idaho State AFL-CIO State PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Pocatello Firefighters PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Professional Firefighters of Idaho Political Action Committee",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "John Crowder",
+   "office": "State Senate",
+   "district": "29",
+   "committee": "Crowder, John",
+   "committee_id": "2337",
+   "party": "Republican",
+   "total": 46607.81,
+   "n_contrib": 221,
+   "by_type": {
+    "individuals": 38996.22,
+    "pacs_orgs": 2532.0,
+    "party": 1500.0,
+    "self": 0.0,
+    "other": 3579.59
+   },
+   "top_groups": [
+    {
+     "n": "Bannock County Republican Central Committee",
+     "amt": 1500.0
+    },
+    {
+     "n": "M&K Trucking, LLC",
+     "amt": 275.0
+    },
+    {
+     "n": "Defend Liberty Idaho",
+     "amt": 157.0
+    },
+    {
+     "n": "Madison County Republican Women",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Julie VanOrden",
+   "office": "State Senate",
+   "district": "30",
+   "committee": "VanOrden, Julie",
+   "committee_id": "66",
+   "party": "Republican",
+   "total": 78700.0,
+   "n_contrib": 145,
+   "by_type": {
+    "individuals": 12300.0,
+    "pacs_orgs": 63400.0,
+    "party": 250.0,
+    "self": 0.0,
+    "other": 2750.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho REALTORS PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "PacificSource",
+     "amt": 2000.0
+    },
+    {
+     "n": "Elevance Health Inc",
+     "amt": 2000.0
+    },
+    {
+     "n": "Senate Republican PAC of Idaho",
+     "amt": 2000.0
+    },
+    {
+     "n": "Idaho Farm Bureau Federation Political Action Committee",
+     "amt": 1750.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Ethan Neff",
+   "office": "State Senate",
+   "district": "30",
+   "committee": "Neff 4 Idaho",
+   "committee_id": "3727",
+   "party": "Republican",
+   "total": 15031.23,
+   "n_contrib": 45,
+   "by_type": {
+    "individuals": 8705.33,
+    "pacs_orgs": 4400.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1925.9
+   },
+   "top_groups": [
+    {
+     "n": "Lincoln Land Company",
+     "amt": 1000.0
+    },
+    {
+     "n": "SMC Properties, LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Alpine Engineering",
+     "amt": 1000.0
+    },
+    {
+     "n": "Rhino Hunters of the Inland Northwest",
+     "amt": 1000.0
+    },
+    {
+     "n": "Butte County Rep. Central Committee",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Joni Sorensen",
+   "office": "State Senate",
+   "district": "30",
+   "committee": "Joni For Idaho",
+   "committee_id": "3726",
+   "party": "Democratic",
+   "total": 1057.85,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 1057.85,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Van Burtenshaw",
+   "office": "State Senate",
+   "district": "31",
+   "committee": "Burtenshaw for Senate",
+   "committee_id": "315",
+   "party": "Republican",
+   "total": 31375.0,
+   "n_contrib": 56,
+   "by_type": {
+    "individuals": 2350.0,
+    "pacs_orgs": 27450.0,
+    "party": 1000.0,
+    "self": 0.0,
+    "other": 575.0
+   },
+   "top_groups": [
+    {
+     "n": "MICRON",
+     "amt": 1500.0
+    },
+    {
+     "n": "Idaho Farm Bureau Federation Political Action Committee",
+     "amt": 1500.0
+    },
+    {
+     "n": "Idaho Automobile Dealers Assn AUTOPAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Dairy Industry PAC, Inc.",
+     "amt": 1000.0
+    },
+    {
+     "n": "Delamar Mining Company",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kevin Gerrard",
+   "office": "State Senate",
+   "district": "31",
+   "committee": "Kevin for Idaho",
+   "committee_id": "3751",
+   "party": "Democratic",
+   "total": 1990.32,
+   "n_contrib": 15,
+   "by_type": {
+    "individuals": 854.32,
+    "pacs_orgs": 936.0,
+    "party": 0.0,
+    "self": 100.0,
+    "other": 100.0
+   },
+   "top_groups": [
+    {
+     "n": "StockBoy Services",
+     "amt": 936.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kevin Cook",
+   "office": "State Senate",
+   "district": "32",
+   "committee": "Kevin Cook for Idaho",
+   "committee_id": "188",
+   "party": "Republican",
+   "total": 31944.61,
+   "n_contrib": 59,
+   "by_type": {
+    "individuals": 1009.41,
+    "pacs_orgs": 28185.2,
+    "party": 2000.0,
+    "self": 0.0,
+    "other": 750.0
+   },
+   "top_groups": [
+    {
+     "n": "Bonneville County Republican Central Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "Micron Technology, Inc.",
+     "amt": 1500.0
+    },
+    {
+     "n": "United Heritage UHFG Insurance Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Dairy Industry PAC, Inc",
+     "amt": 1000.0
+    },
+    {
+     "n": "Richard and Peggy Larsen Farms",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Konnor Whitfield",
+   "office": "State Senate",
+   "district": "32",
+   "committee": "Konnor for Idaho",
+   "committee_id": "3741",
+   "party": "Democratic",
+   "total": 30.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 30.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "David 'Dave' Lent",
+   "office": "State Senate",
+   "district": "33",
+   "committee": "Lent for Idaho",
+   "committee_id": "516",
+   "party": "Republican",
+   "total": 14550.0,
+   "n_contrib": 21,
+   "by_type": {
+    "individuals": 2050.0,
+    "pacs_orgs": 10500.0,
+    "party": 2000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Bonneville County Republican Central Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "Micron Technology, Inc.",
+     "amt": 1500.0
+    },
+    {
+     "n": "ICULAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Charter School PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho REALTORS PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Janice Brown",
+   "office": "State Senate",
+   "district": "33",
+   "committee": "Jan Brown for Idaho Senate",
+   "committee_id": "3750",
+   "party": "Democratic",
+   "total": 13252.58,
+   "n_contrib": 93,
+   "by_type": {
+    "individuals": 10932.58,
+    "pacs_orgs": 820.0,
+    "party": 1500.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Bonneville County Democratic Central Committee",
+     "amt": 1500.0
+    },
+    {
+     "n": "StockBoy Services",
+     "amt": 720.0
+    },
+    {
+     "n": "Planned Parenthood Votes Idaho PAC",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Douglas Ricks",
+   "office": "State Senate",
+   "district": "34",
+   "committee": "Ricks for Idaho",
+   "committee_id": "426",
+   "party": "Republican",
+   "total": 28925.0,
+   "n_contrib": 53,
+   "by_type": {
+    "individuals": 2775.0,
+    "pacs_orgs": 26150.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Micron Technology, Inc.",
+     "amt": 1500.0
+    },
+    {
+     "n": "Idaho Farm Bureau Federation Political Action Committee",
+     "amt": 1500.0
+    },
+    {
+     "n": "Motorola Solutions, Inc. Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Coeur d'Alene Tribe",
+     "amt": 1000.0
+    },
+    {
+     "n": "Altria Client Services LLC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Ethan Sanford",
+   "office": "State Senate",
+   "district": "34",
+   "committee": "Ethan4Idaho",
+   "committee_id": "2576",
+   "party": "Democratic",
+   "total": 2463.9,
+   "n_contrib": 40,
+   "by_type": {
+    "individuals": 2152.4,
+    "pacs_orgs": 0.0,
+    "party": 200.0,
+    "self": 111.5,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Madison County Democrats",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Mark Harris",
+   "office": "State Senate",
+   "district": "35",
+   "committee": "Mark Harris for Senate",
+   "committee_id": "189",
+   "party": "Republican",
+   "total": 71863.03,
+   "n_contrib": 116,
+   "by_type": {
+    "individuals": 2950.0,
+    "pacs_orgs": 65663.03,
+    "party": 2500.0,
+    "self": 0.0,
+    "other": 750.0
+   },
+   "top_groups": [
+    {
+     "n": "Bonneville County Republican Central Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "Idaho Farm Bureau Federation Political Action Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "SRSGA",
+     "amt": 1500.0
+    },
+    {
+     "n": "Micron Technology Inc.",
+     "amt": 1500.0
+    },
+    {
+     "n": "Coeur d'Alene Tribe",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Martha Rotz-Kilhefner",
+   "office": "State Senate",
+   "district": "35",
+   "committee": "Marty for Idaho",
+   "committee_id": "3771",
+   "party": "Democratic",
+   "total": 7407.73,
+   "n_contrib": 38,
+   "by_type": {
+    "individuals": 4407.73,
+    "pacs_orgs": 0.0,
+    "party": 3000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Bannock County Democratic Central Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "Bonneville County Democratic Central Committee",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Douglas Toomer",
+   "office": "State Senate",
+   "district": "35",
+   "committee": "Toomer, Douglas",
+   "committee_id": "187",
+   "party": "Republican",
+   "total": 6353.36,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 6353.36,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Mark Sauter",
+   "office": "State House",
+   "district": "1",
+   "committee": "Campaign for Mark Sauter",
+   "committee_id": "368",
+   "party": "Republican",
+   "total": 74755.8,
+   "n_contrib": 141,
+   "by_type": {
+    "individuals": 32605.8,
+    "pacs_orgs": 41650.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 500.0
+   },
+   "top_groups": [
+    {
+     "n": "Richard And Peggy Larsen Farms",
+     "amt": 2000.0
+    },
+    {
+     "n": "Idaho Power Co",
+     "amt": 1000.0
+    },
+    {
+     "n": "R&S Properties",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho AGC State Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Professional Firefighters of Idaho Political Action Committee",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Cornel Rasor",
+   "office": "State House",
+   "district": "1",
+   "committee": "Cornel for Idaho",
+   "committee_id": "118",
+   "party": "Republican",
+   "total": 43373.57,
+   "n_contrib": 163,
+   "by_type": {
+    "individuals": 26677.0,
+    "pacs_orgs": 15000.0,
+    "party": 0.0,
+    "self": 446.57,
+    "other": 1250.0
+   },
+   "top_groups": [
+    {
+     "n": "Rhino Hunters of the Inland Northwest",
+     "amt": 2000.0
+    },
+    {
+     "n": "Idaho Summit PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "SMC Properties LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Avista Corp",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Freedom Caucus PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jane Sauter",
+   "office": "State House",
+   "district": "1",
+   "committee": "Jane Sauter for Idaho",
+   "committee_id": "705",
+   "party": "Republican",
+   "total": 36969.82,
+   "n_contrib": 186,
+   "by_type": {
+    "individuals": 22720.59,
+    "pacs_orgs": 7973.6,
+    "party": 0.0,
+    "self": 4950.0,
+    "other": 1325.63
+   },
+   "top_groups": [
+    {
+     "n": "Rhino Hunters of the Inland Northwest",
+     "amt": 2000.0
+    },
+    {
+     "n": "Pend Orielle Shores Resort",
+     "amt": 1495.0
+    },
+    {
+     "n": "Reynolds American Inc.",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Summit PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Giannini Properties",
+     "amt": 978.6
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kathryn Larson",
+   "office": "State House",
+   "district": "1",
+   "committee": "Kathryn Larson for Idaho",
+   "committee_id": "270",
+   "party": "Unaffiliated",
+   "total": 29156.99,
+   "n_contrib": 213,
+   "by_type": {
+    "individuals": 25931.99,
+    "pacs_orgs": 3225.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "North Idaho Working Families",
+     "amt": 1000.0
+    },
+    {
+     "n": "Cost And Capital Partners LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Hospital Association PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boundry County Fair Board",
+     "amt": 75.0
+    },
+    {
+     "n": "Dynomite Properties",
+     "amt": 50.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Charles Lowman",
+   "office": "State House",
+   "district": "1",
+   "committee": "Chuck Lowman for Idaho House of Representatives",
+   "committee_id": "419",
+   "party": "Republican",
+   "total": 23922.0,
+   "n_contrib": 58,
+   "by_type": {
+    "individuals": 13622.0,
+    "pacs_orgs": 10300.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Linton Forest Resources LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Forest Group",
+     "amt": 1000.0
+    },
+    {
+     "n": "PAC for Public Lands",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Power Company",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Cooperative Utilities Association PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Karen Matthee",
+   "office": "State House",
+   "district": "1",
+   "committee": "Karen Matthee For Idaho",
+   "committee_id": "268",
+   "party": "Democratic",
+   "total": 10688.29,
+   "n_contrib": 45,
+   "by_type": {
+    "individuals": 7988.29,
+    "pacs_orgs": 700.0,
+    "party": 2000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Bonner County Democratic Central Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "Political Action Committee for Education",
+     "amt": 500.0
+    },
+    {
+     "n": "Boundary County Democrats Central Committee",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Dale Hawkins",
+   "office": "State House",
+   "district": "2",
+   "committee": "DaleHawkinsForIdaho",
+   "committee_id": "166",
+   "party": "Republican",
+   "total": 35695.0,
+   "n_contrib": 55,
+   "by_type": {
+    "individuals": 12820.0,
+    "pacs_orgs": 14700.0,
+    "party": 7500.0,
+    "self": 0.0,
+    "other": 675.0
+   },
+   "top_groups": [
+    {
+     "n": "Benewah County Republican Central Committee",
+     "amt": 3500.0
+    },
+    {
+     "n": "Shoshone County Republican Central Committee",
+     "amt": 3000.0
+    },
+    {
+     "n": "Rhino Hunters of the Inland Northwest",
+     "amt": 2000.0
+    },
+    {
+     "n": "Avista Corp",
+     "amt": 1500.0
+    },
+    {
+     "n": "Clearwater County Republican Central Committee",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Heather Scott",
+   "office": "State House",
+   "district": "2",
+   "committee": "Heather Scott",
+   "committee_id": "65",
+   "party": "Republican",
+   "total": 25005.0,
+   "n_contrib": 138,
+   "by_type": {
+    "individuals": 12455.0,
+    "pacs_orgs": 6700.0,
+    "party": 5500.0,
+    "self": 0.0,
+    "other": 350.0
+   },
+   "top_groups": [
+    {
+     "n": "Shoshone County Republican Central Committee",
+     "amt": 3000.0
+    },
+    {
+     "n": "Rhino Hunters of the Inland Northwest",
+     "amt": 2000.0
+    },
+    {
+     "n": "Benewah County Republican Central Committee",
+     "amt": 1500.0
+    },
+    {
+     "n": "Clearwater County Republican Central Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Winning for Idaho",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Sabine Krier",
+   "office": "State House",
+   "district": "2",
+   "committee": "Sabine For Idaho",
+   "committee_id": "3668",
+   "party": "Democratic",
+   "total": 5854.0,
+   "n_contrib": 62,
+   "by_type": {
+    "individuals": 3954.0,
+    "pacs_orgs": 650.0,
+    "party": 1250.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Kootenai County Democratic Central Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Clearwater County Democratic Central Committee",
+     "amt": 250.0
+    },
+    {
+     "n": "Benewah County Democrats",
+     "amt": 200.0
+    },
+    {
+     "n": "Shoshone County Democratic Central Committee",
+     "amt": 200.0
+    },
+    {
+     "n": "Kootenai Democratic Women's Association",
+     "amt": 50.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Birgid Niedenzu",
+   "office": "State House",
+   "district": "2",
+   "committee": "Niedenzu, Birgid",
+   "committee_id": "3787",
+   "party": "Democratic",
+   "total": 2716.0,
+   "n_contrib": 23,
+   "by_type": {
+    "individuals": 866.0,
+    "pacs_orgs": 400.0,
+    "party": 1450.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Kootenai County Democratic Central Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Clearwater County Democratic Central Committee",
+     "amt": 250.0
+    },
+    {
+     "n": "Benewah County Democrats",
+     "amt": 200.0
+    },
+    {
+     "n": "Shoshone County Democratic Central Committee",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Todd Perry",
+   "office": "State House",
+   "district": "2",
+   "committee": "Todd Perry Reasonable District 2",
+   "committee_id": "3828",
+   "party": "Republican",
+   "total": 1600.0,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 600.0,
+    "pacs_orgs": 1000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Farm Bureau Federation Political Action Committee",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jordan Redman",
+   "office": "State House",
+   "district": "3",
+   "committee": "Jordan Redman",
+   "committee_id": "179",
+   "party": "Republican",
+   "total": 40850.0,
+   "n_contrib": 62,
+   "by_type": {
+    "individuals": 5550.0,
+    "pacs_orgs": 35300.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "UHFG Insurance Political Action Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "Idaho Health Care Association PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Elevance Health, INC.",
+     "amt": 2000.0
+    },
+    {
+     "n": "Altria Client Services LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Coeur d'Alene Tribe",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Vito Barbieri",
+   "office": "State House",
+   "district": "3",
+   "committee": "Campaign to Elect Vito Barbieri",
+   "committee_id": "149",
+   "party": "Republican",
+   "total": 24500.0,
+   "n_contrib": 54,
+   "by_type": {
+    "individuals": 200.0,
+    "pacs_orgs": 23850.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 450.0
+   },
+   "top_groups": [
+    {
+     "n": "Avista Corp",
+     "amt": 2000.0
+    },
+    {
+     "n": "Idaho REALTORS PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "PMI Global Services Inc.",
+     "amt": 1000.0
+    },
+    {
+     "n": "Maverik, Inc.",
+     "amt": 1000.0
+    },
+    {
+     "n": "Winning for Idaho",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Melissa Mateer",
+   "office": "State House",
+   "district": "3",
+   "committee": "Mateer for Idaho",
+   "committee_id": "3627",
+   "party": "Democratic",
+   "total": 12425.64,
+   "n_contrib": 88,
+   "by_type": {
+    "individuals": 10600.64,
+    "pacs_orgs": 325.0,
+    "party": 1500.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Kootenai County Democratic Central Committee",
+     "amt": 1500.0
+    },
+    {
+     "n": "Gem State Victory Fund",
+     "amt": 250.0
+    },
+    {
+     "n": "Kootenai Democrat Women Association",
+     "amt": 75.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Eric Seeley",
+   "office": "State House",
+   "district": "3",
+   "committee": "Seeley, Eric",
+   "committee_id": "3754",
+   "party": "Republican",
+   "total": 800.0,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 200.0,
+    "pacs_orgs": 600.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Triglotta",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Christa Hazel",
+   "office": "State House",
+   "district": "4",
+   "committee": "Christa Hazel For CDA",
+   "committee_id": "3779",
+   "party": "Republican",
+   "total": 46838.44,
+   "n_contrib": 128,
+   "by_type": {
+    "individuals": 32788.44,
+    "pacs_orgs": 14050.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho State AFL-CIO State PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Farm Bureau Federation Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Dairy Industry PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Committee on Hospitality & Sports",
+     "amt": 1000.0
+    },
+    {
+     "n": "Mickelson Farms",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Elaine Price",
+   "office": "State House",
+   "district": "4",
+   "committee": "Price, Elaine",
+   "committee_id": "97",
+   "party": "Republican",
+   "total": 35088.0,
+   "n_contrib": 74,
+   "by_type": {
+    "individuals": 12809.0,
+    "pacs_orgs": 19179.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 3100.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Summit PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "RHINO PAC",
+     "amt": 1750.0
+    },
+    {
+     "n": "Avista Corp.",
+     "amt": 1500.0
+    },
+    {
+     "n": "Idaho House Republican Caucus",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Freedom Caucus PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Aaron Hayes",
+   "office": "State House",
+   "district": "4",
+   "committee": "Committee to Elect Aaron Hayes to Idaho House Seat 4B",
+   "committee_id": "3659",
+   "party": "Democratic",
+   "total": 12708.38,
+   "n_contrib": 106,
+   "by_type": {
+    "individuals": 11208.38,
+    "pacs_orgs": 0.0,
+    "party": 1500.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Kootenai County Democratic Central Committee",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Joe Alfieri",
+   "office": "State House",
+   "district": "4",
+   "committee": "Joe For Idaho",
+   "committee_id": "259",
+   "party": "Republican",
+   "total": 5150.0,
+   "n_contrib": 12,
+   "by_type": {
+    "individuals": 1500.0,
+    "pacs_orgs": 3650.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Winning for Idaho",
+     "amt": 500.0
+    },
+    {
+     "n": "Maverik, Inc",
+     "amt": 500.0
+    },
+    {
+     "n": "Avista Corp.",
+     "amt": 500.0
+    },
+    {
+     "n": "Kalshi Inc.",
+     "amt": 500.0
+    },
+    {
+     "n": "IBWDA PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Maxwell McSwain",
+   "office": "State House",
+   "district": "4",
+   "committee": "Maxwell McSwain for Coeur d'Alene",
+   "committee_id": "3730",
+   "party": "Democratic",
+   "total": 4298.11,
+   "n_contrib": 46,
+   "by_type": {
+    "individuals": 2798.11,
+    "pacs_orgs": 0.0,
+    "party": 1500.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Kootenai County Democratic Central Committee",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Paula Marano",
+   "office": "State House",
+   "district": "4",
+   "committee": "Paula Marano for Idaho",
+   "committee_id": "765",
+   "party": "Democratic",
+   "total": 45.66,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 45.66,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Ronald Mendive",
+   "office": "State House",
+   "district": "5",
+   "committee": "Mendive4Idaho",
+   "committee_id": "221",
+   "party": "Republican",
+   "total": 11400.0,
+   "n_contrib": 27,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 11400.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Farm Bureau Federation",
+     "amt": 1500.0
+    },
+    {
+     "n": "Delamar Mining Co.",
+     "amt": 1000.0
+    },
+    {
+     "n": "PMI US Corp Service",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Charter School Pac",
+     "amt": 750.0
+    },
+    {
+     "n": "Stimson Lumber Co.",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Tony Wisniewski",
+   "office": "State House",
+   "district": "5",
+   "committee": "Committee to Elect Tony Wisniewski",
+   "committee_id": "144",
+   "party": "Republican",
+   "total": 4450.0,
+   "n_contrib": 10,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 4100.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 350.0
+   },
+   "top_groups": [
+    {
+     "n": "PMI Global Services Inc.",
+     "amt": 1000.0
+    },
+    {
+     "n": "Rhino Hunters of the Inland Northwest",
+     "amt": 1000.0
+    },
+    {
+     "n": "Winning for Idaho",
+     "amt": 500.0
+    },
+    {
+     "n": "Kalshi Inc.",
+     "amt": 500.0
+    },
+    {
+     "n": "Avista Corp.",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kristy Johnson",
+   "office": "State House",
+   "district": "5",
+   "committee": "Kristy Reed Johnson",
+   "committee_id": "751",
+   "party": "Democratic",
+   "total": 2526.36,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 2526.36,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Mirna Pleines",
+   "office": "State House",
+   "district": "5",
+   "committee": "Mirna Pleines for Idaho House",
+   "committee_id": "3762",
+   "party": "Democratic",
+   "total": 558.0,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 58.0,
+    "pacs_orgs": 0.0,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Kootenai County Democratic Central Committee",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Colton Bennett",
+   "office": "State House",
+   "district": "6",
+   "committee": "Bennett for Idaho",
+   "committee_id": "242",
+   "party": "Republican",
+   "total": 89478.97,
+   "n_contrib": 411,
+   "by_type": {
+    "individuals": 70828.12,
+    "pacs_orgs": 13600.85,
+    "party": 2500.0,
+    "self": 0.0,
+    "other": 2550.0
+   },
+   "top_groups": [
+    {
+     "n": "Gary Schoolland for City Council",
+     "amt": 1833.85
+    },
+    {
+     "n": "SMC Properties LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Moscow Holdings LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Summit PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Avista Utilities",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kathy Dawes",
+   "office": "State House",
+   "district": "6",
+   "committee": "Kathy Dawes for Idaho",
+   "committee_id": "743",
+   "party": "Democratic",
+   "total": 81911.85,
+   "n_contrib": 487,
+   "by_type": {
+    "individuals": 75411.85,
+    "pacs_orgs": 3000.0,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 3000.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Democratic Legislative Campaign Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "Great Big Lake Design",
+     "amt": 1000.0
+    },
+    {
+     "n": "District 19 Democrats",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Brandon Mitchell",
+   "office": "State House",
+   "district": "6",
+   "committee": "Mitchell For Idaho",
+   "committee_id": "71",
+   "party": "Republican",
+   "total": 48002.72,
+   "n_contrib": 94,
+   "by_type": {
+    "individuals": 11287.57,
+    "pacs_orgs": 32225.0,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 3990.15
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Farm Bureau Federation Political Action Committee",
+     "amt": 1750.0
+    },
+    {
+     "n": "Idaho Automobile Dealers Assn AUTOPAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Regence",
+     "amt": 1000.0
+    },
+    {
+     "n": "Maverik Inc",
+     "amt": 1000.0
+    },
+    {
+     "n": "Altria Client Services",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Lucinda Agidius",
+   "office": "State House",
+   "district": "6",
+   "committee": "AGIDIUS FOR IDAHO",
+   "committee_id": "3696",
+   "party": "Republican",
+   "total": 31139.7,
+   "n_contrib": 53,
+   "by_type": {
+    "individuals": 8639.7,
+    "pacs_orgs": 22500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Bennett Lumber Products, Inc.",
+     "amt": 2000.0
+    },
+    {
+     "n": "Idaho Dairy Industry PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Leadership for Idaho PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "ICUA PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "IDAHO FUTURE PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Patricia \"Trish\" Carter-Goodheart",
+   "office": "State House",
+   "district": "6",
+   "committee": "Trish for Idaho",
+   "committee_id": "432",
+   "party": "Democratic",
+   "total": 14304.0,
+   "n_contrib": 136,
+   "by_type": {
+    "individuals": 11187.41,
+    "pacs_orgs": 2016.59,
+    "party": 600.0,
+    "self": 0.0,
+    "other": 500.0
+   },
+   "top_groups": [
+    {
+     "n": "Coeur D'Alene Tribe",
+     "amt": 1000.0
+    },
+    {
+     "n": "Nez Perce County Democratic Central Committee",
+     "amt": 600.0
+    },
+    {
+     "n": "Gem State Victory Fund",
+     "amt": 500.0
+    },
+    {
+     "n": "Planned Parenthood Votes Idaho PAC",
+     "amt": 450.0
+    },
+    {
+     "n": "Google (Corp HQ)",
+     "amt": 39.99
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Bryce Blankenship",
+   "office": "State House",
+   "district": "6",
+   "committee": "Blankenship For Idaho",
+   "committee_id": "3624",
+   "party": "Democratic",
+   "total": 7505.0,
+   "n_contrib": 66,
+   "by_type": {
+    "individuals": 7105.0,
+    "pacs_orgs": 0.0,
+    "party": 100.0,
+    "self": 0.0,
+    "other": 300.0
+   },
+   "top_groups": [
+    {
+     "n": "Nez Perce County Democratic Central Committee",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kenneth Williams",
+   "office": "State House",
+   "district": "6",
+   "committee": "Kenneth D. Williams",
+   "committee_id": "3791",
+   "party": "Democratic",
+   "total": 600.0,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 600.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Ryan Augusta",
+   "office": "State House",
+   "district": "6",
+   "committee": "Augusta for Idaho",
+   "committee_id": "1258",
+   "party": "Unaffiliated",
+   "total": 32.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 32.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Kyle Harris",
+   "office": "State House",
+   "district": "7",
+   "committee": "Kyle Harris for Idaho House 7A",
+   "committee_id": "921",
+   "party": "Republican",
+   "total": 35960.43,
+   "n_contrib": 77,
+   "by_type": {
+    "individuals": 12088.18,
+    "pacs_orgs": 20745.6,
+    "party": 1500.0,
+    "self": 0.0,
+    "other": 1626.65
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Summit PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "PAC Management Services dba VIP Gatekeeper",
+     "amt": 2000.0
+    },
+    {
+     "n": "Idaho REALTORS PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "Idaho Automobile Dealers Assoc. Inc AUTOPAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Adams County Republican Central Committee",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Michael Collins",
+   "office": "State House",
+   "district": "7",
+   "committee": "Collins for Idaho",
+   "committee_id": "3589",
+   "party": "Republican",
+   "total": 34856.6,
+   "n_contrib": 91,
+   "by_type": {
+    "individuals": 13206.6,
+    "pacs_orgs": 21650.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Hospital Association PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Healthcare Matters PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Land Fund",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Power Company",
+     "amt": 1000.0
+    },
+    {
+     "n": "International Association of Fire Fighters (C-00029447)",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Charlie Shepherd",
+   "office": "State House",
+   "district": "7",
+   "committee": "Charlie Shepherd",
+   "committee_id": "141",
+   "party": "Republican",
+   "total": 27350.0,
+   "n_contrib": 53,
+   "by_type": {
+    "individuals": 3400.0,
+    "pacs_orgs": 23100.0,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 350.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Association of Realtors, Inc",
+     "amt": 1500.0
+    },
+    {
+     "n": "Idaho Farm Bureau Federation Political Action Committee",
+     "amt": 1500.0
+    },
+    {
+     "n": "Micron Technology, Inc",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Power Company",
+     "amt": 1000.0
+    },
+    {
+     "n": "Avista Corp.",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Pete Gertonson",
+   "office": "State House",
+   "district": "7",
+   "committee": "Pete Gertonson for LD 7 Seat B",
+   "committee_id": "3790",
+   "party": "Democratic",
+   "total": 7469.95,
+   "n_contrib": 62,
+   "by_type": {
+    "individuals": 3915.78,
+    "pacs_orgs": 787.5,
+    "party": 2766.67,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Nez Perce County Democratic Central Committee",
+     "amt": 1600.0
+    },
+    {
+     "n": "Idaho County Democratic Party",
+     "amt": 1166.67
+    },
+    {
+     "n": "Third Act Partners LLC",
+     "amt": 787.5
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Lawrence Nostrant",
+   "office": "State House",
+   "district": "7",
+   "committee": "Larry Nostrant for Idaho",
+   "committee_id": "3889",
+   "party": "Democratic",
+   "total": 6695.03,
+   "n_contrib": 49,
+   "by_type": {
+    "individuals": 2286.0,
+    "pacs_orgs": 862.36,
+    "party": 2936.67,
+    "self": 610.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Nez Perce County Democratic Central Committee",
+     "amt": 1770.0
+    },
+    {
+     "n": "Idaho County Democratic Party",
+     "amt": 1166.67
+    },
+    {
+     "n": "Idaho Democratic Legislative Campaign Committee",
+     "amt": 500.0
+    },
+    {
+     "n": "Just answer.co",
+     "amt": 65.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Maureen Anderson",
+   "office": "State House",
+   "district": "7",
+   "committee": "Anderson for Idaho House 7B",
+   "committee_id": "3670",
+   "party": "Republican",
+   "total": 3570.0,
+   "n_contrib": 15,
+   "by_type": {
+    "individuals": 1270.0,
+    "pacs_orgs": 1300.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1000.0
+   },
+   "top_groups": [
+    {
+     "n": "Joyce's Orchards Residential Care",
+     "amt": 100.0
+    },
+    {
+     "n": "Pleasant Valley Residential Care",
+     "amt": 100.0
+    },
+    {
+     "n": "Serenity Place Residential Care",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Brian Beckley",
+   "office": "State House",
+   "district": "8",
+   "committee": "Brian Beckley for Idaho",
+   "committee_id": "3482",
+   "party": "Republican",
+   "total": 90082.56,
+   "n_contrib": 200,
+   "by_type": {
+    "individuals": 41233.04,
+    "pacs_orgs": 41280.6,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 7568.92
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Land Fund",
+     "amt": 2000.0
+    },
+    {
+     "n": "Idaho REALTORS PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Idaho Power Company",
+     "amt": 1500.0
+    },
+    {
+     "n": "Idaho Hospital Association PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "Idaho Forest Group",
+     "amt": 1460.6
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Rob Beiswenger",
+   "office": "State House",
+   "district": "8",
+   "committee": "Idaho4Rob",
+   "committee_id": "165",
+   "party": "Republican",
+   "total": 57469.77,
+   "n_contrib": 141,
+   "by_type": {
+    "individuals": 35624.71,
+    "pacs_orgs": 16505.06,
+    "party": 5300.0,
+    "self": 0.0,
+    "other": 40.0
+   },
+   "top_groups": [
+    {
+     "n": "Boise County Republican Central Committee INC",
+     "amt": 4000.0
+    },
+    {
+     "n": "Idaho Summit PAC",
+     "amt": 1970.0
+    },
+    {
+     "n": "Valley County Republican Central Committee",
+     "amt": 1300.0
+    },
+    {
+     "n": "SMC Properties",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho House Republican Caucus",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Heather Lewis",
+   "office": "State House",
+   "district": "8",
+   "committee": "Lewis, Heather",
+   "committee_id": "3437",
+   "party": "Unaffiliated",
+   "total": 31923.0,
+   "n_contrib": 137,
+   "by_type": {
+    "individuals": 26323.0,
+    "pacs_orgs": 5600.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Professional Firefighters of Idaho Political Action Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "Healthcare Matters PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Hospital Association PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "PAC for Public Lands",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho State AFL-CIO State PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Faye Thompson",
+   "office": "State House",
+   "district": "8",
+   "committee": "Thompson, Faye",
+   "committee_id": "170",
+   "party": "Republican",
+   "total": 22055.0,
+   "n_contrib": 93,
+   "by_type": {
+    "individuals": 13555.0,
+    "pacs_orgs": 4500.0,
+    "party": 4000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Boise County Republican Central Committee INC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Valley County Republican Central Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "High Country Electic, Inc",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho House Republican Caucus",
+     "amt": 1000.0
+    },
+    {
+     "n": "Custer County Republican Central Committee",
+     "amt": 750.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jared Dawson",
+   "office": "State House",
+   "district": "8",
+   "committee": "Jared for Idaho",
+   "committee_id": "550",
+   "party": "Democratic",
+   "total": 2857.36,
+   "n_contrib": 23,
+   "by_type": {
+    "individuals": 1857.36,
+    "pacs_orgs": 0.0,
+    "party": 1000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Valley County Democratic Central Committee",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Matthew Bundy",
+   "office": "State House",
+   "district": "8",
+   "committee": "Matthew Bundy for Idaho",
+   "committee_id": "151",
+   "party": "Republican",
+   "total": 2000.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 2000.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Sean Hall",
+   "office": "State House",
+   "district": "8",
+   "committee": "Sean Hall for Idaho House District 8",
+   "committee_id": "3763",
+   "party": "Republican",
+   "total": 1918.03,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 1786.28,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 131.75,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "John Shirts",
+   "office": "State House",
+   "district": "9",
+   "committee": "Shirts for Idaho",
+   "committee_id": "322",
+   "party": "Republican",
+   "total": 120705.25,
+   "n_contrib": 247,
+   "by_type": {
+    "individuals": 65455.25,
+    "pacs_orgs": 54200.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1050.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Land Fund",
+     "amt": 2000.0
+    },
+    {
+     "n": "Idaho REALTORS PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "Spartan Investments LLC",
+     "amt": 1500.0
+    },
+    {
+     "n": "IDABANKPAC (Idaho Bankers Association)",
+     "amt": 1250.0
+    },
+    {
+     "n": "Idaho Dairy Industry PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Judy Boyle",
+   "office": "State House",
+   "district": "9",
+   "committee": "Committee to Elect Judy Boyle",
+   "committee_id": "222",
+   "party": "Republican",
+   "total": 36450.0,
+   "n_contrib": 59,
+   "by_type": {
+    "individuals": 4050.0,
+    "pacs_orgs": 30550.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1850.0
+   },
+   "top_groups": [
+    {
+     "n": "Conservatives of Washington County",
+     "amt": 2000.0
+    },
+    {
+     "n": "Idaho Power Company",
+     "amt": 1750.0
+    },
+    {
+     "n": "Micron",
+     "amt": 1500.0
+    },
+    {
+     "n": "Idaho REALTORS PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "JR Simplot Company",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Heidi Smith-Takatori",
+   "office": "State House",
+   "district": "9",
+   "committee": "Heidi for Idaho",
+   "committee_id": "2316",
+   "party": "Republican",
+   "total": 18425.58,
+   "n_contrib": 101,
+   "by_type": {
+    "individuals": 11357.0,
+    "pacs_orgs": 750.0,
+    "party": 0.0,
+    "self": 6318.58,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "STAK Consulting LLC",
+     "amt": 300.0
+    },
+    {
+     "n": "Marshall Materials Group LLC",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Gregory Diacogiannis",
+   "office": "State House",
+   "district": "9",
+   "committee": "Diacogiannis, Gregory",
+   "committee_id": "1161",
+   "party": "Republican",
+   "total": 3287.7,
+   "n_contrib": 41,
+   "by_type": {
+    "individuals": 3287.7,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Lupita Connor",
+   "office": "State House",
+   "district": "9",
+   "committee": "Lupita For Idaho",
+   "committee_id": "3767",
+   "party": "Democratic",
+   "total": 1641.0,
+   "n_contrib": 19,
+   "by_type": {
+    "individuals": 1391.0,
+    "pacs_orgs": 250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Washington County Democratic Party",
+     "amt": 150.0
+    },
+    {
+     "n": "Payette County Democrats",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Mike Moyle",
+   "office": "State House",
+   "district": "10",
+   "committee": "Moyle, Mike",
+   "committee_id": "364",
+   "party": "Republican",
+   "total": 123449.0,
+   "n_contrib": 167,
+   "by_type": {
+    "individuals": 18499.0,
+    "pacs_orgs": 104200.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 750.0
+   },
+   "top_groups": [
+    {
+     "n": "ICULAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Staker Parson Companies",
+     "amt": 2000.0
+    },
+    {
+     "n": "Coeur D'Alene Tribe",
+     "amt": 2000.0
+    },
+    {
+     "n": "Altria Client Services LLc",
+     "amt": 2000.0
+    },
+    {
+     "n": "Idaho Power Company",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Bruce Skaug",
+   "office": "State House",
+   "district": "10",
+   "committee": "Skaug for Idaho",
+   "committee_id": "110",
+   "party": "Republican",
+   "total": 26547.7,
+   "n_contrib": 74,
+   "by_type": {
+    "individuals": 8247.7,
+    "pacs_orgs": 16200.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 2100.0
+   },
+   "top_groups": [
+    {
+     "n": "Coeur D'Alene Tribe",
+     "amt": 1500.0
+    },
+    {
+     "n": "ALTRIA CLIENT SERVICES LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Farm Bureau Federation Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Trial Lawyers Association PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Micron Technology Inc",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Beth McFalls",
+   "office": "State House",
+   "district": "10",
+   "committee": "Beth McFalls for Idaho State Representative",
+   "committee_id": "3720",
+   "party": "Democratic",
+   "total": 14252.56,
+   "n_contrib": 137,
+   "by_type": {
+    "individuals": 11553.56,
+    "pacs_orgs": 2499.0,
+    "party": 100.0,
+    "self": 100.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Democratic Legislative Campaign Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "District 10 Democrats",
+     "amt": 999.0
+    },
+    {
+     "n": "Gem State Victory Fund",
+     "amt": 500.0
+    },
+    {
+     "n": "Idaho State Democratic Party",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Debbie Geyer",
+   "office": "State House",
+   "district": "11",
+   "committee": "Geyer, Debbie",
+   "committee_id": "3777",
+   "party": "Republican",
+   "total": 55785.88,
+   "n_contrib": 171,
+   "by_type": {
+    "individuals": 18600.0,
+    "pacs_orgs": 36146.45,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1039.43
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Power",
+     "amt": 1500.0
+    },
+    {
+     "n": "Idaho Hospital Association PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "Professional Firefighters of Idaho Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho AGC State Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Dairy Industry PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Lucas Cayler",
+   "office": "State House",
+   "district": "11",
+   "committee": "Cayler for Idaho",
+   "committee_id": "262",
+   "party": "Republican",
+   "total": 40119.5,
+   "n_contrib": 271,
+   "by_type": {
+    "individuals": 31664.5,
+    "pacs_orgs": 6050.0,
+    "party": 0.0,
+    "self": 1870.0,
+    "other": 535.0
+   },
+   "top_groups": [
+    {
+     "n": "SMC Properties LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Rhino Hunters of the Inland Northwest",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho House Republican Caucus",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Freedom PAC",
+     "amt": 400.0
+    },
+    {
+     "n": "Airbnb",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kent Marmon",
+   "office": "State House",
+   "district": "11",
+   "committee": "Marmon for Idaho",
+   "committee_id": "120",
+   "party": "Republican",
+   "total": 30088.5,
+   "n_contrib": 325,
+   "by_type": {
+    "individuals": 23713.5,
+    "pacs_orgs": 6375.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Rhino Hunters of the Inland Northwest",
+     "amt": 1500.0
+    },
+    {
+     "n": "Idaho House Republican Caucus",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Land Title Assoociation",
+     "amt": 500.0
+    },
+    {
+     "n": "Airbnb",
+     "amt": 500.0
+    },
+    {
+     "n": "ID Family PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Carlos Hernandez",
+   "office": "State House",
+   "district": "11",
+   "committee": "Carlos for Caldwell",
+   "committee_id": "2624",
+   "party": "Republican",
+   "total": 9978.36,
+   "n_contrib": 50,
+   "by_type": {
+    "individuals": 4452.48,
+    "pacs_orgs": 2362.0,
+    "party": 0.0,
+    "self": 511.25,
+    "other": 2652.63
+   },
+   "top_groups": [
+    {
+     "n": "Blue Dog Partners, LLC",
+     "amt": 500.0
+    },
+    {
+     "n": "Idaho Dairy Industry PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Idaho Beer & Wine Distribution Association",
+     "amt": 500.0
+    },
+    {
+     "n": "Crookham Company",
+     "amt": 500.0
+    },
+    {
+     "n": "Snake River Valley Building Contractors PAC",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Sarah Chaney",
+   "office": "State House",
+   "district": "11",
+   "committee": "Sarah Chaney for Idaho",
+   "committee_id": "134",
+   "party": "Republican",
+   "total": 4442.97,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 4442.97,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Ronald Crane",
+   "office": "State House",
+   "district": "12",
+   "committee": "Jaron Crane for Idaho",
+   "committee_id": "231",
+   "party": "Republican",
+   "total": 51385.0,
+   "n_contrib": 98,
+   "by_type": {
+    "individuals": 3800.0,
+    "pacs_orgs": 47050.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 535.0
+   },
+   "top_groups": [
+    {
+     "n": "Micron Technology",
+     "amt": 2000.0
+    },
+    {
+     "n": "ICULAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "PAC Management Services Dba VIP Gatekeeper",
+     "amt": 2000.0
+    },
+    {
+     "n": "Intermountain Gas Company",
+     "amt": 1500.0
+    },
+    {
+     "n": "IDABANKPAC (Idaho Bankers Association)",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jeffrey Cornilles",
+   "office": "State House",
+   "district": "12",
+   "committee": "Cornilles for Idaho",
+   "committee_id": "416",
+   "party": "Republican",
+   "total": 14366.3,
+   "n_contrib": 31,
+   "by_type": {
+    "individuals": 666.3,
+    "pacs_orgs": 13700.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Micron Technology Inc",
+     "amt": 1500.0
+    },
+    {
+     "n": "Idaho State AFL-CIO State PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Dairy Industry PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Cattle PAC",
+     "amt": 750.0
+    },
+    {
+     "n": "Idaho Bankers Association Inc",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Curtis James",
+   "office": "State House",
+   "district": "12",
+   "committee": "Curtis James por la Gente",
+   "committee_id": "3693",
+   "party": "Democratic",
+   "total": 1192.92,
+   "n_contrib": 17,
+   "by_type": {
+    "individuals": 1062.92,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 130.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Donald Benson",
+   "office": "State House",
+   "district": "12",
+   "committee": "Don Benson for Nampa District 12 seat B",
+   "committee_id": "371",
+   "party": "Democratic",
+   "total": 514.07,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 514.07,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Brent Crane",
+   "office": "State House",
+   "district": "13",
+   "committee": "Brent J. Crane for Idaho",
+   "committee_id": "314",
+   "party": "Republican",
+   "total": 63258.03,
+   "n_contrib": 111,
+   "by_type": {
+    "individuals": 4915.85,
+    "pacs_orgs": 57500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 842.18
+   },
+   "top_groups": [
+    {
+     "n": "IDAHO ASSOCIATION OF REALTORS INC",
+     "amt": 2000.0
+    },
+    {
+     "n": "ICULAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Idaho Power Company",
+     "amt": 2000.0
+    },
+    {
+     "n": "IBWDA -PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "United Heritage Insurance",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Steven Tanner",
+   "office": "State House",
+   "district": "13",
+   "committee": "Steve Tanner 4 Idaho",
+   "committee_id": "275",
+   "party": "Republican",
+   "total": 31751.75,
+   "n_contrib": 162,
+   "by_type": {
+    "individuals": 18584.95,
+    "pacs_orgs": 9070.0,
+    "party": 1000.0,
+    "self": 986.5,
+    "other": 2110.3
+   },
+   "top_groups": [
+    {
+     "n": "SMC PROPERTIES LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Summit PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "WESTERN ROOTS PAC, INC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Freedom Caucus PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho House Republican Caucus",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kody Daffer",
+   "office": "State House",
+   "district": "13",
+   "committee": "Daffer for Idaho",
+   "committee_id": "3663",
+   "party": "Republican",
+   "total": 18960.0,
+   "n_contrib": 36,
+   "by_type": {
+    "individuals": 9060.0,
+    "pacs_orgs": 8900.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1000.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Consumer-Owned Utilities Association",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Power",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Land Fund",
+     "amt": 1000.0
+    },
+    {
+     "n": "Leadership for Idaho PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idahos Future PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Clifford Hohman",
+   "office": "State House",
+   "district": "13",
+   "committee": "Cliff Hohman for Idaho",
+   "committee_id": "857",
+   "party": "Democratic",
+   "total": 12877.62,
+   "n_contrib": 108,
+   "by_type": {
+    "individuals": 12589.17,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 288.45,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Cody Gorman",
+   "office": "State House",
+   "district": "13",
+   "committee": "Gorman, Cody",
+   "committee_id": "3313",
+   "party": "Democratic",
+   "total": 525.92,
+   "n_contrib": 10,
+   "by_type": {
+    "individuals": 525.92,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Josh Tanner",
+   "office": "State House",
+   "district": "14",
+   "committee": "Josh Tanner for Idaho",
+   "committee_id": "531",
+   "party": "Republican",
+   "total": 42120.99,
+   "n_contrib": 93,
+   "by_type": {
+    "individuals": 24785.0,
+    "pacs_orgs": 17050.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 285.99
+   },
+   "top_groups": [
+    {
+     "n": "Micron Technology",
+     "amt": 2000.0
+    },
+    {
+     "n": "Local 149",
+     "amt": 1000.0
+    },
+    {
+     "n": "Professional Firefighters of Idaho Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Coeur D'Alene Tribe",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Health Care Association- PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Edward Hill",
+   "office": "State House",
+   "district": "14",
+   "committee": "Ted Hill 4 Idaho",
+   "committee_id": "226",
+   "party": "Republican",
+   "total": 12050.0,
+   "n_contrib": 26,
+   "by_type": {
+    "individuals": 1550.0,
+    "pacs_orgs": 10500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Micron",
+     "amt": 1500.0
+    },
+    {
+     "n": "International Association of Firefighters (FEC No. C-00029447)",
+     "amt": 1000.0
+    },
+    {
+     "n": "PAC Management Services dba VIP Gatekeeper",
+     "amt": 1000.0
+    },
+    {
+     "n": "Bayer US LLC Employees PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Idaho Power Company",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Valerie Ruxton",
+   "office": "State House",
+   "district": "14",
+   "committee": "Ruxton for D14",
+   "committee_id": "3678",
+   "party": "Democratic",
+   "total": 9025.36,
+   "n_contrib": 71,
+   "by_type": {
+    "individuals": 8275.36,
+    "pacs_orgs": 250.0,
+    "party": 100.0,
+    "self": 0.0,
+    "other": 400.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho State Democratic Party",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jo Daly",
+   "office": "State House",
+   "district": "14",
+   "committee": "Jo Daly Dist 14A",
+   "committee_id": "4104",
+   "party": "Democratic",
+   "total": 600.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 600.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Steve Berch",
+   "office": "State House",
+   "district": "15",
+   "committee": "Committee to Elect Steve Berch",
+   "committee_id": "116",
+   "party": "Democratic",
+   "total": 273872.64,
+   "n_contrib": 2994,
+   "by_type": {
+    "individuals": 229322.64,
+    "pacs_orgs": 43550.0,
+    "party": 1000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Gem State Victory Fund",
+     "amt": 4000.0
+    },
+    {
+     "n": "Western States Regional Council of Carpenters Legislative Improvement Cmte",
+     "amt": 2000.0
+    },
+    {
+     "n": "CWA-COPE PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "United Food & Commercial Workers Union Local 555",
+     "amt": 2000.0
+    },
+    {
+     "n": "Micron Technology",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Dori Healey",
+   "office": "State House",
+   "district": "15",
+   "committee": "Dori4Idaho",
+   "committee_id": "436",
+   "party": "Republican",
+   "total": 73385.54,
+   "n_contrib": 157,
+   "by_type": {
+    "individuals": 17130.0,
+    "pacs_orgs": 43755.54,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 12500.0
+   },
+   "top_groups": [
+    {
+     "n": "Regence",
+     "amt": 2000.0
+    },
+    {
+     "n": "Professional Firefighters of Idaho Political Action Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "Idaho Cattle PAC",
+     "amt": 1750.0
+    },
+    {
+     "n": "Micron Technology",
+     "amt": 1500.0
+    },
+    {
+     "n": "St Luke's Health Plan, Inc",
+     "amt": 1250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jae Etchart",
+   "office": "State House",
+   "district": "15",
+   "committee": "Jae4Idaho",
+   "committee_id": "3600",
+   "party": "Democratic",
+   "total": 43261.48,
+   "n_contrib": 282,
+   "by_type": {
+    "individuals": 29411.48,
+    "pacs_orgs": 5350.0,
+    "party": 2000.0,
+    "self": 0.0,
+    "other": 6500.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Democratic Legislative Campaign Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "District 15 Democratic Party",
+     "amt": 2000.0
+    },
+    {
+     "n": "Gem State Victory Fund",
+     "amt": 2000.0
+    },
+    {
+     "n": "CWA - COPE PCC Political Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Jo's Traveling Bar",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Steven Keyser",
+   "office": "State House",
+   "district": "15",
+   "committee": "Steve Keyser 4 Idaho",
+   "committee_id": "596",
+   "party": "Republican",
+   "total": 34326.2,
+   "n_contrib": 111,
+   "by_type": {
+    "individuals": 21340.0,
+    "pacs_orgs": 3000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 9986.2
+   },
+   "top_groups": [
+    {
+     "n": "Codi 4 Idaho",
+     "amt": 1000.0
+    },
+    {
+     "n": "Leadership for Idaho PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Meghan Brown",
+   "office": "State House",
+   "district": "15",
+   "committee": "Committee To Elect Meghan Brown",
+   "committee_id": "2722",
+   "party": "Republican",
+   "total": 2438.13,
+   "n_contrib": 27,
+   "by_type": {
+    "individuals": 2438.13,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Shari Baber",
+   "office": "State House",
+   "district": "15",
+   "committee": "Shari Baber for District 15",
+   "committee_id": "659",
+   "party": "Democratic",
+   "total": 865.62,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 865.62,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Daniel Reynolds",
+   "office": "State House",
+   "district": "15",
+   "committee": "Daniel Reynolds for Idaho",
+   "committee_id": "3637",
+   "party": "Republican",
+   "total": 120.44,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 120.44,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Anne Haws",
+   "office": "State House",
+   "district": "16",
+   "committee": "Annie for Idaho",
+   "committee_id": "2686",
+   "party": "Democratic",
+   "total": 40670.0,
+   "n_contrib": 117,
+   "by_type": {
+    "individuals": 28020.0,
+    "pacs_orgs": 8600.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 4050.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Power",
+     "amt": 1000.0
+    },
+    {
+     "n": "St. Luke's Health Plan",
+     "amt": 750.0
+    },
+    {
+     "n": "IDABANKPAC (Idaho Bankers Association)",
+     "amt": 500.0
+    },
+    {
+     "n": "Simplot",
+     "amt": 500.0
+    },
+    {
+     "n": "Idaho REALTORS PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Megan Woller",
+   "office": "State House",
+   "district": "16",
+   "committee": "Megan for the People",
+   "committee_id": "3639",
+   "party": "Democratic",
+   "total": 27732.04,
+   "n_contrib": 191,
+   "by_type": {
+    "individuals": 15982.04,
+    "pacs_orgs": 10300.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1450.0
+   },
+   "top_groups": [
+    {
+     "n": "Professional Firefighters of Idaho Political Action Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "The Center for Freethought Equality PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "International Association of Firefighters",
+     "amt": 1000.0
+    },
+    {
+     "n": "Rubel for Idaho",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho State AFL-CIO State PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jeffrey Watkins",
+   "office": "State House",
+   "district": "16",
+   "committee": "Watkins for Idaho",
+   "committee_id": "3648",
+   "party": "Democratic",
+   "total": 9225.2,
+   "n_contrib": 67,
+   "by_type": {
+    "individuals": 8224.4,
+    "pacs_orgs": 1000.0,
+    "party": 0.0,
+    "self": 0.8,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Accounting Services",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Todd Achilles",
+   "office": "State House",
+   "district": "16",
+   "committee": "Todd Achilles for Idaho",
+   "committee_id": "257",
+   "party": "Democratic",
+   "total": 5900.0,
+   "n_contrib": 32,
+   "by_type": {
+    "individuals": 5900.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Jacquelyn Davidson",
+   "office": "State House",
+   "district": "16",
+   "committee": "Jackie Davidson for Idaho",
+   "committee_id": "358",
+   "party": "Republican",
+   "total": 1806.76,
+   "n_contrib": 9,
+   "by_type": {
+    "individuals": 1686.88,
+    "pacs_orgs": 0.0,
+    "party": 119.88,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Legislative District 16 Republican Central Committee",
+     "amt": 119.88
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Chandler Hadraba",
+   "office": "State House",
+   "district": "16",
+   "committee": "Idahoans Against Racism and the Klan",
+   "committee_id": "1034",
+   "party": "Republican",
+   "total": 1076.28,
+   "n_contrib": 9,
+   "by_type": {
+    "individuals": 728.28,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 348.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Jonathan Chu",
+   "office": "State House",
+   "district": "16",
+   "committee": "JonForIdaho",
+   "committee_id": "451",
+   "party": "Democratic",
+   "total": 510.27,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 510.27,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Megan Egbert",
+   "office": "State House",
+   "district": "17",
+   "committee": "Egbert, Megan",
+   "committee_id": "788",
+   "party": "Democratic",
+   "total": 27043.99,
+   "n_contrib": 203,
+   "by_type": {
+    "individuals": 15643.99,
+    "pacs_orgs": 10450.0,
+    "party": 250.0,
+    "self": 0.0,
+    "other": 700.0
+   },
+   "top_groups": [
+    {
+     "n": "Micron",
+     "amt": 1500.0
+    },
+    {
+     "n": "St. Luke's Health Plan, Inc.",
+     "amt": 1000.0
+    },
+    {
+     "n": "Coeur d'Alene Tribe",
+     "amt": 750.0
+    },
+    {
+     "n": "PMI Global Services",
+     "amt": 500.0
+    },
+    {
+     "n": "Mountain View Hospital, LLC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "John Gannon",
+   "office": "State House",
+   "district": "17",
+   "committee": "Gannon, John",
+   "committee_id": "108",
+   "party": "Democratic",
+   "total": 25255.33,
+   "n_contrib": 253,
+   "by_type": {
+    "individuals": 20871.46,
+    "pacs_orgs": 3383.87,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1000.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Automobile Dearlers Assoc, Inc Autopac",
+     "amt": 1000.0
+    },
+    {
+     "n": "Coeur D'Alene Tribe Operating Account",
+     "amt": 750.0
+    },
+    {
+     "n": "St Luke's Health Plan, Inc",
+     "amt": 500.0
+    },
+    {
+     "n": "Anheuser Busch Sovos Compliance LLC",
+     "amt": 250.0
+    },
+    {
+     "n": "Maverik, Inc.",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Justin Hughes",
+   "office": "State House",
+   "district": "17",
+   "committee": "Justin Hughes",
+   "committee_id": "3783",
+   "party": "Republican",
+   "total": 3316.35,
+   "n_contrib": 14,
+   "by_type": {
+    "individuals": 1978.3,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 1238.05,
+    "other": 100.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Ilana Rubel",
+   "office": "State House",
+   "district": "18",
+   "committee": "Rubel for Idaho",
+   "committee_id": "68",
+   "party": "Democratic",
+   "total": 72925.0,
+   "n_contrib": 147,
+   "by_type": {
+    "individuals": 45325.0,
+    "pacs_orgs": 27600.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Molina Healthcare Inc.",
+     "amt": 2000.0
+    },
+    {
+     "n": "United Heritage Insurance",
+     "amt": 2000.0
+    },
+    {
+     "n": "Micron",
+     "amt": 2000.0
+    },
+    {
+     "n": "Coeur d'Alene Tribe",
+     "amt": 2000.0
+    },
+    {
+     "n": "UnitedHealth Group",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Brooke Green",
+   "office": "State House",
+   "district": "18",
+   "committee": "Committee to Elect Brooke Green",
+   "committee_id": "106",
+   "party": "Democratic",
+   "total": 13200.0,
+   "n_contrib": 27,
+   "by_type": {
+    "individuals": 2100.0,
+    "pacs_orgs": 10250.0,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 350.0
+   },
+   "top_groups": [
+    {
+     "n": "Micron Technology",
+     "amt": 1500.0
+    },
+    {
+     "n": "Idaho Credit Union Legislative Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "ACEC",
+     "amt": 800.0
+    },
+    {
+     "n": "Saint Luke's Health Plan",
+     "amt": 750.0
+    },
+    {
+     "n": "Idaho Automobile Dealers Association, INC.",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Chris Mathias",
+   "office": "State House",
+   "district": "19",
+   "committee": "Mathias for Idaho",
+   "committee_id": "456",
+   "party": "Democratic",
+   "total": 63367.97,
+   "n_contrib": 790,
+   "by_type": {
+    "individuals": 39823.46,
+    "pacs_orgs": 19574.51,
+    "party": 970.0,
+    "self": 0.0,
+    "other": 3000.0
+   },
+   "top_groups": [
+    {
+     "n": "Coeur d'Alene Tribe",
+     "amt": 2000.0
+    },
+    {
+     "n": "Arnold Ventures LLC",
+     "amt": 1574.51
+    },
+    {
+     "n": "Idaho Power Company",
+     "amt": 1500.0
+    },
+    {
+     "n": "Micron",
+     "amt": 1500.0
+    },
+    {
+     "n": "St. Luke's Health Plan",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Monica Church",
+   "office": "State House",
+   "district": "19",
+   "committee": "Monica Church for Idaho",
+   "committee_id": "725",
+   "party": "Democratic",
+   "total": 35552.67,
+   "n_contrib": 385,
+   "by_type": {
+    "individuals": 26302.67,
+    "pacs_orgs": 8300.0,
+    "party": 950.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Micron Technology Inc.",
+     "amt": 1500.0
+    },
+    {
+     "n": "Idaho REALTORS PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "District 19 Democrats",
+     "amt": 950.0
+    },
+    {
+     "n": "St. Luke's Health Plan",
+     "amt": 750.0
+    },
+    {
+     "n": "Delamar Mining Company",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Bryan Hopkins",
+   "office": "State House",
+   "district": "19",
+   "committee": "Bryan Hopkins representing district 19Z",
+   "committee_id": "3758",
+   "party": "Republican",
+   "total": 2340.77,
+   "n_contrib": 8,
+   "by_type": {
+    "individuals": 1590.77,
+    "pacs_orgs": 750.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Ada County Republican Womens Club",
+     "amt": 750.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Stanley Roach",
+   "office": "State House",
+   "district": "19",
+   "committee": "Stanley Roach - Legislative District 19 - B",
+   "committee_id": "3716",
+   "party": "Republican",
+   "total": 230.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 230.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Joe Palmer",
+   "office": "State House",
+   "district": "20",
+   "committee": "Joe Palmer",
+   "committee_id": "218",
+   "party": "Republican",
+   "total": 36400.0,
+   "n_contrib": 65,
+   "by_type": {
+    "individuals": 1500.0,
+    "pacs_orgs": 34900.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Coeur D'Alene Tribe",
+     "amt": 2000.0
+    },
+    {
+     "n": "Micron Technology, Inc.",
+     "amt": 1500.0
+    },
+    {
+     "n": "Idaho Farm Bureau Federation Political Action Committee",
+     "amt": 1500.0
+    },
+    {
+     "n": "Maverik, Inc",
+     "amt": 1000.0
+    },
+    {
+     "n": "AT&T",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "James Holtzclaw",
+   "office": "State House",
+   "district": "20",
+   "committee": "Holtzclaw for Idaho",
+   "committee_id": "161",
+   "party": "Republican",
+   "total": 26600.0,
+   "n_contrib": 48,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 26600.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Automobile Dealers Assn AUTOPAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "PMI US Corporate Services",
+     "amt": 1000.0
+    },
+    {
+     "n": "Intermountain Gas company",
+     "amt": 1000.0
+    },
+    {
+     "n": "Maverick",
+     "amt": 1000.0
+    },
+    {
+     "n": "Building Contractors Association of SW Idaho PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jennifer Stephens",
+   "office": "State House",
+   "district": "20",
+   "committee": "Stephens for Idaho",
+   "committee_id": "3677",
+   "party": "Democratic",
+   "total": 5571.36,
+   "n_contrib": 37,
+   "by_type": {
+    "individuals": 5321.36,
+    "pacs_orgs": 250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Gem State Victory Fund",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Mary Mosley",
+   "office": "State House",
+   "district": "20",
+   "committee": "Mary Mosley for D20",
+   "committee_id": "3757",
+   "party": "Democratic",
+   "total": 1503.85,
+   "n_contrib": 20,
+   "by_type": {
+    "individuals": 1503.85,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "James Petzke",
+   "office": "State House",
+   "district": "21",
+   "committee": "The Campaign to Elect James Petzke",
+   "committee_id": "175",
+   "party": "Republican",
+   "total": 39360.6,
+   "n_contrib": 74,
+   "by_type": {
+    "individuals": 3260.6,
+    "pacs_orgs": 35750.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 350.0
+   },
+   "top_groups": [
+    {
+     "n": "United Heritage Insurance",
+     "amt": 2000.0
+    },
+    {
+     "n": "ICULAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Idaho Power",
+     "amt": 1500.0
+    },
+    {
+     "n": "Micron Technology",
+     "amt": 1500.0
+    },
+    {
+     "n": "St. Lukes Health Plan, Inc",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jeff Ehlers",
+   "office": "State House",
+   "district": "21",
+   "committee": "Jeff Ehlers For Idaho",
+   "committee_id": "145",
+   "party": "Republican",
+   "total": 25600.0,
+   "n_contrib": 53,
+   "by_type": {
+    "individuals": 200.0,
+    "pacs_orgs": 25050.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 350.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Credit Union Legislative Action Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "Intermountain Gas Company",
+     "amt": 1500.0
+    },
+    {
+     "n": "Micron Technology, Inc.",
+     "amt": 1500.0
+    },
+    {
+     "n": "Maverik, Inc.",
+     "amt": 1000.0
+    },
+    {
+     "n": "Altria Client Services",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Becky McKinstry",
+   "office": "State House",
+   "district": "21",
+   "committee": "Becky McKinstry For Idaho",
+   "committee_id": "845",
+   "party": "Democratic",
+   "total": 2000.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 2000.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Catherine Hess",
+   "office": "State House",
+   "district": "21",
+   "committee": "Casey Hess for Idaho",
+   "committee_id": "850",
+   "party": "Democratic",
+   "total": 884.86,
+   "n_contrib": 16,
+   "by_type": {
+    "individuals": 884.86,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Jason Monks",
+   "office": "State House",
+   "district": "22",
+   "committee": "Monks for Idaho",
+   "committee_id": "261",
+   "party": "Republican",
+   "total": 86500.0,
+   "n_contrib": 188,
+   "by_type": {
+    "individuals": 10975.0,
+    "pacs_orgs": 74775.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 750.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Power Company",
+     "amt": 2000.0
+    },
+    {
+     "n": "UHFG Insurance Political Action Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "Coeur D Alene Tribe",
+     "amt": 2000.0
+    },
+    {
+     "n": "Altria Client Services LLC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Micron",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kelly Walton",
+   "office": "State House",
+   "district": "22",
+   "committee": "Kelly Walton for Idaho State Representative 22A",
+   "committee_id": "2862",
+   "party": "Republican",
+   "total": 37516.57,
+   "n_contrib": 121,
+   "by_type": {
+    "individuals": 12366.57,
+    "pacs_orgs": 24800.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 350.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Power Company",
+     "amt": 1500.0
+    },
+    {
+     "n": "Snake River Sugarbeet Growers PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho AGC State Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho REALTORS PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Association of Realtors, Inc",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Greg Ferch",
+   "office": "State House",
+   "district": "22",
+   "committee": "Ferch4Idaho",
+   "committee_id": "423",
+   "party": "Republican",
+   "total": 27005.55,
+   "n_contrib": 90,
+   "by_type": {
+    "individuals": 19780.55,
+    "pacs_orgs": 7125.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 100.0
+   },
+   "top_groups": [
+    {
+     "n": "Smith, Driscoll & Associates, PLLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Tailor Made Cattle",
+     "amt": 1000.0
+    },
+    {
+     "n": "SMC Properties, LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "ID Family PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Aslan Financial Group, LLC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Amanda Easley",
+   "office": "State House",
+   "district": "22",
+   "committee": "Amanda for Idaho",
+   "committee_id": "3732",
+   "party": "Democratic",
+   "total": 19545.43,
+   "n_contrib": 240,
+   "by_type": {
+    "individuals": 18120.43,
+    "pacs_orgs": 875.0,
+    "party": 450.0,
+    "self": 100.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Democratic Legislative Campaign Committee",
+     "amt": 500.0
+    },
+    {
+     "n": "District 17 Democrats",
+     "amt": 250.0
+    },
+    {
+     "n": "Gem State Victory Fund",
+     "amt": 250.0
+    },
+    {
+     "n": "District 19 Democrats",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Loren Petty",
+   "office": "State House",
+   "district": "22",
+   "committee": "Loren Petty for Idaho",
+   "committee_id": "767",
+   "party": "Democratic",
+   "total": 3830.26,
+   "n_contrib": 28,
+   "by_type": {
+    "individuals": 1201.58,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 2578.68,
+    "other": 50.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "John Vander Woude",
+   "office": "State House",
+   "district": "22",
+   "committee": "Committee to Elect John VanderWoude",
+   "committee_id": "287",
+   "party": "Republican",
+   "total": 1750.0,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 1750.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Molina Healthcare, Inc.",
+     "amt": 500.0
+    },
+    {
+     "n": "Allstate Insurance",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Chris Bruce",
+   "office": "State House",
+   "district": "23",
+   "committee": "Bruce, Chris",
+   "committee_id": "633",
+   "party": "Republican",
+   "total": 35419.8,
+   "n_contrib": 71,
+   "by_type": {
+    "individuals": 12734.0,
+    "pacs_orgs": 20735.8,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1950.0
+   },
+   "top_groups": [
+    {
+     "n": "Delamar Mining Company",
+     "amt": 1500.0
+    },
+    {
+     "n": "Micron Technology Inc",
+     "amt": 1500.0
+    },
+    {
+     "n": "Idaho REALTORS PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "Idaho House Republican Caucus",
+     "amt": 1000.0
+    },
+    {
+     "n": "Professional Firefighters of Idaho Political Action Committee",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Melissa Durrant",
+   "office": "State House",
+   "district": "23",
+   "committee": "Durrant for Idaho",
+   "committee_id": "363",
+   "party": "Republican",
+   "total": 24436.37,
+   "n_contrib": 35,
+   "by_type": {
+    "individuals": 11679.7,
+    "pacs_orgs": 10500.0,
+    "party": 0.0,
+    "self": 2006.67,
+    "other": 250.0
+   },
+   "top_groups": [
+    {
+     "n": "Black Cat Dairy",
+     "amt": 1000.0
+    },
+    {
+     "n": "Dave Reynolds Dairy",
+     "amt": 1000.0
+    },
+    {
+     "n": "Big D Ranch",
+     "amt": 1000.0
+    },
+    {
+     "n": "Amalgamated Sugar Company PAC (SEC-C00326389)",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Hospital Association PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Shawn Dygert",
+   "office": "State House",
+   "district": "23",
+   "committee": "Shawn Dygert 4 Idaho",
+   "committee_id": "69",
+   "party": "Republican",
+   "total": 19650.0,
+   "n_contrib": 43,
+   "by_type": {
+    "individuals": 750.0,
+    "pacs_orgs": 18900.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Micron Technology Inc",
+     "amt": 1500.0
+    },
+    {
+     "n": "Idaho Dairy Industry PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "PMI US Corporate Services",
+     "amt": 1000.0
+    },
+    {
+     "n": "St Lukes Health Plan Inc",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Power Company",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Emily Fisher",
+   "office": "State House",
+   "district": "23",
+   "committee": "EMILY FISHER FOR LEGISLATURE",
+   "committee_id": "3713",
+   "party": "Democratic",
+   "total": 1075.0,
+   "n_contrib": 10,
+   "by_type": {
+    "individuals": 1075.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Joseph Fuller",
+   "office": "State House",
+   "district": "23",
+   "committee": "Joe Fuller For Idaho",
+   "committee_id": "3778",
+   "party": "Democratic",
+   "total": 915.0,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 165.0,
+    "pacs_orgs": 250.0,
+    "party": 0.0,
+    "self": 500.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "West Ada Democrats",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Alexandra Caval",
+   "office": "State House",
+   "district": "24",
+   "committee": "Caval for Idaho",
+   "committee_id": "220",
+   "party": "Republican",
+   "total": 62365.35,
+   "n_contrib": 140,
+   "by_type": {
+    "individuals": 38996.86,
+    "pacs_orgs": 17670.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 5698.49
+   },
+   "top_groups": [
+    {
+     "n": "Valley Food Service, Inc.",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Dairy Industry PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Leading Idaho PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Healthcare Business Ventures Inc",
+     "amt": 1000.0
+    },
+    {
+     "n": "PAC for Public Lands",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Clint Hostetler",
+   "office": "State House",
+   "district": "24",
+   "committee": "Hostetler, Clint",
+   "committee_id": "153",
+   "party": "Republican",
+   "total": 49241.78,
+   "n_contrib": 107,
+   "by_type": {
+    "individuals": 34792.78,
+    "pacs_orgs": 9700.0,
+    "party": 2000.0,
+    "self": 0.0,
+    "other": 2749.0
+   },
+   "top_groups": [
+    {
+     "n": "MVLA PAC, inc.",
+     "amt": 2000.0
+    },
+    {
+     "n": "Idaho House Republican Caucus",
+     "amt": 1000.0
+    },
+    {
+     "n": "Twin Falls County Republican Central Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Gooding County Republican Central Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "SMC Properties LLC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kevin Moxley",
+   "office": "State House",
+   "district": "24",
+   "committee": "Moxley for Idaho",
+   "committee_id": "2080",
+   "party": "Unaffiliated",
+   "total": 44066.22,
+   "n_contrib": 642,
+   "by_type": {
+    "individuals": 36869.52,
+    "pacs_orgs": 6350.0,
+    "party": 800.0,
+    "self": 46.7,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Gem State Victory Fund",
+     "amt": 1000.0
+    },
+    {
+     "n": "PAC for Public Lands",
+     "amt": 1000.0
+    },
+    {
+     "n": "Valley Food Services",
+     "amt": 1000.0
+    },
+    {
+     "n": "Political Action Committee for Education",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Dairy Industry PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Steve Miller",
+   "office": "State House",
+   "district": "24",
+   "committee": "Miller, Steve",
+   "committee_id": "442",
+   "party": "Republican",
+   "total": 24185.06,
+   "n_contrib": 42,
+   "by_type": {
+    "individuals": 8885.06,
+    "pacs_orgs": 15300.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Idahos Future PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Dairy Industry PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Leadership for Idaho PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Health Care Association PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Tree Top Ranches, LP Idaho",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Chance Requa",
+   "office": "State House",
+   "district": "24",
+   "committee": "Chance Requa for Idaho",
+   "committee_id": "3649",
+   "party": "Republican",
+   "total": 23864.59,
+   "n_contrib": 60,
+   "by_type": {
+    "individuals": 8795.0,
+    "pacs_orgs": 13719.59,
+    "party": 1000.0,
+    "self": 0.0,
+    "other": 350.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Dairy Industry PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho State AFL-CIO State PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Requa Cattle",
+     "amt": 1000.0
+    },
+    {
+     "n": "Micron Technology Inc",
+     "amt": 1000.0
+    },
+    {
+     "n": "PAC for Public Lands",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "William Mostoller",
+   "office": "State House",
+   "district": "24",
+   "committee": "William Mostoller For Idaho",
+   "committee_id": "3793",
+   "party": "Republican",
+   "total": 16485.0,
+   "n_contrib": 53,
+   "by_type": {
+    "individuals": 5565.0,
+    "pacs_orgs": 1950.0,
+    "party": 0.0,
+    "self": 6670.0,
+    "other": 2300.0
+   },
+   "top_groups": [
+    {
+     "n": "Smith, Driscoll, & Associates, PLLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "MVLA PAC, inc.",
+     "amt": 450.0
+    },
+    {
+     "n": "Canyonview farms",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Cherie Vollmer",
+   "office": "State House",
+   "district": "25",
+   "committee": "Cherie Vollmer For Idaho",
+   "committee_id": "2908",
+   "party": "Republican",
+   "total": 72660.15,
+   "n_contrib": 205,
+   "by_type": {
+    "individuals": 34140.15,
+    "pacs_orgs": 36220.0,
+    "party": 1000.0,
+    "self": 0.0,
+    "other": 1300.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Association of Realtors, Inc.",
+     "amt": 2000.0
+    },
+    {
+     "n": "Idaho Land Fund",
+     "amt": 2000.0
+    },
+    {
+     "n": "Idaho Farm Bureau Federation Political Action Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "S R S G A Inc.",
+     "amt": 1250.0
+    },
+    {
+     "n": "Idaho Hospital Association PAC",
+     "amt": 1250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Grayson Stone",
+   "office": "State House",
+   "district": "25",
+   "committee": "Stone for Idaho",
+   "committee_id": "3797",
+   "party": "Republican",
+   "total": 56303.26,
+   "n_contrib": 84,
+   "by_type": {
+    "individuals": 8383.06,
+    "pacs_orgs": 33070.2,
+    "party": 1000.0,
+    "self": 10000.0,
+    "other": 3850.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Power Company",
+     "amt": 1000.0
+    },
+    {
+     "n": "Mickelson Farms LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "JES Enterprises, LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Bat Holdings LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "2T Real Estate Holdings LLC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "David Leavitt",
+   "office": "State House",
+   "district": "25",
+   "committee": "Leavitt4Idaho",
+   "committee_id": "711",
+   "party": "Republican",
+   "total": 30470.11,
+   "n_contrib": 87,
+   "by_type": {
+    "individuals": 22555.13,
+    "pacs_orgs": 6750.0,
+    "party": 0.0,
+    "self": 1164.98,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Smith, Driscoll & Associates, PLLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Rhino Hunters of the Inland Northwest",
+     "amt": 1000.0
+    },
+    {
+     "n": "SMC Properties, LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho House Republican Caucus",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Charter School PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Andrew Messer",
+   "office": "State House",
+   "district": "25",
+   "committee": "Andrew Messer for Idaho",
+   "committee_id": "3743",
+   "party": "Republican",
+   "total": 12907.66,
+   "n_contrib": 37,
+   "by_type": {
+    "individuals": 10397.1,
+    "pacs_orgs": 2510.56,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Smith, Driscoll $ Associates, PLLC",
+     "amt": 500.0
+    },
+    {
+     "n": "MVLA PAC, inc.",
+     "amt": 431.4
+    },
+    {
+     "n": "Idaho Freedom PAC",
+     "amt": 400.0
+    },
+    {
+     "n": "Hagerman I.D.E.A. Inc",
+     "amt": 179.16
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Donald Hall",
+   "office": "State House",
+   "district": "25",
+   "committee": "Don Hall for Idaho",
+   "committee_id": "2709",
+   "party": "Republican",
+   "total": 10412.42,
+   "n_contrib": 18,
+   "by_type": {
+    "individuals": 4475.0,
+    "pacs_orgs": 5030.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 907.42
+   },
+   "top_groups": [
+    {
+     "n": "Leading Idaho PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Dairy Industry PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Valley Food Service Inc.",
+     "amt": 1000.0
+    },
+    {
+     "n": "Michael Kaine & Associates PLLC",
+     "amt": 500.0
+    },
+    {
+     "n": "Idaho Power Company",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Marla Palmer",
+   "office": "State House",
+   "district": "25",
+   "committee": "Marla Palmer",
+   "committee_id": "3707",
+   "party": "Democratic",
+   "total": 10126.12,
+   "n_contrib": 69,
+   "by_type": {
+    "individuals": 6732.39,
+    "pacs_orgs": 1928.73,
+    "party": 465.0,
+    "self": 0.0,
+    "other": 1000.0
+   },
+   "top_groups": [
+    {
+     "n": "Gem State Victory Fund",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Democratic Legislative Campaign Committee",
+     "amt": 500.0
+    },
+    {
+     "n": "Twin Falls County Democratic Central Committee",
+     "amt": 465.0
+    },
+    {
+     "n": "Omega Service Coordination, Incv",
+     "amt": 400.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Joshua Callen",
+   "office": "State House",
+   "district": "25",
+   "committee": "JOSH CALLEN",
+   "committee_id": "3774",
+   "party": "Republican",
+   "total": 4000.0,
+   "n_contrib": 10,
+   "by_type": {
+    "individuals": 3950.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 50.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Liyah Babayan",
+   "office": "State House",
+   "district": "25",
+   "committee": "State Legislature Dist 25",
+   "committee_id": "3556",
+   "party": "Unaffiliated",
+   "total": 3151.0,
+   "n_contrib": 26,
+   "by_type": {
+    "individuals": 3135.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 16.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Lance Clow",
+   "office": "State House",
+   "district": "25",
+   "committee": "Elect Lance Clow",
+   "committee_id": "196",
+   "party": "Republican",
+   "total": 2000.0,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 2000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Committee to Expand The Middle Class",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Automobile Dealers Assn AUTOPAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Allstate Insurance Company",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Zaine Newberry",
+   "office": "State House",
+   "district": "25",
+   "committee": "Newberry, Zaine",
+   "committee_id": "3714",
+   "party": "Republican",
+   "total": 35.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 35.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Michael Pohanka",
+   "office": "State House",
+   "district": "26",
+   "committee": "Mike Pohanka For State Representative",
+   "committee_id": "156",
+   "party": "Republican",
+   "total": 109045.92,
+   "n_contrib": 207,
+   "by_type": {
+    "individuals": 42744.3,
+    "pacs_orgs": 58000.0,
+    "party": 2000.0,
+    "self": 1000.0,
+    "other": 5301.62
+   },
+   "top_groups": [
+    {
+     "n": "ICUA PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "Idaho Power Company",
+     "amt": 2000.0
+    },
+    {
+     "n": "NS Group Idaho",
+     "amt": 2000.0
+    },
+    {
+     "n": "ICULAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Professional Firefighters of Idaho Political Action Committee",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kevin Marsh",
+   "office": "State House",
+   "district": "26",
+   "committee": "Kevin Marsh for Idaho",
+   "committee_id": "3603",
+   "party": "Democratic",
+   "total": 61288.54,
+   "n_contrib": 211,
+   "by_type": {
+    "individuals": 36254.39,
+    "pacs_orgs": 12100.0,
+    "party": 7600.0,
+    "self": 0.0,
+    "other": 5334.15
+   },
+   "top_groups": [
+    {
+     "n": "Blaine County Democratic Central Committee",
+     "amt": 4000.0
+    },
+    {
+     "n": "Idaho Democratic Legislative Campaign Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "Gem State Victory Fund",
+     "amt": 2000.0
+    },
+    {
+     "n": "Jerome District Democrat Party",
+     "amt": 2000.0
+    },
+    {
+     "n": "Twin Falls County Democratic Central Committee",
+     "amt": 1100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Anita Janis",
+   "office": "State House",
+   "district": "26",
+   "committee": "Anita for Idaho",
+   "committee_id": "3656",
+   "party": "Democratic",
+   "total": 49005.4,
+   "n_contrib": 179,
+   "by_type": {
+    "individuals": 31054.25,
+    "pacs_orgs": 5000.0,
+    "party": 6900.0,
+    "self": 220.0,
+    "other": 5831.15
+   },
+   "top_groups": [
+    {
+     "n": "Blaine County Democratic Central Committee",
+     "amt": 4000.0
+    },
+    {
+     "n": "Jerome District Democrat Party",
+     "amt": 2000.0
+    },
+    {
+     "n": "Gem State Victory Fund",
+     "amt": 2000.0
+    },
+    {
+     "n": "Idaho Democratic Legislative Campaign Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "LD 26 Democrats",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Lyle Johnstone",
+   "office": "State House",
+   "district": "26",
+   "committee": "Lyle 4 Idaho",
+   "committee_id": "307",
+   "party": "Republican",
+   "total": 33245.72,
+   "n_contrib": 91,
+   "by_type": {
+    "individuals": 19957.82,
+    "pacs_orgs": 3019.6,
+    "party": 5000.0,
+    "self": 0.0,
+    "other": 5268.3
+   },
+   "top_groups": [
+    {
+     "n": "Blaine County Republican Central Committee",
+     "amt": 4000.0
+    },
+    {
+     "n": "Lincoln County Republican Central Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "MVLA PAC, inc.",
+     "amt": 1000.0
+    },
+    {
+     "n": "SMC Properties LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Defend Liberty Idaho",
+     "amt": 155.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jessie Bell",
+   "office": "State House",
+   "district": "26",
+   "committee": "Campaign Fund of Jessie Bell",
+   "committee_id": "2683",
+   "party": "Democratic",
+   "total": 6505.0,
+   "n_contrib": 16,
+   "by_type": {
+    "individuals": 6505.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Jack Nelsen",
+   "office": "State House",
+   "district": "26",
+   "committee": "Jack Nelsen Idaho",
+   "committee_id": "202",
+   "party": "Republican",
+   "total": 3354.38,
+   "n_contrib": 7,
+   "by_type": {
+    "individuals": 1000.0,
+    "pacs_orgs": 2000.0,
+    "party": 0.0,
+    "self": 354.38,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Micron",
+     "amt": 500.0
+    },
+    {
+     "n": "Idaho Cable and Broadband Association",
+     "amt": 500.0
+    },
+    {
+     "n": "Merk",
+     "amt": 250.0
+    },
+    {
+     "n": "Stimson Lumber Co",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Isabella Schiffler",
+   "office": "State House",
+   "district": "26",
+   "committee": "Schiffler, Isabella",
+   "committee_id": "3581",
+   "party": "Unaffiliated",
+   "total": 3257.03,
+   "n_contrib": 24,
+   "by_type": {
+    "individuals": 3007.03,
+    "pacs_orgs": 250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Jeffrey Emerick",
+   "office": "State House",
+   "district": "26",
+   "committee": "Jeff Emerick for Idaho",
+   "committee_id": "2755",
+   "party": "Republican",
+   "total": 2100.0,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 2100.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Christopher 'Chris' Hansen",
+   "office": "State House",
+   "district": "26",
+   "committee": "Hansen for Idaho",
+   "committee_id": "855",
+   "party": "Democratic",
+   "total": 37.5,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 37.5,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "USPS (Corp HQ)",
+     "amt": 37.5
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Douglas Pickett",
+   "office": "State House",
+   "district": "27",
+   "committee": "Pickett for Idaho",
+   "committee_id": "235",
+   "party": "Republican",
+   "total": 24750.0,
+   "n_contrib": 48,
+   "by_type": {
+    "individuals": 500.0,
+    "pacs_orgs": 24250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Farm Bureau Federation Political Action Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "Idaho Dairy Industry PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "St Lukes Health Plan",
+     "amt": 1000.0
+    },
+    {
+     "n": "Maverick",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Cattle PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Patrick Field",
+   "office": "State House",
+   "district": "27",
+   "committee": "Patrick Field",
+   "committee_id": "290",
+   "party": "Republican",
+   "total": 13363.17,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 13363.17,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Clay Handy",
+   "office": "State House",
+   "district": "27",
+   "committee": "Clay Handy",
+   "committee_id": "400",
+   "party": "Republican",
+   "total": 12775.0,
+   "n_contrib": 25,
+   "by_type": {
+    "individuals": 1025.0,
+    "pacs_orgs": 11750.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "St Lukes Health Plan Inc",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Dairy Industry PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Truck PAC INC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Farm Bureau Federation Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Power",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Richard Cheatum",
+   "office": "State House",
+   "district": "28",
+   "committee": "Cheatum For House",
+   "committee_id": "82",
+   "party": "Republican",
+   "total": 64907.47,
+   "n_contrib": 148,
+   "by_type": {
+    "individuals": 12007.47,
+    "pacs_orgs": 48150.0,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 4250.0
+   },
+   "top_groups": [
+    {
+     "n": "Pocatello Firefighters PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Micron Technology Inc.",
+     "amt": 1500.0
+    },
+    {
+     "n": "St. Luke's Health Plan Inc",
+     "amt": 1500.0
+    },
+    {
+     "n": "Idaho Power Company",
+     "amt": 1500.0
+    },
+    {
+     "n": "IDAHO ASSOCIATION OF REALTORS INC",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "James Lamborn",
+   "office": "State House",
+   "district": "28",
+   "committee": "Lamborn for Idaho",
+   "committee_id": "132",
+   "party": "Republican",
+   "total": 34486.62,
+   "n_contrib": 196,
+   "by_type": {
+    "individuals": 29161.62,
+    "pacs_orgs": 5125.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 200.0
+   },
+   "top_groups": [
+    {
+     "n": "POWER COUNTY REPULICAN CENTRAL COMMITTEE",
+     "amt": 2000.0
+    },
+    {
+     "n": "SMC PROPERTIES LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "JTR HOLDINGS LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "CUSTER COUNTY REPUBLICAN CENTRAL COMMITTEE",
+     "amt": 550.0
+    },
+    {
+     "n": "BAR 3G TRANSPORT LLC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Dan Garner",
+   "office": "State House",
+   "district": "28",
+   "committee": "Dan Garner for Idaho",
+   "committee_id": "192",
+   "party": "Republican",
+   "total": 23960.0,
+   "n_contrib": 52,
+   "by_type": {
+    "individuals": 4735.0,
+    "pacs_orgs": 14600.0,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 4125.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Farm Bureau Federation Political Action Committee",
+     "amt": 1500.0
+    },
+    {
+     "n": "Idaho Dairy Industry PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho State AFL-CIO State PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Micron Technology Inc.",
+     "amt": 1000.0
+    },
+    {
+     "n": "Bayer US LLC Employee PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jayson Meline",
+   "office": "State House",
+   "district": "28",
+   "committee": "Meline for a Sensible, Practical, and Balanced Idaho",
+   "committee_id": "863",
+   "party": "Democratic",
+   "total": 7370.0,
+   "n_contrib": 24,
+   "by_type": {
+    "individuals": 1655.0,
+    "pacs_orgs": 750.0,
+    "party": 4865.0,
+    "self": 0.0,
+    "other": 100.0
+   },
+   "top_groups": [
+    {
+     "n": "Bannock County Democratic Central Committee",
+     "amt": 4000.0
+    },
+    {
+     "n": "POWER COUNTY DEMOCRATS",
+     "amt": 865.0
+    },
+    {
+     "n": "Idaho Democratic Legislative Campaign Committee",
+     "amt": 500.0
+    },
+    {
+     "n": "Gem State Victory Fund",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kimberly Jackman",
+   "office": "State House",
+   "district": "28",
+   "committee": "Kim Jackman for Idaho",
+   "committee_id": "3781",
+   "party": "Democratic",
+   "total": 7109.56,
+   "n_contrib": 43,
+   "by_type": {
+    "individuals": 3492.0,
+    "pacs_orgs": 558.55,
+    "party": 2889.01,
+    "self": 170.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Bannock County Democratic Central Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "POWER COUNTY DEMOCRATS",
+     "amt": 865.0
+    },
+    {
+     "n": "Idaho Democratic Legislative Campaign Committee",
+     "amt": 500.0
+    },
+    {
+     "n": "ICCU",
+     "amt": 58.55
+    },
+    {
+     "n": "Idaho State Democratic Party",
+     "amt": 24.01
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Michael 'Mike' Saville",
+   "office": "State House",
+   "district": "28",
+   "committee": "Committee To Elect Mike Saville",
+   "committee_id": "745",
+   "party": "Republican",
+   "total": 735.0,
+   "n_contrib": 12,
+   "by_type": {
+    "individuals": 735.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Nathan Roberts",
+   "office": "State House",
+   "district": "29",
+   "committee": "Roberts for Idaho",
+   "committee_id": "245",
+   "party": "Democratic",
+   "total": 79280.01,
+   "n_contrib": 360,
+   "by_type": {
+    "individuals": 39609.25,
+    "pacs_orgs": 26170.76,
+    "party": 4000.0,
+    "self": 0.0,
+    "other": 9500.0
+   },
+   "top_groups": [
+    {
+     "n": "Bannock County Democratic Central Committee",
+     "amt": 4000.0
+    },
+    {
+     "n": "International Union of Operating Engineers Local 302-SPF",
+     "amt": 2000.0
+    },
+    {
+     "n": "Idaho State AFL-CIO State PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Solidarity Pac",
+     "amt": 2000.0
+    },
+    {
+     "n": "Pocatello Firefighters PAC",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Dustin Manwaring",
+   "office": "State House",
+   "district": "29",
+   "committee": "Manwaring for Idaho",
+   "committee_id": "40",
+   "party": "Republican",
+   "total": 69473.35,
+   "n_contrib": 122,
+   "by_type": {
+    "individuals": 4400.0,
+    "pacs_orgs": 55823.35,
+    "party": 1500.0,
+    "self": 0.0,
+    "other": 7750.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Dairy Industry PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "UHFG Insurance Political Action Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "Leadership for Idaho PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Idaho Potato Industry PAC, Inc.",
+     "amt": 2000.0
+    },
+    {
+     "n": "Micron Technology, Inc.",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Mary Shea",
+   "office": "State House",
+   "district": "29",
+   "committee": "Mary For Idaho",
+   "committee_id": "544",
+   "party": "Democratic",
+   "total": 54822.22,
+   "n_contrib": 281,
+   "by_type": {
+    "individuals": 34172.22,
+    "pacs_orgs": 10650.0,
+    "party": 4000.0,
+    "self": 0.0,
+    "other": 6000.0
+   },
+   "top_groups": [
+    {
+     "n": "Bannock County Democratic Central Committee",
+     "amt": 4000.0
+    },
+    {
+     "n": "Gem State Victory Fund",
+     "amt": 2000.0
+    },
+    {
+     "n": "Idaho Democratic Legislative Campaign Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "Smart TD PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho State AFL-CIO State PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jennifer Miles",
+   "office": "State House",
+   "district": "29",
+   "committee": "Miles For Idaho",
+   "committee_id": "3858",
+   "party": "Republican",
+   "total": 34558.25,
+   "n_contrib": 163,
+   "by_type": {
+    "individuals": 19791.25,
+    "pacs_orgs": 11317.0,
+    "party": 1500.0,
+    "self": 0.0,
+    "other": 1950.0
+   },
+   "top_groups": [
+    {
+     "n": "Bannock County Republican Central Committee",
+     "amt": 1500.0
+    },
+    {
+     "n": "ANRIPAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Ramsey Heating and Electric,",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Farm Bureau Federation PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Land Fund",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Tanya Burgoyne",
+   "office": "State House",
+   "district": "29",
+   "committee": "Burgoyne for Idaho",
+   "committee_id": "341",
+   "party": "Republican",
+   "total": 12755.39,
+   "n_contrib": 51,
+   "by_type": {
+    "individuals": 3455.0,
+    "pacs_orgs": 8350.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 950.39
+   },
+   "top_groups": [
+    {
+     "n": "Reynolds",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Summit PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho House Republican Caucus",
+     "amt": 1000.0
+    },
+    {
+     "n": "Mountain View Hospital",
+     "amt": 500.0
+    },
+    {
+     "n": "Airbnb",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Ben Fuhriman",
+   "office": "State House",
+   "district": "30",
+   "committee": "Ben Fuhriman Legislative Race Candidate",
+   "committee_id": "467",
+   "party": "Republican",
+   "total": 87598.96,
+   "n_contrib": 214,
+   "by_type": {
+    "individuals": 35048.96,
+    "pacs_orgs": 48200.0,
+    "party": 250.0,
+    "self": 0.0,
+    "other": 4100.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Hospital Association PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "St. Luke's Health Plan, Inc.",
+     "amt": 1500.0
+    },
+    {
+     "n": "Micron Technology, Inc",
+     "amt": 1500.0
+    },
+    {
+     "n": "Idaho Health Care Association PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "Larsen Farms",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Julianne Young",
+   "office": "State House",
+   "district": "30",
+   "committee": "Young for Idaho House",
+   "committee_id": "281",
+   "party": "Republican",
+   "total": 52864.56,
+   "n_contrib": 183,
+   "by_type": {
+    "individuals": 39176.96,
+    "pacs_orgs": 10900.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 2787.6
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Summit PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Rhino Hunters of the Inland Northwest",
+     "amt": 1000.0
+    },
+    {
+     "n": "SMC Properties LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Butte County Republican Central Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "A & B Ventures LLC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "David Cannon",
+   "office": "State House",
+   "district": "30",
+   "committee": "Cannon for Idaho",
+   "committee_id": "478",
+   "party": "Republican",
+   "total": 26525.0,
+   "n_contrib": 50,
+   "by_type": {
+    "individuals": 1575.0,
+    "pacs_orgs": 24950.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Farm Bureau Federation Political Action Committee",
+     "amt": 1750.0
+    },
+    {
+     "n": "AT&T",
+     "amt": 1000.0
+    },
+    {
+     "n": "Anheuser Busch Companies",
+     "amt": 1000.0
+    },
+    {
+     "n": "Altria Client Services, LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Coeur D'Alene Tribe",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Breane Buckingham",
+   "office": "State House",
+   "district": "30",
+   "committee": "Buckingham For Idaho",
+   "committee_id": "943",
+   "party": "Democratic",
+   "total": 3049.68,
+   "n_contrib": 38,
+   "by_type": {
+    "individuals": 2557.29,
+    "pacs_orgs": 250.0,
+    "party": 100.0,
+    "self": 0.0,
+    "other": 142.39
+   },
+   "top_groups": [
+    {
+     "n": "Gem State Victory Fund",
+     "amt": 250.0
+    },
+    {
+     "n": "Butte County Democrats",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Rodney Furniss",
+   "office": "State House",
+   "district": "31",
+   "committee": "Rod Furniss For Idaho",
+   "committee_id": "157",
+   "party": "Republican",
+   "total": 71810.06,
+   "n_contrib": 115,
+   "by_type": {
+    "individuals": 13360.06,
+    "pacs_orgs": 54000.0,
+    "party": 1000.0,
+    "self": 0.0,
+    "other": 3450.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Hospital Association PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Idaho Health Care Association PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Micron Technology, Inc.",
+     "amt": 1500.0
+    },
+    {
+     "n": "St. Luke's Health Plan Inc",
+     "amt": 1500.0
+    },
+    {
+     "n": "Idaho Farm Bureau Federation Political Action Committee",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Karey Hanks",
+   "office": "State House",
+   "district": "31",
+   "committee": "Karey Hanks for Idaho",
+   "committee_id": "239",
+   "party": "Republican",
+   "total": 41272.07,
+   "n_contrib": 120,
+   "by_type": {
+    "individuals": 32415.27,
+    "pacs_orgs": 8625.0,
+    "party": 0.0,
+    "self": 131.8,
+    "other": 100.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Summit PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "KuKista",
+     "amt": 1000.0
+    },
+    {
+     "n": "SMC Properties",
+     "amt": 1000.0
+    },
+    {
+     "n": "Smith, Driscoll & Associates",
+     "amt": 1000.0
+    },
+    {
+     "n": "Webb Management Services",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jerald Raymond",
+   "office": "State House",
+   "district": "31",
+   "committee": "Raymond4Idaho",
+   "committee_id": "163",
+   "party": "Republican",
+   "total": 22535.2,
+   "n_contrib": 48,
+   "by_type": {
+    "individuals": 2485.2,
+    "pacs_orgs": 19600.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 450.0
+   },
+   "top_groups": [
+    {
+     "n": "Micron Technology Inc.",
+     "amt": 1500.0
+    },
+    {
+     "n": "AT&T",
+     "amt": 1000.0
+    },
+    {
+     "n": "Maverick",
+     "amt": 1000.0
+    },
+    {
+     "n": "St. Luke's Health Plan, Inc",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Dairy Industry PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Stephanie Mickelsen",
+   "office": "State House",
+   "district": "32",
+   "committee": "Stephanie Mickelsen for Idaho",
+   "committee_id": "39",
+   "party": "Republican",
+   "total": 85185.15,
+   "n_contrib": 137,
+   "by_type": {
+    "individuals": 35985.0,
+    "pacs_orgs": 43900.0,
+    "party": 0.0,
+    "self": 1530.0,
+    "other": 3770.15
+   },
+   "top_groups": [
+    {
+     "n": "BONNEVILLE COUNTY REPUBLICAN CENTRAL COMMITTEE",
+     "amt": 2000.0
+    },
+    {
+     "n": "St. Luke's Health Plan Inc",
+     "amt": 1500.0
+    },
+    {
+     "n": "UHFG PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "Micron Technology, Inc.",
+     "amt": 1500.0
+    },
+    {
+     "n": "Maverik, Inc",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Erin Bingham",
+   "office": "State House",
+   "district": "32",
+   "committee": "Erin Bingham For Idaho",
+   "committee_id": "3590",
+   "party": "Republican",
+   "total": 68345.0,
+   "n_contrib": 149,
+   "by_type": {
+    "individuals": 22400.0,
+    "pacs_orgs": 38775.0,
+    "party": 2000.0,
+    "self": 70.0,
+    "other": 5100.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Hospital Association PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Bonneville County Republican Central Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "Snake River Sugarbeet Growers PAC",
+     "amt": 1250.0
+    },
+    {
+     "n": "St. Luke's Health Plan Inc.",
+     "amt": 1250.0
+    },
+    {
+     "n": "Idaho AGC State Political Action Committee",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kelly Golden",
+   "office": "State House",
+   "district": "32",
+   "committee": "Golden4Idaho",
+   "committee_id": "758",
+   "party": "Republican",
+   "total": 24712.0,
+   "n_contrib": 97,
+   "by_type": {
+    "individuals": 17992.0,
+    "pacs_orgs": 5650.0,
+    "party": 0.0,
+    "self": 570.0,
+    "other": 500.0
+   },
+   "top_groups": [
+    {
+     "n": "SMC Properties LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "McKellar Insurance",
+     "amt": 1000.0
+    },
+    {
+     "n": "ID Family PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Summit PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Jesses Transportation",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Brian McKellar",
+   "office": "State House",
+   "district": "32",
+   "committee": "Brian McKellar for District 32",
+   "committee_id": "3576",
+   "party": "Republican",
+   "total": 21380.0,
+   "n_contrib": 52,
+   "by_type": {
+    "individuals": 13380.0,
+    "pacs_orgs": 7400.0,
+    "party": 0.0,
+    "self": 100.0,
+    "other": 500.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Summit PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "The Buckner Company",
+     "amt": 1000.0
+    },
+    {
+     "n": "Smith, Driscoll & Associates PLLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Animal Farm Real Estate LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Animal Farm Family LLC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Wendy Horman",
+   "office": "State House",
+   "district": "32",
+   "committee": "Committee to Elect Wendy Horman",
+   "committee_id": "228",
+   "party": "Republican",
+   "total": 10350.0,
+   "n_contrib": 17,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 10350.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Coeur d'Alene Tribe",
+     "amt": 1000.0
+    },
+    {
+     "n": "Avista",
+     "amt": 1000.0
+    },
+    {
+     "n": "Intermountain Gas Company",
+     "amt": 1000.0
+    },
+    {
+     "n": "Altria Client Services LLC",
+     "amt": 500.0
+    },
+    {
+     "n": "CoreCivic",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kamber Weninger",
+   "office": "State House",
+   "district": "32",
+   "committee": "Kamber for Idaho",
+   "committee_id": "3655",
+   "party": "Democratic",
+   "total": 3841.01,
+   "n_contrib": 34,
+   "by_type": {
+    "individuals": 1290.96,
+    "pacs_orgs": 0.0,
+    "party": 1500.0,
+    "self": 1050.05,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Bonneville County Democratic Central Committee",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Barbara Ehardt",
+   "office": "State House",
+   "district": "33",
+   "committee": "Ehardt, Barbara",
+   "committee_id": "312",
+   "party": "Republican",
+   "total": 60759.1,
+   "n_contrib": 140,
+   "by_type": {
+    "individuals": 23666.4,
+    "pacs_orgs": 29198.0,
+    "party": 2000.0,
+    "self": 0.0,
+    "other": 5894.7
+   },
+   "top_groups": [
+    {
+     "n": "Bonneville County Republican Central Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "Idaho Summit PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Idaho Farm Bureau Federation Political Action Committee",
+     "amt": 1500.0
+    },
+    {
+     "n": "Idaho REALTORS PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "Idaho House Republican Caucus",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Marco Erickson",
+   "office": "State House",
+   "district": "33",
+   "committee": "Marco For Idaho",
+   "committee_id": "102",
+   "party": "Republican",
+   "total": 34982.4,
+   "n_contrib": 65,
+   "by_type": {
+    "individuals": 3282.4,
+    "pacs_orgs": 28150.0,
+    "party": 2000.0,
+    "self": 0.0,
+    "other": 1550.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Hospital Association PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Bonneville County Republican Central Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "Idaho Health Care Association PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "St Lukes Health Plan Inc",
+     "amt": 1000.0
+    },
+    {
+     "n": "Davita",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Connor Cook",
+   "office": "State House",
+   "district": "33",
+   "committee": "Connor Cook",
+   "committee_id": "3840",
+   "party": "Republican",
+   "total": 29111.52,
+   "n_contrib": 83,
+   "by_type": {
+    "individuals": 15711.52,
+    "pacs_orgs": 12400.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1000.0
+   },
+   "top_groups": [
+    {
+     "n": "Idaho Hospital Association PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Meridian Firefighters PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Simison Leadership PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "International Association of Fire Fighters",
+     "amt": 1000.0
+    },
+    {
+     "n": "HFI Management LLC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jilene Burger",
+   "office": "State House",
+   "district": "33",
+   "committee": "Jilene Burger for Legislature",
+   "committee_id": "1010",
+   "party": "Republican",
+   "total": 13565.9,
+   "n_contrib": 54,
+   "by_type": {
+    "individuals": 10065.9,
+    "pacs_orgs": 3500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Smith, Driscoll & Associates",
+     "amt": 1000.0
+    },
+    {
+     "n": "Advanced Agronomics Inc.",
+     "amt": 1000.0
+    },
+    {
+     "n": "Inform Idaho Inc.",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Chance Marshall",
+   "office": "State House",
+   "district": "33",
+   "committee": "Chance For Idaho",
+   "committee_id": "3318",
+   "party": "Democratic",
+   "total": 8037.18,
+   "n_contrib": 86,
+   "by_type": {
+    "individuals": 5587.18,
+    "pacs_orgs": 600.0,
+    "party": 1750.0,
+    "self": 0.0,
+    "other": 100.0
+   },
+   "top_groups": [
+    {
+     "n": "Bonneville County Democratic Central Committee",
+     "amt": 1750.0
+    },
+    {
+     "n": "Gem State Victory Fund",
+     "amt": 500.0
+    },
+    {
+     "n": "Planned Parenthood Votes Idaho PAC",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Todd DeVries",
+   "office": "State House",
+   "district": "33",
+   "committee": "Todd for Idaho",
+   "committee_id": "3731",
+   "party": "Democratic",
+   "total": 6692.79,
+   "n_contrib": 39,
+   "by_type": {
+    "individuals": 5092.79,
+    "pacs_orgs": 0.0,
+    "party": 1500.0,
+    "self": 100.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Bonneville County Democratic Central Committee",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Miranda Marquit",
+   "office": "State House",
+   "district": "33",
+   "committee": "MirandaforIdaho",
+   "committee_id": "104",
+   "party": "Democratic",
+   "total": 71.52,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 71.52,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Britt Raybould",
+   "office": "State House",
+   "district": "34",
+   "committee": "Britt Raybould for Idaho",
+   "committee_id": "36",
+   "party": "Republican",
+   "total": 54950.0,
+   "n_contrib": 99,
+   "by_type": {
+    "individuals": 8200.0,
+    "pacs_orgs": 46000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 750.0
+   },
+   "top_groups": [
+    {
+     "n": "St. Luke's Health Plan, Inc.",
+     "amt": 1500.0
+    },
+    {
+     "n": "Idaho Power Company",
+     "amt": 1250.0
+    },
+    {
+     "n": "Idaho Cattle PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho House Republican Caucus",
+     "amt": 1000.0
+    },
+    {
+     "n": "SRSGA Inc.",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jon Weber",
+   "office": "State House",
+   "district": "34",
+   "committee": "Team Weber",
+   "committee_id": "31",
+   "party": "Republican",
+   "total": 19300.0,
+   "n_contrib": 42,
+   "by_type": {
+    "individuals": 700.0,
+    "pacs_orgs": 18600.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Micron Technology",
+     "amt": 1500.0
+    },
+    {
+     "n": "Idaho Dairy Industry PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "St Luke's Health Plan Inc",
+     "amt": 1000.0
+    },
+    {
+     "n": "Leadership for Idaho PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idahos Future PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Larry Golden",
+   "office": "State House",
+   "district": "34",
+   "committee": "Larry Golden for State Representative",
+   "committee_id": "868",
+   "party": "Republican",
+   "total": 3720.79,
+   "n_contrib": 32,
+   "by_type": {
+    "individuals": 3720.79,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Michael Veile",
+   "office": "State House",
+   "district": "35",
+   "committee": "Mike Veile for Idaho",
+   "committee_id": "3281",
+   "party": "Republican",
+   "total": 82280.0,
+   "n_contrib": 150,
+   "by_type": {
+    "individuals": 28705.0,
+    "pacs_orgs": 47975.0,
+    "party": 2500.0,
+    "self": 0.0,
+    "other": 3100.0
+   },
+   "top_groups": [
+    {
+     "n": "UHFG Insurance Political Action Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "Idaho Hospital Association PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Bonneville County Republican Central Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "Idaho Forest Group",
+     "amt": 1500.0
+    },
+    {
+     "n": "Snake River Sugarbeet Growers PAC",
+     "amt": 1250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Josh Wheeler",
+   "office": "State House",
+   "district": "35",
+   "committee": "Joshua D Wheeler",
+   "committee_id": "305",
+   "party": "Republican",
+   "total": 39084.19,
+   "n_contrib": 75,
+   "by_type": {
+    "individuals": 6934.19,
+    "pacs_orgs": 29050.0,
+    "party": 2000.0,
+    "self": 0.0,
+    "other": 1100.0
+   },
+   "top_groups": [
+    {
+     "n": "Bonneville County Republican Central Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "St. Luke's Health Plan, Inc.",
+     "amt": 1500.0
+    },
+    {
+     "n": "Idaho Dairy Industry PAC Inc",
+     "amt": 1000.0
+    },
+    {
+     "n": "Rivers West Construction",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Chapter National Electrical Contractors Assn",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Chad Christensen",
+   "office": "State House",
+   "district": "35",
+   "committee": "Chad For Idaho",
+   "committee_id": "1118",
+   "party": "Republican",
+   "total": 33083.75,
+   "n_contrib": 123,
+   "by_type": {
+    "individuals": 25183.74,
+    "pacs_orgs": 7700.01,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 200.0
+   },
+   "top_groups": [
+    {
+     "n": "Sto Cazzo Holdings",
+     "amt": 1000.0
+    },
+    {
+     "n": "Inform Idaho Inc",
+     "amt": 1000.0
+    },
+    {
+     "n": "SMC Properties",
+     "amt": 1000.0
+    },
+    {
+     "n": "Idaho Summit PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Rhino Hunters of the Inland Northwest",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Walter Boyd",
+   "office": "State House",
+   "district": "35",
+   "committee": "BOYDFORIDAHO",
+   "committee_id": "3711",
+   "party": "Democratic",
+   "total": 1500.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 500.0,
+    "pacs_orgs": 0.0,
+    "party": 1000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Bonneville County Democratic Central Committee",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  }
+ ]
+}
