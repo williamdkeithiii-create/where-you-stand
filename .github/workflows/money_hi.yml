@@ -15,8 +15,43 @@ concurrency:
 jobs:
   money:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
-      - name: Probe Campaign Spending Commission open data (metadata only)
-        run: python3 -I scripts/money/hi_probe.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build Hawaii money file from Campaign Spending Commission open data
+        run: python3 -I scripts/money/hi.py .
+      - name: Privacy check (fails the run if a group name looks like a person)
+        run: python3 -I scripts/money/privacy_check.py data/state_money/HI.json
+      - name: Summary (no individual names)
+        run: |
+          python3 -I - <<'PY'
+          import json
+          from collections import Counter
+          d = json.load(open('data/state_money/HI.json'))
+          f = d['filers']
+          print('through', d['through'], 'filers', len(f), 'total', round(sum(x['total'] for x in f), 2))
+          print(Counter(x['office'] for x in f))
+          print('party', Counter(x['party'] for x in f))
+          print('legislative filers with district', sum(1 for x in f if x['district']))
+          bt = Counter()
+          for x in f:
+              bt.update(x['by_type'])
+          print('by type', {k: round(v, 2) for k, v in bt.items()})
+          for x in sorted(f, key=lambda x: -x['total'])[:10]:
+              print(x['office'], x['district'], x['cand'], x['total'], x['n_contrib'])
+          for x in f:
+              if x['office'] not in ('State Senate', 'State House'):
+                  print('statewide:', x['office'], x['cand'], x['committee'], x['party'], x['total'])
+          PY
+      - name: Save changes
+        run: |
+          git config user.name "where-you-stand-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/state_money/HI.json
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -q -m "State money HI $(date -u +%Y-%m-%d) [skip ci]"
+          for i in 1 2 3 4 5; do git pull -q --rebase --autostash origin money-hi && git push -q origin HEAD:money-hi && exit 0; sleep $((i*7)); done
+          exit 1
