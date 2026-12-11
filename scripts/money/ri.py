@@ -314,6 +314,7 @@ def main():
                   'organization under. District numbers come from the official legislator list.'),
         'filers': filers}
     path = os.path.join(root, 'data', 'state_money', 'RI.json')
+    os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, 'w') as fh:
         json.dump(out, fh, indent=1, ensure_ascii=False)
         fh.write('\n')
