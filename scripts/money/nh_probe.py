@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Probe the NH Secretary of State campaign finance site layout (links, forms). Prints no donor data."""
-import re, sys, html, urllib.request, http.cookiejar
+import re, sys, html, urllib.request, urllib.error, http.cookiejar
 UA = 'where-you-stand-data/1.0 (public voter guide; GitHub Actions)'
 op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
 for url in sys.argv[1:]:
@@ -15,5 +15,8 @@ for url in sys.argv[1:]:
         txt = re.sub(r'<script.*?</script>|<style.*?</style>', ' ', t, flags=re.S | re.I)
         txt = html.unescape(re.sub(r'<[^>]+>', ' ', txt))
         print('TEXT:', ' '.join(txt.split())[:4000])
+    except urllib.error.HTTPError as e:
+        print('ERROR', e.code, dict(e.headers))
+        print('BODY:', ' '.join(e.read(3000).decode('utf-8','replace').split())[:1500])
     except Exception as e:
         print('ERROR', type(e).__name__, e)
