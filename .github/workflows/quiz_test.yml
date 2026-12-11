@@ -1,0 +1,29 @@
+name: Quiz test (test branch, changes nothing)
+on:
+  push:
+    branches: [quiz-neutral]
+  workflow_dispatch:
+    inputs:
+      url:
+        description: 'Site to test (blank = this branch served locally)'
+        required: false
+        default: ''
+permissions:
+  contents: read
+jobs:
+  quiz:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - run: mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm i -s playwright@1.49.1 && npx playwright install --with-deps chromium
+      - run: (python3 -m http.server 8000 >/dev/null 2>&1 &) && sleep 2 && NODE_PATH=/tmp/pw/node_modules node scripts/test_quiz.js "${{ inputs.url || 'http://127.0.0.1:8000/' }}"
+      - name: Live site and app show the same 10 questions as the repo
+        if: ${{ inputs.url != '' }}
+        run: |
+          grep -o "{k:'[a-z]*', n:'[^']*'" index.html > repo.txt
+          curl -s "${{ inputs.url }}?v=$RANDOM" | grep -o "{k:'[a-z]*', n:'[^']*'" > site.txt
+          curl -s "${{ inputs.url }}?source=app&v=$RANDOM" | grep -o "{k:'[a-z]*', n:'[^']*'" > app.txt
+          cat site.txt; diff repo.txt site.txt && diff repo.txt app.txt && echo "PASS site and app match the repo"
