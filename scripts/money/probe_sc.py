@@ -19,9 +19,8 @@ def show(tag, pat, n=2, before=1500, after=800):
     for cid, j in js.items():
         for mm in list(re.finditer(pat, j))[:n]:
             print(tag, cid, '|', j[max(0, mm.start()-before): mm.start()+after].replace('\n', ' '))
-show('C1', r'\.getPublicCampaignDisclosureReports\(', 2, 2500, 900)
-show('C2', r'Candidate/Contribution/Get/All/Campaign/(?:Contributions|Grid)', 2, 400, 600)
-show('C3', r'Contribution Total:', 1, 300, 50)
-show('C4', r'class \w+\{[^}]{0,200}static fromJson\(\w+\)\{return\(0,\w+\.k\)\(new \w+,\w+,\["candidateFilerId', 2, 50, 900)
-show('C5', r'getPublicOfficeAndName|getPublicCampaignReportDetails\(', 3, 200, 700)
+show('S1', r'\.getPublicSearchByFilerName\(', 2, 2200, 1200)
+show('F1', r'Contribution Total:', 1, 0, 6000)
+show('F2', r'Ethics/Get/Public/Candidate/(?!Report)[A-Za-z/]+', 6, 150, 350)
+show('F3', r'class \w+\{static fromJson\(\w+\)\{return\(0,\w+\.k\)\(new \w+,\w+,\["(?:lastName|firstName|name|officeId|office)', 6, 0, 500)
 sys.exit(1)
