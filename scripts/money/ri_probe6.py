@@ -93,6 +93,9 @@ r = op.open(urllib.request.Request(dl, headers={'User-Agent': UA}), timeout=120)
 raw = r.read()
 print('CSV', r.headers.get('Content-Type'), len(raw))
 lines = raw.decode('utf-8', 'replace').splitlines()
+if 'html' in (r.headers.get('Content-Type') or ''):
+    print('HTML TEXT', ' '.join(html.unescape(re.sub(r'<script.*?</script>|<style.*?</style>|<[^>]+>', ' ', raw.decode('utf-8','replace'), flags=re.S|re.I)).split())[:1200])
+    raise SystemExit(0)
 print('CSV lines', len(lines), 'HEADER', lines[0][:800] if lines else None)
 import csv, collections
 rd = list(csv.DictReader(lines))
