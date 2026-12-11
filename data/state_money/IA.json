@@ -1592,6 +1592,46 @@
    "src": null
   },
   {
+   "cand": "Tom Shipley",
+   "office": "State Senate",
+   "district": "9",
+   "committee": "Tom Shipley for Iowa",
+   "committee_id": "2196",
+   "party": "Republican",
+   "total": 12400.0,
+   "n_contrib": 27,
+   "by_type": {
+    "individuals": 2850.0,
+    "pacs_orgs": 9550.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Cedar Rapids Development Group PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "PAC Management Services",
+     "amt": 1200.0
+    },
+    {
+     "n": "Justice For All Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Waste Management, Inc. Employees' Better Govt Fund",
+     "amt": 500.0
+    },
+    {
+     "n": "IWDA PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
    "cand": "James  Uhlenkamp",
    "office": "State Senate",
    "district": "9",
@@ -1779,46 +1819,6 @@
     {
      "n": "Iowa Association of Nurse Anesthetists PAC",
      "amt": 250.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Tom Shipley",
-   "office": "State Senate",
-   "district": "11",
-   "committee": "Tom Shipley for Iowa",
-   "committee_id": "2196",
-   "party": "Republican",
-   "total": 12400.0,
-   "n_contrib": 27,
-   "by_type": {
-    "individuals": 2850.0,
-    "pacs_orgs": 9550.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Cedar Rapids Development Group PAC",
-     "amt": 4000.0
-    },
-    {
-     "n": "PAC Management Services",
-     "amt": 1200.0
-    },
-    {
-     "n": "Justice For All Political Action Committee",
-     "amt": 1000.0
-    },
-    {
-     "n": "Waste Management, Inc. Employees' Better Govt Fund",
-     "amt": 500.0
-    },
-    {
-     "n": "IWDA PAC",
-     "amt": 500.0
     }
    ],
    "src": null
@@ -2024,6 +2024,46 @@
    "src": null
   },
   {
+   "cand": "Tony Bisignano",
+   "office": "State Senate",
+   "district": "15",
+   "committee": "Bisignano for Senate Account",
+   "committee_id": "2115",
+   "party": "Democratic",
+   "total": 94655.0,
+   "n_contrib": 191,
+   "by_type": {
+    "individuals": 14655.0,
+    "pacs_orgs": 80000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RPAC Iowa - REALTORS Political Action Committee",
+     "amt": 7500.0
+    },
+    {
+     "n": "Associated General Contractors of Iowa PAC",
+     "amt": 6000.0
+    },
+    {
+     "n": "Truck PAC Iowa (formerly Motor Carriers PAC)",
+     "amt": 4000.0
+    },
+    {
+     "n": "Elite PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "Plumbers & Steamfitters Local Union #33",
+     "amt": 3500.0
+    }
+   ],
+   "src": null
+  },
+  {
    "cand": "Cherry Hardman",
    "office": "State Senate",
    "district": "16",
@@ -2091,46 +2131,6 @@
     {
      "n": "Van Buren County Republican Central Committee",
      "amt": 499.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Tony Bisignano",
-   "office": "State Senate",
-   "district": "17",
-   "committee": "Bisignano for Senate Account",
-   "committee_id": "2115",
-   "party": "Democratic",
-   "total": 94655.0,
-   "n_contrib": 191,
-   "by_type": {
-    "individuals": 14655.0,
-    "pacs_orgs": 80000.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "RPAC Iowa - REALTORS Political Action Committee",
-     "amt": 7500.0
-    },
-    {
-     "n": "Associated General Contractors of Iowa PAC",
-     "amt": 6000.0
-    },
-    {
-     "n": "Truck PAC Iowa (formerly Motor Carriers PAC)",
-     "amt": 4000.0
-    },
-    {
-     "n": "Elite PAC",
-     "amt": 4000.0
-    },
-    {
-     "n": "Plumbers & Steamfitters Local Union #33",
-     "amt": 3500.0
     }
    ],
    "src": null
@@ -7225,46 +7225,6 @@
    "src": null
   },
   {
-   "cand": "Rick Olson",
-   "office": "State House",
-   "district": "31",
-   "committee": "Committee to Elect Rick Olson To House of Representatives",
-   "committee_id": "1560",
-   "party": "Democratic",
-   "total": 4074.64,
-   "n_contrib": 17,
-   "by_type": {
-    "individuals": 74.64,
-    "pacs_orgs": 4000.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Hy-Vee, Inc. Employees' Political Action Committee",
-     "amt": 2000.0
-    },
-    {
-     "n": "MidAmerican Energy Company PAC",
-     "amt": 500.0
-    },
-    {
-     "n": "Archer Daniels Midland Company - ADM PAC",
-     "amt": 500.0
-    },
-    {
-     "n": "NAIFA-Iowa IFAPAC",
-     "amt": 250.0
-    },
-    {
-     "n": "Iowa Dental Political Action Committee",
-     "amt": 250.0
-    }
-   ],
-   "src": null
-  },
-  {
    "cand": "Jennifer Konfrst",
    "office": "State House",
    "district": "32",
@@ -7827,28 +7787,40 @@
    "src": null
   },
   {
-   "cand": "Eddie Andrews",
+   "cand": "Rick Olson",
    "office": "State House",
    "district": "39",
-   "committee": "Eddie Andrews For Iowa",
-   "committee_id": "2538",
-   "party": "Republican",
-   "total": 750.0,
-   "n_contrib": 2,
+   "committee": "Committee to Elect Rick Olson To House of Representatives",
+   "committee_id": "1560",
+   "party": "Democratic",
+   "total": 4074.64,
+   "n_contrib": 17,
    "by_type": {
-    "individuals": 0.0,
-    "pacs_orgs": 750.0,
+    "individuals": 74.64,
+    "pacs_orgs": 4000.0,
     "party": 0.0,
     "self": 0.0,
     "other": 0.0
    },
    "top_groups": [
     {
-     "n": "Iowa Health PAC",
+     "n": "Hy-Vee, Inc. Employees' Political Action Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "MidAmerican Energy Company PAC",
      "amt": 500.0
     },
     {
-     "n": "Iowa Optometric Association",
+     "n": "Archer Daniels Midland Company - ADM PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "NAIFA-Iowa IFAPAC",
+     "amt": 250.0
+    },
+    {
+     "n": "Iowa Dental Political Action Committee",
      "amt": 250.0
     }
    ],
@@ -8239,6 +8211,34 @@
    "src": null
   },
   {
+   "cand": "Eddie Andrews",
+   "office": "State House",
+   "district": "43",
+   "committee": "Eddie Andrews For Iowa",
+   "committee_id": "2538",
+   "party": "Republican",
+   "total": 750.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 750.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Iowa Health PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Iowa Optometric Association",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
    "cand": "Larry McBurney",
    "office": "State House",
    "district": "44",
@@ -8394,46 +8394,6 @@
     {
      "n": "East Polk Democratic Committee",
      "amt": 600.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Beth Wessel-Kroeschell",
-   "office": "State House",
-   "district": "45",
-   "committee": "Citizens for Wessel-Kroeschell",
-   "committee_id": "1526",
-   "party": "Democratic",
-   "total": 28271.89,
-   "n_contrib": 127,
-   "by_type": {
-    "individuals": 11830.0,
-    "pacs_orgs": 12550.0,
-    "party": 2421.89,
-    "self": 1000.0,
-    "other": 470.0
-   },
-   "top_groups": [
-    {
-     "n": "Iowa Health PAC",
-     "amt": 4000.0
-    },
-    {
-     "n": "Associated General Contractors of Iowa PAC",
-     "amt": 3000.0
-    },
-    {
-     "n": "Story County Democratic Central Committee",
-     "amt": 2421.89
-    },
-    {
-     "n": "Principal S PAC",
-     "amt": 1000.0
-    },
-    {
-     "n": "Iowa Dental Political Action Committee",
-     "amt": 1000.0
     }
    ],
    "src": null
@@ -8713,6 +8673,46 @@
     "other": 0.0
    },
    "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Beth Wessel-Kroeschell",
+   "office": "State House",
+   "district": "49",
+   "committee": "Citizens for Wessel-Kroeschell",
+   "committee_id": "1526",
+   "party": "Democratic",
+   "total": 28271.89,
+   "n_contrib": 127,
+   "by_type": {
+    "individuals": 11830.0,
+    "pacs_orgs": 12550.0,
+    "party": 2421.89,
+    "self": 1000.0,
+    "other": 470.0
+   },
+   "top_groups": [
+    {
+     "n": "Iowa Health PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "Associated General Contractors of Iowa PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "Story County Democratic Central Committee",
+     "amt": 2421.89
+    },
+    {
+     "n": "Principal S PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Iowa Dental Political Action Committee",
+     "amt": 1000.0
+    }
+   ],
    "src": null
   },
   {
@@ -9591,46 +9591,6 @@
     "other": 0.0
    },
    "top_groups": [],
-   "src": null
-  },
-  {
-   "cand": "Bob Kressig",
-   "office": "State House",
-   "district": "59",
-   "committee": "Kressig for Iowa House 59",
-   "committee_id": "1504",
-   "party": "Democratic",
-   "total": 2750.0,
-   "n_contrib": 7,
-   "by_type": {
-    "individuals": 750.0,
-    "pacs_orgs": 2000.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "RPAC Iowa - REALTORS Political Action Committee",
-     "amt": 1000.0
-    },
-    {
-     "n": "Iowa BEV PAC #6098",
-     "amt": 250.0
-    },
-    {
-     "n": "Iowa Health PAC",
-     "amt": 250.0
-    },
-    {
-     "n": "Iowa Association of Nurse Anesthetists PAC",
-     "amt": 250.0
-    },
-    {
-     "n": "Hy-Vee, Inc. Employees' Political Action Committee",
-     "amt": 250.0
-    }
-   ],
    "src": null
   },
   {
@@ -10734,6 +10694,46 @@
     {
      "n": "Cedar Falls Community Credit Union",
      "amt": 29.19
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Bob Kressig",
+   "office": "State House",
+   "district": "75",
+   "committee": "Kressig for Iowa House 59",
+   "committee_id": "1504",
+   "party": "Democratic",
+   "total": 2750.0,
+   "n_contrib": 7,
+   "by_type": {
+    "individuals": 750.0,
+    "pacs_orgs": 2000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RPAC Iowa - REALTORS Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Iowa BEV PAC #6098",
+     "amt": 250.0
+    },
+    {
+     "n": "Iowa Health PAC",
+     "amt": 250.0
+    },
+    {
+     "n": "Iowa Association of Nurse Anesthetists PAC",
+     "amt": 250.0
+    },
+    {
+     "n": "Hy-Vee, Inc. Employees' Political Action Committee",
+     "amt": 250.0
     }
    ],
    "src": null
