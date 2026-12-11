@@ -15,8 +15,30 @@ concurrency:
 jobs:
   money:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
-      - name: Probe CFIS public site (structure only)
-        run: python3 -I scripts/money/nm_probe.py
+      - name: Build data/state_money/NM.json from official files
+        run: python3 -I scripts/money/nm.py .
+      - name: Privacy check (no person names in top_groups)
+        run: python3 -I scripts/money/nm_privacy.py data/state_money/NM.json
+      - name: Summary (counts and totals only)
+        run: |
+          python3 -I - <<'PY'
+          import json, collections
+          d = json.load(open('data/state_money/NM.json'))
+          F = d['filers']
+          print('through', d['through'], 'filers', len(F), 'total', round(sum(f['total'] for f in F), 2))
+          for o, n in collections.Counter(f['office'] for f in F).most_common():
+              print(' ', o, n, round(sum(f['total'] for f in F if f['office'] == o), 2))
+          print('filers with top_groups:', sum(1 for f in F if f['top_groups']))
+          PY
+      - name: Commit data back to money-nm
+        run: |
+          git config user.name "where-you-stand-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/state_money/NM.json
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -q -m "State money NM $(date -u +%Y-%m-%d) [skip ci]"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin money-nm && git push -q origin HEAD:money-nm && exit 0; sleep $((i*7)); done
+          exit 1
