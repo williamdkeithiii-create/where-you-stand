@@ -1,0 +1,7781 @@
+{
+ "st": "CT",
+ "source": "Connecticut State Elections Enforcement Commission (eCRIS)",
+ "src": "https://seec.ct.gov/Portal/eCRIS/CurPreYears",
+ "through": "2026-10-27",
+ "cycle_from": "2025-01-01",
+ "notes": "Receipts filed by candidate committees for the 2025 and 2026 elections (General Assembly and statewide offices), from the SEEC eCRIS receipt data downloads (e-filed reports). Totals are contributions received on or after 2025-01-01; Citizens' Election Program public grants are shown separately as public_grant and are not in the total. Excludes loans, interest, refunds and non-contribution receipts. Exploratory committees are not included. Party is not in the source file.",
+ "filers": [
+  {
+   "cand": "Edward M Lamont",
+   "office": "Governor",
+   "district": null,
+   "committee": "NED for CT",
+   "committee_id": "14108",
+   "party": null,
+   "total": 18279626.57,
+   "n_contrib": 3012,
+   "by_type": {
+    "individuals": 453341.78,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 17826284.79,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Betsy McCaughey",
+   "office": "Governor",
+   "district": null,
+   "committee": "Betsy 2026",
+   "committee_id": "14266",
+   "party": null,
+   "total": 206303.62,
+   "n_contrib": 1003,
+   "by_type": {
+    "individuals": 100198.38,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 106105.24,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Joshua Elliott",
+   "office": "Governor",
+   "district": null,
+   "committee": "Josh for CT",
+   "committee_id": "14066",
+   "party": null,
+   "total": 155462.6,
+   "n_contrib": 31,
+   "by_type": {
+    "individuals": 1700.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 153762.6,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 3752268.0,
+   "src": null
+  },
+  {
+   "cand": "Jennifer S Tooker",
+   "office": "Governor",
+   "district": null,
+   "committee": "Jen Tooker For Governor",
+   "committee_id": "14041",
+   "party": null,
+   "total": 39982.36,
+   "n_contrib": 195,
+   "by_type": {
+    "individuals": 39295.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 687.36,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Ryan Fazio",
+   "office": "Governor",
+   "district": null,
+   "committee": "Fazio for Connecticut Inc.",
+   "committee_id": "14082",
+   "party": null,
+   "total": 12601.5,
+   "n_contrib": 112,
+   "by_type": {
+    "individuals": 11875.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 726.5,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 18809124.4,
+   "src": null
+  },
+  {
+   "cand": "Erin E Stewart",
+   "office": "Governor",
+   "district": null,
+   "committee": "ERIN FOR CONNECTICUT",
+   "committee_id": "14119",
+   "party": null,
+   "total": 250.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 250.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 828255.0,
+   "src": null
+  },
+  {
+   "cand": "Adrian H Bonenberger",
+   "office": "Governor",
+   "district": null,
+   "committee": "Bonenberger for Governor",
+   "committee_id": "14308",
+   "party": null,
+   "total": 197.94,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 25.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 172.94,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Susan Bysiewicz",
+   "office": "Lieutenant Governor",
+   "district": null,
+   "committee": "Bysiewicz for CT",
+   "committee_id": "14107",
+   "party": null,
+   "total": 746534.87,
+   "n_contrib": 1919,
+   "by_type": {
+    "individuals": 684551.22,
+    "pacs_orgs": 59400.0,
+    "party": 500.0,
+    "self": 2083.65,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "ATU State Action Fund",
+     "amt": 3000.0
+    },
+    {
+     "n": "Bricklayers & Allied Craftworkers Local 1 PAC Fund",
+     "amt": 3000.0
+    },
+    {
+     "n": "Connecticut Chapter 1150",
+     "amt": 3000.0
+    },
+    {
+     "n": "Connecticut Laborer's Political League",
+     "amt": 3000.0
+    },
+    {
+     "n": "GLux PAC",
+     "amt": 3000.0
+    }
+   ],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Matthew M Corey",
+   "office": "Lieutenant Governor",
+   "district": null,
+   "committee": "MATT COREY CT*",
+   "committee_id": "14053",
+   "party": null,
+   "total": 43241.59,
+   "n_contrib": 778,
+   "by_type": {
+    "individuals": 43141.59,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 100.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Timothy J Ackert",
+   "office": "Lieutenant Governor",
+   "district": null,
+   "committee": "Ackert for Connecticut",
+   "committee_id": "14475",
+   "party": null,
+   "total": 12350.0,
+   "n_contrib": 94,
+   "by_type": {
+    "individuals": 12350.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Gwen Samuel",
+   "office": "Lieutenant Governor",
+   "district": null,
+   "committee": "Gwen Samuel for Lt. Governor",
+   "committee_id": "14609",
+   "party": null,
+   "total": 100.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 100.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "John Bolton",
+   "office": "Attorney General",
+   "district": null,
+   "committee": "JB4AG26",
+   "committee_id": "14435",
+   "party": null,
+   "total": 33350.0,
+   "n_contrib": 528,
+   "by_type": {
+    "individuals": 33350.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "William M Tong",
+   "office": "Attorney General",
+   "district": null,
+   "committee": "Team Tong",
+   "committee_id": "14467",
+   "party": null,
+   "total": 0.0,
+   "n_contrib": 0,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 1125750.0,
+   "src": null
+  },
+  {
+   "cand": "Peter Lumaj",
+   "office": "Secretary of State",
+   "district": null,
+   "committee": "Lumaj 2026",
+   "committee_id": "14085",
+   "party": null,
+   "total": 84088.35,
+   "n_contrib": 646,
+   "by_type": {
+    "individuals": 84088.35,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 1125326.84,
+   "src": null
+  },
+  {
+   "cand": "Stephanie Thomas",
+   "office": "Secretary of State",
+   "district": null,
+   "committee": "Stephanie Thomas for CT",
+   "committee_id": "14034",
+   "party": null,
+   "total": 46796.0,
+   "n_contrib": 595,
+   "by_type": {
+    "individuals": 46796.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 1125680.0,
+   "src": null
+  },
+  {
+   "cand": "Fred Wilms",
+   "office": "Treasurer",
+   "district": null,
+   "committee": "Fred for Connecticut",
+   "committee_id": "14069",
+   "party": null,
+   "total": 4950.0,
+   "n_contrib": 29,
+   "by_type": {
+    "individuals": 4950.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 1125750.0,
+   "src": null
+  },
+  {
+   "cand": "Erick A Russell",
+   "office": "Treasurer",
+   "district": null,
+   "committee": "Erick Russell for State Treasurer 26",
+   "committee_id": "14378",
+   "party": null,
+   "total": 3214.0,
+   "n_contrib": 20,
+   "by_type": {
+    "individuals": 3214.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 1127405.0,
+   "src": null
+  },
+  {
+   "cand": "Jennifer S Tooker",
+   "office": "Comptroller",
+   "district": null,
+   "committee": "Jen Tooker for Comptroller",
+   "committee_id": "14294",
+   "party": null,
+   "total": 60718.94,
+   "n_contrib": 653,
+   "by_type": {
+    "individuals": 60141.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 577.94,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 1115749.0,
+   "src": null
+  },
+  {
+   "cand": "Sean M Scanlon",
+   "office": "Comptroller",
+   "district": null,
+   "committee": "Scanlon 2026",
+   "committee_id": "14302",
+   "party": null,
+   "total": 4230.0,
+   "n_contrib": 49,
+   "by_type": {
+    "individuals": 4230.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 1125750.0,
+   "src": null
+  },
+  {
+   "cand": "Timothy Knotts",
+   "office": "State Senate",
+   "district": "2",
+   "committee": "TIM KNOTTS FOR SENATE",
+   "committee_id": "14529",
+   "party": null,
+   "total": 9020.26,
+   "n_contrib": 113,
+   "by_type": {
+    "individuals": 8875.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 145.26,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 98416.25,
+   "src": null
+  },
+  {
+   "cand": "Douglas McCrory",
+   "office": "State Senate",
+   "district": "2",
+   "committee": "McCrory for Senate 2026",
+   "committee_id": "14258",
+   "party": null,
+   "total": 1585.0,
+   "n_contrib": 54,
+   "by_type": {
+    "individuals": 1585.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 115970.0,
+   "src": null
+  },
+  {
+   "cand": "Maryam Khan",
+   "office": "State Senate",
+   "district": "2",
+   "committee": "Khan for State Senate",
+   "committee_id": "14449",
+   "party": null,
+   "total": 1550.0,
+   "n_contrib": 24,
+   "by_type": {
+    "individuals": 1550.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 131155.0,
+   "src": null
+  },
+  {
+   "cand": "Ayana Taylor",
+   "office": "State Senate",
+   "district": "2",
+   "committee": "Ayana for State Senate 2026",
+   "committee_id": "14170",
+   "party": null,
+   "total": 1056.66,
+   "n_contrib": 11,
+   "by_type": {
+    "individuals": 371.63,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 685.03,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 115337.26,
+   "src": null
+  },
+  {
+   "cand": "Eliott Hughes",
+   "office": "State Senate",
+   "district": "3",
+   "committee": "EliottHughesforSenate",
+   "committee_id": "14559",
+   "party": null,
+   "total": 1980.0,
+   "n_contrib": 14,
+   "by_type": {
+    "individuals": 1980.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 131155.0,
+   "src": null
+  },
+  {
+   "cand": "Saud Anwar",
+   "office": "State Senate",
+   "district": "3",
+   "committee": "Saud Anwar for State Senate 2026",
+   "committee_id": "14021",
+   "party": null,
+   "total": 679.66,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 330.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 349.66,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 115725.0,
+   "src": null
+  },
+  {
+   "cand": "Jenn Jennings",
+   "office": "State Senate",
+   "district": "4",
+   "committee": "Jenn Jennings 4 Senate",
+   "committee_id": "14477",
+   "party": null,
+   "total": 5126.72,
+   "n_contrib": 19,
+   "by_type": {
+    "individuals": 1058.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 4068.72,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 130851.8,
+   "src": null
+  },
+  {
+   "cand": "MD Masudur Rahman",
+   "office": "State Senate",
+   "district": "4",
+   "committee": "MD Rahman for Senate",
+   "committee_id": "14222",
+   "party": null,
+   "total": 1665.24,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 1665.24,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Derek M Slap",
+   "office": "State Senate",
+   "district": "5",
+   "committee": "Slap For Senate 2026",
+   "committee_id": "14182",
+   "party": null,
+   "total": 400.0,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 400.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 39346.5,
+   "src": null
+  },
+  {
+   "cand": "Rick Lopes",
+   "office": "State Senate",
+   "district": "6",
+   "committee": "Lopes 2026",
+   "committee_id": "14243",
+   "party": null,
+   "total": 16230.0,
+   "n_contrib": 406,
+   "by_type": {
+    "individuals": 16230.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 131155.0,
+   "src": null
+  },
+  {
+   "cand": "Tremell J Collins",
+   "office": "State Senate",
+   "district": "6",
+   "committee": "Collins 26",
+   "committee_id": "14438",
+   "party": null,
+   "total": 3265.0,
+   "n_contrib": 112,
+   "by_type": {
+    "individuals": 3265.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "David W Kiner",
+   "office": "State Senate",
+   "district": "7",
+   "committee": "Kiner for Senate",
+   "committee_id": "14358",
+   "party": null,
+   "total": 15153.0,
+   "n_contrib": 261,
+   "by_type": {
+    "individuals": 15153.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 131155.0,
+   "src": null
+  },
+  {
+   "cand": "John A Kissel",
+   "office": "State Senate",
+   "district": "7",
+   "committee": "Committee to Re-Elect Senator John Kissel",
+   "committee_id": "14128",
+   "party": null,
+   "total": 12235.0,
+   "n_contrib": 192,
+   "by_type": {
+    "individuals": 12235.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 131155.0,
+   "src": null
+  },
+  {
+   "cand": "Nathan G Wolliston",
+   "office": "State Senate",
+   "district": "7",
+   "committee": "WollistonSD7",
+   "committee_id": "14136",
+   "party": null,
+   "total": 10180.44,
+   "n_contrib": 101,
+   "by_type": {
+    "individuals": 10180.44,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "David J Alexander",
+   "office": "State Senate",
+   "district": "7",
+   "committee": "David Alexander 2026",
+   "committee_id": "14255",
+   "party": null,
+   "total": 925.0,
+   "n_contrib": 17,
+   "by_type": {
+    "individuals": 925.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Cynthia C Mangini",
+   "office": "State Senate",
+   "district": "7",
+   "committee": "Elect Cynthia Mangini",
+   "committee_id": "14144",
+   "party": null,
+   "total": 515.0,
+   "n_contrib": 9,
+   "by_type": {
+    "individuals": 515.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Michael R Criss",
+   "office": "State Senate",
+   "district": "8",
+   "committee": "Criss for Senate",
+   "committee_id": "14387",
+   "party": null,
+   "total": 21799.1,
+   "n_contrib": 436,
+   "by_type": {
+    "individuals": 21799.1,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 131254.9,
+   "src": null
+  },
+  {
+   "cand": "Andrew F Ziemba",
+   "office": "State Senate",
+   "district": "8",
+   "committee": "Ziemba For Senate",
+   "committee_id": "14195",
+   "party": null,
+   "total": 2610.0,
+   "n_contrib": 81,
+   "by_type": {
+    "individuals": 2610.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Paul S Honig",
+   "office": "State Senate",
+   "district": "8",
+   "committee": "Paul Honig For State Senate",
+   "committee_id": "14159",
+   "party": null,
+   "total": 250.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 250.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 131155.0,
+   "src": null
+  },
+  {
+   "cand": "Matthew L Lesser",
+   "office": "State Senate",
+   "district": "9",
+   "committee": "Matt Lesser 2026",
+   "committee_id": "14215",
+   "party": null,
+   "total": 21467.0,
+   "n_contrib": 403,
+   "by_type": {
+    "individuals": 21467.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 131175.0,
+   "src": null
+  },
+  {
+   "cand": "Anita Ford Saunders",
+   "office": "State Senate",
+   "district": "9",
+   "committee": "Saunders 4 State Senate",
+   "committee_id": "14385",
+   "party": null,
+   "total": 21262.11,
+   "n_contrib": 410,
+   "by_type": {
+    "individuals": 20335.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 927.11,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Gwen Samuel",
+   "office": "State Senate",
+   "district": "9",
+   "committee": "Gwen For State Senate",
+   "committee_id": "14656",
+   "party": null,
+   "total": 1155.0,
+   "n_contrib": 9,
+   "by_type": {
+    "individuals": 1155.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Gary Winfield",
+   "office": "State Senate",
+   "district": "10",
+   "committee": "Gary for Senate",
+   "committee_id": "14236",
+   "party": null,
+   "total": 23900.0,
+   "n_contrib": 514,
+   "by_type": {
+    "individuals": 23900.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Rosa A Pepper-Macias",
+   "office": "State Senate",
+   "district": "11",
+   "committee": "Rosa for State Senate",
+   "committee_id": "14618",
+   "party": null,
+   "total": 3564.39,
+   "n_contrib": 15,
+   "by_type": {
+    "individuals": 3433.02,
+    "pacs_orgs": 70.0,
+    "party": 0.0,
+    "self": 61.37,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "FundRaising 09252026A Concert Event",
+     "amt": 70.0
+    }
+   ],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Martin M Looney",
+   "office": "State Senate",
+   "district": "11",
+   "committee": "Martin Looney for State Senate",
+   "committee_id": "14137",
+   "party": null,
+   "total": 960.0,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 960.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Alphonse J Paolillo",
+   "office": "State Senate",
+   "district": "11",
+   "committee": "Paolillo for Senate",
+   "committee_id": "14534",
+   "party": null,
+   "total": 310.0,
+   "n_contrib": 21,
+   "by_type": {
+    "individuals": 310.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 78913.0,
+   "src": null
+  },
+  {
+   "cand": "Christine H Cohen",
+   "office": "State Senate",
+   "district": "12",
+   "committee": "Cohen for Senate",
+   "committee_id": "14184",
+   "party": null,
+   "total": 22218.81,
+   "n_contrib": 348,
+   "by_type": {
+    "individuals": 22004.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 214.81,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 131155.0,
+   "src": null
+  },
+  {
+   "cand": "lisa Deane",
+   "office": "State Senate",
+   "district": "12",
+   "committee": "DEANE 2026",
+   "committee_id": "14504",
+   "party": null,
+   "total": 528.43,
+   "n_contrib": 8,
+   "by_type": {
+    "individuals": 225.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 303.43,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 131155.0,
+   "src": null
+  },
+  {
+   "cand": "Jim Jinks",
+   "office": "State Senate",
+   "district": "13",
+   "committee": "Jim Jinks for CT",
+   "committee_id": "14209",
+   "party": null,
+   "total": 8018.16,
+   "n_contrib": 133,
+   "by_type": {
+    "individuals": 7900.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 118.16,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 53822.0,
+   "src": null
+  },
+  {
+   "cand": "Jonathan W Fazzino",
+   "office": "State Senate",
+   "district": "13",
+   "committee": "Jack Fazzino For CT",
+   "committee_id": "14152",
+   "party": null,
+   "total": 340.0,
+   "n_contrib": 7,
+   "by_type": {
+    "individuals": 340.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 132588.0,
+   "src": null
+  },
+  {
+   "cand": "Lamar Terrell",
+   "office": "State Senate",
+   "district": "13",
+   "committee": "Terrell for Senate",
+   "committee_id": "14636",
+   "party": null,
+   "total": 105.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 105.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "James J Maroney",
+   "office": "State Senate",
+   "district": "14",
+   "committee": "Friends of James Maroney",
+   "committee_id": "14238",
+   "party": null,
+   "total": 21259.0,
+   "n_contrib": 405,
+   "by_type": {
+    "individuals": 21234.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 25.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 131155.0,
+   "src": null
+  },
+  {
+   "cand": "Owen T Weaver",
+   "office": "State Senate",
+   "district": "14",
+   "committee": "WEAVER2026",
+   "committee_id": "14427",
+   "party": null,
+   "total": 20695.0,
+   "n_contrib": 411,
+   "by_type": {
+    "individuals": 20695.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 131155.0,
+   "src": null
+  },
+  {
+   "cand": "Joan V Hartley",
+   "office": "State Senate",
+   "district": "15",
+   "committee": "Hartley 26",
+   "committee_id": "14233",
+   "party": null,
+   "total": 18665.68,
+   "n_contrib": 113,
+   "by_type": {
+    "individuals": 17415.68,
+    "pacs_orgs": 1250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "CT Realtors PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Ct Food Industry PAC",
+     "amt": 250.0
+    }
+   ],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Ruben A Rodriguez",
+   "office": "State Senate",
+   "district": "15",
+   "committee": "Rodriguez for State Senate",
+   "committee_id": "14433",
+   "party": null,
+   "total": 2167.62,
+   "n_contrib": 25,
+   "by_type": {
+    "individuals": 2040.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 127.62,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Jack Perry",
+   "office": "State Senate",
+   "district": "16",
+   "committee": "Perry 2026",
+   "committee_id": "14311",
+   "party": null,
+   "total": 47632.38,
+   "n_contrib": 414,
+   "by_type": {
+    "individuals": 40632.38,
+    "pacs_orgs": 6000.0,
+    "party": 0.0,
+    "self": 1000.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Laborers Political League",
+     "amt": 1500.0
+    },
+    {
+     "n": "Luke PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "Roofers Political Educational Legislative fund of CT",
+     "amt": 1500.0
+    },
+    {
+     "n": "Carpenters Local Union 326",
+     "amt": 1000.0
+    },
+    {
+     "n": "Middlesex Area Team For Tomorrow",
+     "amt": 500.0
+    }
+   ],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Rob Sampson",
+   "office": "State Senate",
+   "district": "16",
+   "committee": "Sampson for CT",
+   "committee_id": "14164",
+   "party": null,
+   "total": 27456.08,
+   "n_contrib": 491,
+   "by_type": {
+    "individuals": 27230.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 226.08,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 131395.0,
+   "src": null
+  },
+  {
+   "cand": "John-Paul Dorais",
+   "office": "State Senate",
+   "district": "17",
+   "committee": "Dorais for State Senate",
+   "committee_id": "14370",
+   "party": null,
+   "total": 4372.0,
+   "n_contrib": 178,
+   "by_type": {
+    "individuals": 4372.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 131155.0,
+   "src": null
+  },
+  {
+   "cand": "Jorge L Cabrera",
+   "office": "State Senate",
+   "district": "17",
+   "committee": "Cabrera for SD 17",
+   "committee_id": "14094",
+   "party": null,
+   "total": 1075.0,
+   "n_contrib": 84,
+   "by_type": {
+    "individuals": 1075.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 131255.0,
+   "src": null
+  },
+  {
+   "cand": "Heather Somers",
+   "office": "State Senate",
+   "district": "18",
+   "committee": "Somers for Senate",
+   "committee_id": "14229",
+   "party": null,
+   "total": 1927.5,
+   "n_contrib": 9,
+   "by_type": {
+    "individuals": 130.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 1797.5,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 54210.0,
+   "src": null
+  },
+  {
+   "cand": "Joseph B de la Cruz",
+   "office": "State Senate",
+   "district": "18",
+   "committee": "Joe For CT",
+   "committee_id": "14129",
+   "party": null,
+   "total": 1075.0,
+   "n_contrib": 26,
+   "by_type": {
+    "individuals": 1075.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 131155.04,
+   "src": null
+  },
+  {
+   "cand": "Mike France",
+   "office": "State Senate",
+   "district": "19",
+   "committee": "Mike France 2026",
+   "committee_id": "14375",
+   "party": null,
+   "total": 19475.0,
+   "n_contrib": 307,
+   "by_type": {
+    "individuals": 19397.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 78.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 54005.0,
+   "src": null
+  },
+  {
+   "cand": "Catherine A Osten",
+   "office": "State Senate",
+   "district": "19",
+   "committee": "Friends of Cathy Osten",
+   "committee_id": "14185",
+   "party": null,
+   "total": 719.0,
+   "n_contrib": 8,
+   "by_type": {
+    "individuals": 719.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 131155.0,
+   "src": null
+  },
+  {
+   "cand": "Jason L Guidone",
+   "office": "State Senate",
+   "district": "19",
+   "committee": "Jason Guidone for Senate",
+   "committee_id": "14261",
+   "party": null,
+   "total": 425.04,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 20.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 405.04,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 185200.0,
+   "src": null
+  },
+  {
+   "cand": "Lee Elci",
+   "office": "State Senate",
+   "district": "20",
+   "committee": "LEE ELCI 2026",
+   "committee_id": "14655",
+   "party": null,
+   "total": 26918.0,
+   "n_contrib": 438,
+   "by_type": {
+    "individuals": 26918.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 131155.0,
+   "src": null
+  },
+  {
+   "cand": "Martha E Marx",
+   "office": "State Senate",
+   "district": "20",
+   "committee": "Marx for Senate 2026",
+   "committee_id": "14214",
+   "party": null,
+   "total": 21206.0,
+   "n_contrib": 393,
+   "by_type": {
+    "individuals": 21206.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 131840.0,
+   "src": null
+  },
+  {
+   "cand": "Anthony O Afriyie",
+   "office": "State Senate",
+   "district": "21",
+   "committee": "TonyForStateSenate",
+   "committee_id": "14031",
+   "party": null,
+   "total": 14926.21,
+   "n_contrib": 351,
+   "by_type": {
+    "individuals": 14926.21,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 93075.03,
+   "src": null
+  },
+  {
+   "cand": "Jason D Perillo",
+   "office": "State Senate",
+   "district": "21",
+   "committee": "Perillo for Senate 2026",
+   "committee_id": "14155",
+   "party": null,
+   "total": 9958.01,
+   "n_contrib": 25,
+   "by_type": {
+    "individuals": 1255.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 8703.01,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 131155.0,
+   "src": null
+  },
+  {
+   "cand": "Carolann K Reid",
+   "office": "State Senate",
+   "district": "21",
+   "committee": "ReidForStateSenate2026",
+   "committee_id": "14360",
+   "party": null,
+   "total": 5300.0,
+   "n_contrib": 87,
+   "by_type": {
+    "individuals": 5300.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 131155.0,
+   "src": null
+  },
+  {
+   "cand": "Jason D Perillo",
+   "office": "State Senate",
+   "district": "21",
+   "committee": "Perillo for Senate",
+   "committee_id": "14030",
+   "party": null,
+   "total": 100.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 100.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 93075.0,
+   "src": null
+  },
+  {
+   "cand": "Scott Modlin",
+   "office": "State Senate",
+   "district": "22",
+   "committee": "Modlin for CT",
+   "committee_id": "14453",
+   "party": null,
+   "total": 13306.0,
+   "n_contrib": 172,
+   "by_type": {
+    "individuals": 13306.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Sujata Gadkar-Wilcox",
+   "office": "State Senate",
+   "district": "22",
+   "committee": "Sujata for Connecticut",
+   "committee_id": "14171",
+   "party": null,
+   "total": 340.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 340.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 130955.0,
+   "src": null
+  },
+  {
+   "cand": "Herron K Gaston",
+   "office": "State Senate",
+   "district": "23",
+   "committee": "Re-elect Gaston 2026",
+   "committee_id": "14312",
+   "party": null,
+   "total": 1740.0,
+   "n_contrib": 41,
+   "by_type": {
+    "individuals": 1740.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 79528.0,
+   "src": null
+  },
+  {
+   "cand": "Melissa Lindsey",
+   "office": "State Senate",
+   "district": "24",
+   "committee": "Lindsey for Senate",
+   "committee_id": "14403",
+   "party": null,
+   "total": 21700.0,
+   "n_contrib": 477,
+   "by_type": {
+    "individuals": 21700.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 131180.0,
+   "src": null
+  },
+  {
+   "cand": "Julie Kushner",
+   "office": "State Senate",
+   "district": "24",
+   "committee": "Julie2026",
+   "committee_id": "14206",
+   "party": null,
+   "total": 945.0,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 555.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 390.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 131155.0,
+   "src": null
+  },
+  {
+   "cand": "Justin S Perry",
+   "office": "State Senate",
+   "district": "25",
+   "committee": "Justin Perry for CT",
+   "committee_id": "14560",
+   "party": null,
+   "total": 22714.41,
+   "n_contrib": 401,
+   "by_type": {
+    "individuals": 22308.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 406.41,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 131055.0,
+   "src": null
+  },
+  {
+   "cand": "Bob Duff",
+   "office": "State Senate",
+   "district": "25",
+   "committee": "Friends of Bob Duff",
+   "committee_id": "14156",
+   "party": null,
+   "total": 940.0,
+   "n_contrib": 8,
+   "by_type": {
+    "individuals": 940.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 131155.0,
+   "src": null
+  },
+  {
+   "cand": "Alma Sarelli",
+   "office": "State Senate",
+   "district": "26",
+   "committee": "ALMA 2026",
+   "committee_id": "14443",
+   "party": null,
+   "total": 63128.0,
+   "n_contrib": 23,
+   "by_type": {
+    "individuals": 580.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 62548.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 131155.0,
+   "src": null
+  },
+  {
+   "cand": "Samantha Nestor",
+   "office": "State Senate",
+   "district": "26",
+   "committee": "Sam in 26",
+   "committee_id": "14406",
+   "party": null,
+   "total": 5950.84,
+   "n_contrib": 48,
+   "by_type": {
+    "individuals": 5846.36,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 104.48,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Lucia \"Lucy\" S Dathan",
+   "office": "State Senate",
+   "district": "26",
+   "committee": "Lucy for Connecticut",
+   "committee_id": "14405",
+   "party": null,
+   "total": 90.0,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 90.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Patricia Billie Miller",
+   "office": "State Senate",
+   "district": "27",
+   "committee": "Billie Miller 2026",
+   "committee_id": "14187",
+   "party": null,
+   "total": 2302.54,
+   "n_contrib": 222,
+   "by_type": {
+    "individuals": 2250.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 52.54,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 39283.7,
+   "src": null
+  },
+  {
+   "cand": "Amybeth Laroche",
+   "office": "State Senate",
+   "district": "28",
+   "committee": "Laroche4CT",
+   "committee_id": "14216",
+   "party": null,
+   "total": 12632.12,
+   "n_contrib": 293,
+   "by_type": {
+    "individuals": 11768.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 864.12,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 131155.0,
+   "src": null
+  },
+  {
+   "cand": "Robert S Blanchard",
+   "office": "State Senate",
+   "district": "28",
+   "committee": "Rob for CT",
+   "committee_id": "14452",
+   "party": null,
+   "total": 515.0,
+   "n_contrib": 23,
+   "by_type": {
+    "individuals": 515.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 130913.0,
+   "src": null
+  },
+  {
+   "cand": "Dave Rock",
+   "office": "State Senate",
+   "district": "28",
+   "committee": "Dave Rock 2026",
+   "committee_id": "14424",
+   "party": null,
+   "total": 25.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 25.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Mae Flexer",
+   "office": "State Senate",
+   "district": "29",
+   "committee": "Elect Mae Flexer",
+   "committee_id": "14346",
+   "party": null,
+   "total": 14807.0,
+   "n_contrib": 262,
+   "by_type": {
+    "individuals": 14807.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 131180.0,
+   "src": null
+  },
+  {
+   "cand": "Christopher D Reddy",
+   "office": "State Senate",
+   "district": "29",
+   "committee": "Reddy for CT Senate",
+   "committee_id": "14315",
+   "party": null,
+   "total": 5089.29,
+   "n_contrib": 65,
+   "by_type": {
+    "individuals": 4895.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 194.29,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Stephen G Harding",
+   "office": "State Senate",
+   "district": "30",
+   "committee": "Harding 26",
+   "committee_id": "14288",
+   "party": null,
+   "total": 1000.0,
+   "n_contrib": 7,
+   "by_type": {
+    "individuals": 1000.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 131150.0,
+   "src": null
+  },
+  {
+   "cand": "Aaron W Zimmer",
+   "office": "State Senate",
+   "district": "30",
+   "committee": "Protect Connecticut",
+   "committee_id": "14353",
+   "party": null,
+   "total": 845.0,
+   "n_contrib": 16,
+   "by_type": {
+    "individuals": 815.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 30.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 130449.57,
+   "src": null
+  },
+  {
+   "cand": "Laurel A LaPorte-Grimes",
+   "office": "State Senate",
+   "district": "31",
+   "committee": "Laurel for CT",
+   "committee_id": "14494",
+   "party": null,
+   "total": 12874.47,
+   "n_contrib": 343,
+   "by_type": {
+    "individuals": 12864.47,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 10.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 131176.7,
+   "src": null
+  },
+  {
+   "cand": "Henri Martin",
+   "office": "State Senate",
+   "district": "31",
+   "committee": "Martin 31",
+   "committee_id": "14232",
+   "party": null,
+   "total": 245.07,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 75.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 170.07,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 131365.0,
+   "src": null
+  },
+  {
+   "cand": "Matthew Knickerbocker",
+   "office": "State Senate",
+   "district": "32",
+   "committee": "Knickerbocker'26",
+   "committee_id": "14434",
+   "party": null,
+   "total": 4829.0,
+   "n_contrib": 91,
+   "by_type": {
+    "individuals": 4829.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 131155.0,
+   "src": null
+  },
+  {
+   "cand": "Eric C Berthel",
+   "office": "State Senate",
+   "district": "32",
+   "committee": "Eric Berthel for Senate",
+   "committee_id": "14116",
+   "party": null,
+   "total": 1098.68,
+   "n_contrib": 10,
+   "by_type": {
+    "individuals": 150.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 948.68,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 131110.0,
+   "src": null
+  },
+  {
+   "cand": "Norman M Needleman",
+   "office": "State Senate",
+   "district": "33",
+   "committee": "Norm 2026",
+   "committee_id": "14153",
+   "party": null,
+   "total": 117319.65,
+   "n_contrib": 104,
+   "by_type": {
+    "individuals": 11890.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 105429.65,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Charles J Ferraro",
+   "office": "State Senate",
+   "district": "33",
+   "committee": "Ferraro For Senate",
+   "committee_id": "14103",
+   "party": null,
+   "total": 4280.0,
+   "n_contrib": 87,
+   "by_type": {
+    "individuals": 4280.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 131095.0,
+   "src": null
+  },
+  {
+   "cand": "Paul C Cicarella",
+   "office": "State Senate",
+   "district": "34",
+   "committee": "PaulChic2026",
+   "committee_id": "14249",
+   "party": null,
+   "total": 22889.0,
+   "n_contrib": 373,
+   "by_type": {
+    "individuals": 22639.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 250.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 131155.0,
+   "src": null
+  },
+  {
+   "cand": "Brandi A Mandato",
+   "office": "State Senate",
+   "district": "34",
+   "committee": "Mandato for the 34th",
+   "committee_id": "14270",
+   "party": null,
+   "total": 7945.0,
+   "n_contrib": 175,
+   "by_type": {
+    "individuals": 7945.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Jeffrey A Gordon",
+   "office": "State Senate",
+   "district": "35",
+   "committee": "Jeff Gordon For State Senate",
+   "committee_id": "14110",
+   "party": null,
+   "total": 7814.92,
+   "n_contrib": 44,
+   "by_type": {
+    "individuals": 5550.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 2264.92,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 131155.0,
+   "src": null
+  },
+  {
+   "cand": "Ethan R Werstler",
+   "office": "State Senate",
+   "district": "35",
+   "committee": "Werstler26",
+   "committee_id": "14377",
+   "party": null,
+   "total": 1420.0,
+   "n_contrib": 31,
+   "by_type": {
+    "individuals": 1420.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 131155.0,
+   "src": null
+  },
+  {
+   "cand": "Jill Oberlander",
+   "office": "State Senate",
+   "district": "36",
+   "committee": "Oberlander2026",
+   "committee_id": "14379",
+   "party": null,
+   "total": 361395.25,
+   "n_contrib": 134,
+   "by_type": {
+    "individuals": 16472.0,
+    "pacs_orgs": 0.0,
+    "party": 5000.0,
+    "self": 339923.25,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Greenwich Democratic Town Committee",
+     "amt": 5000.0
+    }
+   ],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Joseph Jude Kelly",
+   "office": "State Senate",
+   "district": "36",
+   "committee": "Joe Kelly for Senate",
+   "committee_id": "14390",
+   "party": null,
+   "total": 995.0,
+   "n_contrib": 9,
+   "by_type": {
+    "individuals": 995.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 131495.0,
+   "src": null
+  },
+  {
+   "cand": "Janet Stone McGuigan",
+   "office": "State Senate",
+   "district": "36",
+   "committee": "Janet for 36 in 26",
+   "committee_id": "14398",
+   "party": null,
+   "total": 100.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 100.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Matthew D Ritter",
+   "office": "State House",
+   "district": "1",
+   "committee": "Ritter 2026",
+   "committee_id": "14124",
+   "party": null,
+   "total": 175.0,
+   "n_contrib": 10,
+   "by_type": {
+    "individuals": 175.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 11567.5,
+   "src": null
+  },
+  {
+   "cand": "Deborah K Rizzo",
+   "office": "State House",
+   "district": "2",
+   "committee": "Rizzo2026",
+   "committee_id": "14501",
+   "party": null,
+   "total": 7854.0,
+   "n_contrib": 207,
+   "by_type": {
+    "individuals": 7514.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 340.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38235.0,
+   "src": null
+  },
+  {
+   "cand": "Raghib Allie-Brennan",
+   "office": "State House",
+   "district": "2",
+   "committee": "Raghib 2026",
+   "committee_id": "14442",
+   "party": null,
+   "total": 6740.0,
+   "n_contrib": 200,
+   "by_type": {
+    "individuals": 6740.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 25073.75,
+   "src": null
+  },
+  {
+   "cand": "Minnie Gonzalez",
+   "office": "State House",
+   "district": "3",
+   "committee": "Committee to re elect Minnie Gonzalez",
+   "committee_id": "14541",
+   "party": null,
+   "total": 7785.0,
+   "n_contrib": 286,
+   "by_type": {
+    "individuals": 7785.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Angel Morales",
+   "office": "State House",
+   "district": "3",
+   "committee": "Angel Morales 2026",
+   "committee_id": "14515",
+   "party": null,
+   "total": 25.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 25.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Julio A Concepcion",
+   "office": "State House",
+   "district": "4",
+   "committee": "Concepcion for Hartford 2026",
+   "committee_id": "14408",
+   "party": null,
+   "total": 7600.0,
+   "n_contrib": 241,
+   "by_type": {
+    "individuals": 7350.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 250.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 50152.5,
+   "src": null
+  },
+  {
+   "cand": "Venice Sotomayor",
+   "office": "State House",
+   "district": "4",
+   "committee": "Venice Sotomayor for State Representative 4th District",
+   "committee_id": "14624",
+   "party": null,
+   "total": 5796.6,
+   "n_contrib": 34,
+   "by_type": {
+    "individuals": 250.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 5546.6,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Kyle K Anderson",
+   "office": "State House",
+   "district": "5",
+   "committee": "Kyle Anderson for State Rep 2026",
+   "committee_id": "14568",
+   "party": null,
+   "total": 1000.0,
+   "n_contrib": 8,
+   "by_type": {
+    "individuals": 1000.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 11737.5,
+   "src": null
+  },
+  {
+   "cand": "Nicole Roscoe",
+   "office": "State House",
+   "district": "6",
+   "committee": "Nicole Roscoe for State Representative",
+   "committee_id": "14565",
+   "party": null,
+   "total": 7114.88,
+   "n_contrib": 209,
+   "by_type": {
+    "individuals": 7114.88,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "JAMES B Sanchez",
+   "office": "State House",
+   "district": "6",
+   "committee": "Sanchez for 2026",
+   "committee_id": "14285",
+   "party": null,
+   "total": 90.0,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 90.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Joshua M Hall",
+   "office": "State House",
+   "district": "7",
+   "committee": "Hall 2026",
+   "committee_id": "14280",
+   "party": null,
+   "total": 3075.0,
+   "n_contrib": 37,
+   "by_type": {
+    "individuals": 2975.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 100.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "William R Gifford",
+   "office": "State House",
+   "district": "8",
+   "committee": "Gifford For Connecticut",
+   "committee_id": "14569",
+   "party": null,
+   "total": 8399.05,
+   "n_contrib": 221,
+   "by_type": {
+    "individuals": 7950.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 449.05,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Francis Lombard",
+   "office": "State House",
+   "district": "8",
+   "committee": "Lombard For the 8TH",
+   "committee_id": "14538",
+   "party": null,
+   "total": 4385.0,
+   "n_contrib": 133,
+   "by_type": {
+    "individuals": 4385.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38800.22,
+   "src": null
+  },
+  {
+   "cand": "Timothy J Ackert",
+   "office": "State House",
+   "district": "8",
+   "committee": "ACKERT FOR THE 8TH",
+   "committee_id": "14376",
+   "party": null,
+   "total": 830.0,
+   "n_contrib": 13,
+   "by_type": {
+    "individuals": 830.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Jason Rojas",
+   "office": "State House",
+   "district": "9",
+   "committee": "Rojas 2026",
+   "committee_id": "14145",
+   "party": null,
+   "total": 470.0,
+   "n_contrib": 9,
+   "by_type": {
+    "individuals": 470.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 11572.5,
+   "src": null
+  },
+  {
+   "cand": "Angie Parkinson",
+   "office": "State House",
+   "district": "10",
+   "committee": "Angie for East Hartford",
+   "committee_id": "14203",
+   "party": null,
+   "total": 8040.0,
+   "n_contrib": 240,
+   "by_type": {
+    "individuals": 8040.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 77145.0,
+   "src": null
+  },
+  {
+   "cand": "Rebecca M Connors",
+   "office": "State House",
+   "district": "10",
+   "committee": "RebeccaForYou",
+   "committee_id": "14365",
+   "party": null,
+   "total": 4076.0,
+   "n_contrib": 58,
+   "by_type": {
+    "individuals": 4076.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Christopher J Tierinni",
+   "office": "State House",
+   "district": "10",
+   "committee": "ChrisTierinni4CT",
+   "committee_id": "14235",
+   "party": null,
+   "total": 775.0,
+   "n_contrib": 11,
+   "by_type": {
+    "individuals": 775.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Tyron V Harris",
+   "office": "State House",
+   "district": "10",
+   "committee": "Harris 2026",
+   "committee_id": "14336",
+   "party": null,
+   "total": 680.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 680.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38606.1,
+   "src": null
+  },
+  {
+   "cand": "Salema Davis",
+   "office": "State House",
+   "district": "11",
+   "committee": "Salema4CT",
+   "committee_id": "14252",
+   "party": null,
+   "total": 6925.0,
+   "n_contrib": 196,
+   "by_type": {
+    "individuals": 6915.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 10.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Patrick R Biggins",
+   "office": "State House",
+   "district": "11",
+   "committee": "Biggins 2026",
+   "committee_id": "14180",
+   "party": null,
+   "total": 2740.26,
+   "n_contrib": 182,
+   "by_type": {
+    "individuals": 2740.26,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 39204.68,
+   "src": null
+  },
+  {
+   "cand": "Geoffrey R Luxenberg",
+   "office": "State House",
+   "district": "12",
+   "committee": "Geoff 2026",
+   "committee_id": "14131",
+   "party": null,
+   "total": 1375.0,
+   "n_contrib": 18,
+   "by_type": {
+    "individuals": 1375.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 23165.0,
+   "src": null
+  },
+  {
+   "cand": "Deena Steinberg",
+   "office": "State House",
+   "district": "12",
+   "committee": "Deena for Manchester",
+   "committee_id": "14642",
+   "party": null,
+   "total": 525.0,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 275.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 250.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "JASON DOUCETTE",
+   "office": "State House",
+   "district": "13",
+   "committee": "Doucette 2026",
+   "committee_id": "14135",
+   "party": null,
+   "total": 1440.0,
+   "n_contrib": 9,
+   "by_type": {
+    "individuals": 1440.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38580.0,
+   "src": null
+  },
+  {
+   "cand": "Tom Delnicki",
+   "office": "State House",
+   "district": "14",
+   "committee": "Delnicki for South Windsor",
+   "committee_id": "14468",
+   "party": null,
+   "total": 7705.0,
+   "n_contrib": 178,
+   "by_type": {
+    "individuals": 7705.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Harrison Amadasun",
+   "office": "State House",
+   "district": "14",
+   "committee": "Amadasun for State Rep 2026",
+   "committee_id": "14407",
+   "party": null,
+   "total": 15.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 15.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38570.0,
+   "src": null
+  },
+  {
+   "cand": "Bobby G Gibson",
+   "office": "State House",
+   "district": "15",
+   "committee": "Bobby Gibson Jr 2026",
+   "committee_id": "14350",
+   "party": null,
+   "total": 3490.0,
+   "n_contrib": 64,
+   "by_type": {
+    "individuals": 3490.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Melissa E Osborne",
+   "office": "State House",
+   "district": "16",
+   "committee": "Osborne 2026",
+   "committee_id": "14263",
+   "party": null,
+   "total": 3189.19,
+   "n_contrib": 101,
+   "by_type": {
+    "individuals": 3030.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 159.19,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Andrew F Ziemba",
+   "office": "State House",
+   "district": "17",
+   "committee": "Ziemba For State Rep",
+   "committee_id": "14374",
+   "party": null,
+   "total": 8184.37,
+   "n_contrib": 234,
+   "by_type": {
+    "individuals": 6961.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 1223.37,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Eleni Kavros DeGraw",
+   "office": "State House",
+   "district": "17",
+   "committee": "Team Eleni for CT",
+   "committee_id": "14237",
+   "party": null,
+   "total": 8043.0,
+   "n_contrib": 196,
+   "by_type": {
+    "individuals": 8043.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Philip J Tummescheit",
+   "office": "State House",
+   "district": "18",
+   "committee": "Philip for West Hartford",
+   "committee_id": "14587",
+   "party": null,
+   "total": 7652.0,
+   "n_contrib": 212,
+   "by_type": {
+    "individuals": 7652.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.03,
+   "src": null
+  },
+  {
+   "cand": "Tiffani McGinnis",
+   "office": "State House",
+   "district": "18",
+   "committee": "Tiffani for West Hartford",
+   "committee_id": "14177",
+   "party": null,
+   "total": 747.38,
+   "n_contrib": 14,
+   "by_type": {
+    "individuals": 50.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 697.38,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Mario P Volpe",
+   "office": "State House",
+   "district": "19",
+   "committee": "Vote Volpe",
+   "committee_id": "14277",
+   "party": null,
+   "total": 7001.89,
+   "n_contrib": 153,
+   "by_type": {
+    "individuals": 6970.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 31.89,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Olaleye Onikuyide",
+   "office": "State House",
+   "district": "19",
+   "committee": "OO For CT",
+   "committee_id": "14265",
+   "party": null,
+   "total": 0.0,
+   "n_contrib": 0,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 11622.5,
+   "src": null
+  },
+  {
+   "cand": "Kate C Farrar",
+   "office": "State House",
+   "district": "20",
+   "committee": "Kate for CT",
+   "committee_id": "14198",
+   "party": null,
+   "total": 737.37,
+   "n_contrib": 13,
+   "by_type": {
+    "individuals": 105.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 632.37,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 11322.54,
+   "src": null
+  },
+  {
+   "cand": "Michael V Demicco",
+   "office": "State House",
+   "district": "21",
+   "committee": "Demicco 2026",
+   "committee_id": "14220",
+   "party": null,
+   "total": 9420.0,
+   "n_contrib": 178,
+   "by_type": {
+    "individuals": 9080.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 340.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Gary A Palumbo",
+   "office": "State House",
+   "district": "21",
+   "committee": "Palumbo for State Representative",
+   "committee_id": "14612",
+   "party": null,
+   "total": 1435.0,
+   "n_contrib": 64,
+   "by_type": {
+    "individuals": 1435.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38087.75,
+   "src": null
+  },
+  {
+   "cand": "Rebecca L Martinez",
+   "office": "State House",
+   "district": "22",
+   "committee": "Rebecca For Rep 2026",
+   "committee_id": "14194",
+   "party": null,
+   "total": 7727.0,
+   "n_contrib": 192,
+   "by_type": {
+    "individuals": 7727.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38625.0,
+   "src": null
+  },
+  {
+   "cand": "Richard R Mette",
+   "office": "State House",
+   "district": "22",
+   "committee": "Rich Mette 22",
+   "committee_id": "14484",
+   "party": null,
+   "total": 450.0,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 450.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38125.0,
+   "src": null
+  },
+  {
+   "cand": "Barbara Labriola",
+   "office": "State House",
+   "district": "23",
+   "committee": "Barbara for Connecticut",
+   "committee_id": "14412",
+   "party": null,
+   "total": 8267.81,
+   "n_contrib": 186,
+   "by_type": {
+    "individuals": 8134.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 133.81,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Jane Wisialowski",
+   "office": "State House",
+   "district": "23",
+   "committee": "Campaign for Jane",
+   "committee_id": "14317",
+   "party": null,
+   "total": 120.0,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 120.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38525.0,
+   "src": null
+  },
+  {
+   "cand": "Manny Sanchez",
+   "office": "State House",
+   "district": "24",
+   "committee": "Manny 2026",
+   "committee_id": "14244",
+   "party": null,
+   "total": 8275.0,
+   "n_contrib": 235,
+   "by_type": {
+    "individuals": 8275.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Jamie B Vaughan",
+   "office": "State House",
+   "district": "25",
+   "committee": "BUBBA 2026",
+   "committee_id": "14444",
+   "party": null,
+   "total": 8574.37,
+   "n_contrib": 241,
+   "by_type": {
+    "individuals": 7035.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 1539.37,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Iris N Sanchez",
+   "office": "State House",
+   "district": "25",
+   "committee": "Sanchez 2026",
+   "committee_id": "14245",
+   "party": null,
+   "total": 3225.0,
+   "n_contrib": 28,
+   "by_type": {
+    "individuals": 3220.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 5.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38565.0,
+   "src": null
+  },
+  {
+   "cand": "Jamie B Vaughan",
+   "office": "State House",
+   "district": "25",
+   "committee": "JAMIE FOR CHANGE 2026",
+   "committee_id": "14121",
+   "party": null,
+   "total": 457.52,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 5.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 452.52,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 27375.0,
+   "src": null
+  },
+  {
+   "cand": "Iris N Sanchez",
+   "office": "State House",
+   "district": "25",
+   "committee": "Iris Sanchez for State Rep.",
+   "committee_id": "14122",
+   "party": null,
+   "total": 20.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 20.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 27370.0,
+   "src": null
+  },
+  {
+   "cand": "Sal S Simsek",
+   "office": "State House",
+   "district": "26",
+   "committee": "Friends of Sal Simsek",
+   "committee_id": "14458",
+   "party": null,
+   "total": 8010.0,
+   "n_contrib": 275,
+   "by_type": {
+    "individuals": 8000.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 10.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38565.11,
+   "src": null
+  },
+  {
+   "cand": "David DeFronzo",
+   "office": "State House",
+   "district": "26",
+   "committee": "DeFronzo 2026",
+   "committee_id": "14240",
+   "party": null,
+   "total": 2565.0,
+   "n_contrib": 93,
+   "by_type": {
+    "individuals": 2560.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 5.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38570.0,
+   "src": null
+  },
+  {
+   "cand": "Gary A Turco",
+   "office": "State House",
+   "district": "27",
+   "committee": "Team Turco",
+   "committee_id": "14163",
+   "party": null,
+   "total": 8396.78,
+   "n_contrib": 211,
+   "by_type": {
+    "individuals": 8396.78,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 11572.5,
+   "src": null
+  },
+  {
+   "cand": "Amy Morrin Bello",
+   "office": "State House",
+   "district": "28",
+   "committee": "Amy for State Rep",
+   "committee_id": "14123",
+   "party": null,
+   "total": 4545.95,
+   "n_contrib": 63,
+   "by_type": {
+    "individuals": 4488.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 57.95,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Kerry S Wood",
+   "office": "State House",
+   "district": "29",
+   "committee": "Friends of Kerry",
+   "committee_id": "14267",
+   "party": null,
+   "total": 10.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 10.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Donna M Veach",
+   "office": "State House",
+   "district": "30",
+   "committee": "Donna Veach for State Rep",
+   "committee_id": "14247",
+   "party": null,
+   "total": 7689.57,
+   "n_contrib": 204,
+   "by_type": {
+    "individuals": 7355.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 334.57,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Linda M Pierce",
+   "office": "State House",
+   "district": "30",
+   "committee": "Linda Pierce for District 30",
+   "committee_id": "14591",
+   "party": null,
+   "total": 360.0,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 35.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 325.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38435.0,
+   "src": null
+  },
+  {
+   "cand": "Moise Carelus",
+   "office": "State House",
+   "district": "31",
+   "committee": "Moise Carelus for Us",
+   "committee_id": "14571",
+   "party": null,
+   "total": 8263.7,
+   "n_contrib": 201,
+   "by_type": {
+    "individuals": 8263.7,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 54005.0,
+   "src": null
+  },
+  {
+   "cand": "Anthony A DiLizia",
+   "office": "State House",
+   "district": "31",
+   "committee": "Anthony for Glastonbury",
+   "committee_id": "14604",
+   "party": null,
+   "total": 7645.0,
+   "n_contrib": 209,
+   "by_type": {
+    "individuals": 7645.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 15430.0,
+   "src": null
+  },
+  {
+   "cand": "Jill Barry",
+   "office": "State House",
+   "district": "31",
+   "committee": "Barry 2026",
+   "committee_id": "14626",
+   "party": null,
+   "total": 5055.0,
+   "n_contrib": 37,
+   "by_type": {
+    "individuals": 5055.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38590.0,
+   "src": null
+  },
+  {
+   "cand": "Christie M Carpino",
+   "office": "State House",
+   "district": "32",
+   "committee": "Carpino 2026",
+   "committee_id": "14230",
+   "party": null,
+   "total": 8055.0,
+   "n_contrib": 200,
+   "by_type": {
+    "individuals": 8055.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Brandon Chafee",
+   "office": "State House",
+   "district": "33",
+   "committee": "Chafee 2026",
+   "committee_id": "14157",
+   "party": null,
+   "total": 7250.0,
+   "n_contrib": 205,
+   "by_type": {
+    "individuals": 7245.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 5.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 11567.5,
+   "src": null
+  },
+  {
+   "cand": "Melissa H Ziobron",
+   "office": "State House",
+   "district": "34",
+   "committee": "MZ 2026",
+   "committee_id": "14166",
+   "party": null,
+   "total": 574.36,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 574.36,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38525.0,
+   "src": null
+  },
+  {
+   "cand": "Meghan Rosenfeld",
+   "office": "State House",
+   "district": "34",
+   "committee": "Friends of Meghan Rosenfeld",
+   "committee_id": "14306",
+   "party": null,
+   "total": 94.2,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 55.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 39.2,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38495.0,
+   "src": null
+  },
+  {
+   "cand": "Cinzia S Lettieri",
+   "office": "State House",
+   "district": "35",
+   "committee": "Lettieri for State Rep",
+   "committee_id": "14217",
+   "party": null,
+   "total": 7194.0,
+   "n_contrib": 143,
+   "by_type": {
+    "individuals": 7189.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 5.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Christopher J Aniskovich",
+   "office": "State House",
+   "district": "35",
+   "committee": "Aniskovich for State Rep",
+   "committee_id": "14352",
+   "party": null,
+   "total": 1435.0,
+   "n_contrib": 43,
+   "by_type": {
+    "individuals": 1435.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38795.0,
+   "src": null
+  },
+  {
+   "cand": "Mary Renee LaMark Muir",
+   "office": "State House",
+   "district": "36",
+   "committee": "Vote LaMark Muir",
+   "committee_id": "14210",
+   "party": null,
+   "total": 787.86,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 50.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 737.86,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38258.89,
+   "src": null
+  },
+  {
+   "cand": "GUY TUCCERO",
+   "office": "State House",
+   "district": "36",
+   "committee": "Tuccero for CT",
+   "committee_id": "14523",
+   "party": null,
+   "total": 45.0,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 45.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38610.0,
+   "src": null
+  },
+  {
+   "cand": "Anne R Santoro",
+   "office": "State House",
+   "district": "37",
+   "committee": "Anne Santoro for the 37th",
+   "committee_id": "14454",
+   "party": null,
+   "total": 10669.4,
+   "n_contrib": 200,
+   "by_type": {
+    "individuals": 10325.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 344.4,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Nick J Menapace",
+   "office": "State House",
+   "district": "37",
+   "committee": "Menapace For CT 2026",
+   "committee_id": "14179",
+   "party": null,
+   "total": 7244.0,
+   "n_contrib": 200,
+   "by_type": {
+    "individuals": 7244.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Warren D MacKenzie",
+   "office": "State House",
+   "district": "38",
+   "committee": "MacKenzie for State Rep",
+   "committee_id": "14460",
+   "party": null,
+   "total": 595.52,
+   "n_contrib": 10,
+   "by_type": {
+    "individuals": 445.52,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 150.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "John A Foley",
+   "office": "State House",
+   "district": "38",
+   "committee": "Doc Foley for State Rep",
+   "committee_id": "14485",
+   "party": null,
+   "total": 356.25,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 356.25,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Nicholas M Gauthier",
+   "office": "State House",
+   "district": "38",
+   "committee": "Nick Gauthier for CT '26",
+   "committee_id": "14160",
+   "party": null,
+   "total": 85.0,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 85.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "John W Russell",
+   "office": "State House",
+   "district": "39",
+   "committee": "Russell for the 39th",
+   "committee_id": "14511",
+   "party": null,
+   "total": 4869.0,
+   "n_contrib": 102,
+   "by_type": {
+    "individuals": 4869.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Anthony Nolan",
+   "office": "State House",
+   "district": "39",
+   "committee": "Nolan for New London 2026",
+   "committee_id": "14410",
+   "party": null,
+   "total": 1320.0,
+   "n_contrib": 22,
+   "by_type": {
+    "individuals": 1320.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.04,
+   "src": null
+  },
+  {
+   "cand": "Isabelle S Roode",
+   "office": "State House",
+   "district": "40",
+   "committee": "Izzy for the 40th",
+   "committee_id": "14536",
+   "party": null,
+   "total": 7116.0,
+   "n_contrib": 217,
+   "by_type": {
+    "individuals": 7116.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.02,
+   "src": null
+  },
+  {
+   "cand": "Daniel D Gaiewski",
+   "office": "State House",
+   "district": "40",
+   "committee": "Dan for Groton New London",
+   "committee_id": "14028",
+   "party": null,
+   "total": 6183.0,
+   "n_contrib": 156,
+   "by_type": {
+    "individuals": 6183.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 27375.0,
+   "src": null
+  },
+  {
+   "cand": "Daniel D Gaiewski",
+   "office": "State House",
+   "district": "40",
+   "committee": "Dan for CT40 2026",
+   "committee_id": "14134",
+   "party": null,
+   "total": 125.0,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 125.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38585.0,
+   "src": null
+  },
+  {
+   "cand": "Robert Boris",
+   "office": "State House",
+   "district": "40",
+   "committee": "Robert Boris for Connecticut",
+   "committee_id": "14029",
+   "party": null,
+   "total": 5.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 5.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 27055.0,
+   "src": null
+  },
+  {
+   "cand": "Thaler J Hefel",
+   "office": "State House",
+   "district": "41",
+   "committee": "Thaler Hefel for the 41st",
+   "committee_id": "14572",
+   "party": null,
+   "total": 8694.24,
+   "n_contrib": 207,
+   "by_type": {
+    "individuals": 8652.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 42.24,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.04,
+   "src": null
+  },
+  {
+   "cand": "Aundre P Bumgardner",
+   "office": "State House",
+   "district": "41",
+   "committee": "Aundre 2026",
+   "committee_id": "14251",
+   "party": null,
+   "total": 7055.0,
+   "n_contrib": 176,
+   "by_type": {
+    "individuals": 7055.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Savet Constantine",
+   "office": "State House",
+   "district": "42",
+   "committee": "Savet for CT",
+   "committee_id": "14471",
+   "party": null,
+   "total": 9293.43,
+   "n_contrib": 189,
+   "by_type": {
+    "individuals": 7838.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 1455.43,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 11572.54,
+   "src": null
+  },
+  {
+   "cand": "Gregory S Howard",
+   "office": "State House",
+   "district": "43",
+   "committee": "Re-elect Greg Howard 2026",
+   "committee_id": "14399",
+   "party": null,
+   "total": 3965.0,
+   "n_contrib": 83,
+   "by_type": {
+    "individuals": 3965.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "William T Heughins",
+   "office": "State House",
+   "district": "43",
+   "committee": "BillforCT",
+   "committee_id": "14283",
+   "party": null,
+   "total": 225.0,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 225.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Anne Dauphinais",
+   "office": "State House",
+   "district": "44",
+   "committee": "Elect Dauphinais",
+   "committee_id": "14272",
+   "party": null,
+   "total": 4375.0,
+   "n_contrib": 103,
+   "by_type": {
+    "individuals": 4375.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38570.0,
+   "src": null
+  },
+  {
+   "cand": "Samantha Derenthal",
+   "office": "State House",
+   "district": "44",
+   "committee": "SamanthaForStateRep44",
+   "committee_id": "14183",
+   "party": null,
+   "total": 378.77,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 320.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 58.77,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38550.0,
+   "src": null
+  },
+  {
+   "cand": "Matthew Danieluk",
+   "office": "State House",
+   "district": "45",
+   "committee": "Danieluk for the 45th",
+   "committee_id": "14437",
+   "party": null,
+   "total": 4025.0,
+   "n_contrib": 76,
+   "by_type": {
+    "individuals": 4000.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 25.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38550.0,
+   "src": null
+  },
+  {
+   "cand": "Brian Lanoue",
+   "office": "State House",
+   "district": "45",
+   "committee": "Brian 45",
+   "committee_id": "14324",
+   "party": null,
+   "total": 2494.02,
+   "n_contrib": 59,
+   "by_type": {
+    "individuals": 1587.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 907.02,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Amanda Veneziano",
+   "office": "State House",
+   "district": "45",
+   "committee": "Vote Veneziano",
+   "committee_id": "14382",
+   "party": null,
+   "total": 1590.0,
+   "n_contrib": 57,
+   "by_type": {
+    "individuals": 1590.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.03,
+   "src": null
+  },
+  {
+   "cand": "Derell Wilson",
+   "office": "State House",
+   "district": "46",
+   "committee": "Friends of Derell Wilson 2026",
+   "committee_id": "14186",
+   "party": null,
+   "total": 5475.0,
+   "n_contrib": 164,
+   "by_type": {
+    "individuals": 5225.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 250.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38425.0,
+   "src": null
+  },
+  {
+   "cand": "marcia k wilbur",
+   "office": "State House",
+   "district": "46",
+   "committee": "Wilbur for 46th",
+   "committee_id": "14570",
+   "party": null,
+   "total": 1610.0,
+   "n_contrib": 68,
+   "by_type": {
+    "individuals": 1610.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Marcus J Palumbo",
+   "office": "State House",
+   "district": "47",
+   "committee": "Citizens for Lower Costs",
+   "committee_id": "14325",
+   "party": null,
+   "total": 940.0,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 940.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38590.0,
+   "src": null
+  },
+  {
+   "cand": "Doug Dubitsky",
+   "office": "State House",
+   "district": "47",
+   "committee": "Doug for CT",
+   "committee_id": "14431",
+   "party": null,
+   "total": 935.0,
+   "n_contrib": 22,
+   "by_type": {
+    "individuals": 935.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38775.0,
+   "src": null
+  },
+  {
+   "cand": "Robert C Fernandez",
+   "office": "State House",
+   "district": "48",
+   "committee": "Bobforthe48th",
+   "committee_id": "14334",
+   "party": null,
+   "total": 5900.0,
+   "n_contrib": 168,
+   "by_type": {
+    "individuals": 5575.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 325.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38205.0,
+   "src": null
+  },
+  {
+   "cand": "Mark DeCaprio",
+   "office": "State House",
+   "district": "48",
+   "committee": "DeCaprio4CT48th",
+   "committee_id": "14207",
+   "party": null,
+   "total": 1775.0,
+   "n_contrib": 34,
+   "by_type": {
+    "individuals": 1775.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Susan M Johnson",
+   "office": "State House",
+   "district": "49",
+   "committee": "Elect Susan Johnson",
+   "committee_id": "14257",
+   "party": null,
+   "total": 1635.0,
+   "n_contrib": 37,
+   "by_type": {
+    "individuals": 1635.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38550.0,
+   "src": null
+  },
+  {
+   "cand": "Brian J Saucier",
+   "office": "State House",
+   "district": "49",
+   "committee": "Brian for Windham",
+   "committee_id": "14505",
+   "party": null,
+   "total": 845.0,
+   "n_contrib": 15,
+   "by_type": {
+    "individuals": 845.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Patrick S Boyd",
+   "office": "State House",
+   "district": "50",
+   "committee": "Boyd 2026",
+   "committee_id": "14373",
+   "party": null,
+   "total": 7776.0,
+   "n_contrib": 167,
+   "by_type": {
+    "individuals": 7776.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38624.0,
+   "src": null
+  },
+  {
+   "cand": "Tony J Emilio",
+   "office": "State House",
+   "district": "50",
+   "committee": "Tony in 26",
+   "committee_id": "14619",
+   "party": null,
+   "total": 7636.56,
+   "n_contrib": 20,
+   "by_type": {
+    "individuals": 55.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 7581.56,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 54005.0,
+   "src": null
+  },
+  {
+   "cand": "Jadon E MacCormack",
+   "office": "State House",
+   "district": "50",
+   "committee": "Jadon for the 50th",
+   "committee_id": "14441",
+   "party": null,
+   "total": 265.0,
+   "n_contrib": 15,
+   "by_type": {
+    "individuals": 265.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Ryan C Cournoyer",
+   "office": "State House",
+   "district": "51",
+   "committee": "RyanC4NECT",
+   "committee_id": "14558",
+   "party": null,
+   "total": 3055.0,
+   "n_contrib": 23,
+   "by_type": {
+    "individuals": 3055.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "John B Lenky",
+   "office": "State House",
+   "district": "51",
+   "committee": "Lenky 4 NECT",
+   "committee_id": "14354",
+   "party": null,
+   "total": 1865.0,
+   "n_contrib": 18,
+   "by_type": {
+    "individuals": 1765.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 100.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Angelina M Wagner",
+   "office": "State House",
+   "district": "51",
+   "committee": "Dr. Wagner for Connecticut",
+   "committee_id": "14500",
+   "party": null,
+   "total": 250.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 250.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Chris Stewart",
+   "office": "State House",
+   "district": "51",
+   "committee": "Elect Stewart",
+   "committee_id": "14542",
+   "party": null,
+   "total": 225.0,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 225.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38710.0,
+   "src": null
+  },
+  {
+   "cand": "Vincent A Tocci",
+   "office": "State House",
+   "district": "52",
+   "committee": "Tocci for CT",
+   "committee_id": "14322",
+   "party": null,
+   "total": 5583.0,
+   "n_contrib": 95,
+   "by_type": {
+    "individuals": 5583.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38570.0,
+   "src": null
+  },
+  {
+   "cand": "Kurt Vail",
+   "office": "State House",
+   "district": "52",
+   "committee": "Vote Vail",
+   "committee_id": "14113",
+   "party": null,
+   "total": 940.0,
+   "n_contrib": 43,
+   "by_type": {
+    "individuals": 915.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 25.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38550.0,
+   "src": null
+  },
+  {
+   "cand": "Tammy L Nuccio",
+   "office": "State House",
+   "district": "53",
+   "committee": "Nuccio For CT",
+   "committee_id": "14118",
+   "party": null,
+   "total": 7540.0,
+   "n_contrib": 182,
+   "by_type": {
+    "individuals": 7540.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38625.0,
+   "src": null
+  },
+  {
+   "cand": "Michelle D Cunningham",
+   "office": "State House",
+   "district": "53",
+   "committee": "Cunningham for CT",
+   "committee_id": "14489",
+   "party": null,
+   "total": 900.8,
+   "n_contrib": 9,
+   "by_type": {
+    "individuals": 100.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 800.8,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Mary Young",
+   "office": "State House",
+   "district": "53",
+   "committee": "Mary Young for District 53",
+   "committee_id": "14641",
+   "party": null,
+   "total": 50.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 25.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 25.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Gregory Haddad",
+   "office": "State House",
+   "district": "54",
+   "committee": "Haddad 2026",
+   "committee_id": "14193",
+   "party": null,
+   "total": 1283.75,
+   "n_contrib": 32,
+   "by_type": {
+    "individuals": 868.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 415.75,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 11494.42,
+   "src": null
+  },
+  {
+   "cand": "Stephen Weir",
+   "office": "State House",
+   "district": "55",
+   "committee": "Steve Weir For CT 26",
+   "committee_id": "14191",
+   "party": null,
+   "total": 7846.14,
+   "n_contrib": 175,
+   "by_type": {
+    "individuals": 7595.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 251.14,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Ellen Paul",
+   "office": "State House",
+   "district": "55",
+   "committee": "Defending Connecticut Values",
+   "committee_id": "14367",
+   "party": null,
+   "total": 2125.0,
+   "n_contrib": 82,
+   "by_type": {
+    "individuals": 2125.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Andrew Tedford",
+   "office": "State House",
+   "district": "56",
+   "committee": "Andy T for CT",
+   "committee_id": "14574",
+   "party": null,
+   "total": 6835.0,
+   "n_contrib": 241,
+   "by_type": {
+    "individuals": 6835.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Kevin P Brown",
+   "office": "State House",
+   "district": "56",
+   "committee": "Kevin Brown for Vernon",
+   "committee_id": "14264",
+   "party": null,
+   "total": 2715.0,
+   "n_contrib": 73,
+   "by_type": {
+    "individuals": 2715.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Jaime S Foster",
+   "office": "State House",
+   "district": "57",
+   "committee": "Foster 2026",
+   "committee_id": "14178",
+   "party": null,
+   "total": 177.0,
+   "n_contrib": 25,
+   "by_type": {
+    "individuals": 177.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 11897.5,
+   "src": null
+  },
+  {
+   "cand": "John P Santanella",
+   "office": "State House",
+   "district": "58",
+   "committee": "Santanella for CT",
+   "committee_id": "14057",
+   "party": null,
+   "total": 7165.0,
+   "n_contrib": 194,
+   "by_type": {
+    "individuals": 7165.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 51435.25,
+   "src": null
+  },
+  {
+   "cand": "Marie Pyznar",
+   "office": "State House",
+   "district": "58",
+   "committee": "Mpyznar58",
+   "committee_id": "14665",
+   "party": null,
+   "total": 2590.0,
+   "n_contrib": 31,
+   "by_type": {
+    "individuals": 2590.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Richard Leborious",
+   "office": "State House",
+   "district": "59",
+   "committee": "Citizens for Rick 59th",
+   "committee_id": "14303",
+   "party": null,
+   "total": 7333.17,
+   "n_contrib": 197,
+   "by_type": {
+    "individuals": 7064.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 269.17,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Carol A Hall",
+   "office": "State House",
+   "district": "59",
+   "committee": "Re Elect Carol Hall 59th",
+   "committee_id": "14295",
+   "party": null,
+   "total": 840.52,
+   "n_contrib": 24,
+   "by_type": {
+    "individuals": 840.52,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.03,
+   "src": null
+  },
+  {
+   "cand": "Chantelle D Ankerman",
+   "office": "State House",
+   "district": "60",
+   "committee": "ANKERMAN FOR STATE REP",
+   "committee_id": "14520",
+   "party": null,
+   "total": 4755.0,
+   "n_contrib": 139,
+   "by_type": {
+    "individuals": 4755.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38475.0,
+   "src": null
+  },
+  {
+   "cand": "Jane Garibay",
+   "office": "State House",
+   "district": "60",
+   "committee": "Jane Garibay For House",
+   "committee_id": "14369",
+   "party": null,
+   "total": 1025.0,
+   "n_contrib": 7,
+   "by_type": {
+    "individuals": 35.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 990.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38355.0,
+   "src": null
+  },
+  {
+   "cand": "James Mol",
+   "office": "State House",
+   "district": "61",
+   "committee": "James Mol Committee",
+   "committee_id": "14519",
+   "party": null,
+   "total": 9376.63,
+   "n_contrib": 163,
+   "by_type": {
+    "individuals": 4705.39,
+    "pacs_orgs": 0.0,
+    "party": 117.83,
+    "self": 4553.41,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Suffield Democratic Town Committee",
+     "amt": 117.83
+    }
+   ],
+   "public_grant": 38565.0,
+   "src": null
+  },
+  {
+   "cand": "Tami Zawistowski",
+   "office": "State House",
+   "district": "61",
+   "committee": "TZ2026",
+   "committee_id": "14201",
+   "party": null,
+   "total": 7655.0,
+   "n_contrib": 180,
+   "by_type": {
+    "individuals": 7655.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Mark W Anderson",
+   "office": "State House",
+   "district": "62",
+   "committee": "Mark4CT",
+   "committee_id": "14321",
+   "party": null,
+   "total": 13113.1,
+   "n_contrib": 189,
+   "by_type": {
+    "individuals": 7820.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 5293.1,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Kimberly L Becker",
+   "office": "State House",
+   "district": "62",
+   "committee": "Kim Becker for CT",
+   "committee_id": "14355",
+   "party": null,
+   "total": 1332.0,
+   "n_contrib": 16,
+   "by_type": {
+    "individuals": 1332.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Jay Case",
+   "office": "State House",
+   "district": "63",
+   "committee": "CASE2026",
+   "committee_id": "14106",
+   "party": null,
+   "total": 7045.0,
+   "n_contrib": 162,
+   "by_type": {
+    "individuals": 7045.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Caitlin R Hall",
+   "office": "State House",
+   "district": "63",
+   "committee": "Caitlin for 63rd",
+   "committee_id": "14563",
+   "party": null,
+   "total": 50.0,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 50.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.02,
+   "src": null
+  },
+  {
+   "cand": "Maria P Horn",
+   "office": "State House",
+   "district": "64",
+   "committee": "Maria Horn for 64",
+   "committee_id": "14151",
+   "party": null,
+   "total": 10223.0,
+   "n_contrib": 168,
+   "by_type": {
+    "individuals": 10223.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Katelynn L Borraiz",
+   "office": "State House",
+   "district": "64",
+   "committee": "Katelynn for 64th",
+   "committee_id": "14439",
+   "party": null,
+   "total": 2015.0,
+   "n_contrib": 46,
+   "by_type": {
+    "individuals": 2015.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Joseph C Canino",
+   "office": "State House",
+   "district": "65",
+   "committee": "Canino for Torrington 2026",
+   "committee_id": "14115",
+   "party": null,
+   "total": 705.0,
+   "n_contrib": 14,
+   "by_type": {
+    "individuals": 705.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Edward Corey",
+   "office": "State House",
+   "district": "65",
+   "committee": "Corey for Torrington",
+   "committee_id": "14462",
+   "party": null,
+   "total": 625.0,
+   "n_contrib": 12,
+   "by_type": {
+    "individuals": 625.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38585.0,
+   "src": null
+  },
+  {
+   "cand": "Suzanne M Lovig",
+   "office": "State House",
+   "district": "66",
+   "committee": "ElectSuzanne66",
+   "committee_id": "14337",
+   "party": null,
+   "total": 8087.02,
+   "n_contrib": 198,
+   "by_type": {
+    "individuals": 7230.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 857.02,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38570.0,
+   "src": null
+  },
+  {
+   "cand": "Karen E Reddington-Hughes",
+   "office": "State House",
+   "district": "66",
+   "committee": "Reddington-Hughes for 66th",
+   "committee_id": "14199",
+   "party": null,
+   "total": 105.66,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 105.66,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "William J Buckbee",
+   "office": "State House",
+   "district": "67",
+   "committee": "Buckbee 2026",
+   "committee_id": "14297",
+   "party": null,
+   "total": 6505.0,
+   "n_contrib": 178,
+   "by_type": {
+    "individuals": 6505.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Alexandra Thomas",
+   "office": "State House",
+   "district": "67",
+   "committee": "Alexandra Thomas for the 67th",
+   "committee_id": "14581",
+   "party": null,
+   "total": 240.0,
+   "n_contrib": 8,
+   "by_type": {
+    "individuals": 235.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 5.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 28926.25,
+   "src": null
+  },
+  {
+   "cand": "Joe Polletta",
+   "office": "State House",
+   "district": "68",
+   "committee": "Polletta for Rep",
+   "committee_id": "14150",
+   "party": null,
+   "total": 609.24,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 205.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 404.24,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 11572.5,
+   "src": null
+  },
+  {
+   "cand": "Jason A Buchsbaum",
+   "office": "State House",
+   "district": "69",
+   "committee": "Jason Buchsbaum 2026",
+   "committee_id": "14117",
+   "party": null,
+   "total": 18605.67,
+   "n_contrib": 229,
+   "by_type": {
+    "individuals": 7932.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 10673.67,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 11572.5,
+   "src": null
+  },
+  {
+   "cand": "Seth M Bronko",
+   "office": "State House",
+   "district": "70",
+   "committee": "Bronko for Naugatuck",
+   "committee_id": "14181",
+   "party": null,
+   "total": 6390.0,
+   "n_contrib": 106,
+   "by_type": {
+    "individuals": 6385.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 5.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38630.0,
+   "src": null
+  },
+  {
+   "cand": "Jeffrey Litke",
+   "office": "State House",
+   "district": "70",
+   "committee": "Jeff 2026",
+   "committee_id": "14279",
+   "party": null,
+   "total": 4885.0,
+   "n_contrib": 128,
+   "by_type": {
+    "individuals": 4585.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 300.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38275.0,
+   "src": null
+  },
+  {
+   "cand": "Michael Grosso",
+   "office": "State House",
+   "district": "71",
+   "committee": "Grosso2026",
+   "committee_id": "14416",
+   "party": null,
+   "total": 7960.0,
+   "n_contrib": 245,
+   "by_type": {
+    "individuals": 7960.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 15430.0,
+   "src": null
+  },
+  {
+   "cand": "William Pizzuto",
+   "office": "State House",
+   "district": "71",
+   "committee": "Re-Elect Pizzuto 26",
+   "committee_id": "14165",
+   "party": null,
+   "total": 219.79,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 219.79,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 54005.0,
+   "src": null
+  },
+  {
+   "cand": "Larry B Butler",
+   "office": "State House",
+   "district": "72",
+   "committee": "Butler 2026",
+   "committee_id": "14269",
+   "party": null,
+   "total": 1286.93,
+   "n_contrib": 40,
+   "by_type": {
+    "individuals": 265.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 1021.93,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 11337.5,
+   "src": null
+  },
+  {
+   "cand": "Terence Lott",
+   "office": "State House",
+   "district": "73",
+   "committee": "Lott2026",
+   "committee_id": "14417",
+   "party": null,
+   "total": 7470.0,
+   "n_contrib": 219,
+   "by_type": {
+    "individuals": 7220.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 250.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Ronald Napoli",
+   "office": "State House",
+   "district": "73",
+   "committee": "Napoli 2026",
+   "committee_id": "14268",
+   "party": null,
+   "total": 790.0,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 790.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Ollie Gray",
+   "office": "State House",
+   "district": "74",
+   "committee": "Gray 2026",
+   "committee_id": "14418",
+   "party": null,
+   "total": 7046.0,
+   "n_contrib": 219,
+   "by_type": {
+    "individuals": 7041.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 5.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Michael DiGiovancarlo",
+   "office": "State House",
+   "district": "74",
+   "committee": "DiGi for the 74th",
+   "committee_id": "14224",
+   "party": null,
+   "total": 0.0,
+   "n_contrib": 0,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Faithalee Goclowski",
+   "office": "State House",
+   "district": "75",
+   "committee": "Faith 2026 for the 75th",
+   "committee_id": "14419",
+   "party": null,
+   "total": 10994.43,
+   "n_contrib": 230,
+   "by_type": {
+    "individuals": 6955.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 4039.43,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Geraldo C Reyes",
+   "office": "State House",
+   "district": "75",
+   "committee": "Reyes 2026",
+   "committee_id": "14140",
+   "party": null,
+   "total": 9035.0,
+   "n_contrib": 227,
+   "by_type": {
+    "individuals": 9035.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Jennifer E Davis",
+   "office": "State House",
+   "district": "76",
+   "committee": "Jennifer Davis for the 76th",
+   "committee_id": "14584",
+   "party": null,
+   "total": 7785.0,
+   "n_contrib": 203,
+   "by_type": {
+    "individuals": 7785.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.02,
+   "src": null
+  },
+  {
+   "cand": "John E Piscopo",
+   "office": "State House",
+   "district": "76",
+   "committee": "Re-elect Piscopo 2026",
+   "committee_id": "14273",
+   "party": null,
+   "total": 7475.0,
+   "n_contrib": 173,
+   "by_type": {
+    "individuals": 7475.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Cara C Pavalock-D'Amato",
+   "office": "State House",
+   "district": "77",
+   "committee": "Cara 2026",
+   "committee_id": "14109",
+   "party": null,
+   "total": 4146.25,
+   "n_contrib": 90,
+   "by_type": {
+    "individuals": 2165.0,
+    "pacs_orgs": 1981.25,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "DeWayne K Wynn",
+   "office": "State House",
+   "district": "77",
+   "committee": "Wynn For Bristol 77",
+   "committee_id": "14561",
+   "party": null,
+   "total": 85.0,
+   "n_contrib": 8,
+   "by_type": {
+    "individuals": 85.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38718.0,
+   "src": null
+  },
+  {
+   "cand": "Sean M Moore",
+   "office": "State House",
+   "district": "78",
+   "committee": "Sean Moore For State Rep",
+   "committee_id": "14422",
+   "party": null,
+   "total": 9485.0,
+   "n_contrib": 208,
+   "by_type": {
+    "individuals": 9485.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Joe Hoxha",
+   "office": "State House",
+   "district": "78",
+   "committee": "Joe for the 78th 2026",
+   "committee_id": "14213",
+   "party": null,
+   "total": 6048.3,
+   "n_contrib": 167,
+   "by_type": {
+    "individuals": 5663.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 385.3,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38363.0,
+   "src": null
+  },
+  {
+   "cand": "Nate Brown",
+   "office": "State House",
+   "district": "78",
+   "committee": "Nate for 78",
+   "committee_id": "14651",
+   "party": null,
+   "total": 310.0,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 305.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 5.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38570.0,
+   "src": null
+  },
+  {
+   "cand": "Cheryl L Thibeault",
+   "office": "State House",
+   "district": "79",
+   "committee": "Elect Cheryl 79",
+   "committee_id": "14172",
+   "party": null,
+   "total": 7265.7,
+   "n_contrib": 195,
+   "by_type": {
+    "individuals": 7115.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 150.7,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Mary Fortier",
+   "office": "State House",
+   "district": "79",
+   "committee": "Mary for the 79th",
+   "committee_id": "14148",
+   "party": null,
+   "total": 4920.0,
+   "n_contrib": 106,
+   "by_type": {
+    "individuals": 4920.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38580.0,
+   "src": null
+  },
+  {
+   "cand": "Gale Mastrofrancesco",
+   "office": "State House",
+   "district": "80",
+   "committee": "Mastrofrancesco for CT",
+   "committee_id": "14246",
+   "party": null,
+   "total": 7215.0,
+   "n_contrib": 202,
+   "by_type": {
+    "individuals": 7215.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38570.0,
+   "src": null
+  },
+  {
+   "cand": "Cheryl D Hilton",
+   "office": "State House",
+   "district": "80",
+   "committee": "Cheryl Hilton for The 80th",
+   "committee_id": "14510",
+   "party": null,
+   "total": 20.0,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 20.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38520.0,
+   "src": null
+  },
+  {
+   "cand": "Christopher J Poulos",
+   "office": "State House",
+   "district": "81",
+   "committee": "Poulos for Southington 2026",
+   "committee_id": "14095",
+   "party": null,
+   "total": 8310.0,
+   "n_contrib": 181,
+   "by_type": {
+    "individuals": 8310.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Timothy Wilk",
+   "office": "State House",
+   "district": "81",
+   "committee": "Tim Wilk 4 CT",
+   "committee_id": "14514",
+   "party": null,
+   "total": 94.34,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 55.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 39.34,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38505.02,
+   "src": null
+  },
+  {
+   "cand": "Michael D Quinn",
+   "office": "State House",
+   "district": "82",
+   "committee": "Friends of Quinn",
+   "committee_id": "14234",
+   "party": null,
+   "total": 395.0,
+   "n_contrib": 14,
+   "by_type": {
+    "individuals": 395.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 11472.5,
+   "src": null
+  },
+  {
+   "cand": "Chad Cardillo",
+   "office": "State House",
+   "district": "83",
+   "committee": "Cardillo 2026",
+   "committee_id": "14226",
+   "party": null,
+   "total": 7861.0,
+   "n_contrib": 205,
+   "by_type": {
+    "individuals": 7761.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 100.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38475.0,
+   "src": null
+  },
+  {
+   "cand": "Bob Ham",
+   "office": "State House",
+   "district": "83",
+   "committee": "Ham for State Rep 2026",
+   "committee_id": "14506",
+   "party": null,
+   "total": 5.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 5.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Hilda E Santiago",
+   "office": "State House",
+   "district": "84",
+   "committee": "Santiago for State Representative",
+   "committee_id": "14426",
+   "party": null,
+   "total": 4415.0,
+   "n_contrib": 81,
+   "by_type": {
+    "individuals": 4415.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Samuel L. Carmody",
+   "office": "State House",
+   "district": "85",
+   "committee": "Carmody 2026",
+   "committee_id": "14386",
+   "party": null,
+   "total": 9057.0,
+   "n_contrib": 213,
+   "by_type": {
+    "individuals": 9057.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Tom Laffin",
+   "office": "State House",
+   "district": "85",
+   "committee": "Laffin for CT",
+   "committee_id": "14347",
+   "party": null,
+   "total": 60.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 10.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 50.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 15430.0,
+   "src": null
+  },
+  {
+   "cand": "Vincent J Candelora",
+   "office": "State House",
+   "district": "86",
+   "committee": "Candelora for State Rep",
+   "committee_id": "14274",
+   "party": null,
+   "total": 845.0,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 845.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Kathleen Kimball",
+   "office": "State House",
+   "district": "87",
+   "committee": "Dr. Kimball for District 87",
+   "committee_id": "14465",
+   "party": null,
+   "total": 1365.0,
+   "n_contrib": 10,
+   "by_type": {
+    "individuals": 1365.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38517.23,
+   "src": null
+  },
+  {
+   "cand": "David W Yaccarino",
+   "office": "State House",
+   "district": "87",
+   "committee": "Re-Elect Dave",
+   "committee_id": "14316",
+   "party": null,
+   "total": 65.0,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 65.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38580.0,
+   "src": null
+  },
+  {
+   "cand": "Anthony J Fiore",
+   "office": "State House",
+   "district": "88",
+   "committee": "Fiore for the 88th",
+   "committee_id": "14550",
+   "party": null,
+   "total": 350.03,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 350.03,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Lezlye W Zupkus",
+   "office": "State House",
+   "district": "89",
+   "committee": "Zupkus 2026",
+   "committee_id": "14286",
+   "party": null,
+   "total": 7200.0,
+   "n_contrib": 172,
+   "by_type": {
+    "individuals": 7200.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 11572.5,
+   "src": null
+  },
+  {
+   "cand": "Craig C Fishbein",
+   "office": "State House",
+   "district": "90",
+   "committee": "Fishbein for Connecticut",
+   "committee_id": "14208",
+   "party": null,
+   "total": 12256.55,
+   "n_contrib": 225,
+   "by_type": {
+    "individuals": 8795.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 3461.55,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38540.0,
+   "src": null
+  },
+  {
+   "cand": "David Fritz",
+   "office": "State House",
+   "district": "90",
+   "committee": "Fritz for the 90th",
+   "committee_id": "14413",
+   "party": null,
+   "total": 980.0,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 980.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Laurie Sweet",
+   "office": "State House",
+   "district": "91",
+   "committee": "ReState Sweet",
+   "committee_id": "14254",
+   "party": null,
+   "total": 538.0,
+   "n_contrib": 11,
+   "by_type": {
+    "individuals": 538.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 11572.5,
+   "src": null
+  },
+  {
+   "cand": "Eli B Sabin",
+   "office": "State House",
+   "district": "92",
+   "committee": "Friends of Eli Sabin",
+   "committee_id": "14275",
+   "party": null,
+   "total": 10097.77,
+   "n_contrib": 332,
+   "by_type": {
+    "individuals": 8585.36,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 1512.41,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 50121.2,
+   "src": null
+  },
+  {
+   "cand": "Patricia A Dillon",
+   "office": "State House",
+   "district": "92",
+   "committee": "Friends of Pat Dillon",
+   "committee_id": "14239",
+   "party": null,
+   "total": 9585.0,
+   "n_contrib": 233,
+   "by_type": {
+    "individuals": 9585.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Justin M Farmer",
+   "office": "State House",
+   "district": "92",
+   "committee": "JUSTIN FOR CT 2026",
+   "committee_id": "14296",
+   "party": null,
+   "total": 2653.0,
+   "n_contrib": 213,
+   "by_type": {
+    "individuals": 2653.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Toni E Walker",
+   "office": "State House",
+   "district": "93",
+   "committee": "Walker 2026",
+   "committee_id": "14228",
+   "party": null,
+   "total": 8649.0,
+   "n_contrib": 125,
+   "by_type": {
+    "individuals": 8479.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 170.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 11397.5,
+   "src": null
+  },
+  {
+   "cand": "Steven B Winter",
+   "office": "State House",
+   "district": "94",
+   "committee": "Steve for State Rep 2026",
+   "committee_id": "14149",
+   "party": null,
+   "total": 7703.0,
+   "n_contrib": 176,
+   "by_type": {
+    "individuals": 7703.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 11572.5,
+   "src": null
+  },
+  {
+   "cand": "Juan R Candelaria",
+   "office": "State House",
+   "district": "95",
+   "committee": "Candelaria 2026",
+   "committee_id": "14282",
+   "party": null,
+   "total": 8466.0,
+   "n_contrib": 100,
+   "by_type": {
+    "individuals": 8466.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Roland Lemar",
+   "office": "State House",
+   "district": "96",
+   "committee": "LEMAR 2026",
+   "committee_id": "14301",
+   "party": null,
+   "total": 7316.0,
+   "n_contrib": 153,
+   "by_type": {
+    "individuals": 7316.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 8679.38,
+   "src": null
+  },
+  {
+   "cand": "Wildaliz Bermudez",
+   "office": "State House",
+   "district": "97",
+   "committee": "Bermudez for NH",
+   "committee_id": "14544",
+   "party": null,
+   "total": 7841.9,
+   "n_contrib": 238,
+   "by_type": {
+    "individuals": 7175.66,
+    "pacs_orgs": 84.24,
+    "party": 0.0,
+    "self": 582.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "FundRaising 08022026d Meet and Greet Event",
+     "amt": 84.24
+    }
+   ],
+   "public_grant": 77629.87,
+   "src": null
+  },
+  {
+   "cand": "Leland J Moore",
+   "office": "State House",
+   "district": "97",
+   "committee": "Leland for CT",
+   "committee_id": "14546",
+   "party": null,
+   "total": 337.58,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 337.58,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38237.42,
+   "src": null
+  },
+  {
+   "cand": "Anthony D Acri",
+   "office": "State House",
+   "district": "97",
+   "committee": "Acri 2026",
+   "committee_id": "14643",
+   "party": null,
+   "total": 150.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 150.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Moira M Rader",
+   "office": "State House",
+   "district": "98",
+   "committee": "Moira Rader for Connecticut",
+   "committee_id": "14300",
+   "party": null,
+   "total": 8410.0,
+   "n_contrib": 185,
+   "by_type": {
+    "individuals": 8360.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 50.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38525.0,
+   "src": null
+  },
+  {
+   "cand": "Carlyle D Ciccone",
+   "office": "State House",
+   "district": "98",
+   "committee": "Cicconefor98",
+   "committee_id": "14597",
+   "party": null,
+   "total": 747.65,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 50.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 697.65,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Karen A Martin",
+   "office": "State House",
+   "district": "99",
+   "committee": "Karen Martin for State Representative",
+   "committee_id": "14190",
+   "party": null,
+   "total": 8630.0,
+   "n_contrib": 197,
+   "by_type": {
+    "individuals": 8530.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 100.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38475.0,
+   "src": null
+  },
+  {
+   "cand": "Joseph H Zullo",
+   "office": "State House",
+   "district": "99",
+   "committee": "Re-Elect Zullo 2026",
+   "committee_id": "14204",
+   "party": null,
+   "total": 5.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 5.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Susan Manke",
+   "office": "State House",
+   "district": "100",
+   "committee": "Manke for 100",
+   "committee_id": "14599",
+   "party": null,
+   "total": 1700.0,
+   "n_contrib": 44,
+   "by_type": {
+    "individuals": 1700.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Kai Juanna Belton",
+   "office": "State House",
+   "district": "100",
+   "committee": "Kai 2026",
+   "committee_id": "14291",
+   "party": null,
+   "total": 60.0,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 55.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 5.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38553.0,
+   "src": null
+  },
+  {
+   "cand": "Mary Ann Connelly",
+   "office": "State House",
+   "district": "101",
+   "committee": "Connelly101",
+   "committee_id": "14472",
+   "party": null,
+   "total": 4036.14,
+   "n_contrib": 53,
+   "by_type": {
+    "individuals": 1400.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 2636.14,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38570.0,
+   "src": null
+  },
+  {
+   "cand": "John M Parker",
+   "office": "State House",
+   "district": "101",
+   "committee": "Friends of John-Michael",
+   "committee_id": "14287",
+   "party": null,
+   "total": 110.0,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 105.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 5.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Paul Crisci",
+   "office": "State House",
+   "district": "102",
+   "committee": "PC for Branford",
+   "committee_id": "14573",
+   "party": null,
+   "total": 31231.8,
+   "n_contrib": 9,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 31231.8,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Robin Comey",
+   "office": "State House",
+   "district": "102",
+   "committee": "Friends of Robin Comey",
+   "committee_id": "14256",
+   "party": null,
+   "total": 9627.67,
+   "n_contrib": 194,
+   "by_type": {
+    "individuals": 6768.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 2859.67,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Liz Linehan",
+   "office": "State House",
+   "district": "103",
+   "committee": "Linehan 26",
+   "committee_id": "14188",
+   "party": null,
+   "total": 8721.0,
+   "n_contrib": 210,
+   "by_type": {
+    "individuals": 8721.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Jeffrey C Weiss",
+   "office": "State House",
+   "district": "103",
+   "committee": "Really Nice People",
+   "committee_id": "14567",
+   "party": null,
+   "total": 7375.0,
+   "n_contrib": 240,
+   "by_type": {
+    "individuals": 7375.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Kara Rochelle",
+   "office": "State House",
+   "district": "104",
+   "committee": "Kara for Ansonia & Derby 2026",
+   "committee_id": "14197",
+   "party": null,
+   "total": 8189.0,
+   "n_contrib": 211,
+   "by_type": {
+    "individuals": 8189.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Daniel D Sexton",
+   "office": "State House",
+   "district": "104",
+   "committee": "Sexton2026",
+   "committee_id": "14516",
+   "party": null,
+   "total": 290.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 290.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Joshua J Beaupre",
+   "office": "State House",
+   "district": "105",
+   "committee": "Friends of Josh James",
+   "committee_id": "14446",
+   "party": null,
+   "total": 1685.0,
+   "n_contrib": 21,
+   "by_type": {
+    "individuals": 1685.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Nicole Klarides Ditria",
+   "office": "State House",
+   "district": "105",
+   "committee": "NKD26",
+   "committee_id": "14305",
+   "party": null,
+   "total": 10.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 10.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Brandon J Moore",
+   "office": "State House",
+   "district": "106",
+   "committee": "Moore for Newtown",
+   "committee_id": "14173",
+   "party": null,
+   "total": 10425.96,
+   "n_contrib": 45,
+   "by_type": {
+    "individuals": 2559.38,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 7866.58,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Michelle Embree Ku",
+   "office": "State House",
+   "district": "106",
+   "committee": "Ku Is For You",
+   "committee_id": "14218",
+   "party": null,
+   "total": 10169.63,
+   "n_contrib": 172,
+   "by_type": {
+    "individuals": 8579.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 1590.63,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38375.0,
+   "src": null
+  },
+  {
+   "cand": "Mitch Bolinsky",
+   "office": "State House",
+   "district": "106",
+   "committee": "Mitch for Newtown 2026",
+   "committee_id": "14167",
+   "party": null,
+   "total": 4050.85,
+   "n_contrib": 93,
+   "by_type": {
+    "individuals": 3270.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 780.85,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Julie A Kerton",
+   "office": "State House",
+   "district": "107",
+   "committee": "Julie For Connecticut",
+   "committee_id": "14447",
+   "party": null,
+   "total": 3885.0,
+   "n_contrib": 98,
+   "by_type": {
+    "individuals": 3885.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Martin J Foncello",
+   "office": "State House",
+   "district": "107",
+   "committee": "Foncellofor107th",
+   "committee_id": "14146",
+   "party": null,
+   "total": 860.0,
+   "n_contrib": 20,
+   "by_type": {
+    "individuals": 860.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Patrick E Callahan",
+   "office": "State House",
+   "district": "108",
+   "committee": "PC108",
+   "committee_id": "14212",
+   "party": null,
+   "total": 700.0,
+   "n_contrib": 17,
+   "by_type": {
+    "individuals": 700.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Anne Weisberg",
+   "office": "State House",
+   "district": "108",
+   "committee": "Anne for State Rep",
+   "committee_id": "14284",
+   "party": null,
+   "total": 125.46,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 100.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 25.46,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 37594.79,
+   "src": null
+  },
+  {
+   "cand": "Ed Vachovetz",
+   "office": "State House",
+   "district": "109",
+   "committee": "EdVac for 109",
+   "committee_id": "14566",
+   "party": null,
+   "total": 3350.0,
+   "n_contrib": 129,
+   "by_type": {
+    "individuals": 3350.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Farley A Santos",
+   "office": "State House",
+   "district": "109",
+   "committee": "Farley for Danbury",
+   "committee_id": "14114",
+   "party": null,
+   "total": 1570.0,
+   "n_contrib": 14,
+   "by_type": {
+    "individuals": 1520.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 50.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38525.0,
+   "src": null
+  },
+  {
+   "cand": "Anthony P Rongetti",
+   "office": "State House",
+   "district": "110",
+   "committee": "RONGETTI FOR 110",
+   "committee_id": "14548",
+   "party": null,
+   "total": 8605.0,
+   "n_contrib": 229,
+   "by_type": {
+    "individuals": 8000.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 605.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38570.0,
+   "src": null
+  },
+  {
+   "cand": "Bob Godfrey",
+   "office": "State House",
+   "district": "110",
+   "committee": "Godfrey 26",
+   "committee_id": "14383",
+   "party": null,
+   "total": 8010.0,
+   "n_contrib": 176,
+   "by_type": {
+    "individuals": 8010.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38530.0,
+   "src": null
+  },
+  {
+   "cand": "Blake C Consentino",
+   "office": "State House",
+   "district": "111",
+   "committee": "Blake for Ridgefield",
+   "committee_id": "14562",
+   "party": null,
+   "total": 7369.26,
+   "n_contrib": 200,
+   "by_type": {
+    "individuals": 7364.26,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 5.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Aimee Berger-Girvalo",
+   "office": "State House",
+   "district": "111",
+   "committee": "AimeeBG2026",
+   "committee_id": "14363",
+   "party": null,
+   "total": 590.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 340.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 250.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38665.02,
+   "src": null
+  },
+  {
+   "cand": "Tony Scott",
+   "office": "State House",
+   "district": "112",
+   "committee": "Tony Scott for State Rep.",
+   "committee_id": "14176",
+   "party": null,
+   "total": 1371.23,
+   "n_contrib": 22,
+   "by_type": {
+    "individuals": 1115.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 256.23,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Joseph Lauretti",
+   "office": "State House",
+   "district": "113",
+   "committee": "Joe Lauretti for State Rep 2026",
+   "committee_id": "14457",
+   "party": null,
+   "total": 9285.0,
+   "n_contrib": 208,
+   "by_type": {
+    "individuals": 9285.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Michael R. Duncan",
+   "office": "State House",
+   "district": "113",
+   "committee": "Duncan for Shelton 2025",
+   "committee_id": "14042",
+   "party": null,
+   "total": 7278.0,
+   "n_contrib": 167,
+   "by_type": {
+    "individuals": 7278.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 27375.0,
+   "src": null
+  },
+  {
+   "cand": "Amy A Romano",
+   "office": "State House",
+   "district": "113",
+   "committee": "Romano For Rep",
+   "committee_id": "14043",
+   "party": null,
+   "total": 5860.0,
+   "n_contrib": 210,
+   "by_type": {
+    "individuals": 5860.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 27375.0,
+   "src": null
+  },
+  {
+   "cand": "Bryan Lizotte",
+   "office": "State House",
+   "district": "113",
+   "committee": "Bryan Lizotte for Shelton",
+   "committee_id": "14392",
+   "party": null,
+   "total": 326.0,
+   "n_contrib": 7,
+   "by_type": {
+    "individuals": 276.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 50.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38605.0,
+   "src": null
+  },
+  {
+   "cand": "Mary Welander",
+   "office": "State House",
+   "district": "114",
+   "committee": "Welander for CT",
+   "committee_id": "14319",
+   "party": null,
+   "total": 7870.0,
+   "n_contrib": 176,
+   "by_type": {
+    "individuals": 7870.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38570.0,
+   "src": null
+  },
+  {
+   "cand": "Brooke F Hopkins",
+   "office": "State House",
+   "district": "114",
+   "committee": "Hopkins For State Representative",
+   "committee_id": "14557",
+   "party": null,
+   "total": 7205.0,
+   "n_contrib": 212,
+   "by_type": {
+    "individuals": 7205.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "William J Heffernan",
+   "office": "State House",
+   "district": "115",
+   "committee": "Heffernan for West Haven 2026",
+   "committee_id": "14253",
+   "party": null,
+   "total": 2455.0,
+   "n_contrib": 99,
+   "by_type": {
+    "individuals": 2455.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38580.0,
+   "src": null
+  },
+  {
+   "cand": "Victor M Borras",
+   "office": "State House",
+   "district": "115",
+   "committee": "BORRAS 2026",
+   "committee_id": "14466",
+   "party": null,
+   "total": 2224.37,
+   "n_contrib": 49,
+   "by_type": {
+    "individuals": 1655.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 569.37,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Trenee McGee",
+   "office": "State House",
+   "district": "116",
+   "committee": "Re-Elect Trenee' McGee",
+   "committee_id": "14189",
+   "party": null,
+   "total": 135.0,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 135.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 8669.38,
+   "src": null
+  },
+  {
+   "cand": "Raymond V Collins",
+   "office": "State House",
+   "district": "117",
+   "committee": "COLLINS 2026",
+   "committee_id": "14133",
+   "party": null,
+   "total": 7057.0,
+   "n_contrib": 191,
+   "by_type": {
+    "individuals": 7057.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Michael L Shannon",
+   "office": "State House",
+   "district": "117",
+   "committee": "Shannon for the 117th 2026",
+   "committee_id": "14202",
+   "party": null,
+   "total": 560.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 560.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38675.0,
+   "src": null
+  },
+  {
+   "cand": "Steven J Johnstone",
+   "office": "State House",
+   "district": "117",
+   "committee": "Johnstone for the 117th",
+   "committee_id": "14241",
+   "party": null,
+   "total": 30.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 30.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Christopher Saley",
+   "office": "State House",
+   "district": "118",
+   "committee": "Chris Saley for 118th",
+   "committee_id": "14425",
+   "party": null,
+   "total": 14820.0,
+   "n_contrib": 205,
+   "by_type": {
+    "individuals": 14820.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Steven T. Visconti",
+   "office": "State House",
+   "district": "118",
+   "committee": "VISCONTI 2026",
+   "committee_id": "14464",
+   "party": null,
+   "total": 7652.93,
+   "n_contrib": 205,
+   "by_type": {
+    "individuals": 7178.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 474.93,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Antonia G Lombardi",
+   "office": "State House",
+   "district": "118",
+   "committee": "Lombardi 2026",
+   "committee_id": "14366",
+   "party": null,
+   "total": 7285.34,
+   "n_contrib": 234,
+   "by_type": {
+    "individuals": 6879.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 406.34,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 54000.0,
+   "src": null
+  },
+  {
+   "cand": "Alex J Armstrong",
+   "office": "State House",
+   "district": "119",
+   "committee": "Armstrong 2026",
+   "committee_id": "14456",
+   "party": null,
+   "total": 7770.0,
+   "n_contrib": 195,
+   "by_type": {
+    "individuals": 7770.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Kathy Kennedy",
+   "office": "State House",
+   "district": "119",
+   "committee": "Kathy Kennedy for the 119th",
+   "committee_id": "14120",
+   "party": null,
+   "total": 2480.0,
+   "n_contrib": 65,
+   "by_type": {
+    "individuals": 2480.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38675.0,
+   "src": null
+  },
+  {
+   "cand": "Kaitlyn Shake",
+   "office": "State House",
+   "district": "120",
+   "committee": "SHAKE 2026",
+   "committee_id": "14341",
+   "party": null,
+   "total": 7658.0,
+   "n_contrib": 196,
+   "by_type": {
+    "individuals": 7658.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Troy D Gargiulo",
+   "office": "State House",
+   "district": "120",
+   "committee": "Troy for the 120th",
+   "committee_id": "14508",
+   "party": null,
+   "total": 3985.67,
+   "n_contrib": 69,
+   "by_type": {
+    "individuals": 3985.67,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38550.0,
+   "src": null
+  },
+  {
+   "cand": "Rafael Irizarry",
+   "office": "State House",
+   "district": "121",
+   "committee": "Rafael For The 121st",
+   "committee_id": "14606",
+   "party": null,
+   "total": 710.0,
+   "n_contrib": 7,
+   "by_type": {
+    "individuals": 710.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Joseph P Gresko",
+   "office": "State House",
+   "district": "121",
+   "committee": "Gresko 2026",
+   "committee_id": "14127",
+   "party": null,
+   "total": 635.0,
+   "n_contrib": 21,
+   "by_type": {
+    "individuals": 635.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38580.0,
+   "src": null
+  },
+  {
+   "cand": "Amanda Kilmartin",
+   "office": "State House",
+   "district": "122",
+   "committee": "Kilmartin For 122",
+   "committee_id": "14420",
+   "party": null,
+   "total": 7325.0,
+   "n_contrib": 191,
+   "by_type": {
+    "individuals": 7300.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 25.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Ben McGorty",
+   "office": "State House",
+   "district": "122",
+   "committee": "McGorty 2026",
+   "committee_id": "14192",
+   "party": null,
+   "total": 4035.63,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 100.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 3935.63,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Bill Mecca",
+   "office": "State House",
+   "district": "123",
+   "committee": "Mecca for State Rep 123",
+   "committee_id": "14512",
+   "party": null,
+   "total": 7965.0,
+   "n_contrib": 201,
+   "by_type": {
+    "individuals": 7965.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "David Rutigliano",
+   "office": "State House",
+   "district": "123",
+   "committee": "Rutigliano For Trumbull",
+   "committee_id": "14175",
+   "party": null,
+   "total": 5264.36,
+   "n_contrib": 140,
+   "by_type": {
+    "individuals": 4285.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 979.36,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Andre F Baker",
+   "office": "State House",
+   "district": "124",
+   "committee": "Baker 2026",
+   "committee_id": "14381",
+   "party": null,
+   "total": 1438.0,
+   "n_contrib": 67,
+   "by_type": {
+    "individuals": 1438.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Meredith K Tobitsch",
+   "office": "State House",
+   "district": "125",
+   "committee": "Meredith Tobitsch for the 125th",
+   "committee_id": "14423",
+   "party": null,
+   "total": 11445.0,
+   "n_contrib": 192,
+   "by_type": {
+    "individuals": 11445.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Thomas P O'Dea",
+   "office": "State House",
+   "district": "125",
+   "committee": "Tom O’Dea for State Rep",
+   "committee_id": "14450",
+   "party": null,
+   "total": 1330.0,
+   "n_contrib": 14,
+   "by_type": {
+    "individuals": 1310.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 20.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38555.02,
+   "src": null
+  },
+  {
+   "cand": "Fred D Gee",
+   "office": "State House",
+   "district": "126",
+   "committee": "Re-Elect Gee 26",
+   "committee_id": "14205",
+   "party": null,
+   "total": 9115.0,
+   "n_contrib": 110,
+   "by_type": {
+    "individuals": 9115.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Warren K Godbolt",
+   "office": "State House",
+   "district": "126",
+   "committee": "Integrity First, Bridgeport",
+   "committee_id": "14304",
+   "party": null,
+   "total": 1755.0,
+   "n_contrib": 22,
+   "by_type": {
+    "individuals": 1755.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Marcus A Brown",
+   "office": "State House",
+   "district": "127",
+   "committee": "Brown 2026",
+   "committee_id": "14459",
+   "party": null,
+   "total": 35.0,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 35.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 11572.5,
+   "src": null
+  },
+  {
+   "cand": "Christopher Rosario",
+   "office": "State House",
+   "district": "128",
+   "committee": "Rosario 2026",
+   "committee_id": "14139",
+   "party": null,
+   "total": 435.0,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 435.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 12742.5,
+   "src": null
+  },
+  {
+   "cand": "Steven J Stafstrom",
+   "office": "State House",
+   "district": "129",
+   "committee": "Stafstrom 2026",
+   "committee_id": "14248",
+   "party": null,
+   "total": 7950.0,
+   "n_contrib": 187,
+   "by_type": {
+    "individuals": 7950.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 11572.5,
+   "src": null
+  },
+  {
+   "cand": "Antonio D Felipe",
+   "office": "State House",
+   "district": "130",
+   "committee": "Felipe 2026",
+   "committee_id": "14470",
+   "party": null,
+   "total": 1385.0,
+   "n_contrib": 140,
+   "by_type": {
+    "individuals": 1385.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 8649.38,
+   "src": null
+  },
+  {
+   "cand": "Arnold Jensen",
+   "office": "State House",
+   "district": "131",
+   "committee": "Jensen26",
+   "committee_id": "14162",
+   "party": null,
+   "total": 13587.27,
+   "n_contrib": 211,
+   "by_type": {
+    "individuals": 7380.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 6207.27,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Heather A Stafford",
+   "office": "State House",
+   "district": "131",
+   "committee": "Stafford for 131",
+   "committee_id": "14531",
+   "party": null,
+   "total": 7272.0,
+   "n_contrib": 219,
+   "by_type": {
+    "individuals": 7247.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 25.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38550.0,
+   "src": null
+  },
+  {
+   "cand": "Jennifer Leeper",
+   "office": "State House",
+   "district": "132",
+   "committee": "Jennifer Leeper 2026",
+   "committee_id": "14307",
+   "party": null,
+   "total": 6835.0,
+   "n_contrib": 137,
+   "by_type": {
+    "individuals": 6825.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 10.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38925.02,
+   "src": null
+  },
+  {
+   "cand": "Emily Hau",
+   "office": "State House",
+   "district": "132",
+   "committee": "Emily Hau for Fairfield 132nd",
+   "committee_id": "14648",
+   "party": null,
+   "total": 0.0,
+   "n_contrib": 0,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Cristin McCarthy Vahey",
+   "office": "State House",
+   "district": "133",
+   "committee": "Cristin McCarthy Vahey 2026",
+   "committee_id": "14105",
+   "party": null,
+   "total": 451.36,
+   "n_contrib": 15,
+   "by_type": {
+    "individuals": 100.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 351.36,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.03,
+   "src": null
+  },
+  {
+   "cand": "Lisa Miro",
+   "office": "State House",
+   "district": "133",
+   "committee": "Lisa Miro for the133rd",
+   "committee_id": "14586",
+   "party": null,
+   "total": 235.0,
+   "n_contrib": 9,
+   "by_type": {
+    "individuals": 235.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38570.0,
+   "src": null
+  },
+  {
+   "cand": "Sarah K Keitt",
+   "office": "State House",
+   "district": "134",
+   "committee": "Keitt 2026",
+   "committee_id": "14338",
+   "party": null,
+   "total": 8296.0,
+   "n_contrib": 183,
+   "by_type": {
+    "individuals": 8296.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Kenneth Astarita",
+   "office": "State House",
+   "district": "134",
+   "committee": "Vote Astarita",
+   "committee_id": "14483",
+   "party": null,
+   "total": 7680.0,
+   "n_contrib": 224,
+   "by_type": {
+    "individuals": 7680.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Anne M Hughes",
+   "office": "State House",
+   "district": "135",
+   "committee": "Rep Anne Hughes CT",
+   "committee_id": "14281",
+   "party": null,
+   "total": 543.47,
+   "n_contrib": 34,
+   "by_type": {
+    "individuals": 493.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 50.47,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Darrell Harris",
+   "office": "State House",
+   "district": "135",
+   "committee": "Darrell Harris for State Representative",
+   "committee_id": "14652",
+   "party": null,
+   "total": 5.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 5.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 25073.75,
+   "src": null
+  },
+  {
+   "cand": "lee goldstein",
+   "office": "State House",
+   "district": "136",
+   "committee": "Lee Goldstein CT",
+   "committee_id": "14404",
+   "party": null,
+   "total": 4701.72,
+   "n_contrib": 146,
+   "by_type": {
+    "individuals": 4150.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 551.72,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Matthew Mandell",
+   "office": "State House",
+   "district": "136",
+   "committee": "Mandell For Westport",
+   "committee_id": "14219",
+   "party": null,
+   "total": 2043.0,
+   "n_contrib": 24,
+   "by_type": {
+    "individuals": 2043.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Kadeem R Roberts",
+   "office": "State House",
+   "district": "137",
+   "committee": "Roberts For The 137th District",
+   "committee_id": "14293",
+   "party": null,
+   "total": 7396.0,
+   "n_contrib": 246,
+   "by_type": {
+    "individuals": 7396.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Tricia Ciccone",
+   "office": "State House",
+   "district": "137",
+   "committee": "Tricia Ciccone for State Representative",
+   "committee_id": "14503",
+   "party": null,
+   "total": 2145.0,
+   "n_contrib": 58,
+   "by_type": {
+    "individuals": 2145.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38475.0,
+   "src": null
+  },
+  {
+   "cand": "Irving M Fox",
+   "office": "State House",
+   "district": "138",
+   "committee": "Fox 2026",
+   "committee_id": "14552",
+   "party": null,
+   "total": 7822.0,
+   "n_contrib": 202,
+   "by_type": {
+    "individuals": 7822.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Kenneth M Gucker",
+   "office": "State House",
+   "district": "138",
+   "committee": "Guckerforct",
+   "committee_id": "14271",
+   "party": null,
+   "total": 25.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 25.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Larry L I Pemberton",
+   "office": "State House",
+   "district": "139",
+   "committee": "Friends of Larry Pemberton",
+   "committee_id": "14143",
+   "party": null,
+   "total": 5247.0,
+   "n_contrib": 189,
+   "by_type": {
+    "individuals": 5247.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 27375.0,
+   "src": null
+  },
+  {
+   "cand": "Larry L I Pemberton",
+   "office": "State House",
+   "district": "139",
+   "committee": "Pemberton 2026",
+   "committee_id": "14345",
+   "party": null,
+   "total": 2827.0,
+   "n_contrib": 50,
+   "by_type": {
+    "individuals": 2827.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38555.0,
+   "src": null
+  },
+  {
+   "cand": "Mark Adams",
+   "office": "State House",
+   "district": "139",
+   "committee": "Adams2026",
+   "committee_id": "14513",
+   "party": null,
+   "total": 2672.0,
+   "n_contrib": 110,
+   "by_type": {
+    "individuals": 2470.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 202.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "brandon sabbag",
+   "office": "State House",
+   "district": "139",
+   "committee": "Brandon For The 139th",
+   "committee_id": "14400",
+   "party": null,
+   "total": 1361.94,
+   "n_contrib": 34,
+   "by_type": {
+    "individuals": 505.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 856.94,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38555.0,
+   "src": null
+  },
+  {
+   "cand": "brandon sabbag",
+   "office": "State House",
+   "district": "139",
+   "committee": "Brandon for CT",
+   "committee_id": "14142",
+   "party": null,
+   "total": 110.0,
+   "n_contrib": 17,
+   "by_type": {
+    "individuals": 110.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 27375.0,
+   "src": null
+  },
+  {
+   "cand": "Travis Simms",
+   "office": "State House",
+   "district": "140",
+   "committee": "Friends of Travis Simms",
+   "committee_id": "14132",
+   "party": null,
+   "total": 480.0,
+   "n_contrib": 14,
+   "by_type": {
+    "individuals": 480.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Tracy Marra",
+   "office": "State House",
+   "district": "141",
+   "committee": "Tracy Marra for State Representative",
+   "committee_id": "14359",
+   "party": null,
+   "total": 9250.0,
+   "n_contrib": 210,
+   "by_type": {
+    "individuals": 9150.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 100.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38475.0,
+   "src": null
+  },
+  {
+   "cand": "Jack T Pavia",
+   "office": "State House",
+   "district": "142",
+   "committee": "Jack for CT",
+   "committee_id": "14436",
+   "party": null,
+   "total": 8456.66,
+   "n_contrib": 207,
+   "by_type": {
+    "individuals": 8380.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 76.66,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Tina L Duryea",
+   "office": "State House",
+   "district": "142",
+   "committee": "TinaD4CT",
+   "committee_id": "14428",
+   "party": null,
+   "total": 6592.42,
+   "n_contrib": 106,
+   "by_type": {
+    "individuals": 6528.94,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 63.48,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Lucia \"Lucy\" S Dathan",
+   "office": "State House",
+   "district": "142",
+   "committee": "Lucy 2026",
+   "committee_id": "14200",
+   "party": null,
+   "total": 5039.53,
+   "n_contrib": 134,
+   "by_type": {
+    "individuals": 4995.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 44.53,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Dominique E Johnson",
+   "office": "State House",
+   "district": "143",
+   "committee": "Friends of Dominique Johnson 26",
+   "committee_id": "14331",
+   "party": null,
+   "total": 2268.83,
+   "n_contrib": 89,
+   "by_type": {
+    "individuals": 1870.26,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 398.57,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38416.0,
+   "src": null
+  },
+  {
+   "cand": "Hubert D Delany",
+   "office": "State House",
+   "district": "144",
+   "committee": "Hubert Delany for State Representative 2026",
+   "committee_id": "14292",
+   "party": null,
+   "total": 8367.62,
+   "n_contrib": 207,
+   "by_type": {
+    "individuals": 7800.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 567.62,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Layne Rodney",
+   "office": "State House",
+   "district": "144",
+   "committee": "Layne for 144",
+   "committee_id": "14579",
+   "party": null,
+   "total": 1870.0,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 1610.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 260.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Corey P Paris",
+   "office": "State House",
+   "district": "145",
+   "committee": "Corey for CT",
+   "committee_id": "14389",
+   "party": null,
+   "total": 4180.0,
+   "n_contrib": 77,
+   "by_type": {
+    "individuals": 4180.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Eilish C Main",
+   "office": "State House",
+   "district": "146",
+   "committee": "Eilish Collins Main for CT",
+   "committee_id": "14298",
+   "party": null,
+   "total": 5856.0,
+   "n_contrib": 106,
+   "by_type": {
+    "individuals": 5856.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Matthew S Blumenthal",
+   "office": "State House",
+   "district": "147",
+   "committee": "Matt Blumenthal for CT",
+   "committee_id": "14517",
+   "party": null,
+   "total": 9531.04,
+   "n_contrib": 199,
+   "by_type": {
+    "individuals": 9091.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 440.04,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38477.48,
+   "src": null
+  },
+  {
+   "cand": "Jonathan D Jacobson",
+   "office": "State House",
+   "district": "148",
+   "committee": "Jonathan Jacobson for State Representative",
+   "committee_id": "14463",
+   "party": null,
+   "total": 7792.91,
+   "n_contrib": 182,
+   "by_type": {
+    "individuals": 7421.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 371.91,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 44494.76,
+   "src": null
+  },
+  {
+   "cand": "Ensly Gregorio Maizo",
+   "office": "State House",
+   "district": "148",
+   "committee": "Ensly 2026",
+   "committee_id": "14631",
+   "party": null,
+   "total": 1261.0,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 1261.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 0.0,
+   "src": null
+  },
+  {
+   "cand": "Amiel H Goldberg",
+   "office": "State House",
+   "district": "149",
+   "committee": "Goldberg for CT149",
+   "committee_id": "14496",
+   "party": null,
+   "total": 3034.9,
+   "n_contrib": 161,
+   "by_type": {
+    "individuals": 3024.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 10.9,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38475.0,
+   "src": null
+  },
+  {
+   "cand": "Katherine A Courpas",
+   "office": "State House",
+   "district": "149",
+   "committee": "Elect Tina Courpas 2026",
+   "committee_id": "14344",
+   "party": null,
+   "total": 503.32,
+   "n_contrib": 9,
+   "by_type": {
+    "individuals": 110.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 393.32,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 37604.89,
+   "src": null
+  },
+  {
+   "cand": "Steve R Meskers",
+   "office": "State House",
+   "district": "150",
+   "committee": "SteveMeskers2026",
+   "committee_id": "14473",
+   "party": null,
+   "total": 10361.08,
+   "n_contrib": 170,
+   "by_type": {
+    "individuals": 7965.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 2396.08,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38575.0,
+   "src": null
+  },
+  {
+   "cand": "Jonathan C Goldstein",
+   "office": "State House",
+   "district": "150",
+   "committee": "Elect Jonathan Goldstein 2026",
+   "committee_id": "14540",
+   "party": null,
+   "total": 1695.65,
+   "n_contrib": 8,
+   "by_type": {
+    "individuals": 980.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 715.65,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 37774.8,
+   "src": null
+  },
+  {
+   "cand": "Michael Mason",
+   "office": "State House",
+   "district": "151",
+   "committee": "Elect Michael Mason 2026",
+   "committee_id": "14535",
+   "party": null,
+   "total": 2314.45,
+   "n_contrib": 35,
+   "by_type": {
+    "individuals": 880.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 1434.45,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 37590.5,
+   "src": null
+  },
+  {
+   "cand": "Hector E Arzeno",
+   "office": "State House",
+   "district": "151",
+   "committee": "Electhector26.com",
+   "committee_id": "14397",
+   "party": null,
+   "total": 701.0,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 701.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "public_grant": 38586.0,
+   "src": null
+  }
+ ]
+}
