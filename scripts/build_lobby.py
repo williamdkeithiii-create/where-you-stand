@@ -62,6 +62,15 @@ GROUPS = [  # id, name, kind (F foreign policy / T top spender), cause, site, LD
 ]
 UA = {'User-Agent': 'WhereYouStand-lobby-refresh/1.0'}
 
+
+def old_void(amt, text, cycle):
+    """A negative gift line that voids or refunds a gift from an earlier cycle (e.g. "VOID - 10/30/2024 GENERAL
+    CONTRIBUTION") doesn't take money off this cycle's gifts."""
+    if amt >= 0 or not re.search(r'VOID|REFUND|REISSU|RETURN', (text or '').upper()): return False
+    ys = [int(m.group(3)) for m in re.finditer(r'(\d{1,2})/(\d{1,2})/(\d{2,4})', text)] + [int(y) for y in re.findall(r'\b(20\d\d)\b', text)]
+    ys = [y + 2000 if y < 100 else y for y in ys]
+    return bool(ys) and max(ys) < cycle - 1
+
 def fetch(url, path=None, tries=4):
     for i in range(tries):
         try:
@@ -151,7 +160,9 @@ def main():
         if k not in P or int(r[18] or 0) > int(P[k][18] or 0): P[k] = r
     #    Some reports tag a gift with the wrong candidate id (a gift to one campaign filed under another member),
     #    so go by the receiving committee's own candidate when FEC links one.
-    for r in P.values(): add(gid_of[r[0]], pcc.get(r[15]) or r[16], 'c', float(r[14] or 0))
+    for r in P.values():
+        if old_void(float(r[14] or 0), r[20] if len(r) > 20 else '', CYCLE): continue
+        add(gid_of[r[0]], pcc.get(r[15]) or r[16], 'c', float(r[14] or 0))
     # 1b) The bulk file runs weeks behind the FEC's live records, so add live gift rows it doesn't have yet
     #     (same transaction id = same gift). Memo lines count only when they pass the group's money on
     #     through a joint fundraising committee. Only gifts to a candidate's own campaign committees count.
@@ -177,7 +188,9 @@ def main():
                         rc, t = x.get('recipient_committee_id'), x.get('transaction_id')
                         if not rc or not t or (pac, t) in have or dsg.get(rc) not in ('P', 'A') or not pcc.get(rc): continue
                         if (x.get('memo_code') or '') == 'X' and not re.search(r'JFC|JOINT|ALLOCAT', (x.get('disbursement_description') or '').upper()): continue
-                        have.add((pac, t)); added += 1
+                        have.add((pac, t))
+                        if old_void(float(x.get('disbursement_amount') or 0), ' '.join(filter(None, [x.get('disbursement_description'), x.get('memo_text')])), CYCLE): continue
+                        added += 1
                         add(gid_of[pac], pcc[rc], 'c', float(x.get('disbursement_amount') or 0))
                     li = (res.get('pagination') or {}).get('last_indexes')
                     if len(rows) < 100 or not li: break

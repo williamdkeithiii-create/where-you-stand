@@ -111,6 +111,15 @@ for ids in chunks(pac_ids):
     for x in pages('committees/', {'committee_id': ids}): names[x['committee_id']] = x.get('name') or ''
 STOP = {'the', 'of', 'for', 'and', 'inc', 'pac', 'political', 'action', 'committee', 'america', 'american', 'us', 'u', 's', 'corp', 'corporation', 'company', 'national', 'association'}
 words = lambda s: {w for w in re.findall(r'[a-z0-9]+', s.lower()) if w not in STOP and len(w) > 1}
+
+def old_void(amt, text, cycle):
+    """A negative gift line that voids or refunds a gift from an earlier cycle (e.g. "VOID - 10/30/2024 GENERAL
+    CONTRIBUTION") doesn't take money off this cycle's gifts."""
+    if amt >= 0 or not re.search(r'VOID|REFUND|REISSU|RETURN', (text or '').upper()): return False
+    ys = [int(m.group(3)) for m in re.finditer(r'(\d{1,2})/(\d{1,2})/(\d{2,4})', text)] + [int(y) for y in re.findall(r'\b(20\d\d)\b', text)]
+    ys = [y + 2000 if y < 100 else y for y in ys]
+    return bool(ys) and max(ys) < cycle - 1
+
 for g in LOB['g']:
     for p in g.get('pac', []):
         count['pacs'] += 1
@@ -152,6 +161,7 @@ for g in LOB['g']:
         if not p.startswith('C9'):   # C9 ids spend in the group's own name and give no gifts
             for x in keyset('schedules/schedule_b/', {'committee_id': p, 'two_year_transaction_period': 2026, 'disbursement_purpose_category': 'CONTRIBUTIONS'}):
                 # memo lines count too: they show the group's money passed to a member through a joint fundraising committee
+                if old_void(float(x.get('disbursement_amount') or 0), ' '.join(filter(None, [x.get('disbursement_description'), x.get('memo_text')])), 2026): continue
                 gifts.append((g['id'], x.get('recipient_committee_id'), float(x.get('disbursement_amount') or 0)))
         seen, base = set(), set()
         proc = keyset('schedules/schedule_e/', {'committee_id': p, 'cycle': 2026, 'most_recent': 'true'})
