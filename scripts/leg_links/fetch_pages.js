@@ -11,8 +11,8 @@ const targets = JSON.parse(fs.readFileSync(listFile, 'utf8'));
     p.on('response', x => { if (x.status() >= 400 && bad.length < 20) bad.push(x.status() + ' ' + x.url().slice(0, 150)); }); p.on('requestfailed', x => { if (bad.length < 20) bad.push('failed ' + x.url().slice(0, 150)); }); p.on('console', m => { if (m.type() === 'error' && bad.length < 20) bad.push('console ' + m.text().slice(0, 150)); });
     try {
       const r = await p.goto(t.url, { waitUntil: 'domcontentloaded', timeout: 45000 });
-      try { await p.waitForLoadState('networkidle', { timeout: 12000 }); } catch (e) {}
-      await p.waitForTimeout(t.wait || 1500);
+      if (!t.fast) { try { await p.waitForLoadState('networkidle', { timeout: 12000 }); } catch (e) {} }
+      await p.waitForTimeout(t.wait || (t.fast ? 400 : 1500));
       rec.status = r ? r.status() : 0; rec.final = p.url(); rec.title = await p.title();
       rec.text = (await p.evaluate(() => document.body ? document.body.innerText : '')).slice(0, 400000);
       rec.links = await p.evaluate(() => [...document.querySelectorAll('a[href]')].map(a => { const lt = (a.innerText || a.title || a.getAttribute('aria-label') || '').trim().replace(/\s+/g, ' ').slice(0, 200);

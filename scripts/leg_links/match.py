@@ -273,13 +273,12 @@ def ex_GA():
     return out
 
 def ex_MT():
-    r = raw('MT_arch'); out = []
-    for row in re.split(r'<tr>', r.get('raw', '')):
-        a = re.search(r'<a href="(roster/individual/\d+\.html)">(.*?)</a>', row, re.S)
-        seat = re.search(r'seatCell">\s*(HD|SD)\s*(\d+)', row)
-        if a and seat:
-            nm = re.sub(r'\s+', ' ', a.group(2)).strip().title()
-            out.append(('L' if seat.group(1) == 'HD' else 'U', seat.group(2), nm, 'https://archive.legmt.gov/legislator-information/' + a.group(1), 'MT_arch'))
+    """Montana's Legislator Explorer (2025 session): each row opened once to get the member's own page address."""
+    r = raw('MT_clickall') or {}; out = []
+    for row, u, shown in r.get('clicks', []):
+        m = re.match(r'\s*(\S.*?)\s+(\S+)\s+(?:\(\d{3}\) [\d-]+\s+)?.*?\b(House|Senate)\s+(HD|SD)\s+(\d+)', row)
+        if m and re.match(r'https://legislators\.legmt\.gov/#/legislator/\d+$', u):
+            out.append(('L' if m.group(4) == 'HD' else 'U', m.group(5), m.group(2) + ' ' + m.group(1), u, 'MT_clickall'))
     return out
 
 def ex_DE():

@@ -39,6 +39,7 @@ for k, v in cands.items():
     if key[1:3] not in states:
         continue
     byurl.setdefault(v['u'], []).append([k, lasts(name, v.get('off')), dre(key)])
-T = [{'id': 'V%04d' % i, 'url': u, 'checks': c} for i, (u, c) in enumerate(sorted(byurl.items()))]
+SPA = ('legislators.legmt.gov', 'sdlegislature.gov', 'wyoleg.gov')
+T = [dict({'id': 'V%s%04d' % (states[0], i), 'url': u, 'checks': c}, **({'wait': 5000} if any(x in u for x in SPA) else {'fast': 1})) for i, (u, c) in enumerate(sorted(byurl.items()))]
 json.dump(T, open(out, 'w'), indent=0, ensure_ascii=False)
 print(len(T), 'pages', sum(len(t['checks']) for t in T), 'checks')
