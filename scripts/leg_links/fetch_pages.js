@@ -7,7 +7,8 @@ const targets = JSON.parse(fs.readFileSync(listFile, 'utf8'));
   const b = await chromium.launch(); const ctx = await b.newContext(); const blocked = new Set(); const summary = [];
   for (const t of targets) {
     const host = new URL(t.url).host; if (blocked.has(host)) { summary.push({ id: t.id, url: t.url, skipped: 'host blocked earlier' }); continue; }
-    const p = await ctx.newPage(); let rec = { id: t.id, url: t.url };
+    const p = await ctx.newPage(); let rec = { id: t.id, url: t.url }; const bad = [];
+    p.on('response', x => { if (x.status() >= 400 && bad.length < 20) bad.push(x.status() + ' ' + x.url().slice(0, 150)); }); p.on('requestfailed', x => { if (bad.length < 20) bad.push('failed ' + x.url().slice(0, 150)); }); p.on('console', m => { if (m.type() === 'error' && bad.length < 20) bad.push('console ' + m.text().slice(0, 150)); });
     try {
       const r = await p.goto(t.url, { waitUntil: 'domcontentloaded', timeout: 45000 });
       try { await p.waitForLoadState('networkidle', { timeout: 12000 }); } catch (e) {}
@@ -25,8 +26,8 @@ const targets = JSON.parse(fs.readFileSync(listFile, 'utf8'));
       rec.botcheck = /captcha|are you a robot|verify you are human|access denied|attention required|just a moment/i.test(rec.title + ' ' + rec.text.slice(0, 2000));
       if (rec.status === 403 || rec.status === 429 || rec.botcheck) blocked.add(host);
     } catch (e) { rec.error = String(e).slice(0, 300); }
-    await p.close(); fs.writeFileSync(path.join(outDir, t.id + '.json'), JSON.stringify(rec));
-    summary.push({ id: t.id, url: t.url, status: rec.status, final: rec.final, title: rec.title, links: (rec.links || []).length, textlen: (rec.text || '').length, botcheck: rec.botcheck, error: rec.error, hasLast: rec.hasLast, distHit: rec.distHit });
+    rec.bad = bad; await p.close(); fs.writeFileSync(path.join(outDir, t.id + '.json'), JSON.stringify(rec));
+    summary.push({ id: t.id, url: t.url, status: rec.status, final: rec.final, title: rec.title, links: (rec.links || []).length, textlen: (rec.text || '').length, botcheck: rec.botcheck, error: rec.error, bad: (rec.bad || []).slice(0, 6), hasLast: rec.hasLast, distHit: rec.distHit });
     console.log(JSON.stringify(summary[summary.length - 1]));
     await new Promise(r => setTimeout(r, 1500));
   }
