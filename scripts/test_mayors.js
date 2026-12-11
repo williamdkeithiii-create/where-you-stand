@@ -76,11 +76,13 @@ const today = new Date().toISOString().slice(0, 10);
     const leg = await p.evaluate(() => { let n = 0, links = 0, rows = [];
       for (const [k, txt] of Object.entries(LEGN)) for (const nm of txt.split(';').map(s => s.trim()).filter(Boolean)) {
         n++; const d = legCard(k, nm, 'State lawmaker', ''); const a = [...d.querySelectorAll('a')].find(x => /Official (page|member list)/.test(x.textContent));
-        if (a) links++; rows.push([k, nm, a ? a.href : '']); }
+        if (a) links++; rows.push([k, nm, a ? a.getAttribute('href') : '']); }
       return { n, links, rows }; });
     const appLeg = APP.leg; let diff = 0, appN = 0, appLinks = 0;
     for (const rows of Object.values(appLeg)) for (const r of rows) { appN++; if (r[2]) appLinks++; }
-    for (const [k, nm, href] of leg.rows) { const row = (appLeg[k] || []).find(x => x[0] === nm) || []; if ((row[2] || '') !== href) diff++; }
+    const bads = [];
+    for (const [k, nm, href] of leg.rows) { const row = (appLeg[k] || []).find(x => x[0] === nm) || []; if ((row[2] || '') !== href) { diff++; bads.push(k + ' ' + nm); } }
+    if (bads.length) console.log('  info differ: ' + bads.slice(0, 20).join(', '));
     ok(diff === 0 && leg.n === appN && leg.links === appLinks, `state lawmakers: page shows ${leg.links} official links for ${leg.n} lawmakers; app.json ${appLinks} of ${appN}; ${diff} differ`);
     const ov = await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1); ok(ov, 'no sideways scroll at ' + vp.width);
     ok(errs.length === 0, 'no script errors at ' + vp.width + (errs.length ? ' (' + errs.join(' | ') + ')' : ''));
