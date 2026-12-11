@@ -1215,6 +1215,46 @@
    "src": null
   },
   {
+   "cand": "Bob Hensgens",
+   "office": "State Senate",
+   "district": "26",
+   "committee": "Hensgens, Craig (Bob)",
+   "committee_id": "Hensgens, Craig (Bob)",
+   "party": null,
+   "total": 69408.58,
+   "n_contrib": 74,
+   "by_type": {
+    "individuals": 2500.0,
+    "pacs_orgs": 66908.58,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "CORNERSTONE GOVERNMENT AFFAIRS, INC.",
+     "amt": 4000.0
+    },
+    {
+     "n": "OMEGA PROTEIN CORPORATION",
+     "amt": 2500.0
+    },
+    {
+     "n": "DBL CONSULTING LLC",
+     "amt": 2500.0
+    },
+    {
+     "n": "HONEYWELL INTERNATIONAL PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "PIVOTAL PAC",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
    "cand": "Jeremy Stine",
    "office": "State Senate",
    "district": "27",
@@ -1530,6 +1570,46 @@
     {
      "n": "7 PELICANS LLC DBA ACADIA ST. LANDRY NURSING",
      "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jay Morris",
+   "office": "State Senate",
+   "district": "35",
+   "committee": "Morris, III, John C. (Jay)",
+   "committee_id": "Morris, III, John C. (Jay)",
+   "party": null,
+   "total": 77300.36,
+   "n_contrib": 86,
+   "by_type": {
+    "individuals": 1500.0,
+    "pacs_orgs": 75800.36,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "B1 BANK",
+     "amt": 7838.17
+    },
+    {
+     "n": "ALLIED HEALTH, LLC",
+     "amt": 6000.0
+    },
+    {
+     "n": "SPORTS BETTING ALLIANCE",
+     "amt": 6000.0
+    },
+    {
+     "n": "GORDON MCKERNAN INJURY ATTORNEYS, LLC",
+     "amt": 3000.0
+    },
+    {
+     "n": "THE TOWNSLEY LAW FIRM, LLP",
+     "amt": 3000.0
     }
    ],
    "src": null
@@ -2370,6 +2450,46 @@
     {
      "n": "ENPAC LOUISIANA",
      "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Gabe Firment",
+   "office": "State House",
+   "district": "22",
+   "committee": "Firment, \"Gabe\"",
+   "committee_id": "Firment, \"Gabe\"",
+   "party": null,
+   "total": 82939.85,
+   "n_contrib": 72,
+   "by_type": {
+    "individuals": 2650.0,
+    "pacs_orgs": 80289.85,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "GULF STATES UNDERWRITERS, LLC",
+     "amt": 5000.0
+    },
+    {
+     "n": "PAN AMERICAN ENGINEERS, LLC",
+     "amt": 5000.0
+    },
+    {
+     "n": "FOUNTAIN GROUP, LLC",
+     "amt": 3000.0
+    },
+    {
+     "n": "LOUISIANA ASSOCIATION OF HEALTH PLANS, INC.",
+     "amt": 3000.0
+    },
+    {
+     "n": "BLUE CROSS AND BLUE SHIELD OF LOUISIANA",
+     "amt": 2500.0
     }
    ],
    "src": null
@@ -3250,6 +3370,46 @@
     {
      "n": "ACADIAN AMBULANCE EMPLOYEE PAC",
      "amt": 3500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Beau Beaullieu",
+   "office": "State House",
+   "district": "48",
+   "committee": "Beaullieu, IV, Gerald (Beau)",
+   "committee_id": "Beaullieu, IV, Gerald (Beau)",
+   "party": null,
+   "total": 139467.25,
+   "n_contrib": 127,
+   "by_type": {
+    "individuals": 40850.0,
+    "pacs_orgs": 95867.25,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 2750.0
+   },
+   "top_groups": [
+    {
+     "n": "AVIATION EXTERIORS LOUISIANA LLC",
+     "amt": 6000.0
+    },
+    {
+     "n": "CARDINAL SERVICES, LLC",
+     "amt": 6000.0
+    },
+    {
+     "n": "TBI PAC",
+     "amt": 3500.0
+    },
+    {
+     "n": "ROYAL ENGINEERS & CONSULTANTS",
+     "amt": 2500.0
+    },
+    {
+     "n": "BERARD TRANSPORTATION, INC.",
+     "amt": 2500.0
     }
    ],
    "src": null
@@ -4421,6 +4581,46 @@
     {
      "n": "PIVOTAL PAC",
      "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Polly Thomas",
+   "office": "State House",
+   "district": "80",
+   "committee": "Thomas, Paulette J. (Polly)",
+   "committee_id": "Thomas, Paulette J. (Polly)",
+   "party": null,
+   "total": 6500.0,
+   "n_contrib": 10,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 6500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "LIFPAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "UNION PACIFIC RAILROAD COMPANY",
+     "amt": 1000.0
+    },
+    {
+     "n": "AT&T",
+     "amt": 750.0
+    },
+    {
+     "n": "AMERICAN INSTITUTE OF ARCHITECTS PAC",
+     "amt": 750.0
+    },
+    {
+     "n": "ENTERGY CORPORATION PAC (ENPAC)",
+     "amt": 500.0
     }
    ],
    "src": null
