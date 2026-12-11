@@ -26,6 +26,8 @@ jobs:
           python-version: '3.12'
       - name: Build Massachusetts money file from OCPF public data
         run: python3 -I scripts/money/ma.py .
+        env:
+          MA_LIMIT: '4'
       - name: Privacy check (no person names in top_groups)
         run: python3 -I scripts/money/ma_privacy.py data/state_money/MA.json
       - name: Summary (no individual names)

@@ -175,9 +175,19 @@ def main():
     print('committees in scope', len(picked), Counter(o for _, o, _ in picked))
 
     filers, latest, dropped, skipped_rows = [], '', 0, Counter()
+    why = Counter()
+    limit = int(os.environ.get('MA_LIMIT') or 0)
+    if limit:
+        picked = picked[:limit]
     for f, office, district in picked:
         cpf = f['cpfId']
         items, count, _ = receipts(cpf, end)
+        why['items'] += len(items)
+        if items and why['shown'] < 2:
+            why['shown'] += 1
+            it0 = items[0]
+            print('sample row format: recordTypeId', repr(it0.get('recordTypeId')), 'amount', repr(it0.get('amount')),
+                  'date', repr(it0.get('date')), 'summary count', count)
         fn, ln = norm(f.get('firstName')), norm(f.get('lastName'))
         bt = defaultdict(float)
         n = 0
@@ -186,15 +196,18 @@ def main():
             rt = it.get('recordTypeId')
             try:
                 amt = float(it.get('amount') or 0)
-            except ValueError:
+            except (ValueError, TypeError):
+                why['bad amount'] += 1
                 continue
             d = iso(it.get('date'))
             if d and d < CYCLE_FROM:
+                why['before cycle'] += 1
                 continue
             if rt in SKIP or rt is None:
                 skipped_rows[rt] += 1
                 continue
             if it.get('contributorCpfId') == cpf:
+                why['same committee'] += 1
                 continue                         # money moved within the same committee
             latest = max(latest, d)
             n += 1
@@ -261,6 +274,7 @@ def main():
         json.dump(out, fh, indent=1, ensure_ascii=False)
         fh.write('\n')
     print('skipped receipt rows by record type', dict(skipped_rows))
+    print('row checks', dict(why))
     print('names dropped by the privacy rule', dropped)
     print(json.dumps({'filers': len(filers), 'through': out['through'], 'requests': NREQ,
                       'by_office': dict(Counter(x['office'] for x in filers)),
