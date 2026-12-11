@@ -1,31 +1,29 @@
 #!/usr/bin/env python3
-"""Probe the blank NJ ELEC search forms (no results are requested): print form fields, select options and the
-page scripts that run the search and download. Exits 1 so nothing is committed."""
-import re, sys, time, urllib.request, html
+"""Probe 2: read the ELEC search site's own JavaScript (no results requested) to see how the contribution search
+and its CSV download are called. Exits 1 so nothing is committed."""
+import re, sys, time, urllib.request
 UA = 'where-you-stand-data/1.0 (public voter guide; GitHub Actions)'
-PAGES = ['https://www.njelecefilesearch.com/SearchContributionToEntity',
-         'https://www.njelecefilesearch.com/SearchEntityList',
-         'https://www.njelecefilesearch.com/Searchcandidatemetrics']
-for u in PAGES:
+B = 'https://www.njelecefilesearch.com'
+def get(u):
     time.sleep(3)
-    try:
-        r = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': UA}), timeout=120)
-        h = r.read().decode('utf-8', 'replace')
-    except Exception as e:
-        print('FAIL', u, type(e).__name__, e); continue
-    print('=' * 20, u, len(h), r.headers.get('Content-Type'))
-    for m in re.finditer(r'<form[^>]*>', h, re.I): print('FORM', m.group(0))
-    for m in re.finditer(r'<(input|select|textarea|button)\b[^>]*>', h, re.I):
-        t = m.group(0)
-        if 'hidden' in t.lower() and 'value' in t.lower():
-            t = re.sub(r'value="[^"]{60,}"', 'value="<long>"', t)
-        print('  FIELD', t[:300])
-    for m in re.finditer(r'<select\b[^>]*name="([^"]+)"[^>]*>(.*?)</select>', h, re.I | re.S):
-        opts = re.findall(r'<option[^>]*value="([^"]*)"[^>]*>([^<]*)', m.group(2))
-        print('  SELECT', m.group(1), len(opts), opts[:40])
-    for m in re.finditer(r'<script[^>]*src="([^"]+)"', h, re.I): print('  SCRIPT', m.group(1))
-    for m in re.finditer(r'<script[^>]*>(.*?)</script>', h, re.I | re.S):
-        s = m.group(1)
-        if re.search(r'ajax|url|download|fetch|post|\.aspx|api', s, re.I):
-            print('  INLINE ---\n', s[:6000])
+    return urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': UA}), timeout=120).read().decode('utf-8', 'replace')
+h = get(B + '/SearchContributionToEntity')
+srcs = re.findall(r'<script[^>]*src="(/js/[^"]+)"', h)
+for s in srcs:
+    js = get(B + s.replace('&amp;', '&'))
+    print('=' * 10, s, len(js))
+    for m in re.finditer(r'function\s+(\w+)\s*\(', js):
+        name = m.group(1)
+        if re.search(r'ajax|download|search|contrib|entity|code|load|populate|getarr|object|param', name, re.I):
+            i = m.start()
+            print('--- fn', name, '\n', js[i:i + 2500])
+    for m in re.finditer(r'/api/[A-Za-z0-9_/]+', js):
+        print('API', m.group(0))
+# Rest of the page's inline scripts that build the search object
+for m in re.finditer(r'<script[^>]*>(.*?)</script>', h, re.I | re.S):
+    s = m.group(1)
+    for k in re.finditer(r'(btnSearch|SearchContribution|DisplayContributionWithEntityData\(|ddlOfficeCodes|ElectionYear|GetCodes|Codes)', s):
+        i = max(0, k.start() - 300)
+        print('--- inline near', k.group(1), '\n', s[i:i + 2500])
+        break
 sys.exit(1)
