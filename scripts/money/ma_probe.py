@@ -7,9 +7,16 @@ def get(u):
 h = get('https://api.ocpf.us/swagger')
 print('SWAGGER PAGE', len(h), re.findall(r'(?:url|href|src)\s*[:=]\s*["\']([^"\']+)', h)[:30])
 cands = re.findall(r'["\']([^"\']*swagger[^"\']*\.json)["\']', h)
+for js in ['index.js']:
+    try:
+        t = get('https://api.ocpf.us/swagger/' + js)
+        print('INDEXJS', t[:800])
+        cands += re.findall(r'["\']([^"\']*\.json)["\']', t)
+    except Exception as e:
+        print('idx err', e)
 for js in re.findall(r'src="([^"]+\.js)"', h):
     try:
-        t = get(js if js.startswith('http') else 'https://api.ocpf.us/' + js.lstrip('/'))
+        t = get(js if js.startswith('http') else 'https://api.ocpf.us/swagger/' + js.lstrip('./'))
         cands += re.findall(r'["\']([^"\']*swagger[^"\']*\.json)["\']', t)
     except Exception as e:
         print('js err', js, e)
@@ -26,4 +33,10 @@ for c in cands[:3]:
             print('PATH', meth.upper(), path, ps)
     break
 t = get('https://www.ocpf.us/')
-print('OCPF LINKS', sorted(set(re.findall(r'href="([^"]+)"', t)))[:200])
+for js in re.findall(r'src="([^"]+main[^"]*\.js)"', t):
+    m = get('https://www.ocpf.us' + js)
+    print('OCPF JS', js, len(m))
+    for s2 in sorted(set(re.findall(r'["\'`](/?(?:search|data|download|bulk|filer|reports?|items)[A-Za-z0-9/_${}.?=&-]{0,80})["\'`]', m, re.I)))[:150]:
+        print('  OCPF PATH', s2)
+    for s2 in sorted(set(re.findall(r'https?://[a-z0-9.-]*ocpf[a-z0-9./_-]*', m)))[:40]:
+        print('  OCPF URL', s2)
