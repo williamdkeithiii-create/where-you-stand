@@ -4,12 +4,14 @@ import re, time, urllib.error, urllib.parse, urllib.request
 UA = 'where-you-stand-data/1.0 (public voter guide; GitHub Actions)'
 B = 'https://cfrs.sos.nd.gov'
 def get(u):
-    time.sleep(3)
-    try:
-        r = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': UA}), timeout=120)
-    except urllib.error.HTTPError as e:
-        print('HTTP', e.code, u, 'server', e.headers.get('Server')); raise SystemExit(1)
-    return r.read().decode('utf-8', 'replace')
+    for i in range(5):
+        time.sleep(3 + 20 * i)
+        try:
+            r = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': UA}), timeout=120)
+            return r.read().decode('utf-8', 'replace')
+        except urllib.error.HTTPError as e:
+            print('HTTP', e.code, u, 'server', e.headers.get('Server'), 'try', i + 1, flush=True)
+    raise SystemExit(1)
 h = get(B + '/public/home')
 main = re.findall(r'<script[^>]*src="(/assets/index-[^"]+)"', h)[0]
 js = get(B + main)
