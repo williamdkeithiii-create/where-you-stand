@@ -4185,7 +4185,10 @@ if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostnam
     for(var i=0;i<w.length;i++){ if(h.indexOf(w[i])<0){ try{ await FM.subscribeToTopic({topic:'m_'+w[i]}); h.push(w[i]); }catch(e){} } }
     for(var j=h.length-1;j>=0;j--){ if(w.indexOf(h[j])<0){ try{ await FM.unsubscribeFromTopic({topic:'m_'+h[j]}); h.splice(j,1); }catch(e){} } }
     try{ localStorage.setItem(KEY,JSON.stringify(h)); }catch(e){} }
-  async function start(){ try{ var p=await FM.requestPermissions(); ready=p&&p.receive==='granted'; }catch(e){ ready=false; } sync(); setInterval(sync,5000); }
+  /* Ask for alert permission only once the visitor follows someone with alerts on (Apple asks apps not to prompt at launch) */
+  var asked=false;
+  async function tick(){ if(!ready&&!asked&&want().length){ asked=true; try{ var p=await FM.requestPermissions(); ready=p&&p.receive==='granted'; }catch(e){ ready=false; } } sync(); }
+  async function start(){ try{ var c=await FM.checkPermissions(); ready=c&&c.receive==='granted'; }catch(e){ ready=false; } tick(); setInterval(tick,5000); }
   try{ FM.addListener('notificationActionPerformed',function(ev){ var d=ev&&ev.notification&&ev.notification.data; if(d&&d.member){ var b=document.querySelector('[data-rep="'+d.member+'"]'); if(b){ b.click(); } else { location.hash='#congress?ch='+(d.ch==='S'?'S':'H')+'&m='+d.member; location.reload(); } } }); }catch(e){}
   if(document.readyState==='complete') start(); else addEventListener('load',start);
 })();
