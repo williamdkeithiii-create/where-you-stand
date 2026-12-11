@@ -29,6 +29,7 @@ API = 'https://api.campaignfinance.vermont.gov/api'   # webApiUrl in the site's 
 CYCLE_FROM = '2025-01-01'
 UA = 'where-you-stand-data/1.0 (public voter guide; GitHub Actions)'
 PAUSE = 2.0
+MAX_WINDOW = 9500
 NREQ = 0
 
 OFFICE_MAP = [
@@ -41,8 +42,9 @@ OFFICE_MAP = [
     (r'STATE SENAT|^SENATOR|^SENATE', 'State Senate'),
     (r'STATE REPRESENTATIVE|^REPRESENTATIVE|HOUSE', 'State House'),
 ]
-# Contributor type codes as the site's own contribution data uses them (filled in from the first run).
-SOURCE_TYPES = {}
+# Contributor type codes as the site's contribution search returns them ('' = no type given, e.g. small unitemized).
+SOURCE_TYPES = {'TIND': 'INDIVIDUAL', 'TSELF': 'SELF', 'TCAN': 'CANDIDATE', 'TPP': 'PARTY', 'TPAC': 'PAC',
+                'TLLPAC': 'PAC', 'TBSN': 'BUSINESS'}
 ORDER = ['Governor', 'Lieutenant Governor', 'Attorney General', 'Secretary of State', 'Treasurer', 'Auditor',
          'State Senate', 'State House']
 
@@ -148,6 +150,46 @@ def cand_name(c):
     return ' '.join(f.split()).title() if f else (c.get('filerName') or '').strip()
 
 
+def load_roster(root):
+    """Sitting Vermont legislators from this site's own roster (index.html LEGN): list of (office, code, first, last)."""
+    out = []
+    try:
+        s = open(os.path.join(root, 'index.html'), encoding='utf-8').read()
+        m = re.search(r"const LEGN=JSON\.parse\('(.*?)'\);", s)
+        raw = re.sub(r"\\(.)", lambda x: x.group(1) if x.group(1) in "\\'\"" else '\\' + x.group(1), m.group(1))
+        d = json.loads(raw)
+    except Exception as e:  # noqa: BLE001
+        print('site roster not readable:', type(e).__name__, e)
+        return out
+    for k, v in d.items():
+        if k[1:3] != '50' or not v or v == 'Vacant':
+            continue
+        off = 'State Senate' if k[0] == 'U' else 'State House'
+        for nm in v.split(';'):
+            t = [x for x in norm(re.sub(r'"[^"]*"|\([^)]*\)', ' ', nm)).split() if x not in ('JR', 'SR', 'II', 'III', 'IV')]
+            if len(t) >= 2:
+                out.append((off, k[3:], t[0], t[-1], set(t)))
+    print('sitting Vermont legislators in site roster:', len(out))
+    return out
+
+
+def roster_district(roster, office, c):
+    """The roster district code (as the site keys it, e.g. 'CHC' or 'A-1') for a filer who is a sitting member."""
+    last = [x for x in norm(c.get('lastName')).split() if x not in ('JR', 'SR', 'II', 'III', 'IV')]
+    first = norm(c.get('firstName')).split()
+    if not last or not first:
+        return None
+    for test in (lambda f, l, al: l == last[-1] and f == first[0],
+                 lambda f, l, al: l == last[-1] and f[:1] == first[0][:1],
+                 lambda f, l, al: last[-1] in al and first[0] in al):
+        hits = {code for off, code, f, l, al in roster if off == office and test(f, l, al)}
+        if len(hits) == 1:
+            return hits.pop()
+        if len(hits) > 1:
+            return None
+    return None
+
+
 def main():
     root = sys.argv[1] if len(sys.argv) > 1 else '.'
     today = dt.date.today().isoformat()
@@ -160,6 +202,11 @@ def main():
     for c in cands:
         offices[(c.get('officeTypeDesc'), c.get('office'))] += 1
         reg[c.get('registrationGuid')] = c
+    party_by_entity = {}
+    for c in sorted(cands, key=lambda c: c.get('electionYear') or 0):
+        p = (c.get('party') or '').strip()
+        if p and p.upper() not in ('NON-PARTISAN', 'NONPARTISAN'):
+            party_by_entity[c.get('entityID')] = p
     print('candidate registrations:', len(reg), 'of', ctotal)
     print('offices (type, office):', [k for k, _ in offices.most_common(80) if k[0] != 'Local'])
     leg_sample = [(c.get('office'), c.get('town'), c.get('electionYear'), c.get('officeType'), c.get('officeID'))
@@ -167,8 +214,32 @@ def main():
     print('legislative registration fields sample (office, town, year, type, id):', leg_sample)
 
     # 2) Contributions dated on or after the cycle start (public Contributions search).
-    items, total = paged('PublicTransactionDetails/GetContributionsDetails',
-                         dict(base, transactionTypeCode='TCON', fromDate='01/01/2025'), 2500)
+    # The search returns at most 10,000 rows per query, so it is run one date window at a time
+    # (a month, split further when a window holds more than MAX_WINDOW rows).
+    items, total = [], 0
+    windows = []
+    d0 = dt.date(2025, 1, 1)
+    end = dt.date.today()
+    while d0 <= end:
+        nxt = (d0.replace(day=28) + dt.timedelta(days=4)).replace(day=1)
+        windows.append((d0, min(nxt - dt.timedelta(days=1), end)))
+        d0 = nxt
+    while windows:
+        a0, a1 = windows.pop(0)
+        filt = dict(base, transactionTypeCode='TCON', fromDate=a0.strftime('%m/%d/%Y'), toDate=a1.strftime('%m/%d/%Y'))
+        probe = post('PublicTransactionDetails/GetContributionsDetails', dict(filt, pageNumber=1, pageSize=1))
+        n = (probe.get('data') or {}).get('totalItems') or 0
+        if n > MAX_WINDOW and a1 > a0:
+            mid = a0 + (a1 - a0) // 2
+            windows[:0] = [(a0, mid), (mid + dt.timedelta(days=1), a1)]
+            continue
+        if n > MAX_WINDOW:
+            print(f'  WARNING: {a0} alone has {n} rows; only the first {MAX_WINDOW} are read')
+        print(f'window {a0}..{a1}: {n} rows', flush=True)
+        if n:
+            got, _ = paged('PublicTransactionDetails/GetContributionsDetails', filt, 2500)
+            items += got
+        total += n
     latest = {}
     for it in items:
         tid, ver = it.get('transactionID'), it.get('transactionVersionID') or 0
@@ -245,23 +316,26 @@ def main():
             through = d
     print('stats:', dict(stats))
 
-    filers = []
+    roster = load_roster(root)
+    filers, unplaced = [], 0
     for g, a in agg.items():
         c = a['c']
         dist = None
         if a['office'] in ('State Senate', 'State House'):
-            m = re.search(r'\(([^)]+)\)|[-:]\s*([A-Z][A-Za-z .-]*\d*(?:-\d+)?)\s*$', c.get('office') or '')
-            dist = (m.group(1) or m.group(2)).strip() if m else None
+            dist = roster_district(roster, a['office'], c)
+            if dist is None:
+                unplaced += 1
         top = sorted(a['groups'].items(), key=lambda x: -x[1])[:5]
         filers.append({
             'cand': cand_name(c), 'office': a['office'], 'district': dist,
             'committee': (c.get('filerName') or '').strip(), 'committee_id': str(c.get('entityID') or ''),
-            'party': c.get('party') or None,
+            'party': party_by_entity.get(c.get('entityID')) or (None if (c.get('party') or '').upper() in ('NON-PARTISAN', '') else c.get('party')),
             'total': round(a['total'], 2), 'n_contrib': a['n'],
             'by_type': {k: round(a['by'].get(k, 0.0), 2) for k in ('individuals', 'pacs_orgs', 'party', 'self', 'other')},
             'top_groups': [{'n': a['gname'][k], 'amt': round(v, 2)} for k, v in top],
             'src': None,
         })
+    print('legislative filers not matched to a sitting member (district left empty):', unplaced)
     filers.sort(key=lambda f: (ORDER.index(f['office']), f['district'] or '', -f['total']))
     out = {
         'st': 'VT', 'source': 'Vermont Secretary of State, Campaign Finance System', 'src': PAGE,
