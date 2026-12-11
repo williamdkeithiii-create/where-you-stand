@@ -102,7 +102,8 @@ def parse_page(page_html, base):
             cur_date = d
         pos = t.end()
         for tr in re.finditer(r"<tr\b.*?</tr>", t.group(0), re.S | re.I):
-            cells = re.findall(r"<td\b.*?</td>", tr.group(0), re.S | re.I)
+            # Portland.gov opens the doc-number cell as <th> and closes it with </td>, so accept either tag
+            cells = re.findall(r"<t[hd]\b[^>]*>.*?</t[hd]>", tr.group(0), re.S | re.I)
             if len(cells) < 3:
                 continue
             vote = text(cells[-1])
@@ -161,8 +162,10 @@ def main():
             if dated and max(dated) < FROM:
                 break
             url = nxt
-        rows = [x for x in rows if x["date"] and FROM <= x["date"] <= today]
         undated = sum(1 for x in rows if not x["date"])
+        if undated:
+            problems.append(f"{name}: {undated} rows without a meeting date skipped")
+        rows = [x for x in rows if x["date"] and FROM <= x["date"] <= today]
         per[name] = {"seat": seat, "profile": prof, "votes_page": vu, "pages": pages, "rows": rows}
         print(f"{name}: {len(rows)} votes from {pages} pages ({vu})", file=sys.stderr)
 
