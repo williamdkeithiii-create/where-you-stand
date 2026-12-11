@@ -58,6 +58,12 @@ NICK = {'BILL': 'WILLIAM', 'BILLY': 'WILLIAM', 'WILL': 'WILLIAM', 'BOB': 'ROBERT
         'ANDY': 'ANDREW', 'DREW': 'ANDREW', 'TED': 'EDWARD', 'PHIL': 'PHILLIP', 'RAY': 'RAYMOND', 'VAL': 'VALARIE',
         'WES': 'WESLEY', 'DEE': 'DEANNA', 'JOHNNIE': 'JOHN', 'BRAD': 'BRADLEY', 'GLEN': 'GLENN', 'CAM': 'CAMERON'}
 
+# Contributor type codes in the download. Person codes (individual, and officer roles such as treasurer, chairman,
+# president, director) are counted as individuals and never listed; business, legal entity, financial institution,
+# organization, PAC, political/party committee codes are organizations.
+PERSON_CODES = {'IND', 'CHR', 'OFF', 'TRE', 'PRE', 'DTR', 'BEN'}
+ORG_CODES = {'BUS', 'LEG', 'FIN', 'ORG', 'PAC', 'PCM', 'COM', 'R/E', 'SCM'}
+
 csv.field_size_limit(1 << 30)
 
 
@@ -229,6 +235,9 @@ def main():
                 continue
             if firsts(ft[:-1]) & firsts(pt[:-1]) or ft[0][:3] == pt[0][:3]:
                 hits.append((off, dist, nm))
+        exact = [h for h in hits if toks(h[2])[-1] == ft[-1]]
+        if len(exact) == 1:
+            hits = exact
         if len(hits) == 1:
             match[fn] = hits[0]
         elif len(hits) > 1:
@@ -278,19 +287,18 @@ def main():
             elif is_self and OWN_RE.search(who):
                 stats['transfers from own committee skipped'] += 1
                 continue
-            elif ctype.startswith('IND') or ctype in ('I', 'INDIVIDUAL', 'PERSON'):
+            elif ctype in PERSON_CODES:
                 kind = 'individuals'
-            elif ctype in ('CAN', 'CAND', 'CANDIDATE', 'SELF'):
-                kind = 'self'
-            elif PARTY_RE.search(who) and (ctype.startswith('PAR') or ctype in ('PAC', 'COM', 'CMTE', 'POL') or not ctype):
-                kind = 'party'
-                group = who
-            elif ctype.startswith(('PAC', 'POL', 'COM', 'CMT', 'BUS', 'ORG', 'COR', 'UNI', 'LAB', 'ASS', 'PAR')):
-                kind = 'pacs_orgs'
+            elif ctype == 'CAN':
+                kind = 'other'           # another candidate giving as a person: not listed
+            elif ctype in ORG_CODES:
+                kind = 'party' if PARTY_RE.search(who) else 'pacs_orgs'
                 group = who
             else:
                 kind = 'other'
                 group = who if ORG_RE.search(who) else None
+                if group:
+                    kind = 'party' if PARTY_RE.search(who) else 'pacs_orgs'
             if group and likely_person(group):
                 stats['org-type names dropped from top_groups as possible persons'] += 1
                 group = None
