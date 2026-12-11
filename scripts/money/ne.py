@@ -27,7 +27,7 @@ import zipfile
 from collections import Counter, defaultdict
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from privacy import person_like  # noqa: E402
+from privacy import clean_org, person_like  # noqa: E402
 
 PAGE = 'https://nadc-e.nebraska.gov/PublicSite/DataDownload.aspx'
 BULK = 'https://nadc-e.nebraska.gov/PublicSite/Docs/BulkDataDownloads/{y}_ContributionLoanExtract.csv.zip'
@@ -326,6 +326,7 @@ def main():
                 kind = 'pacs_orgs'
             else:
                 kind = 'other'
+            who = clean_org(who)
             if not person_like(who) and (kind != 'other' or re.search(
                     r'\b(PAC|COMMITTEE|INC|LLC|UNION|ASSOCIATION|PARTY|CORP|CO|FUND|COUNCIL|FEDERATION|'
                     r'COMPANY|CORPORATION|ASSN|LLP|LP)\b', norm(who))):
