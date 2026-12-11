@@ -15,12 +15,35 @@ concurrency:
 jobs:
   austin:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Probe
-        if: ${{ hashFiles('scripts/local_votes/austin_probe.py') != '' }}
-        run: python3 -I scripts/local_votes/austin_probe.py
+      - name: Download Austin Council Voting Record (2025-01-01 to today)
+        run: |
+          mkdir -p data/local/votes
+          python3 -I scripts/local_votes/austin.py 2025-01-01 "$(date -u +%Y-%m-%d)" > /tmp/austin.json
+          mv /tmp/austin.json data/local/votes/austin.json
+      - name: Summary
+        run: |
+          python3 -I - <<'PY'
+          import json
+          d = json.load(open('data/local/votes/austin.json'))
+          print('window', d['from'], d['through'], 'roll calls', d.get('roll_calls'), 'requests', d.get('requests'))
+          print('members', len(d['members']), 'unmatched', d.get('unmatched'), 'records', d.get('records'))
+          for n, m in d['members'].items():
+              print(' ', n, m['seat'], m['votes'], 'Y', m['yes'], 'N', m['no'], 'A', m['absent'], m['missed_pct'])
+          print('recent votes', len(d['votes']), d['votes'][-1]['date'] if d['votes'] else '', '..', d['votes'][0]['date'] if d['votes'] else '')
+          for v in d['votes'][:3]:
+              print(' ', json.dumps(v, ensure_ascii=False)[:500])
+          PY
+      - name: Commit JSON
+        run: |
+          git config user.name "where-you-stand-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/local/votes/austin.json
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -q -m "Austin council votes $(date -u +%Y-%m-%d) [skip ci]"
+          git push -q origin HEAD:votes-austin
