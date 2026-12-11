@@ -1,0 +1,7990 @@
+{
+ "st": "NM",
+ "source": "New Mexico Secretary of State (Campaign Finance Information System)",
+ "src": "https://www.sos.nm.gov/online-services/public-information-data/campaign-finance-disclosure-data/",
+ "through": "2026-12-01",
+ "cycle_from": "2025-01-01",
+ "notes": "Contributions reported to candidate committees for state legislative and statewide executive offices, from the CFIS public Data Download (Contributions and Loans, 2025 and 2026 files), as filed. Excludes loans, returned contributions and intra-candidate transfers. Office, district and party from the CFIS public candidate search; candidates matched by name.",
+ "filers": [
+  {
+   "cand": "Deb Haaland",
+   "office": "Governor",
+   "district": null,
+   "committee": "Deb for New Mexico",
+   "committee_id": "562817",
+   "party": "Democratic",
+   "total": 20884655.61,
+   "n_contrib": 510240,
+   "by_type": {
+    "individuals": 18031343.42,
+    "pacs_orgs": 2663089.06,
+    "party": 190123.13,
+    "self": 0.0,
+    "other": 100.0
+   },
+   "top_groups": [
+    {
+     "n": "Deb Haaland for Congress",
+     "amt": 215000.0
+    },
+    {
+     "n": "Democratic Party of New Mexico",
+     "amt": 174198.13
+    },
+    {
+     "n": "Arizona Fine Wine & Spirits, LLC",
+     "amt": 24800.0
+    },
+    {
+     "n": "Diamond A Ranch Western Division LLC",
+     "amt": 24800.0
+    },
+    {
+     "n": "Guadalupe Maintenance Co, LLC",
+     "amt": 24800.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Sam Bregman",
+   "office": "Governor",
+   "district": null,
+   "committee": "Bregman for NM",
+   "committee_id": "438720",
+   "party": "Democratic",
+   "total": 4297720.77,
+   "n_contrib": 5501,
+   "by_type": {
+    "individuals": 2741290.35,
+    "pacs_orgs": 1551430.42,
+    "party": 5000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "NITOVO HEALTHCARE LLC",
+     "amt": 37200.0
+    },
+    {
+     "n": "Z&T CATTLE COMPANY LLC",
+     "amt": 37200.0
+    },
+    {
+     "n": "LA FELIZ MONTANA RANCH, LLC",
+     "amt": 37200.0
+    },
+    {
+     "n": "GARNETT STATION PARTNERS LLC",
+     "amt": 24800.0
+    },
+    {
+     "n": "SUNLAND PARK RACETRACK & CASINO",
+     "amt": 24800.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Greggory D Hull",
+   "office": "Governor",
+   "district": null,
+   "committee": "Hull For New Mexico",
+   "committee_id": "564296",
+   "party": "Republican",
+   "total": 2987827.66,
+   "n_contrib": 6647,
+   "by_type": {
+    "individuals": 2106719.84,
+    "pacs_orgs": 837105.56,
+    "party": 43262.26,
+    "self": 520.0,
+    "other": 220.0
+   },
+   "top_groups": [
+    {
+     "n": "NM Golf Resort LLC",
+     "amt": 20400.0
+    },
+    {
+     "n": "Pueblo Rock Products",
+     "amt": 20000.0
+    },
+    {
+     "n": "Double AA Properties, LLC",
+     "amt": 12400.0
+    },
+    {
+     "n": "Jalapeno Corporation",
+     "amt": 12400.0
+    },
+    {
+     "n": "Cibola Land Corporation",
+     "amt": 12400.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Duke Rodriguez",
+   "office": "Governor",
+   "district": null,
+   "committee": "Run With Duke",
+   "committee_id": "856895",
+   "party": "Republican",
+   "total": 1515798.0,
+   "n_contrib": 30,
+   "by_type": {
+    "individuals": 9799.0,
+    "pacs_orgs": 6000.0,
+    "party": 0.0,
+    "self": 1499999.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Committee to Elect Cliff Pirtle to State Senate",
+     "amt": 6000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "DOUG W TURNER",
+   "office": "Governor",
+   "district": null,
+   "committee": "Turner for New Mexico",
+   "committee_id": "1034972",
+   "party": "Republican",
+   "total": 993206.47,
+   "n_contrib": 456,
+   "by_type": {
+    "individuals": 639381.21,
+    "pacs_orgs": 348277.74,
+    "party": 0.0,
+    "self": 5547.52,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Darnell Land & Cattle",
+     "amt": 12400.0
+    },
+    {
+     "n": "Jalapeno Corporation",
+     "amt": 12400.0
+    },
+    {
+     "n": "Strata Production Company",
+     "amt": 12400.0
+    },
+    {
+     "n": "Santo Petroleum",
+     "amt": 12400.0
+    },
+    {
+     "n": "Tularosa Oil",
+     "amt": 12400.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kenneth Daniel Miyagishima",
+   "office": "Governor",
+   "district": null,
+   "committee": "Ken Gallegos Miyagishima for Governor Committee LLC.",
+   "committee_id": "715891",
+   "party": "No Party/Independent/Declined To Select",
+   "total": 176520.62,
+   "n_contrib": 235,
+   "by_type": {
+    "individuals": 56104.13,
+    "pacs_orgs": 120216.49,
+    "party": 0.0,
+    "self": 200.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Ken Miyagishima Insurance Inc.",
+     "amt": 31494.18
+    },
+    {
+     "n": "Miyagishima & Co. Insurance LLC. - Roswell",
+     "amt": 23364.31
+    },
+    {
+     "n": "TTG Inc.",
+     "amt": 10500.0
+    },
+    {
+     "n": "Jolly Rogers Software LLC.",
+     "amt": 9500.0
+    },
+    {
+     "n": "PG Enterprises LLC",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "James F. Ellison",
+   "office": "Governor",
+   "district": null,
+   "committee": "Ellison for Governor, Inc",
+   "committee_id": "1034581",
+   "party": "Republican",
+   "total": 120000.0,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 120000.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "STEVE LANIER",
+   "office": "Governor",
+   "district": null,
+   "committee": "Lanier for NM",
+   "committee_id": "476339",
+   "party": "Republican",
+   "total": 48888.15,
+   "n_contrib": 23,
+   "by_type": {
+    "individuals": 6218.9,
+    "pacs_orgs": 42400.0,
+    "party": 0.0,
+    "self": 269.25,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Kiddie Camp, Inc",
+     "amt": 12400.0
+    },
+    {
+     "n": "Sanchez Demolition Inc",
+     "amt": 5000.0
+    },
+    {
+     "n": "Joshua Sanchez for New Mexico",
+     "amt": 5000.0
+    },
+    {
+     "n": "PMI US Corporate Services",
+     "amt": 3700.0
+    },
+    {
+     "n": "Mewbourne Oil Company",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "James F. Ellison",
+   "office": "Governor",
+   "district": null,
+   "committee": "Ellison for New Mexico",
+   "committee_id": "1039336",
+   "party": "Republican",
+   "total": 24677.71,
+   "n_contrib": 40,
+   "by_type": {
+    "individuals": 13535.0,
+    "pacs_orgs": 3500.0,
+    "party": 7450.0,
+    "self": 172.71,
+    "other": 20.0
+   },
+   "top_groups": [
+    {
+     "n": "Republican Party of Lincoln County (RPLC)",
+     "amt": 6200.0
+    },
+    {
+     "n": "2C Slash Ranch",
+     "amt": 1000.0
+    },
+    {
+     "n": "Murphy Petroleum",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boone Cattle Company",
+     "amt": 500.0
+    },
+    {
+     "n": "Rio Rancho Federated Republican Women PAC",
+     "amt": 400.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Tristan Kumar",
+   "office": "Governor",
+   "district": null,
+   "committee": "Kumar 4 Governor",
+   "committee_id": "1032958",
+   "party": "No Party/Independent/Declined To Select",
+   "total": 8780.93,
+   "n_contrib": 10,
+   "by_type": {
+    "individuals": 5255.93,
+    "pacs_orgs": 3325.0,
+    "party": 0.0,
+    "self": 200.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Water Bear Marketing",
+     "amt": 2750.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Insley Evans",
+   "office": "Governor",
+   "district": null,
+   "committee": "Evans For Governor",
+   "committee_id": "1113939",
+   "party": "No Party/Independent/Declined To Select",
+   "total": 5000.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 5000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Khameleon Inc.",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Gene Pettit",
+   "office": "Governor",
+   "district": null,
+   "committee": "Gene4NM",
+   "committee_id": "856875",
+   "party": "Non-Partisan",
+   "total": 3821.06,
+   "n_contrib": 26,
+   "by_type": {
+    "individuals": 3261.35,
+    "pacs_orgs": 539.71,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 20.0
+   },
+   "top_groups": [
+    {
+     "n": "First Resource Bank",
+     "amt": 12.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Stephanie Garcia Richard",
+   "office": "Lieutenant Governor",
+   "district": null,
+   "committee": "SGR4NM",
+   "committee_id": "1486",
+   "party": "Democratic",
+   "total": 393168.19,
+   "n_contrib": 1209,
+   "by_type": {
+    "individuals": 327684.64,
+    "pacs_orgs": 63923.55,
+    "party": 0.0,
+    "self": 1500.0,
+    "other": 60.0
+   },
+   "top_groups": [
+    {
+     "n": "Ft. Sill Apache Tribe",
+     "amt": 6200.0
+    },
+    {
+     "n": "AFT New Mexico Public Education Proud",
+     "amt": 6200.0
+    },
+    {
+     "n": "Presbyterian Health Plan",
+     "amt": 5000.0
+    },
+    {
+     "n": "Jane Fonda Climate PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "New Mexico Wild Action Fund",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "David M Gallegos",
+   "office": "Lieutenant Governor",
+   "district": null,
+   "committee": "(2024) Candidate Campaign Committee – DAVID M GALLEGOS",
+   "committee_id": "462442",
+   "party": "Republican",
+   "total": 371550.3,
+   "n_contrib": 489,
+   "by_type": {
+    "individuals": 167106.84,
+    "pacs_orgs": 191408.46,
+    "party": 12300.0,
+    "self": 0.0,
+    "other": 735.0
+   },
+   "top_groups": [
+    {
+     "n": "Jalapeno Corporation",
+     "amt": 13700.0
+    },
+    {
+     "n": "Chevron",
+     "amt": 12400.0
+    },
+    {
+     "n": "Builders Trust of New Mexico",
+     "amt": 12400.0
+    },
+    {
+     "n": "Sharer For State Senate",
+     "amt": 12400.0
+    },
+    {
+     "n": "Permian Resources",
+     "amt": 10000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Maggie Toulouse Oliver",
+   "office": "Lieutenant Governor",
+   "district": null,
+   "committee": "Friends of Maggie",
+   "committee_id": "1021721",
+   "party": "Democratic",
+   "total": 252607.54,
+   "n_contrib": 1640,
+   "by_type": {
+    "individuals": 186782.24,
+    "pacs_orgs": 65825.3,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Presbyterian",
+     "amt": 6400.0
+    },
+    {
+     "n": "Occidental Petroleum Corp",
+     "amt": 6200.0
+    },
+    {
+     "n": "Chevron",
+     "amt": 6200.0
+    },
+    {
+     "n": "Delanie SouthWestern Power Group",
+     "amt": 6200.0
+    },
+    {
+     "n": "AFT New Mexico",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Harold James Pope",
+   "office": "Lieutenant Governor",
+   "district": null,
+   "committee": "Pope for the People (2026)",
+   "committee_id": "462538",
+   "party": "Democratic",
+   "total": 89346.38,
+   "n_contrib": 557,
+   "by_type": {
+    "individuals": 76502.06,
+    "pacs_orgs": 8550.0,
+    "party": 0.0,
+    "self": 4294.32,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Linda Lopez for State Senate",
+     "amt": 2000.0
+    },
+    {
+     "n": "Siah for Senate",
+     "amt": 1000.0
+    },
+    {
+     "n": "Committee to Elect Jeff Steinborn",
+     "amt": 1000.0
+    },
+    {
+     "n": "Eleanor Chavez For HD 26",
+     "amt": 1000.0
+    },
+    {
+     "n": "James J.D. Bullington Government Relations",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Maggie Toulouse Oliver",
+   "office": "Lieutenant Governor",
+   "district": null,
+   "committee": "Friends of Maggie Toulouse Oliver",
+   "committee_id": "1471",
+   "party": "Democratic",
+   "total": 28788.37,
+   "n_contrib": 26,
+   "by_type": {
+    "individuals": 24600.0,
+    "pacs_orgs": 4188.37,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Committee to Elect Katy Duhigg",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Aubrey Blair Dunn",
+   "office": "Lieutenant Governor",
+   "district": null,
+   "committee": "Aubrey Blair Dunn for New Mexico",
+   "committee_id": "1035302",
+   "party": "Republican",
+   "total": 14986.62,
+   "n_contrib": 11,
+   "by_type": {
+    "individuals": 11015.82,
+    "pacs_orgs": 3970.8,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Howie C Morales",
+   "office": "Lieutenant Governor",
+   "district": null,
+   "committee": "Morales 4 NM",
+   "committee_id": "3708",
+   "party": "Democratic",
+   "total": 10050.0,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 5050.0,
+    "pacs_orgs": 5000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Sunland Park Racetrack & Casino",
+     "amt": 2500.0
+    },
+    {
+     "n": "Mewbourne Oil Company",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jackie Lee Onsurez",
+   "office": "Lieutenant Governor",
+   "district": null,
+   "committee": "Jack for New Mexico",
+   "committee_id": "857047",
+   "party": "Democratic",
+   "total": 8060.42,
+   "n_contrib": 26,
+   "by_type": {
+    "individuals": 870.0,
+    "pacs_orgs": 200.0,
+    "party": 0.0,
+    "self": 6990.42,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Manny Lardizabal",
+   "office": "Lieutenant Governor",
+   "district": null,
+   "committee": "Manny Lardizabal",
+   "committee_id": "715880",
+   "party": "Republican",
+   "total": 7251.41,
+   "n_contrib": 35,
+   "by_type": {
+    "individuals": 4270.41,
+    "pacs_orgs": 1001.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1980.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Peggy Muller-Aragon",
+   "office": "Lieutenant Governor",
+   "district": null,
+   "committee": "Committee to Elect Peggy Muller-Aragon",
+   "committee_id": "439449",
+   "party": "Republican",
+   "total": 0.7,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.7,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Raul Torrez",
+   "office": "Attorney General",
+   "district": null,
+   "committee": "Torrez for New Mexico",
+   "committee_id": "162421",
+   "party": "Democratic",
+   "total": 1326498.6,
+   "n_contrib": 4848,
+   "by_type": {
+    "individuals": 870901.82,
+    "pacs_orgs": 455596.78,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Marrs Griebel Law, LTD",
+     "amt": 13000.0
+    },
+    {
+     "n": "NM Independent Automobile Dealers Association",
+     "amt": 12400.0
+    },
+    {
+     "n": "Chevron",
+     "amt": 12400.0
+    },
+    {
+     "n": "Habematolel Pomo of Upper Lake",
+     "amt": 11200.0
+    },
+    {
+     "n": "Mountain Run Partners LTD",
+     "amt": 10500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "SAMUEL ISAIAH KANE",
+   "office": "Attorney General",
+   "district": null,
+   "committee": "SAM KANE FOR NM ATTORNEY GENERAL",
+   "committee_id": "1035447",
+   "party": "Republican",
+   "total": 27897.88,
+   "n_contrib": 68,
+   "by_type": {
+    "individuals": 19247.88,
+    "pacs_orgs": 500.0,
+    "party": 8150.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Republican Party of Lincoln County (RPLC)",
+     "amt": 6200.0
+    },
+    {
+     "n": "Republican Party of San Juan County",
+     "amt": 1500.0
+    },
+    {
+     "n": "Santa Fe Federated Republican Women PAC",
+     "amt": 250.0
+    },
+    {
+     "n": "Socorro County Republican Party",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Amanda Lopez Askin",
+   "office": "Secretary of State",
+   "district": null,
+   "committee": "Amanda for NM",
+   "committee_id": "462572",
+   "party": "Democratic",
+   "total": 566875.71,
+   "n_contrib": 2864,
+   "by_type": {
+    "individuals": 446887.72,
+    "pacs_orgs": 113632.99,
+    "party": 6200.0,
+    "self": 0.0,
+    "other": 155.0
+   },
+   "top_groups": [
+    {
+     "n": "Joe for New Mexico",
+     "amt": 6200.0
+    },
+    {
+     "n": "Democratic Association of Secretaries of States",
+     "amt": 6200.0
+    },
+    {
+     "n": "Semilla Action",
+     "amt": 6000.0
+    },
+    {
+     "n": "Enchantment PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "Sheet Metal Workers",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Katharine E Clark",
+   "office": "Secretary of State",
+   "district": null,
+   "committee": "Katharine Clark for New Mexico",
+   "committee_id": "476203",
+   "party": "Democratic",
+   "total": 237778.91,
+   "n_contrib": 2365,
+   "by_type": {
+    "individuals": 200484.45,
+    "pacs_orgs": 29100.0,
+    "party": 0.0,
+    "self": 8194.46,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "AFSCME",
+     "amt": 6000.0
+    },
+    {
+     "n": "People for Tara",
+     "amt": 5000.0
+    },
+    {
+     "n": "MAESTAS FOR NM",
+     "amt": 4000.0
+    },
+    {
+     "n": "JD BULLINGTON GOVERNMENTAL RELATIONS LLC",
+     "amt": 3000.0
+    },
+    {
+     "n": "MARTIN HICKEY FOR SENATE DISTRICT 20",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Ramona L. Goolsby",
+   "office": "Secretary of State",
+   "district": null,
+   "committee": "RamonaNM",
+   "committee_id": "1035382",
+   "party": "Republican",
+   "total": 129249.27,
+   "n_contrib": 481,
+   "by_type": {
+    "individuals": 108693.98,
+    "pacs_orgs": 7609.45,
+    "party": 12600.0,
+    "self": 345.84,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Republican Party of Lincoln County (RPLC)",
+     "amt": 6200.0
+    },
+    {
+     "n": "Republican Party of San Juan County",
+     "amt": 3000.0
+    },
+    {
+     "n": "Save our Western Way of Life",
+     "amt": 1000.0
+    },
+    {
+     "n": "2C Slash Ranch",
+     "amt": 1000.0
+    },
+    {
+     "n": "Santa Fe Federated Republican Women PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Sonya Smith",
+   "office": "Secretary of State",
+   "district": null,
+   "committee": "Sonya4NM",
+   "committee_id": "856846",
+   "party": "Democratic",
+   "total": 21811.68,
+   "n_contrib": 205,
+   "by_type": {
+    "individuals": 17592.0,
+    "pacs_orgs": 50.01,
+    "party": 0.0,
+    "self": 4169.67,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Square, Inc",
+     "amt": 0.01
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Laura M. Montoya",
+   "office": "Treasurer",
+   "district": null,
+   "committee": "Laura Montoya 4 NM",
+   "committee_id": "163185",
+   "party": "Democratic",
+   "total": 43312.0,
+   "n_contrib": 101,
+   "by_type": {
+    "individuals": 14962.0,
+    "pacs_orgs": 28350.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Plumbers & Steamfitters, UA Local Union No. 412",
+     "amt": 11200.0
+    },
+    {
+     "n": "James Chevron USA, Inc.",
+     "amt": 6200.0
+    },
+    {
+     "n": "Michael Padilla for State Senate",
+     "amt": 2500.0
+    },
+    {
+     "n": "Building a Stronger New Mexico sponsored by Western States Regional Council of Carpenters",
+     "amt": 1200.0
+    },
+    {
+     "n": "Benny Shendo Jr for Senate",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Harry Bernard Montoya",
+   "office": "Treasurer",
+   "district": null,
+   "committee": "Harry for New Mexico",
+   "committee_id": "1092603",
+   "party": "Republican",
+   "total": 20737.55,
+   "n_contrib": 72,
+   "by_type": {
+    "individuals": 15253.6,
+    "pacs_orgs": 3340.98,
+    "party": 0.0,
+    "self": 1045.7,
+    "other": 1097.27
+   },
+   "top_groups": [
+    {
+     "n": "Jalapeno Corp.",
+     "amt": 1500.0
+    },
+    {
+     "n": "Pueblo of Pojoaque",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Heather Benavidez",
+   "office": "Treasurer",
+   "district": null,
+   "committee": "Heather for APS Board",
+   "committee_id": "438608",
+   "party": "Democratic",
+   "total": 90.0,
+   "n_contrib": 9,
+   "by_type": {
+    "individuals": 90.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Joseph M. Maestas",
+   "office": "Auditor",
+   "district": null,
+   "committee": "Neighbors For Joseph M. Maestas",
+   "committee_id": "163633",
+   "party": "Democratic",
+   "total": 148791.75,
+   "n_contrib": 275,
+   "by_type": {
+    "individuals": 72352.21,
+    "pacs_orgs": 75965.07,
+    "party": 0.0,
+    "self": 344.47,
+    "other": 130.0
+   },
+   "top_groups": [
+    {
+     "n": "Chevron Corporate Affairs",
+     "amt": 12400.0
+    },
+    {
+     "n": "Turquoise PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "Building a Stronger New Mexico sponsored by Western States Regional Council of Carpenters",
+     "amt": 3700.0
+    },
+    {
+     "n": "Alarid Consulting",
+     "amt": 3000.0
+    },
+    {
+     "n": "NEA New Mexico Education PAC",
+     "amt": 3000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Joshua James Ryan Lawrence",
+   "office": "Auditor",
+   "district": null,
+   "committee": "JoshuaJames4NewMexico",
+   "committee_id": "1035430",
+   "party": "Republican",
+   "total": 11666.06,
+   "n_contrib": 15,
+   "by_type": {
+    "individuals": 3716.06,
+    "pacs_orgs": 500.0,
+    "party": 7450.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Republican Party of Lincoln County",
+     "amt": 6200.0
+    },
+    {
+     "n": "Quay County Republican Party",
+     "amt": 500.0
+    },
+    {
+     "n": "Boone Cattle Company",
+     "amt": 500.0
+    },
+    {
+     "n": "Rio Rancho Federated Republican Women PAC",
+     "amt": 400.0
+    },
+    {
+     "n": "Socorro County Republican Party",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Michael J Vigil",
+   "office": "Auditor",
+   "district": null,
+   "committee": "Forward with Michael Vigil for State Auditor",
+   "committee_id": "1114072",
+   "party": "Forward Party",
+   "total": 1.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 1.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Juan De Jesus Sanchez",
+   "office": "Commissioner of Public Lands",
+   "district": null,
+   "committee": "Juan for New Mexico",
+   "committee_id": "564326",
+   "party": "Democratic",
+   "total": 605507.48,
+   "n_contrib": 1347,
+   "by_type": {
+    "individuals": 355953.25,
+    "pacs_orgs": 249223.23,
+    "party": 250.0,
+    "self": 0.0,
+    "other": 81.0
+   },
+   "top_groups": [
+    {
+     "n": "Next Era Energy",
+     "amt": 12400.0
+    },
+    {
+     "n": "Mescalero Apache Tribe",
+     "amt": 12400.0
+    },
+    {
+     "n": "Sheet Metal Workers Local Union 49",
+     "amt": 8000.0
+    },
+    {
+     "n": "Southwestern Power Group",
+     "amt": 7200.0
+    },
+    {
+     "n": "Lobo Leadership Fund",
+     "amt": 6200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Michael Jack Perry",
+   "office": "Commissioner of Public Lands",
+   "district": null,
+   "committee": "Michael Perry for Land Commissioner",
+   "committee_id": "206650",
+   "party": "Republican",
+   "total": 474938.67,
+   "n_contrib": 319,
+   "by_type": {
+    "individuals": 258360.36,
+    "pacs_orgs": 202078.99,
+    "party": 14040.0,
+    "self": 5.3,
+    "other": 454.02
+   },
+   "top_groups": [
+    {
+     "n": "Jay Land Ltd Co.",
+     "amt": 8700.0
+    },
+    {
+     "n": "Devon Energy Production Company",
+     "amt": 6200.0
+    },
+    {
+     "n": "Hanson Operating Company Inc",
+     "amt": 6200.0
+    },
+    {
+     "n": "Mack Energy Corporation",
+     "amt": 6200.0
+    },
+    {
+     "n": "LOCO HILLS WATER SOLUTIONS",
+     "amt": 6200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Matthew McQueen",
+   "office": "Commissioner of Public Lands",
+   "district": null,
+   "committee": "Committee to Elect Matthew McQueen",
+   "committee_id": "462892",
+   "party": "Democratic",
+   "total": 253646.81,
+   "n_contrib": 927,
+   "by_type": {
+    "individuals": 200165.0,
+    "pacs_orgs": 53456.81,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 25.0
+   },
+   "top_groups": [
+    {
+     "n": "New Mexico Gas Company Inc",
+     "amt": 6200.0
+    },
+    {
+     "n": "Jane Fonda Climate PAC",
+     "amt": 6069.49
+    },
+    {
+     "n": "AFSCME Council 18",
+     "amt": 6000.0
+    },
+    {
+     "n": "Conservation Voters New Mexico Action Fund",
+     "amt": 5458.0
+    },
+    {
+     "n": "AFT New Mexico",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jonas Moya",
+   "office": "Commissioner of Public Lands",
+   "district": null,
+   "committee": "Committee to elect Jonas Moya",
+   "committee_id": "856981",
+   "party": "Democratic",
+   "total": 40753.0,
+   "n_contrib": 202,
+   "by_type": {
+    "individuals": 32753.0,
+    "pacs_orgs": 8000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Tierra Grande Commerce Center LLC",
+     "amt": 5000.0
+    },
+    {
+     "n": "Mewbourne Oil Company",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "William E Sharer",
+   "office": "State Senate",
+   "district": "1",
+   "committee": "(2024) Candidate Campaign Committee – WILLIAM E SHARER",
+   "committee_id": "462472",
+   "party": "Republican",
+   "total": 127150.0,
+   "n_contrib": 47,
+   "by_type": {
+    "individuals": 200.0,
+    "pacs_orgs": 126950.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Evann PMI US Corporate Services Inc. and Affi liates",
+     "amt": 12400.0
+    },
+    {
+     "n": "Steven Exxon Mobil Corporation",
+     "amt": 11000.0
+    },
+    {
+     "n": "John Permian Resources",
+     "amt": 10000.0
+    },
+    {
+     "n": "Miguel Altria Client Services LLC",
+     "amt": 6200.0
+    },
+    {
+     "n": "Derek Devon Energy",
+     "amt": 6200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Shannon Dawn Pinto",
+   "office": "State Senate",
+   "district": "3",
+   "committee": "Committee to Elect Shannon D. Pinto (2024)",
+   "committee_id": "462535",
+   "party": "Democratic",
+   "total": 17208.2,
+   "n_contrib": 10,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 16650.0,
+    "party": 558.2,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Chevron USA Inc.",
+     "amt": 6200.0
+    },
+    {
+     "n": "PMI US Corporate Services",
+     "amt": 3200.0
+    },
+    {
+     "n": "Devon Energy Productions Company, L.P.",
+     "amt": 2500.0
+    },
+    {
+     "n": "Santa Clara Development Corporation",
+     "amt": 1000.0
+    },
+    {
+     "n": "Laguna Development Corporation",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "George K Munoz",
+   "office": "State Senate",
+   "district": "4",
+   "committee": "Candidate Campaign Committee - George K Munoz 2024",
+   "committee_id": "462990",
+   "party": "Democratic",
+   "total": 93748.02,
+   "n_contrib": 32,
+   "by_type": {
+    "individuals": 5148.02,
+    "pacs_orgs": 88600.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Devon Energy Production Company",
+     "amt": 12400.0
+    },
+    {
+     "n": "Chevron Corporate Affairs",
+     "amt": 6200.0
+    },
+    {
+     "n": "Exxon Mobile Corporation",
+     "amt": 6000.0
+    },
+    {
+     "n": "Sunland Park Racetrack & Casino",
+     "amt": 5500.0
+    },
+    {
+     "n": "Permian Resources operating, LLC",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Leo Jaramillo",
+   "office": "State Senate",
+   "district": "5",
+   "committee": "Leo Jaramillo for NM Senate District 5 (2024)",
+   "committee_id": "462513",
+   "party": "Democratic",
+   "total": 17431.0,
+   "n_contrib": 54,
+   "by_type": {
+    "individuals": 1081.0,
+    "pacs_orgs": 16350.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Jacqueline Presbyterian Health Plan",
+     "amt": 5000.0
+    },
+    {
+     "n": "Miguel Altria Client Services LLC",
+     "amt": 2500.0
+    },
+    {
+     "n": "Peter Anheuser-Busch Companies",
+     "amt": 1500.0
+    },
+    {
+     "n": "NM ASSOC OF REALTORS PAC",
+     "amt": 1100.0
+    },
+    {
+     "n": "Pedro Nextera Energy",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Roberto \"Bobby\" Jesse Gonzales",
+   "office": "State Senate",
+   "district": "6",
+   "committee": "Committee to Elect Roberto Bobby Jesse Gonzales (2024)",
+   "committee_id": "462556",
+   "party": "Democratic",
+   "total": 36650.0,
+   "n_contrib": 16,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 36650.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Associated Contractors of New Mexico",
+     "amt": 6200.0
+    },
+    {
+     "n": "Chevron Affairs",
+     "amt": 6200.0
+    },
+    {
+     "n": "NM Gas Company",
+     "amt": 6200.0
+    },
+    {
+     "n": "New Mexico Gas Company HEAT PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "Conoco Phillips Co.",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Pat Woods",
+   "office": "State Senate",
+   "district": "7",
+   "committee": "(2024) Candidate Campaign Committee – PAT WOODS",
+   "committee_id": "462426",
+   "party": "Republican",
+   "total": 59447.0,
+   "n_contrib": 44,
+   "by_type": {
+    "individuals": 2800.0,
+    "pacs_orgs": 56647.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Devon Energy Production Company, LP",
+     "amt": 6200.0
+    },
+    {
+     "n": "Oxy - Occidental Petroleum Corporation",
+     "amt": 6000.0
+    },
+    {
+     "n": "PMI Global Services Inc",
+     "amt": 5000.0
+    },
+    {
+     "n": "Presbyterian",
+     "amt": 5000.0
+    },
+    {
+     "n": "Mewbourne Oil Company",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Pete Campos",
+   "office": "State Senate",
+   "district": "8",
+   "committee": "Candidate Campaign Committee - Pete Campos (2024)",
+   "committee_id": "462537",
+   "party": "Democratic",
+   "total": 67949.25,
+   "n_contrib": 99,
+   "by_type": {
+    "individuals": 12265.25,
+    "pacs_orgs": 55000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 684.0
+   },
+   "top_groups": [
+    {
+     "n": "PMI Global Services Inc.",
+     "amt": 6200.0
+    },
+    {
+     "n": "New Day Healthcare",
+     "amt": 5000.0
+    },
+    {
+     "n": "Borderplex",
+     "amt": 5000.0
+    },
+    {
+     "n": "Franken Construction",
+     "amt": 3550.0
+    },
+    {
+     "n": "Romeros Consulting LLC.",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Cindy Nava",
+   "office": "State Senate",
+   "district": "9",
+   "committee": "Cindy Nava for New Mexico",
+   "committee_id": "461976",
+   "party": "Democratic",
+   "total": 22510.74,
+   "n_contrib": 33,
+   "by_type": {
+    "individuals": 7010.74,
+    "pacs_orgs": 10500.0,
+    "party": 5000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "New Mexico Senate Democrats",
+     "amt": 5000.0
+    },
+    {
+     "n": "Presbyterian Insurance Company",
+     "amt": 2500.0
+    },
+    {
+     "n": "CVS Health",
+     "amt": 1000.0
+    },
+    {
+     "n": "Anheuser Busch Companies",
+     "amt": 750.0
+    },
+    {
+     "n": "New Mexico Assoc. of Realtors",
+     "amt": 750.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Katy M Duhigg",
+   "office": "State Senate",
+   "district": "10",
+   "committee": "Committee to Elect Katy Duhigg (2024)",
+   "committee_id": "462536",
+   "party": "Democratic",
+   "total": 17320.62,
+   "n_contrib": 35,
+   "by_type": {
+    "individuals": 2255.0,
+    "pacs_orgs": 14450.0,
+    "party": 0.0,
+    "self": 615.62,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Committee on Individual Responsibility",
+     "amt": 5000.0
+    },
+    {
+     "n": "Amanda Lopez Askin for New Mexico",
+     "amt": 1000.0
+    },
+    {
+     "n": "Laguna Development Corporation",
+     "amt": 1000.0
+    },
+    {
+     "n": "New Mexico Assoc of Realtors dab New Mexico RPAC",
+     "amt": 750.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Linda M Lopez",
+   "office": "State Senate",
+   "district": "11",
+   "committee": "Candidate Campaign Committee - Linda M Lopez (2024)",
+   "committee_id": "462558",
+   "party": "Democratic",
+   "total": 13350.0,
+   "n_contrib": 8,
+   "by_type": {
+    "individuals": 100.0,
+    "pacs_orgs": 13250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Presbyterian Health Plan",
+     "amt": 6000.0
+    },
+    {
+     "n": "Committee on Individual Responsibility",
+     "amt": 5000.0
+    },
+    {
+     "n": "New Mexico Health Care Association PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "FT. SILL APACHE TRIBE",
+     "amt": 500.0
+    },
+    {
+     "n": "Delta Dental of New Mexico",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jay Christopher Block",
+   "office": "State Senate",
+   "district": "12",
+   "committee": "Jay Block for Senate",
+   "committee_id": "438549",
+   "party": "Republican",
+   "total": 45452.4,
+   "n_contrib": 62,
+   "by_type": {
+    "individuals": 3802.4,
+    "pacs_orgs": 40650.0,
+    "party": 0.0,
+    "self": 1000.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "PNM Responsible Citizens Group",
+     "amt": 3500.0
+    },
+    {
+     "n": "PMI US Corporate Services Inc.",
+     "amt": 3100.0
+    },
+    {
+     "n": "New Mexico Gas Company, Inc.",
+     "amt": 3000.0
+    },
+    {
+     "n": "Presbyterian Insurance Company",
+     "amt": 2500.0
+    },
+    {
+     "n": "Exxon Mobil Corporation",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "M. Debbie O'Malley",
+   "office": "State Senate",
+   "district": "13",
+   "committee": "Debbie for NM Senate",
+   "committee_id": "461932",
+   "party": "Democratic",
+   "total": 2873.84,
+   "n_contrib": 18,
+   "by_type": {
+    "individuals": 2873.84,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "MIchael Padilla",
+   "office": "State Senate",
+   "district": "14",
+   "committee": "Michael Padilla for State Senator",
+   "committee_id": "462522",
+   "party": "Democratic",
+   "total": 116450.0,
+   "n_contrib": 57,
+   "by_type": {
+    "individuals": 36000.0,
+    "pacs_orgs": 80450.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Alarid Consulting",
+     "amt": 12400.0
+    },
+    {
+     "n": "Building a Stronger New Mexico sponsored by Western States Regional Council of Carpenters",
+     "amt": 12400.0
+    },
+    {
+     "n": "Chevron USA Inc.",
+     "amt": 6200.0
+    },
+    {
+     "n": "OEG Inc. / Kimberly Legant",
+     "amt": 5000.0
+    },
+    {
+     "n": "Presbyterian Health Plan",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Heather Berghmans",
+   "office": "State Senate",
+   "district": "15",
+   "committee": "Heather for NM Senate",
+   "committee_id": "439978",
+   "party": "Democratic",
+   "total": 46686.0,
+   "n_contrib": 63,
+   "by_type": {
+    "individuals": 2436.0,
+    "pacs_orgs": 44250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Pattern Energy Group LP",
+     "amt": 6200.0
+    },
+    {
+     "n": "Nicole New Mexico Gas Company",
+     "amt": 5000.0
+    },
+    {
+     "n": "New Mexico Gas Company, Inc",
+     "amt": 4000.0
+    },
+    {
+     "n": "New Mexico Home Builders Political Action Fund",
+     "amt": 2750.0
+    },
+    {
+     "n": "Presbyterian Insurance Company",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Craig Degenhardt",
+   "office": "State Senate",
+   "district": "15",
+   "committee": "Elect Degenhardt",
+   "committee_id": "462978",
+   "party": "Republican",
+   "total": 50.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 50.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Antoinette Sedillo Lopez",
+   "office": "State Senate",
+   "district": "16",
+   "committee": "Antoinette Sedillo Lopez for Senate (2024)",
+   "committee_id": "462553",
+   "party": "Democratic",
+   "total": 4594.21,
+   "n_contrib": 18,
+   "by_type": {
+    "individuals": 825.0,
+    "pacs_orgs": 3769.21,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Pattern Energy Group SErvices LP",
+     "amt": 2000.0
+    },
+    {
+     "n": "Committee on Individual Responsibility",
+     "amt": 1000.0
+    },
+    {
+     "n": "New Mexico Optometric Pac",
+     "amt": 500.0
+    },
+    {
+     "n": "New Mexico Manufactured Housing Association",
+     "amt": 200.0
+    },
+    {
+     "n": "Nusenda",
+     "amt": 69.21
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Mimi Stewart",
+   "office": "State Senate",
+   "district": "17",
+   "committee": "People for Mimi Stewart (2024)",
+   "committee_id": "462534",
+   "party": "Democratic",
+   "total": 54718.95,
+   "n_contrib": 26,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 54718.95,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Permian Resources Operating, LLC",
+     "amt": 7500.0
+    },
+    {
+     "n": "PMI Global Services Inc.",
+     "amt": 6200.0
+    },
+    {
+     "n": "COIR (Committee on Individual Responsibility)",
+     "amt": 6000.0
+    },
+    {
+     "n": "Presbyterian Insurance Company",
+     "amt": 5000.0
+    },
+    {
+     "n": "ConocoPhillips Company",
+     "amt": 3000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Natalie R. Figueroa",
+   "office": "State Senate",
+   "district": "18",
+   "committee": "Natalie for New Mexico",
+   "committee_id": "459758",
+   "party": "Democratic",
+   "total": 8295.0,
+   "n_contrib": 15,
+   "by_type": {
+    "individuals": 795.0,
+    "pacs_orgs": 7500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "ConocoPhillips Company",
+     "amt": 2000.0
+    },
+    {
+     "n": "Presbyterian Insurance Company",
+     "amt": 1000.0
+    },
+    {
+     "n": "NM ASSOC OF REALTORS PAC",
+     "amt": 750.0
+    },
+    {
+     "n": "Indian Pueblos Marketing Inc.",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Ant L. Thornton",
+   "office": "State Senate",
+   "district": "19",
+   "committee": "Ant Thornton for NM",
+   "committee_id": "462211",
+   "party": "Republican",
+   "total": 57215.97,
+   "n_contrib": 131,
+   "by_type": {
+    "individuals": 34990.53,
+    "pacs_orgs": 22025.44,
+    "party": 200.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Permian Recources Operating LLC",
+     "amt": 5000.0
+    },
+    {
+     "n": "PMI US Corporate Services",
+     "amt": 3100.0
+    },
+    {
+     "n": "Newbourne Oil Company",
+     "amt": 2000.0
+    },
+    {
+     "n": "Santa Clara Development Corporation",
+     "amt": 1000.0
+    },
+    {
+     "n": "Presbyterian Insurance Company",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Martin E HIckey",
+   "office": "State Senate",
+   "district": "20",
+   "committee": "Martin Hickey for Senate District 20 (2024)",
+   "committee_id": "462551",
+   "party": "Democratic",
+   "total": 21485.0,
+   "n_contrib": 22,
+   "by_type": {
+    "individuals": 6035.0,
+    "pacs_orgs": 15450.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "James Chevron USA, Inc.",
+     "amt": 6200.0
+    },
+    {
+     "n": "John Permian Resources",
+     "amt": 2500.0
+    },
+    {
+     "n": "Associated Contractors of New Mexico",
+     "amt": 1000.0
+    },
+    {
+     "n": "New Mexico Assoc. of Realtors",
+     "amt": 750.0
+    },
+    {
+     "n": "Union Pacific",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Nicole L Tobiassen",
+   "office": "State Senate",
+   "district": "21",
+   "committee": "Nicole for NM",
+   "committee_id": "438737",
+   "party": "Republican",
+   "total": 64958.96,
+   "n_contrib": 60,
+   "by_type": {
+    "individuals": 21758.96,
+    "pacs_orgs": 43200.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RGL Investments LLC",
+     "amt": 6200.0
+    },
+    {
+     "n": "PMI Us Corp Svc",
+     "amt": 3700.0
+    },
+    {
+     "n": "PMI US CORP",
+     "amt": 2500.0
+    },
+    {
+     "n": "Permian Resources",
+     "amt": 2500.0
+    },
+    {
+     "n": "Permian",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Benny Shendo",
+   "office": "State Senate",
+   "district": "22",
+   "committee": "Candidate Campaign Committee - Benny Shendo (2024)",
+   "committee_id": "462561",
+   "party": "Democratic",
+   "total": 70398.02,
+   "n_contrib": 26,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 70398.02,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Permian Resources Operating LLC",
+     "amt": 10000.0
+    },
+    {
+     "n": "Chevron USA",
+     "amt": 6200.0
+    },
+    {
+     "n": "devon energy",
+     "amt": 6200.0
+    },
+    {
+     "n": "Associated Contractors of NM",
+     "amt": 6200.0
+    },
+    {
+     "n": "Occidental Petroleum Corporation",
+     "amt": 6000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Linda M Trujillo",
+   "office": "State Senate",
+   "district": "24",
+   "committee": "Committee to Elect Linda Trujillo Senate District 24",
+   "committee_id": "462340",
+   "party": "Democratic",
+   "total": 29250.0,
+   "n_contrib": 23,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 29250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Permian Resources Operating LLC",
+     "amt": 5000.0
+    },
+    {
+     "n": "New Mexico Gas Company",
+     "amt": 5000.0
+    },
+    {
+     "n": "Anheuser Busch Company",
+     "amt": 3000.0
+    },
+    {
+     "n": "Nancy Rodriguez for Senate",
+     "amt": 3000.0
+    },
+    {
+     "n": "Presbyterian Insurance Company",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Peter Wirth",
+   "office": "State Senate",
+   "district": "25",
+   "committee": "Committee to Elect Peter Wirth 2024",
+   "committee_id": "462511",
+   "party": "Democratic",
+   "total": 57644.65,
+   "n_contrib": 40,
+   "by_type": {
+    "individuals": 240.0,
+    "pacs_orgs": 57404.65,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Chevron",
+     "amt": 6200.0
+    },
+    {
+     "n": "Committee on Individual Responsibility, COIR",
+     "amt": 6000.0
+    },
+    {
+     "n": "PMI Global Services Inc",
+     "amt": 5600.0
+    },
+    {
+     "n": "Presbyterian Insurance Company",
+     "amt": 5000.0
+    },
+    {
+     "n": "Santa Clara Development Corporation",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Antonio \"Moe\" Maestas",
+   "office": "State Senate",
+   "district": "26",
+   "committee": "Maestas for New Mexico",
+   "committee_id": "436692",
+   "party": "Democratic",
+   "total": 85750.0,
+   "n_contrib": 55,
+   "by_type": {
+    "individuals": 20700.0,
+    "pacs_orgs": 65050.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Evann PMI US Corporate Services Inc. and Affi liates",
+     "amt": 6200.0
+    },
+    {
+     "n": "James Chevron USA, Inc.",
+     "amt": 6200.0
+    },
+    {
+     "n": "Derek Devon Energy",
+     "amt": 6200.0
+    },
+    {
+     "n": "PMI US Corporate Services",
+     "amt": 6200.0
+    },
+    {
+     "n": "Permian Resources",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "PATRICK HENRY BOONE",
+   "office": "State Senate",
+   "district": "27",
+   "committee": "PAT BOONE FOR SENATE DISTRICT 27",
+   "committee_id": "462594",
+   "party": "Republican",
+   "total": 15300.0,
+   "n_contrib": 14,
+   "by_type": {
+    "individuals": 2000.0,
+    "pacs_orgs": 13300.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "COMMITTEE TO ELECT PAT WOODS",
+     "amt": 6200.0
+    },
+    {
+     "n": "Conoco Phillips Company",
+     "amt": 1000.0
+    },
+    {
+     "n": "PRESBYTERIAN INSURANCE COMPANY",
+     "amt": 1000.0
+    },
+    {
+     "n": "ALLSTATE INSURANCE COMPANY",
+     "amt": 1000.0
+    },
+    {
+     "n": "HEALTH CARE SERVICE CORPORATION EMPLYEES' PAC",
+     "amt": 750.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Gabriel J Ramos",
+   "office": "State Senate",
+   "district": "28",
+   "committee": "Committee To Elect Gabriel Ramos",
+   "committee_id": "439364",
+   "party": "Republican",
+   "total": 45150.0,
+   "n_contrib": 28,
+   "by_type": {
+    "individuals": 1300.0,
+    "pacs_orgs": 43850.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Evann PMI US Corporate Services Inc. and Affi liates",
+     "amt": 8700.0
+    },
+    {
+     "n": "Julie Occidental Petroleum Corporation",
+     "amt": 5400.0
+    },
+    {
+     "n": "John Permian Resources",
+     "amt": 5000.0
+    },
+    {
+     "n": "Derek Devon Energy",
+     "amt": 3100.0
+    },
+    {
+     "n": "Santa Clara Development Corporation",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Joshua A Sanchez",
+   "office": "State Senate",
+   "district": "29",
+   "committee": "(2024) Joshua A. Sanchez 4 New Mexico",
+   "committee_id": "462457",
+   "party": "Republican",
+   "total": 41685.2,
+   "n_contrib": 23,
+   "by_type": {
+    "individuals": 485.2,
+    "pacs_orgs": 41200.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "PMI US Corporate Services",
+     "amt": 12400.0
+    },
+    {
+     "n": "Devon Energy Production Company L.P.",
+     "amt": 6200.0
+    },
+    {
+     "n": "Twin Wells Ranch LLC",
+     "amt": 6200.0
+    },
+    {
+     "n": "Hospital Services Corporation",
+     "amt": 2500.0
+    },
+    {
+     "n": "Associated Contractors of New Mexico",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Tina R Garcia",
+   "office": "State Senate",
+   "district": "29",
+   "committee": "Tina Garcia for NM Senate Dist 29",
+   "committee_id": "476238",
+   "party": "Democratic",
+   "total": 10000.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 10000.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Angel M Charley",
+   "office": "State Senate",
+   "district": "30",
+   "committee": "Angel For Senate",
+   "committee_id": "459476",
+   "party": "Democratic",
+   "total": 17920.24,
+   "n_contrib": 22,
+   "by_type": {
+    "individuals": 1720.24,
+    "pacs_orgs": 13700.0,
+    "party": 0.0,
+    "self": 2500.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Committee on Individual Responsibility",
+     "amt": 2000.0
+    },
+    {
+     "n": "Pueblo of San Ildefonso",
+     "amt": 2000.0
+    },
+    {
+     "n": "Pueblo of Isleta",
+     "amt": 2000.0
+    },
+    {
+     "n": "Miguel Altria Client Services LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "PREBYTERIAN INSURANCE COMPANY",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Joseph Cervantes",
+   "office": "State Senate",
+   "district": "31",
+   "committee": "Joe for New Mexico (2024)",
+   "committee_id": "462514",
+   "party": "Democratic",
+   "total": 98570.0,
+   "n_contrib": 36,
+   "by_type": {
+    "individuals": 20.0,
+    "pacs_orgs": 98550.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "New Mexico Gas Co., Inc.",
+     "amt": 12400.0
+    },
+    {
+     "n": "PMI Global Services, Inc.",
+     "amt": 12400.0
+    },
+    {
+     "n": "Permian Resources",
+     "amt": 10000.0
+    },
+    {
+     "n": "Committee on Individual Responsibility",
+     "amt": 9500.0
+    },
+    {
+     "n": "Sunland Park Racetrack & Casino",
+     "amt": 8000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Candy Spence Ezzell",
+   "office": "State Senate",
+   "district": "32",
+   "committee": "Candy Spence Ezzell State Senate, District 32",
+   "committee_id": "462842",
+   "party": "Republican",
+   "total": 32900.0,
+   "n_contrib": 16,
+   "by_type": {
+    "individuals": 1000.0,
+    "pacs_orgs": 31900.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Permian Resources LLC",
+     "amt": 10000.0
+    },
+    {
+     "n": "Presbyterian Health Plan",
+     "amt": 5000.0
+    },
+    {
+     "n": "Mewbourne Oil Company",
+     "amt": 2200.0
+    },
+    {
+     "n": "Associated Contractors of New Mexico",
+     "amt": 2000.0
+    },
+    {
+     "n": "Motorola Solutions PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Rex A Wilson",
+   "office": "State Senate",
+   "district": "33",
+   "committee": "Rex Wilson for NM Senate",
+   "committee_id": "1036336",
+   "party": "Republican",
+   "total": 85548.17,
+   "n_contrib": 79,
+   "by_type": {
+    "individuals": 21546.34,
+    "pacs_orgs": 49601.83,
+    "party": 14400.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Chevron",
+     "amt": 12400.0
+    },
+    {
+     "n": "Republican Party of Lincoln County (RPLC)",
+     "amt": 12400.0
+    },
+    {
+     "n": "Sharer for State Senate",
+     "amt": 6200.0
+    },
+    {
+     "n": "PMI US Corporate Services",
+     "amt": 6200.0
+    },
+    {
+     "n": "Devon Energy Production Company, L.P.",
+     "amt": 3100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "William Neil Griffin",
+   "office": "State Senate",
+   "district": "33",
+   "committee": "Griffin For New Mexico",
+   "committee_id": "1036196",
+   "party": "Democratic",
+   "total": 58046.13,
+   "n_contrib": 141,
+   "by_type": {
+    "individuals": 26521.35,
+    "pacs_orgs": 12116.46,
+    "party": 18000.0,
+    "self": 1208.32,
+    "other": 200.0
+   },
+   "top_groups": [
+    {
+     "n": "New Mexico Senate Democrats",
+     "amt": 13000.0
+    },
+    {
+     "n": "People For MIMI Stewart",
+     "amt": 5500.0
+    },
+    {
+     "n": "NM Senate Democrats Mini Stewart",
+     "amt": 5000.0
+    },
+    {
+     "n": "Committee to Elect Peter Wirth",
+     "amt": 2500.0
+    },
+    {
+     "n": "Z’s Bud Board LLc",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Nicholas Allan Paul",
+   "office": "State Senate",
+   "district": "33",
+   "committee": "Committee to Elect Nicholas Paul",
+   "committee_id": "463017",
+   "party": "Republican",
+   "total": 1750.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 1750.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Evann PMI US Corporate Services Inc. and Affi liates",
+     "amt": 1000.0
+    },
+    {
+     "n": "Peter Anheuser-Busch Companies",
+     "amt": 750.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "James G Townsend",
+   "office": "State Senate",
+   "district": "34",
+   "committee": "2024-Candidate Campaign Committee - James Townsend",
+   "committee_id": "462290",
+   "party": "Republican",
+   "total": 52800.0,
+   "n_contrib": 22,
+   "by_type": {
+    "individuals": 1050.0,
+    "pacs_orgs": 51750.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Permian Resources Operating, LLC",
+     "amt": 10000.0
+    },
+    {
+     "n": "Devon Energy Production Company LP",
+     "amt": 6200.0
+    },
+    {
+     "n": "Occidental Petroleum Corporation",
+     "amt": 6000.0
+    },
+    {
+     "n": "Conoco Phillips Company",
+     "amt": 6000.0
+    },
+    {
+     "n": "New Mexico Gas Company",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Crystal Diamond Brantley",
+   "office": "State Senate",
+   "district": "35",
+   "committee": "Crystal For New Mexico",
+   "committee_id": "462268",
+   "party": "Republican",
+   "total": 72111.06,
+   "n_contrib": 54,
+   "by_type": {
+    "individuals": 6834.0,
+    "pacs_orgs": 65250.0,
+    "party": 0.0,
+    "self": 27.06,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "PMI Global Services",
+     "amt": 12400.0
+    },
+    {
+     "n": "Permian Resources",
+     "amt": 10000.0
+    },
+    {
+     "n": "Twin Wells Ranch",
+     "amt": 6200.0
+    },
+    {
+     "n": "Devon",
+     "amt": 6200.0
+    },
+    {
+     "n": "New Mexico Medical Political Action Committee",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jeff Steinborn",
+   "office": "State Senate",
+   "district": "36",
+   "committee": "Candidate Campaign Committee - Jeff Steinborn 2024",
+   "committee_id": "463005",
+   "party": "Democratic",
+   "total": 3045.0,
+   "n_contrib": 26,
+   "by_type": {
+    "individuals": 795.0,
+    "pacs_orgs": 2250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Presbyterian",
+     "amt": 1000.0
+    },
+    {
+     "n": "New Mexico Association of Realtors dba New Mexico RPAC",
+     "amt": 750.0
+    },
+    {
+     "n": "Fort Sill Apache Tribe",
+     "amt": 250.0
+    },
+    {
+     "n": "New Mexico Dental Pac",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "William P Soules",
+   "office": "State Senate",
+   "district": "37",
+   "committee": "Candidate Campaign Committee - William Soules (2024)",
+   "committee_id": "462562",
+   "party": "Democratic",
+   "total": 3500.0,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 3500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "COIR - Committee on Individual Responsibility",
+     "amt": 2000.0
+    },
+    {
+     "n": "Ft. Sill Apache Tribe",
+     "amt": 1000.0
+    },
+    {
+     "n": "United Health Group",
+     "amt": 250.0
+    },
+    {
+     "n": "Motorola Solutions, Inc.",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Carrie Hamblen",
+   "office": "State Senate",
+   "district": "38",
+   "committee": "Committee to Elect Carrie Hamblen 2024",
+   "committee_id": "463008",
+   "party": "Democratic",
+   "total": 42790.96,
+   "n_contrib": 60,
+   "by_type": {
+    "individuals": 3215.0,
+    "pacs_orgs": 39575.96,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Presbyterian Insurance Company",
+     "amt": 6000.0
+    },
+    {
+     "n": "New Mexico Gas Company, Inc.",
+     "amt": 3000.0
+    },
+    {
+     "n": "Jim Associated Contractors of New Mexico",
+     "amt": 3000.0
+    },
+    {
+     "n": "Committee to Elect Peter Wirth",
+     "amt": 2500.0
+    },
+    {
+     "n": "New Mexico Home Builders Political Action Fund",
+     "amt": 2400.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Elizabeth \"Liz\" Stefanics",
+   "office": "State Senate",
+   "district": "39",
+   "committee": "Friends of Liz Stefanics",
+   "committee_id": "438590",
+   "party": "Democratic",
+   "total": 19150.0,
+   "n_contrib": 78,
+   "by_type": {
+    "individuals": 1350.0,
+    "pacs_orgs": 17800.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Presbyterian Insurance Company",
+     "amt": 5000.0
+    },
+    {
+     "n": "New Mexico Medical Political Action Committee",
+     "amt": 5000.0
+    },
+    {
+     "n": "Santa Clara Development Corporation",
+     "amt": 1000.0
+    },
+    {
+     "n": "Avingrid, Inc.",
+     "amt": 1000.0
+    },
+    {
+     "n": "Conoco Philips Govt. Affairs & Regulatory Practices of New Mexico",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Craig W Brandt",
+   "office": "State Senate",
+   "district": "40",
+   "committee": "(2024) Candidate Campaign Committee – CRAIG W BRANDT",
+   "committee_id": "462433",
+   "party": "Republican",
+   "total": 39147.74,
+   "n_contrib": 26,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 39147.74,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "James Chevron USA, Inc.",
+     "amt": 6200.0
+    },
+    {
+     "n": "Harvey BorderPlex Digital Assets, LLC",
+     "amt": 5000.0
+    },
+    {
+     "n": "King Capital Inc",
+     "amt": 2500.0
+    },
+    {
+     "n": "Evann PMI US Corporate Services Inc. and Affi liates",
+     "amt": 2500.0
+    },
+    {
+     "n": "Jacqueline Presbyterian Health Plan",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Larry ray Scott",
+   "office": "State Senate",
+   "district": "42",
+   "committee": "(2024) Committee to Elect Larry R. Scott",
+   "committee_id": "462585",
+   "party": "Republican",
+   "total": 53000.66,
+   "n_contrib": 19,
+   "by_type": {
+    "individuals": 1000.0,
+    "pacs_orgs": 52000.66,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Permian Resources Operating, LLC",
+     "amt": 10000.0
+    },
+    {
+     "n": "Devon Energy Production Company, LLC",
+     "amt": 6200.0
+    },
+    {
+     "n": "Occidental Petroleum Corporation",
+     "amt": 6000.0
+    },
+    {
+     "n": "ConocoPhillips Company",
+     "amt": 3000.0
+    },
+    {
+     "n": "Mewbourne Oil Company",
+     "amt": 2200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Rodney Montoya",
+   "office": "State House",
+   "district": "1",
+   "committee": "Committee to Elect Rod Montoya",
+   "committee_id": "461835",
+   "party": "Republican",
+   "total": 54500.0,
+   "n_contrib": 27,
+   "by_type": {
+    "individuals": 5350.0,
+    "pacs_orgs": 47150.0,
+    "party": 2000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "John Permian Resources",
+     "amt": 10000.0
+    },
+    {
+     "n": "James Chevron USA, Inc.",
+     "amt": 6200.0
+    },
+    {
+     "n": "Derek Devon Energy",
+     "amt": 6200.0
+    },
+    {
+     "n": "John Riley Permian Operating Company, LLC",
+     "amt": 5000.0
+    },
+    {
+     "n": "Associated Contractors of New Mexico",
+     "amt": 4000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Preston Mark Duncan",
+   "office": "State House",
+   "district": "2",
+   "committee": "(2024) Committee to Elect Mark Duncan",
+   "committee_id": "462515",
+   "party": "Republican",
+   "total": 42001.51,
+   "n_contrib": 46,
+   "by_type": {
+    "individuals": 2675.0,
+    "pacs_orgs": 39313.51,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 13.0
+   },
+   "top_groups": [
+    {
+     "n": "Chevron",
+     "amt": 6200.0
+    },
+    {
+     "n": "New Mexico Health Care Association PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "Derek Devon Energy",
+     "amt": 3100.0
+    },
+    {
+     "n": "Miguel Altria Client Services LLC",
+     "amt": 2500.0
+    },
+    {
+     "n": "Mewbourne Oil Company",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "William A Hall",
+   "office": "State House",
+   "district": "3",
+   "committee": "William A. Hall for State Representative",
+   "committee_id": "476393",
+   "party": "Republican",
+   "total": 18375.0,
+   "n_contrib": 22,
+   "by_type": {
+    "individuals": 325.0,
+    "pacs_orgs": 18050.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Chevron USA Inc",
+     "amt": 6200.0
+    },
+    {
+     "n": "Devon Energy Production Company L.P.",
+     "amt": 3100.0
+    },
+    {
+     "n": "Allstate Insurance Company",
+     "amt": 1500.0
+    },
+    {
+     "n": "New Mexico Association of Realtors dba New Mexico RPAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "PNM Responsible Citizens Group",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Heather Ellison",
+   "office": "State House",
+   "district": "4",
+   "committee": "Committee to Elect Heather Ellison",
+   "committee_id": "1036280",
+   "party": "Republican",
+   "total": 65810.52,
+   "n_contrib": 47,
+   "by_type": {
+    "individuals": 10504.0,
+    "pacs_orgs": 53760.0,
+    "party": 1275.52,
+    "self": 0.0,
+    "other": 271.0
+   },
+   "top_groups": [
+    {
+     "n": "Jalapeño Corporation",
+     "amt": 5000.0
+    },
+    {
+     "n": "Committee to Elect Mark Duncan",
+     "amt": 3500.0
+    },
+    {
+     "n": "Sharer for State",
+     "amt": 2500.0
+    },
+    {
+     "n": "Affordable Energy PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "Committee to Elect Larry R Scott",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Joseph Franklin Hernandez",
+   "office": "State House",
+   "district": "4",
+   "committee": "Joseph for House District 4",
+   "committee_id": "476414",
+   "party": "Democratic",
+   "total": 54661.75,
+   "n_contrib": 102,
+   "by_type": {
+    "individuals": 16955.55,
+    "pacs_orgs": 35977.32,
+    "party": 645.63,
+    "self": 1083.25,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Justice for NM",
+     "amt": 6000.0
+    },
+    {
+     "n": "New Mexico Wild Action Fund",
+     "amt": 5000.0
+    },
+    {
+     "n": "NM Healthcare Association",
+     "amt": 5000.0
+    },
+    {
+     "n": "COIR Committee on Individual Responsibility",
+     "amt": 3000.0
+    },
+    {
+     "n": "Laguna Development Corporation",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Christina J Aspaas",
+   "office": "State House",
+   "district": "4",
+   "committee": "Committee to Elect Christina J Aspaas",
+   "committee_id": "857839",
+   "party": "Democratic",
+   "total": 2058.26,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 2058.26,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Anthony Allison",
+   "office": "State House",
+   "district": "4",
+   "committee": "Anthony Allison for NM House",
+   "committee_id": "206366",
+   "party": "Democratic",
+   "total": 62.86,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 62.86,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Doreen Wonda Johnson",
+   "office": "State House",
+   "district": "5",
+   "committee": "Committee to Re-elect Representative Doreen Wonda Johnson 2024",
+   "committee_id": "476225",
+   "party": "Democratic",
+   "total": 18512.92,
+   "n_contrib": 22,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 18512.92,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Devon Energy",
+     "amt": 3100.0
+    },
+    {
+     "n": "Presbyterian",
+     "amt": 2500.0
+    },
+    {
+     "n": "Santa Clara Development Corp",
+     "amt": 1500.0
+    },
+    {
+     "n": "New Mexico Assoc. of Realtors dba New Mexico RPAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "Indian Pueblo Marketing Inc",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kevin M Mitchell",
+   "office": "State House",
+   "district": "5",
+   "committee": "Committee to elect Kevin Mitchell",
+   "committee_id": "1037815",
+   "party": "Democratic",
+   "total": 2524.42,
+   "n_contrib": 16,
+   "by_type": {
+    "individuals": 1825.0,
+    "pacs_orgs": 609.42,
+    "party": 0.0,
+    "self": 90.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Martha Garcia",
+   "office": "State House",
+   "district": "6",
+   "committee": "Martha Garcia for New Mexico House Representative",
+   "committee_id": "862199",
+   "party": "Democratic",
+   "total": 96582.44,
+   "n_contrib": 87,
+   "by_type": {
+    "individuals": 4010.0,
+    "pacs_orgs": 89077.29,
+    "party": 3495.15,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "James Chevron USA, Inc.",
+     "amt": 6200.0
+    },
+    {
+     "n": "Justice for New Mexico",
+     "amt": 6000.0
+    },
+    {
+     "n": "Sandra AFSCME Council 18",
+     "amt": 6000.0
+    },
+    {
+     "n": "New Mexico Health Care Association PAC",
+     "amt": 3500.0
+    },
+    {
+     "n": "New Mexico House Democratic Campaign Committee",
+     "amt": 3495.15
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "David Alcon",
+   "office": "State House",
+   "district": "6",
+   "committee": "Committee to Elect David Alcon",
+   "committee_id": "857017",
+   "party": "Democratic",
+   "total": 13329.65,
+   "n_contrib": 13,
+   "by_type": {
+    "individuals": 3980.65,
+    "pacs_orgs": 9299.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 50.0
+   },
+   "top_groups": [
+    {
+     "n": "Alarid Consulting",
+     "amt": 965.0
+    },
+    {
+     "n": "Insulators International Political Action Committee",
+     "amt": 300.0
+    },
+    {
+     "n": "Uranium Producers of New Mexico",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Priscilla Benally",
+   "office": "State House",
+   "district": "6",
+   "committee": "Committe to Elect Priscilla Benally",
+   "committee_id": "1037844",
+   "party": "Democratic",
+   "total": 1952.2,
+   "n_contrib": 7,
+   "by_type": {
+    "individuals": 300.0,
+    "pacs_orgs": 1119.95,
+    "party": 0.0,
+    "self": 432.25,
+    "other": 100.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Paul Lynn Spencer",
+   "office": "State House",
+   "district": "6",
+   "committee": "COMMITTEE TO ELECT PAUL SPENCER",
+   "committee_id": "1036517",
+   "party": "Republican",
+   "total": 1749.4,
+   "n_contrib": 16,
+   "by_type": {
+    "individuals": 1575.0,
+    "pacs_orgs": 23.7,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 150.7
+   },
+   "top_groups": [
+    {
+     "n": "Anedot",
+     "amt": 23.7
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Paul Lynn Spencer",
+   "office": "State House",
+   "district": "6",
+   "committee": "Commitee to elect Paul Spencer",
+   "committee_id": "463001",
+   "party": "Republican",
+   "total": 100.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 100.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Tanya R Mirabal Moya",
+   "office": "State House",
+   "district": "7",
+   "committee": "Committee to Elect Tanya Mirabal Moya",
+   "committee_id": "462833",
+   "party": "Republican",
+   "total": 77211.4,
+   "n_contrib": 76,
+   "by_type": {
+    "individuals": 3850.85,
+    "pacs_orgs": 62991.17,
+    "party": 0.0,
+    "self": 9659.38,
+    "other": 710.0
+   },
+   "top_groups": [
+    {
+     "n": "James Chevron USA, Inc.",
+     "amt": 12400.0
+    },
+    {
+     "n": "Julie Occidental Petroleum",
+     "amt": 6000.0
+    },
+    {
+     "n": "Pedro Nextera Energy",
+     "amt": 5000.0
+    },
+    {
+     "n": "NewMexicoKidsCAN Action Fund PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "Evann PMI US Corporate Services Inc. and Affi liates",
+     "amt": 3200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Rickie Allen Gonzales",
+   "office": "State House",
+   "district": "7",
+   "committee": "Committee to Elect Rickie Allen Gonzales",
+   "committee_id": "1047331",
+   "party": "Democratic",
+   "total": 24559.18,
+   "n_contrib": 100,
+   "by_type": {
+    "individuals": 3981.39,
+    "pacs_orgs": 19940.71,
+    "party": 407.08,
+    "self": 0.0,
+    "other": 230.0
+   },
+   "top_groups": [
+    {
+     "n": "Nicole American Federation of State, County and Municipal Employees",
+     "amt": 5000.0
+    },
+    {
+     "n": "Mark New Mexico Wild Action Fund",
+     "amt": 2000.0
+    },
+    {
+     "n": "Committee to Elect Javier Martinez",
+     "amt": 1500.0
+    },
+    {
+     "n": "IBEW PAC - Federal",
+     "amt": 1500.0
+    },
+    {
+     "n": "The Speaker Fund",
+     "amt": 1382.9
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Brian Gabriel Baca",
+   "office": "State House",
+   "district": "8",
+   "committee": "(2026) Committee to Elect Brian G. Baca",
+   "committee_id": "476219",
+   "party": "Republican",
+   "total": 123863.21,
+   "n_contrib": 97,
+   "by_type": {
+    "individuals": 5144.09,
+    "pacs_orgs": 117219.12,
+    "party": 0.0,
+    "self": 1500.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Chevron",
+     "amt": 12400.0
+    },
+    {
+     "n": "Permian Resource Operating, LLC",
+     "amt": 7500.0
+    },
+    {
+     "n": "Associated Contractors of NM",
+     "amt": 7000.0
+    },
+    {
+     "n": "Occidental Petroleum Corporation",
+     "amt": 6000.0
+    },
+    {
+     "n": "50Can Action Fund Inc.",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Katherine Gauer",
+   "office": "State House",
+   "district": "8",
+   "committee": "Elect Katherine Gauer for HD 8",
+   "committee_id": "1035846",
+   "party": "Democratic",
+   "total": 41269.0,
+   "n_contrib": 217,
+   "by_type": {
+    "individuals": 15781.17,
+    "pacs_orgs": 23242.0,
+    "party": 1814.86,
+    "self": 243.97,
+    "other": 187.0
+   },
+   "top_groups": [
+    {
+     "n": "Sandra AFSCME Council 18",
+     "amt": 4000.0
+    },
+    {
+     "n": "The Speaker Fund",
+     "amt": 3680.96
+    },
+    {
+     "n": "AFT NM",
+     "amt": 2000.0
+    },
+    {
+     "n": "NMFL New Mexico Federation of Labor",
+     "amt": 2000.0
+    },
+    {
+     "n": "New Mexico House Democratic Campaign Committee",
+     "amt": 1504.86
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Patricia (Patty) A Lundstrom",
+   "office": "State House",
+   "district": "9",
+   "committee": "Patricia (Patty) A Lundstrom",
+   "committee_id": "462353",
+   "party": "Democratic",
+   "total": 156921.21,
+   "n_contrib": 122,
+   "by_type": {
+    "individuals": 1825.0,
+    "pacs_orgs": 154853.49,
+    "party": 242.72,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Chevron Coporate Affairs",
+     "amt": 12400.0
+    },
+    {
+     "n": "Associated Contractors of New Mexico",
+     "amt": 12400.0
+    },
+    {
+     "n": "Permian Resources LLC",
+     "amt": 10000.0
+    },
+    {
+     "n": "PMI US Corporate Services Inc",
+     "amt": 6200.0
+    },
+    {
+     "n": "Devon Energy Company",
+     "amt": 6200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "G Andres Romero",
+   "office": "State House",
+   "district": "10",
+   "committee": "People to Elect G Andres Romero 2026",
+   "committee_id": "462967",
+   "party": "Democratic",
+   "total": 46625.48,
+   "n_contrib": 31,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 46625.48,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Chevron",
+     "amt": 12400.0
+    },
+    {
+     "n": "NEA-New Mexico Advocacy Fund For Public Education",
+     "amt": 5000.0
+    },
+    {
+     "n": "American Federation of State, County and Municipal Employees",
+     "amt": 5000.0
+    },
+    {
+     "n": "Sheet Metal Workers Local Union 49",
+     "amt": 3000.0
+    },
+    {
+     "n": "AFT New Mexico-Public Education Proud",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Christopher P Crane",
+   "office": "State House",
+   "district": "10",
+   "committee": "Committee to elect Chris Crane",
+   "committee_id": "1036339",
+   "party": "Republican",
+   "total": 1100.0,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 400.0,
+    "pacs_orgs": 200.0,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Republican Party of Bernalillo County",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Javier Martinez",
+   "office": "State House",
+   "district": "11",
+   "committee": "Committee to Elect Javier Martinez 2026",
+   "committee_id": "462445",
+   "party": "Democratic",
+   "total": 443669.44,
+   "n_contrib": 217,
+   "by_type": {
+    "individuals": 85319.44,
+    "pacs_orgs": 358350.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Chevron",
+     "amt": 12400.0
+    },
+    {
+     "n": "PMI US Corporate Services",
+     "amt": 12400.0
+    },
+    {
+     "n": "Devon Energy Corporation",
+     "amt": 12400.0
+    },
+    {
+     "n": "Building a Stronger New Mexico sponsored by Western States Regional Council of Carpenters",
+     "amt": 12400.0
+    },
+    {
+     "n": "Occidental Petroleum Corporation",
+     "amt": 12000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Art De La Cruz",
+   "office": "State House",
+   "district": "12",
+   "committee": "Committee to Elect Art De La Cruz",
+   "committee_id": "462483",
+   "party": "Democratic",
+   "total": 110380.8,
+   "n_contrib": 122,
+   "by_type": {
+    "individuals": 20700.0,
+    "pacs_orgs": 89486.63,
+    "party": 194.17,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Chevron USA, Inc.",
+     "amt": 6200.0
+    },
+    {
+     "n": "Chevron, U.S.A. Inc.",
+     "amt": 6200.0
+    },
+    {
+     "n": "Occidental Petroleum Corporation",
+     "amt": 6000.0
+    },
+    {
+     "n": "Building a Stronger New Mexico sponsored by Western States Regional Council of Carpenters",
+     "amt": 4200.0
+    },
+    {
+     "n": "PNM Responsible Citizens Group",
+     "amt": 3000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Steven E Tafoya",
+   "office": "State House",
+   "district": "12",
+   "committee": "Steve4nm",
+   "committee_id": "1036646",
+   "party": "Republican",
+   "total": 12150.0,
+   "n_contrib": 33,
+   "by_type": {
+    "individuals": 5350.0,
+    "pacs_orgs": 5800.0,
+    "party": 1000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Committee to Elect Alan Martinez",
+     "amt": 2500.0
+    },
+    {
+     "n": "Republican Party of Bernalillo County",
+     "amt": 1000.0
+    },
+    {
+     "n": "Abc Political Action Committee",
+     "amt": 500.0
+    },
+    {
+     "n": "Lary Marker for Congress",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Patricia Roybal Caballero",
+   "office": "State House",
+   "district": "13",
+   "committee": "Campaign to Elect Patricia Roybal Caballero",
+   "committee_id": "476397",
+   "party": "Democratic",
+   "total": 56505.56,
+   "n_contrib": 76,
+   "by_type": {
+    "individuals": 11029.0,
+    "pacs_orgs": 45185.3,
+    "party": 291.26,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "AFSCME Working Families Fund",
+     "amt": 6000.0
+    },
+    {
+     "n": "The Speaker Fund",
+     "amt": 4899.09
+    },
+    {
+     "n": "Sheet Metal Workers' L.U. 49",
+     "amt": 3000.0
+    },
+    {
+     "n": "Committee to Elect Javier Martinez",
+     "amt": 2500.0
+    },
+    {
+     "n": "Jane Fonda Climate PAC",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Matthew E. Archuleta",
+   "office": "State House",
+   "district": "13",
+   "committee": "Committee to Elect Matthew E. Archuleta State Representative District 13",
+   "committee_id": "1037802",
+   "party": "Democratic",
+   "total": 4750.0,
+   "n_contrib": 25,
+   "by_type": {
+    "individuals": 4250.0,
+    "pacs_orgs": 500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Bowlin Travel Center Inc.",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Joseph Romero",
+   "office": "State House",
+   "district": "14",
+   "committee": "Joe Romero for NM",
+   "committee_id": "1039353",
+   "party": "Democratic",
+   "total": 69438.78,
+   "n_contrib": 78,
+   "by_type": {
+    "individuals": 42480.0,
+    "pacs_orgs": 26958.78,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Justice for NM",
+     "amt": 12000.0
+    },
+    {
+     "n": "Permian Resources",
+     "amt": 5000.0
+    },
+    {
+     "n": "Riley Permian Operating Company LLC",
+     "amt": 5000.0
+    },
+    {
+     "n": "Planned Parenthood Votes New Mexico Coordinated Committee",
+     "amt": 1958.78
+    },
+    {
+     "n": "Bowlin Travel Centers Incorporated",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Miguel P. Garcia",
+   "office": "State House",
+   "district": "14",
+   "committee": "Committee to Elect Miguel P. Garcia (2026)",
+   "committee_id": "462563",
+   "party": "Democratic",
+   "total": 56842.39,
+   "n_contrib": 104,
+   "by_type": {
+    "individuals": 10555.0,
+    "pacs_orgs": 45947.58,
+    "party": 339.81,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "AFSCME",
+     "amt": 7500.0
+    },
+    {
+     "n": "PNM Responsible Citizens Group",
+     "amt": 2500.0
+    },
+    {
+     "n": "Carpenters Union",
+     "amt": 2200.0
+    },
+    {
+     "n": "Sheet Metal Workers Local 49",
+     "amt": 2000.0
+    },
+    {
+     "n": "New Mexico Medical Political Action Committee",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Richard Victor Zubia",
+   "office": "State House",
+   "district": "14",
+   "committee": "Richard Zubia NM District 14",
+   "committee_id": "1037847",
+   "party": "Republican",
+   "total": 9524.29,
+   "n_contrib": 23,
+   "by_type": {
+    "individuals": 1571.29,
+    "pacs_orgs": 6800.0,
+    "party": 1000.0,
+    "self": 153.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Jalapeno Corporation",
+     "amt": 2000.0
+    },
+    {
+     "n": "Republican Party of Bernalillo County",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Dayan 'Day' M Hochman-Vigil",
+   "office": "State House",
+   "district": "15",
+   "committee": "A New Day For NM",
+   "committee_id": "462478",
+   "party": "Democratic",
+   "total": 134848.95,
+   "n_contrib": 102,
+   "by_type": {
+    "individuals": 5070.0,
+    "pacs_orgs": 129584.77,
+    "party": 194.18,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "John Permian Resources",
+     "amt": 10000.0
+    },
+    {
+     "n": "Evann PMI US Corporate Services Inc. and Affi liates",
+     "amt": 9300.0
+    },
+    {
+     "n": "Steven Presbyterian Healthcare Services",
+     "amt": 6200.0
+    },
+    {
+     "n": "Jim Associated Contractors of New Mexico",
+     "amt": 6200.0
+    },
+    {
+     "n": "James Chevron USA, Inc.",
+     "amt": 6200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Yanira Gurrola Valenzuela",
+   "office": "State House",
+   "district": "16",
+   "committee": "Committe to elect Yanira Gurrola",
+   "committee_id": "435622",
+   "party": "Democratic",
+   "total": 137884.62,
+   "n_contrib": 298,
+   "by_type": {
+    "individuals": 33231.97,
+    "pacs_orgs": 102832.25,
+    "party": 1820.4,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Plumbers & Steamfitters U.A. Local Union No. 412",
+     "amt": 6200.0
+    },
+    {
+     "n": "IBEW PAC Voluntary Fund",
+     "amt": 6200.0
+    },
+    {
+     "n": "Justice for NM",
+     "amt": 6000.0
+    },
+    {
+     "n": "AFSCME International Political Action Pepresentative",
+     "amt": 6000.0
+    },
+    {
+     "n": "New Mexico Wild Action Fund",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Marsella Duarte Serna",
+   "office": "State House",
+   "district": "16",
+   "committee": "Marsella for NM",
+   "committee_id": "1036126",
+   "party": "Democratic",
+   "total": 31981.0,
+   "n_contrib": 69,
+   "by_type": {
+    "individuals": 20331.0,
+    "pacs_orgs": 11500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 150.0
+   },
+   "top_groups": [
+    {
+     "n": "Occidental Petroleum Corporation",
+     "amt": 3000.0
+    },
+    {
+     "n": "Murphy Petroleum Corporation",
+     "amt": 2500.0
+    },
+    {
+     "n": "Jalapeno Corporation",
+     "amt": 2500.0
+    },
+    {
+     "n": "Abc Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Daskalos Investments, LLC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Cynthia D Borrego",
+   "office": "State House",
+   "district": "17",
+   "committee": "Cynthia4NMHouse",
+   "committee_id": "462480",
+   "party": "Democratic",
+   "total": 115386.75,
+   "n_contrib": 126,
+   "by_type": {
+    "individuals": 5730.0,
+    "pacs_orgs": 107525.68,
+    "party": 2131.07,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "CHEVRON EMPLOYEES POLITICAL ACTION COMMITTEE - CHEVRON CORPORATION",
+     "amt": 6200.0
+    },
+    {
+     "n": "James Chevron USA, Inc.",
+     "amt": 6200.0
+    },
+    {
+     "n": "Julie Occidental Petroleum Corporation",
+     "amt": 6000.0
+    },
+    {
+     "n": "PNM Responsible Citizens Group",
+     "amt": 5500.0
+    },
+    {
+     "n": "Derek Devon Energy",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Brenda Boatman",
+   "office": "State House",
+   "district": "17",
+   "committee": "Brenda Boatman For HD17",
+   "committee_id": "1124466",
+   "party": "Republican",
+   "total": 12095.68,
+   "n_contrib": 33,
+   "by_type": {
+    "individuals": 5668.0,
+    "pacs_orgs": 3293.89,
+    "party": 3133.79,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "NMHRCC-New Mexico House Republican Campaign Committee",
+     "amt": 1383.79
+    },
+    {
+     "n": "Republican Party of Bernalillo County",
+     "amt": 1000.0
+    },
+    {
+     "n": "Asphalt Pavement PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "San-Bern Federated Republican Women",
+     "amt": 750.0
+    },
+    {
+     "n": "McCleskey Media Strategies",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Marianna A Anaya",
+   "office": "State House",
+   "district": "18",
+   "committee": "Committee to Elect Marianna Anaya",
+   "committee_id": "462172",
+   "party": "Democratic",
+   "total": 145035.91,
+   "n_contrib": 283,
+   "by_type": {
+    "individuals": 122480.5,
+    "pacs_orgs": 21924.33,
+    "party": 631.08,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Justice for NM",
+     "amt": 6000.0
+    },
+    {
+     "n": "Committee on Individual Responsibility",
+     "amt": 3000.0
+    },
+    {
+     "n": "ATTN American Federation of Teachers New Mexico (AFT NM)",
+     "amt": 1500.0
+    },
+    {
+     "n": "Single Space Strategies",
+     "amt": 1402.18
+    },
+    {
+     "n": "Isaiah Sheet Metal, Air, Rail & Transportation Local #49",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Gail Chasey",
+   "office": "State House",
+   "district": "18",
+   "committee": "People for Gail Chasey",
+   "committee_id": "206253",
+   "party": "Democratic",
+   "total": 2110.22,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 2110.22,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Wells Fargo Bank",
+     "amt": 2110.22
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Janelle Anyanonu",
+   "office": "State House",
+   "district": "19",
+   "committee": "Janelle for NM 2026",
+   "committee_id": "462447",
+   "party": "Democratic",
+   "total": 23946.51,
+   "n_contrib": 64,
+   "by_type": {
+    "individuals": 2750.0,
+    "pacs_orgs": 21196.51,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Committee on Individual Responsibility",
+     "amt": 3000.0
+    },
+    {
+     "n": "COPART",
+     "amt": 2500.0
+    },
+    {
+     "n": "Jacqueline Presbyterian Health Plan",
+     "amt": 1500.0
+    },
+    {
+     "n": "AFT New Mexico",
+     "amt": 1500.0
+    },
+    {
+     "n": "Laguna Development Corporation",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Enrique Jesus Cardiel",
+   "office": "State House",
+   "district": "19",
+   "committee": "Committee to Elect Enrique Cardiel",
+   "committee_id": "207478",
+   "party": "No Party/Independent/Declined To Select",
+   "total": 78.05,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 78.05,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Nusenda",
+     "amt": 78.05
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Meredith Anne Dixon",
+   "office": "State House",
+   "district": "20",
+   "committee": "Meredith for New Mexico 2024",
+   "committee_id": "462467",
+   "party": "Democratic",
+   "total": 359651.57,
+   "n_contrib": 579,
+   "by_type": {
+    "individuals": 128160.94,
+    "pacs_orgs": 229597.42,
+    "party": 1893.21,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Devon Energy Production Company",
+     "amt": 12400.0
+    },
+    {
+     "n": "Occidental Petroleum Corporation",
+     "amt": 12200.0
+    },
+    {
+     "n": "PNM Responsible Citizens Group",
+     "amt": 7500.0
+    },
+    {
+     "n": "Permian Resources Operating, LLC",
+     "amt": 7500.0
+    },
+    {
+     "n": "New Mexico Gas Company, Inc",
+     "amt": 7400.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Debra Marie Sarinana",
+   "office": "State House",
+   "district": "21",
+   "committee": "Debbie Sarinana for HD21",
+   "committee_id": "439640",
+   "party": "Democratic",
+   "total": 57578.82,
+   "n_contrib": 132,
+   "by_type": {
+    "individuals": 24615.0,
+    "pacs_orgs": 32211.38,
+    "party": 752.44,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Sandra AFSCME Council 18",
+     "amt": 3000.0
+    },
+    {
+     "n": "JANE FONDA CLIMATE PAC",
+     "amt": 2506.01
+    },
+    {
+     "n": "Presbyterian Insurance Company",
+     "amt": 2000.0
+    },
+    {
+     "n": "NM ASSOC OF REALTORS PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "ATTN American Federation of Teachers New Mexico (AFT NM)",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Robert L Mason",
+   "office": "State House",
+   "district": "21",
+   "committee": "Committee to Elect Bob Mason",
+   "committee_id": "1033005",
+   "party": "Republican",
+   "total": 4727.69,
+   "n_contrib": 30,
+   "by_type": {
+    "individuals": 3361.9,
+    "pacs_orgs": 345.79,
+    "party": 1000.0,
+    "self": 0.0,
+    "other": 20.0
+   },
+   "top_groups": [
+    {
+     "n": "Republican Party of Bernalillo County",
+     "amt": 1000.0
+    },
+    {
+     "n": "New Mexico Home Builders Political Action Fund",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Stefani Lord",
+   "office": "State House",
+   "district": "22",
+   "committee": "(2026) Committee to Elect Stefani Lord",
+   "committee_id": "462946",
+   "party": "Republican",
+   "total": 63790.0,
+   "n_contrib": 92,
+   "by_type": {
+    "individuals": 20130.0,
+    "pacs_orgs": 42500.0,
+    "party": 1000.0,
+    "self": 5.0,
+    "other": 155.0
+   },
+   "top_groups": [
+    {
+     "n": "James Chevron USA, Inc.",
+     "amt": 6200.0
+    },
+    {
+     "n": "ICBA/NM PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "Murphy Petroleum Corp",
+     "amt": 1500.0
+    },
+    {
+     "n": "Chris RAI Services Company",
+     "amt": 1500.0
+    },
+    {
+     "n": "PNM Responsible Citizens Group",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "William Burton Scott",
+   "office": "State House",
+   "district": "22",
+   "committee": "The Bill Scott Initiative",
+   "committee_id": "438497",
+   "party": "Democratic",
+   "total": 19818.65,
+   "n_contrib": 96,
+   "by_type": {
+    "individuals": 5025.92,
+    "pacs_orgs": 13544.57,
+    "party": 1228.16,
+    "self": 0.0,
+    "other": 20.0
+   },
+   "top_groups": [
+    {
+     "n": "Sandra AFSCME Council 18",
+     "amt": 3000.0
+    },
+    {
+     "n": "Meredith for New Mexico",
+     "amt": 2500.0
+    },
+    {
+     "n": "People for Growing Our Economy PAC",
+     "amt": 2100.0
+    },
+    {
+     "n": "The Speaker Fund",
+     "amt": 1728.23
+    },
+    {
+     "n": "Committee to Elect Javier Martinez",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Zachary Withers",
+   "office": "State House",
+   "district": "22",
+   "committee": "Committee to elect Zach Withers to NM District 22",
+   "committee_id": "526956",
+   "party": "No Party/Independent/Declined To Select",
+   "total": 11830.25,
+   "n_contrib": 61,
+   "by_type": {
+    "individuals": 11170.25,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 660.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Alan T Martinez",
+   "office": "State House",
+   "district": "23",
+   "committee": "Committee to Elect Alan Martinez",
+   "committee_id": "440368",
+   "party": "Republican",
+   "total": 141728.2,
+   "n_contrib": 112,
+   "by_type": {
+    "individuals": 11278.2,
+    "pacs_orgs": 130250.0,
+    "party": 200.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "James Chevron USA, Inc.",
+     "amt": 12400.0
+    },
+    {
+     "n": "John Permian Resources",
+     "amt": 10000.0
+    },
+    {
+     "n": "PMI US Corporate Services",
+     "amt": 6200.0
+    },
+    {
+     "n": "Derek Devon Energy",
+     "amt": 6200.0
+    },
+    {
+     "n": "Julie Occidental Petroleum Corporation",
+     "amt": 6000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Elise Falanga Taylor",
+   "office": "State House",
+   "district": "23",
+   "committee": "Elise for New Mexico",
+   "committee_id": "1036284",
+   "party": "Democratic",
+   "total": 65289.88,
+   "n_contrib": 198,
+   "by_type": {
+    "individuals": 20682.9,
+    "pacs_orgs": 38642.81,
+    "party": 4981.55,
+    "self": 822.62,
+    "other": 160.0
+   },
+   "top_groups": [
+    {
+     "n": "The Speaker Fund",
+     "amt": 29802.81
+    },
+    {
+     "n": "Democratic Party of Sandoval County",
+     "amt": 2700.0
+    },
+    {
+     "n": "New Mexico House Democratic Campaign Committee",
+     "amt": 2281.55
+    },
+    {
+     "n": "AFT New Mexico Public Education Proud",
+     "amt": 1000.0
+    },
+    {
+     "n": "Sheet Metal Workers Local 49",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Matthew Herman",
+   "office": "State House",
+   "district": "23",
+   "committee": "Matt for NM",
+   "committee_id": "1125262",
+   "party": "Democratic",
+   "total": 6605.0,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 405.0,
+    "pacs_orgs": 6200.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Committee to Elect Javier Martinez",
+     "amt": 6200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Elizabeth Thomson",
+   "office": "State House",
+   "district": "24",
+   "committee": "Committee to Elect Elizabeth Thomson 2026",
+   "committee_id": "462436",
+   "party": "Democratic",
+   "total": 115636.64,
+   "n_contrib": 130,
+   "by_type": {
+    "individuals": 61285.0,
+    "pacs_orgs": 51850.0,
+    "party": 2501.64,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Justice for NM",
+     "amt": 12000.0
+    },
+    {
+     "n": "The Speaker Fund",
+     "amt": 6200.0
+    },
+    {
+     "n": "COIR (Committee on Individual Responsibility)",
+     "amt": 6000.0
+    },
+    {
+     "n": "Presbyterian Insurance Company",
+     "amt": 5000.0
+    },
+    {
+     "n": "Presbyterian",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Frankie McQuerry",
+   "office": "State House",
+   "district": "24",
+   "committee": "Frankie McQuerry for New Mexico State Representative District 24",
+   "committee_id": "1036465",
+   "party": "Democratic",
+   "total": 5735.0,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 5735.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Cristina Parajon",
+   "office": "State House",
+   "district": "25",
+   "committee": "Parajon for New Mexico",
+   "committee_id": "439506",
+   "party": "Democratic",
+   "total": 59358.26,
+   "n_contrib": 200,
+   "by_type": {
+    "individuals": 18400.0,
+    "pacs_orgs": 39526.21,
+    "party": 1432.05,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Pattern Energy Group LP",
+     "amt": 6200.0
+    },
+    {
+     "n": "Airbnb, Inc.",
+     "amt": 2500.0
+    },
+    {
+     "n": "New Mexico Home Builders Political Action Fund",
+     "amt": 2500.0
+    },
+    {
+     "n": "Justice for NM",
+     "amt": 2000.0
+    },
+    {
+     "n": "Michael Everytown for Gun Safety Action Fund",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Denis Litvinenko",
+   "office": "State House",
+   "district": "25",
+   "committee": "DENIS LITVINENKO CANDIDATE",
+   "committee_id": "1036460",
+   "party": "Republican",
+   "total": 1210.0,
+   "n_contrib": 8,
+   "by_type": {
+    "individuals": 160.0,
+    "pacs_orgs": 50.0,
+    "party": 1000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Republican Party of Bernalillo County",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Eleanor Chavez",
+   "office": "State House",
+   "district": "26",
+   "committee": "Eleanor Chavez for HD 26",
+   "committee_id": "462890",
+   "party": "Democratic",
+   "total": 35751.57,
+   "n_contrib": 111,
+   "by_type": {
+    "individuals": 9205.0,
+    "pacs_orgs": 25278.82,
+    "party": 967.75,
+    "self": 0.0,
+    "other": 300.0
+   },
+   "top_groups": [
+    {
+     "n": "Justice for NM",
+     "amt": 6000.0
+    },
+    {
+     "n": "COIR Committee on Individual Responsibility PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "Jane Fonda Climate PAC",
+     "amt": 2506.01
+    },
+    {
+     "n": "Sheet Metal Workers Local Union 49",
+     "amt": 2000.0
+    },
+    {
+     "n": "Presbyterian Insurance Company (PAC)",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Corey Rubin Zimmerman",
+   "office": "State House",
+   "district": "26",
+   "committee": "Corey 4 NM",
+   "committee_id": "1036123",
+   "party": "Republican",
+   "total": 5820.0,
+   "n_contrib": 21,
+   "by_type": {
+    "individuals": 4770.0,
+    "pacs_orgs": 50.0,
+    "party": 1000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Republican Party of Bernalillo County",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Abby Christine Foster",
+   "office": "State House",
+   "district": "27",
+   "committee": "Friends of Abby Foster",
+   "committee_id": "1034178",
+   "party": "Democratic",
+   "total": 211768.05,
+   "n_contrib": 348,
+   "by_type": {
+    "individuals": 118929.03,
+    "pacs_orgs": 89985.62,
+    "party": 2853.4,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "The Speaker Fund",
+     "amt": 17024.49
+    },
+    {
+     "n": "Justice for NM",
+     "amt": 6000.0
+    },
+    {
+     "n": "AFSCME Working Families Fund",
+     "amt": 6000.0
+    },
+    {
+     "n": "Planned Parenthood Votes New Mexico Coordinated Committee",
+     "amt": 5233.02
+    },
+    {
+     "n": "Dayan 'Day' Hochman-Vigil",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Marian Matthews",
+   "office": "State House",
+   "district": "27",
+   "committee": "Marian Matthews for HD 27 2024",
+   "committee_id": "462432",
+   "party": "Democratic",
+   "total": 130521.16,
+   "n_contrib": 146,
+   "by_type": {
+    "individuals": 23360.0,
+    "pacs_orgs": 106724.27,
+    "party": 436.89,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "50Can Action Fund Inc",
+     "amt": 6200.0
+    },
+    {
+     "n": "IBEW PAC VOLUNTARY FUND",
+     "amt": 6200.0
+    },
+    {
+     "n": "The Speaker Fund",
+     "amt": 5086.42
+    },
+    {
+     "n": "Hospital Services Corporation",
+     "amt": 5000.0
+    },
+    {
+     "n": "New Mexico Medical Political Action Committee",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jahnelle Garcia",
+   "office": "State House",
+   "district": "27",
+   "committee": "Committee to Elect Jahnelle",
+   "committee_id": "1036532",
+   "party": "Republican",
+   "total": 107638.53,
+   "n_contrib": 190,
+   "by_type": {
+    "individuals": 36869.78,
+    "pacs_orgs": 67493.12,
+    "party": 3095.63,
+    "self": 0.0,
+    "other": 180.0
+   },
+   "top_groups": [
+    {
+     "n": "Unfiltered Strategies LLC",
+     "amt": 9300.0
+    },
+    {
+     "n": "Jalapeno Corporation",
+     "amt": 7500.0
+    },
+    {
+     "n": "RGL Investments LLC",
+     "amt": 6200.0
+    },
+    {
+     "n": "THI of Balltimore, Inc.",
+     "amt": 6200.0
+    },
+    {
+     "n": "Committee to elect Rebecca Dow",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Robert S. Godshall",
+   "office": "State House",
+   "district": "27",
+   "committee": "Godshall For District 27",
+   "committee_id": "206059",
+   "party": "Republican",
+   "total": 7505.0,
+   "n_contrib": 10,
+   "by_type": {
+    "individuals": 2000.0,
+    "pacs_orgs": 5000.0,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 5.0
+   },
+   "top_groups": [
+    {
+     "n": "Republican Party of Bernalillo County",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Pamelya Herndon",
+   "office": "State House",
+   "district": "28",
+   "committee": "HerndonforNM 2024",
+   "committee_id": "462405",
+   "party": "Democratic",
+   "total": 121404.78,
+   "n_contrib": 354,
+   "by_type": {
+    "individuals": 59577.5,
+    "pacs_orgs": 60195.96,
+    "party": 1456.32,
+    "self": 0.0,
+    "other": 175.0
+   },
+   "top_groups": [
+    {
+     "n": "Justice for NM",
+     "amt": 6000.0
+    },
+    {
+     "n": "Occidental Petroleum Corporation",
+     "amt": 6000.0
+    },
+    {
+     "n": "Sandra AFSCME Council 18",
+     "amt": 4000.0
+    },
+    {
+     "n": "Committee on Individual Responsibility",
+     "amt": 3000.0
+    },
+    {
+     "n": "New Mexico Wild Action Fund",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Brenda Olson",
+   "office": "State House",
+   "district": "28",
+   "committee": "Committee To Elect Brenda Olson",
+   "committee_id": "1035526",
+   "party": "Republican",
+   "total": 14102.21,
+   "n_contrib": 54,
+   "by_type": {
+    "individuals": 8275.66,
+    "pacs_orgs": 4176.14,
+    "party": 1000.0,
+    "self": 0.0,
+    "other": 650.41
+   },
+   "top_groups": [
+    {
+     "n": "Republican Party of Bernalillo County",
+     "amt": 1000.0
+    },
+    {
+     "n": "Brew Lab 101 Beer & Cider Co.",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Marcie Marie May",
+   "office": "State House",
+   "district": "28",
+   "committee": "Committee to Elect Marcie M May",
+   "committee_id": "476220",
+   "party": "Republican",
+   "total": 38.58,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 38.58,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Joy I. Garratt",
+   "office": "State House",
+   "district": "29",
+   "committee": "Committee to Elect Joy Garratt",
+   "committee_id": "462440",
+   "party": "Democratic",
+   "total": 139999.89,
+   "n_contrib": 365,
+   "by_type": {
+    "individuals": 50859.26,
+    "pacs_orgs": 85275.17,
+    "party": 3762.15,
+    "self": 103.31,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Public Charter School Action Fund",
+     "amt": 6200.0
+    },
+    {
+     "n": "AFT New Mexico",
+     "amt": 5000.0
+    },
+    {
+     "n": "Plumbers & Steamfitters, UA Local Union No. 412",
+     "amt": 5000.0
+    },
+    {
+     "n": "50CAN Action Fund, Inc.",
+     "amt": 5000.0
+    },
+    {
+     "n": "AFSCME",
+     "amt": 4000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Carolyn Stith",
+   "office": "State House",
+   "district": "29",
+   "committee": "Committee to Elect Carolyn Stith",
+   "committee_id": "1036199",
+   "party": "Republican",
+   "total": 8420.47,
+   "n_contrib": 31,
+   "by_type": {
+    "individuals": 3995.47,
+    "pacs_orgs": 1250.0,
+    "party": 500.0,
+    "self": 2575.0,
+    "other": 100.0
+   },
+   "top_groups": [
+    {
+     "n": "Republican Party of Bernalillo County",
+     "amt": 500.0
+    },
+    {
+     "n": "Committee to Elect Rebecca Dow",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Elizabeth Diane Torres-Velásquez",
+   "office": "State House",
+   "district": "30",
+   "committee": "Committee to Elect Elizabeth Diane Torres-Velasquez",
+   "committee_id": "476250",
+   "party": "Democratic",
+   "total": 91279.3,
+   "n_contrib": 207,
+   "by_type": {
+    "individuals": 23607.0,
+    "pacs_orgs": 56143.15,
+    "party": 6529.15,
+    "self": 5000.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Sandra AFSCME Council 18",
+     "amt": 8000.0
+    },
+    {
+     "n": "New Mexico House Democratic Campaign Committee",
+     "amt": 6529.15
+    },
+    {
+     "n": "AFT New Mexico",
+     "amt": 5000.0
+    },
+    {
+     "n": "Albuquerque Teachers Federation Committee on Political Education",
+     "amt": 5000.0
+    },
+    {
+     "n": "Planned Parenthood Votes New Mexico Coordinated Committee",
+     "amt": 3133.04
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Veronica Nadine Mireles",
+   "office": "State House",
+   "district": "30",
+   "committee": "Committee to Elect Vero",
+   "committee_id": "1035902",
+   "party": "Democratic",
+   "total": 71563.47,
+   "n_contrib": 71,
+   "by_type": {
+    "individuals": 18064.19,
+    "pacs_orgs": 53499.28,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "50CAN Action Fund, Inc.",
+     "amt": 6200.0
+    },
+    {
+     "n": "New Mexico Health Care Association PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "Permian Resources",
+     "amt": 5000.0
+    },
+    {
+     "n": "Riley Permian Operating Company LLC",
+     "amt": 5000.0
+    },
+    {
+     "n": "Devon Energy Production Company, L.P.",
+     "amt": 3100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JERRY L TRUJILLO",
+   "office": "State House",
+   "district": "30",
+   "committee": "Trujillo4NM30",
+   "committee_id": "1035615",
+   "party": "Republican",
+   "total": 43584.91,
+   "n_contrib": 161,
+   "by_type": {
+    "individuals": 25847.87,
+    "pacs_orgs": 13921.9,
+    "party": 1000.0,
+    "self": 2815.14,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Jalapeno Corporation",
+     "amt": 4000.0
+    },
+    {
+     "n": "Associated Contractors of New Mexico PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Beehives Homes",
+     "amt": 1041.98
+    },
+    {
+     "n": "Republican Party of Bernalillo County",
+     "amt": 1000.0
+    },
+    {
+     "n": "New Mexico Firearms Industry Association",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Corinne Teller Barraza",
+   "office": "State House",
+   "district": "30",
+   "committee": "Committee to Elect Corinne Teller Barraza",
+   "committee_id": "856998",
+   "party": "Republican",
+   "total": 4283.36,
+   "n_contrib": 21,
+   "by_type": {
+    "individuals": 1977.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 2306.36,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Lisa K Curtis",
+   "office": "State House",
+   "district": "31",
+   "committee": "Lisa Curtis for Change",
+   "committee_id": "1124489",
+   "party": "Democratic",
+   "total": 672405.0,
+   "n_contrib": 466,
+   "by_type": {
+    "individuals": 335771.32,
+    "pacs_orgs": 178540.47,
+    "party": 1893.21,
+    "self": 156200.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "The Speaker Fund",
+     "amt": 48464.08
+    },
+    {
+     "n": "Turquoise PAC",
+     "amt": 6200.0
+    },
+    {
+     "n": "Curtis & Co Law Firm",
+     "amt": 6200.0
+    },
+    {
+     "n": "AFSCME",
+     "amt": 6000.0
+    },
+    {
+     "n": "Justice for NM",
+     "amt": 6000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Nicole Chavez",
+   "office": "State House",
+   "district": "31",
+   "committee": "Nicole Chavez for New Mexico",
+   "committee_id": "476366",
+   "party": "Republican",
+   "total": 455725.28,
+   "n_contrib": 348,
+   "by_type": {
+    "individuals": 102979.2,
+    "pacs_orgs": 248750.0,
+    "party": 102976.08,
+    "self": 1000.0,
+    "other": 20.0
+   },
+   "top_groups": [
+    {
+     "n": "NMHRCC-New Mexico House Republican Campaign Committee",
+     "amt": 95776.08
+    },
+    {
+     "n": "Chevron",
+     "amt": 12400.0
+    },
+    {
+     "n": "devon",
+     "amt": 12400.0
+    },
+    {
+     "n": "Hospital Services Corporation",
+     "amt": 8500.0
+    },
+    {
+     "n": "Associated Contractors of New Mexico",
+     "amt": 6500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Ryan Anselm Braid",
+   "office": "State House",
+   "district": "31",
+   "committee": "Braid for House",
+   "committee_id": "1036304",
+   "party": "Democratic",
+   "total": 1334.0,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 445.65,
+    "party": 388.35,
+    "self": 500.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "The Speaker Fund",
+     "amt": 445.65
+    },
+    {
+     "n": "New Mexico House Democratic Campaign Committee",
+     "amt": 388.35
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jenifer Marie Jones",
+   "office": "State House",
+   "district": "32",
+   "committee": "(2026) Committee to Elect Jenifer Marie Jones)",
+   "committee_id": "462533",
+   "party": "Republican",
+   "total": 151717.55,
+   "n_contrib": 98,
+   "by_type": {
+    "individuals": 22522.19,
+    "pacs_orgs": 121400.0,
+    "party": 0.0,
+    "self": 7705.36,
+    "other": 90.0
+   },
+   "top_groups": [
+    {
+     "n": "Chevron, USA, Inc",
+     "amt": 12400.0
+    },
+    {
+     "n": "OXY PETROLEUM CORPORATION",
+     "amt": 6000.0
+    },
+    {
+     "n": "PMI US CORPORATE SERVICES",
+     "amt": 5000.0
+    },
+    {
+     "n": "JALEPENO CORPORATION",
+     "amt": 5000.0
+    },
+    {
+     "n": "New Mexico Medical Political Action Committee",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Laura Mairel Parra",
+   "office": "State House",
+   "district": "32",
+   "committee": "Laura Parra For State Rep",
+   "committee_id": "1037846",
+   "party": "Democratic",
+   "total": 33257.95,
+   "n_contrib": 101,
+   "by_type": {
+    "individuals": 14698.65,
+    "pacs_orgs": 18024.59,
+    "party": 509.71,
+    "self": 25.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "AFSCME",
+     "amt": 6000.0
+    },
+    {
+     "n": "The Speaker Fund",
+     "amt": 2141.12
+    },
+    {
+     "n": "AFT NEW MEXICO- PUBLIC EDUCATION PROUD",
+     "amt": 2000.0
+    },
+    {
+     "n": "RAYMUNDO ARA, CAMPAIGN ACCOUNT",
+     "amt": 2000.0
+    },
+    {
+     "n": "SEMILLA ACTION",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Micaela Lara Cadena",
+   "office": "State House",
+   "district": "33",
+   "committee": "Committee to Elect Micaela Lara Cadena",
+   "committee_id": "462431",
+   "party": "Democratic",
+   "total": 95658.74,
+   "n_contrib": 163,
+   "by_type": {
+    "individuals": 17952.0,
+    "pacs_orgs": 72767.72,
+    "party": 2492.5,
+    "self": 2446.52,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "PMI US Corporate Services",
+     "amt": 6200.0
+    },
+    {
+     "n": "New Mexico Health Care Association",
+     "amt": 5000.0
+    },
+    {
+     "n": "The Speaker Fund",
+     "amt": 4154.11
+    },
+    {
+     "n": "Hospital Services Corporation",
+     "amt": 3500.0
+    },
+    {
+     "n": "Presbyterian Health Plan",
+     "amt": 3000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Enrique Kiki Vigil",
+   "office": "State House",
+   "district": "33",
+   "committee": "COMMITTEE TO ELECT KIKI VIGIL FOR STATE REPRESENTATIVE",
+   "committee_id": "1036288",
+   "party": "Republican",
+   "total": 60607.63,
+   "n_contrib": 116,
+   "by_type": {
+    "individuals": 33262.63,
+    "pacs_orgs": 26925.0,
+    "party": 0.0,
+    "self": 220.0,
+    "other": 200.0
+   },
+   "top_groups": [
+    {
+     "n": "Committee to Elect Rebecca Dow",
+     "amt": 4000.0
+    },
+    {
+     "n": "Gail L Armstrong State Representative",
+     "amt": 4000.0
+    },
+    {
+     "n": "Royal Jones Trucking",
+     "amt": 3000.0
+    },
+    {
+     "n": "Jalapeno Corporation",
+     "amt": 2500.0
+    },
+    {
+     "n": "Rezolex, LTD. CO.",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Ramona J Martinez",
+   "office": "State House",
+   "district": "33",
+   "committee": "Committee to Elect Ramona J. Martinez",
+   "committee_id": "438780",
+   "party": "Democratic",
+   "total": 33725.0,
+   "n_contrib": 51,
+   "by_type": {
+    "individuals": 24675.0,
+    "pacs_orgs": 7950.0,
+    "party": 0.0,
+    "self": 600.0,
+    "other": 500.0
+   },
+   "top_groups": [
+    {
+     "n": "Building A Stronger New Mexico",
+     "amt": 2200.0
+    },
+    {
+     "n": "New Mexico Restaurant Association",
+     "amt": 1000.0
+    },
+    {
+     "n": "Bowlin Travel Centers Inc",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Raymundo Lara",
+   "office": "State House",
+   "district": "34",
+   "committee": "Committee to Elect Ray Lara 2024",
+   "committee_id": "462399",
+   "party": "Democratic",
+   "total": 131031.5,
+   "n_contrib": 85,
+   "by_type": {
+    "individuals": 5950.0,
+    "pacs_orgs": 124103.35,
+    "party": 728.15,
+    "self": 0.0,
+    "other": 250.0
+   },
+   "top_groups": [
+    {
+     "n": "James Chevron USA, Inc.",
+     "amt": 12400.0
+    },
+    {
+     "n": "Sunland Park Racetrack & Casino",
+     "amt": 6500.0
+    },
+    {
+     "n": "50CAN Action Fund, Inc.",
+     "amt": 6200.0
+    },
+    {
+     "n": "El Paso Electric Company Employee PAC",
+     "amt": 6200.0
+    },
+    {
+     "n": "Evann PMI US Corporate Services Inc. and Affi liates",
+     "amt": 6200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Juan A Fuentes",
+   "office": "State House",
+   "district": "34",
+   "committee": "Committee to Elect Juan A. Fuentes 2026",
+   "committee_id": "1036624",
+   "party": "Democratic",
+   "total": 5600.0,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 5600.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Angelica Rubio",
+   "office": "State House",
+   "district": "35",
+   "committee": "Committee to Elect Angelica Rubio",
+   "committee_id": "462484",
+   "party": "Democratic",
+   "total": 13095.66,
+   "n_contrib": 61,
+   "by_type": {
+    "individuals": 3125.0,
+    "pacs_orgs": 9970.66,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Justice for New Mexico",
+     "amt": 6000.0
+    },
+    {
+     "n": "Sheet metal Workers' L.U. 49",
+     "amt": 2000.0
+    },
+    {
+     "n": "NEA New Mexico Education PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Maria Western Resource Advocates",
+     "amt": 500.0
+    },
+    {
+     "n": "Ft. Sill Apache Tribe",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Nathan Small",
+   "office": "State House",
+   "district": "36",
+   "committee": "Nathan Small for State House 2024",
+   "committee_id": "462424",
+   "party": "Democratic",
+   "total": 454747.87,
+   "n_contrib": 484,
+   "by_type": {
+    "individuals": 122423.56,
+    "pacs_orgs": 301939.67,
+    "party": 194.18,
+    "self": 30190.46,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "The Speaker Fund",
+     "amt": 45501.0
+    },
+    {
+     "n": "Chevron",
+     "amt": 12400.0
+    },
+    {
+     "n": "IBEW PAC",
+     "amt": 12400.0
+    },
+    {
+     "n": "AFSCME",
+     "amt": 12000.0
+    },
+    {
+     "n": "Permian Resources Operating, LLC",
+     "amt": 7500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Julia E Ruiz",
+   "office": "State House",
+   "district": "36",
+   "committee": "Campaign to Elect Julia Ruiz",
+   "committee_id": "1034676",
+   "party": "Republican",
+   "total": 99956.96,
+   "n_contrib": 113,
+   "by_type": {
+    "individuals": 26109.25,
+    "pacs_orgs": 25550.0,
+    "party": 47765.71,
+    "self": 0.0,
+    "other": 532.0
+   },
+   "top_groups": [
+    {
+     "n": "NMHRCC-New Mexico House Republican Campaign Committee",
+     "amt": 45265.71
+    },
+    {
+     "n": "Jalapeno Corporation",
+     "amt": 5000.0
+    },
+    {
+     "n": "Republican Party of San Juan County",
+     "amt": 2000.0
+    },
+    {
+     "n": "Associated Contractors of New Mexico",
+     "amt": 1000.0
+    },
+    {
+     "n": "RAI Services Company",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Lori A Martinez",
+   "office": "State House",
+   "district": "37",
+   "committee": "Committee to Elect Lori Martinez",
+   "committee_id": "1036066",
+   "party": "Democratic",
+   "total": 126984.02,
+   "n_contrib": 325,
+   "by_type": {
+    "individuals": 57919.62,
+    "pacs_orgs": 67838.67,
+    "party": 1225.73,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Joanne Ferrary for State Representative District 37",
+     "amt": 6700.0
+    },
+    {
+     "n": "Committee to Elect Javier Martinez",
+     "amt": 6200.0
+    },
+    {
+     "n": "Justice for NM",
+     "amt": 6000.0
+    },
+    {
+     "n": "Enchantment PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "A New Day For New Mexico",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Isabella Solis",
+   "office": "State House",
+   "district": "37",
+   "committee": "Isabella Solis for NM",
+   "committee_id": "1036086",
+   "party": "Republican",
+   "total": 104273.13,
+   "n_contrib": 310,
+   "by_type": {
+    "individuals": 51100.93,
+    "pacs_orgs": 50400.0,
+    "party": 1000.0,
+    "self": 25.0,
+    "other": 1747.2
+   },
+   "top_groups": [
+    {
+     "n": "Jalapeno Corporation",
+     "amt": 8000.0
+    },
+    {
+     "n": "Royal Jones Trucking",
+     "amt": 3000.0
+    },
+    {
+     "n": "Affordable Energy PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "Committee to Elect Larry Scott",
+     "amt": 2000.0
+    },
+    {
+     "n": "Biad Chili LTD. Co.-Leasburg",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Matilda McCarthy Villalobos",
+   "office": "State House",
+   "district": "37",
+   "committee": "Committee to Elect Matilda Villalobos",
+   "committee_id": "1034704",
+   "party": "Democratic",
+   "total": 102627.77,
+   "n_contrib": 224,
+   "by_type": {
+    "individuals": 36346.0,
+    "pacs_orgs": 63925.81,
+    "party": 0.0,
+    "self": 2025.96,
+    "other": 330.0
+   },
+   "top_groups": [
+    {
+     "n": "Stahmanns Inc.",
+     "amt": 6200.0
+    },
+    {
+     "n": "50CAN Action Fund, Inc.",
+     "amt": 6200.0
+    },
+    {
+     "n": "AFSCME-NM",
+     "amt": 6000.0
+    },
+    {
+     "n": "New Mexico Health Care Association PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "Andrea New Mexico Hospital Association",
+     "amt": 4000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Joanne J. Ferrary",
+   "office": "State House",
+   "district": "37",
+   "committee": "Joanne Ferrary for NM House 37 2024",
+   "committee_id": "462459",
+   "party": "Democratic",
+   "total": 13539.0,
+   "n_contrib": 34,
+   "by_type": {
+    "individuals": 8039.0,
+    "pacs_orgs": 5500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "New Mexico Trial Lawyers Association",
+     "amt": 3000.0
+    },
+    {
+     "n": "Presbyterian Health Plan",
+     "amt": 1000.0
+    },
+    {
+     "n": "Jennifer Fort Sill Chiricahua Warm Springs Apache Tribe",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Rebecca Dow",
+   "office": "State House",
+   "district": "38",
+   "committee": "Committee to Elect Rebecca Dow",
+   "committee_id": "462785",
+   "party": "Republican",
+   "total": 362541.55,
+   "n_contrib": 403,
+   "by_type": {
+    "individuals": 123371.29,
+    "pacs_orgs": 225372.4,
+    "party": 7817.86,
+    "self": 950.0,
+    "other": 5030.0
+   },
+   "top_groups": [
+    {
+     "n": "James Chevron USA, Inc.",
+     "amt": 12400.0
+    },
+    {
+     "n": "Nicole New Mexico Gas Company",
+     "amt": 11200.0
+    },
+    {
+     "n": "Associated Contractors of New Mexico",
+     "amt": 8000.0
+    },
+    {
+     "n": "PMI US CORP SERVICES",
+     "amt": 6200.0
+    },
+    {
+     "n": "Derek Devon Energy",
+     "amt": 6200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "David LeMone Mooney",
+   "office": "State House",
+   "district": "38",
+   "committee": "Mooney for NM",
+   "committee_id": "1039144",
+   "party": "Democratic",
+   "total": 281444.22,
+   "n_contrib": 338,
+   "by_type": {
+    "individuals": 41031.34,
+    "pacs_orgs": 229010.49,
+    "party": 6879.61,
+    "self": 4472.78,
+    "other": 50.0
+   },
+   "top_groups": [
+    {
+     "n": "The Speaker Fund",
+     "amt": 101419.51
+    },
+    {
+     "n": "New Mexico House Democratic Campaign Committee",
+     "amt": 6879.61
+    },
+    {
+     "n": "People for Growing Our Economy PAC",
+     "amt": 6200.0
+    },
+    {
+     "n": "Ocotillo Leadership PAC",
+     "amt": 6200.0
+    },
+    {
+     "n": "NM Women Lead Together for Change",
+     "amt": 6200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Raul S Turrieta",
+   "office": "State House",
+   "district": "39",
+   "committee": "Raul Turrieta for NM",
+   "committee_id": "1036048",
+   "party": "Democratic",
+   "total": 408653.48,
+   "n_contrib": 583,
+   "by_type": {
+    "individuals": 68283.74,
+    "pacs_orgs": 335152.26,
+    "party": 4417.48,
+    "self": 600.0,
+    "other": 200.0
+   },
+   "top_groups": [
+    {
+     "n": "The Speaker Fund",
+     "amt": 110882.45
+    },
+    {
+     "n": "Dayan 'Day' Hochman-Vigil",
+     "amt": 11200.0
+    },
+    {
+     "n": "Saddle PAC",
+     "amt": 11200.0
+    },
+    {
+     "n": "IBEW PAC",
+     "amt": 6200.0
+    },
+    {
+     "n": "NM Women Lead Together for Change",
+     "amt": 6200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Luis M Terrazas",
+   "office": "State House",
+   "district": "39",
+   "committee": "Committee to Elect Luis Terrazas",
+   "committee_id": "461837",
+   "party": "Republican",
+   "total": 236595.73,
+   "n_contrib": 246,
+   "by_type": {
+    "individuals": 42500.0,
+    "pacs_orgs": 182305.73,
+    "party": 11700.0,
+    "self": 90.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "James Chevron USA, Inc.",
+     "amt": 12400.0
+    },
+    {
+     "n": "Derek Devon Energy",
+     "amt": 9300.0
+    },
+    {
+     "n": "Republican Party of Grant County",
+     "amt": 9200.0
+    },
+    {
+     "n": "Evann PMI US Corporate Services Inc. and Affi liates",
+     "amt": 6600.0
+    },
+    {
+     "n": "Julie Occidental Petroleum Corporation",
+     "amt": 6000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Gilbert Diaz Guadiana",
+   "office": "State House",
+   "district": "39",
+   "committee": "Committee to Elect Gilbert Guadiana County Commission District 2",
+   "committee_id": "1037880",
+   "party": "Democratic",
+   "total": 1178.6,
+   "n_contrib": 7,
+   "by_type": {
+    "individuals": 536.0,
+    "pacs_orgs": 242.6,
+    "party": 0.0,
+    "self": 400.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Gilbert Diaz Guadiana",
+   "office": "State House",
+   "district": "39",
+   "committee": "N/A",
+   "committee_id": "1016006",
+   "party": "Democratic",
+   "total": 177.64,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 177.64,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Joseph L Sanchez",
+   "office": "State House",
+   "district": "40",
+   "committee": "Joseph Sanchez for New Mexico",
+   "committee_id": "462898",
+   "party": "Democratic",
+   "total": 290653.51,
+   "n_contrib": 208,
+   "by_type": {
+    "individuals": 32657.0,
+    "pacs_orgs": 255705.24,
+    "party": 2291.27,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "James Chevron USA, Inc.",
+     "amt": 12400.0
+    },
+    {
+     "n": "Evann PMI US Corporate Services Inc. and Affi liates",
+     "amt": 12400.0
+    },
+    {
+     "n": "Derek Devon Energy",
+     "amt": 12400.0
+    },
+    {
+     "n": "John Permian Resources",
+     "amt": 10000.0
+    },
+    {
+     "n": "Sandra AFSCME Council 18",
+     "amt": 8000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Nancy Jane Wright",
+   "office": "State House",
+   "district": "40",
+   "committee": "Committee to Elect Nancy Wright for Northern New Mexico",
+   "committee_id": "857574",
+   "party": "Democratic",
+   "total": 29910.0,
+   "n_contrib": 102,
+   "by_type": {
+    "individuals": 23710.0,
+    "pacs_orgs": 6000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 200.0
+   },
+   "top_groups": [
+    {
+     "n": "NEMPAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Conservation Voters New Mexico Action Fund",
+     "amt": 1500.0
+    },
+    {
+     "n": "NM Indivisible United Pac",
+     "amt": 1000.0
+    },
+    {
+     "n": "AFT New Mexico - Public Education Proud",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Yolanda R. Jaramillo",
+   "office": "State House",
+   "district": "41",
+   "committee": "Committee to Elect Yolanda Jaramillo",
+   "committee_id": "1035972",
+   "party": "Democratic",
+   "total": 130144.04,
+   "n_contrib": 285,
+   "by_type": {
+    "individuals": 41185.27,
+    "pacs_orgs": 88958.77,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Justice for NM",
+     "amt": 12000.0
+    },
+    {
+     "n": "IBEW PAC Voluntary Fund",
+     "amt": 6200.0
+    },
+    {
+     "n": "Sandra AFSCME Council 18",
+     "amt": 6000.0
+    },
+    {
+     "n": "Mark New Mexico Wild Action Fund",
+     "amt": 5000.0
+    },
+    {
+     "n": "ATTN American Federation of Teachers New Mexico (AFT NM)",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Debbie A Rodella",
+   "office": "State House",
+   "district": "41",
+   "committee": "Debbie Rodella for NM 41",
+   "committee_id": "1036687",
+   "party": "Democratic",
+   "total": 120377.0,
+   "n_contrib": 105,
+   "by_type": {
+    "individuals": 25127.8,
+    "pacs_orgs": 94999.2,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 250.0
+   },
+   "top_groups": [
+    {
+     "n": "Associated Contractors of New Mexico",
+     "amt": 6200.0
+    },
+    {
+     "n": "Devon Energy Production Co.",
+     "amt": 6200.0
+    },
+    {
+     "n": "Jalapeño Corporation",
+     "amt": 6000.0
+    },
+    {
+     "n": "Permian Resources",
+     "amt": 5000.0
+    },
+    {
+     "n": "Riley Permian Operating Co., LLC",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Susan K Herrera",
+   "office": "State House",
+   "district": "41",
+   "committee": "Working Families For Susan Herrera",
+   "committee_id": "476453",
+   "party": "Democratic",
+   "total": 11670.81,
+   "n_contrib": 22,
+   "by_type": {
+    "individuals": 230.0,
+    "pacs_orgs": 11050.0,
+    "party": 0.0,
+    "self": 390.81,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "James Chevron USA, Inc.",
+     "amt": 6200.0
+    },
+    {
+     "n": "Jacqueline Presbyterian Health Plan",
+     "amt": 2500.0
+    },
+    {
+     "n": "Miguel Altria Client Services LLC",
+     "amt": 500.0
+    },
+    {
+     "n": "NM ASSOC OF REALTORS PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "April Verizon Americas Inc.",
+     "amt": 350.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Debbie A. Rodella",
+   "office": "State House",
+   "district": "41",
+   "committee": "Candidate Campaign Committee –  Debbie A. Rodella,",
+   "committee_id": "1495",
+   "party": "Democratic",
+   "total": 12.63,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 12.63,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Kristina Ortez",
+   "office": "State House",
+   "district": "42",
+   "committee": "Ortez for NM",
+   "committee_id": "478402",
+   "party": "Democratic",
+   "total": 39290.6,
+   "n_contrib": 58,
+   "by_type": {
+    "individuals": 4840.0,
+    "pacs_orgs": 34450.6,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "New Mexico Gas Company",
+     "amt": 12400.0
+    },
+    {
+     "n": "Devon",
+     "amt": 3100.0
+    },
+    {
+     "n": "Public Charter School Action Fund",
+     "amt": 3000.0
+    },
+    {
+     "n": "Mewbourne Oil Company",
+     "amt": 2500.0
+    },
+    {
+     "n": "WRA Action Fund",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Christine Chandler",
+   "office": "State House",
+   "district": "43",
+   "committee": "Friends for Christine",
+   "committee_id": "435416",
+   "party": "Democratic",
+   "total": 124115.35,
+   "n_contrib": 168,
+   "by_type": {
+    "individuals": 13130.0,
+    "pacs_orgs": 110815.44,
+    "party": 169.91,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "PRESBYTERIAN HEALTH PLAN",
+     "amt": 12400.0
+    },
+    {
+     "n": "NextEra Energy Resources LLC",
+     "amt": 7500.0
+    },
+    {
+     "n": "New Mexico Gas Company",
+     "amt": 6200.0
+    },
+    {
+     "n": "Committee on Individual responsibility",
+     "amt": 6000.0
+    },
+    {
+     "n": "Permian Resources",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kathleen Cates",
+   "office": "State House",
+   "district": "44",
+   "committee": "Vote for Kathleen",
+   "committee_id": "462466",
+   "party": "Democratic",
+   "total": 254165.06,
+   "n_contrib": 658,
+   "by_type": {
+    "individuals": 105796.71,
+    "pacs_orgs": 138653.63,
+    "party": 9378.62,
+    "self": 236.1,
+    "other": 100.0
+   },
+   "top_groups": [
+    {
+     "n": "The Speaker Fund",
+     "amt": 42011.37
+    },
+    {
+     "n": "Sandra AFSCME Council 18",
+     "amt": 11000.0
+    },
+    {
+     "n": "Plumbers & Steamfitters, UA Local Union No. 412",
+     "amt": 8500.0
+    },
+    {
+     "n": "New Mexico House Democratic Campaign Committee",
+     "amt": 6378.62
+    },
+    {
+     "n": "Justice for NM",
+     "amt": 6000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Adam Prior",
+   "office": "State House",
+   "district": "44",
+   "committee": "Adam Prior for NM",
+   "committee_id": "1039331",
+   "party": "Republican",
+   "total": 66781.96,
+   "n_contrib": 110,
+   "by_type": {
+    "individuals": 19330.91,
+    "pacs_orgs": 42552.91,
+    "party": 4433.79,
+    "self": 0.0,
+    "other": 464.35
+   },
+   "top_groups": [
+    {
+     "n": "Jalapeno Corporation",
+     "amt": 5000.0
+    },
+    {
+     "n": "NGL Texas PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "Permian Resources Operating LLC",
+     "amt": 2500.0
+    },
+    {
+     "n": "Republican Party of Bernalillo County",
+     "amt": 1500.0
+    },
+    {
+     "n": "NMHRCC-New Mexico House Republican Campaign Committee",
+     "amt": 1383.79
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jane Ellen Powdrell-Culbert",
+   "office": "State House",
+   "district": "44",
+   "committee": "Committee to Re-Elect Jane Powdrell-Culbert, State Representative, District 44",
+   "committee_id": "206632",
+   "party": "Republican",
+   "total": 20.43,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 20.43,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Linda Michelle Serrato",
+   "office": "State House",
+   "district": "45",
+   "committee": "Our Neighbors for Linda 2024",
+   "committee_id": "456679",
+   "party": "Democratic",
+   "total": 47837.51,
+   "n_contrib": 50,
+   "by_type": {
+    "individuals": 4250.0,
+    "pacs_orgs": 43538.97,
+    "party": 48.54,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "PMI US Corporate Services",
+     "amt": 6200.0
+    },
+    {
+     "n": "Devon",
+     "amt": 3100.0
+    },
+    {
+     "n": "Permian Resources",
+     "amt": 2500.0
+    },
+    {
+     "n": "Public Charter School Action Fund",
+     "amt": 2500.0
+    },
+    {
+     "n": "Presbyterian",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Andrea D Romero",
+   "office": "State House",
+   "district": "46",
+   "committee": "Andrea Romero for HD46 2024",
+   "committee_id": "476555",
+   "party": "Democratic",
+   "total": 12695.97,
+   "n_contrib": 38,
+   "by_type": {
+    "individuals": 1200.0,
+    "pacs_orgs": 11495.97,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "COIR (Committee on Individual Responsibility)",
+     "amt": 2000.0
+    },
+    {
+     "n": "AFT New Mexico Public Education Proud",
+     "amt": 1500.0
+    },
+    {
+     "n": "Anheuser Busch Companies",
+     "amt": 1000.0
+    },
+    {
+     "n": "Presbyterian Health Plan",
+     "amt": 1000.0
+    },
+    {
+     "n": "Presbyterian Insurance Company",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Reena Szczepanski",
+   "office": "State House",
+   "district": "47",
+   "committee": "Reena for New Mexico",
+   "committee_id": "462398",
+   "party": "Democratic",
+   "total": 189737.69,
+   "n_contrib": 184,
+   "by_type": {
+    "individuals": 30145.79,
+    "pacs_orgs": 157944.69,
+    "party": 1626.21,
+    "self": 21.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Chevron",
+     "amt": 12400.0
+    },
+    {
+     "n": "New Mexico Gas Company",
+     "amt": 12400.0
+    },
+    {
+     "n": "Permian Resources",
+     "amt": 10000.0
+    },
+    {
+     "n": "Presbyterian Insurance Company",
+     "amt": 10000.0
+    },
+    {
+     "n": "IBEW PAC Voluntary Fund",
+     "amt": 6200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Tara L. Lujan",
+   "office": "State House",
+   "district": "48",
+   "committee": "People for Tara 2026",
+   "committee_id": "462392",
+   "party": "Democratic",
+   "total": 47745.37,
+   "n_contrib": 97,
+   "by_type": {
+    "individuals": 27126.11,
+    "pacs_orgs": 20076.54,
+    "party": 242.72,
+    "self": 300.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Sheet Metal Workers Local Union 49",
+     "amt": 2000.0
+    },
+    {
+     "n": "Associated Contractors of New Mexico",
+     "amt": 2000.0
+    },
+    {
+     "n": "New Mexico Health Care Association PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "PNM Responsible Citizens Group",
+     "amt": 1500.0
+    },
+    {
+     "n": "The Setter Group",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Gail \"Missy\" Armstrong",
+   "office": "State House",
+   "district": "49",
+   "committee": "(2024) Committee to Reelect Gail Armstrong",
+   "committee_id": "462489",
+   "party": "Republican",
+   "total": 484748.52,
+   "n_contrib": 223,
+   "by_type": {
+    "individuals": 133349.92,
+    "pacs_orgs": 350898.6,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "First State Bank of Socorro",
+     "amt": 20000.0
+    },
+    {
+     "n": "James Chevron USA, Inc.",
+     "amt": 12400.0
+    },
+    {
+     "n": "Derek Devon Energy",
+     "amt": 12400.0
+    },
+    {
+     "n": "Associated Contractors of New Mexico",
+     "amt": 12400.0
+    },
+    {
+     "n": "Steven Exxon Mobil Corporation",
+     "amt": 11400.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Sarah Boses",
+   "office": "State House",
+   "district": "50",
+   "committee": "Supporters of Sarah for HD 50",
+   "committee_id": "857407",
+   "party": "Democratic",
+   "total": 63057.79,
+   "n_contrib": 345,
+   "by_type": {
+    "individuals": 31586.38,
+    "pacs_orgs": 29259.32,
+    "party": 2097.09,
+    "self": 5.0,
+    "other": 110.0
+   },
+   "top_groups": [
+    {
+     "n": "Justice for NM",
+     "amt": 6000.0
+    },
+    {
+     "n": "AFSCME Council 18",
+     "amt": 3000.0
+    },
+    {
+     "n": "Committee to Elect Javier Martinez",
+     "amt": 2500.0
+    },
+    {
+     "n": "Democratic Party of Sandoval County",
+     "amt": 2000.0
+    },
+    {
+     "n": "Mark New Mexico Wild Action Fund",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kenneth Donald Brennan",
+   "office": "State House",
+   "district": "50",
+   "committee": "Committee to Elect Ken Brennan",
+   "committee_id": "459431",
+   "party": "Republican",
+   "total": 9795.91,
+   "n_contrib": 36,
+   "by_type": {
+    "individuals": 8273.55,
+    "pacs_orgs": 0.0,
+    "party": 1332.0,
+    "self": 70.36,
+    "other": 120.0
+   },
+   "top_groups": [
+    {
+     "n": "Republican Party of Santa Fe",
+     "amt": 1000.0
+    },
+    {
+     "n": "​Santa Fe Federated Republican Women PAC",
+     "amt": 332.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "John Block",
+   "office": "State House",
+   "district": "51",
+   "committee": "John For New Mexico",
+   "committee_id": "436647",
+   "party": "Republican",
+   "total": 55287.0,
+   "n_contrib": 152,
+   "by_type": {
+    "individuals": 5674.61,
+    "pacs_orgs": 48612.39,
+    "party": 1000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Chevron",
+     "amt": 8700.0
+    },
+    {
+     "n": "Permian Resources",
+     "amt": 5000.0
+    },
+    {
+     "n": "Devon Energy Production Company, LP",
+     "amt": 2500.0
+    },
+    {
+     "n": "Presbyterian Health Plan",
+     "amt": 2000.0
+    },
+    {
+     "n": "Anheuser-Busch Companies",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Grace A Nagamine",
+   "office": "State House",
+   "district": "51",
+   "committee": "Grace for Neighbors Committee",
+   "committee_id": "1091465",
+   "party": "No Party/Independent/Declined To Select",
+   "total": 11955.92,
+   "n_contrib": 36,
+   "by_type": {
+    "individuals": 6510.5,
+    "pacs_orgs": 5192.42,
+    "party": 0.0,
+    "self": 153.0,
+    "other": 100.0
+   },
+   "top_groups": [
+    {
+     "n": "BCD2 State Coordinating PAC",
+     "amt": 2046.7
+    },
+    {
+     "n": "Amigo Auto Sales",
+     "amt": 100.0
+    },
+    {
+     "n": "Casa Auto Group",
+     "amt": 40.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Doreen Yvonne Gallegos",
+   "office": "State House",
+   "district": "52",
+   "committee": "Doreen for State Representative District 52",
+   "committee_id": "462475",
+   "party": "Democratic",
+   "total": 225121.65,
+   "n_contrib": 216,
+   "by_type": {
+    "individuals": 47332.75,
+    "pacs_orgs": 175373.9,
+    "party": 0.0,
+    "self": 2415.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Permian",
+     "amt": 10000.0
+    },
+    {
+     "n": "James Chevron USA, Inc.",
+     "amt": 6200.0
+    },
+    {
+     "n": "PMI Global Services",
+     "amt": 6200.0
+    },
+    {
+     "n": "Chevron",
+     "amt": 6200.0
+    },
+    {
+     "n": "Evann PMI US Corporate Services Inc. and Affi liates",
+     "amt": 6200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "John Foreman",
+   "office": "State House",
+   "district": "52",
+   "committee": "Foreman for PEC",
+   "committee_id": "1037701",
+   "party": "Republican",
+   "total": 1625.0,
+   "n_contrib": 9,
+   "by_type": {
+    "individuals": 1000.0,
+    "pacs_orgs": 25.0,
+    "party": 0.0,
+    "self": 600.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Sarah Silva",
+   "office": "State House",
+   "district": "53",
+   "committee": "New Mexicans For Sarah",
+   "committee_id": "535604",
+   "party": "Democratic",
+   "total": 275638.15,
+   "n_contrib": 637,
+   "by_type": {
+    "individuals": 90693.13,
+    "pacs_orgs": 177033.16,
+    "party": 7762.13,
+    "self": 89.73,
+    "other": 60.0
+   },
+   "top_groups": [
+    {
+     "n": "The Speaker Fund",
+     "amt": 34964.86
+    },
+    {
+     "n": "New Mexico House Democratic Campaign Committee",
+     "amt": 7762.13
+    },
+    {
+     "n": "Nathan Small for State House",
+     "amt": 6200.0
+    },
+    {
+     "n": "Saddle PAC",
+     "amt": 6200.0
+    },
+    {
+     "n": "IBEW PAC Voluntary Fund",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Ben Luna",
+   "office": "State House",
+   "district": "53",
+   "committee": "BenLunaForNM",
+   "committee_id": "1032991",
+   "party": "Republican",
+   "total": 153337.79,
+   "n_contrib": 91,
+   "by_type": {
+    "individuals": 17563.07,
+    "pacs_orgs": 47848.59,
+    "party": 87832.44,
+    "self": 93.69,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "NMHRCC-New Mexico House Republican Campaign Committee",
+     "amt": 82832.44
+    },
+    {
+     "n": "Jalapeno Corporation",
+     "amt": 10000.0
+    },
+    {
+     "n": "Committee to Elect Alan Martinez",
+     "amt": 5725.59
+    },
+    {
+     "n": "Committee to Elect Rebecca Dow",
+     "amt": 2500.0
+    },
+    {
+     "n": "Republican Party of Otero County",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Willie Madrid",
+   "office": "State House",
+   "district": "53",
+   "committee": "Elect Willie Madrid for Dona Ana County Commissioner Dist. 3",
+   "committee_id": "462395",
+   "party": "Democratic",
+   "total": 600.59,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 600.59,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Elizabeth Lee Winterrowd",
+   "office": "State House",
+   "district": "53",
+   "committee": "Committee to Elect Liz Winterrowd",
+   "committee_id": "439124",
+   "party": "Republican",
+   "total": 0.36,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.36,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "White Sands Federal Credit Union",
+     "amt": 0.36
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jonathan Henry",
+   "office": "State House",
+   "district": "54",
+   "committee": "Committee to Elect Jonathan Henry",
+   "committee_id": "462986",
+   "party": "Republican",
+   "total": 54825.0,
+   "n_contrib": 29,
+   "by_type": {
+    "individuals": 50.0,
+    "pacs_orgs": 54775.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Derek Devon Energy",
+     "amt": 12400.0
+    },
+    {
+     "n": "John Permian Resources",
+     "amt": 10000.0
+    },
+    {
+     "n": "James Chevron USA, Inc.",
+     "amt": 6200.0
+    },
+    {
+     "n": "Occidental Petroleum Corporation",
+     "amt": 6000.0
+    },
+    {
+     "n": "John Riley Permian Operating Company, LLC",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Cathrynn N. Brown",
+   "office": "State House",
+   "district": "55",
+   "committee": "(2026) Committee to Re-Elect Cathrynn Brown",
+   "committee_id": "462494",
+   "party": "Republican",
+   "total": 43550.0,
+   "n_contrib": 23,
+   "by_type": {
+    "individuals": 500.0,
+    "pacs_orgs": 43050.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Associated Contractors of New Mexico",
+     "amt": 8000.0
+    },
+    {
+     "n": "Permian Resources Operating, LLC",
+     "amt": 7500.0
+    },
+    {
+     "n": "Chevron",
+     "amt": 6200.0
+    },
+    {
+     "n": "Oxy Occidental Petroleum Corporation",
+     "amt": 6000.0
+    },
+    {
+     "n": "Mewbourne Oil Company",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Harlan Vincent",
+   "office": "State House",
+   "district": "56",
+   "committee": "Committee to elect Harlan Vincent",
+   "committee_id": "462602",
+   "party": "Republican",
+   "total": 140957.0,
+   "n_contrib": 126,
+   "by_type": {
+    "individuals": 59310.0,
+    "pacs_orgs": 81647.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Bosque Energy",
+     "amt": 8318.0
+    },
+    {
+     "n": "Chevron",
+     "amt": 6200.0
+    },
+    {
+     "n": "Prestige Equipment Rentals & Power Systems",
+     "amt": 5500.0
+    },
+    {
+     "n": "Southwest Contracting & Associates",
+     "amt": 5000.0
+    },
+    {
+     "n": "MMI Tactical Outfitting and Training",
+     "amt": 4500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Chriselle Verene Martinez",
+   "office": "State House",
+   "district": "57",
+   "committee": "Committee to Elect Chriselle Martinez",
+   "committee_id": "1036203",
+   "party": "Democratic",
+   "total": 430731.48,
+   "n_contrib": 400,
+   "by_type": {
+    "individuals": 52841.21,
+    "pacs_orgs": 368622.29,
+    "party": 9267.98,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "The Speaker Fund",
+     "amt": 131017.63
+    },
+    {
+     "n": "Saddle PAC",
+     "amt": 11200.0
+    },
+    {
+     "n": "Patty Lundstrom State Rep Campaign Fund",
+     "amt": 11200.0
+    },
+    {
+     "n": "Roadrunner PAC",
+     "amt": 11200.0
+    },
+    {
+     "n": "New Mexico House Democratic Campaign Committee",
+     "amt": 7267.98
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Catherine Jeanette Cullen",
+   "office": "State House",
+   "district": "57",
+   "committee": "Committee to elect Catherine Cullen",
+   "committee_id": "462421",
+   "party": "Republican",
+   "total": 267411.61,
+   "n_contrib": 146,
+   "by_type": {
+    "individuals": 15543.14,
+    "pacs_orgs": 151267.29,
+    "party": 100601.18,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "NMHRCC-New Mexico House Republican Campaign Committee",
+     "amt": 97651.18
+    },
+    {
+     "n": "James Chevron USA, Inc.",
+     "amt": 12400.0
+    },
+    {
+     "n": "Derek Devon Energy",
+     "amt": 12400.0
+    },
+    {
+     "n": "Jalapeno Corporation",
+     "amt": 10000.0
+    },
+    {
+     "n": "NMHA Health PAC",
+     "amt": 7500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Angelita Mejia",
+   "office": "State House",
+   "district": "58",
+   "committee": "Mejia for New Mexico",
+   "committee_id": "476240",
+   "party": "Republican",
+   "total": 13475.0,
+   "n_contrib": 18,
+   "by_type": {
+    "individuals": 250.0,
+    "pacs_orgs": 13225.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Chevron",
+     "amt": 6200.0
+    },
+    {
+     "n": "Presbyterian",
+     "amt": 2000.0
+    },
+    {
+     "n": "PNM Responsible Citizens Group",
+     "amt": 500.0
+    },
+    {
+     "n": "CONOCO PHILLIPS COMPANY",
+     "amt": 500.0
+    },
+    {
+     "n": "New Mexico Assoc. of Relators",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Mark B Murphy",
+   "office": "State House",
+   "district": "59",
+   "committee": "Murphy for New Mexico",
+   "committee_id": "563153",
+   "party": "Republican",
+   "total": 49320.88,
+   "n_contrib": 17,
+   "by_type": {
+    "individuals": 275.0,
+    "pacs_orgs": 49045.88,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Chevron Policy Govt & Public Affairs",
+     "amt": 6200.0
+    },
+    {
+     "n": "Permian Resources OP LLC",
+     "amt": 5000.0
+    },
+    {
+     "n": "Mewbourne Oil Company",
+     "amt": 3500.0
+    },
+    {
+     "n": "ExxonMobil Corporation",
+     "amt": 2000.0
+    },
+    {
+     "n": "Conoco-Phillips Company",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Stephen Ryan Dodson",
+   "office": "State House",
+   "district": "59",
+   "committee": "Committee to Elect Steve Dodson",
+   "committee_id": "1036651",
+   "party": "Republican",
+   "total": 26585.0,
+   "n_contrib": 83,
+   "by_type": {
+    "individuals": 21060.0,
+    "pacs_orgs": 5500.0,
+    "party": 0.0,
+    "self": 25.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Murphy for New Mexico",
+     "amt": 1500.0
+    },
+    {
+     "n": "Jared Hembree for State Representative",
+     "amt": 1500.0
+    },
+    {
+     "n": "Comcast Financial Agency Corporation",
+     "amt": 500.0
+    },
+    {
+     "n": "New Mexico Assoc. of Realtors",
+     "amt": 500.0
+    },
+    {
+     "n": "Anheuser Busch Companies",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Joshua Nathaniel Hernandez",
+   "office": "State House",
+   "district": "60",
+   "committee": "(2024) The Committee to Elect Joshua Hernandez",
+   "committee_id": "462950",
+   "party": "Republican",
+   "total": 152285.0,
+   "n_contrib": 113,
+   "by_type": {
+    "individuals": 3835.0,
+    "pacs_orgs": 148250.0,
+    "party": 100.0,
+    "self": 0.0,
+    "other": 100.0
+   },
+   "top_groups": [
+    {
+     "n": "James Chevron USA, Inc.",
+     "amt": 12400.0
+    },
+    {
+     "n": "John Permian Resources",
+     "amt": 10000.0
+    },
+    {
+     "n": "Pedro Nextera Energy",
+     "amt": 7500.0
+    },
+    {
+     "n": "50Can Action Fund. Inc.",
+     "amt": 6200.0
+    },
+    {
+     "n": "Derek Devon Energy",
+     "amt": 6200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Luke Jungmann",
+   "office": "State House",
+   "district": "60",
+   "committee": "Luke for NM",
+   "committee_id": "439235",
+   "party": "Democratic",
+   "total": 36858.38,
+   "n_contrib": 387,
+   "by_type": {
+    "individuals": 14599.52,
+    "pacs_orgs": 13613.23,
+    "party": 8645.63,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Nicole American Federation of State, County and Municipal Employees",
+     "amt": 6000.0
+    },
+    {
+     "n": "Democratic Socialist of America, INC",
+     "amt": 5500.0
+    },
+    {
+     "n": "Democratic Party of Sandoval County",
+     "amt": 3000.0
+    },
+    {
+     "n": "Daniel Communication Workers of America, Local 7076",
+     "amt": 2000.0
+    },
+    {
+     "n": "The Speaker Fund",
+     "amt": 1168.39
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Zachary David Anaya",
+   "office": "State House",
+   "district": "60",
+   "committee": "The Committee to Elect Zac Anaya",
+   "committee_id": "1035406",
+   "party": "Republican",
+   "total": 15211.76,
+   "n_contrib": 46,
+   "by_type": {
+    "individuals": 4708.1,
+    "pacs_orgs": 2849.02,
+    "party": 0.0,
+    "self": 6704.64,
+    "other": 950.0
+   },
+   "top_groups": [
+    {
+     "n": "KO Construction, Inc.",
+     "amt": 1250.0
+    },
+    {
+     "n": "AFT New Mexico",
+     "amt": 1000.0
+    },
+    {
+     "n": "Pet Food gone Wild",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Ian Christopher Dunn",
+   "office": "State House",
+   "district": "60",
+   "committee": "Let's get it Dunn, together!",
+   "committee_id": "563077",
+   "party": "No Party/Independent/Declined To Select",
+   "total": 500.07,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 500.0,
+    "other": 0.07
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Randall Thomas Pettigrew",
+   "office": "State House",
+   "district": "61",
+   "committee": "Committee to Elect Randall Pettigrew for HD 61",
+   "committee_id": "476380",
+   "party": "Republican",
+   "total": 70050.0,
+   "n_contrib": 44,
+   "by_type": {
+    "individuals": 1500.0,
+    "pacs_orgs": 68550.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Occidental Petroleum Corporation",
+     "amt": 12000.0
+    },
+    {
+     "n": "Chevron",
+     "amt": 6200.0
+    },
+    {
+     "n": "Permian Resources",
+     "amt": 5000.0
+    },
+    {
+     "n": "Lucky Services, Inc.",
+     "amt": 4000.0
+    },
+    {
+     "n": "Devon Energy Production Company, LP",
+     "amt": 3100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Elaine Sena Cortez",
+   "office": "State House",
+   "district": "62",
+   "committee": "Committee to Elect Elaine Sena Cortez for NM House",
+   "committee_id": "459356",
+   "party": "Republican",
+   "total": 94306.33,
+   "n_contrib": 53,
+   "by_type": {
+    "individuals": 7968.06,
+    "pacs_orgs": 85689.69,
+    "party": 0.0,
+    "self": 648.58,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Devon Energy Production Company",
+     "amt": 12400.0
+    },
+    {
+     "n": "Permian Resources",
+     "amt": 10000.0
+    },
+    {
+     "n": "Entrench Inc.",
+     "amt": 7200.0
+    },
+    {
+     "n": "Chevron",
+     "amt": 6200.0
+    },
+    {
+     "n": "Ingram Professional Services, Inc",
+     "amt": 6200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Martin Ruben Zamora",
+   "office": "State House",
+   "district": "63",
+   "committee": "(2024) Zamora For NM State Representative District 63",
+   "committee_id": "462587",
+   "party": "Republican",
+   "total": 9200.0,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 1000.0,
+    "pacs_orgs": 8200.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Chevron",
+     "amt": 6200.0
+    },
+    {
+     "n": "New Mexico Assoc. Of Realtors",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Seth Henry Martin",
+   "office": "State House",
+   "district": "63",
+   "committee": "Dirt Farmer",
+   "committee_id": "1036277",
+   "party": "Republican",
+   "total": 3600.0,
+   "n_contrib": 9,
+   "by_type": {
+    "individuals": 600.0,
+    "pacs_orgs": 3000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Altria Client Services",
+     "amt": 500.0
+    },
+    {
+     "n": "Comcast Financial Agency Corporation",
+     "amt": 500.0
+    },
+    {
+     "n": "Phillips 66 Company 2-1089 (TRADE PAY)",
+     "amt": 500.0
+    },
+    {
+     "n": "David New Mexico Association of REALTORS",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Andrea Rowley Reeb",
+   "office": "State House",
+   "district": "64",
+   "committee": "(2024) Committee to Elect Andrea Reeb",
+   "committee_id": "462583",
+   "party": "Republican",
+   "total": 31351.24,
+   "n_contrib": 25,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 31334.24,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 17.0
+   },
+   "top_groups": [
+    {
+     "n": "John Permian Resources",
+     "amt": 7500.0
+    },
+    {
+     "n": "James Chevron USA, Inc.",
+     "amt": 6700.0
+    },
+    {
+     "n": "Derek Devon Energy",
+     "amt": 3100.0
+    },
+    {
+     "n": "Jacqueline Presbyterian Health Plan",
+     "amt": 2000.0
+    },
+    {
+     "n": "Brian Mewbourne Oil Company",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Derrick J. Lente",
+   "office": "State House",
+   "district": "65",
+   "committee": "Committee to Elect Derrick J Lente",
+   "committee_id": "462476",
+   "party": "Democratic",
+   "total": 169231.03,
+   "n_contrib": 115,
+   "by_type": {
+    "individuals": 2529.4,
+    "pacs_orgs": 166507.45,
+    "party": 194.18,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Evann PMI US Corporate Services Inc. and Affi liates",
+     "amt": 12400.0
+    },
+    {
+     "n": "Jacqueline Presbyterian Health Plan",
+     "amt": 10000.0
+    },
+    {
+     "n": "Stuart Pueblo of Sandia",
+     "amt": 8700.0
+    },
+    {
+     "n": "Keyong My Way Holdings, LLC dba Sunland Park Racetrack & Casino",
+     "amt": 6000.0
+    },
+    {
+     "n": "Harvey BorderPlex Digital Assets, LLC",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "LeAnne Gandy",
+   "office": "State House",
+   "district": "66",
+   "committee": "Gandy for NM",
+   "committee_id": "1037862",
+   "party": "Republican",
+   "total": 43099.0,
+   "n_contrib": 18,
+   "by_type": {
+    "individuals": 12699.0,
+    "pacs_orgs": 30400.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Gandy Marley Inc",
+     "amt": 6200.0
+    },
+    {
+     "n": "Car Development LLC",
+     "amt": 5500.0
+    },
+    {
+     "n": "Gandy Corporation",
+     "amt": 5000.0
+    },
+    {
+     "n": "Watson Construction Inc",
+     "amt": 2500.0
+    },
+    {
+     "n": "Committee to Elect Larry R. Scott",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Dan S Lewis",
+   "office": "State House",
+   "district": "66",
+   "committee": "Dan Lewis for NM House 66",
+   "committee_id": "1036286",
+   "party": "Republican",
+   "total": 18980.18,
+   "n_contrib": 9,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 6700.0,
+    "party": 0.0,
+    "self": 12280.18,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Miguel Miguel Lopez-Vergara",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jimmy G Mason",
+   "office": "State House",
+   "district": "66",
+   "committee": "(2024) Jimmy G. Mason",
+   "committee_id": "462570",
+   "party": "Republican",
+   "total": 8200.0,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 8200.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "CHEVRON CORPORATE AFFAIRS",
+     "amt": 6200.0
+    },
+    {
+     "n": "CONOCO PHILLIPS CO",
+     "amt": 1000.0
+    },
+    {
+     "n": "NEW MEXICO ASSOCIATION OF REALTORS",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Trinidad Malone",
+   "office": "State House",
+   "district": "66",
+   "committee": "Trinidad Malone",
+   "committee_id": "1037857",
+   "party": "Republican",
+   "total": 3006.49,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 2353.45,
+    "pacs_orgs": 500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 153.04
+   },
+   "top_groups": [
+    {
+     "n": "Kit Bowlin Travel Centers, Inc.",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jackey O. Chatfield",
+   "office": "State House",
+   "district": "67",
+   "committee": "Jackey O. Chatfield for State Representative",
+   "committee_id": "462512",
+   "party": "Republican",
+   "total": 51140.0,
+   "n_contrib": 55,
+   "by_type": {
+    "individuals": 8300.0,
+    "pacs_orgs": 42050.0,
+    "party": 500.0,
+    "self": 210.0,
+    "other": 80.0
+   },
+   "top_groups": [
+    {
+     "n": "James Chevron USA, Inc.",
+     "amt": 12400.0
+    },
+    {
+     "n": "Vicente New Mexico Health Care Association",
+     "amt": 8000.0
+    },
+    {
+     "n": "Jim Associated Contractors of New Mexico",
+     "amt": 2000.0
+    },
+    {
+     "n": "David New Mexico Association of REALTORS",
+     "amt": 1500.0
+    },
+    {
+     "n": "ICBA/NM PAC",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Vincent Soule",
+   "office": "State House",
+   "district": "67",
+   "committee": "Committee 4 Soule",
+   "committee_id": "1035852",
+   "party": "Democratic",
+   "total": 3498.1,
+   "n_contrib": 34,
+   "by_type": {
+    "individuals": 2328.2,
+    "pacs_orgs": 1169.9,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "The Speaker Fund",
+     "amt": 669.9
+    },
+    {
+     "n": "Committee to Elect Javier Martinez",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Charlotte Little",
+   "office": "State House",
+   "district": "68",
+   "committee": "Charlotte Little for HD68",
+   "committee_id": "462510",
+   "party": "Democratic",
+   "total": 309945.81,
+   "n_contrib": 587,
+   "by_type": {
+    "individuals": 76264.78,
+    "pacs_orgs": 225624.64,
+    "party": 4126.23,
+    "self": 3560.16,
+    "other": 370.0
+   },
+   "top_groups": [
+    {
+     "n": "The Speaker Fund",
+     "amt": 40507.88
+    },
+    {
+     "n": "AFSCME",
+     "amt": 9000.0
+    },
+    {
+     "n": "Jane Fonda Climate PAC",
+     "amt": 6006.01
+    },
+    {
+     "n": "IBEW PAC",
+     "amt": 6000.0
+    },
+    {
+     "n": "Justice for NM",
+     "amt": 6000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "David Adkins",
+   "office": "State House",
+   "district": "68",
+   "committee": "Committee To Elect David Adkins",
+   "committee_id": "1036057",
+   "party": "Republican",
+   "total": 219485.44,
+   "n_contrib": 118,
+   "by_type": {
+    "individuals": 22242.45,
+    "pacs_orgs": 93000.0,
+    "party": 104217.99,
+    "self": 0.0,
+    "other": 25.0
+   },
+   "top_groups": [
+    {
+     "n": "NMHRCC-New Mexico House Republican Campaign Committee",
+     "amt": 95767.99
+    },
+    {
+     "n": "Jalapeno Corporation",
+     "amt": 11000.0
+    },
+    {
+     "n": "Asphalt Pavement PAC",
+     "amt": 7200.0
+    },
+    {
+     "n": "Republican State Leadership Committee - New Mexico PAC",
+     "amt": 6200.0
+    },
+    {
+     "n": "Committee to Elect Alan Martinez",
+     "amt": 5205.08
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Michelle Paulene Abeyta",
+   "office": "State House",
+   "district": "69",
+   "committee": "Michelle Paulene Abeyta for New Mexico",
+   "committee_id": "462171",
+   "party": "Democratic",
+   "total": 140547.52,
+   "n_contrib": 218,
+   "by_type": {
+    "individuals": 29531.0,
+    "pacs_orgs": 107640.23,
+    "party": 1654.49,
+    "self": 1721.8,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "The Speaker Fund",
+     "amt": 6272.82
+    },
+    {
+     "n": "Justice for NM",
+     "amt": 6000.0
+    },
+    {
+     "n": "Sandra AFSCME Council 18",
+     "amt": 6000.0
+    },
+    {
+     "n": "Mark New Mexico Wild Action Fund",
+     "amt": 5000.0
+    },
+    {
+     "n": "AFT New Mexico",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Harry Garcia",
+   "office": "State House",
+   "district": "69",
+   "committee": "Campaign to Elect Harry Garcia State Representative District 69 2026",
+   "committee_id": "462460",
+   "party": "Democratic",
+   "total": 46200.0,
+   "n_contrib": 32,
+   "by_type": {
+    "individuals": 8150.0,
+    "pacs_orgs": 38050.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Associated Contractors of New Mexico",
+     "amt": 6200.0
+    },
+    {
+     "n": "Devon Energy Production Company, L.P.",
+     "amt": 6200.0
+    },
+    {
+     "n": "New Mexico Health Care Association PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "Occidental Petroleum",
+     "amt": 3000.0
+    },
+    {
+     "n": "Murphy Builders, Inc.",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Stanley E Michael",
+   "office": "State House",
+   "district": "69",
+   "committee": "Elect Stanley Michael",
+   "committee_id": "1037753",
+   "party": "Democratic",
+   "total": 789.24,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 285.52,
+    "pacs_orgs": 503.72,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Anita Amalia Gonzales",
+   "office": "State House",
+   "district": "70",
+   "committee": "Friends for Anita Gonzales",
+   "committee_id": "476426",
+   "party": "Democratic",
+   "total": 153833.32,
+   "n_contrib": 296,
+   "by_type": {
+    "individuals": 30782.72,
+    "pacs_orgs": 121144.38,
+    "party": 1626.22,
+    "self": 0.0,
+    "other": 280.0
+   },
+   "top_groups": [
+    {
+     "n": "Plumbers & Steamfitters, UA Local Union No. 412",
+     "amt": 6200.0
+    },
+    {
+     "n": "IBEW PAC Voluntary Fund",
+     "amt": 6200.0
+    },
+    {
+     "n": "PMI US Corporate Services",
+     "amt": 6200.0
+    },
+    {
+     "n": "Justice for NM",
+     "amt": 6000.0
+    },
+    {
+     "n": "Sandra AFSCME Council 18",
+     "amt": 6000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Ambrose Castellano",
+   "office": "State House",
+   "district": "70",
+   "committee": "Ambrose M Castellano Campaign Fund",
+   "committee_id": "462493",
+   "party": "Democratic",
+   "total": 57450.0,
+   "n_contrib": 35,
+   "by_type": {
+    "individuals": 4000.0,
+    "pacs_orgs": 53450.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Periman Resources Operating LLC",
+     "amt": 10000.0
+    },
+    {
+     "n": "Associated Contractors of NM PAC Acct.",
+     "amt": 6200.0
+    },
+    {
+     "n": "Trujillo Law Group",
+     "amt": 6200.0
+    },
+    {
+     "n": "Riley Permian Operating Co. LLC",
+     "amt": 5000.0
+    },
+    {
+     "n": "Murphy Petrolum Corp",
+     "amt": 3500.0
+    }
+   ],
+   "src": null
+  }
+ ]
+}
