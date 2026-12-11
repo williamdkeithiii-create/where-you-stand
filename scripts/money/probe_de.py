@@ -12,7 +12,10 @@ def req(u, data=None):
     r = op.open(urllib.request.Request(u, data=body, headers={'User-Agent': UA}), timeout=300)
     return r.geturl(), r.headers.get('Content-Type'), r.read()
 req(B + '/Public/ViewReceiptsMain')
-req(B + '/Public/ViewReceipts')
+_, _, b0 = req(B + '/Public/ViewReceipts')
+h0 = b0.decode('utf-8','replace')
+for m in re.finditer(r'<input[^>]*type="hidden"[^>]*>', h0): print('HIDDEN', re.sub(r'value="[^"]{80,}"', 'value="<long>"', m.group(0))[:200])
+print('COOKIES', [c.name for c in op.handlers[-1].cookiejar] if hasattr(op.handlers[-1],'cookiejar') else '')
 form = {'hdnTP': '', 'txtContributorName': '', 'txtFirstName': '', 'txtStreet': '', 'txtTown': '', 'MemberId': '',
         'txtZipCode': '', 'txtZipExt': '', 'dtStartDate': '01/01/2025', 'dtEndDate': '12/11/2026',
         'txtAmountRangeFrom': '', 'txtAmountRangeTo': '', 'txtReceivingRegistrant': '', 'hdnFixedAssets': '',
@@ -21,7 +24,7 @@ form = {'hdnTP': '', 'txtContributorName': '', 'txtFirstName': '', 'txtStreet': 
         'ddlCounty': '', 'ddlOfficeSought': '', 'ddljurisdiction': ''}
 url, ct, b = req(B + '/Public/ViewReceipts?theme=vista', form)
 h = b.decode('utf-8', 'replace')
-print('RESULT', url, ct, len(h))
+print('RESULT', url, ct, len(h), repr(h[:200]))
 for m in re.finditer(r'<a[^>]*id="export"[^>]*>', h): print('EXPORT', m.group(0))
 for m in re.finditer(r'(\d[\d,]*)\s*(items|records|Records|Items)', h): print('COUNT', m.group(0)); break
 for m in re.finditer(r'href="([^"]*(Export|export|Csv|CSV|Excel)[^"]*)"', h): print('HREF', html.unescape(m.group(1)))
