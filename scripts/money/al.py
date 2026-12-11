@@ -181,9 +181,14 @@ def main():
                     a = agg[cid] = dict(c, total=0.0, n=0, by=Counter(), groups=defaultdict(float), gname={})
                 ct = toks(c['cand'])
                 is_self = bool(first) and ct and toks(last)[-1:] == ct[-1:] and toks(first)[:1] == ct[:1]
-                own = norm(who) == norm(c['committee']) or ('CANDIDATE' in ctype and is_self)
+                own = bool(norm(who)) and (norm(who) == norm(c['committee']) or norm(who) == norm(c['cand']))
                 group = None
-                if is_self or 'SELF' in ctype:
+                if 'RETURNED' in ctype:
+                    stats['returned contributions skipped'] += 1
+                    continue
+                if 'NON-ITEMIZED' in ctt or not norm(who):
+                    kind = 'other'       # non-itemized (unnamed) contributions
+                elif is_self or 'SELF' in ctype:
                     kind = 'self'
                 elif first or 'INDIVIDUAL' in ctype:
                     kind = 'individuals'
@@ -235,7 +240,7 @@ def main():
         'st': 'AL', 'source': 'Alabama Secretary of State, FCPA Reporting System', 'src': PAGE,
         'through': through, 'cycle_from': CYCLE_FROM,
         'notes': ('Cash and in-kind contributions to principal campaign committees for state legislative and statewide '
-                  'executive offices, from the FCPA "Download Data" annual files (as filed; other receipts such as '
+                  'executive offices, from the FCPA "Download Data" annual files (as filed; non-itemized contributions counted under "other"; other receipts such as '
                   'loans and interest not included; refunds and transfers from the candidate\'s own committee excluded). '
                   'Office, district and party from the FCPA committee search.'),
         'filers': out_f,
