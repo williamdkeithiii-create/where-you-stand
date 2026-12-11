@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
-"""Probe Maryland campaign finance public site: where the public contribution grid / data download endpoints are used
-and whether reCAPTCHA gates them (no data requested). Exits 1."""
+"""Probe Maryland campaign finance public site: how the public Data Download page builds its request (no data). Exits 1."""
 import re, sys, time, urllib.request
 UA = 'where-you-stand-data/1.0 (public voter guide; GitHub Actions)'
 B = 'https://campaignfinance.maryland.gov/'
@@ -13,18 +12,15 @@ js = get(B + main)
 chunks = sorted(set(re.findall(r'(chunk-[A-Z0-9]+\.js)', js)))
 allj = {c: get(B + c) for c in chunks}
 allj['main'] = js
-# endpoint constant names
-ep = allj['chunk-ZQB5ICH3.js']
-for k in ('PublicGrid/GetContributionList', 'PublicGrid/DownloadPublicGridData', 'PublicFiledReportAndDownload/GetDataDownloadInfo',
-          'PublicFiledReportAndDownload/GetDataDownloadDetails', 'ExportPublicData/GetExportPublicDownloadData'):
-    m = re.search(r'([A-Za-z0-9_$]+):"' + re.escape(k) + '"', ep)
-    print('CONST', k, m and m.group(1))
-    if m:
-        name = m.group(1)
-        for c, cj in allj.items():
-            for mm in list(re.finditer(r'\.' + re.escape(name) + r'\b', cj))[:3]:
-                print('  USE', c, cj[max(0, mm.start()-700): mm.start()+500].replace('\n', ' '))
-for c, cj in allj.items():
-    for mm in list(re.finditer(r'recaptcha|grecaptcha|Recaptcha|captchaToken|CaptchaToken', cj))[:4]:
-        print('RC', c, cj[max(0, mm.start()-250): mm.start()+250].replace('\n', ' '))
+def show(tag, pat, n=3, before=600, after=900):
+    for c, cj in allj.items():
+        for mm in list(re.finditer(pat, cj))[:n]:
+            print(tag, c, '|', cj[max(0, mm.start()-before): mm.start()+after].replace('\n', ' '))
+show('FORM', r'getDownloadForm\(\)\{return', 1, 3000, 200)
+show('CALL1', r'\.getDataDownloadDetails\(', 2, 1500, 800)
+show('CALL2', r'\.(?:GetExportPublicDownloadData|exportPublicDownloadData)\(', 2, 1500, 600)
+show('DLDOC', r'downloadDocument\(\w+,\w+\)\{', 2, 100, 900)
+show('DLCSV', r'downloadCSVDocument\(\w+,\w+,\w+\)\{', 1, 100, 900)
+show('POST', r'post\(\w+,\w+\)\{return this\.http', 1, 300, 500)
+show('ROUTE', r'path:"[^"]*(?:[Dd]ownload|PublicSearch|Contribution)[^"]*"', 10, 50, 150)
 sys.exit(1)
