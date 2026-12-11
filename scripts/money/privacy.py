@@ -46,19 +46,31 @@ def _toks(name):
     return [t for t in s.split() if t]
 
 
+DBA = re.compile(r'\s+(?:D\.?\s?B\.?\s?A\.?|D/B/A|DOING BUSINESS AS)\s+', re.I)
+
+
+def clean_org(name):
+    """'<owner> DBA <business>' -> '<business>' (the owner may be a person)."""
+    parts = DBA.split(name or '', maxsplit=1)
+    return parts[1].strip() if len(parts) == 2 and parts[1].strip() else (name or '').strip()
+
+
 def person_like(name):
     """True if the name may be a person (so it must not be listed)."""
     raw = (name or '').strip()
     if not raw:
         return True
+    parts = DBA.split(raw, maxsplit=1)
+    if len(parts) == 2:
+        return person_like(parts[0]) or person_like(parts[1])
     up = raw.upper()
     m = re.match(r"^[A-Za-z'\-]+,\s*([A-Za-z]+)", raw)
     if m and m.group(1).upper() not in PRACTICE and not set(_toks(raw)) & (ORG_WORDS - {'TRUST'}):
         return True                                   # "Last, First"
     t = _toks(raw)
+    if TRUST_PERSONAL.search(up) or re.search(r'\bTRU\b|\bTR\b|\bTRST\b|\bU/?A\b|\bU/?T/?A\b', up):
+        return True                                   # personal / family trusts, trustees, estates
     if 'TRUST' in t or 'TRUSTS' in t:
-        if TRUST_PERSONAL.search(up):
-            return True                               # personal / family trusts
         rest = [x for x in t if x not in ('TRUST', 'TRUSTS', 'THE', 'AND', '&') and not x.isdigit()]
         if len(rest) <= 3 and not set(rest) & (ORG_WORDS - {'TRUST'}):
             return True                               # "<Person> Trust"

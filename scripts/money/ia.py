@@ -26,7 +26,7 @@ import zipfile
 from collections import Counter, defaultdict
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from privacy import person_like  # noqa: E402
+from privacy import clean_org, person_like  # noqa: E402
 
 ST, FIPS = 'IA', '19'
 PAGE = 'https://data.iowa.gov/catalog/dataset/917'
@@ -47,8 +47,8 @@ OFFICE_PAT = [
     (re.compile(r'SENATE', re.I), 'State Senate'),
     (re.compile(r'HOUSE|REPRESENTATIVE', re.I), 'State House'),
 ]
-NOT_STATE = re.compile(r'COUNTY|CITY|SCHOOL|MUNICIPAL|LOCAL|BALLOT|PAC|PARTY|CENTRAL|FEDERAL|CONGRESS|'
-                       r'U\.?S\.?|JUDICIAL|SUPERVISOR|SHERIFF|MAYOR|COUNCIL', re.I)
+NOT_STATE = re.compile(r'\b(COUNTY|CITY|SCHOOL|MUNICIPAL|LOCAL|BALLOT|PAC|PARTY|CENTRAL|FEDERAL|CONGRESS|'
+                       r'U\.?S\.?|JUDICIAL|SUPERVISOR|SHERIFF|MAYOR|COUNCIL|SUBDIVISION)\b', re.I)
 OFFICE_ORDER = ['Governor', 'Lieutenant Governor', 'Attorney General', 'Secretary of State', 'Treasurer', 'Auditor',
                 'Secretary of Agriculture', 'State Senate', 'State House']
 LEG = ('State Senate', 'State House')
@@ -249,6 +249,7 @@ def main():
                 kind = 'party'
             else:
                 kind = 'pacs_orgs'
+            who = clean_org(who)
             if who and not person_like(who):
                 group = who
             elif who:
