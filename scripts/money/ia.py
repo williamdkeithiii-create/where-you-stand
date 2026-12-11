@@ -189,6 +189,36 @@ def load_register():
     return reg
 
 
+def load_roster(root):
+    out = []
+    try:
+        s = open(os.path.join(root, 'index.html'), encoding='utf-8').read()
+        m = re.search(r"const LEGN=JSON\.parse\('(.*?)'\);", s)
+        raw = re.sub(r"\\(.)", lambda x: x.group(1) if x.group(1) in "\\'\"" else '\\' + x.group(1), m.group(1))
+        d = json.loads(raw)
+    except Exception as e:  # noqa: BLE001
+        print('site roster not readable:', type(e).__name__, e)
+        return out
+    for k, v in d.items():
+        if k[1:3] != FIPS or not v or v == 'Vacant':
+            continue
+        for nm in v.split(';'):
+            out.append((nm.strip(), 'State Senate' if k[0] == 'U' else 'State House', str(int(k[3:]))))
+    print('sitting legislators from site roster:', len(out))
+    return out
+
+
+def roster_seat(roster, office, cand, committee):
+    """(name, district) of the one sitting member of this chamber matching the candidate or committee name."""
+    ct = set(name_toks(cand)) if cand else set(norm(committee).split())
+    hits = set()
+    for nm, o, d in roster:
+        t = name_toks(nm)
+        if o == office and t and t[-1] in ct and (not cand or t[0][:3] in {x[:3] for x in ct}):
+            hits.add((nm, d))
+    return next(iter(hits)) if len(hits) == 1 else (None, None)
+
+
 def office_of(*texts):
     t = ' '.join(x for x in texts if x)
     for pat, lab in OFFICE_PAT:
@@ -201,6 +231,7 @@ def main():
     root = sys.argv[1] if len(sys.argv) > 1 else '.'
     today = dt.date.today().isoformat()
     reg = load_register()
+    roster = load_roster(root)
     rdr = open_csv(CONTRIB)
     hdr = next(rdr)
     ix = colmap(hdr, CON_COLS)
@@ -282,10 +313,18 @@ def main():
             m = re.search(r'(\d{1,3})', rg.get('district', '') or '') or \
                 re.search(r'(?:DISTRICT|HD|SD|DIST)\s*#?\s*0*(\d{1,3})\b', a['committee'].upper())
             dist = str(int(m.group(1))) if m else None
+            if not dist or not rg.get('cand'):
+                nm, d2 = roster_seat(roster, a['office'], rg.get('cand'), a['committee'])
+                if d2 and (not dist or dist == d2):
+                    dist = d2
+                    rg = dict(rg, cand=rg.get('cand') or nm)
+        party = rg.get('party') or None
+        if party in ('Not Available', 'Other', 'None'):
+            party = None
         top = sorted(a['groups'].items(), key=lambda x: -x[1])[:5]
         filers.append({
             'cand': rg.get('cand') or None, 'office': a['office'], 'district': dist,
-            'committee': a['committee'], 'committee_id': code, 'party': rg.get('party') or None,
+            'committee': a['committee'], 'committee_id': code, 'party': party,
             'total': round(a['total'], 2), 'n_contrib': a['n'],
             'by_type': {k: round(a['by'].get(k, 0.0), 2) for k in ('individuals', 'pacs_orgs', 'party', 'self', 'other')},
             'top_groups': [{'n': a['gname'][k], 'amt': round(v, 2)} for k, v in top],
