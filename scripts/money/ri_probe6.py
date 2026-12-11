@@ -4,7 +4,7 @@ Prints headers, counts and type totals only; no donor names.
 Earlier: pick one organization from the picker, then run a dated PAC-type search for it.
 Previous: organization picker on the public Contributions search, then a search for one sitting statewide
 official's committee (PAC-type receipts only). Prints page structure only, no donor names."""
-import re, html, urllib.request, urllib.parse, http.cookiejar, time
+import re, html, urllib.error, urllib.request, urllib.parse, http.cookiejar, time
 UA = 'where-you-stand-data/1.0 (public voter guide; GitHub Actions)'
 URL = 'https://www.ricampaignfinance.com/RIPublic/Contributions.aspx'
 LAST = ['']
@@ -53,17 +53,23 @@ orgrows = [r for r in rows if 'lnkOrgID' in r]
 print('ORG ROWS', len(orgrows))
 for r in orgrows[:4]:
     cells = [' '.join(html.unescape(re.sub('<[^>]+>', ' ', c)).split()) for c in re.findall(r'<td[^>]*>(.*?)</td>', r, re.S | re.I)]
-    print('  ORG ROW CELLS', cells)
+    print('  ORG ROW CELLS', cells[0], cells[-1])
 hdr = re.search(r'dgdOrgSearchResults.*?</tr>', t, re.S)
 print('  ORG HDR', ' '.join(re.sub('<[^>]+>', ' ', hdr.group(0)).split())[:300] if hdr else None)
-ctl = re.search(r"__doPostBack\('(dgdOrgSearchResults\$ctl\d+\$lnkOrgID)'", orgrows[0]).group(1) if orgrows else None
+act = [r for r in orgrows if re.search(r'>\s*Active\s*<', r)]
+print('ACTIVE ORG ROWS', len(act))
+ctl = re.search(r"__doPostBack\('(dgdOrgSearchResults\$ctl\d+\$lnkOrgID)'", act[0]).group(1)
 f = fields(picker); f['__EVENTTARGET'] = ctl; f['__EVENTARGUMENT'] = ''
 u, t = fetch(URL, f)
 f = fields(t)
 f.update({'txtDateFrom': '01/01/2025', 'txtDateTo': '12/11/2026', 'lstContributionType': '0', 'btnSearch': 'Search'})
 for k in list(f):
     if k.startswith('lnk'): f.pop(k)
-u, t = fetch(URL, f)
+try:
+    u, t = fetch(URL, f)
+except urllib.error.HTTPError as e:
+    print('SEARCH HTTPError', e.code, e.url.split('?')[0], 'query keys', [kv.split('=')[0] for kv in e.url.split('?', 1)[-1].split('&')][:30])
+    raise SystemExit(0)
 print('REPORT URL path', u.split('?')[0], 'has OrgID', 'OrgID=' in u)
 summ = re.search(r'Summary Totals(.*?)</table>', t, re.S)
 if summ:
