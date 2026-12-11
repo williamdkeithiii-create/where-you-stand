@@ -1,144 +1,43 @@
 [
  {
-  "id": "IN_leg",
-  "url": "https://iga.in.gov/legislative/2026/legislators",
+  "id": "SD_173",
+  "url": "https://sdlegislature.gov/Legislators/Listing/173",
   "status": 200,
-  "final": "https://iga.in.gov/legislative/2026/legislators",
-  "title": "Indiana General Assembly",
-  "links": 0,
-  "textlen": 0,
+  "final": "https://sdlegislature.gov/Legislators/Listing/173",
+  "title": "2025s Legislator Listing | South Dakota Legislature",
+  "links": 131,
+  "textlen": 4314,
   "botcheck": false,
-  "bad": []
+  "bad": [
+   "failed https://www.google-analytics.com/g/collect?v=2&tid=G-KGTSX87TKD&gtm=45je6c91v9104342416za208zd9104342416xf1&_p=1796982823994&gcd=13l3l3l3l1l1&npa=0&dm",
+   "failed https://www.google-analytics.com/g/collect?v=2&tid=G-JKF7C2K2X9&gtm=45je6c91v9104342416za208zd9104342416xf1&_p=1796982823994&gcd=13l3l3l3l1l1&npa=0&dm",
+   "failed https://www.google-analytics.com/g/collect?v=2&tid=G-JKF7C2K2X9&gtm=45je6c91v9104342416za200zd9104342416xf1&_p=1796982823994&gcd=13l3l3l3l1l1&npa=0&dm",
+   "failed https://www.google-analytics.com/g/collect?v=2&tid=G-KGTSX87TKD&gtm=45je6c91v9104342416za200zd9104342416xf1&_p=1796982823994&gcd=13l3l3l3l1l1&npa=0&dm"
+  ]
  },
  {
-  "id": "AL_HL",
-  "url": "https://alaleg.gov/house/leaders-and-members",
+  "id": "AL_HM",
+  "url": "https://alaleg.gov/house/leaders-and-members/members",
   "status": 200,
-  "final": "https://alaleg.gov/house/leaders-and-members/leaders",
+  "final": "https://alaleg.gov/house/leaders-and-members/members",
   "title": "The Alabama Legislature",
-  "links": 237,
-  "textlen": 1575,
+  "links": 511,
+  "textlen": 11802,
   "botcheck": false,
   "bad": []
  },
  {
-  "id": "SD_arch",
-  "url": "https://sdlegislature.gov/Session/Archived",
+  "id": "MT_click",
+  "url": "https://legislators.legmt.gov/",
   "status": 200,
-  "final": "https://sdlegislature.gov/Session/Archived",
-  "title": "Archive | South Dakota Legislature",
-  "links": 278,
-  "textlen": 4228,
+  "final": "https://legislators.legmt.gov/#/?sessionId=2",
+  "title": "Legislator Explorer",
+  "links": 7,
+  "textlen": 12908,
   "botcheck": false,
   "bad": [
-   "failed https://www.google-analytics.com/g/collect?v=2&tid=G-KGTSX87TKD&gtm=45je6c91h1v9104342416za208zd9104342416xf1&_p=1796982598813&gcd=13l3l3l3l1l1&npa=0&",
-   "failed https://www.google-analytics.com/g/collect?v=2&tid=G-JKF7C2K2X9&gtm=45je6c91h1v9104342416za208zd9104342416xf1&_p=1796982598813&gcd=13l3l3l3l1l1&npa=0&",
-   "failed https://www.google-analytics.com/g/collect?v=2&tid=G-JKF7C2K2X9&gtm=45je6c91h1v9104342416za200zd9104342416xf1&_p=1796982598813&gcd=13l3l3l3l1l1&npa=0&",
-   "failed https://www.google-analytics.com/g/collect?v=2&tid=G-KGTSX87TKD&gtm=45je6c91h1v9104342416za200zd9104342416xf1&_p=1796982598813&gcd=13l3l3l3l1l1&npa=0&"
-  ]
- },
- {
-  "id": "ND_H69p3",
-  "url": "https://ndlegis.gov/assembly/69-2025/regular/members/house?page=3",
-  "status": 200,
-  "final": "https://ndlegis.gov/assembly/69-2025/regular/members/house?page=3",
-  "title": "69th Legislative Assembly Members | North Dakota Legislative Branch",
-  "links": 189,
-  "textlen": 3305,
-  "botcheck": false,
-  "bad": [
-   "failed https://www.google-analytics.com/g/collect?v=2&tid=G-MELJXWXPHN&gtm=45je6c91v9101122221za208zd9101122221xf1&_p=1796982610048&gcd=13l3l3l3l1l1&npa=0&dm"
-  ]
- },
- {
-  "id": "ND_H69p4",
-  "url": "https://ndlegis.gov/assembly/69-2025/regular/members/house?page=4",
-  "status": 200,
-  "final": "https://ndlegis.gov/assembly/69-2025/regular/members/house?page=4",
-  "title": "69th Legislative Assembly Members | North Dakota Legislative Branch",
-  "links": 189,
-  "textlen": 3295,
-  "botcheck": false,
-  "bad": [
-   "failed https://www.google-analytics.com/g/collect?v=2&tid=G-MELJXWXPHN&gtm=45je6c91v9101122221za208zb9104274194zd9104274194xf1&_p=1796982613969&gcd=13l3l3l3l"
-  ]
- },
- {
-  "id": "ND_H69p5",
-  "url": "https://ndlegis.gov/assembly/69-2025/regular/members/house?page=5",
-  "status": 200,
-  "final": "https://ndlegis.gov/assembly/69-2025/regular/members/house?page=5",
-  "title": "69th Legislative Assembly Members | North Dakota Legislative Branch",
-  "links": 189,
-  "textlen": 3249,
-  "botcheck": false,
-  "bad": [
-   "failed https://www.google-analytics.com/g/collect?v=2&tid=G-MELJXWXPHN&gtm=45je6c91v9101122221za208zd9101122221xf1&_p=1796982617958&gcd=13l3l3l3l1l1&npa=0&dm"
-  ]
- },
- {
-  "id": "ND_H69p6",
-  "url": "https://ndlegis.gov/assembly/69-2025/regular/members/house?page=6",
-  "status": 200,
-  "final": "https://ndlegis.gov/assembly/69-2025/regular/members/house?page=6",
-  "title": "69th Legislative Assembly Members | North Dakota Legislative Branch",
-  "links": 163,
-  "textlen": 2667,
-  "botcheck": false,
-  "bad": [
-   "failed https://www.google-analytics.com/g/collect?v=2&tid=G-MELJXWXPHN&gtm=45je6c91v9101122221za208zd9101122221xf1&_p=1796982622591&gcd=13l3l3l3l1l1&npa=0&dm"
-  ]
- },
- {
-  "id": "ND_H70p3",
-  "url": "https://ndlegis.gov/assembly/70-2027/regular/members/house?page=3",
-  "status": 200,
-  "final": "https://ndlegis.gov/assembly/70-2027/regular/members/house?page=3",
-  "title": "70th Legislative Assembly Members | North Dakota Legislative Branch",
-  "links": 184,
-  "textlen": 3117,
-  "botcheck": false,
-  "bad": [
-   "failed https://www.google-analytics.com/g/collect?v=2&tid=G-MELJXWXPHN&gtm=45je6c91v9101122221za208zb9104274194zd9104274194xf1&_p=1796982626483&gcd=13l3l3l3l"
-  ]
- },
- {
-  "id": "ND_H70p4",
-  "url": "https://ndlegis.gov/assembly/70-2027/regular/members/house?page=4",
-  "status": 200,
-  "final": "https://ndlegis.gov/assembly/70-2027/regular/members/house?page=4",
-  "title": "70th Legislative Assembly Members | North Dakota Legislative Branch",
-  "links": 184,
-  "textlen": 3138,
-  "botcheck": false,
-  "bad": [
-   "failed https://www.google-analytics.com/g/collect?v=2&tid=G-MELJXWXPHN&gtm=45je6c91v9101122221za208zb9104274194zd9104274194xf1&_p=1796982630402&gcd=13l3l3l3l"
-  ]
- },
- {
-  "id": "ND_H70p5",
-  "url": "https://ndlegis.gov/assembly/70-2027/regular/members/house?page=5",
-  "status": 200,
-  "final": "https://ndlegis.gov/assembly/70-2027/regular/members/house?page=5",
-  "title": "70th Legislative Assembly Members | North Dakota Legislative Branch",
-  "links": 178,
-  "textlen": 3082,
-  "botcheck": false,
-  "bad": [
-   "failed https://www.google-analytics.com/g/collect?v=2&tid=G-MELJXWXPHN&gtm=45je6c91v9101122221za208zb9104274194zd9104274194xf1&_p=1796982634337&gcd=13l3l3l3l"
-  ]
- },
- {
-  "id": "ND_H70p6",
-  "url": "https://ndlegis.gov/assembly/70-2027/regular/members/house?page=6",
-  "status": 200,
-  "final": "https://ndlegis.gov/assembly/70-2027/regular/members/house?page=6",
-  "title": "Members | North Dakota Legislative Branch",
-  "links": 142,
-  "textlen": 2124,
-  "botcheck": false,
-  "bad": [
-   "failed https://www.google-analytics.com/g/collect?v=2&tid=G-MELJXWXPHN&gtm=45je6c91v9101122221za208zb9104274194zd9104274194xf1&_p=1796982638886&gcd=13l3l3l3l"
+   "failed https://www.legmt.gov/wp-json/legmt/v1/people/legislators",
+   "failed https://www.legmt.gov/wp-json/legmt/v1/people/legislators"
   ]
  }
 ]
