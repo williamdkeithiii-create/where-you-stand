@@ -1,17 +1,19 @@
-name: Quiz votes pull (test branch, read-only)
+name: Quiz votes pull (test branch only)
 on:
   push:
     branches: [quiz-neutral]
     paths: ['scripts/quiz_votes.py', '.github/workflows/quiz_votes.yml']
   workflow_dispatch: {}
 permissions:
-  contents: read
+  contents: write
 jobs:
   pull:
+    if: github.ref == 'refs/heads/quiz-neutral'
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/quiz_votes.py
-      - uses: actions/upload-artifact@v4
-        with: { name: quiz_votes, path: quiz_votes.json }
+      - run: python3 scripts/quiz_votes.py 2> quiz_votes.log; mkdir -p data && mv quiz_votes.json data/quiz_votes.json && mv quiz_votes.log data/quiz_votes.log
+      - run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/quiz_votes.json data/quiz_votes.log && git commit -m "Quiz votes pulled from the official records (test branch)" && git push origin HEAD:quiz-neutral
