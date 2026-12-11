@@ -34,7 +34,7 @@ jobs:
       - name: Keep what the pages showed on this test branch (for matching; removed before the branch is offered)
         if: always()
         run: |
-          rm -rf data/leg_links_raw && mkdir -p data/leg_links_raw && cp -r /tmp/out/. data/leg_links_raw/ || true
+          mkdir -p data/leg_links_raw && cp -r /tmp/out/. data/leg_links_raw/ || true
           git config user.name "where-you-stand-bot"
           git config user.email "actions@users.noreply.github.com"
           git add data/leg_links_raw

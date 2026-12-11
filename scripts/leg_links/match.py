@@ -4,13 +4,14 @@ writes /tmp/leg_cands.json: {key|name: {u, src, offname, offdist, how}} and a li
 A match needs the same chamber, the same district, and a compatible name on the official list."""
 import json, os, re, sys, unicodedata, collections
 ROOT = sys.argv[1] if len(sys.argv) > 1 else '.'
-RAW = os.path.join(ROOT, 'data', 'leg_links_raw')
+RAW = os.environ.get('LEGRAW') or os.path.join(ROOT, 'data', 'leg_links_raw')
 
 def raw(f):
     p = os.path.join(RAW, f + '.json')
     return json.load(open(p)) if os.path.exists(p) else None
 
 def norm(s):
+    s = re.sub(r'[\u200b\u00a0\ufeff]', ' ', s)
     s = unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode().lower()
     s = re.sub(r'\b(rep|sen|hon|dr|delegate|senator|representative|speaker|president|majority|minority|leader|whip|pro|tempore|assistant|new|member|legislative|management|elect|mr|mrs|ms)\b\.?', ' ', s)
     s = re.sub(r'\b(jr|sr|ii|iii|iv)\b\.?', ' ', s)
@@ -110,7 +111,7 @@ def ex_WV():
             if 'lawmaker.cfm?member=' in u and t:
                 byname.setdefault(t.strip(), u)
         for line in r['text'].split('\n'):
-            m = re.match(r'^(.+?)\t(Republican|Democrat\w*|Independent)\t(\d+)\t', line)
+            m = re.match(r'^(.+?)\t(Republican|Democrat\w*|Independent)\t(\d+)\s*$', line) or re.match(r'^(.+?)\t(Republican|Democrat\w*|Independent)\t(\d+)\t', line)
             if m and m.group(1).strip() in byname:
                 out.append((ch, m.group(3), m.group(1).strip(), byname[m.group(1).strip()], f))
     return out
@@ -166,7 +167,7 @@ def ex_OR():
             if m and re.match(r'https://www\.oregonlegislature\.gov/[a-z\-]+/?$', u):
                 byname[m.group(1).strip()] = u
         for m in re.finditer(r'(?:' + title + r'|Speaker|President|Senate President|House Speaker)\s+([^\n]+?)\s*\n\s*Party:[^\n]*\n\s*District:\s*(\d+)', txt):
-            nm = m.group(1).strip()
+            nm = m.group(1).replace('\u200b', '').strip()
             if nm in byname:
                 out.append((ch, m.group(2), nm, byname[nm], f))
     return out
@@ -264,12 +265,39 @@ def ex_CO():
 def ex_GA():
     out = []
     for u, t, c in links('GA_H', r'/members/house/\d+'):
-        m = re.search(r'(?:Democrat|Republican|Independent)\s+(\d+)\s', c + ' ')
+        m = re.search(r'(?:Democrat|Republican|Independent)\s+(\d+)\s', c + ' ') or re.search(r'Party: \w+ District: (\d+)', c)
         if m and t:
             out.append(('L', m.group(1), t, u, 'GA_H'))
     return out
 
-EX = {'54': ex_WV, '38': ex_ND, '44': ex_RI, '46': ex_SD, '35': ex_NM, '49': ex_UT, '41': ex_OR, '36': ex_NY, '56': ex_WY, '02': ex_AK,
+def ex_MT():
+    r = raw('MT_arch'); out = []
+    for m in re.finditer(r'<a href="(roster/individual/\d+\.html)">(.*?)</a>.*?seatCell">\s*(HD|SD)\s*(\d+)', r.get('raw', ''), re.S):
+        nm = re.sub(r'\s+', ' ', m.group(2)).strip().title()
+        out.append(('L' if m.group(3) == 'HD' else 'U', m.group(4), nm, 'https://archive.legmt.gov/legislator-information/' + m.group(1), 'MT_arch'))
+    return out
+
+def ex_DE():
+    out = []
+    for f, ch, ab in (('DE_H', 'L', 'RD'), ('DE_S', 'U', 'SD')):
+        r = raw(f); byd = {}
+        for u, t, c in r['links']:
+            m = re.search(r'https://(?:housedems|housegop|senatedems|senategop)\.delaware\.gov/members/(?:house|senate)-district-(\d+)$', u)
+            if m:
+                byd.setdefault(m.group(1), u)
+        for m in re.finditer(r'\t([^\t\n]+?)\t\((\w)\)\t' + ab + r' (\d+)', r['text']):
+            if m.group(3) in byd:
+                out.append((ch, m.group(3), m.group(1), byd[m.group(3)], f))
+    return out
+
+def ex_PR():
+    out = []
+    r = raw('PR_S')
+    for m in re.finditer(r'href="(/[a-z0-9\-]+)"[^>]*>\s*<div[^>]*><img[^>]*alt="foto de ([^"]+)"', r.get('html', '')):
+        out.append(('U', None, m.group(2), 'https://senado.pr.gov' + m.group(1), 'PR_S'))
+    return out
+
+EX = {'30': ex_MT, '10': ex_DE, '72': ex_PR, '54': ex_WV, '38': ex_ND, '44': ex_RI, '46': ex_SD, '35': ex_NM, '49': ex_UT, '41': ex_OR, '36': ex_NY, '56': ex_WY, '02': ex_AK,
       '31': ex_NE, '32': ex_NV, '24': ex_MD, '20': ex_KS, '22': ex_LA, '05': ex_AR, '17': ex_IL, '08': ex_CO, '13': ex_GA}
 
 def run(states=None):
@@ -286,21 +314,33 @@ def run(states=None):
         rows = fn()
         idx = collections.defaultdict(list)
         for ch, d, n, u, src in rows:
-            idx[(ch, ndist(d))].append((n, u, src))
+            idx[(ch, ndist(d) if d is not None else None)].append((n, u, src))
         for k, nm in miss.get(st, []):
             ch, d = k[0], ndist(k[3:])
             if st == '02' and ch == 'U':
                 d = k[5]
             cands = idx.get((ch, d), [])
+            nodist = idx.get((ch, None), [])
+            how = 'name+district'
+            if not cands and nodist:
+                cands, how = nodist, 'name only (official list shows no district)'
             named = [c for c in cands if c[0] and name_ok(nm, c[0])]
-            urls = sorted(set(c[1] for c in named))
-            if len(urls) == 1:
+            urls = list(dict.fromkeys(c[1] for c in named))
+            if named and len(set(c[2] for c in named if c[1] == urls[0])) and len(set(c[0] and norm(c[0]) for c in named)) == 1:
                 c = named[0]
-                found[k + '|' + nm] = {'u': urls[0], 'off': c[0], 'src': c[2], 'how': 'name+district'}
-            elif not named and cands and all(c[0] is None for c in cands) and len(set(c[1] for c in cands)) == 1:
+                found[k + '|' + nm] = {'u': c[1], 'off': c[0], 'src': c[2], 'how': how}
+                continue
+            if not named and cands and all(c[0] is None for c in cands) and len(set(c[1] for c in cands)) == 1:
                 found[k + '|' + nm] = {'u': cands[0][1], 'off': None, 'src': cands[0][2], 'how': 'district only; page must show the name'}
-            else:
-                notes[k + '|' + nm] = {'cands': sorted(set((c[0] or '?') for c in cands)), 'n_urls': len(urls)}
+                continue
+            if not named and how == 'name+district':
+                last = norm(nm).split()[-1]
+                sur = [c for c in cands if c[0] and last in split_name(c[0])[1]]
+                if len(set(norm(c[0]) for c in sur)) == 1:
+                    c = sur[0]
+                    found[k + '|' + nm] = {'u': c[1], 'off': c[0], 'src': c[2], 'how': 'surname+district; given name differs on the official list'}
+                    continue
+            notes[k + '|' + nm] = {'cands': sorted(set((c[0] or '?') for c in cands))[:6], 'n_named': len(named)}
     return found, notes, {s: len(v) for s, v in miss.items()}
 
 if __name__ == '__main__':
