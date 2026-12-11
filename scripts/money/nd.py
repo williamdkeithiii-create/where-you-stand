@@ -48,7 +48,7 @@ CONTRIB_CATS = {'Monetary', 'In-Kind', 'Total - $200 or less', 'Total - $100 or 
 SKIP = re.compile(r'(?i)loan|refund|return|reimburse|transfer|interest|rebate|forgiv')
 ORGWORD = re.compile(r'(?i)\b(PAC|committee|inc|llc|union|association|assn|party|corp|co\.|company|fund|council|federation|'
                      r'coalition|club|society|league|caucus|alliance|chamber|cooperative|coop|trust|bank|group|partners)\b')
-SUFFIX = {'JR', 'SR', 'II', 'III', 'IV', 'MD', 'DR', 'MR', 'MRS', 'MS'}
+SUFFIX = {'JR', 'SR', 'II', 'III', 'IV', 'MD', 'DR', 'MR', 'MRS', 'MS', 'HON'}
 _n = 0
 
 
@@ -83,8 +83,11 @@ def toks(n):
     return [x for x in re.sub(r'[^A-Z ]', ' ', n.upper().replace("'", '')).split() if x not in SUFFIX and len(x) > 1]
 
 
+HONOR = re.compile(r'(?i)(?<![\w.])(?:mr|mrs|ms|miss|dr|hon|rep|sen)\.?(?![\w])')
+
+
 def cand_name(n):
-    n = ' '.join((n or '').split())
+    n = ' '.join(HONOR.sub(' ', n or '').split())
     if ',' in n:
         a, b = n.split(',', 1)
         n = (b.strip() + ' ' + a.strip()).strip()
@@ -178,8 +181,11 @@ def main():
     for r in orgs:
         if r.get('candidateName'):
             own[norm(cand_name(r['candidateName']))].add(norm(r.get('orgName')))
-    info = {}
+    info, kinds, nooffice = {}, {}, Counter()
     for r in orgs:
+        for k in (r.get('orgID'), r.get('entityId')):
+            if k not in (None, ''):
+                kinds.setdefault(str(k), (r.get('orgType'), r.get('office') or 'no office'))
         if r.get('orgType') != 'Candidate/Candidate Committee':
             continue
         off = OFFICES.get(r.get('office') or '')
@@ -192,6 +198,7 @@ def main():
             if seat:
                 off, dist = seat
         if not off:
+            nooffice[r.get('office') or 'no office, not a sitting legislator'] += 1
             continue
         rec = {'cand': cand_name(r.get('candidateName')) or None, 'office': off, 'district': dist,
                'committee': (r.get('orgName') or '').strip() or None, 'party': PARTY.get(r.get('party') or '', r.get('party') or None)}
@@ -247,7 +254,11 @@ def main():
     print('categories:', cats.most_common())
     print('transaction types:', ttypes.most_common(20))
     print('contributor types (kept rows):', ptypes.most_common())
-    print('rows for registrants not in covered offices:', sum(unmatched.values()), 'registrants', len(unmatched))
+    print('candidate committees left out (by office in the list):', nooffice.most_common())
+    um = Counter()
+    for k, v in unmatched.items():
+        um[kinds.get(k, ('not in candidate/committee list', ''))] += v
+    print('contribution rows not counted, by recipient type and office:', um.most_common())
 
     filers, dropped = [], 0
     for rid, a in agg.items():
