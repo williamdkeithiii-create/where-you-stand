@@ -20,6 +20,7 @@ const targets = JSON.parse(fs.readFileSync(listFile, 'utf8'));
       if (t.last) { const body = rec.text; const low = body.toLowerCase(); rec.hasLast = low.includes(t.last.toLowerCase());
         rec.distHit = t.dist ? new RegExp(t.dist, 'i').test(body) : null; const i = low.indexOf(t.last.toLowerCase()); rec.snip = i >= 0 ? body.slice(Math.max(0, i - 80), i + 120).replace(/\s+/g, ' ') : '';
         delete rec.text; delete rec.links; }
+      if (t.raw && r) { try { rec.raw = (await r.text()).slice(0, 3000000); } catch (e) { rec.raw = 'ERR ' + e; } }
       if (t.html) rec.html = (await p.content()).slice(0, 3000000);
       rec.botcheck = /captcha|are you a robot|verify you are human|access denied|attention required|just a moment/i.test(rec.title + ' ' + rec.text.slice(0, 2000));
       if (rec.status === 403 || rec.status === 429 || rec.botcheck) blocked.add(host);

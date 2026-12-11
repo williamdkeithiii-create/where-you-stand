@@ -2,240 +2,58 @@
 {
 "id": "IN_leg",
 "url": "https://iga.in.gov/legislative/2026/legislators",
-"wait": 20000
+"wait": 25000,
+"html": 1
 },
 {
 "id": "AL_H",
 "url": "https://alaleg.gov/house/leaders-and-members/members-list",
-"wait": 8000
+"wait": 20000,
+"html": 1
 },
 {
 "id": "AL_S",
 "url": "https://alaleg.gov/senate/leaders-and-members/members",
-"wait": 8000
-},
-{
-"id": "WV_H",
-"url": "https://www.wvlegislature.gov/House/roster.cfm"
-},
-{
-"id": "WV_S",
-"url": "https://www.wvlegislature.gov/Senate1/roster.cfm"
-},
-{
-"id": "MT_exp",
-"url": "https://legislators.legmt.gov/",
-"wait": 8000
-},
-{
-"id": "MT_arch",
-"url": "https://archive.legmt.gov/legislator-information/index.html"
-},
-{
-"id": "ND_H70",
-"url": "https://ndlegis.gov/assembly/70-2027/regular/members/house"
-},
-{
-"id": "ND_H70p1",
-"url": "https://ndlegis.gov/assembly/70-2027/regular/members/house?page=1"
-},
-{
-"id": "ND_H70p2",
-"url": "https://ndlegis.gov/assembly/70-2027/regular/members/house?page=2"
-},
-{
-"id": "ND_S70",
-"url": "https://ndlegis.gov/assembly/70-2027/regular/members/senate"
-},
-{
-"id": "ND_S70p1",
-"url": "https://ndlegis.gov/assembly/70-2027/regular/members/senate?page=1"
-},
-{
-"id": "ND_S70p2",
-"url": "https://ndlegis.gov/assembly/70-2027/regular/members/senate?page=2"
-},
-{
-"id": "ND_H69",
-"url": "https://ndlegis.gov/assembly/69-2025/regular/members/house"
-},
-{
-"id": "ND_H69p1",
-"url": "https://ndlegis.gov/assembly/69-2025/regular/members/house?page=1"
-},
-{
-"id": "ND_H69p2",
-"url": "https://ndlegis.gov/assembly/69-2025/regular/members/house?page=2"
-},
-{
-"id": "ND_S69",
-"url": "https://ndlegis.gov/assembly/69-2025/regular/members/senate"
-},
-{
-"id": "ND_S69p1",
-"url": "https://ndlegis.gov/assembly/69-2025/regular/members/senate?page=1"
-},
-{
-"id": "ND_S69p2",
-"url": "https://ndlegis.gov/assembly/69-2025/regular/members/senate?page=2"
-},
-{
-"id": "RI_S",
-"url": "https://www.rilegislature.gov/senators/default.aspx"
-},
-{
-"id": "RI_H",
-"url": "https://www.rilegislature.gov/representatives/default.aspx"
-},
-{
-"id": "SD_L",
-"url": "https://sdlegislature.gov/Legislators",
-"wait": 8000
-},
-{
-"id": "SD_hist",
-"url": "https://sdlegislature.gov/Historical",
-"wait": 8000
-},
-{
-"id": "NM_H",
-"url": "https://www.nmlegis.gov/Members/Legislator_List?T=R"
-},
-{
-"id": "NM_S",
-"url": "https://www.nmlegis.gov/Members/Legislator_List?T=S"
-},
-{
-"id": "UT_H",
-"url": "https://house.utleg.gov/house-members/"
-},
-{
-"id": "UT_S",
-"url": "https://senate.utah.gov/senate-roster/"
-},
-{
-"id": "OR_H",
-"url": "https://www.oregonlegislature.gov/house/Pages/RepresentativesAll.aspx"
-},
-{
-"id": "OR_S",
-"url": "https://www.oregonlegislature.gov/senate/Pages/SenatorsAll.aspx"
-},
-{
-"id": "NY_A",
-"url": "https://nyassembly.gov/mem/"
+"wait": 8000,
+"html": 1
 },
 {
 "id": "DE_H",
 "url": "https://legis.delaware.gov/Chambers/House/AssemblyMembers",
-"wait": 8000
+"wait": 8000,
+"html": 1
 },
 {
 "id": "DE_S",
 "url": "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers",
-"wait": 8000
-},
-{
-"id": "WY_H",
-"url": "https://wyoleg.gov/Legislators/2026/H",
-"wait": 8000
-},
-{
-"id": "WY_S",
-"url": "https://wyoleg.gov/Legislators/2026/S",
-"wait": 8000
-},
-{
-"id": "WY_H27",
-"url": "https://wyoleg.gov/Legislators/2027/H",
-"wait": 8000
-},
-{
-"id": "WY_S27",
-"url": "https://wyoleg.gov/Legislators/2027/S",
-"wait": 8000
-},
-{
-"id": "AK_H",
-"url": "https://akleg.gov/house.php"
-},
-{
-"id": "AK_S",
-"url": "https://akleg.gov/senate.php"
-},
-{
-"id": "AK_dist",
-"url": "https://w3.akleg.gov/docs/akleg-legislators-by-district.php"
+"wait": 8000,
+"html": 1
 },
 {
 "id": "PR_S",
 "url": "https://senado.pr.gov/senadores",
-"wait": 8000
+"wait": 8000,
+"html": 1
 },
 {
 "id": "PR_H",
 "url": "https://www.camara.pr.gov/representante/",
-"wait": 8000
+"wait": 8000,
+"html": 1
 },
 {
-"id": "NE",
-"url": "https://nebraskalegislature.gov/senators/senator_list.php"
+"id": "MT_arch",
+"url": "https://archive.legmt.gov/legislator-information/index.html",
+"raw": 1
 },
 {
-"id": "NV_A",
-"url": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current"
-},
-{
-"id": "NV_S",
-"url": "https://www.leg.state.nv.us/App/Legislator/A/Senate/Current"
-},
-{
-"id": "MD_H",
-"url": "https://mgaleg.maryland.gov/mgawebsite/Members/Index/house"
-},
-{
-"id": "MD_S",
-"url": "https://mgaleg.maryland.gov/mgawebsite/Members/Index/senate"
-},
-{
-"id": "KS_H",
-"url": "https://kslegislature.gov/b2025_26/house/representatives/"
-},
-{
-"id": "KS_S",
-"url": "https://kslegislature.gov/b2025_26/senate/senators/"
-},
-{
-"id": "LA_H",
-"url": "https://house.louisiana.gov/H_Reps/H_Reps_FullInfo"
-},
-{
-"id": "AR",
-"url": "https://arkleg.state.ar.us/Legislators/List"
-},
-{
-"id": "IL_H",
-"url": "https://ilga.gov/House/Members/List"
-},
-{
-"id": "IL_S",
-"url": "https://ilga.gov/Senate/Members/List"
-},
-{
-"id": "CO",
-"url": "https://leg.colorado.gov/legislators"
-},
-{
-"id": "MS_H",
-"url": "https://www.legislature.ms.gov/legislators/representatives/"
-},
-{
-"id": "GA_H",
-"url": "https://www.legis.ga.gov/members/house",
-"wait": 8000
+"id": "MS_HR",
+"url": "https://www.legislature.ms.gov/legislators/house-roster/",
+"wait": 5000
 },
 {
 "id": "MI_H",
-"url": "https://www.house.mi.gov/AllRepresentatives"
+"url": "https://www.house.mi.gov/AllRepresentatives",
+"html": 1
 }
 ]
