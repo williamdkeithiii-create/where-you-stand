@@ -2,7 +2,7 @@
 const { chromium } = require(process.env.PW); const http = require('http'); const fs = require('fs'); const path = require('path');
 const root = process.cwd();
 // One fixed state lawmaker per state that got official links on this branch (Michigan's is a member-list link).
-const picks = __PICKS__;
+const picks = {"AL": ["L01002", "Ben Harrison"], "AK": ["L02001", "Jeremy Bynum"], "AR": ["L05030", "Fran Cavenaugh"], "CO": ["L08035", "Lorena García"], "DE": ["L10001", "Nnamdi Chukwuocha"], "GA": ["L13113", "Sharon Henderson"], "IL": ["U17007", "Mike Simmons-Gessesse"], "KS": ["L20002", "Ken Collins"], "LA": ["L22012", "Chris Turner"], "MD": ["L24003", "Ken Kerr"], "MI": ["L26004", "Karen Whitsett"], "MT": ["L30001", "Neil Duram"], "NE": ["U31001", "Bob Hallstrom"], "NV": ["L32005", "Brittney Miller"], "NM": ["L35001", "Rod Montoya"], "NY": ["L36004", "Rebecca Kassay"], "ND": ["L38002", "Bert Anderson"], "OR": ["L41001", "Court Boice"], "PR": ["L72001", "Eddie Charbonier"], "RI": ["L44001", "Edith Ajello"], "SD": ["L46001", "Logan Manhart"], "UT": ["L49001", "Tom Peterson"], "WV": ["L54001", "Pat McGeehan"], "WY": ["L56001", "Chip Neiman"]};
 const ROSTER = new Set(['MI']);
 const srv = http.createServer((q, s) => { let f = path.join(root, decodeURIComponent(q.url.split('?')[0])); if (f.endsWith('/')) f += 'index.html';
   fs.readFile(f, (e, b) => { if (e) { s.writeHead(404); return s.end(); } s.writeHead(200, { 'Content-Type': f.endsWith('.html') ? 'text/html' : f.endsWith('.json') ? 'application/json' : 'text/plain' }); s.end(b); }); }).listen(8766);
