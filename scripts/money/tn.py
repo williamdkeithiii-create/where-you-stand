@@ -125,9 +125,10 @@ def candidates():
                                       ('districtField', 'true'), ('electionYearField', 'true'), ('_continue', 'Search')])
             rs = rows_of(req(export_link(h, 'cpresults.htm')))
             if STAGE == 'cands':
-                print('  header:', list(rs[0].keys()) if rs else None, 'sample:', [r.get('name') for r in rs[:4]])
+                print('  header:', list(rs[0].keys()) if rs else None, 'sample:', [(r.get('lastname'), r.get('firstname')) for r in rs[:4]])
             for r in rs:
-                nm = (r.get('name') or '').strip()
+                nm = (r.get('name') or ', '.join(x for x in (' '.join((r.get('lastname') or '').split()),
+                                                              ' '.join((r.get('firstname') or '').split())) if x)).strip()
                 d = re.search(r'\d+', r.get('district') or '')
                 out.setdefault(norm(nm), (ol, str(int(d.group(0))) if d and ol != 'Governor' else None,
                                           (r.get('partyaffliation') or r.get('partyaffiliation') or '').strip() or None, nm))
@@ -165,7 +166,10 @@ def main():
         ks = defaultdict(set)
         for k, v in cands.items():
             ks[key(v[3])].add(k)
-        print('candidates', len(cands), 'test key', key('BLACKBURN, MARSHA'), ks.get(key('BLACKBURN, MARSHA')))
+        print('candidates', len(cands))
+        for t in ('BLACKBURN, MARSHA', 'GREEN, JERRI', 'ROSE, JOHN', 'JOHNSON, JACK', 'PODY, MARK', 'LOWE, J. ADAM',
+                  'FRITTS (GOVERNOR), MONTY', 'SEXTON, CAMERON', 'WATSON, BO'):
+            print('  test', t, '->', [cands[k][:3] for k in ks.get(key(t), set())])
         raise SystemExit(3)
     by_key = defaultdict(set)
     for k, v in cands.items():
