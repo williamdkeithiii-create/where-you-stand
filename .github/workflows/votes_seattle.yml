@@ -1,0 +1,44 @@
+name: Seattle council votes (test branch)
+
+on:
+  push:
+    branches: [votes-seattle]
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: votes-seattle
+  cancel-in-progress: true
+
+jobs:
+  seattle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Probe
+        if: ${{ hashFiles('scripts/local_votes/seattle_probe.py') != '' }}
+        run: python3 -I scripts/local_votes/seattle_probe.py
+      - name: Download roll calls
+        if: ${{ hashFiles('scripts/local_votes/seattle.py') != '' }}
+        run: |
+          python3 -I scripts/local_votes/seattle.py
+          python3 -I -c "
+          import json;d=json.load(open('data/local/votes/seattle.json'))
+          print('window',d['from'],'to',d['through'],'roll calls kept',len(d['votes']))
+          for n,m in d['members'].items(): print(n,m)
+          "
+      - name: Save changes
+        run: |
+          git config user.name "where-you-stand-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/local/votes || true
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -q -m "Seattle council votes $(date -u +%Y-%m-%d) [skip ci]"
+          for i in 1 2 3 4 5; do git pull -q --rebase --autostash origin votes-seattle && git push -q origin HEAD:votes-seattle && exit 0; sleep $((i*7)); done
+          exit 1
