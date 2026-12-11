@@ -35,7 +35,7 @@ TX_PAGE = B + '/orestar/gotoPublicTransactionSearch.do'
 EL_PAGE = B + '/orestar/GotoSearchByElection.do'
 CYCLE_FROM = dt.date(2025, 1, 1)
 UA = 'where-you-stand-data/1.0 (public voter guide; GitHub Actions)'
-PAUSE = 3.0
+PAUSE = 5.0
 CAP = 5000
 MAX_REQ = 450
 
@@ -74,7 +74,11 @@ def req(path, data=None, ref=TX_PAGE, tries=4):
             return r.read()
         except Exception as e:  # noqa: BLE001
             last = e
+            code = getattr(e, 'code', None)
             print(f'  retry {i+1} {path.split("?")[0]}: {type(e).__name__}: {e}', flush=True)
+            if code == 403:
+                raise SystemExit(f'HTTP 403 from {path.split("?")[0]} after {_nreq} requests: '
+                                 'the host refused this runner; stopping (no workaround)')
             time.sleep(15 * (i + 1))
     raise SystemExit(f'could not fetch {path}: {last}')
 
@@ -140,7 +144,9 @@ def search(start, end, ctype='', amt=None):
     t = ' '.join(re.sub(r'<[^>]+>', ' ', h).replace('&nbsp;', ' ').split())
     m = re.search(r'([\d,]+) records? found', t, re.I)
     if m:
-        return int(m.group(1).replace(',', ''))
+        n = int(m.group(1).replace(',', ''))
+        print(f'  search {start}..{end} type={ctype or "all"} amt={amt}: {n} ({_nreq} requests)', flush=True)
+        return n
     if re.search(r'\bno (?:records|transactions|results)\b', t, re.I):
         return 0
     if 'csrfInvalid' in h or 'orestarStart' in h:
