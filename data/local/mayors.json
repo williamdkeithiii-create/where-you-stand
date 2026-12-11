@@ -1,0 +1,303 @@
+{
+ "rule": "Mayor grade: Said vs. Done score, the share of testable promises kept from the first major address of the mayor's current term (partly kept counts half). A 90+, B 80+, C 70+, D 60+. Fewer than 5 testable promises: Not enough record.",
+ "built": "2026-12-11",
+ "cities": {
+  "Chicago|IL": {
+   "city": "Chicago",
+   "st": "IL",
+   "name": "Brandon Johnson",
+   "party": "Democratic (office is officially nonpartisan)",
+   "speech": "Inaugural address, May 15, 2023 (Chicago has no annual State of the City address; transcript hosted by Chicago Public Library)",
+   "ssrc": "https://chipublib.org/mayor-brandon-johnson-inaugural-address-2023",
+   "n": 4,
+   "total": 4,
+   "checked": "2026-12-11",
+   "status": "not_enough_record",
+   "nr": "Not enough record. The inaugural address of May 15, 2023 had only 4 specific, checkable promises. The rules need at least 5 testable promises before a grade is given."
+  },
+  "Houston|TX": {
+   "city": "Houston",
+   "st": "TX",
+   "name": "John Whitmire",
+   "party": "Democratic (office is officially nonpartisan)",
+   "speech": "First State of the City address, Sep 17, 2024 (no official transcript found; promise list from news reports of the speech)",
+   "ssrc": "https://www.fox26houston.com/news/houston-mayor-john-whitmire-vows-address-waste-before-considering-tax-hike",
+   "n": 2,
+   "total": 2,
+   "checked": "2026-12-11",
+   "status": "not_enough_record",
+   "nr": "Not enough record. The first State of the City address of Sep 17, 2024 had only 2 specific, checkable promises. The rules need at least 5 testable promises before a grade is given."
+  },
+  "Jacksonville|FL": {
+   "city": "Jacksonville",
+   "st": "FL",
+   "name": "Donna Deegan",
+   "party": "Democratic",
+   "speech": "Inaugural address, Jul 1, 2023 (Jacksonville has no annual State of the City; promise list from Jax Daily Record coverage of the speech)",
+   "ssrc": "https://www.jaxdailyrecord.com/news/2023/jul/01/in-inaugural-speech-deegan-says-jacksonville-is-poised-to-rise",
+   "n": 5,
+   "total": 5,
+   "checked": "2026-12-11",
+   "status": "graded",
+   "pct": 60,
+   "grade": "D",
+   "p": [
+    {
+     "r": "partly",
+     "s": "Invest in neglected neighborhoods and fix roads, bridges and drainage",
+     "why": "The city said its first Deegan budget, signed October 2, 2023, carried major increases for roadway, sidewalk and crosswalk work, without itemized amounts for neglected neighborhoods or drainage.",
+     "src": "https://www.jacksonville.gov/welcome/featured-news/mayor-donna-deegan-officially-signs-historic-budget-10-02-2023"
+    },
+    {
+     "r": "kept",
+     "s": "Continue removing aging, leaking septic tank systems",
+     "why": "The FY2023-24 budget signed October 2, 2023 funds septic tank removal.",
+     "src": "https://www.jacksonville.gov/welcome/featured-news/mayor-donna-deegan-officially-signs-historic-budget-10-02-2023"
+    },
+    {
+     "r": "partly",
+     "s": "Fully fund the planned interconnected riverfront park system",
+     "why": "The FY2023-24 budget put tens of millions of dollars toward riverfront parks, the park system and the Emerald Trail combined, without showing the riverfront system as fully funded.",
+     "src": "https://www.jacksonville.gov/welcome/featured-news/mayor-donna-deegan-officially-signs-historic-budget-10-02-2023"
+    },
+    {
+     "r": "partly",
+     "s": "Finish the 30-mile Emerald Trail",
+     "why": "As of June 2026 about 4.6 miles of the Emerald Trail were complete, with the Hogan Street segment under construction.",
+     "src": "https://www.railstotrails.org/trailblog/floridas-emerald-trail-june-2026-trail-of-the-month/"
+    },
+    {
+     "r": "partly",
+     "s": "Streamline city permitting and procurement",
+     "why": "The city reorganized civil plan review and moved it online in 2025 and launched Express Lane Permitting on August 28, 2025; no procurement change was described on the pages opened.",
+     "src": "https://www.jacksonville.gov/welcome/featured-news/city-unveils-express-lane-permitting%E2%80%9D-08-28-2025"
+    }
+   ]
+  },
+  "Los Angeles|CA": {
+   "city": "Los Angeles",
+   "st": "CA",
+   "name": "Karen Bass",
+   "party": "Democratic (office is officially nonpartisan)",
+   "speech": "First State of the City address, Apr 17, 2023",
+   "ssrc": "https://mayor.lacity.gov/SOTC2023",
+   "n": 10,
+   "total": 10,
+   "checked": "2026-12-11",
+   "term": "2022–2026 term, ends Dec 14, 2026",
+   "status": "graded",
+   "pct": 80,
+   "grade": "B",
+   "p": [
+    {
+     "r": "kept",
+     "s": "Fund $250 million to scale Inside Safe citywide",
+     "why": "The City Council approved the 2023-24 budget on May 18, 2023 with $250 million for Inside Safe.",
+     "src": "https://abc7.com/post/city-council-karen-bass-mayor-homeless/13265135/"
+    },
+    {
+     "r": "kept",
+     "s": "Invest a record $1.3 billion in homelessness and housing",
+     "why": "The approved 2023-24 budget included $1.3 billion to address housing and homelessness.",
+     "src": "https://mayor.lacity.gov/news/city-council-approves-bass-budget-unprecedented-investment-confront-homelessness"
+    },
+    {
+     "r": "kept",
+     "s": "Fund city purchases of motels and hotels for interim housing",
+     "why": "The approved 2023-24 budget included $47 million to acquire motels and hotels.",
+     "src": "https://abc7.com/post/city-council-karen-bass-mayor-homeless/13265135/"
+    },
+    {
+     "r": "partly",
+     "s": "Review more than 3,000 city-owned properties for housing use under Executive Directive 3",
+     "why": "The mayor released the Executive Directive 3 report on city land suitable for interim and permanent housing on May 16, 2023; the release does not state how many sites were identified or used.",
+     "src": "https://mayor.lacity.gov/news/mayor-karen-bass-releases-city-owned-land-report-back"
+    },
+    {
+     "r": "partly",
+     "s": "Preserve and rehabilitate nearly 2,000 Skid Row Housing Trust units",
+     "why": "After a city-backed receivership, all 29 former trust buildings had new owners by August 2024 and remain housing, while the city plan to rebuild the worst buildings faltered.",
+     "src": "https://www.aol.com/news/sale-massive-skid-row-homeless-232334959.html"
+    },
+    {
+     "r": "kept",
+     "s": "Use opioid and tobacco settlement funds for treatment beds for unhoused people",
+     "why": "The City Council approved $7.8 million from opioid and tobacco settlement funds for in-patient substance use treatment for unhoused Angelenos.",
+     "src": "https://mayor.lacity.gov/news/city-council-supports-mayors-plan-drug-treatment-and-mental-health-beds"
+    },
+    {
+     "r": "partly",
+     "s": "Fill funding gaps for about 1,000 affordable units through a Fast Track Solutions program",
+     "why": "A March 2024 Los Angeles Housing Department report to the Council refers to a Fast Track gap-financing program the department created, without stating how many units it funded.",
+     "src": "https://docs.lms.lacity.gov/OnlineDocs/2023/23-0038-S4_rpt_hci_3-21-24.pdf"
+    },
+    {
+     "r": "kept",
+     "s": "Get Los Angeles named a target city in the federal homelessness plan",
+     "why": "The White House named Los Angeles in the first cohort of its ALL INside initiative on May 18, 2023.",
+     "src": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2023/05/18/fact-sheet-biden-harris-administration-announces-new-initiative-to-tackle-unsheltered-homelessness"
+    },
+    {
+     "r": "partly",
+     "s": "Hire hundreds of LAPD officers in the next year toward full strength",
+     "why": "The budget targeted about 9,500 officers, but the city projected sworn staffing of 8,908 by June 2024, down from 9,027 when the budget took effect.",
+     "src": "https://www.police1.com/police-recruiting/los-angeles-falls-short-of-lapd-hiring-goal-faces-lowest-officer-levels-in-decades"
+    },
+    {
+     "r": "kept",
+     "s": "Launch an LAPD recruitment campaign with incentives for new recruits",
+     "why": "The adopted 2023-24 budget offered bonuses of up to $15,000 for new and lateral recruits, and the council approved a police contract in August 2023 with higher starting salaries.",
+     "src": "https://abc7.com/post/city-council-karen-bass-mayor-homeless/13265135/"
+    }
+   ]
+  },
+  "New York|NY": {
+   "city": "New York",
+   "st": "NY",
+   "name": "Zohran Mamdani",
+   "party": "Democratic",
+   "speech": "Inaugural address, Jan 1, 2026 (no State of the City delivered yet in this term)",
+   "ssrc": "https://www.nyc.gov/mayors-office/news/2026/01/mayor-zohran-mamdani-inaugural-address",
+   "n": 4,
+   "total": 4,
+   "checked": "2026-12-11",
+   "status": "not_enough_record",
+   "nr": "Not enough record. The inaugural address of Jan 1, 2026 had only 4 specific, checkable promises. The rules need at least 5 testable promises before a grade is given."
+  },
+  "Philadelphia|PA": {
+   "city": "Philadelphia",
+   "st": "PA",
+   "name": "Cherelle L. Parker",
+   "party": "Democratic",
+   "speech": "Inaugural address and 100-day action plan, Jan 2, 2024 (official city release summarizing it)",
+   "ssrc": "https://www.phila.gov/2024-01-02-mayor-cherelle-l-parker-shares-inaugural-vision-action-plan-during-first-day-in-office",
+   "n": 10,
+   "total": 10,
+   "checked": "2026-12-11",
+   "status": "graded",
+   "pct": 80,
+   "grade": "B",
+   "p": [
+    {
+     "r": "kept",
+     "s": "Announce specific plans within 100 days to increase the number of police officers",
+     "why": "The Police Department's 100-day report in April 2024 set out plans for nine recruit classes of at least 350 recruits, rehiring of retired officers and civilian hiring to free sworn officers.",
+     "src": "https://www.phila.gov/media/20240411131032/PPD-100-Day-Report.pdf"
+    },
+    {
+     "r": "kept",
+     "s": "Have the police commissioner deliver plans on gun violence, drugs and quality-of-life crimes",
+     "why": "Commissioner Bethel released a public safety plan on April 11, 2024 with goals and strategies on shootings, the Kensington drug market, retail theft and ATVs.",
+     "src": "https://www.inquirer.com/news/philadelphia-police-public-safety-plan-kevin-bethel-20240411.html"
+    },
+    {
+     "r": "kept",
+     "s": "Launch Clean and Green initiatives on dumping, litter, graffiti, potholes and abandoned cars",
+     "why": "On May 17, 2024 the mayor signed an executive order creating a Clean and Green cabinet and launched a 13-week citywide effort on street cleaning, potholes, abandoned vehicles and abandoned properties starting June 3.",
+     "src": "https://whyy.org/articles/mayor-parker-clean-and-green-cabinet-philadelphia"
+    },
+    {
+     "r": "kept",
+     "s": "Expand the PHL Taking Care of Business corridor cleaning program",
+     "why": "The program grew from 116 commercial corridors and 249 cleaning ambassadors in January 2024 to 155 corridors and 324 ambassadors by March 2025.",
+     "src": "https://www.phila.gov/2025-03-12-city-announces-taking-care-of-business-program-expansion-achievements-from-year-one-of-parker-administration/"
+    },
+    {
+     "r": "kept",
+     "s": "Create One Front Door for city home improvement programs",
+     "why": "By April 2026 the One Philly Front Door online questionnaire was the application route for city home repair programs.",
+     "src": "https://billypenn.com/2026/04/28/home-repair-resources-philadelphia/"
+    },
+    {
+     "r": "partly",
+     "s": "Conduct a top-to-bottom review of the Land Bank",
+     "why": "The administration appointed new Land Bank board members and promised reforms; as of October 2025 an outside organizational assessment was still pending and no completed review was reported.",
+     "src": "https://www.inquirer.com/real-estate/housing/philadelphia-land-bank-parker-30000-houses-20251020.html"
+    },
+    {
+     "r": "partly",
+     "s": "Require every department to list unnecessary permits and regulations within 100 days (PHL Open for Business)",
+     "why": "On April 15, 2024 the mayor signed the PHL Open for Business executive order, and the commerce team catalogued 96 licenses, registrations and permits in the first 100 days, without a reported list of rules to drop.",
+     "src": "https://FOX29.com/news/mayor-cherelle-parker-signs-order-to-help-businesses-in-philadelphia"
+    },
+    {
+     "r": "kept",
+     "s": "Appoint a team focused on minority business success",
+     "why": "The mayor created an Office of Minority Business Success and named Rachel Branson its first director in February 2024.",
+     "src": "https://www.inquirer.com/politics/philadelphia/mayor-cherelle-parker-hires-2026-donovan-west-20240227.html"
+    },
+    {
+     "r": "partly",
+     "s": "Develop a comprehensive strategy for out-of-school programs and student jobs",
+     "why": "An Extended Day, Extended Year pilot began in fall 2024 at 25 schools and nearly doubled after-school seats in district pilot schools; no comprehensive strategy covering student jobs was found.",
+     "src": "https://www.chalkbeat.org/philadelphia/2024/10/10/year-round-school-offers-more-access-to-existing-programs-that-parents-like/"
+    },
+    {
+     "r": "partly",
+     "s": "Develop a strategy for school building modernization with the School District",
+     "why": "The school board adopted a $3 billion facilities plan in April 2026 and the mayor sought state capital funding for it in June 2026; no city capital dollars for the plan were reported.",
+     "src": "https://www.inquirer.com/politics/philadelphia/mayor-parker-harrisburg-school-facilities-plan-funding-20260621.html"
+    }
+   ]
+  },
+  "San Antonio|TX": {
+   "city": "San Antonio",
+   "st": "TX",
+   "name": "Gina Ortiz Jones",
+   "party": "Democratic (office is officially nonpartisan)",
+   "speech": "First State of the City address, Apr 14, 2026 (took office June 2025)",
+   "ssrc": "https://sanantonioreport.org/mayor-gina-ortiz-jones-san-antonio-state-of-the-city-address/",
+   "n": 1,
+   "total": 2,
+   "checked": "2026-12-11",
+   "status": "not_enough_record",
+   "nr": "Not enough record. The first State of the City address of Apr 14, 2026 had only 2 specific, checkable promises, and only 1 can be tested yet. The rules need at least 5 testable promises before a grade is given."
+  },
+  "San Diego|CA": {
+   "city": "San Diego",
+   "st": "CA",
+   "name": "Todd Gloria",
+   "party": "Democratic (office is officially nonpartisan)",
+   "speech": "2025 State of the City address, Jan 15, 2025 (first of his second term, which began Dec 2024; official release summarizing it)",
+   "ssrc": "https://www.sandiego.gov/mayor/mayor-gloria-state-city-we-will-tackle-fiscal-challenges-and-keep-moving-san-diego-forward",
+   "n": 5,
+   "total": 5,
+   "checked": "2026-12-11",
+   "status": "graded",
+   "pct": 70,
+   "grade": "C",
+   "p": [
+    {
+     "r": "partly",
+     "s": "Close the $258 million structural deficit in 2025 without one-time fixes",
+     "why": "The city's November 2026 five-year outlook reported an $88.8 million deficit in FY2027 and projected the general fund to open in balance in FY2028, after about $323 million in ongoing cuts and new revenue.",
+     "src": "https://www.sandiego.gov/mayor/mayor-gloria-eliminates-historic-general-fund-deficit"
+    },
+    {
+     "r": "kept",
+     "s": "Terminate or renegotiate city office leases and consolidate space",
+     "why": "In May 2025 the city renegotiated its 525 B St. lease at a lower rate and moved staff into city-owned space, estimating about $13 million in savings over five years.",
+     "src": "https://www.sandiego.gov/mayor/gloria-administration-saves-taxpayers-millions-rent-leased-office-space"
+    },
+    {
+     "r": "kept",
+     "s": "Open a new Safe Parking site at H Barracks in 2025",
+     "why": "The H Barracks safe parking site, with 190 spaces, had opened by June 2025.",
+     "src": "https://timesofsandiego.com/life/2025/06/11/city-opens-h-barracks-site-safe-parking-program/"
+    },
+    {
+     "r": "partly",
+     "s": "Open other new shelter facilities in 2025",
+     "why": "In April 2025 a new city-funded shelter for young adults opened downtown with room for 43, replacing two interim sites; no other new shelter facility was shown opening in 2025 on the pages opened.",
+     "src": "https://timesofsandiego.com/life/2025/04/11/with-more-homeless-youth-on-streets-san-diego-opens-larger-shelter-to-serve-them/"
+    },
+    {
+     "r": "partly",
+     "s": "Announce a program to encourage starter homes such as row homes, townhomes and condos in the coming months",
+     "why": "On December 10, 2025 the mayor launched Neighborhood Homes for All of Us to support townhomes, rowhomes and cottages, with new rules to be drafted in 2026 and no builder or buyer incentives described.",
+     "src": "https://www.sandiego.gov/sites/default/files/2025-12/12-10-2025-mayor-gloria-launches-new-initiative-to-build-housing-for-families-first-time-buyers.pdf"
+    }
+   ]
+  }
+ }
+}

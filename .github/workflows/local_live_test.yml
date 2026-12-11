@@ -1,0 +1,41 @@
+name: Local and legislature data test (local-live test branch)
+
+on:
+  push:
+    branches: [local-live]
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install a browser for the rehearsal
+        run: |
+          mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm i -s playwright@1.49.1 && npx playwright install --with-deps chromium
+      - name: data/app.json is what the build makes from the page and data files
+        run: |
+          cp data/app.json /tmp/app_before.json
+          python3 -I scripts/build_app_home.py .
+          python3 -I -c "
+          import json,sys
+          a=json.load(open('/tmp/app_before.json')); b=json.load(open('data/app.json'))
+          d=[k for k in set(a)|set(b) if k!='built' and a.get(k)!=b.get(k)]
+          print('differs:', d or 'nothing'); sys.exit(1 if d else 0)"
+          git checkout -- data/app.json
+      - name: State lawmaker official links
+        if: always()
+        run: PW=/tmp/pw/node_modules/playwright node scripts/test_leg_links.js
+      - name: City council and county board lists
+        if: always()
+        run: PW=/tmp/pw/node_modules/playwright node scripts/test_local_roster.js
+      - name: Mayor report cards, and app.json matches the page
+        if: always()
+        run: PW=/tmp/pw/node_modules/playwright node scripts/test_mayors.js

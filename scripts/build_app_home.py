@@ -6,9 +6,11 @@ House member and two senators with their record grade, party, class year, phone
 and website, and turn on vote alerts. Everything it needs comes from this file.
 It also carries the state and local layer for the same ZIP: the governor (with the
 Said vs Done grade where one is published), state senators and representatives
-(name, party, official page), and mayors of the 50 largest cities. Grades for state
-lawmakers and mayors are not published yet; the app shows "Grade coming" and picks a
-grade up from data/state_grades.json as soon as that file has one.
+(name, party, official page), and mayors of the 50 largest cities. Mayor grades
+come from data/local/mayors.json (the same Said vs. Done cards the site shows; "gr" for a
+graded mayor, "gs": "Not enough record" where the record is too thin). Grades for state
+lawmakers are not published yet; the app shows "Grade coming" and picks a grade up from
+data/state_grades.json as soon as that file has one.
 Only free parts go in here (grades and contact details). Voting records, the Said vs
 Done promise list, campaign money and headlines stay on the site, behind the paywall.
 
@@ -116,6 +118,12 @@ def party_letter(p):
     return p[:20]
 
 
+def name_key(n):
+    """Same as the page's mayNameKey: lower case, no parentheses, no middle initials."""
+    n = re.sub(r'\([^)]*\)', ' ', str(n or '').lower())
+    return ' '.join(w for w in n.split() if not re.fullmatch(r'[a-z]\.', w))
+
+
 def ok_grade(x):
     if not isinstance(x, dict):
         return None
@@ -138,6 +146,15 @@ def state_local(html):
         extra = {}
     leg_gr = extra.get('legislators') or {}
     city_gr = extra.get('mayors') or {}
+    try:   # mayor Said vs. Done cards the page shows (only independently checked cards are in this file)
+        mj = json.load(open(os.path.join(ROOT, 'data', 'local', 'mayors.json'), encoding='utf-8'))
+    except FileNotFoundError:
+        mj = {}
+    except Exception as e:
+        print('data/local/mayors.json not usable:', e, file=sys.stderr)
+        mj = {}
+    may = mj.get('cities') or {}
+    may_rule = mj.get('rule') or '' if may else ''
 
     i = html.find('const NAME_BY_ABBR')
     names = dict(re.findall(r"([A-Z]{2}):'([^']+)'", html[i:i + 1500]))
@@ -187,11 +204,18 @@ def state_local(html):
         if c.get('councilUrl', '').startswith('https://'):
             o['u'] = c['councilUrl']
         gr = ok_grade(city_gr.get(c['city'] + '|' + c['st']))
+        mc = may.get(c['city'] + '|' + c['st'])
+        if mc and name_key(mc.get('name')) == name_key(m):   # the page's mayor card (data/local/mayors.json), current mayor only
+            if mc.get('status') == 'graded' and isinstance(mc.get('pct'), (int, float)):
+                gr = {'g': letter(mc['pct']), 'pct': mc['pct']}
+            elif mc.get('status') == 'not_enough_record':
+                gr = None
+                o['gs'] = 'Not enough record'
         if gr:
             o['gr'] = gr
         cities.append(o)
     return {'gov': gov, 'leg': leg, 'low': low, 'cities': cities,
-            'local_rule': extra.get('rule') or ''}
+            'local_rule': extra.get('rule') or may_rule}
 
 
 def build():
