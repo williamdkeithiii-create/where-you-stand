@@ -252,6 +252,8 @@ def build():
         gr = rec_grade(att[r['c']].get(k), g and g.get('label'), (funding.get(k) or [None])[0])
         if gr:
             m['gr'] = gr
+        elif isinstance((funding.get(k) or [None])[0], (int, float)):
+            m['fs'] = (funding.get(k) or [None])[0]   # funding score with no record grade (e.g. delegates), same number the site shows
         if c.get('ph'):
             m['ph'] = c['ph']
         if c.get('a'):
