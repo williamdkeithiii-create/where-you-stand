@@ -1,0 +1,7968 @@
+{
+ "st": "MA",
+ "source": "Massachusetts Office of Campaign and Political Finance (OCPF)",
+ "src": "https://www.ocpf.us/",
+ "through": "2026-12-10",
+ "cycle_from": "2025-01-01",
+ "notes": "Receipts dated 2025-01-01 on, from OCPF public data (api.ocpf.us, no login), for the committees of sitting state legislators and statewide officers and of every active committee seeking a statewide office; legislative challengers are not included. Totals count contributions (individual, committee, union/association, unitemized, in-kind); loans, bank interest, savings transfers and other non-contribution receipts are left out. \"self\" is the candidate's own contributions to their committee as itemized; candidate loans are not counted. \"party\" is money from party committees. Top groups are committee, union and association donors only; individual donors are never listed. Party is as filed with OCPF.",
+ "filers": [
+  {
+   "cand": "Michael Minogue",
+   "office": "Governor",
+   "district": null,
+   "committee": "Minogue Committee",
+   "committee_id": "19431",
+   "party": "Republican",
+   "total": 22295720.37,
+   "n_contrib": 6454,
+   "by_type": {
+    "individuals": 2784921.61,
+    "pacs_orgs": 3600.0,
+    "party": 6946.76,
+    "self": 19500252.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "International Brotherhood Of 326 Ibew",
+     "amt": 1000.0
+    },
+    {
+     "n": "Winchester Republican Town Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Chatham Republican Town Committee",
+     "amt": 500.0
+    },
+    {
+     "n": "Dover Republican Town Committee",
+     "amt": 500.0
+    },
+    {
+     "n": "HAVERHILL REPUBLICAN CITY COMMITTEE",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Maura T. Healey",
+   "office": "Governor",
+   "district": null,
+   "committee": "Healey Committee",
+   "committee_id": "15710",
+   "party": "Democratic",
+   "total": 8234931.25,
+   "n_contrib": 47013,
+   "by_type": {
+    "individuals": 7934962.5,
+    "pacs_orgs": 112943.6,
+    "party": 187025.15,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA Democratic State Committee",
+     "amt": 179875.15
+    },
+    {
+     "n": "Construction and General Laborers' Local Union 385",
+     "amt": 2000.0
+    },
+    {
+     "n": "Laborers' International Union of North America Local 151",
+     "amt": 2000.0
+    },
+    {
+     "n": "Massachusetts Organization of State Engineers & Scientists",
+     "amt": 2000.0
+    },
+    {
+     "n": "National Association of Government Employees",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Brian Shortsleeve",
+   "office": "Governor",
+   "district": null,
+   "committee": "Shortsleeve Committee",
+   "committee_id": "19172",
+   "party": "Republican",
+   "total": 3898306.28,
+   "n_contrib": 3493,
+   "by_type": {
+    "individuals": 1897966.88,
+    "pacs_orgs": 300.0,
+    "party": 0.0,
+    "self": 2000000.0,
+    "other": 39.4
+   },
+   "top_groups": [
+    {
+     "n": "St Hilaire Committee",
+     "amt": 200.0
+    },
+    {
+     "n": "Michael O'Keefe Committee",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Mike Kennealy",
+   "office": "Governor",
+   "district": null,
+   "committee": "Kennealy Committee",
+   "committee_id": "19091",
+   "party": "Republican",
+   "total": 993429.93,
+   "n_contrib": 2130,
+   "by_type": {
+    "individuals": 944898.18,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 48470.2,
+    "other": 61.55
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Andrea James",
+   "office": "Governor",
+   "district": null,
+   "committee": "James Committee",
+   "committee_id": "19010",
+   "party": null,
+   "total": 53397.23,
+   "n_contrib": 626,
+   "by_type": {
+    "individuals": 53123.23,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 26.0,
+    "other": 248.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Seartch Delva",
+   "office": "Governor",
+   "district": null,
+   "committee": "Delva Committee",
+   "committee_id": "19689",
+   "party": null,
+   "total": 625.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 625.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Aaron Packard",
+   "office": "Governor",
+   "district": null,
+   "committee": "Packard Committee",
+   "committee_id": "17979",
+   "party": null,
+   "total": 436.07,
+   "n_contrib": 12,
+   "by_type": {
+    "individuals": 436.07,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Kimberley Driscoll",
+   "office": "Lieutenant Governor",
+   "district": null,
+   "committee": "Driscoll Committee",
+   "committee_id": "15268",
+   "party": "Democratic",
+   "total": 2972969.3,
+   "n_contrib": 6628,
+   "by_type": {
+    "individuals": 2908983.64,
+    "pacs_orgs": 60800.0,
+    "party": 2000.0,
+    "self": 0.0,
+    "other": 1185.66
+   },
+   "top_groups": [
+    {
+     "n": "Association of Magistrates & Assistant Clerks",
+     "amt": 2000.0
+    },
+    {
+     "n": "Massachusetts Organization of State Engineers and Scientists",
+     "amt": 1500.0
+    },
+    {
+     "n": "Carpenters Local Union 339 Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Enterprise Holdings, Inc. / Enterprise Mobility Massachusetts Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Environmental League of Massachusetts Action Fund Political Action Committee",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Shawn Oliver",
+   "office": "Lieutenant Governor",
+   "district": null,
+   "committee": "Oliver Committee",
+   "committee_id": "18168",
+   "party": "Republican",
+   "total": 162241.9,
+   "n_contrib": 365,
+   "by_type": {
+    "individuals": 161047.5,
+    "pacs_orgs": 955.0,
+    "party": 200.0,
+    "self": 0.0,
+    "other": 39.4
+   },
+   "top_groups": [
+    {
+     "n": "New Bedford Firefighters Local 841",
+     "amt": 500.0
+    },
+    {
+     "n": "Committee To Elect Scott Pemberton",
+     "amt": 200.0
+    },
+    {
+     "n": "Fairhaven Republican Town Committee",
+     "amt": 200.0
+    },
+    {
+     "n": "Committee To Elect Joseph M Pires",
+     "amt": 100.0
+    },
+    {
+     "n": "St. Gelais Committee",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Anne Manning Martin",
+   "office": "Lieutenant Governor",
+   "district": null,
+   "committee": "Manning Martin Committee",
+   "committee_id": "13923",
+   "party": "Republican",
+   "total": 38548.75,
+   "n_contrib": 172,
+   "by_type": {
+    "individuals": 38548.75,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Andrea Joy Campbell",
+   "office": "Attorney General",
+   "district": null,
+   "committee": "Campbell Committee",
+   "committee_id": "15931",
+   "party": "Democratic",
+   "total": 1931490.51,
+   "n_contrib": 10584,
+   "by_type": {
+    "individuals": 1889065.51,
+    "pacs_orgs": 42125.0,
+    "party": 300.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Laborers' International Union of North America Local 151",
+     "amt": 2000.0
+    },
+    {
+     "n": "80194 Sheet Metal Workers Union Local 17",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Plasterers & Cement Masons Local 534",
+     "amt": 1000.0
+    },
+    {
+     "n": "Construction & General Laborers Local Union 385",
+     "amt": 1000.0
+    },
+    {
+     "n": "Construction & General Laborers' Local Union 385",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Michael Walsh",
+   "office": "Attorney General",
+   "district": null,
+   "committee": "Walsh Committee",
+   "committee_id": "18059",
+   "party": "Republican",
+   "total": 90993.24,
+   "n_contrib": 259,
+   "by_type": {
+    "individuals": 37647.89,
+    "pacs_orgs": 1425.0,
+    "party": 3296.0,
+    "self": 48624.35,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Bourne Republican Town Committee",
+     "amt": 500.0
+    },
+    {
+     "n": "Norfolk Republican Committee",
+     "amt": 500.0
+    },
+    {
+     "n": "North Andover Republican Town Committee",
+     "amt": 500.0
+    },
+    {
+     "n": "Easthampton and Southhampton Republican Committee",
+     "amt": 300.0
+    },
+    {
+     "n": "North Reading Republican Committee",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "William F. Galvin",
+   "office": "Secretary of State",
+   "district": null,
+   "committee": "Galvin Committee",
+   "committee_id": "10176",
+   "party": "Democratic",
+   "total": 451988.0,
+   "n_contrib": 856,
+   "by_type": {
+    "individuals": 375165.0,
+    "pacs_orgs": 76573.0,
+    "party": 250.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "National Assn. of Government Employees",
+     "amt": 1500.0
+    },
+    {
+     "n": "Afscme Council 93 (10/15)",
+     "amt": 1000.0
+    },
+    {
+     "n": "Bank of America MA PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Police Patrolmens Assoc. Pol Action Comm.",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Anne Brensley",
+   "office": "Secretary of State",
+   "district": null,
+   "committee": "Brensley Committee",
+   "committee_id": "19400",
+   "party": "Republican",
+   "total": 77386.99,
+   "n_contrib": 365,
+   "by_type": {
+    "individuals": 54384.99,
+    "pacs_orgs": 300.0,
+    "party": 900.0,
+    "self": 1000.0,
+    "other": 20802.0
+   },
+   "top_groups": [
+    {
+     "n": "Stoneham Republican Town Committee",
+     "amt": 250.0
+    },
+    {
+     "n": "Chelmsford Republican Town Committee",
+     "amt": 200.0
+    },
+    {
+     "n": "Easthampton Republican Committee",
+     "amt": 150.0
+    },
+    {
+     "n": "Foxborough Republican Town Committee",
+     "amt": 150.0
+    },
+    {
+     "n": "Southampton Republican Committee",
+     "amt": 150.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Deborah Goldberg",
+   "office": "Treasurer",
+   "district": null,
+   "committee": "Goldberg Committee",
+   "committee_id": "14385",
+   "party": "Democratic",
+   "total": 481892.0,
+   "n_contrib": 748,
+   "by_type": {
+    "individuals": 467142.0,
+    "pacs_orgs": 14250.0,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Massachusetts and Northern New England Laborers' District Council",
+     "amt": 1000.0
+    },
+    {
+     "n": "NAGE Local 282",
+     "amt": 1000.0
+    },
+    {
+     "n": "National Association of Government Employees",
+     "amt": 1000.0
+    },
+    {
+     "n": "Retired Public Employees Committee For Political Action,2025",
+     "amt": 1000.0
+    },
+    {
+     "n": "Massachusetts Restaurant Association PAC",
+     "amt": 750.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Elizabeth Dionne",
+   "office": "Treasurer",
+   "district": null,
+   "committee": "Dionne Committee",
+   "committee_id": "19582",
+   "party": "Republican",
+   "total": 223641.32,
+   "n_contrib": 784,
+   "by_type": {
+    "individuals": 165881.07,
+    "pacs_orgs": 6750.0,
+    "party": 750.0,
+    "self": 50260.25,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Norfolk County Republican Committee PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Cape Cod Womens Republican Club",
+     "amt": 250.0
+    },
+    {
+     "n": "Jeffrey A. Thompson Committee",
+     "amt": 100.0
+    },
+    {
+     "n": "Robert L. Hedlund Committee",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Carlton Phelps",
+   "office": "Treasurer",
+   "district": null,
+   "committee": "Carlton Phelps",
+   "committee_id": "18767",
+   "party": "Democratic",
+   "total": 4570.0,
+   "n_contrib": 15,
+   "by_type": {
+    "individuals": 3720.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 850.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Diana DiZoglio",
+   "office": "Auditor",
+   "district": null,
+   "committee": "DiZoglio Committee",
+   "committee_id": "15465",
+   "party": "Democratic",
+   "total": 346327.0,
+   "n_contrib": 1195,
+   "by_type": {
+    "individuals": 312727.0,
+    "pacs_orgs": 33600.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Ibew Local 104",
+     "amt": 2000.0
+    },
+    {
+     "n": "LIUNA - LOCAL 175",
+     "amt": 2000.0
+    },
+    {
+     "n": "Nage Local 282",
+     "amt": 2000.0
+    },
+    {
+     "n": "NAGE LOCAL 368",
+     "amt": 1500.0
+    },
+    {
+     "n": "AFSCME COUNCIL 93",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Charles Larkin",
+   "office": "Auditor",
+   "district": null,
+   "committee": "Larkin Committee",
+   "committee_id": "19725",
+   "party": "Libertarian",
+   "total": 1000.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 1000.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Alexander (Al) Ozonoff",
+   "office": "Auditor",
+   "district": null,
+   "committee": "Ozonoff Committee",
+   "committee_id": "19863",
+   "party": null,
+   "total": 610.0,
+   "n_contrib": 9,
+   "by_type": {
+    "individuals": 610.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Michael J. Rodrigues",
+   "office": "State Senate",
+   "district": "1st Bristol & Plymouth",
+   "committee": "Rodrigues Committee",
+   "committee_id": "12978",
+   "party": "Democratic",
+   "total": 675389.53,
+   "n_contrib": 2461,
+   "by_type": {
+    "individuals": 626314.53,
+    "pacs_orgs": 47525.0,
+    "party": 1550.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Comcast Corporation PAC of MA",
+     "amt": 1000.0
+    },
+    {
+     "n": "Cross and Shield Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Enterprise Holdings, Inc. / Enterprise Mobility Massachusetts Political Action Committee",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Nicholas P. Collins",
+   "office": "State Senate",
+   "district": "1st Suffolk",
+   "committee": "Collins Committee",
+   "committee_id": "15084",
+   "party": "Democratic",
+   "total": 609642.43,
+   "n_contrib": 1797,
+   "by_type": {
+    "individuals": 568592.43,
+    "pacs_orgs": 40050.0,
+    "party": 0.0,
+    "self": 1000.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Iatse Local 11",
+     "amt": 2000.0
+    },
+    {
+     "n": "Boston Area Longshoremen Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Gas Workers Union - USW District 4 Local 12003",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Police Patrolmens Assoc. Pol Action Comm.",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Barry R. Finegold",
+   "office": "State Senate",
+   "district": "2nd Essex & Middlesex",
+   "committee": "Finegold Committee",
+   "committee_id": "13045",
+   "party": "Democratic",
+   "total": 571411.1,
+   "n_contrib": 1090,
+   "by_type": {
+    "individuals": 551561.34,
+    "pacs_orgs": 19649.76,
+    "party": 200.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Andover Firefighters Union Local 1658",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Carmens Union Local 589",
+     "amt": 1000.0
+    },
+    {
+     "n": "Eastern Bank PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Mass & Northern NE Laborers District Council PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Massachusetts Bricklayers People's Committee",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Karen Spilka",
+   "office": "State Senate",
+   "district": "Middlesex and Norfolk",
+   "committee": "Spilka Committee",
+   "committee_id": "13758",
+   "party": "Democratic",
+   "total": 559570.68,
+   "n_contrib": 1801,
+   "by_type": {
+    "individuals": 511170.68,
+    "pacs_orgs": 48300.0,
+    "party": 100.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Sprinkler Fitters Local #550 Cope Fund",
+     "amt": 1500.0
+    },
+    {
+     "n": "Construction and General Laborers Local Union 385",
+     "amt": 1050.0
+    },
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Comcast Corporation PAC of MA",
+     "amt": 1000.0
+    },
+    {
+     "n": "Construction and General Laborers Local Union 609",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "William N. Brownsberger",
+   "office": "State Senate",
+   "district": "Suffolk and Middlesex",
+   "committee": "Brownsberger Committee",
+   "committee_id": "14454",
+   "party": "Democratic",
+   "total": 446267.96,
+   "n_contrib": 2231,
+   "by_type": {
+    "individuals": 436225.9,
+    "pacs_orgs": 7900.0,
+    "party": 0.0,
+    "self": 2082.81,
+    "other": 59.25
+   },
+   "top_groups": [
+    {
+     "n": "Boston Plasterers & Cement Masons Local 534",
+     "amt": 500.0
+    },
+    {
+     "n": "Int'l Union of Operating Engineers Local 4 Social Pol Action Committee",
+     "amt": 500.0
+    },
+    {
+     "n": "Ironworkers Union Local 7 Pol Action Comm",
+     "amt": 500.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 500.0
+    },
+    {
+     "n": "MA Assoc. of Realtors Pol Action Comm. - MA RPAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Dylan Fernandes",
+   "office": "State Senate",
+   "district": "Plymouth & Barnstable",
+   "committee": "Fernandes Committee",
+   "committee_id": "16407",
+   "party": "Democratic",
+   "total": 318411.33,
+   "n_contrib": 1626,
+   "by_type": {
+    "individuals": 289464.21,
+    "pacs_orgs": 26725.0,
+    "party": 2200.0,
+    "self": 22.12,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "1199 SEIU-MA PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Collective Bargaining Relief Association COBRA",
+     "amt": 1000.0
+    },
+    {
+     "n": "Enterprise Holdings, Inc. / Enterprise Mobility Massachusetts Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Ironworkers Union Local 7 Pol Action Comm",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "James Eldridge",
+   "office": "State Senate",
+   "district": "Middlesex & Worcester",
+   "committee": "Eldridge Committee",
+   "committee_id": "13811",
+   "party": "Democratic",
+   "total": 314101.7,
+   "n_contrib": 1850,
+   "by_type": {
+    "individuals": 298451.7,
+    "pacs_orgs": 15650.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Teachers Union PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "IBEW Local 2325 Cttee for Political Education PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Local 509 Service Employees Int'l Union Comm on Pol Ed, MA Workers' Pol Action Comm.",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Julian Andre Cyr",
+   "office": "State Senate",
+   "district": "Cape & Islands",
+   "committee": "Cyr Committee",
+   "committee_id": "16300",
+   "party": "Democratic",
+   "total": 254082.87,
+   "n_contrib": 1177,
+   "by_type": {
+    "individuals": 239032.87,
+    "pacs_orgs": 14500.0,
+    "party": 550.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "1199 SEIU Mass Political Action Fund",
+     "amt": 1000.0
+    },
+    {
+     "n": "Enterprise Holdings Inc MA PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Local 509 SEIU COPE",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & No. New England Laborers' District Council Political League",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA Coalition of Nurse Practitioners PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Michael Rush",
+   "office": "State Senate",
+   "district": "Norfolk & Suffolk",
+   "committee": "Rush Committee",
+   "committee_id": "13946",
+   "party": "Democratic",
+   "total": 201745.05,
+   "n_contrib": 895,
+   "by_type": {
+    "individuals": 178145.05,
+    "pacs_orgs": 23600.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Norwood Fire Department Local 1631",
+     "amt": 2000.0
+    },
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Police Patrolmens Assoc. Pol Action Comm.",
+     "amt": 1000.0
+    },
+    {
+     "n": "Int'l Brotherhood of Electrical Workers Local 2322 Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Int'l Union of Operating Engineers Local 4 Social Pol Action Committee",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Elizabeth Miranda",
+   "office": "State Senate",
+   "district": "2nd Suffolk",
+   "committee": "Miranda Committee",
+   "committee_id": "16987",
+   "party": "Democratic",
+   "total": 195663.02,
+   "n_contrib": 1053,
+   "by_type": {
+    "individuals": 189913.02,
+    "pacs_orgs": 5750.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Teachers Union PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Massachusetts Teachers Association",
+     "amt": 750.0
+    },
+    {
+     "n": "Massachusetts Brick Layers People's Committee",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Sal N. DiDomenico",
+   "office": "State Senate",
+   "district": "Middlesex & Suffolk",
+   "committee": "DiDomenico Committee",
+   "committee_id": "15031",
+   "party": "Democratic",
+   "total": 192075.0,
+   "n_contrib": 868,
+   "by_type": {
+    "individuals": 166275.0,
+    "pacs_orgs": 25800.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Carpenters Local 328 PAC Fund",
+     "amt": 1000.0
+    },
+    {
+     "n": "Chapter 25 Associated the Nat'l DRIVE PAC of the Int'l Brotherhood of Teamsters",
+     "amt": 1000.0
+    },
+    {
+     "n": "Enterprise Holdings, Inc. / Enterprise Mobility Massachusetts Political Action Committee",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Lydia Edwards",
+   "office": "State Senate",
+   "district": "3rd Suffolk",
+   "committee": "Edwards Committee",
+   "committee_id": "16314",
+   "party": "Democratic",
+   "total": 189264.0,
+   "n_contrib": 940,
+   "by_type": {
+    "individuals": 161214.0,
+    "pacs_orgs": 28050.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Unite Here Local 26",
+     "amt": 1500.0
+    },
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Association of Magistrates & Asst Clerks",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Carpenters Local 328 PAC Fund",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Rebecca Rausch",
+   "office": "State Senate",
+   "district": "Norfolk, Worcester and Middlesex",
+   "committee": "Rausch Committee",
+   "committee_id": "16883",
+   "party": "Democratic",
+   "total": 170710.52,
+   "n_contrib": 728,
+   "by_type": {
+    "individuals": 165310.52,
+    "pacs_orgs": 5400.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Retired Public Employees PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "SEIU Local 32BJ United ADF MA GTO PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Utility Contractors' Association of New England, Inc.",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "John Christopher Velis",
+   "office": "State Senate",
+   "district": "Hampden and Hampshire",
+   "committee": "Velis Committee",
+   "committee_id": "15709",
+   "party": "Democratic",
+   "total": 164304.21,
+   "n_contrib": 1012,
+   "by_type": {
+    "individuals": 146437.51,
+    "pacs_orgs": 17866.7,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Ironworkers Union Local 7 Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "MassAgents PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Nixon Peabody LLP Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Retired Public Employees PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA Assoc. of Realtors Pol Action Comm. - MA RPAC",
+     "amt": 800.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Vanna Howard",
+   "office": "State Senate",
+   "district": "1st Middlesex",
+   "committee": "Howard Committee",
+   "committee_id": "17499",
+   "party": "Democratic",
+   "total": 138530.75,
+   "n_contrib": 983,
+   "by_type": {
+    "individuals": 133830.75,
+    "pacs_orgs": 4700.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Painters District Council #35 PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Local 509 Service Employees Int'l Union Comm on Pol Ed, MA Workers' Pol Action Comm.",
+     "amt": 500.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 500.0
+    },
+    {
+     "n": "Massachusetts Dental Society Political Action Committee",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Michael Moore",
+   "office": "State Senate",
+   "district": "2nd Worcester",
+   "committee": "Moore Committee",
+   "committee_id": "14776",
+   "party": "Democratic",
+   "total": 128022.87,
+   "n_contrib": 529,
+   "by_type": {
+    "individuals": 106322.87,
+    "pacs_orgs": 21700.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Massachusetts Enviromental Police Officers Association",
+     "amt": 1910.0
+    },
+    {
+     "n": "Massachusetts Corrections Officers Federated Union",
+     "amt": 1400.0
+    },
+    {
+     "n": "Associated Subcontractors of MA PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Concrete Producers of Massachusetts Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Fire Chiefs' Association of MA Inc., Pol Action Comm.",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "John Cronin",
+   "office": "State Senate",
+   "district": "Worcester & Middlesex",
+   "committee": "Cronin Committee",
+   "committee_id": "17457",
+   "party": "Democratic",
+   "total": 114660.0,
+   "n_contrib": 385,
+   "by_type": {
+    "individuals": 89710.0,
+    "pacs_orgs": 24950.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Int'l Brotherhood of Electrical Workers Local 2322 Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Int'l Union of Operating Engineers Local 4 Social Pol Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA Correction Officers Federated Union PAC M.C.O.F.U PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA State Police Commissioned Officers PAC (M.S.P.C.O PAC)",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Bruce Tarr",
+   "office": "State Senate",
+   "district": "1st Essex & Middlesex",
+   "committee": "Tarr Committee",
+   "committee_id": "11916",
+   "party": "Republican",
+   "total": 105389.35,
+   "n_contrib": 481,
+   "by_type": {
+    "individuals": 94639.35,
+    "pacs_orgs": 10750.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Professional Fire Fighters of MA Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Retailers Assoc of MA Pol Action Comm.",
+     "amt": 1000.0
+    },
+    {
+     "n": "Retired Public Employees PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Police Patrolmens Assoc. Pol Action Comm.",
+     "amt": 500.0
+    },
+    {
+     "n": "Enterprise Holdings, Inc. / Enterprise Mobility Massachusetts Political Action Committee",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Robyn Kennedy",
+   "office": "State Senate",
+   "district": "1st Worcester",
+   "committee": "Kennedy Committee",
+   "committee_id": "17986",
+   "party": "Democratic",
+   "total": 98737.5,
+   "n_contrib": 681,
+   "by_type": {
+    "individuals": 90437.5,
+    "pacs_orgs": 8300.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Local 509 Service Employees Int'l Union Comm on Pol Ed, MA Workers' Pol Action Comm.",
+     "amt": 1000.0
+    },
+    {
+     "n": "North Atlantic States Regional Council of Carpenters PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "United Assoc. of Plumbers & Pipefitters Local 4 PAC",
+     "amt": 750.0
+    },
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "William J. Driscoll",
+   "office": "State Senate",
+   "district": "Norfolk, Plymouth and Bristol",
+   "committee": "Driscoll Committee",
+   "committee_id": "16441",
+   "party": "Democratic",
+   "total": 97152.0,
+   "n_contrib": 419,
+   "by_type": {
+    "individuals": 82352.0,
+    "pacs_orgs": 14800.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Elevator Constructors Local 4 People's Cttee",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "New England Convenience Store & Energy Marketers Association PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Retired Public Employees PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Peter J. Durant",
+   "office": "State Senate",
+   "district": "Worcester and Hampshire",
+   "committee": "Durant Committee",
+   "committee_id": "15011",
+   "party": "Republican",
+   "total": 94095.08,
+   "n_contrib": 725,
+   "by_type": {
+    "individuals": 92158.78,
+    "pacs_orgs": 1936.3,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA Assoc. of Realtors Pol Action Comm. - MA RPAC",
+     "amt": 400.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Joanne Comerford",
+   "office": "State Senate",
+   "district": "Hampshire, Franklin & Worcester",
+   "committee": "Comerford Committee",
+   "committee_id": "17039",
+   "party": "Democratic",
+   "total": 93932.67,
+   "n_contrib": 1751,
+   "by_type": {
+    "individuals": 85882.67,
+    "pacs_orgs": 8050.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Local 509 Service Employees Int'l Union Comm on Pol Ed, MA Workers' Pol Action Comm.",
+     "amt": 1000.0
+    },
+    {
+     "n": "Massachusetts Teachers Assn",
+     "amt": 1000.0
+    },
+    {
+     "n": "Pipefitters Local #537 Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Patrick O'Connor",
+   "office": "State Senate",
+   "district": "1st Plymouth and Norfolk",
+   "committee": "O'Connor Committee",
+   "committee_id": "16317",
+   "party": "Republican",
+   "total": 88710.0,
+   "n_contrib": 461,
+   "by_type": {
+    "individuals": 73510.0,
+    "pacs_orgs": 15200.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Int'l Brotherhood of Electrical Workers Local 1505 Comm on Pol Education Pol Action Comm.",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Retired Public Employees PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Massachusetts Teachers Assn",
+     "amt": 750.0
+    },
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Brendan Peter Crighton",
+   "office": "State Senate",
+   "district": "3rd Essex",
+   "committee": "Crighton Committee",
+   "committee_id": "15782",
+   "party": "Democratic",
+   "total": 83693.14,
+   "n_contrib": 322,
+   "by_type": {
+    "individuals": 66693.14,
+    "pacs_orgs": 17000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Construction Industries of MA Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Enterprise Holdings, Inc. / Enterprise Mobility Massachusetts Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Local 509 Service Employees Int'l Union Comm on Pol Ed, MA Workers' Pol Action Comm.",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Retired Public Employees PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Paul Mark",
+   "office": "State Senate",
+   "district": "Berkshire, Hampden, Franklin and Hampshire",
+   "committee": "Mark Committee",
+   "committee_id": "15051",
+   "party": "Democratic",
+   "total": 75073.37,
+   "n_contrib": 455,
+   "by_type": {
+    "individuals": 53473.37,
+    "pacs_orgs": 21600.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "IBEW 2324 COPE Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "IBEW Local 2321 COPE PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "IBEW Local 2325 Cttee for Political Education PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Pavel M. Payano",
+   "office": "State Senate",
+   "district": "1st Essex",
+   "committee": "Payano Committee",
+   "committee_id": "15797",
+   "party": "Democratic",
+   "total": 68050.2,
+   "n_contrib": 364,
+   "by_type": {
+    "individuals": 59750.2,
+    "pacs_orgs": 8300.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Liuna Local 175",
+     "amt": 1000.0
+    },
+    {
+     "n": "Unite Here Local 26",
+     "amt": 1000.0
+    },
+    {
+     "n": "Massachusetts Teachers Assn",
+     "amt": 750.0
+    },
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Ryan Fattman",
+   "office": "State Senate",
+   "district": "Worcester and Hampden",
+   "committee": "Fattman Committee",
+   "committee_id": "15006",
+   "party": "Republican",
+   "total": 63227.53,
+   "n_contrib": 223,
+   "by_type": {
+    "individuals": 55833.83,
+    "pacs_orgs": 7393.7,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Boston Police Patrolmens Assoc. Pol Action Comm.",
+     "amt": 500.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 500.0
+    },
+    {
+     "n": "MA Correction Officers Federated Union PAC M.C.O.F.U PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jacob Oliveira",
+   "office": "State Senate",
+   "district": "Hampden, Hampshire and Worcester",
+   "committee": "Oliveira Committee",
+   "committee_id": "17483",
+   "party": "Democratic",
+   "total": 61662.0,
+   "n_contrib": 433,
+   "by_type": {
+    "individuals": 51162.0,
+    "pacs_orgs": 10500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Ibew Local 7 Segregated Account",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "MassAgents PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Massachusetts Teachers Association",
+     "amt": 750.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kelly Dooner",
+   "office": "State Senate",
+   "district": "3rd Bristol and Plymouth",
+   "committee": "Dooner Committee",
+   "committee_id": "17425",
+   "party": "Republican",
+   "total": 56890.05,
+   "n_contrib": 362,
+   "by_type": {
+    "individuals": 54615.05,
+    "pacs_orgs": 1775.0,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Rehoboth Republican Town Committee",
+     "amt": 500.0
+    },
+    {
+     "n": "MA Assoc. of Realtors Pol Action Comm. - MA RPAC",
+     "amt": 400.0
+    },
+    {
+     "n": "Peter J. Durant Committee",
+     "amt": 250.0
+    },
+    {
+     "n": "Jeffrey A. Thompson Committee",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Michael D. Brady",
+   "office": "State Senate",
+   "district": "2nd Plymouth and Norfolk",
+   "committee": "Brady Committee",
+   "committee_id": "14822",
+   "party": "Democratic",
+   "total": 46170.0,
+   "n_contrib": 211,
+   "by_type": {
+    "individuals": 26120.0,
+    "pacs_orgs": 20050.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Brockton Fire Fighters People's Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Massachusetts Teachers Association",
+     "amt": 1000.0
+    },
+    {
+     "n": "National Association of Government Employees",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Michael J. Barrett",
+   "office": "State Senate",
+   "district": "3rd Middlesex",
+   "committee": "Barrett Committee",
+   "committee_id": "10866",
+   "party": "Democratic",
+   "total": 45795.33,
+   "n_contrib": 384,
+   "by_type": {
+    "individuals": 45794.33,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 1.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Paul Feeney",
+   "office": "State Senate",
+   "district": "Bristol & Norfolk",
+   "committee": "Feeney Committee",
+   "committee_id": "14532",
+   "party": "Democratic",
+   "total": 44505.0,
+   "n_contrib": 168,
+   "by_type": {
+    "individuals": 29105.0,
+    "pacs_orgs": 15400.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "I.B.E.W Local Union 104",
+     "amt": 1000.0
+    },
+    {
+     "n": "IBEW Local 2325 Cttee for Political Education PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Local 509 Service Employees Int'l Union Comm on Pol Ed, MA Workers' Pol Action Comm.",
+     "amt": 1000.0
+    },
+    {
+     "n": "Massachusetts Afl-cio Working People's Fund",
+     "amt": 750.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Cindy Friedman",
+   "office": "State Senate",
+   "district": "4th Middlesex",
+   "committee": "Friedman Committee",
+   "committee_id": "16625",
+   "party": "Democratic",
+   "total": 40568.0,
+   "n_contrib": 159,
+   "by_type": {
+    "individuals": 32668.0,
+    "pacs_orgs": 7900.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "1199 SEIU - MA PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Cross and Shield, PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "MA & No. NE Laborer's District Council",
+     "amt": 500.0
+    },
+    {
+     "n": "MA Dental Society",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Cynthia S. Creem",
+   "office": "State Senate",
+   "district": "Norfolk and Middlesex",
+   "committee": "Creem Committee",
+   "committee_id": "12735",
+   "party": "Democratic",
+   "total": 35831.0,
+   "n_contrib": 185,
+   "by_type": {
+    "individuals": 30981.0,
+    "pacs_orgs": 4850.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Local 509 Service Employees Int'l Union Comm on Pol Ed, MA Workers' Pol Action Comm.",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "MA Emergency Medical PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "MA Orthopedic Assoc. Pol Action Comm",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Adam Gomez",
+   "office": "State Senate",
+   "district": "Hampden",
+   "committee": "Gomez Committee",
+   "committee_id": "16166",
+   "party": "Democratic",
+   "total": 30050.0,
+   "n_contrib": 122,
+   "by_type": {
+    "individuals": 28050.0,
+    "pacs_orgs": 2000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 500.0
+    },
+    {
+     "n": "Seiu 509 Cope",
+     "amt": 500.0
+    },
+    {
+     "n": "Seiu Local 32bj United Adf Ma Gto Pac Id 81074",
+     "amt": 500.0
+    },
+    {
+     "n": "Massachusetts Teachers Assn",
+     "amt": 250.0
+    },
+    {
+     "n": "Massachusetts Nurses Pac",
+     "amt": 150.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jason Lewis",
+   "office": "State Senate",
+   "district": "5th Middlesex",
+   "committee": "Lewis Committee",
+   "committee_id": "14713",
+   "party": "Democratic",
+   "total": 27371.0,
+   "n_contrib": 211,
+   "by_type": {
+    "individuals": 19421.0,
+    "pacs_orgs": 7950.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Boston Carmen's Union Local 589 Ocpf 80577",
+     "amt": 500.0
+    },
+    {
+     "n": "Boston Teachers Union PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Ibew Local 2324",
+     "amt": 500.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council #80479",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Joan Lovely",
+   "office": "State Senate",
+   "district": "2nd Essex",
+   "committee": "Lovely Committee",
+   "committee_id": "14258",
+   "party": "Democratic",
+   "total": 18660.0,
+   "n_contrib": 77,
+   "by_type": {
+    "individuals": 13060.0,
+    "pacs_orgs": 5600.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "SEIU 509 COPE",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Police Patrolmen's Assn, Inc. Pac",
+     "amt": 500.0
+    },
+    {
+     "n": "MA & No. New England Laborers' District Council",
+     "amt": 500.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Patricia D. Jehlen",
+   "office": "State Senate",
+   "district": "2nd Middlesex",
+   "committee": "Jehlen Committee",
+   "committee_id": "12008",
+   "party": "Democratic",
+   "total": 4240.0,
+   "n_contrib": 34,
+   "by_type": {
+    "individuals": 1240.0,
+    "pacs_orgs": 3000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "SEIU Local 32BJ United ADF MA GTO PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Boston Teachers Union PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Ibew Local 2324",
+     "amt": 500.0
+    },
+    {
+     "n": "Massachusetts Teachers Association",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "John F. Keenan",
+   "office": "State Senate",
+   "district": "Norfolk & Plymouth",
+   "committee": "Keenan Committee",
+   "committee_id": "15021",
+   "party": "Democratic",
+   "total": 4172.0,
+   "n_contrib": 17,
+   "by_type": {
+    "individuals": 2322.0,
+    "pacs_orgs": 1600.0,
+    "party": 250.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Boston Police Patrolmens Assoc. Pol Action Comm.",
+     "amt": 500.0
+    },
+    {
+     "n": "Elevator Constructors Local 4 People's Cttee 80410",
+     "amt": 500.0
+    },
+    {
+     "n": "Seiu Local 888",
+     "amt": 500.0
+    },
+    {
+     "n": "Plymouth County Democratic League Political Action Committee",
+     "amt": 250.0
+    },
+    {
+     "n": "Professional Fire Fighters of MA Political Action Committee",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Mark Montigny",
+   "office": "State Senate",
+   "district": "2nd Bristol & Plymouth",
+   "committee": "Montigny Committee",
+   "committee_id": "12314",
+   "party": "Democratic",
+   "total": 3350.0,
+   "n_contrib": 7,
+   "by_type": {
+    "individuals": 100.0,
+    "pacs_orgs": 3000.0,
+    "party": 250.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Construction and General Laborers Local Union 385",
+     "amt": 1000.0
+    },
+    {
+     "n": "Greater Southeastern Massachusetts Labor",
+     "amt": 500.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 500.0
+    },
+    {
+     "n": "Professional Fire Fighters of MA Political Action Committee",
+     "amt": 500.0
+    },
+    {
+     "n": "Professional Fire Fighters of MA Political Action Committee (being refunded)",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Aaron Michlewitz",
+   "office": "State House",
+   "district": "3rd Suffolk",
+   "committee": "Michlewitz Committee",
+   "committee_id": "14902",
+   "party": "Democratic",
+   "total": 1060538.48,
+   "n_contrib": 3033,
+   "by_type": {
+    "individuals": 1028910.83,
+    "pacs_orgs": 31600.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 27.65
+   },
+   "top_groups": [
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Association of Magistrates and Assistant Clerks",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Police Patrolmens Assoc. Pol Action Comm.",
+     "amt": 1000.0
+    },
+    {
+     "n": "Comcast Corporation PAC of MA",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Marjorie C. Decker",
+   "office": "State House",
+   "district": "25th Middlesex",
+   "committee": "Decker Committee",
+   "committee_id": "13736",
+   "party": "Democratic",
+   "total": 346097.56,
+   "n_contrib": 1276,
+   "by_type": {
+    "individuals": 306397.56,
+    "pacs_orgs": 39700.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Laborer's International Union of North America Local 151",
+     "amt": 2000.0
+    },
+    {
+     "n": "Northeast Regional Council of Smart",
+     "amt": 2000.0
+    },
+    {
+     "n": "Sprinkler Fitters Local #550",
+     "amt": 2000.0
+    },
+    {
+     "n": "Heat & Frost Insulators Local 6",
+     "amt": 1500.0
+    },
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Michael J. Moran",
+   "office": "State House",
+   "district": "18th Suffolk",
+   "committee": "Moran Committee",
+   "committee_id": "12650",
+   "party": "Democratic",
+   "total": 312178.0,
+   "n_contrib": 1026,
+   "by_type": {
+    "individuals": 288628.0,
+    "pacs_orgs": 23550.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Enterprise Holdings, Inc. / Enterprise Mobility Massachusetts Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Local 509 Service Employees Int'l Union Comm on Pol Ed, MA Workers' Pol Action Comm.",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA Assisted Living Assoc. PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "John Lawn",
+   "office": "State House",
+   "district": "10th Middlesex",
+   "committee": "Lawn Committee",
+   "committee_id": "15297",
+   "party": "Democratic",
+   "total": 268444.98,
+   "n_contrib": 994,
+   "by_type": {
+    "individuals": 248212.08,
+    "pacs_orgs": 20200.0,
+    "party": 0.0,
+    "self": 25.0,
+    "other": 7.9
+   },
+   "top_groups": [
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Police Patrolmens Assoc. Pol Action Comm.",
+     "amt": 1000.0
+    },
+    {
+     "n": "Cross and Shield Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jeffrey Turco",
+   "office": "State House",
+   "district": "19th Suffolk",
+   "committee": "Turco Committee",
+   "committee_id": "17600",
+   "party": "Democratic",
+   "total": 249530.0,
+   "n_contrib": 804,
+   "by_type": {
+    "individuals": 236205.0,
+    "pacs_orgs": 13325.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Boston Police Patrolmens Assoc. Pol Action Comm.",
+     "amt": 1000.0
+    },
+    {
+     "n": "Chapter 25 Associated the Nat'l DRIVE PAC of the Int'l Brotherhood of Teamsters",
+     "amt": 1000.0
+    },
+    {
+     "n": "Int'l Union of Operating Engineers Local 4 Social Pol Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Retired Public Employees PAC",
+     "amt": 800.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Ronald Mariano",
+   "office": "State House",
+   "district": "3rd Norfolk",
+   "committee": "Mariano Committee",
+   "committee_id": "12122",
+   "party": "Democratic",
+   "total": 235261.08,
+   "n_contrib": 570,
+   "by_type": {
+    "individuals": 219711.08,
+    "pacs_orgs": 15550.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Association of Magistrates & Assistant Clerks",
+     "amt": 1000.0
+    },
+    {
+     "n": "Greater Boston Real Estate Board PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Local 509 Service Employees Int'l Union Comm on Pol Ed, MA Workers' Pol Action Comm.",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA Assisted Living Assoc. PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "New Car Dealer Political Action Committee",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Adrian Madaro",
+   "office": "State House",
+   "district": "1st Suffolk",
+   "committee": "Madaro Committee",
+   "committee_id": "15934",
+   "party": "Democratic",
+   "total": 179402.08,
+   "n_contrib": 1012,
+   "by_type": {
+    "individuals": 163902.08,
+    "pacs_orgs": 15500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Boston Carmen's Union Local 589 PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Police Patrolmens Assoc. Pol Action Comm.",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Teachers Union PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Enterprise Holdings, Inc. Massachusetts Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Christopher J. Worrell",
+   "office": "State House",
+   "district": "5th Suffolk",
+   "committee": "Worrell Committee",
+   "committee_id": "17118",
+   "party": "Democratic",
+   "total": 167616.0,
+   "n_contrib": 632,
+   "by_type": {
+    "individuals": 157116.0,
+    "pacs_orgs": 10500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Teachers Union PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Local 509 Service Employees Int'l Union Comm on Pol Ed, MA Workers' Pol Action Comm.",
+     "amt": 1000.0
+    },
+    {
+     "n": "Pipefitters Local #537 Pol Action Comm",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Carole Fiola",
+   "office": "State House",
+   "district": "6th Bristol",
+   "committee": "Fiola Committee",
+   "committee_id": "13597",
+   "party": "Democratic",
+   "total": 166150.2,
+   "n_contrib": 701,
+   "by_type": {
+    "individuals": 142610.0,
+    "pacs_orgs": 20455.0,
+    "party": 3000.0,
+    "self": 30.0,
+    "other": 55.2
+   },
+   "top_groups": [
+    {
+     "n": "MA Democratic State Committee",
+     "amt": 3000.0
+    },
+    {
+     "n": "Enterprise Holdings, Inc. / Enterprise Mobility Massachusetts Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Ma & Northern Ne Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Pipefitters Local #537 Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Massachusetts Association of Realtors, Inc",
+     "amt": 800.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Michael Day",
+   "office": "State House",
+   "district": "31st Middlesex",
+   "committee": "Day Committee",
+   "committee_id": "14975",
+   "party": "Democratic",
+   "total": 165628.75,
+   "n_contrib": 647,
+   "by_type": {
+    "individuals": 144000.0,
+    "pacs_orgs": 20050.0,
+    "party": 1578.75,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA Democratic State Committee",
+     "amt": 1578.75
+    },
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Retired Public Employees PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "John Moran",
+   "office": "State House",
+   "district": "9th Suffolk",
+   "committee": "Moran Committee",
+   "committee_id": "18276",
+   "party": "Democratic",
+   "total": 162878.0,
+   "n_contrib": 707,
+   "by_type": {
+    "individuals": 155878.0,
+    "pacs_orgs": 7000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Local 509 Service Employees Int'l Union Comm on Pol Ed, MA Workers' Pol Action Comm.",
+     "amt": 1250.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Teachers Union PAC",
+     "amt": 750.0
+    },
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "Nixon Peabody LLP Political Action Committee",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "James Murphy",
+   "office": "State House",
+   "district": "4th Norfolk",
+   "committee": "Murphy Committee",
+   "committee_id": "13724",
+   "party": "Democratic",
+   "total": 154485.0,
+   "n_contrib": 729,
+   "by_type": {
+    "individuals": 132355.0,
+    "pacs_orgs": 20130.0,
+    "party": 0.0,
+    "self": 2000.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Police Patrolmens Assoc. Pol Action Comm.",
+     "amt": 1000.0
+    },
+    {
+     "n": "Enterprise Holdings, Inc. / Enterprise Mobility Massachusetts Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA Credit Union League Political Action Committee",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Mark James Cusack",
+   "office": "State House",
+   "district": "5th Norfolk",
+   "committee": "Cusack Committee",
+   "committee_id": "15177",
+   "party": "Democratic",
+   "total": 152739.62,
+   "n_contrib": 542,
+   "by_type": {
+    "individuals": 135689.62,
+    "pacs_orgs": 17050.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "International Brotherhood of Electrical Workers, Local 103 Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Plumbers Union Local #12 PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Utility Workers Union of America AFL-CIO Local 369 PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA Assoc. of Realtors Pol Action Comm. - MA RPAC",
+     "amt": 800.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Leigh Davis",
+   "office": "State House",
+   "district": "3rd Berkshire",
+   "committee": "Davis Committee",
+   "committee_id": "18740",
+   "party": "Democratic",
+   "total": 145711.29,
+   "n_contrib": 782,
+   "by_type": {
+    "individuals": 141661.29,
+    "pacs_orgs": 4000.0,
+    "party": 0.0,
+    "self": 50.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Enterprise Holdings, Inc. / Enterprise Mobility Massachusetts Political Action Committee",
+     "amt": 500.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 500.0
+    },
+    {
+     "n": "National Association of Government Employees",
+     "amt": 500.0
+    },
+    {
+     "n": "Retired Public Employees Committee",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Thomas J. Vitolo",
+   "office": "State House",
+   "district": "15th Norfolk",
+   "committee": "Vitolo Committee",
+   "committee_id": "16893",
+   "party": "Democratic",
+   "total": 141566.0,
+   "n_contrib": 830,
+   "by_type": {
+    "individuals": 128816.0,
+    "pacs_orgs": 12750.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Carpenters Local 328 PAC Fund",
+     "amt": 1000.0
+    },
+    {
+     "n": "Ironworkers Union Local 7 Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Pipefitters Local #537 Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Retired Public Employees PAC",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Tackey Chan",
+   "office": "State House",
+   "district": "2nd Norfolk",
+   "committee": "Chan Committee",
+   "committee_id": "15123",
+   "party": "Democratic",
+   "total": 139769.0,
+   "n_contrib": 473,
+   "by_type": {
+    "individuals": 109069.0,
+    "pacs_orgs": 30700.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "National Association of Government Employees Local 282",
+     "amt": 2000.0
+    },
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Elevator Constructors Local 4 People's Cttee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Enterprise Holdings, Inc. / Enterprise Mobility Massachusetts Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Int'l Union of Operating Engineers Local 4 Social Pol Action Committee",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Simon Cataldo",
+   "office": "State House",
+   "district": "14th Middlesex",
+   "committee": "Cataldo Committee",
+   "committee_id": "17814",
+   "party": "Democratic",
+   "total": 132397.0,
+   "n_contrib": 476,
+   "by_type": {
+    "individuals": 127947.0,
+    "pacs_orgs": 4450.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Ironworkers Union Local 7 Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Chapter 25 Associated the Nat'l DRIVE PAC of the Int'l Brotherhood of Teamsters",
+     "amt": 500.0
+    },
+    {
+     "n": "Local 509 Service Employees Int'l Union Comm on Pol Ed, MA Workers' Pol Action Comm.",
+     "amt": 500.0
+    },
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "William MacGregor",
+   "office": "State House",
+   "district": "10th Suffolk",
+   "committee": "MacGregor Committee",
+   "committee_id": "18261",
+   "party": "Democratic",
+   "total": 130700.63,
+   "n_contrib": 707,
+   "by_type": {
+    "individuals": 120250.63,
+    "pacs_orgs": 10450.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Ironworkers Union Local 7 Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Massachusetts Brick Layers People's Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Pipefitters Local #537 Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Mark Sylvia",
+   "office": "State House",
+   "district": "10th Bristol",
+   "committee": "Sylvia Committee",
+   "committee_id": "18788",
+   "party": "Democratic",
+   "total": 127472.86,
+   "n_contrib": 926,
+   "by_type": {
+    "individuals": 112979.2,
+    "pacs_orgs": 11475.0,
+    "party": 3004.26,
+    "self": 0.0,
+    "other": 14.4
+   },
+   "top_groups": [
+    {
+     "n": "MA Democratic State Committee",
+     "amt": 2504.26
+    },
+    {
+     "n": "Construction & General Laborers Local Union 385",
+     "amt": 2250.0
+    },
+    {
+     "n": "Greater Se Ma Labor Council",
+     "amt": 800.0
+    },
+    {
+     "n": "Carpenters Local 330massachusetts Pac",
+     "amt": 750.0
+    },
+    {
+     "n": "1199 SEIU-MA PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Lisa Field",
+   "office": "State House",
+   "district": "3rd Bristol",
+   "committee": "Field Committee",
+   "committee_id": "19052",
+   "party": "Democratic",
+   "total": 125352.47,
+   "n_contrib": 1010,
+   "by_type": {
+    "individuals": 83862.01,
+    "pacs_orgs": 39685.46,
+    "party": 1600.0,
+    "self": 205.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Easton Democratic Town Committee",
+     "amt": 1500.0
+    },
+    {
+     "n": "Coalition For Social Justice",
+     "amt": 1245.0
+    },
+    {
+     "n": "Glaziers Architectural Metal & Glassworkers Local 1044",
+     "amt": 1000.0
+    },
+    {
+     "n": "Ibew #104 Segregated Account",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA AFL-CIO",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jim Arciero",
+   "office": "State House",
+   "district": "2nd Middlesex",
+   "committee": "Arciero Committee",
+   "committee_id": "14814",
+   "party": "Democratic",
+   "total": 124097.0,
+   "n_contrib": 541,
+   "by_type": {
+    "individuals": 106347.0,
+    "pacs_orgs": 17750.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "New Car Dealer Political Action Committee",
+     "amt": 1500.0
+    },
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Enterprise Holdings, Inc. / Enterprise Mobility Massachusetts Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Int'l Union of Operating Engineers Local 4 Social Pol Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Angelo Puppolo",
+   "office": "State House",
+   "district": "12th Hampden",
+   "committee": "Puppolo Jr. Committee",
+   "committee_id": "12889",
+   "party": "Democratic",
+   "total": 122109.59,
+   "n_contrib": 545,
+   "by_type": {
+    "individuals": 107334.59,
+    "pacs_orgs": 14775.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Construction Laborrers Union",
+     "amt": 1000.0
+    },
+    {
+     "n": "IBEW Local 7",
+     "amt": 1000.0
+    },
+    {
+     "n": "Ironworkers Union Local 7 Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Massachusetts Dental Society Political Action Committee",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Rob Consalvo",
+   "office": "State House",
+   "district": "14th Suffolk",
+   "committee": "Consalvo Committee",
+   "committee_id": "13681",
+   "party": "Democratic",
+   "total": 119245.0,
+   "n_contrib": 760,
+   "by_type": {
+    "individuals": 106395.0,
+    "pacs_orgs": 12750.0,
+    "party": 0.0,
+    "self": 100.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Boston Police Patrolmens Assoc. Pol Action Comm.",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Teachers Union PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Plumbers Union Local #12 PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Retired Public Employees PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "David M. Biele",
+   "office": "State House",
+   "district": "4th Suffolk",
+   "committee": "Biele Committee",
+   "committee_id": "17028",
+   "party": "Democratic",
+   "total": 114090.0,
+   "n_contrib": 456,
+   "by_type": {
+    "individuals": 92740.0,
+    "pacs_orgs": 21350.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "International Alliance of Theatrical Stage Employees Local No 11",
+     "amt": 2000.0
+    },
+    {
+     "n": "Boston Area Longshoremen Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Fire Fighters Local 718",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Police Patrolmens Assoc. Pol Action Comm.",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Paul J. Donato",
+   "office": "State House",
+   "district": "35th Middlesex",
+   "committee": "Donato Committee",
+   "committee_id": "13651",
+   "party": "Democratic",
+   "total": 112505.0,
+   "n_contrib": 520,
+   "by_type": {
+    "individuals": 102905.0,
+    "pacs_orgs": 9600.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Committee To Elect Len Glioanna",
+     "amt": 500.0
+    },
+    {
+     "n": "Ibew Local 103",
+     "amt": 500.0
+    },
+    {
+     "n": "Iron Workers Local #7 Ma Pac",
+     "amt": 500.0
+    },
+    {
+     "n": "Ma & No. New England Laborers' District Council",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jack Lewis",
+   "office": "State House",
+   "district": "7th Middlesex",
+   "committee": "Lewis Committee",
+   "committee_id": "16324",
+   "party": "Democratic",
+   "total": 112110.81,
+   "n_contrib": 948,
+   "by_type": {
+    "individuals": 95860.81,
+    "pacs_orgs": 16150.0,
+    "party": 100.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "MassAgents PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Retired Public Employees PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "Greater Boston Real Estate Board PAC",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Margaret Scarsdale",
+   "office": "State House",
+   "district": "1st Middlesex",
+   "committee": "Scarsdale Committee",
+   "committee_id": "17168",
+   "party": "Democratic",
+   "total": 110837.0,
+   "n_contrib": 497,
+   "by_type": {
+    "individuals": 98587.0,
+    "pacs_orgs": 9000.0,
+    "party": 3250.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA Democratic State Committee",
+     "amt": 3000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Beer Distributors' PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Elm Action Fund",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "James O'Day",
+   "office": "State House",
+   "district": "14th Worcester",
+   "committee": "O'Day Committee",
+   "committee_id": "14668",
+   "party": "Democratic",
+   "total": 110703.3,
+   "n_contrib": 479,
+   "by_type": {
+    "individuals": 91753.3,
+    "pacs_orgs": 18950.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Local 509 Service Employees Int'l Union Comm on Pol Ed, MA Workers' Pol Action Comm.",
+     "amt": 1000.0
+    },
+    {
+     "n": "Seiu Local 32bj United Adf Ma Gto Pac",
+     "amt": 1000.0
+    },
+    {
+     "n": "Atlantic States Reg. Council of Carpenters",
+     "amt": 500.0
+    },
+    {
+     "n": "Beer Distributors PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Meghan Kilcoyne",
+   "office": "State House",
+   "district": "12th Worcester",
+   "committee": "Kilcoyne Committee",
+   "committee_id": "17488",
+   "party": "Democratic",
+   "total": 106447.51,
+   "n_contrib": 582,
+   "by_type": {
+    "individuals": 83600.0,
+    "pacs_orgs": 17650.0,
+    "party": 5197.51,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA Democratic State Committee",
+     "amt": 5197.51
+    },
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Carpenters Local 346 Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Carpenters Local Union #336 Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Local 509 Service Employees Int'l Union Comm on Pol Ed, MA Workers' Pol Action Comm.",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Daniel Joseph Ryan",
+   "office": "State House",
+   "district": "2nd Suffolk",
+   "committee": "Ryan Committee",
+   "committee_id": "15544",
+   "party": "Democratic",
+   "total": 105443.1,
+   "n_contrib": 505,
+   "by_type": {
+    "individuals": 85193.1,
+    "pacs_orgs": 20250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Police Patrolmens Assoc. Pol Action Comm.",
+     "amt": 1000.0
+    },
+    {
+     "n": "Carpenters Local 328 PAC Fund",
+     "amt": 1000.0
+    },
+    {
+     "n": "Chapter 25 Associated the Nat'l DRIVE PAC of the Int'l Brotherhood of Teamsters",
+     "amt": 1000.0
+    },
+    {
+     "n": "Ironworkers Union Local 7 Pol Action Comm",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Thomas Moakley",
+   "office": "State House",
+   "district": "Barnstable, Dukes & Nantucket",
+   "committee": "Moakley Committee",
+   "committee_id": "17401",
+   "party": "Democratic",
+   "total": 96566.9,
+   "n_contrib": 512,
+   "by_type": {
+    "individuals": 89316.9,
+    "pacs_orgs": 6700.0,
+    "party": 550.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Massachusetts Brick Layers People's Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "The Democratic Council of Martha's Vineyard Political Action Committee",
+     "amt": 550.0
+    },
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Carpenters Local 346 Political Action Committee",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kevin G. Honan",
+   "office": "State House",
+   "district": "17th Suffolk",
+   "committee": "Honan Committee",
+   "committee_id": "10595",
+   "party": "Democratic",
+   "total": 96302.0,
+   "n_contrib": 580,
+   "by_type": {
+    "individuals": 79249.0,
+    "pacs_orgs": 15953.0,
+    "party": 0.0,
+    "self": 1100.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Int'l Union of Operating Engineers Local 4 Social Pol Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "International Brotherhood of Electrical Workers, Local 103 Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Ironworkers Union Local 7 Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Michelle Badger",
+   "office": "State House",
+   "district": "1st Plymouth",
+   "committee": "Badger Committee",
+   "committee_id": "18685",
+   "party": "Democratic",
+   "total": 96249.06,
+   "n_contrib": 730,
+   "by_type": {
+    "individuals": 82399.06,
+    "pacs_orgs": 13350.0,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Brotherhood of Locomotive Eng Legislative Board MA PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Ironworkers Union Local 7 Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Teachers Union PAC",
+     "amt": 750.0
+    },
+    {
+     "n": "Int'l Brotherhood of Electrical Workers Local Union 2222 Pol Action Comm",
+     "amt": 750.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jeffrey Roy",
+   "office": "State House",
+   "district": "10th Norfolk",
+   "committee": "Roy Committee",
+   "committee_id": "15490",
+   "party": "Democratic",
+   "total": 95170.0,
+   "n_contrib": 386,
+   "by_type": {
+    "individuals": 80470.0,
+    "pacs_orgs": 14700.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Enterprise Holdings, Inc. / Enterprise Mobility Massachusetts Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Local 509 Service Employees Int'l Union Comm on Pol Ed, MA Workers' Pol Action Comm.",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Sheet Metal Workers Local Union 17 People's Ctte",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Paul K. Frost",
+   "office": "State House",
+   "district": "7th Worcester",
+   "committee": "Frost Committee",
+   "committee_id": "13110",
+   "party": "Republican",
+   "total": 91924.31,
+   "n_contrib": 286,
+   "by_type": {
+    "individuals": 83438.0,
+    "pacs_orgs": 6936.31,
+    "party": 0.0,
+    "self": 1550.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Int'l Union of Operating Engineers Local 4 Social Pol Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA Correction Officers Federated Union PAC M.C.O.F.U PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Retired Public Employees PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA State Police Commissioned Officers PAC (M.S.P.C.O PAC)",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Alice Hanlon Peisch",
+   "office": "State House",
+   "district": "14th Norfolk",
+   "committee": "Peisch Committee",
+   "committee_id": "13951",
+   "party": "Democratic",
+   "total": 88100.0,
+   "n_contrib": 399,
+   "by_type": {
+    "individuals": 71800.0,
+    "pacs_orgs": 16300.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Teachers Union PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Enterprise Holdings, Inc. / Enterprise Mobility Massachusetts Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Local 509 Service Employees Int'l Union Comm on Pol Ed, MA Workers' Pol Action Comm.",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Patrick Kearney",
+   "office": "State House",
+   "district": "4th Plymouth",
+   "committee": "Kearney Committee",
+   "committee_id": "16962",
+   "party": "Democratic",
+   "total": 86163.43,
+   "n_contrib": 333,
+   "by_type": {
+    "individuals": 77463.43,
+    "pacs_orgs": 8700.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Gas Workers Union",
+     "amt": 500.0
+    },
+    {
+     "n": "Carpenters Local 346 Political Action Committee",
+     "amt": 500.0
+    },
+    {
+     "n": "International Brotherhood of Electrical Workers, Local 103 Pol Action Comm",
+     "amt": 500.0
+    },
+    {
+     "n": "Ironworkers Union Local 7 Pol Action Comm",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kathleen LaNatra",
+   "office": "State House",
+   "district": "12th Plymouth",
+   "committee": "LaNatra Committee",
+   "committee_id": "17016",
+   "party": "Democratic",
+   "total": 84693.99,
+   "n_contrib": 458,
+   "by_type": {
+    "individuals": 60528.68,
+    "pacs_orgs": 19073.0,
+    "party": 5092.31,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA Democratic State Committee",
+     "amt": 4592.31
+    },
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Brotherhood of Locomotive Eng Legislative Board MA PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Antonio F. D. Cabral",
+   "office": "State House",
+   "district": "13th Bristol",
+   "committee": "Cabral Committee",
+   "committee_id": "11119",
+   "party": "Democratic",
+   "total": 79590.0,
+   "n_contrib": 477,
+   "by_type": {
+    "individuals": 64655.0,
+    "pacs_orgs": 14935.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Construction & Gen Laborers Union Local #385 AFL CIO",
+     "amt": 1750.0
+    },
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Int'l Brotherhood of Electrical Workers Local 2322 Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Massachusetts Brick Layers People's Committee",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kristin Kassner",
+   "office": "State House",
+   "district": "2nd Essex",
+   "committee": "Kassner Committee",
+   "committee_id": "17935",
+   "party": "Democratic",
+   "total": 79430.0,
+   "n_contrib": 520,
+   "by_type": {
+    "individuals": 63623.0,
+    "pacs_orgs": 12807.0,
+    "party": 3000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA Democratic State Committee",
+     "amt": 3000.0
+    },
+    {
+     "n": "International Brotherhood of Electrical Workers, Local 103 Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA Assoc. of Realtors Pol Action Comm. - MA RPAC",
+     "amt": 600.0
+    },
+    {
+     "n": "Beer Distributors' PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jessica Giannino",
+   "office": "State House",
+   "district": "16th Suffolk",
+   "committee": "Giannino Committee",
+   "committee_id": "17474",
+   "party": "Democratic",
+   "total": 78235.0,
+   "n_contrib": 414,
+   "by_type": {
+    "individuals": 62485.0,
+    "pacs_orgs": 15750.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Chapter 25 Associated the Nat'l DRIVE PAC of the Int'l Brotherhood of Teamsters",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Professional Fire Fighters of MA Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Retired Public Employees PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "David M. Rogers",
+   "office": "State House",
+   "district": "24th Middlesex",
+   "committee": "Rogers Committee",
+   "committee_id": "15483",
+   "party": "Democratic",
+   "total": 76357.47,
+   "n_contrib": 460,
+   "by_type": {
+    "individuals": 68357.47,
+    "pacs_orgs": 8000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Retired Public Employees PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Beer Distributors' PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Ironworkers Union Local 7 Pol Action Comm",
+     "amt": 500.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Marcus Vaughn",
+   "office": "State House",
+   "district": "9th Norfolk",
+   "committee": "Vaughn Committee",
+   "committee_id": "17993",
+   "party": "Republican",
+   "total": 74490.74,
+   "n_contrib": 477,
+   "by_type": {
+    "individuals": 69990.74,
+    "pacs_orgs": 2400.0,
+    "party": 2100.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Franklin Republican Town Comittee",
+     "amt": 500.0
+    },
+    {
+     "n": "International Union of Engineers",
+     "amt": 500.0
+    },
+    {
+     "n": "Ma Republican Housing Pac",
+     "amt": 500.0
+    },
+    {
+     "n": "MCOFU. PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "New England District Council of Laborers",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Hannah Bowen",
+   "office": "State House",
+   "district": "6th Essex",
+   "committee": "Bowen Committee",
+   "committee_id": "17791",
+   "party": "Democratic",
+   "total": 73921.71,
+   "n_contrib": 672,
+   "by_type": {
+    "individuals": 68599.71,
+    "pacs_orgs": 5322.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Environmental League of Massachusetts Action Fund",
+     "amt": 572.0
+    },
+    {
+     "n": "Beverly Teachers Association",
+     "amt": 500.0
+    },
+    {
+     "n": "Painters District Council #35 PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "SEIU 509 COPE OCPF #80224",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Daniel J. Hunt",
+   "office": "State House",
+   "district": "13th Suffolk",
+   "committee": "Hunt Committee",
+   "committee_id": "15721",
+   "party": "Democratic",
+   "total": 73910.0,
+   "n_contrib": 289,
+   "by_type": {
+    "individuals": 67610.0,
+    "pacs_orgs": 6300.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Boston Police Patrolmens Assoc. Pol Action Comm.",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Ironworkers Union Local 7 Pol Action Comm",
+     "amt": 500.0
+    },
+    {
+     "n": "MA & No NE Laborers' District Council",
+     "amt": 500.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Michael P. Kushmerek",
+   "office": "State House",
+   "district": "3rd Worcester",
+   "committee": "Kushmerek Committee",
+   "committee_id": "16838",
+   "party": "Democratic",
+   "total": 72080.0,
+   "n_contrib": 359,
+   "by_type": {
+    "individuals": 57630.0,
+    "pacs_orgs": 14450.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Boston Firefighters Local 718",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA Correction Officers Federated Union PAC M.C.O.F.U PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Massachusetts Brick Layers People's Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "North Atlantic States Regional Council of Carpenters PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Hannah Kane",
+   "office": "State House",
+   "district": "11th Worcester",
+   "committee": "Kane Committee",
+   "committee_id": "15930",
+   "party": "Republican",
+   "total": 67860.0,
+   "n_contrib": 339,
+   "by_type": {
+    "individuals": 65910.0,
+    "pacs_orgs": 1950.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Retired Public Employees PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "MA Correction Officers Federated Union PAC M.C.O.F.U PAC",
+     "amt": 250.0
+    },
+    {
+     "n": "Lebeaux Committee",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Thomas M. Stanley",
+   "office": "State House",
+   "district": "9th Middlesex",
+   "committee": "Stanley Committee",
+   "committee_id": "13645",
+   "party": "Democratic",
+   "total": 67407.36,
+   "n_contrib": 462,
+   "by_type": {
+    "individuals": 49707.36,
+    "pacs_orgs": 17700.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Carpenters Local Union 339 Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Ironworkers Union Local 7 Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Local 509 Service Employees Int'l Union Comm on Pol Ed, MA Workers' Pol Action Comm.",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Frank Moran",
+   "office": "State House",
+   "district": "17th Essex",
+   "committee": "Moran Committee",
+   "committee_id": "15498",
+   "party": "Democratic",
+   "total": 66935.6,
+   "n_contrib": 194,
+   "by_type": {
+    "individuals": 56185.6,
+    "pacs_orgs": 10750.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Liuna-local 175",
+     "amt": 2000.0
+    },
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Local 509 Service Employees Int'l Union Comm on Pol Ed, MA Workers' Pol Action Comm.",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Retired Public Employees PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Michael J. Soter",
+   "office": "State House",
+   "district": "8th Worcester",
+   "committee": "Soter Committee",
+   "committee_id": "15877",
+   "party": "Republican",
+   "total": 65834.0,
+   "n_contrib": 275,
+   "by_type": {
+    "individuals": 61784.0,
+    "pacs_orgs": 4050.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA Correction Officers Federated Union PAC M.C.O.F.U PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Int'l Union of Operating Engineers Local 4 Social Pol Action Committee",
+     "amt": 500.0
+    },
+    {
+     "n": "Massachusetts Corrections Officers Federated Union",
+     "amt": 500.0
+    },
+    {
+     "n": "Retired Public Employees PAC",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kenneth Sweezey",
+   "office": "State House",
+   "district": "6th Plymouth",
+   "committee": "Sweezey Committee",
+   "committee_id": "17882",
+   "party": "Republican",
+   "total": 64796.07,
+   "n_contrib": 424,
+   "by_type": {
+    "individuals": 56671.07,
+    "pacs_orgs": 7625.0,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA Correction Officers Federated Union PAC M.C.O.F.U PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Police Patrolmens Assoc. Pol Action Comm.",
+     "amt": 500.0
+    },
+    {
+     "n": "Plymouth County Republican Club Pol Action Comm.",
+     "amt": 500.0
+    },
+    {
+     "n": "State Police Assoc of Mass. Pol Action Comm",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kip Diggs",
+   "office": "State House",
+   "district": "2nd Barnstable",
+   "committee": "Diggs Committee",
+   "committee_id": "17509",
+   "party": "Democratic",
+   "total": 64230.0,
+   "n_contrib": 304,
+   "by_type": {
+    "individuals": 51780.0,
+    "pacs_orgs": 12450.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Enterprise Holdings, Inc. / Enterprise Mobility Massachusetts Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Massachusetts Brick Layers People's Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Professional Fire Fighters of MA Political Action Committee",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Richard M. Haggerty",
+   "office": "State House",
+   "district": "30th Middlesex",
+   "committee": "Haggerty Committee",
+   "committee_id": "16905",
+   "party": "Democratic",
+   "total": 63100.0,
+   "n_contrib": 288,
+   "by_type": {
+    "individuals": 53750.0,
+    "pacs_orgs": 9350.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Retired Public Employees PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Massachusetts Family Medicine Political Action Committee",
+     "amt": 750.0
+    },
+    {
+     "n": "Greater Boston Real Estate Board PAC",
+     "amt": 650.0
+    },
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "John Barrett",
+   "office": "State House",
+   "district": "1st Berkshire",
+   "committee": "Barrett Committee",
+   "committee_id": "16235",
+   "party": "Democratic",
+   "total": 62792.9,
+   "n_contrib": 254,
+   "by_type": {
+    "individuals": 54835.0,
+    "pacs_orgs": 7950.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 7.9
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "National Association of Government Employees",
+     "amt": 1000.0
+    },
+    {
+     "n": "Beer Distributors' PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "I.B.E.W 2324 Cope Political Action Committee",
+     "amt": 500.0
+    },
+    {
+     "n": "Operating Engineers Local 98 Soc Action Fund Pol Action Comm",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "John J. Mahoney",
+   "office": "State House",
+   "district": "13th Worcester",
+   "committee": "Mahoney Committee",
+   "committee_id": "14681",
+   "party": "Democratic",
+   "total": 60865.45,
+   "n_contrib": 298,
+   "by_type": {
+    "individuals": 48465.45,
+    "pacs_orgs": 12400.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Police Patrolmens Assoc. Pol Action Comm.",
+     "amt": 1000.0
+    },
+    {
+     "n": "IBEW Local 2325 Cttee for Political Education PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Retired Public Employees PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Michael L. Connolly",
+   "office": "State House",
+   "district": "26th Middlesex",
+   "committee": "Connolly Committee",
+   "committee_id": "15470",
+   "party": "Democratic",
+   "total": 60721.86,
+   "n_contrib": 495,
+   "by_type": {
+    "individuals": 53211.86,
+    "pacs_orgs": 7500.0,
+    "party": 0.0,
+    "self": 10.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Boston Teachers Union PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Int'l Brotherhood of Electrical Workers Local Union 2222 Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Ironworkers Union Local 7 Pol Action Comm",
+     "amt": 500.0
+    },
+    {
+     "n": "Local 509 Service Employees Int'l Union Comm on Pol Ed, MA Workers' Pol Action Comm.",
+     "amt": 500.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kate Hogan",
+   "office": "State House",
+   "district": "3rd Middlesex",
+   "committee": "Hogan Committee",
+   "committee_id": "14770",
+   "party": "Democratic",
+   "total": 59030.0,
+   "n_contrib": 380,
+   "by_type": {
+    "individuals": 46480.0,
+    "pacs_orgs": 12550.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Enterprise Holdings, Inc. / Enterprise Mobility Massachusetts Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Local 509 Service Employees Int'l Union Comm on Pol Ed, MA Workers' Pol Action Comm.",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA Assisted Living Assoc. PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Daniel F. Cahill",
+   "office": "State House",
+   "district": "10th Essex",
+   "committee": "Cahill Committee",
+   "committee_id": "15976",
+   "party": "Democratic",
+   "total": 58525.0,
+   "n_contrib": 237,
+   "by_type": {
+    "individuals": 43175.0,
+    "pacs_orgs": 15350.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Enterprise Holdings, Inc. / Enterprise Mobility Massachusetts Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Int'l Union of Operating Engineers Local 4 Social Pol Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA Assoc. of Realtors Pol Action Comm. - MA RPAC",
+     "amt": 600.0
+    },
+    {
+     "n": "Association of Magistrates & Asst Clerks",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Andrew Tarr",
+   "office": "State House",
+   "district": "5th Essex",
+   "committee": "Tarr Committee",
+   "committee_id": "19580",
+   "party": "Democratic",
+   "total": 58444.19,
+   "n_contrib": 299,
+   "by_type": {
+    "individuals": 53444.19,
+    "pacs_orgs": 4900.0,
+    "party": 0.0,
+    "self": 100.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Construction and General Laborers Local 385",
+     "amt": 500.0
+    },
+    {
+     "n": "Local 509 Service Employees Int'l Union Comm on Pol Ed, MA Workers' Pol Action Comm.",
+     "amt": 500.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 500.0
+    },
+    {
+     "n": "Massachusetts Nurses PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Painters District Council #35 PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Bridget Plouffe",
+   "office": "State House",
+   "district": "9th Plymouth",
+   "committee": "Plouffe Committee",
+   "committee_id": "18745",
+   "party": "Democratic",
+   "total": 56959.09,
+   "n_contrib": 347,
+   "by_type": {
+    "individuals": 47686.09,
+    "pacs_orgs": 8923.0,
+    "party": 350.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Brockton Fire Fighters People's Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Carpenters Local 346 Political Action Committee",
+     "amt": 500.0
+    },
+    {
+     "n": "International Brotherhood of Electrical Workers, Local 103 Pol Action Comm",
+     "amt": 500.0
+    },
+    {
+     "n": "Local 509 Service Employees Int'l Union Comm On Pol Ed, Ma Workers' Pol Action Comm.",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Edward Ryan Philips",
+   "office": "State House",
+   "district": "8th Norfolk",
+   "committee": "Philips Committee",
+   "committee_id": "16592",
+   "party": "Democratic",
+   "total": 56342.46,
+   "n_contrib": 333,
+   "by_type": {
+    "individuals": 48842.46,
+    "pacs_orgs": 7500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Carpenters Local 346 Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Local 509 Service Employees Int'l Union Comm on Pol Ed, MA Workers' Pol Action Comm.",
+     "amt": 750.0
+    },
+    {
+     "n": "MA Assoc. of Realtors Pol Action Comm. - MA RPAC",
+     "amt": 600.0
+    },
+    {
+     "n": "Boston Police Patrolmens Assoc. Pol Action Comm.",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "James C. Arena-DeRosa",
+   "office": "State House",
+   "district": "8th Middlesex",
+   "committee": "Arena-DeRosa Committee",
+   "committee_id": "15745",
+   "party": "Democratic",
+   "total": 55980.0,
+   "n_contrib": 280,
+   "by_type": {
+    "individuals": 47380.0,
+    "pacs_orgs": 8550.0,
+    "party": 50.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Construction and General Laborers Local 609",
+     "amt": 1000.0
+    },
+    {
+     "n": "Ironworkers Union Local #7 Ma Pac",
+     "amt": 1000.0
+    },
+    {
+     "n": "Ubc & Ja Local 336",
+     "amt": 750.0
+    },
+    {
+     "n": "Framingham Newton Building Trades Council",
+     "amt": 500.0
+    },
+    {
+     "n": "I. U. O. E. Local No. 4 Pac",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Marc Lombardo",
+   "office": "State House",
+   "district": "22nd Middlesex",
+   "committee": "Lombardo Committee",
+   "committee_id": "14232",
+   "party": "Republican",
+   "total": 55955.0,
+   "n_contrib": 323,
+   "by_type": {
+    "individuals": 54755.0,
+    "pacs_orgs": 1200.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Ma Northern Ne Laborers' District Council Pol Action Comm",
+     "amt": 500.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 500.0
+    },
+    {
+     "n": "Ntn'l Fed of Independent Business Massachusetts Political Action Committee",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Brandy Fluker-Reid",
+   "office": "State House",
+   "district": "12th Suffolk",
+   "committee": "Fluker-Reid Committee",
+   "committee_id": "17478",
+   "party": "Democratic",
+   "total": 55833.0,
+   "n_contrib": 332,
+   "by_type": {
+    "individuals": 47983.0,
+    "pacs_orgs": 7850.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Retired Public Employees PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Boston Patrolmens' Assoc. Pac",
+     "amt": 500.0
+    },
+    {
+     "n": "Boston Teachers Union Pac 80210",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Paul McMurtry",
+   "office": "State House",
+   "district": "11th Norfolk",
+   "committee": "McMurtry Committee",
+   "committee_id": "14680",
+   "party": "Democratic",
+   "total": 53925.0,
+   "n_contrib": 226,
+   "by_type": {
+    "individuals": 37275.0,
+    "pacs_orgs": 16650.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Chapter 25 Associated the Nat'l DRIVE PAC of the Int'l Brotherhood of Teamsters",
+     "amt": 1000.0
+    },
+    {
+     "n": "Int'l Union of Operating Engineers Local 4 Social Pol Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Massachusetts Afl-cio",
+     "amt": 1000.0
+    },
+    {
+     "n": "Massachusetts Brick Layers People's Committee",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Alan Silvia",
+   "office": "State House",
+   "district": "7th Bristol",
+   "committee": "Silvia Committee",
+   "committee_id": "15060",
+   "party": "Democratic",
+   "total": 52736.49,
+   "n_contrib": 245,
+   "by_type": {
+    "individuals": 46289.49,
+    "pacs_orgs": 6410.0,
+    "party": 0.0,
+    "self": 37.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "1199 SEIU-MA PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Gr. Southeastern Mass Labor Council, AFL-CIO",
+     "amt": 500.0
+    },
+    {
+     "n": "Ma Police Pol Action Comm",
+     "amt": 500.0
+    },
+    {
+     "n": "MASSACHUSETTS POLICE PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Tara Hong",
+   "office": "State House",
+   "district": "18th Middlesex",
+   "committee": "Hong Committee",
+   "committee_id": "17978",
+   "party": "Democratic",
+   "total": 52418.35,
+   "n_contrib": 438,
+   "by_type": {
+    "individuals": 41968.35,
+    "pacs_orgs": 10450.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "1199 SEIU - MA PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Beer Distributors' PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Ironworkers Local 7, Ma Pac-ocpf #80219",
+     "amt": 500.0
+    },
+    {
+     "n": "Local 509 Service Employee",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jay Livingstone",
+   "office": "State House",
+   "district": "8th Suffolk",
+   "committee": "Livingstone Committee",
+   "committee_id": "15581",
+   "party": "Democratic",
+   "total": 51307.78,
+   "n_contrib": 220,
+   "by_type": {
+    "individuals": 45305.0,
+    "pacs_orgs": 6000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 2.78
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA Assoc. of Realtors Pol Action Comm. - MA RPAC",
+     "amt": 600.0
+    },
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Anesthesiologists Pol Action Comm. (APAC)",
+     "amt": 500.0
+    },
+    {
+     "n": "Local 509 Service Employees Int'l Union Comm on Pol Ed, MA Workers' Pol Action Comm.",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Tram Nguyen",
+   "office": "State House",
+   "district": "18th Essex",
+   "committee": "Nguyen Committee",
+   "committee_id": "16891",
+   "party": "Democratic",
+   "total": 50983.91,
+   "n_contrib": 270,
+   "by_type": {
+    "individuals": 42033.91,
+    "pacs_orgs": 8950.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Liuna - Local 175",
+     "amt": 1000.0
+    },
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Enterprise Holdings, Inc. / Enterprise Mobility Massachusetts Political Action Committee",
+     "amt": 500.0
+    },
+    {
+     "n": "Ibew Local 1505 Cope Fund",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Danielle W. Gregoire",
+   "office": "State House",
+   "district": "4th Middlesex",
+   "committee": "Gregoire Committee",
+   "committee_id": "14796",
+   "party": "Democratic",
+   "total": 50111.0,
+   "n_contrib": 257,
+   "by_type": {
+    "individuals": 41011.0,
+    "pacs_orgs": 9100.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Local 509 Service Employees Int'l Union Comm on Pol Ed, MA Workers' Pol Action Comm.",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Retired Public Employees PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA Assoc. of Realtors Pol Action Comm. - MA RPAC",
+     "amt": 800.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Ryan Hamilton",
+   "office": "State House",
+   "district": "15th Essex",
+   "committee": "Hamilton  Committee",
+   "committee_id": "17951",
+   "party": "Democratic",
+   "total": 49382.0,
+   "n_contrib": 245,
+   "by_type": {
+    "individuals": 38482.0,
+    "pacs_orgs": 10900.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Methuen Firefighters Local 1691",
+     "amt": 1250.0
+    },
+    {
+     "n": "International Brotherhood of Electrical Workers, Local 103 Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Liuna Local 175",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "Lawrence Teachers Union Committee on Political Action",
+     "amt": 550.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Andres X. Vargas",
+   "office": "State House",
+   "district": "3rd Essex",
+   "committee": "Vargas Committee",
+   "committee_id": "16742",
+   "party": "Democratic",
+   "total": 48790.0,
+   "n_contrib": 281,
+   "by_type": {
+    "individuals": 41640.0,
+    "pacs_orgs": 7150.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "LIUNA - Local 175",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Massachusetts Health and Hospital Association Political Action Committee (MHAPAC)",
+     "amt": 800.0
+    },
+    {
+     "n": "MA Assoc. of Realtors Pol Action Comm. - MA RPAC",
+     "amt": 700.0
+    },
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Steven G. Xiarhos",
+   "office": "State House",
+   "district": "5th Barnstable",
+   "committee": "Xiarhos Committee",
+   "committee_id": "17394",
+   "party": "Republican",
+   "total": 48422.18,
+   "n_contrib": 394,
+   "by_type": {
+    "individuals": 38007.18,
+    "pacs_orgs": 9150.0,
+    "party": 1200.0,
+    "self": 65.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Cape Cod Republican Club PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Firefighters Local 718",
+     "amt": 500.0
+    },
+    {
+     "n": "Boston Police Patrolmen's Assoc. Inc.",
+     "amt": 500.0
+    },
+    {
+     "n": "I.U.O.E> Local",
+     "amt": 500.0
+    },
+    {
+     "n": "MA & No. New England Laborers' District Council",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Danillo Sena",
+   "office": "State House",
+   "district": "37th Middlesex",
+   "committee": "Sena Committee",
+   "committee_id": "17439",
+   "party": "Democratic",
+   "total": 47714.99,
+   "n_contrib": 271,
+   "by_type": {
+    "individuals": 45464.99,
+    "pacs_orgs": 2250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Massachusetts Dental Society Political Action Committee",
+     "amt": 500.0
+    },
+    {
+     "n": "MA Credit Union League Political Action Committee",
+     "amt": 250.0
+    },
+    {
+     "n": "Local 509 Service Employees Int'l Union Comm on Pol Ed, MA Workers' Pol Action Comm.",
+     "amt": 200.0
+    },
+    {
+     "n": "Seiu Local 888",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Michelle Ciccolo",
+   "office": "State House",
+   "district": "15th Middlesex",
+   "committee": "Ciccolo Committee",
+   "committee_id": "16513",
+   "party": "Democratic",
+   "total": 47107.0,
+   "n_contrib": 252,
+   "by_type": {
+    "individuals": 46407.0,
+    "pacs_orgs": 700.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 500.0
+    },
+    {
+     "n": "Environmental League of Massachusetts Action Fund Political Action Committee",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Joseph D. McKenna",
+   "office": "State House",
+   "district": "18th Worcester",
+   "committee": "McKenna Committee",
+   "committee_id": "15809",
+   "party": "Republican",
+   "total": 45875.0,
+   "n_contrib": 183,
+   "by_type": {
+    "individuals": 42465.0,
+    "pacs_orgs": 3410.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Massachusetts Dental Society Political Action Committee",
+     "amt": 500.0
+    },
+    {
+     "n": "MA Assoc. of Realtors Pol Action Comm. - MA RPAC",
+     "amt": 300.0
+    },
+    {
+     "n": "Bradley H. Jones Committee",
+     "amt": 100.0
+    },
+    {
+     "n": "Ryan Fattman Committee",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Aaron Saunders",
+   "office": "State House",
+   "district": "7th Hampden",
+   "committee": "Saunders Committee",
+   "committee_id": "15799",
+   "party": "Democratic",
+   "total": 44902.0,
+   "n_contrib": 210,
+   "by_type": {
+    "individuals": 39152.0,
+    "pacs_orgs": 5750.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "MA Assoc. of Realtors Pol Action Comm. - MA RPAC",
+     "amt": 600.0
+    },
+    {
+     "n": "Retired Public Employees PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "IBEW Local 7",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Steven Ultrino",
+   "office": "State House",
+   "district": "33rd Middlesex",
+   "committee": "Ultrino Committee",
+   "committee_id": "15829",
+   "party": "Democratic",
+   "total": 44425.0,
+   "n_contrib": 310,
+   "by_type": {
+    "individuals": 34575.0,
+    "pacs_orgs": 9850.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Carpenters Local 328 PAC Fund",
+     "amt": 1000.0
+    },
+    {
+     "n": "Chapter 25 Associated the Nat'l DRIVE PAC of the Int'l Brotherhood of Teamsters",
+     "amt": 1000.0
+    },
+    {
+     "n": "Local 509 Service Employees Int'l Union Comm on Pol Ed, MA Workers' Pol Action Comm.",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA Assoc. of Realtors Pol Action Comm. - MA RPAC",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Dennis Gallagher",
+   "office": "State House",
+   "district": "8th Plymouth",
+   "committee": "Gallagher Committee",
+   "committee_id": "18762",
+   "party": "Democratic",
+   "total": 44179.02,
+   "n_contrib": 358,
+   "by_type": {
+    "individuals": 26531.02,
+    "pacs_orgs": 15148.0,
+    "party": 500.0,
+    "self": 2000.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Int'l Brotherhood of Electrical Workers Local 2322 Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Massachusetts Brick Layers People's Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Pipefitters Local #537 Pol Action Comm",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Bud L. Williams",
+   "office": "State House",
+   "district": "11th Hampden",
+   "committee": "Williams Committee",
+   "committee_id": "12894",
+   "party": "Democratic",
+   "total": 44158.33,
+   "n_contrib": 158,
+   "by_type": {
+    "individuals": 38483.33,
+    "pacs_orgs": 5675.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Carmens Union Local 589",
+     "amt": 500.0
+    },
+    {
+     "n": "Int'l Union of Operating Engineers Local 4 Social Pol Action Committee",
+     "amt": 500.0
+    },
+    {
+     "n": "MASSAGENTS PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Mary S. Keefe",
+   "office": "State House",
+   "district": "15th Worcester",
+   "committee": "Keefe Committee",
+   "committee_id": "14957",
+   "party": "Democratic",
+   "total": 43578.0,
+   "n_contrib": 250,
+   "by_type": {
+    "individuals": 31528.0,
+    "pacs_orgs": 12050.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Ubc & Ja Local 336",
+     "amt": 750.0
+    },
+    {
+     "n": "Massachusetts Nurses PAC",
+     "amt": 700.0
+    },
+    {
+     "n": "Beer Distributors' PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "David T. Vieira",
+   "office": "State House",
+   "district": "3rd Barnstable",
+   "committee": "Vieira Committee",
+   "committee_id": "15025",
+   "party": "Republican",
+   "total": 43414.64,
+   "n_contrib": 257,
+   "by_type": {
+    "individuals": 40064.64,
+    "pacs_orgs": 1850.0,
+    "party": 1500.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Cape Cod Republican Club PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Int'l Union of Operating Engineers Local 4 Social Pol Action Committee",
+     "amt": 500.0
+    },
+    {
+     "n": "Ma Republican House Political Action Committee",
+     "amt": 500.0
+    },
+    {
+     "n": "Bradley H. Jones Committee",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Richard Wells",
+   "office": "State House",
+   "district": "7th Norfolk",
+   "committee": "Wells Committee",
+   "committee_id": "18826",
+   "party": "Democratic",
+   "total": 43349.0,
+   "n_contrib": 239,
+   "by_type": {
+    "individuals": 35349.0,
+    "pacs_orgs": 8000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Elevator Constructors Local 4 People's Cttee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Ironworkers Union Local 7 Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Pipefitters Local #537 Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Retired Public Employees PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Joan Meschino",
+   "office": "State House",
+   "district": "3rd Plymouth",
+   "committee": "Meschino Committee",
+   "committee_id": "16293",
+   "party": "Democratic",
+   "total": 42546.12,
+   "n_contrib": 375,
+   "by_type": {
+    "individuals": 39746.12,
+    "pacs_orgs": 2800.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Local 509 Service Employees Int'l Union Comm on Pol Ed, MA Workers' Pol Action Comm.",
+     "amt": 550.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 500.0
+    },
+    {
+     "n": "Massachusetts Dental Society Political Action Committee",
+     "amt": 500.0
+    },
+    {
+     "n": "Aft Massachusetts Operating",
+     "amt": 200.0
+    },
+    {
+     "n": "Matthew McDonough Committee",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Joseph McGonagle",
+   "office": "State House",
+   "district": "28th Middlesex",
+   "committee": "McGonagle Committee",
+   "committee_id": "15577",
+   "party": "Democratic",
+   "total": 40825.0,
+   "n_contrib": 159,
+   "by_type": {
+    "individuals": 31625.0,
+    "pacs_orgs": 9200.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Enterprise Holdings, Inc. / Enterprise Mobility Massachusetts Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "International Brotherhood of Electrical Workers, Local 103 Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Retired Public Employees PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "David Muradian",
+   "office": "State House",
+   "district": "9th Worcester",
+   "committee": "Muradian Committee",
+   "committee_id": "15779",
+   "party": "Republican",
+   "total": 40100.0,
+   "n_contrib": 129,
+   "by_type": {
+    "individuals": 35650.0,
+    "pacs_orgs": 4450.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA Correction Officers Federated Union PAC M.C.O.F.U PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Retired Public Employees PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "New Car Dealer Political Action Committee",
+     "amt": 500.0
+    },
+    {
+     "n": "Towing Repair and Collision Political Action Committee",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Bradley H. Jones",
+   "office": "State House",
+   "district": "20th Middlesex",
+   "committee": "Jones Committee",
+   "committee_id": "12534",
+   "party": "Republican",
+   "total": 39779.03,
+   "n_contrib": 165,
+   "by_type": {
+    "individuals": 30879.03,
+    "pacs_orgs": 8900.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA Assoc. of Realtors Pol Action Comm. - MA RPAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Retired Public Employees PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Assoc Builders & Contractors Pol Action Comm",
+     "amt": 500.0
+    },
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Sean Reid",
+   "office": "State House",
+   "district": "11th Essex",
+   "committee": "Reid Committee",
+   "committee_id": "18326",
+   "party": "Democratic",
+   "total": 39643.36,
+   "n_contrib": 328,
+   "by_type": {
+    "individuals": 33493.36,
+    "pacs_orgs": 6150.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Local 509 Service Employees Int'l Union Comm on Pol Ed, MA Workers' Pol Action Comm.",
+     "amt": 750.0
+    },
+    {
+     "n": "Retired Public Employees PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "North Atlantic States Regional Council of Carpenters PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jennifer Armini",
+   "office": "State House",
+   "district": "8th Essex",
+   "committee": "Armini Committee",
+   "committee_id": "17981",
+   "party": "Democratic",
+   "total": 39513.0,
+   "n_contrib": 238,
+   "by_type": {
+    "individuals": 37613.0,
+    "pacs_orgs": 1900.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Massachusetts Health and Hospital",
+     "amt": 300.0
+    },
+    {
+     "n": "Local 509 Service Employees Int'l Union Comm on Pol Ed, MA Workers' Pol Action Comm.",
+     "amt": 250.0
+    },
+    {
+     "n": "Robert A. DeLeo Committee",
+     "amt": 200.0
+    },
+    {
+     "n": "Robert F. Fennell Committee",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Mindy Domb",
+   "office": "State House",
+   "district": "3rd Hampshire",
+   "committee": "Domb Committee",
+   "committee_id": "16971",
+   "party": "Democratic",
+   "total": 39328.0,
+   "n_contrib": 528,
+   "by_type": {
+    "individuals": 37028.0,
+    "pacs_orgs": 2100.0,
+    "party": 200.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Ma & No. New England Laborers District Council",
+     "amt": 1000.0
+    },
+    {
+     "n": "Seiu Local 509 Comm On Pol Ed, Ma Workers Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Granby Democratic Town Committee",
+     "amt": 200.0
+    },
+    {
+     "n": "Committee To Elect Natalie Blais",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Lindsay N. Sabadosa",
+   "office": "State House",
+   "district": "1st Hampshire",
+   "committee": "Sabadosa Committee",
+   "committee_id": "16967",
+   "party": "Democratic",
+   "total": 39187.96,
+   "n_contrib": 638,
+   "by_type": {
+    "individuals": 34437.96,
+    "pacs_orgs": 4750.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "IBEW 2324 COPE Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "SEIU Local 32BJ United ADF MA GTO PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Int'l Brotherhood of Electrical Workers Local 2322 Political Action Committee",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Dawne Shand",
+   "office": "State House",
+   "district": "1st Essex",
+   "committee": "Shand Committee",
+   "committee_id": "18127",
+   "party": "Democratic",
+   "total": 39140.0,
+   "n_contrib": 218,
+   "by_type": {
+    "individuals": 32340.0,
+    "pacs_orgs": 6800.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Retired Public Employees PAC",
+     "amt": 800.0
+    },
+    {
+     "n": "MA Retail Lumber Dealer's Assoc PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "Beer Distributors' PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Painters District Council #35 PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Hadley Luddy",
+   "office": "State House",
+   "district": "4th Barnstable",
+   "committee": "Luddy Committee",
+   "committee_id": "18752",
+   "party": "Democratic",
+   "total": 38456.5,
+   "n_contrib": 218,
+   "by_type": {
+    "individuals": 36806.5,
+    "pacs_orgs": 1650.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Int'l Union of Operating Engineers Local 4 Social Pol Action Committee",
+     "amt": 500.0
+    },
+    {
+     "n": "Michael J. Moran Committee",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Joshua Tarsky",
+   "office": "State House",
+   "district": "13th Norfolk",
+   "committee": "Tarsky Committee",
+   "committee_id": "18824",
+   "party": "Democratic",
+   "total": 38243.0,
+   "n_contrib": 226,
+   "by_type": {
+    "individuals": 34593.0,
+    "pacs_orgs": 3650.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Retired Public Employees PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "Boston Police Patrolmens Assoc. Pol Action Comm.",
+     "amt": 500.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 500.0
+    },
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 300.0
+    },
+    {
+     "n": "MA Assoc. of Realtors Pol Action Comm. - MA RPAC",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Michael J. Finn",
+   "office": "State House",
+   "district": "6th Hampden",
+   "committee": "Finn Committee",
+   "committee_id": "15158",
+   "party": "Democratic",
+   "total": 36741.08,
+   "n_contrib": 172,
+   "by_type": {
+    "individuals": 30241.08,
+    "pacs_orgs": 6500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "MassAgents PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Local 509 Service Employees Int'l Union Comm on Pol Ed, MA Workers' Pol Action Comm.",
+     "amt": 750.0
+    },
+    {
+     "n": "Springfield Police Supervisors Association",
+     "amt": 750.0
+    },
+    {
+     "n": "Associated Subcontractors of Massachusetts",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Donald H. Wong",
+   "office": "State House",
+   "district": "9th Essex",
+   "committee": "Wong Committee",
+   "committee_id": "15174",
+   "party": "Republican",
+   "total": 36068.78,
+   "n_contrib": 179,
+   "by_type": {
+    "individuals": 29168.78,
+    "pacs_orgs": 6100.0,
+    "party": 800.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Police Patrolmens Assoc. Pol Action Comm.",
+     "amt": 500.0
+    },
+    {
+     "n": "Lynn Firefighters Local 739",
+     "amt": 500.0
+    },
+    {
+     "n": "MA Correction Officers Federated Union PAC M.C.O.F.U PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Ma Republican House Pac #80512y",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Bruce J. Ayers",
+   "office": "State House",
+   "district": "1st Norfolk",
+   "committee": "Ayers Committee",
+   "committee_id": "13284",
+   "party": "Democratic",
+   "total": 35753.28,
+   "n_contrib": 174,
+   "by_type": {
+    "individuals": 24653.28,
+    "pacs_orgs": 11100.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Massachusetts Brick Layers People's Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Sprinkler Fitters Local 550",
+     "amt": 1000.0
+    },
+    {
+     "n": "Retired Public Employees PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Todd M. Smola",
+   "office": "State House",
+   "district": "1st Hampden",
+   "committee": "Smola Committee",
+   "committee_id": "14168",
+   "party": "Republican",
+   "total": 35690.0,
+   "n_contrib": 401,
+   "by_type": {
+    "individuals": 34090.0,
+    "pacs_orgs": 1600.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Retired Public Employees Pac",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kenneth I. Gordon",
+   "office": "State House",
+   "district": "21st Middlesex",
+   "committee": "Gordon Committee",
+   "committee_id": "15554",
+   "party": "Democratic",
+   "total": 35290.0,
+   "n_contrib": 116,
+   "by_type": {
+    "individuals": 28440.0,
+    "pacs_orgs": 6850.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Boston Police Patrolmens Assoc. Pol Action Comm.",
+     "amt": 500.0
+    },
+    {
+     "n": "Boston Teachers Union Pac",
+     "amt": 500.0
+    },
+    {
+     "n": "Local 509 Service Employees Int'l Union Comm on Pol Ed, MA Workers' Pol Action Comm.",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Patricia Duffy",
+   "office": "State House",
+   "district": "5th Hampden",
+   "committee": "Duffy Committee",
+   "committee_id": "13936",
+   "party": "Democratic",
+   "total": 34773.0,
+   "n_contrib": 245,
+   "by_type": {
+    "individuals": 24948.0,
+    "pacs_orgs": 9825.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Beer Distributors' PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "North Atlantic States Regional Council of Carpenters PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Painters District Council #35 PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Chynah Tyler",
+   "office": "State House",
+   "district": "7th Suffolk",
+   "committee": "Tyler Committee",
+   "committee_id": "16408",
+   "party": "Democratic",
+   "total": 32400.0,
+   "n_contrib": 124,
+   "by_type": {
+    "individuals": 31100.0,
+    "pacs_orgs": 1300.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Boston Police Patrolmens Assoc. Pol Action Comm.",
+     "amt": 500.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 500.0
+    },
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Brian M. Ashe",
+   "office": "State House",
+   "district": "2nd Hampden",
+   "committee": "Ashe Committee",
+   "committee_id": "14543",
+   "party": "Democratic",
+   "total": 30552.0,
+   "n_contrib": 165,
+   "by_type": {
+    "individuals": 27902.0,
+    "pacs_orgs": 2650.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Concrete Producers of Massachusetts Political Action Committee",
+     "amt": 550.0
+    },
+    {
+     "n": "MA Assoc. of Realtors Pol Action Comm. - MA RPAC",
+     "amt": 300.0
+    },
+    {
+     "n": "Construction Laborers Union Local 999",
+     "amt": 250.0
+    },
+    {
+     "n": "Seiu Local 888",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Steven Ouellette",
+   "office": "State House",
+   "district": "8th Bristol",
+   "committee": "Ouellette Committee",
+   "committee_id": "18803",
+   "party": "Democratic",
+   "total": 29851.0,
+   "n_contrib": 189,
+   "by_type": {
+    "individuals": 24451.0,
+    "pacs_orgs": 4900.0,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "1199 SEIU - MA PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Greater S.E. Ma. Labor Council",
+     "amt": 500.0
+    },
+    {
+     "n": "Greater Southeastern Mass. Labor Council",
+     "amt": 500.0
+    },
+    {
+     "n": "Ma & No. New England Laborers Council",
+     "amt": 500.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "David F. DeCoste",
+   "office": "State House",
+   "district": "5th Plymouth",
+   "committee": "DeCoste Committee",
+   "committee_id": "15904",
+   "party": "Republican",
+   "total": 28407.7,
+   "n_contrib": 120,
+   "by_type": {
+    "individuals": 21457.7,
+    "pacs_orgs": 3950.0,
+    "party": 3000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Cohasset Republican Town Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Police Patrolmens Assoc. Pol Action Comm.",
+     "amt": 500.0
+    },
+    {
+     "n": "Ma Republican House Pac",
+     "amt": 500.0
+    },
+    {
+     "n": "Plymouth County Republican Committee",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Tricia Farley-Bouvier",
+   "office": "State House",
+   "district": "2nd Berkshire",
+   "committee": "Farley-Bouvier Committee",
+   "committee_id": "15376",
+   "party": "Democratic",
+   "total": 28386.08,
+   "n_contrib": 110,
+   "by_type": {
+    "individuals": 21886.08,
+    "pacs_orgs": 6500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "SEIU 509 COPE",
+     "amt": 1000.0
+    },
+    {
+     "n": "SEIU Local 32BJ United ADF MA GTO PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Retired Public Employees Pac",
+     "amt": 600.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 500.0
+    },
+    {
+     "n": "Massachusetts Afl-cio Working People's Fund",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Justin Thurber",
+   "office": "State House",
+   "district": "5th Bristol",
+   "committee": "Thurber Committee",
+   "committee_id": "18129",
+   "party": "Republican",
+   "total": 28029.06,
+   "n_contrib": 187,
+   "by_type": {
+    "individuals": 25363.74,
+    "pacs_orgs": 1840.0,
+    "party": 0.0,
+    "self": 730.0,
+    "other": 95.32
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 500.0
+    },
+    {
+     "n": "Todd M. Smola Committee",
+     "amt": 100.0
+    },
+    {
+     "n": "Christopher Peckham Committee",
+     "amt": 40.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "David Linsky",
+   "office": "State House",
+   "district": "5th Middlesex",
+   "committee": "Linsky Committee",
+   "committee_id": "13431",
+   "party": "Democratic",
+   "total": 27766.0,
+   "n_contrib": 140,
+   "by_type": {
+    "individuals": 23416.0,
+    "pacs_orgs": 3750.0,
+    "party": 600.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Boston Teachers Union Pac 80210",
+     "amt": 500.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 500.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol League",
+     "amt": 500.0
+    },
+    {
+     "n": "MA & Northern New England Laborers' District Council Political",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Alyson Sullivan-Almeida",
+   "office": "State House",
+   "district": "7th Plymouth",
+   "committee": "Sullivan-Almeida Committee",
+   "committee_id": "16980",
+   "party": "Republican",
+   "total": 27546.0,
+   "n_contrib": 155,
+   "by_type": {
+    "individuals": 25196.0,
+    "pacs_orgs": 1350.0,
+    "party": 1000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Abington Republican Town Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA Correction Officers Federated Union PAC M.C.O.F.U PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Massachusetts Police Pac",
+     "amt": 500.0
+    },
+    {
+     "n": "Massachusetts Coalition of Police",
+     "amt": 150.0
+    },
+    {
+     "n": "Anthony O'Brien Committee",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kelly Pease",
+   "office": "State House",
+   "district": "4th Hampden",
+   "committee": "Pease Committee",
+   "committee_id": "17418",
+   "party": "Republican",
+   "total": 27474.25,
+   "n_contrib": 265,
+   "by_type": {
+    "individuals": 27474.25,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Sean Garballey",
+   "office": "State House",
+   "district": "23rd Middlesex",
+   "committee": "Garballey Committee",
+   "committee_id": "14763",
+   "party": "Democratic",
+   "total": 27125.0,
+   "n_contrib": 121,
+   "by_type": {
+    "individuals": 19775.0,
+    "pacs_orgs": 7350.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Enterprise Holdings, Inc. / Enterprise Mobility Massachusetts Political Action Committee",
+     "amt": 500.0
+    },
+    {
+     "n": "I.U.O.E Local 4 Political Action Committee",
+     "amt": 500.0
+    },
+    {
+     "n": "Local 509 Service Employees Int'l Union Comm on Pol Ed, MA Workers' Pol Action Comm.",
+     "amt": 500.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kate Donaghue",
+   "office": "State House",
+   "district": "19th Worcester",
+   "committee": "Donaghue Committee",
+   "committee_id": "17946",
+   "party": "Democratic",
+   "total": 26590.0,
+   "n_contrib": 265,
+   "by_type": {
+    "individuals": 25490.0,
+    "pacs_orgs": 1100.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Meghan Kilcoyne Committee",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "David Henry Argosky LeBoeuf",
+   "office": "State House",
+   "district": "17th Worcester",
+   "committee": "LeBoeuf Committee",
+   "committee_id": "16867",
+   "party": "Democratic",
+   "total": 25641.4,
+   "n_contrib": 179,
+   "by_type": {
+    "individuals": 15341.4,
+    "pacs_orgs": 10300.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "IBEW Local 2325 Cttee for Political Education PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Local 509 Service Employees Int'l Union Comm on Pol Ed, MA Workers' Pol Action Comm.",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Sheet Metal Workers' Local #63 International PAC",
+     "amt": 800.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Natalie Marie Higgins",
+   "office": "State House",
+   "district": "4th Worcester",
+   "committee": "Higgins Committee",
+   "committee_id": "16366",
+   "party": "Democratic",
+   "total": 24649.46,
+   "n_contrib": 208,
+   "by_type": {
+    "individuals": 16246.76,
+    "pacs_orgs": 6650.0,
+    "party": 1752.7,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA Democratic State Committee",
+     "amt": 1752.7
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Police Patrolmens Assoc. Pol Action Comm.",
+     "amt": 500.0
+    },
+    {
+     "n": "Elm Action Fund Pac",
+     "amt": 500.0
+    },
+    {
+     "n": "I.U.O.E. Local No.4",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Thomas P. Walsh",
+   "office": "State House",
+   "district": "12th Essex",
+   "committee": "Walsh Committee",
+   "committee_id": "16291",
+   "party": "Democratic",
+   "total": 24450.0,
+   "n_contrib": 106,
+   "by_type": {
+    "individuals": 17500.0,
+    "pacs_orgs": 6950.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Retired Public Employees PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA Assoc. of Realtors Pol Action Comm. - MA RPAC",
+     "amt": 800.0
+    },
+    {
+     "n": "Boston Police Patrolmens Assoc. Pol Action Comm.",
+     "amt": 500.0
+    },
+    {
+     "n": "Local 509 Service Employees Int'l Union Comm on Pol Ed, MA Workers' Pol Action Comm.",
+     "amt": 500.0
+    },
+    {
+     "n": "Ma & No. New England Laborers Council",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Adam Scanlon",
+   "office": "State House",
+   "district": "14th Bristol",
+   "committee": "Scanlon Committee",
+   "committee_id": "17491",
+   "party": "Democratic",
+   "total": 24336.0,
+   "n_contrib": 156,
+   "by_type": {
+    "individuals": 17186.0,
+    "pacs_orgs": 7150.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Int'l Union of Operating Engineers Local 4 Social Pol Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA Assoc. of Realtors Pol Action Comm. - MA RPAC",
+     "amt": 600.0
+    },
+    {
+     "n": "MA Correction Officers Federated Union PAC M.C.O.F.U PAC",
+     "amt": 550.0
+    },
+    {
+     "n": "Boston Police Patrolmens Assoc. Pol Action Comm.",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Christopher Hendricks",
+   "office": "State House",
+   "district": "11th Bristol",
+   "committee": "Hendricks Committee",
+   "committee_id": "16836",
+   "party": "Democratic",
+   "total": 23100.0,
+   "n_contrib": 163,
+   "by_type": {
+    "individuals": 18550.0,
+    "pacs_orgs": 3550.0,
+    "party": 0.0,
+    "self": 1000.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & No. New England Laborers' District Council",
+     "amt": 1000.0
+    },
+    {
+     "n": "Construction & General Laborers' Local Union 385",
+     "amt": 500.0
+    },
+    {
+     "n": "Greater Se Massachusetts Labor Council",
+     "amt": 500.0
+    },
+    {
+     "n": "Massachusetts Brick Layers People's Committee 80323",
+     "amt": 500.0
+    },
+    {
+     "n": "Teamsters Union Local 25",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Rita Mendes",
+   "office": "State House",
+   "district": "11th Plymouth",
+   "committee": "Mendes Committee",
+   "committee_id": "17162",
+   "party": "Democratic",
+   "total": 22989.08,
+   "n_contrib": 153,
+   "by_type": {
+    "individuals": 18066.08,
+    "pacs_orgs": 4923.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Brockton Fire Fighters People's Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Int'l Brotherhood of Electrical Workers Local 2322 Political Action Committee",
+     "amt": 500.0
+    },
+    {
+     "n": "Local 509 Service Employees Int'l Union Comm on Pol Ed, MA Workers' Pol Action Comm.",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "John Gaskey",
+   "office": "State House",
+   "district": "2nd Plymouth",
+   "committee": "Gaskey Committee",
+   "committee_id": "18885",
+   "party": "Republican",
+   "total": 22553.05,
+   "n_contrib": 175,
+   "by_type": {
+    "individuals": 19353.05,
+    "pacs_orgs": 3200.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "New England Conservative Coalition Political Action Committee",
+     "amt": 500.0
+    },
+    {
+     "n": "James McMahon Committee",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Gregory Schwartz",
+   "office": "State House",
+   "district": "12th Middlesex",
+   "committee": "Schwartz Committee",
+   "committee_id": "16023",
+   "party": "Democratic",
+   "total": 21734.0,
+   "n_contrib": 110,
+   "by_type": {
+    "individuals": 18734.0,
+    "pacs_orgs": 3000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA and No. New England Laborers' Disctrict Council",
+     "amt": 1000.0
+    },
+    {
+     "n": "Massachusetts Family Medicine Political Action Committee",
+     "amt": 750.0
+    },
+    {
+     "n": "MA Emergency Medical PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "MA Orthopedic Assoc. Pol Action Comm",
+     "amt": 500.0
+    },
+    {
+     "n": "Local 509 Service Employees Int'l Union Comm on Pol Ed, MA Workers' Pol Action Comm.",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "James K. Hawkins",
+   "office": "State House",
+   "district": "2nd Bristol",
+   "committee": "Hawkins Committee",
+   "committee_id": "16878",
+   "party": "Democratic",
+   "total": 20693.0,
+   "n_contrib": 121,
+   "by_type": {
+    "individuals": 8670.0,
+    "pacs_orgs": 11523.0,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Carpenters Local 346 Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "IBEW Local 2325 Cttee for Political Education PAC",
+     "amt": 750.0
+    },
+    {
+     "n": "Massachusetts Afl-cio Working People's Fund",
+     "amt": 750.0
+    },
+    {
+     "n": "Boston Teachers Union PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "Attleboro Democratic City Committee",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Daniel M. Donahue",
+   "office": "State House",
+   "district": "16th Worcester",
+   "committee": "Donahue Committee",
+   "committee_id": "15637",
+   "party": "Democratic",
+   "total": 20130.0,
+   "n_contrib": 98,
+   "by_type": {
+    "individuals": 14730.0,
+    "pacs_orgs": 5400.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Local 509 Service Employees Int'l Union Comm On Pol Ed, Ma Workers' Pol Action Comm.",
+     "amt": 500.0
+    },
+    {
+     "n": "Mass Afl-cio Working People's Fund",
+     "amt": 500.0
+    },
+    {
+     "n": "North Atlantic States Regional Council of Carpenters PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Sally Kerans",
+   "office": "State House",
+   "district": "13th Essex",
+   "committee": "Kerans Committee",
+   "committee_id": "11698",
+   "party": "Democratic",
+   "total": 19625.0,
+   "n_contrib": 82,
+   "by_type": {
+    "individuals": 16575.0,
+    "pacs_orgs": 2850.0,
+    "party": 0.0,
+    "self": 200.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "MA Association of Public Insurance Adjusters, Inc. PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 300.0
+    },
+    {
+     "n": "Retired Public Employees PAC",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Adrianne Ramos",
+   "office": "State House",
+   "district": "14th Essex",
+   "committee": "Ramos Committee",
+   "committee_id": "18083",
+   "party": "Democratic",
+   "total": 19533.0,
+   "n_contrib": 74,
+   "by_type": {
+    "individuals": 17533.0,
+    "pacs_orgs": 2000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "IBEW Local 2324",
+     "amt": 500.0
+    },
+    {
+     "n": "SEIU 888",
+     "amt": 300.0
+    },
+    {
+     "n": "Massachusetts Nurses PAC",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Orlando Ramos",
+   "office": "State House",
+   "district": "9th Hampden",
+   "committee": "Ramos Committee",
+   "committee_id": "15315",
+   "party": "Democratic",
+   "total": 18305.0,
+   "n_contrib": 108,
+   "by_type": {
+    "individuals": 10705.0,
+    "pacs_orgs": 7600.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Millwrights Local 1121",
+     "amt": 1000.0
+    },
+    {
+     "n": "North Atlantic States Regional Council of Carpenters PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Massachusetts Afl-cio",
+     "amt": 750.0
+    },
+    {
+     "n": "UFCW Local 1459 People's Committee",
+     "amt": 750.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Michelle Marie DuBois",
+   "office": "State House",
+   "district": "10th Plymouth",
+   "committee": "DuBois Committee",
+   "committee_id": "15820",
+   "party": "Democratic",
+   "total": 18221.26,
+   "n_contrib": 110,
+   "by_type": {
+    "individuals": 13021.26,
+    "pacs_orgs": 5200.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Brockton Fire Fighters People's Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "SEIU 509 COPE",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 500.0
+    },
+    {
+     "n": "Massachusetts & Northern New England Laborer's District Council",
+     "amt": 500.0
+    },
+    {
+     "n": "Plymouth Bristol Labor Council Afl-cio",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Nick Boldyga",
+   "office": "State House",
+   "district": "3rd Hampden",
+   "committee": "Boldyga Committee",
+   "committee_id": "14831",
+   "party": "Republican",
+   "total": 17864.2,
+   "n_contrib": 61,
+   "by_type": {
+    "individuals": 13640.0,
+    "pacs_orgs": 3100.0,
+    "party": 0.0,
+    "self": 1124.2,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 500.0
+    },
+    {
+     "n": "Lynne Archambault Committee",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Judith Garcia",
+   "office": "State House",
+   "district": "11th Suffolk",
+   "committee": "Garcia Committee",
+   "committee_id": "17942",
+   "party": "Democratic",
+   "total": 17250.0,
+   "n_contrib": 91,
+   "by_type": {
+    "individuals": 12050.0,
+    "pacs_orgs": 5200.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Enterprise Holdings, Inc. / Enterprise Mobility Massachusetts Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Retired Public Employees PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "North Atlantic States Regional Council of Carpenters PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "SEIU LOCAL 888",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Steven Owens",
+   "office": "State House",
+   "district": "29th Middlesex",
+   "committee": "Owens Committee",
+   "committee_id": "17455",
+   "party": "Democratic",
+   "total": 17210.0,
+   "n_contrib": 109,
+   "by_type": {
+    "individuals": 15010.0,
+    "pacs_orgs": 2200.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Ironworkers Union Local 7 Pol Action Comm",
+     "amt": 500.0
+    },
+    {
+     "n": "Ufcw Local 1445",
+     "amt": 300.0
+    },
+    {
+     "n": "Local 509 Service Employees Int'l Union Comm on Pol Ed, MA Workers' Pol Action Comm.",
+     "amt": 250.0
+    },
+    {
+     "n": "Environmental League of Massachusetts Action Fund Political Action Committee",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Donald R. Berthiaume",
+   "office": "State House",
+   "district": "5th Worcester",
+   "committee": "Berthiaume Committee",
+   "committee_id": "15775",
+   "party": "Republican",
+   "total": 16019.98,
+   "n_contrib": 67,
+   "by_type": {
+    "individuals": 15519.98,
+    "pacs_orgs": 500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "John Marsi",
+   "office": "State House",
+   "district": "6th Worcester",
+   "committee": "Marsi Committee",
+   "committee_id": "18678",
+   "party": "Republican",
+   "total": 15830.56,
+   "n_contrib": 99,
+   "by_type": {
+    "individuals": 14030.56,
+    "pacs_orgs": 1800.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "new england laborers district council",
+     "amt": 1000.0
+    },
+    {
+     "n": "Teamsters Local 127",
+     "amt": 500.0
+    },
+    {
+     "n": "Ryan Fattman Committee",
+     "amt": 100.0
+    },
+    {
+     "n": "The Jones Committee",
+     "amt": 100.0
+    },
+    {
+     "n": "Todd M. Smola Committee",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Priscila Sousa",
+   "office": "State House",
+   "district": "6th Middlesex",
+   "committee": "Sousa Committee",
+   "committee_id": "16653",
+   "party": "Democratic",
+   "total": 15518.61,
+   "n_contrib": 54,
+   "by_type": {
+    "individuals": 11995.0,
+    "pacs_orgs": 3523.61,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Seiu Local 32bj United Adf Ma Gto Pac",
+     "amt": 1000.0
+    },
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 500.0
+    },
+    {
+     "n": "North Atlantic States Regional Council of Carpenters Pac",
+     "amt": 500.0
+    },
+    {
+     "n": "MA CORRECTIONAL OFFICERS FEDERATED UNION",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jonathan D. Zlotnik",
+   "office": "State House",
+   "district": "2nd Worcester",
+   "committee": "Zlotnik Committee",
+   "committee_id": "15488",
+   "party": "Democratic",
+   "total": 14150.0,
+   "n_contrib": 100,
+   "by_type": {
+    "individuals": 12050.0,
+    "pacs_orgs": 2100.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA Correction Officers Federated Union PAC M.C.O.F.U PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Police Patrolmens Assoc. Pol Action Comm.",
+     "amt": 500.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 500.0
+    },
+    {
+     "n": "Stephen Louis DiNatale Committee",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Susannah M. Whipps",
+   "office": "State House",
+   "district": "2nd Franklin",
+   "committee": "Whipps Committee",
+   "committee_id": "15463",
+   "party": "Unenrolled",
+   "total": 13992.36,
+   "n_contrib": 93,
+   "by_type": {
+    "individuals": 13892.36,
+    "pacs_orgs": 100.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Committee to Elect Paul Brodeur",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Carlos Gonzalez",
+   "office": "State House",
+   "district": "10th Hampden",
+   "committee": "Gonzalez Committee",
+   "committee_id": "15901",
+   "party": "Democratic",
+   "total": 13979.8,
+   "n_contrib": 77,
+   "by_type": {
+    "individuals": 8729.8,
+    "pacs_orgs": 5250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Local 509 Service Employees Int'l Union Comm on Pol Ed, MA Workers' Pol Action Comm.",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Police Patrolmens Assoc. Pol Action Comm.",
+     "amt": 500.0
+    },
+    {
+     "n": "MA & No. New England Laborers District Council",
+     "amt": 500.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Samantha Montano",
+   "office": "State House",
+   "district": "15th Suffolk",
+   "committee": "Montano Committee",
+   "committee_id": "17967",
+   "party": "Democratic",
+   "total": 12674.18,
+   "n_contrib": 95,
+   "by_type": {
+    "individuals": 9674.18,
+    "pacs_orgs": 3000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "1199 Seiu Ma Pac - 80769 (2024 Contribution)",
+     "amt": 500.0
+    },
+    {
+     "n": "Boston Teachers Union Pac (2024 Contribution)",
+     "amt": 500.0
+    },
+    {
+     "n": "SEIU 509 (80224)",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Shirley Arriaga",
+   "office": "State House",
+   "district": "8th Hampden",
+   "committee": "Arriaga Committee",
+   "committee_id": "18008",
+   "party": "Democratic",
+   "total": 12595.0,
+   "n_contrib": 86,
+   "by_type": {
+    "individuals": 10495.0,
+    "pacs_orgs": 2100.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA Credit Union League Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Local 509 Service Employees Int'l Union Comm on Pol Ed, MA Workers' Pol Action Comm.",
+     "amt": 500.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action comm",
+     "amt": 500.0
+    },
+    {
+     "n": "Committee To Re-elecet Thomas Petrolati",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Russell Holmes",
+   "office": "State House",
+   "district": "6th Suffolk",
+   "committee": "Holmes Committee",
+   "committee_id": "15063",
+   "party": "Democratic",
+   "total": 12487.0,
+   "n_contrib": 50,
+   "by_type": {
+    "individuals": 9620.0,
+    "pacs_orgs": 2300.0,
+    "party": 0.0,
+    "self": 560.0,
+    "other": 7.0
+   },
+   "top_groups": [
+    {
+     "n": "Boston Teachers Union PAC",
+     "amt": 700.0
+    },
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 500.0
+    },
+    {
+     "n": "New England Laborers Council",
+     "amt": 500.0
+    },
+    {
+     "n": "Sonia Chang-Díaz Committee",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Francisco Paulino",
+   "office": "State House",
+   "district": "16th Essex",
+   "committee": "Paulino Committee",
+   "committee_id": "16733",
+   "party": "Democratic",
+   "total": 11865.0,
+   "n_contrib": 40,
+   "by_type": {
+    "individuals": 9565.0,
+    "pacs_orgs": 2300.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1500.0
+    },
+    {
+     "n": "MA Credit Union League Political Action Committee",
+     "amt": 500.0
+    },
+    {
+     "n": "Committee To Elect Ron Marsan",
+     "amt": 100.0
+    },
+    {
+     "n": "Tackey Chan Committee",
+     "amt": 100.0
+    },
+    {
+     "n": "Thomas J. Vitolo Committee",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "John H. Rogers",
+   "office": "State House",
+   "district": "12th Norfolk",
+   "committee": "Rogers Committee",
+   "committee_id": "12242",
+   "party": "Democratic",
+   "total": 11812.28,
+   "n_contrib": 23,
+   "by_type": {
+    "individuals": 5750.0,
+    "pacs_orgs": 6000.0,
+    "party": 0.0,
+    "self": 62.28,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "National Association of Government Employees",
+     "amt": 1000.0
+    },
+    {
+     "n": "Norwood Firefighters Local 1631",
+     "amt": 1000.0
+    },
+    {
+     "n": "Boston Carmen's Union PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Boston Police Patrolmens Assoc. Pol Action Comm.",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Michael Chaisson",
+   "office": "State House",
+   "district": "1st Bristol",
+   "committee": "Chaisson Committee",
+   "committee_id": "18108",
+   "party": "Republican",
+   "total": 11638.29,
+   "n_contrib": 46,
+   "by_type": {
+    "individuals": 7238.29,
+    "pacs_orgs": 1400.0,
+    "party": 0.0,
+    "self": 3000.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "MA Retail Lumber Dealer's Assoc PAC",
+     "amt": 300.0
+    },
+    {
+     "n": "David Muradian Committee",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Amy Mah Sangiolo",
+   "office": "State House",
+   "district": "11th Middlesex",
+   "committee": "Sangiolo Committee",
+   "committee_id": "16022",
+   "party": "Democratic",
+   "total": 10784.0,
+   "n_contrib": 68,
+   "by_type": {
+    "individuals": 10284.0,
+    "pacs_orgs": 500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Massachusetts Dental Society PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "William C. Galvin",
+   "office": "State House",
+   "district": "6th Norfolk",
+   "committee": "Galvin Committee",
+   "committee_id": "11859",
+   "party": "Democratic",
+   "total": 7300.0,
+   "n_contrib": 21,
+   "by_type": {
+    "individuals": 5500.0,
+    "pacs_orgs": 1800.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Associated Subcontractors of MA PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 500.0
+    },
+    {
+     "n": "Retired Public Employees PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "MA Assoc. of Realtors Pol Action Comm. - MA RPAC",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Manny Cruz",
+   "office": "State House",
+   "district": "7th Essex",
+   "committee": "Cruz Committee",
+   "committee_id": "17927",
+   "party": "Democratic",
+   "total": 6575.0,
+   "n_contrib": 48,
+   "by_type": {
+    "individuals": 4825.0,
+    "pacs_orgs": 1750.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "SEIU Local 32BJ United ADF MA GTO PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Massachusetts Teacher Association",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Homar Gomez",
+   "office": "State House",
+   "district": "2nd Hampshire",
+   "committee": "Gomez Committee",
+   "committee_id": "18816",
+   "party": "Democratic",
+   "total": 5865.0,
+   "n_contrib": 47,
+   "by_type": {
+    "individuals": 3965.0,
+    "pacs_orgs": 1900.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "1199 SEIU MA PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 500.0
+    },
+    {
+     "n": "SEIU Local 32BJ United ADF MA GTO PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Massachusetts Credit Union League",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Estela A. Reyes",
+   "office": "State House",
+   "district": "4th Essex",
+   "committee": "Reyes Committee",
+   "committee_id": "15973",
+   "party": "Democratic",
+   "total": 5400.0,
+   "n_contrib": 19,
+   "by_type": {
+    "individuals": 3300.0,
+    "pacs_orgs": 2100.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Massachusetts Dental Society Political Action Committee",
+     "amt": 500.0
+    },
+    {
+     "n": "Retired Public Employees PAC",
+     "amt": 300.0
+    },
+    {
+     "n": "SEIU 888",
+     "amt": 200.0
+    },
+    {
+     "n": "Michael J. Moran Committee",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Steven Howitt",
+   "office": "State House",
+   "district": "4th Bristol",
+   "committee": "Howitt Committee",
+   "committee_id": "14265",
+   "party": "Republican",
+   "total": 4800.0,
+   "n_contrib": 10,
+   "by_type": {
+    "individuals": 3300.0,
+    "pacs_orgs": 1500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    },
+    {
+     "n": "Massachusetts Dental Society Political Action Committee",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Colleen M. Garry",
+   "office": "State House",
+   "district": "36th Middlesex",
+   "committee": "Garry Committee",
+   "committee_id": "12563",
+   "party": "Democratic",
+   "total": 3810.0,
+   "n_contrib": 32,
+   "by_type": {
+    "individuals": 2690.0,
+    "pacs_orgs": 1120.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & No. New England Laborers District Council",
+     "amt": 1000.0
+    },
+    {
+     "n": "Committee To Elect Anthony Milisci",
+     "amt": 20.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Carmine Gentile",
+   "office": "State House",
+   "district": "13th Middlesex",
+   "committee": "Gentile Committee",
+   "committee_id": "15742",
+   "party": "Democratic",
+   "total": 1975.0,
+   "n_contrib": 11,
+   "by_type": {
+    "individuals": 975.0,
+    "pacs_orgs": 1000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Norman J. Orrall",
+   "office": "State House",
+   "district": "12th Bristol",
+   "committee": "Orrall Committee",
+   "committee_id": "16927",
+   "party": "Republican",
+   "total": 1950.0,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 700.0,
+    "pacs_orgs": 1250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council",
+     "amt": 500.0
+    },
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 500.0
+    },
+    {
+     "n": "Massachusetts Organization of State Engineers & Scientists",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "David A. Robertson",
+   "office": "State House",
+   "district": "19th Middlesex",
+   "committee": "Robertson Committee",
+   "committee_id": "17043",
+   "party": "Democratic",
+   "total": 1500.0,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 1500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Brian W. Murray",
+   "office": "State House",
+   "district": "10th Worcester",
+   "committee": "Murray Committee",
+   "committee_id": "16478",
+   "party": null,
+   "total": 1000.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 1000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & No. New England Laborers' District Council",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kimberly Ferguson",
+   "office": "State House",
+   "district": "1st Worcester",
+   "committee": "Ferguson Committee",
+   "committee_id": "15055",
+   "party": null,
+   "total": 500.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MA & Northern NE Laborers' District Council Pol Action Comm",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  }
+ ]
+}
