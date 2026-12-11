@@ -4,7 +4,7 @@
  "src": "https://ags.hawaii.gov/campaign/?p=1761",
  "through": "2026-10-21",
  "cycle_from": "2025-01-01",
- "notes": "Itemized contributions (Schedule A, contributions over $100 in aggregate per election period) to candidate committees for Governor, Lieutenant Governor, State Senate and State House, from the Commission's public-domain open dataset. Includes non-monetary contributions; excludes loans and other receipts (separate datasets). Contributions from the candidate and immediate family are counted as self.",
+ "notes": "Itemized contributions (Schedule A, contributions over $100 in aggregate per election period) to candidate committees for Governor, Lieutenant Governor, State Senate and State House, from the Commission's public-domain open dataset. Includes non-monetary contributions; excludes loans and other receipts (separate datasets). Contributions from the candidate and immediate family are counted as self. District is from the data where filled in, otherwise from the current roster for sitting legislators; the data carries no party for this period.",
  "filers": [
   {
    "cand": "Josh Green",
@@ -267,126 +267,6 @@
    "src": null
   },
   {
-   "cand": "Rachele Lamosao",
-   "office": "State Senate",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC11779",
-   "party": null,
-   "total": 185260.46,
-   "n_contrib": 218,
-   "by_type": {
-    "individuals": 63291.1,
-    "pacs_orgs": 106269.36,
-    "party": 0.0,
-    "self": 15700.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Hawaii Realtors PAC",
-     "amt": 4000.0
-    },
-    {
-     "n": "MK Advocacy Group LLC",
-     "amt": 4000.0
-    },
-    {
-     "n": "ILWU Local 142 PAC",
-     "amt": 4000.0
-    },
-    {
-     "n": "Operating Engineers Industry Stabilization PAC Fun",
-     "amt": 4000.0
-    },
-    {
-     "n": "United Public Workers Political Action Committee",
-     "amt": 4000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Donovan Dela Cruz",
-   "office": "State Senate",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC10171",
-   "party": null,
-   "total": 161610.51,
-   "n_contrib": 295,
-   "by_type": {
-    "individuals": 92175.0,
-    "pacs_orgs": 69435.51,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Park Hotels and Resorts",
-     "amt": 4000.0
-    },
-    {
-     "n": "Castle & Cooke Inc, Legislative Committee-HI",
-     "amt": 4000.0
-    },
-    {
-     "n": "Hawaii Laborers PAC",
-     "amt": 4000.0
-    },
-    {
-     "n": "United Food & Commercial Workers Union Local 480",
-     "amt": 3000.0
-    },
-    {
-     "n": "HI Assoc. of Realtors, Political Action Committee",
-     "amt": 2500.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Donna Kim",
-   "office": "State Senate",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC10254",
-   "party": null,
-   "total": 138151.54,
-   "n_contrib": 178,
-   "by_type": {
-    "individuals": 86701.54,
-    "pacs_orgs": 50400.0,
-    "party": 50.0,
-    "self": 1000.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Hawaii Operating Engineers Industry Stabilization",
-     "amt": 4000.0
-    },
-    {
-     "n": "Hawaii Regional Council of Carpenters PAC Fund",
-     "amt": 4000.0
-    },
-    {
-     "n": "Hawaii Realtors PAC",
-     "amt": 4000.0
-    },
-    {
-     "n": "Masons Local 830 PAC",
-     "amt": 4000.0
-    },
-    {
-     "n": "Patsy T. Mink PAC",
-     "amt": 4000.0
-    }
-   ],
-   "src": null
-  },
-  {
    "cand": "Tricia Nakamatsu",
    "office": "State Senate",
    "district": null,
@@ -422,206 +302,6 @@
     {
      "n": "Hawaii Laborers Political Action Committee",
      "amt": 4000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Troy Hashimoto",
-   "office": "State Senate",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC11404",
-   "party": null,
-   "total": 133035.0,
-   "n_contrib": 266,
-   "by_type": {
-    "individuals": 67235.0,
-    "pacs_orgs": 65800.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "MK Advocacy Group LLC",
-     "amt": 4000.0
-    },
-    {
-     "n": "Hawaii Regional Council of Carpenters PAC",
-     "amt": 4000.0
-    },
-    {
-     "n": "Hawaii Realtors PAC",
-     "amt": 4000.0
-    },
-    {
-     "n": "Operating Engineers Local 3 Statewide PAC",
-     "amt": 4000.0
-    },
-    {
-     "n": "ILWU Local 142 Hawaii PAC",
-     "amt": 4000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Ron Kouchi",
-   "office": "State Senate",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC10226",
-   "party": null,
-   "total": 126895.0,
-   "n_contrib": 144,
-   "by_type": {
-    "individuals": 59095.0,
-    "pacs_orgs": 67800.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Sports Betting Alliance",
-     "amt": 4000.0
-    },
-    {
-     "n": "Hawaii Realtors Political Action Committee",
-     "amt": 4000.0
-    },
-    {
-     "n": "Operating Engineers 3 Statewide PAC",
-     "amt": 4000.0
-    },
-    {
-     "n": "Island Insurance PAC",
-     "amt": 3000.0
-    },
-    {
-     "n": "Turo Inc",
-     "amt": 2000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Lynn DeCoite",
-   "office": "State Senate",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC11179",
-   "party": null,
-   "total": 99100.0,
-   "n_contrib": 169,
-   "by_type": {
-    "individuals": 46900.0,
-    "pacs_orgs": 50200.0,
-    "party": 0.0,
-    "self": 2000.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Park Hotels and Resorts",
-     "amt": 4000.0
-    },
-    {
-     "n": "MK Advocacy Group LLC",
-     "amt": 3000.0
-    },
-    {
-     "n": "Boyd Gaming Corporate",
-     "amt": 3000.0
-    },
-    {
-     "n": "Hawaii Hotel Alliance",
-     "amt": 2000.0
-    },
-    {
-     "n": "Charter Communications Inc.",
-     "amt": 2000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Stanley Chang",
-   "office": "State Senate",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC10525",
-   "party": null,
-   "total": 81681.49,
-   "n_contrib": 125,
-   "by_type": {
-    "individuals": 47051.0,
-    "pacs_orgs": 34630.49,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Friends of Jarrett Keohokalole",
-     "amt": 4000.0
-    },
-    {
-     "n": "ILWU Local 142 Hawaii Political Action Committee",
-     "amt": 4000.0
-    },
-    {
-     "n": "Hawaii Realtors Political Action Committee",
-     "amt": 2750.0
-    },
-    {
-     "n": "Castle & Cooke Inc. Legislative Committee-HI",
-     "amt": 2000.0
-    },
-    {
-     "n": "IBEW Local 1260 Voluntary Political Fund",
-     "amt": 2000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Glenn Wakai",
-   "office": "State Senate",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC10208",
-   "party": null,
-   "total": 80850.0,
-   "n_contrib": 130,
-   "by_type": {
-    "individuals": 39900.0,
-    "pacs_orgs": 40950.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "ILWU Local 142 Hawaii PAC",
-     "amt": 4000.0
-    },
-    {
-     "n": "Hawaii Realtors Political Action Committee",
-     "amt": 3750.0
-    },
-    {
-     "n": "Operating Engineers 3 Statewide PAC Small Contribu",
-     "amt": 2000.0
-    },
-    {
-     "n": "IBEW Local 1260 PAC",
-     "amt": 2000.0
-    },
-    {
-     "n": "Altria Client Services LLC",
-     "amt": 1500.0
     }
    ],
    "src": null
@@ -667,86 +347,6 @@
    "src": null
   },
   {
-   "cand": "Danielle Bass",
-   "office": "State Senate",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC12232",
-   "party": null,
-   "total": 70720.0,
-   "n_contrib": 74,
-   "by_type": {
-    "individuals": 28820.0,
-    "pacs_orgs": 41900.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Friends of Michelle Kidani",
-     "amt": 4000.0
-    },
-    {
-     "n": "Hawaii Realtors PAC",
-     "amt": 4000.0
-    },
-    {
-     "n": "Ironworkers Local 625 Political Action Fund 2",
-     "amt": 4000.0
-    },
-    {
-     "n": "PATSY T MINK PAC",
-     "amt": 3700.0
-    },
-    {
-     "n": "Friends of Jarrett Keohokalole",
-     "amt": 2000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Jarrett Keohokalole",
-   "office": "State Senate",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC11056",
-   "party": null,
-   "total": 65200.88,
-   "n_contrib": 109,
-   "by_type": {
-    "individuals": 30600.88,
-    "pacs_orgs": 34600.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Park Hotels and Resorts",
-     "amt": 4000.0
-    },
-    {
-     "n": "MK Advocacy Group LLC",
-     "amt": 2000.0
-    },
-    {
-     "n": "TURO Inc",
-     "amt": 2000.0
-    },
-    {
-     "n": "American Hotel & Lodging Association",
-     "amt": 2000.0
-    },
-    {
-     "n": "Friends of Ryan Yamane",
-     "amt": 1000.0
-    }
-   ],
-   "src": null
-  },
-  {
    "cand": "Christy MacPherson",
    "office": "State Senate",
    "district": null,
@@ -769,86 +369,6 @@
     },
     {
      "n": "UNITE HERE Local 5",
-     "amt": 2000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Brandon Elefante",
-   "office": "State Senate",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC10996",
-   "party": null,
-   "total": 56715.88,
-   "n_contrib": 89,
-   "by_type": {
-    "individuals": 16065.88,
-    "pacs_orgs": 40650.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Hawaii Regional Council of Carpenters Political Ac",
-     "amt": 4000.0
-    },
-    {
-     "n": "Hawaii Laborers Political Action Committee",
-     "amt": 4000.0
-    },
-    {
-     "n": "HEMEP Political Fund",
-     "amt": 4000.0
-    },
-    {
-     "n": "Hawaii LECET PAC Fund",
-     "amt": 3000.0
-    },
-    {
-     "n": "Turo Inc.",
-     "amt": 2000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Joy San Buenaventura",
-   "office": "State Senate",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC11014",
-   "party": null,
-   "total": 53974.22,
-   "n_contrib": 112,
-   "by_type": {
-    "individuals": 16374.22,
-    "pacs_orgs": 37600.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Friends Of Jarrett Keohokalole",
-     "amt": 4000.0
-    },
-    {
-     "n": "Altria Client Services LLC",
-     "amt": 3500.0
-    },
-    {
-     "n": "Hawaii Realtors Political Action Committee",
-     "amt": 3000.0
-    },
-    {
-     "n": "Friends of Ryan Yamane",
-     "amt": 2000.0
-    },
-    {
-     "n": "Hawaii Operating engineers industry stabilizing fu",
      "amt": 2000.0
     }
    ],
@@ -882,86 +402,6 @@
     {
      "n": "Oahu League of Republican Women",
      "amt": 1000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Sharon Moriwaki",
-   "office": "State Senate",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC11387",
-   "party": null,
-   "total": 53050.0,
-   "n_contrib": 150,
-   "by_type": {
-    "individuals": 32200.0,
-    "pacs_orgs": 20850.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "IBEW Local 1260 PAC",
-     "amt": 3000.0
-    },
-    {
-     "n": "Ironworkers Local 625 Stabilization Fund 2",
-     "amt": 1500.0
-    },
-    {
-     "n": "Hawaii Operating Engineers PAC Fund",
-     "amt": 1000.0
-    },
-    {
-     "n": "MK Advocacy Group, LLC",
-     "amt": 1000.0
-    },
-    {
-     "n": "Friends of Stanley Chang",
-     "amt": 1000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Christopher Lee",
-   "office": "State Senate",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC10395",
-   "party": null,
-   "total": 45203.0,
-   "n_contrib": 101,
-   "by_type": {
-    "individuals": 15400.0,
-    "pacs_orgs": 29803.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "ILWU Local 142 Hawaii PAC",
-     "amt": 4000.0
-    },
-    {
-     "n": "Hawaii Realtors PAC",
-     "amt": 3750.0
-    },
-    {
-     "n": "IBEW Local 1260 PAC",
-     "amt": 3000.0
-    },
-    {
-     "n": "Hawaii Regional Council of Carpenters",
-     "amt": 2000.0
-    },
-    {
-     "n": "Operating Engineers 3 Statewide PAC",
-     "amt": 2000.0
     }
    ],
    "src": null
@@ -1042,46 +482,6 @@
     {
      "n": "Hawaii Regional Council of Carpenters PAF",
      "amt": 1000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Kurt Fevella",
-   "office": "State Senate",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC11359",
-   "party": null,
-   "total": 26783.93,
-   "n_contrib": 18,
-   "by_type": {
-    "individuals": 5092.12,
-    "pacs_orgs": 21300.0,
-    "party": 0.0,
-    "self": 391.81,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Local Union 1186 IBEW PAC Fund",
-     "amt": 4000.0
-    },
-    {
-     "n": "Local Union 293 State Legislature Fund",
-     "amt": 4000.0
-    },
-    {
-     "n": "United Public Workers PAC",
-     "amt": 3000.0
-    },
-    {
-     "n": "Plumbers & Pipefitters PAC Committee Fund",
-     "amt": 2500.0
-    },
-    {
-     "n": "HGEA Political Contribution Account",
-     "amt": 2000.0
     }
    ],
    "src": null
@@ -1181,126 +581,6 @@
     {
      "n": "Hawaii Realtors PAC",
      "amt": 500.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Dru Kanuha",
-   "office": "State Senate",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC10842",
-   "party": null,
-   "total": 21424.22,
-   "n_contrib": 38,
-   "by_type": {
-    "individuals": 5624.22,
-    "pacs_orgs": 15800.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Hawaii Laborers Political Action Committee",
-     "amt": 2000.0
-    },
-    {
-     "n": "Hawaii Operating Engineers Industry Stabilization",
-     "amt": 1000.0
-    },
-    {
-     "n": "MK Advocacy Group LLC",
-     "amt": 1000.0
-    },
-    {
-     "n": "ILWU Local 142 Hawaii Political Action Committee",
-     "amt": 1000.0
-    },
-    {
-     "n": "Friends of Stanley Chang",
-     "amt": 1000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Lorraine Inouye",
-   "office": "State Senate",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC10148",
-   "party": null,
-   "total": 20950.0,
-   "n_contrib": 23,
-   "by_type": {
-    "individuals": 8450.0,
-    "pacs_orgs": 12500.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "IBEW Local 1260 PAC",
-     "amt": 4000.0
-    },
-    {
-     "n": "Altria Client Services",
-     "amt": 1500.0
-    },
-    {
-     "n": "PMI Global Services Inc. Corp. Contribution Accnt",
-     "amt": 1500.0
-    },
-    {
-     "n": "Young Brothers, Ltd",
-     "amt": 1000.0
-    },
-    {
-     "n": "Hawaii Laborers' PAC,",
-     "amt": 1000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Carol Fukunaga",
-   "office": "State Senate",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC10284",
-   "party": null,
-   "total": 20750.0,
-   "n_contrib": 24,
-   "by_type": {
-    "individuals": 1950.0,
-    "pacs_orgs": 18800.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Hawaii REALTORS PAC",
-     "amt": 4000.0
-    },
-    {
-     "n": "ILWU Local 142 PAC",
-     "amt": 4000.0
-    },
-    {
-     "n": "Patsy T. Mink PAC",
-     "amt": 4000.0
-    },
-    {
-     "n": "Island Insurance PAC",
-     "amt": 2000.0
-    },
-    {
-     "n": "UHPA PAC",
-     "amt": 1000.0
     }
    ],
    "src": null
@@ -1485,46 +765,6 @@
    "src": null
   },
   {
-   "cand": "Angus McKelvey",
-   "office": "State Senate",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC10264",
-   "party": null,
-   "total": 5750.0,
-   "n_contrib": 8,
-   "by_type": {
-    "individuals": 1500.0,
-    "pacs_orgs": 4250.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Ocean Tourism Coalition (PAC)",
-     "amt": 1000.0
-    },
-    {
-     "n": "General Contractors Association of Hawaii PAC",
-     "amt": 1000.0
-    },
-    {
-     "n": "Subcontractors of Hawaii PAC",
-     "amt": 750.0
-    },
-    {
-     "n": "Hawaii Operating Engineers Industry Stabilization",
-     "amt": 500.0
-    },
-    {
-     "n": "Roofing Contractors Association of Hawaii PAC",
-     "amt": 500.0
-    }
-   ],
-   "src": null
-  },
-  {
    "cand": "Nani Brown",
    "office": "State Senate",
    "district": null,
@@ -1616,9 +856,471 @@
    "src": null
   },
   {
+   "cand": "Lorraine Inouye",
+   "office": "State Senate",
+   "district": "1",
+   "committee": null,
+   "committee_id": "CC10148",
+   "party": null,
+   "total": 20950.0,
+   "n_contrib": 23,
+   "by_type": {
+    "individuals": 8450.0,
+    "pacs_orgs": 12500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "IBEW Local 1260 PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "Altria Client Services",
+     "amt": 1500.0
+    },
+    {
+     "n": "PMI Global Services Inc. Corp. Contribution Accnt",
+     "amt": 1500.0
+    },
+    {
+     "n": "Young Brothers, Ltd",
+     "amt": 1000.0
+    },
+    {
+     "n": "Hawaii Laborers' PAC,",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Joy San Buenaventura",
+   "office": "State Senate",
+   "district": "2",
+   "committee": null,
+   "committee_id": "CC11014",
+   "party": null,
+   "total": 53974.22,
+   "n_contrib": 112,
+   "by_type": {
+    "individuals": 16374.22,
+    "pacs_orgs": 37600.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Friends Of Jarrett Keohokalole",
+     "amt": 4000.0
+    },
+    {
+     "n": "Altria Client Services LLC",
+     "amt": 3500.0
+    },
+    {
+     "n": "Hawaii Realtors Political Action Committee",
+     "amt": 3000.0
+    },
+    {
+     "n": "Friends of Ryan Yamane",
+     "amt": 2000.0
+    },
+    {
+     "n": "Hawaii Operating engineers industry stabilizing fu",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Dru Kanuha",
+   "office": "State Senate",
+   "district": "3",
+   "committee": null,
+   "committee_id": "CC10842",
+   "party": null,
+   "total": 21424.22,
+   "n_contrib": 38,
+   "by_type": {
+    "individuals": 5624.22,
+    "pacs_orgs": 15800.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Hawaii Laborers Political Action Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "Hawaii Operating Engineers Industry Stabilization",
+     "amt": 1000.0
+    },
+    {
+     "n": "MK Advocacy Group LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "ILWU Local 142 Hawaii Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Friends of Stanley Chang",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Troy Hashimoto",
+   "office": "State Senate",
+   "district": "5",
+   "committee": null,
+   "committee_id": "CC11404",
+   "party": null,
+   "total": 133035.0,
+   "n_contrib": 266,
+   "by_type": {
+    "individuals": 67235.0,
+    "pacs_orgs": 65800.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MK Advocacy Group LLC",
+     "amt": 4000.0
+    },
+    {
+     "n": "Hawaii Regional Council of Carpenters PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "Hawaii Realtors PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "Operating Engineers Local 3 Statewide PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "ILWU Local 142 Hawaii PAC",
+     "amt": 4000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Angus McKelvey",
+   "office": "State Senate",
+   "district": "6",
+   "committee": null,
+   "committee_id": "CC10264",
+   "party": null,
+   "total": 5750.0,
+   "n_contrib": 8,
+   "by_type": {
+    "individuals": 1500.0,
+    "pacs_orgs": 4250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Ocean Tourism Coalition (PAC)",
+     "amt": 1000.0
+    },
+    {
+     "n": "General Contractors Association of Hawaii PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Subcontractors of Hawaii PAC",
+     "amt": 750.0
+    },
+    {
+     "n": "Hawaii Operating Engineers Industry Stabilization",
+     "amt": 500.0
+    },
+    {
+     "n": "Roofing Contractors Association of Hawaii PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Lynn DeCoite",
+   "office": "State Senate",
+   "district": "7",
+   "committee": null,
+   "committee_id": "CC11179",
+   "party": null,
+   "total": 99100.0,
+   "n_contrib": 169,
+   "by_type": {
+    "individuals": 46900.0,
+    "pacs_orgs": 50200.0,
+    "party": 0.0,
+    "self": 2000.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Park Hotels and Resorts",
+     "amt": 4000.0
+    },
+    {
+     "n": "MK Advocacy Group LLC",
+     "amt": 3000.0
+    },
+    {
+     "n": "Boyd Gaming Corporate",
+     "amt": 3000.0
+    },
+    {
+     "n": "Hawaii Hotel Alliance",
+     "amt": 2000.0
+    },
+    {
+     "n": "Charter Communications Inc.",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Ron Kouchi",
+   "office": "State Senate",
+   "district": "8",
+   "committee": null,
+   "committee_id": "CC10226",
+   "party": null,
+   "total": 126895.0,
+   "n_contrib": 144,
+   "by_type": {
+    "individuals": 59095.0,
+    "pacs_orgs": 67800.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Sports Betting Alliance",
+     "amt": 4000.0
+    },
+    {
+     "n": "Hawaii Realtors Political Action Committee",
+     "amt": 4000.0
+    },
+    {
+     "n": "Operating Engineers 3 Statewide PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "Island Insurance PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "Turo Inc",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Stanley Chang",
+   "office": "State Senate",
+   "district": "9",
+   "committee": null,
+   "committee_id": "CC10525",
+   "party": null,
+   "total": 81681.49,
+   "n_contrib": 125,
+   "by_type": {
+    "individuals": 47051.0,
+    "pacs_orgs": 34630.49,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Friends of Jarrett Keohokalole",
+     "amt": 4000.0
+    },
+    {
+     "n": "ILWU Local 142 Hawaii Political Action Committee",
+     "amt": 4000.0
+    },
+    {
+     "n": "Hawaii Realtors Political Action Committee",
+     "amt": 2750.0
+    },
+    {
+     "n": "Castle & Cooke Inc. Legislative Committee-HI",
+     "amt": 2000.0
+    },
+    {
+     "n": "IBEW Local 1260 Voluntary Political Fund",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "David Croswell",
+   "office": "State Senate",
+   "district": "9",
+   "committee": null,
+   "committee_id": "CC12198",
+   "party": null,
+   "total": 7431.15,
+   "n_contrib": 7,
+   "by_type": {
+    "individuals": 6731.15,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 700.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Les Ihara",
+   "office": "State Senate",
+   "district": "10",
+   "committee": null,
+   "committee_id": "CC10178",
+   "party": null,
+   "total": 250.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Charter Communications Inc",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Carol Fukunaga",
+   "office": "State Senate",
+   "district": "11",
+   "committee": null,
+   "committee_id": "CC10284",
+   "party": null,
+   "total": 20750.0,
+   "n_contrib": 24,
+   "by_type": {
+    "individuals": 1950.0,
+    "pacs_orgs": 18800.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Hawaii REALTORS PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "ILWU Local 142 PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "Patsy T. Mink PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "Island Insurance PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "UHPA PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Sharon Moriwaki",
+   "office": "State Senate",
+   "district": "12",
+   "committee": null,
+   "committee_id": "CC11387",
+   "party": null,
+   "total": 53050.0,
+   "n_contrib": 150,
+   "by_type": {
+    "individuals": 32200.0,
+    "pacs_orgs": 20850.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "IBEW Local 1260 PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "Ironworkers Local 625 Stabilization Fund 2",
+     "amt": 1500.0
+    },
+    {
+     "n": "Hawaii Operating Engineers PAC Fund",
+     "amt": 1000.0
+    },
+    {
+     "n": "MK Advocacy Group, LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Friends of Stanley Chang",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Lynn Vasquez-Dela Cerna",
+   "office": "State Senate",
+   "district": "13",
+   "committee": null,
+   "committee_id": "CC12164",
+   "party": null,
+   "total": 3560.0,
+   "n_contrib": 9,
+   "by_type": {
+    "individuals": 3300.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 260.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
    "cand": "Karl Rhoads",
    "office": "State Senate",
-   "district": null,
+   "district": "13",
    "committee": null,
    "committee_id": "CC10195",
    "party": null,
@@ -1644,9 +1346,289 @@
    "src": null
   },
   {
+   "cand": "Donna Kim",
+   "office": "State Senate",
+   "district": "14",
+   "committee": null,
+   "committee_id": "CC10254",
+   "party": null,
+   "total": 138151.54,
+   "n_contrib": 178,
+   "by_type": {
+    "individuals": 86701.54,
+    "pacs_orgs": 50400.0,
+    "party": 50.0,
+    "self": 1000.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Hawaii Operating Engineers Industry Stabilization",
+     "amt": 4000.0
+    },
+    {
+     "n": "Hawaii Regional Council of Carpenters PAC Fund",
+     "amt": 4000.0
+    },
+    {
+     "n": "Hawaii Realtors PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "Masons Local 830 PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "Patsy T. Mink PAC",
+     "amt": 4000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Glenn Wakai",
+   "office": "State Senate",
+   "district": "15",
+   "committee": null,
+   "committee_id": "CC10208",
+   "party": null,
+   "total": 80850.0,
+   "n_contrib": 130,
+   "by_type": {
+    "individuals": 39900.0,
+    "pacs_orgs": 40950.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "ILWU Local 142 Hawaii PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "Hawaii Realtors Political Action Committee",
+     "amt": 3750.0
+    },
+    {
+     "n": "Operating Engineers 3 Statewide PAC Small Contribu",
+     "amt": 2000.0
+    },
+    {
+     "n": "IBEW Local 1260 PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Altria Client Services LLC",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Brandon Elefante",
+   "office": "State Senate",
+   "district": "16",
+   "committee": null,
+   "committee_id": "CC10996",
+   "party": null,
+   "total": 56715.88,
+   "n_contrib": 89,
+   "by_type": {
+    "individuals": 16065.88,
+    "pacs_orgs": 40650.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Hawaii Regional Council of Carpenters Political Ac",
+     "amt": 4000.0
+    },
+    {
+     "n": "Hawaii Laborers Political Action Committee",
+     "amt": 4000.0
+    },
+    {
+     "n": "HEMEP Political Fund",
+     "amt": 4000.0
+    },
+    {
+     "n": "Hawaii LECET PAC Fund",
+     "amt": 3000.0
+    },
+    {
+     "n": "Turo Inc.",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Donovan Dela Cruz",
+   "office": "State Senate",
+   "district": "17",
+   "committee": null,
+   "committee_id": "CC10171",
+   "party": null,
+   "total": 161610.51,
+   "n_contrib": 295,
+   "by_type": {
+    "individuals": 92175.0,
+    "pacs_orgs": 69435.51,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Park Hotels and Resorts",
+     "amt": 4000.0
+    },
+    {
+     "n": "Castle & Cooke Inc, Legislative Committee-HI",
+     "amt": 4000.0
+    },
+    {
+     "n": "Hawaii Laborers PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "United Food & Commercial Workers Union Local 480",
+     "amt": 3000.0
+    },
+    {
+     "n": "HI Assoc. of Realtors, Political Action Committee",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Danielle Bass",
+   "office": "State Senate",
+   "district": "18",
+   "committee": null,
+   "committee_id": "CC12232",
+   "party": null,
+   "total": 70720.0,
+   "n_contrib": 74,
+   "by_type": {
+    "individuals": 28820.0,
+    "pacs_orgs": 41900.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Friends of Michelle Kidani",
+     "amt": 4000.0
+    },
+    {
+     "n": "Hawaii Realtors PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "Ironworkers Local 625 Political Action Fund 2",
+     "amt": 4000.0
+    },
+    {
+     "n": "PATSY T MINK PAC",
+     "amt": 3700.0
+    },
+    {
+     "n": "Friends of Jarrett Keohokalole",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Rachele Lamosao",
+   "office": "State Senate",
+   "district": "19",
+   "committee": null,
+   "committee_id": "CC11779",
+   "party": null,
+   "total": 185260.46,
+   "n_contrib": 218,
+   "by_type": {
+    "individuals": 63291.1,
+    "pacs_orgs": 106269.36,
+    "party": 0.0,
+    "self": 15700.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Hawaii Realtors PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "MK Advocacy Group LLC",
+     "amt": 4000.0
+    },
+    {
+     "n": "ILWU Local 142 PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "Operating Engineers Industry Stabilization PAC Fun",
+     "amt": 4000.0
+    },
+    {
+     "n": "United Public Workers Political Action Committee",
+     "amt": 4000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kurt Fevella",
+   "office": "State Senate",
+   "district": "20",
+   "committee": null,
+   "committee_id": "CC11359",
+   "party": null,
+   "total": 26783.93,
+   "n_contrib": 18,
+   "by_type": {
+    "individuals": 5092.12,
+    "pacs_orgs": 21300.0,
+    "party": 0.0,
+    "self": 391.81,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Local Union 1186 IBEW PAC Fund",
+     "amt": 4000.0
+    },
+    {
+     "n": "Local Union 293 State Legislature Fund",
+     "amt": 4000.0
+    },
+    {
+     "n": "United Public Workers PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "Plumbers & Pipefitters PAC Committee Fund",
+     "amt": 2500.0
+    },
+    {
+     "n": "HGEA Political Contribution Account",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
    "cand": "Mike Gabbard",
    "office": "State Senate",
-   "district": null,
+   "district": "21",
    "committee": null,
    "committee_id": "CC10279",
    "party": null,
@@ -1663,222 +1645,80 @@
    "src": null
   },
   {
-   "cand": "Les Ihara",
+   "cand": "Jarrett Keohokalole",
    "office": "State Senate",
-   "district": null,
+   "district": "24",
    "committee": null,
-   "committee_id": "CC10178",
+   "committee_id": "CC11056",
    "party": null,
-   "total": 250.0,
-   "n_contrib": 1,
+   "total": 65200.88,
+   "n_contrib": 109,
    "by_type": {
-    "individuals": 0.0,
-    "pacs_orgs": 250.0,
+    "individuals": 30600.88,
+    "pacs_orgs": 34600.0,
     "party": 0.0,
     "self": 0.0,
     "other": 0.0
    },
    "top_groups": [
     {
-     "n": "Charter Communications Inc",
-     "amt": 250.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "David Croswell",
-   "office": "State Senate",
-   "district": "9",
-   "committee": null,
-   "committee_id": "CC12198",
-   "party": null,
-   "total": 7431.15,
-   "n_contrib": 7,
-   "by_type": {
-    "individuals": 6731.15,
-    "pacs_orgs": 0.0,
-    "party": 0.0,
-    "self": 700.0,
-    "other": 0.0
-   },
-   "top_groups": [],
-   "src": null
-  },
-  {
-   "cand": "Lynn Vasquez-Dela Cerna",
-   "office": "State Senate",
-   "district": "13",
-   "committee": null,
-   "committee_id": "CC12164",
-   "party": null,
-   "total": 3560.0,
-   "n_contrib": 9,
-   "by_type": {
-    "individuals": 3300.0,
-    "pacs_orgs": 0.0,
-    "party": 0.0,
-    "self": 260.0,
-    "other": 0.0
-   },
-   "top_groups": [],
-   "src": null
-  },
-  {
-   "cand": "Darius Kila",
-   "office": "State House",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC11780",
-   "party": null,
-   "total": 152841.06,
-   "n_contrib": 236,
-   "by_type": {
-    "individuals": 65091.06,
-    "pacs_orgs": 77750.0,
-    "party": 0.0,
-    "self": 10000.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "IRONWORKERS LOCAL 625",
-     "amt": 2000.0
-    },
-    {
-     "n": "ILWU Local 142 Hawaii Political Action Committee",
-     "amt": 2000.0
-    },
-    {
-     "n": "MK ADVOCACY GROUP LLC",
-     "amt": 2000.0
-    },
-    {
-     "n": "TURO INC",
-     "amt": 2000.0
-    },
-    {
-     "n": "YOUNG BROTHERS LIMITED PAC",
-     "amt": 2000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Scot Matayoshi",
-   "office": "State House",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC11339",
-   "party": null,
-   "total": 115385.0,
-   "n_contrib": 201,
-   "by_type": {
-    "individuals": 49535.0,
-    "pacs_orgs": 65850.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "United Health Group Inc",
-     "amt": 2000.0
-    },
-    {
-     "n": "TURO Inc.",
-     "amt": 2000.0
-    },
-    {
-     "n": "Hawaii Realtors Political Action Committee",
-     "amt": 2000.0
-    },
-    {
-     "n": "MK Advocacy Group LLC",
-     "amt": 2000.0
-    },
-    {
-     "n": "Friends of Scott Saiki",
-     "amt": 2000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Nadine Nakamura",
-   "office": "State House",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC10590",
-   "party": null,
-   "total": 114701.04,
-   "n_contrib": 171,
-   "by_type": {
-    "individuals": 46201.04,
-    "pacs_orgs": 68200.0,
-    "party": 0.0,
-    "self": 300.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "ACTIVEHOURS, INC. DBA EARNIN",
+     "n": "Park Hotels and Resorts",
      "amt": 4000.0
     },
     {
-     "n": "PARK INTERMEDIATE HOLDINGS/PARK HOTELS & RESORTS",
+     "n": "MK Advocacy Group LLC",
      "amt": 2000.0
     },
     {
-     "n": "HGEA POLITICAL CONTRIBUTION ACCOUNT",
+     "n": "TURO Inc",
      "amt": 2000.0
     },
     {
-     "n": "HAWAII REALTORS POLITICAL ACTION COMMITTEE",
+     "n": "American Hotel & Lodging Association",
      "amt": 2000.0
     },
     {
-     "n": "IRONWORKERS FOR BETTER GOVERNMENT",
-     "amt": 2000.0
+     "n": "Friends of Ryan Yamane",
+     "amt": 1000.0
     }
    ],
    "src": null
   },
   {
-   "cand": "Tyson Miyake",
-   "office": "State House",
-   "district": null,
+   "cand": "Christopher Lee",
+   "office": "State Senate",
+   "district": "25",
    "committee": null,
-   "committee_id": "CC11947",
+   "committee_id": "CC10395",
    "party": null,
-   "total": 100989.41,
-   "n_contrib": 195,
+   "total": 45203.0,
+   "n_contrib": 101,
    "by_type": {
-    "individuals": 43092.39,
-    "pacs_orgs": 47692.02,
+    "individuals": 15400.0,
+    "pacs_orgs": 29803.0,
     "party": 0.0,
-    "self": 10205.0,
+    "self": 0.0,
     "other": 0.0
    },
    "top_groups": [
     {
-     "n": "Turo Inc.",
+     "n": "ILWU Local 142 Hawaii PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "Hawaii Realtors PAC",
+     "amt": 3750.0
+    },
+    {
+     "n": "IBEW Local 1260 PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "Hawaii Regional Council of Carpenters",
      "amt": 2000.0
     },
     {
-     "n": "MTP Operating Co LLC dba Maui Tropical Plantation",
-     "amt": 2000.0
-    },
-    {
-     "n": "Hawaii Realtors Political Action Committee",
-     "amt": 2000.0
-    },
-    {
-     "n": "MK Advocacy Group LLC",
-     "amt": 2000.0
-    },
-    {
-     "n": "ILWU Local 142",
+     "n": "Operating Engineers 3 Statewide PAC",
      "amt": 2000.0
     }
    ],
@@ -1919,46 +1759,6 @@
     },
     {
      "n": "ILWU Local 142",
-     "amt": 2000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Joe Gedeon",
-   "office": "State House",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC12065",
-   "party": null,
-   "total": 89706.6,
-   "n_contrib": 149,
-   "by_type": {
-    "individuals": 68056.6,
-    "pacs_orgs": 19650.0,
-    "party": 0.0,
-    "self": 2000.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Hawaii Republican Party",
-     "amt": 2000.0
-    },
-    {
-     "n": "Hilton Waikiki Beach Hotel",
-     "amt": 2000.0
-    },
-    {
-     "n": "Hawaii Regional Council of Carpenters Political Ac",
-     "amt": 2000.0
-    },
-    {
-     "n": "Republican State Leadership Committee",
-     "amt": 2000.0
-    },
-    {
-     "n": "The Beach Trust",
      "amt": 2000.0
     }
    ],
@@ -2085,166 +1885,6 @@
    "src": null
   },
   {
-   "cand": "Adrian Tam",
-   "office": "State House",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC11554",
-   "party": null,
-   "total": 74545.0,
-   "n_contrib": 118,
-   "by_type": {
-    "individuals": 32395.0,
-    "pacs_orgs": 41650.0,
-    "party": 0.0,
-    "self": 500.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Park Hotels and Resorts",
-     "amt": 2000.0
-    },
-    {
-     "n": "Hawaii REALTORS Political Action Committee",
-     "amt": 2000.0
-    },
-    {
-     "n": "Hawaii Hotel Alliance",
-     "amt": 2000.0
-    },
-    {
-     "n": "Friends of Scott Saiki",
-     "amt": 2000.0
-    },
-    {
-     "n": "MK Advocacy Group LLC",
-     "amt": 2000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Christopher Todd",
-   "office": "State House",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC11336",
-   "party": null,
-   "total": 73164.22,
-   "n_contrib": 122,
-   "by_type": {
-    "individuals": 19264.22,
-    "pacs_orgs": 53700.0,
-    "party": 0.0,
-    "self": 200.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Operating Engineers Local No. 3 Statewide PAC",
-     "amt": 3000.0
-    },
-    {
-     "n": "IBEW Local 1260",
-     "amt": 2000.0
-    },
-    {
-     "n": "MK Advocacy Group LLC",
-     "amt": 2000.0
-    },
-    {
-     "n": "Hawaii Operating Engineers Industry Stabilization",
-     "amt": 2000.0
-    },
-    {
-     "n": "Charter Communications Inc.",
-     "amt": 2000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Kyle Yamashita",
-   "office": "State House",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC10232",
-   "party": null,
-   "total": 66750.0,
-   "n_contrib": 167,
-   "by_type": {
-    "individuals": 25300.0,
-    "pacs_orgs": 41450.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "PARK HOTELS AND RESORTS",
-     "amt": 2000.0
-    },
-    {
-     "n": "HAWAII REALTORS PAC",
-     "amt": 2000.0
-    },
-    {
-     "n": "MK ADVOCACY GROUP LLC",
-     "amt": 2000.0
-    },
-    {
-     "n": "GREEN POINT NURSERIES, INC.",
-     "amt": 2000.0
-    },
-    {
-     "n": "HAWAII OPERATING ENGINEERS INDUSTRY PAC FUND",
-     "amt": 2000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Garner Shimizu",
-   "office": "State House",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC11909",
-   "party": null,
-   "total": 62310.0,
-   "n_contrib": 145,
-   "by_type": {
-    "individuals": 51060.0,
-    "pacs_orgs": 8250.0,
-    "party": 2000.0,
-    "self": 1000.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Hawaii Republican Party",
-     "amt": 2000.0
-    },
-    {
-     "n": "Republican State Leadership Committee - Hawaii PAC",
-     "amt": 2000.0
-    },
-    {
-     "n": "GOPAC Election Fund",
-     "amt": 2000.0
-    },
-    {
-     "n": "Oahu League of Republican Women",
-     "amt": 1000.0
-    },
-    {
-     "n": "HGEA PAC",
-     "amt": 1000.0
-    }
-   ],
-   "src": null
-  },
-  {
    "cand": "Nathaniel Char",
    "office": "State House",
    "district": null,
@@ -2285,46 +1925,6 @@
    "src": null
   },
   {
-   "cand": "Linda Ichiyama",
-   "office": "State House",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC10561",
-   "party": null,
-   "total": 59350.0,
-   "n_contrib": 132,
-   "by_type": {
-    "individuals": 15725.0,
-    "pacs_orgs": 43625.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Hawaii Realtors PAC",
-     "amt": 2000.0
-    },
-    {
-     "n": "MK Advocacy Group LLC",
-     "amt": 2000.0
-    },
-    {
-     "n": "Altria Client Services LLC",
-     "amt": 2000.0
-    },
-    {
-     "n": "IBEW LOCAL 1260 PAC",
-     "amt": 2000.0
-    },
-    {
-     "n": "Charter Communications, Inc",
-     "amt": 2000.0
-    }
-   ],
-   "src": null
-  },
-  {
    "cand": "Ian Ross",
    "office": "State House",
    "district": null,
@@ -2359,46 +1959,6 @@
     },
     {
      "n": "Local Union 293 State Legislature Fund-Sheet Metal",
-     "amt": 2000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Michael Lee",
-   "office": "State House",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC11820",
-   "party": null,
-   "total": 56875.0,
-   "n_contrib": 117,
-   "by_type": {
-    "individuals": 10275.0,
-    "pacs_orgs": 46200.0,
-    "party": 0.0,
-    "self": 400.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Turo Inc.",
-     "amt": 2000.0
-    },
-    {
-     "n": "Friends of Scott Saiki",
-     "amt": 2000.0
-    },
-    {
-     "n": "Friends of Scot Matayoshi",
-     "amt": 2000.0
-    },
-    {
-     "n": "Island Insurance PAC",
-     "amt": 2000.0
-    },
-    {
-     "n": "Hawaii Realtors' Political Action Committee",
      "amt": 2000.0
     }
    ],
@@ -2445,46 +2005,6 @@
    "src": null
   },
   {
-   "cand": "David Tarnas",
-   "office": "State House",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC11188",
-   "party": null,
-   "total": 52248.86,
-   "n_contrib": 114,
-   "by_type": {
-    "individuals": 17348.86,
-    "pacs_orgs": 34750.0,
-    "party": 150.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Friends of Scott Saiki",
-     "amt": 2000.0
-    },
-    {
-     "n": "MK Advocacy Group LLC",
-     "amt": 2000.0
-    },
-    {
-     "n": "Hawaii Realtors Political Action Committee",
-     "amt": 2000.0
-    },
-    {
-     "n": "Island Insurance PAC",
-     "amt": 2000.0
-    },
-    {
-     "n": "Charter Communications",
-     "amt": 2000.0
-    }
-   ],
-   "src": null
-  },
-  {
    "cand": "Daniel Holt",
    "office": "State House",
    "district": null,
@@ -2520,286 +2040,6 @@
     {
      "n": "Alexander & Baldwin, Inc. HIPAC",
      "amt": 1000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Kirstin Kahaloa",
-   "office": "State House",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC11852",
-   "party": null,
-   "total": 48674.22,
-   "n_contrib": 97,
-   "by_type": {
-    "individuals": 10074.22,
-    "pacs_orgs": 38600.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "ILWU Local 142 Hawaii PAC",
-     "amt": 2000.0
-    },
-    {
-     "n": "Hawaii Realtors Political Action Committee",
-     "amt": 2000.0
-    },
-    {
-     "n": "MK Advocacy Group LLC",
-     "amt": 2000.0
-    },
-    {
-     "n": "United Public Workers Political Action Committee",
-     "amt": 2000.0
-    },
-    {
-     "n": "Hawaii Laborers Political Action Committee",
-     "amt": 2000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Greggor Ilagan",
-   "office": "State House",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC10819",
-   "party": null,
-   "total": 44457.39,
-   "n_contrib": 130,
-   "by_type": {
-    "individuals": 16807.39,
-    "pacs_orgs": 27650.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "IBEW Local 1260 Political Action Committee",
-     "amt": 2000.0
-    },
-    {
-     "n": "Hawaii Realtors Political Action Committee",
-     "amt": 2000.0
-    },
-    {
-     "n": "Charter Communications, Inc.",
-     "amt": 2000.0
-    },
-    {
-     "n": "Hawaii Regional Council of Carpenters Fund Account",
-     "amt": 2000.0
-    },
-    {
-     "n": "Green Point Nurseries, INC.",
-     "amt": 1700.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Sean Quinlan",
-   "office": "State House",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC11250",
-   "party": null,
-   "total": 44100.0,
-   "n_contrib": 58,
-   "by_type": {
-    "individuals": 11550.0,
-    "pacs_orgs": 32550.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "MK Advocacy Group",
-     "amt": 2000.0
-    },
-    {
-     "n": "Hawaii Association of Realtors PAC",
-     "amt": 2000.0
-    },
-    {
-     "n": "Hawaii Laborers",
-     "amt": 2000.0
-    },
-    {
-     "n": "Sports Betting Alliance",
-     "amt": 2000.0
-    },
-    {
-     "n": "Hawaii Regional Council of Carpenters",
-     "amt": 2000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Diamond Garcia",
-   "office": "State House",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC11430",
-   "party": null,
-   "total": 42523.05,
-   "n_contrib": 55,
-   "by_type": {
-    "individuals": 23423.05,
-    "pacs_orgs": 17100.0,
-    "party": 2000.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Hawaii Republican Party",
-     "amt": 2000.0
-    },
-    {
-     "n": "Hawaii Unified Industries LLC",
-     "amt": 2000.0
-    },
-    {
-     "n": "Hawaii Regional Council of Carpenters",
-     "amt": 2000.0
-    },
-    {
-     "n": "Republican State Leadership Comittee HI PAC",
-     "amt": 2000.0
-    },
-    {
-     "n": "Hawaii Realtors Political Action Committee",
-     "amt": 2000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Jenna Takenouchi",
-   "office": "State House",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC11744",
-   "party": null,
-   "total": 42150.0,
-   "n_contrib": 76,
-   "by_type": {
-    "individuals": 7750.0,
-    "pacs_orgs": 34400.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "ILWU Local 142 Hawaii Political Action Committee",
-     "amt": 2000.0
-    },
-    {
-     "n": "MK Advocacy Group",
-     "amt": 2000.0
-    },
-    {
-     "n": "Hawaii REALTORS PAC",
-     "amt": 2000.0
-    },
-    {
-     "n": "United Public Workers Political Action Committee",
-     "amt": 2000.0
-    },
-    {
-     "n": "Hawaii Carpenters Political Action Fund",
-     "amt": 2000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Andrew Garrett",
-   "office": "State House",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC11350",
-   "party": null,
-   "total": 41900.0,
-   "n_contrib": 80,
-   "by_type": {
-    "individuals": 13400.0,
-    "pacs_orgs": 28500.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Hawaii Realtors Political Action Committee",
-     "amt": 2000.0
-    },
-    {
-     "n": "Friends of Gil Keith-Agaran",
-     "amt": 2000.0
-    },
-    {
-     "n": "ILWU Local 142 Hawaii Political Action Committee",
-     "amt": 2000.0
-    },
-    {
-     "n": "UH Professional Assembly Political Candidate Contr",
-     "amt": 2000.0
-    },
-    {
-     "n": "United Public Workers Political Action Committee",
-     "amt": 2000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Lisa Kitagawa",
-   "office": "State House",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC11341",
-   "party": null,
-   "total": 41800.0,
-   "n_contrib": 90,
-   "by_type": {
-    "individuals": 8300.0,
-    "pacs_orgs": 33500.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Hawaii Realtors PAC",
-     "amt": 2000.0
-    },
-    {
-     "n": "Island Insurance PAC",
-     "amt": 2000.0
-    },
-    {
-     "n": "Friends of Scott Saiki",
-     "amt": 2000.0
-    },
-    {
-     "n": "Turo, Inc.",
-     "amt": 2000.0
-    },
-    {
-     "n": "IBEW Local 1260 Political Action Committee",
-     "amt": 2000.0
     }
    ],
    "src": null
@@ -2841,86 +2081,6 @@
    "src": null
   },
   {
-   "cand": "Mae Patricia La Chica",
-   "office": "State House",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC11408",
-   "party": null,
-   "total": 40262.81,
-   "n_contrib": 87,
-   "by_type": {
-    "individuals": 9707.0,
-    "pacs_orgs": 29555.81,
-    "party": 0.0,
-    "self": 1000.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Friends of Nadine",
-     "amt": 2000.0
-    },
-    {
-     "n": "Hawaii Realtors PAC",
-     "amt": 2000.0
-    },
-    {
-     "n": "Friends of Chris Todd",
-     "amt": 2000.0
-    },
-    {
-     "n": "Hawaii Laborers PAC",
-     "amt": 2000.0
-    },
-    {
-     "n": "Hawaii Regional Council of Carpenters PAC",
-     "amt": 2000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Chris Muraoka",
-   "office": "State House",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC11981",
-   "party": null,
-   "total": 39522.54,
-   "n_contrib": 72,
-   "by_type": {
-    "individuals": 18522.54,
-    "pacs_orgs": 21000.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "ILWU Local 142 Hawaii Political Action",
-     "amt": 2000.0
-    },
-    {
-     "n": "Hawaii Realtors Political Action Committee",
-     "amt": 2000.0
-    },
-    {
-     "n": "EC Trucking LLC",
-     "amt": 2000.0
-    },
-    {
-     "n": "Ironworkers for Better Government",
-     "amt": 2000.0
-    },
-    {
-     "n": "Hawaii Regional Council of Carpenters",
-     "amt": 2000.0
-    }
-   ],
-   "src": null
-  },
-  {
    "cand": "Susan Lee Loy",
    "office": "State House",
    "district": null,
@@ -2955,46 +2115,6 @@
     },
     {
      "n": "Local Union 1186 IBEW PAC Fund",
-     "amt": 2000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Daynette Morikawa",
-   "office": "State House",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC10631",
-   "party": null,
-   "total": 37400.0,
-   "n_contrib": 84,
-   "by_type": {
-    "individuals": 4900.0,
-    "pacs_orgs": 32500.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Friends of Scott Saiki",
-     "amt": 2000.0
-    },
-    {
-     "n": "Altria Client Services",
-     "amt": 2000.0
-    },
-    {
-     "n": "HGEA AFSCME Local 152, AFL-CIO",
-     "amt": 2000.0
-    },
-    {
-     "n": "Patsy T Mink PAC",
-     "amt": 2000.0
-    },
-    {
-     "n": "Friends of Nadine",
      "amt": 2000.0
     }
    ],
@@ -3081,126 +2201,6 @@
    "src": null
   },
   {
-   "cand": "Julie Reyes Oda",
-   "office": "State House",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC11839",
-   "party": null,
-   "total": 35174.74,
-   "n_contrib": 55,
-   "by_type": {
-    "individuals": 11173.74,
-    "pacs_orgs": 21800.0,
-    "party": 2000.0,
-    "self": 201.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Hawaii Republican Party",
-     "amt": 2000.0
-    },
-    {
-     "n": "Ironworkers for Better Government Stabilization Fu",
-     "amt": 2000.0
-    },
-    {
-     "n": "Hawaii Realtors PAC",
-     "amt": 2000.0
-    },
-    {
-     "n": "ILWU Local 142 PAC",
-     "amt": 2000.0
-    },
-    {
-     "n": "Operating Engineers Local No. 3 Statewide PAC",
-     "amt": 2000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Mark Hashem",
-   "office": "State House",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC10626",
-   "party": null,
-   "total": 33814.49,
-   "n_contrib": 93,
-   "by_type": {
-    "individuals": 9400.0,
-    "pacs_orgs": 24414.49,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "IRONWORKERS FOR BETTER GOVERNMENT 2",
-     "amt": 2000.0
-    },
-    {
-     "n": "MK Advocacy Group LLC",
-     "amt": 2000.0
-    },
-    {
-     "n": "Hawaii Realtors PAC",
-     "amt": 2000.0
-    },
-    {
-     "n": "Plumbers & Pipefitters PAC",
-     "amt": 2000.0
-    },
-    {
-     "n": "Altria Client Services Inc",
-     "amt": 1000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Cory Chun",
-   "office": "State House",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC11752",
-   "party": null,
-   "total": 33710.0,
-   "n_contrib": 72,
-   "by_type": {
-    "individuals": 4760.0,
-    "pacs_orgs": 27700.0,
-    "party": 0.0,
-    "self": 1250.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Hawaii Realtors Political Action Committee",
-     "amt": 2000.0
-    },
-    {
-     "n": "ILWU Local 142 Hawaii PAC",
-     "amt": 2000.0
-    },
-    {
-     "n": "United Public Workers Political Action Committee",
-     "amt": 2000.0
-    },
-    {
-     "n": "Local Union 293",
-     "amt": 2000.0
-    },
-    {
-     "n": "Matson Navigation Company, Inc.",
-     "amt": 1500.0
-    }
-   ],
-   "src": null
-  },
-  {
    "cand": "Kahi Pacarro",
    "office": "State House",
    "district": null,
@@ -3217,46 +2217,6 @@
     "other": 0.0
    },
    "top_groups": [],
-   "src": null
-  },
-  {
-   "cand": "Matthias Kusch",
-   "office": "State House",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC11746",
-   "party": null,
-   "total": 33575.0,
-   "n_contrib": 89,
-   "by_type": {
-    "individuals": 14825.0,
-    "pacs_orgs": 17750.0,
-    "party": 0.0,
-    "self": 1000.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "friends of chris toshiro todd",
-     "amt": 2000.0
-    },
-    {
-     "n": "Local Union 1186 IBEW PAC Fund",
-     "amt": 2000.0
-    },
-    {
-     "n": "Hawaii Realtors Pac",
-     "amt": 2000.0
-    },
-    {
-     "n": "Friends of Nadine",
-     "amt": 2000.0
-    },
-    {
-     "n": "Turo Inc",
-     "amt": 1000.0
-    }
-   ],
    "src": null
   },
   {
@@ -3295,86 +2255,6 @@
     {
      "n": "Friends of Jenna Takenouchi",
      "amt": 1000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Luke Evslin",
-   "office": "State House",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC11346",
-   "party": null,
-   "total": 33250.0,
-   "n_contrib": 73,
-   "by_type": {
-    "individuals": 6000.0,
-    "pacs_orgs": 25600.0,
-    "party": 0.0,
-    "self": 1650.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Hawaii Realtors Political Action Committee",
-     "amt": 2250.0
-    },
-    {
-     "n": "ILWU Local 142 Hawaii Political Action",
-     "amt": 2000.0
-    },
-    {
-     "n": "MK Advocacy Group LLC",
-     "amt": 2000.0
-    },
-    {
-     "n": "United Public Workers Political Action Committee",
-     "amt": 2000.0
-    },
-    {
-     "n": "Hawaii Operating Engineers Industry Stabilization",
-     "amt": 2000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Jeanne Kapela",
-   "office": "State House",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC11353",
-   "party": null,
-   "total": 33176.87,
-   "n_contrib": 57,
-   "by_type": {
-    "individuals": 7754.22,
-    "pacs_orgs": 24800.0,
-    "party": 0.0,
-    "self": 622.65,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Friends of Nadine Nakamura",
-     "amt": 2000.0
-    },
-    {
-     "n": "Friends of Nicole Lowen",
-     "amt": 2000.0
-    },
-    {
-     "n": "Friends of Chris Todd",
-     "amt": 2000.0
-    },
-    {
-     "n": "Plumbers & Fitters UA Local 675 PAC",
-     "amt": 2000.0
-    },
-    {
-     "n": "Hawaii Carpenters Political Action Fund",
-     "amt": 2000.0
     }
    ],
    "src": null
@@ -3448,86 +2328,6 @@
    "src": null
   },
   {
-   "cand": "Lauren Matsumoto",
-   "office": "State House",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC10863",
-   "party": null,
-   "total": 30655.0,
-   "n_contrib": 61,
-   "by_type": {
-    "individuals": 14705.0,
-    "pacs_orgs": 13950.0,
-    "party": 2000.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Hawaii Republican Party",
-     "amt": 2000.0
-    },
-    {
-     "n": "Local Union 293 State Legislature Fund",
-     "amt": 2000.0
-    },
-    {
-     "n": "ILWU Local 142 PAC",
-     "amt": 2000.0
-    },
-    {
-     "n": "Altria Client Services LLC",
-     "amt": 1000.0
-    },
-    {
-     "n": "Oahu League of Republican Women",
-     "amt": 1000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Gregg Takayama",
-   "office": "State House",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC10914",
-   "party": null,
-   "total": 30650.0,
-   "n_contrib": 96,
-   "by_type": {
-    "individuals": 10325.0,
-    "pacs_orgs": 20325.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Hawaii Realtors PAC",
-     "amt": 2000.0
-    },
-    {
-     "n": "MK Advocacy Group LLC",
-     "amt": 1500.0
-    },
-    {
-     "n": "IBEW Local 1260 PAC",
-     "amt": 1500.0
-    },
-    {
-     "n": "HAH Political Action Committee",
-     "amt": 1000.0
-    },
-    {
-     "n": "Altria Client Services Inc",
-     "amt": 1000.0
-    }
-   ],
-   "src": null
-  },
-  {
    "cand": "Andrew Phomsouvanh",
    "office": "State House",
    "district": null,
@@ -3563,46 +2363,6 @@
     {
      "n": "Painters Local Union 1971 PAC",
      "amt": 1000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Ikaika Olds",
-   "office": "State House",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC11743",
-   "party": null,
-   "total": 28990.97,
-   "n_contrib": 43,
-   "by_type": {
-    "individuals": 7490.97,
-    "pacs_orgs": 21500.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Hawaii Realtors PAC",
-     "amt": 2000.0
-    },
-    {
-     "n": "Friends of Nadine",
-     "amt": 2000.0
-    },
-    {
-     "n": "ILWU Local 142 PAC",
-     "amt": 2000.0
-    },
-    {
-     "n": "Friends of Nicole Lowen",
-     "amt": 2000.0
-    },
-    {
-     "n": "HGEA Political Contribution Account",
-     "amt": 1500.0
     }
    ],
    "src": null
@@ -3822,86 +2582,6 @@
    "src": null
   },
   {
-   "cand": "Amy Perruso",
-   "office": "State House",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC11345",
-   "party": null,
-   "total": 23020.0,
-   "n_contrib": 35,
-   "by_type": {
-    "individuals": 5270.0,
-    "pacs_orgs": 15000.0,
-    "party": 0.0,
-    "self": 2750.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Unite Here Local 5",
-     "amt": 2000.0
-    },
-    {
-     "n": "Patsy T Mink PAC",
-     "amt": 2000.0
-    },
-    {
-     "n": "HGEA Political Contribution Account",
-     "amt": 2000.0
-    },
-    {
-     "n": "UH Professional Assembly",
-     "amt": 2000.0
-    },
-    {
-     "n": "United Public Workers Political Action Committee",
-     "amt": 2000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Tina Grandinetti",
-   "office": "State House",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC11962",
-   "party": null,
-   "total": 21555.0,
-   "n_contrib": 41,
-   "by_type": {
-    "individuals": 8055.0,
-    "pacs_orgs": 11450.0,
-    "party": 0.0,
-    "self": 2050.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "UNITE HERE LOCAL 5",
-     "amt": 2000.0
-    },
-    {
-     "n": "PATSY T MINK PAC",
-     "amt": 2000.0
-    },
-    {
-     "n": "ILWU LOCAL 142",
-     "amt": 2000.0
-    },
-    {
-     "n": "FRIENDS OF NICOLE LOWEN",
-     "amt": 2000.0
-    },
-    {
-     "n": "PLUMBERS AND FITTERS UA LOCAL 675",
-     "amt": 1500.0
-    }
-   ],
-   "src": null
-  },
-  {
    "cand": "Keoni Kuoha",
    "office": "State House",
    "district": null,
@@ -3929,126 +2609,6 @@
     {
      "n": "HOKU PAC",
      "amt": 150.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Terez Amato",
-   "office": "State House",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC11005",
-   "party": null,
-   "total": 20439.75,
-   "n_contrib": 43,
-   "by_type": {
-    "individuals": 12962.0,
-    "pacs_orgs": 7477.75,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Patsy T Mink PAC",
-     "amt": 2000.0
-    },
-    {
-     "n": "HAWAII REALTORS POLITICAL ACTION COMMITTEE",
-     "amt": 2000.0
-    },
-    {
-     "n": "National Union of Healthcare Workers Candidate Com",
-     "amt": 1000.0
-    },
-    {
-     "n": "Maui Pono Network PAC",
-     "amt": 827.75
-    },
-    {
-     "n": "Unite Here Local 5 PAC Account",
-     "amt": 500.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Samuel Kong",
-   "office": "State House",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC11102",
-   "party": null,
-   "total": 20225.0,
-   "n_contrib": 47,
-   "by_type": {
-    "individuals": 10825.0,
-    "pacs_orgs": 9400.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Hawaii Association of Realtors PAC",
-     "amt": 2000.0
-    },
-    {
-     "n": "ILWU Local 142",
-     "amt": 2000.0
-    },
-    {
-     "n": "IBEW Local 1260",
-     "amt": 500.0
-    },
-    {
-     "n": "Plumbers & Pipefitters UA Local 675",
-     "amt": 500.0
-    },
-    {
-     "n": "Hawaiian Electric CEG",
-     "amt": 400.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Justin Woodson",
-   "office": "State House",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC10993",
-   "party": null,
-   "total": 19850.0,
-   "n_contrib": 42,
-   "by_type": {
-    "individuals": 2600.0,
-    "pacs_orgs": 17000.0,
-    "party": 0.0,
-    "self": 250.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "ILWU Local 142 PAC",
-     "amt": 2000.0
-    },
-    {
-     "n": "Operating Engineers 3 Statewide PAC",
-     "amt": 2000.0
-    },
-    {
-     "n": "Hawaii Realtors PAC",
-     "amt": 1750.0
-    },
-    {
-     "n": "HGEA Political Contribution Account",
-     "amt": 1500.0
-    },
-    {
-     "n": "MK Advocacy Group LLC",
-     "amt": 1000.0
     }
    ],
    "src": null
@@ -4234,46 +2794,6 @@
    "src": null
   },
   {
-   "cand": "Nicole Lowen",
-   "office": "State House",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC10861",
-   "party": null,
-   "total": 16824.22,
-   "n_contrib": 29,
-   "by_type": {
-    "individuals": 2774.22,
-    "pacs_orgs": 14050.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "IBEW Local 1260",
-     "amt": 2000.0
-    },
-    {
-     "n": "Patsy T. Mink PAC",
-     "amt": 2000.0
-    },
-    {
-     "n": "Hawaii Association of Realtors",
-     "amt": 2000.0
-    },
-    {
-     "n": "Ocean Tourism Coalition PAC",
-     "amt": 1000.0
-    },
-    {
-     "n": "Charter Communications, Inc.",
-     "amt": 1000.0
-    }
-   ],
-   "src": null
-  },
-  {
    "cand": "Suzanne Kaopua",
    "office": "State House",
    "district": null,
@@ -4378,126 +2898,6 @@
    "src": null
   },
   {
-   "cand": "Shirley Templo",
-   "office": "State House",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC11885",
-   "party": null,
-   "total": 14083.5,
-   "n_contrib": 33,
-   "by_type": {
-    "individuals": 2142.1,
-    "pacs_orgs": 9300.0,
-    "party": 0.0,
-    "self": 2641.4,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Patsy T. Mink PAC",
-     "amt": 2000.0
-    },
-    {
-     "n": "Hawaii Realtor PAC",
-     "amt": 1500.0
-    },
-    {
-     "n": "Charter Communication Inc",
-     "amt": 1000.0
-    },
-    {
-     "n": "Friends of Nadine",
-     "amt": 1000.0
-    },
-    {
-     "n": "IBEW 1260 PAC",
-     "amt": 1000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "David Alcos",
-   "office": "State House",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC11643",
-   "party": null,
-   "total": 14075.0,
-   "n_contrib": 20,
-   "by_type": {
-    "individuals": 4325.0,
-    "pacs_orgs": 9100.0,
-    "party": 0.0,
-    "self": 650.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Hawaii Republican Party State Account",
-     "amt": 2000.0
-    },
-    {
-     "n": "Ewa Beach Auto Repair",
-     "amt": 2000.0
-    },
-    {
-     "n": "ILWU Local 142",
-     "amt": 2000.0
-    },
-    {
-     "n": "Hawaii Realtors Political Action Committee",
-     "amt": 1900.0
-    },
-    {
-     "n": "Plumbers & Pipefitters Political Action Committe",
-     "amt": 1000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Mahinamalamalama Poepoe",
-   "office": "State House",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC11892",
-   "party": null,
-   "total": 13693.2,
-   "n_contrib": 25,
-   "by_type": {
-    "individuals": 5500.0,
-    "pacs_orgs": 8193.2,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Patsy T Mink PAC",
-     "amt": 2000.0
-    },
-    {
-     "n": "Friends of Linda Ichiyama",
-     "amt": 1000.0
-    },
-    {
-     "n": "Hawaii Government Employees Association",
-     "amt": 1000.0
-    },
-    {
-     "n": "Friends of Scott Saiki",
-     "amt": 1000.0
-    },
-    {
-     "n": "Maui Pono Network, a Standard PAC",
-     "amt": 993.2
-    }
-   ],
-   "src": null
-  },
-  {
    "cand": "Michael Ratcliffe",
    "office": "State House",
    "district": null,
@@ -4533,46 +2933,6 @@
     {
      "n": "HSTA PAC",
      "amt": 750.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Lisa Marten",
-   "office": "State House",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC11541",
-   "party": null,
-   "total": 12100.0,
-   "n_contrib": 28,
-   "by_type": {
-    "individuals": 1650.0,
-    "pacs_orgs": 10450.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Hawaii Realtor PAC",
-     "amt": 2000.0
-    },
-    {
-     "n": "Patsy Mink PAC",
-     "amt": 2000.0
-    },
-    {
-     "n": "HAH Political Action Committee",
-     "amt": 1000.0
-    },
-    {
-     "n": "Friends of Scott Saiki",
-     "amt": 1000.0
-    },
-    {
-     "n": "Unite Here Local 5",
-     "amt": 1000.0
     }
    ],
    "src": null
@@ -4637,46 +2997,6 @@
     "other": 0.0
    },
    "top_groups": [],
-   "src": null
-  },
-  {
-   "cand": "Kanani Souza",
-   "office": "State House",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC11574",
-   "party": null,
-   "total": 10450.0,
-   "n_contrib": 11,
-   "by_type": {
-    "individuals": 950.0,
-    "pacs_orgs": 9500.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Local Union 293 State Legislature Fund",
-     "amt": 2000.0
-    },
-    {
-     "n": "ILWU Local 142 Hawaii Political Action Committee",
-     "amt": 2000.0
-    },
-    {
-     "n": "United Public Workers Political Action Committee",
-     "amt": 2000.0
-    },
-    {
-     "n": "HSTA Political Action Fund",
-     "amt": 1500.0
-    },
-    {
-     "n": "Ironworkers Local 625 Stabilization Fund 2",
-     "amt": 1000.0
-    }
-   ],
    "src": null
   },
   {
@@ -4763,30 +3083,6 @@
     {
      "n": "Hawaii State Teachers Association",
      "amt": 1000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Kim Coco Iwamoto",
-   "office": "State House",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC11265",
-   "party": null,
-   "total": 9260.0,
-   "n_contrib": 40,
-   "by_type": {
-    "individuals": 7260.0,
-    "pacs_orgs": 2000.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "UNITE HERE Local 5",
-     "amt": 2000.0
     }
    ],
    "src": null
@@ -4935,34 +3231,6 @@
    "src": null
   },
   {
-   "cand": "Ikaika Hussey",
-   "office": "State House",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC11311",
-   "party": null,
-   "total": 6500.0,
-   "n_contrib": 7,
-   "by_type": {
-    "individuals": 3500.0,
-    "pacs_orgs": 3000.0,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "ILWU Local 142",
-     "amt": 2000.0
-    },
-    {
-     "n": "IBEW Local 1186",
-     "amt": 1000.0
-    }
-   ],
-   "src": null
-  },
-  {
    "cand": "Angela Knight",
    "office": "State House",
    "district": null,
@@ -5009,30 +3277,6 @@
     {
      "n": "Parish808 Photography",
      "amt": 250.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "Elle Cochran",
-   "office": "State House",
-   "district": null,
-   "committee": null,
-   "committee_id": "CC11742",
-   "party": null,
-   "total": 5250.0,
-   "n_contrib": 5,
-   "by_type": {
-    "individuals": 750.0,
-    "pacs_orgs": 0.0,
-    "party": 4000.0,
-    "self": 500.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "Republican State Leadership Committee",
-     "amt": 2000.0
     }
    ],
    "src": null
@@ -5564,6 +3808,894 @@
    "src": null
   },
   {
+   "cand": "Matthias Kusch",
+   "office": "State House",
+   "district": "1",
+   "committee": null,
+   "committee_id": "CC11746",
+   "party": null,
+   "total": 33575.0,
+   "n_contrib": 89,
+   "by_type": {
+    "individuals": 14825.0,
+    "pacs_orgs": 17750.0,
+    "party": 0.0,
+    "self": 1000.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "friends of chris toshiro todd",
+     "amt": 2000.0
+    },
+    {
+     "n": "Local Union 1186 IBEW PAC Fund",
+     "amt": 2000.0
+    },
+    {
+     "n": "Hawaii Realtors Pac",
+     "amt": 2000.0
+    },
+    {
+     "n": "Friends of Nadine",
+     "amt": 2000.0
+    },
+    {
+     "n": "Turo Inc",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Christopher Todd",
+   "office": "State House",
+   "district": "3",
+   "committee": null,
+   "committee_id": "CC11336",
+   "party": null,
+   "total": 73164.22,
+   "n_contrib": 122,
+   "by_type": {
+    "individuals": 19264.22,
+    "pacs_orgs": 53700.0,
+    "party": 0.0,
+    "self": 200.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Operating Engineers Local No. 3 Statewide PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "IBEW Local 1260",
+     "amt": 2000.0
+    },
+    {
+     "n": "MK Advocacy Group LLC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Hawaii Operating Engineers Industry Stabilization",
+     "amt": 2000.0
+    },
+    {
+     "n": "Charter Communications Inc.",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Greggor Ilagan",
+   "office": "State House",
+   "district": "4",
+   "committee": null,
+   "committee_id": "CC10819",
+   "party": null,
+   "total": 44457.39,
+   "n_contrib": 130,
+   "by_type": {
+    "individuals": 16807.39,
+    "pacs_orgs": 27650.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "IBEW Local 1260 Political Action Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "Hawaii Realtors Political Action Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "Charter Communications, Inc.",
+     "amt": 2000.0
+    },
+    {
+     "n": "Hawaii Regional Council of Carpenters Fund Account",
+     "amt": 2000.0
+    },
+    {
+     "n": "Green Point Nurseries, INC.",
+     "amt": 1700.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jeanne Kapela",
+   "office": "State House",
+   "district": "5",
+   "committee": null,
+   "committee_id": "CC11353",
+   "party": null,
+   "total": 33176.87,
+   "n_contrib": 57,
+   "by_type": {
+    "individuals": 7754.22,
+    "pacs_orgs": 24800.0,
+    "party": 0.0,
+    "self": 622.65,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Friends of Nadine Nakamura",
+     "amt": 2000.0
+    },
+    {
+     "n": "Friends of Nicole Lowen",
+     "amt": 2000.0
+    },
+    {
+     "n": "Friends of Chris Todd",
+     "amt": 2000.0
+    },
+    {
+     "n": "Plumbers & Fitters UA Local 675 PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Hawaii Carpenters Political Action Fund",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kirstin Kahaloa",
+   "office": "State House",
+   "district": "6",
+   "committee": null,
+   "committee_id": "CC11852",
+   "party": null,
+   "total": 48674.22,
+   "n_contrib": 97,
+   "by_type": {
+    "individuals": 10074.22,
+    "pacs_orgs": 38600.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "ILWU Local 142 Hawaii PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Hawaii Realtors Political Action Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "MK Advocacy Group LLC",
+     "amt": 2000.0
+    },
+    {
+     "n": "United Public Workers Political Action Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "Hawaii Laborers Political Action Committee",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Nicole Lowen",
+   "office": "State House",
+   "district": "7",
+   "committee": null,
+   "committee_id": "CC10861",
+   "party": null,
+   "total": 16824.22,
+   "n_contrib": 29,
+   "by_type": {
+    "individuals": 2774.22,
+    "pacs_orgs": 14050.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "IBEW Local 1260",
+     "amt": 2000.0
+    },
+    {
+     "n": "Patsy T. Mink PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Hawaii Association of Realtors",
+     "amt": 2000.0
+    },
+    {
+     "n": "Ocean Tourism Coalition PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Charter Communications, Inc.",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "David Tarnas",
+   "office": "State House",
+   "district": "8",
+   "committee": null,
+   "committee_id": "CC11188",
+   "party": null,
+   "total": 52248.86,
+   "n_contrib": 114,
+   "by_type": {
+    "individuals": 17348.86,
+    "pacs_orgs": 34750.0,
+    "party": 150.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Friends of Scott Saiki",
+     "amt": 2000.0
+    },
+    {
+     "n": "MK Advocacy Group LLC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Hawaii Realtors Political Action Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "Island Insurance PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Charter Communications",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Justin Woodson",
+   "office": "State House",
+   "district": "9",
+   "committee": null,
+   "committee_id": "CC10993",
+   "party": null,
+   "total": 19850.0,
+   "n_contrib": 42,
+   "by_type": {
+    "individuals": 2600.0,
+    "pacs_orgs": 17000.0,
+    "party": 0.0,
+    "self": 250.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "ILWU Local 142 PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Operating Engineers 3 Statewide PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Hawaii Realtors PAC",
+     "amt": 1750.0
+    },
+    {
+     "n": "HGEA Political Contribution Account",
+     "amt": 1500.0
+    },
+    {
+     "n": "MK Advocacy Group LLC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Tyson Miyake",
+   "office": "State House",
+   "district": "10",
+   "committee": null,
+   "committee_id": "CC11947",
+   "party": null,
+   "total": 100989.41,
+   "n_contrib": 195,
+   "by_type": {
+    "individuals": 43092.39,
+    "pacs_orgs": 47692.02,
+    "party": 0.0,
+    "self": 10205.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Turo Inc.",
+     "amt": 2000.0
+    },
+    {
+     "n": "MTP Operating Co LLC dba Maui Tropical Plantation",
+     "amt": 2000.0
+    },
+    {
+     "n": "Hawaii Realtors Political Action Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "MK Advocacy Group LLC",
+     "amt": 2000.0
+    },
+    {
+     "n": "ILWU Local 142",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Terez Amato",
+   "office": "State House",
+   "district": "11",
+   "committee": null,
+   "committee_id": "CC11005",
+   "party": null,
+   "total": 20439.75,
+   "n_contrib": 43,
+   "by_type": {
+    "individuals": 12962.0,
+    "pacs_orgs": 7477.75,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Patsy T Mink PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "HAWAII REALTORS POLITICAL ACTION COMMITTEE",
+     "amt": 2000.0
+    },
+    {
+     "n": "National Union of Healthcare Workers Candidate Com",
+     "amt": 1000.0
+    },
+    {
+     "n": "Maui Pono Network PAC",
+     "amt": 827.75
+    },
+    {
+     "n": "Unite Here Local 5 PAC Account",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kyle Yamashita",
+   "office": "State House",
+   "district": "12",
+   "committee": null,
+   "committee_id": "CC10232",
+   "party": null,
+   "total": 66750.0,
+   "n_contrib": 167,
+   "by_type": {
+    "individuals": 25300.0,
+    "pacs_orgs": 41450.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "PARK HOTELS AND RESORTS",
+     "amt": 2000.0
+    },
+    {
+     "n": "HAWAII REALTORS PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "MK ADVOCACY GROUP LLC",
+     "amt": 2000.0
+    },
+    {
+     "n": "GREEN POINT NURSERIES, INC.",
+     "amt": 2000.0
+    },
+    {
+     "n": "HAWAII OPERATING ENGINEERS INDUSTRY PAC FUND",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Mahinamalamalama Poepoe",
+   "office": "State House",
+   "district": "13",
+   "committee": null,
+   "committee_id": "CC11892",
+   "party": null,
+   "total": 13693.2,
+   "n_contrib": 25,
+   "by_type": {
+    "individuals": 5500.0,
+    "pacs_orgs": 8193.2,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Patsy T Mink PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Friends of Linda Ichiyama",
+     "amt": 1000.0
+    },
+    {
+     "n": "Hawaii Government Employees Association",
+     "amt": 1000.0
+    },
+    {
+     "n": "Friends of Scott Saiki",
+     "amt": 1000.0
+    },
+    {
+     "n": "Maui Pono Network, a Standard PAC",
+     "amt": 993.2
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Elle Cochran",
+   "office": "State House",
+   "district": "14",
+   "committee": null,
+   "committee_id": "CC11742",
+   "party": null,
+   "total": 5250.0,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 750.0,
+    "pacs_orgs": 0.0,
+    "party": 4000.0,
+    "self": 500.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Republican State Leadership Committee",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Nadine Nakamura",
+   "office": "State House",
+   "district": "15",
+   "committee": null,
+   "committee_id": "CC10590",
+   "party": null,
+   "total": 114701.04,
+   "n_contrib": 171,
+   "by_type": {
+    "individuals": 46201.04,
+    "pacs_orgs": 68200.0,
+    "party": 0.0,
+    "self": 300.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "ACTIVEHOURS, INC. DBA EARNIN",
+     "amt": 4000.0
+    },
+    {
+     "n": "PARK INTERMEDIATE HOLDINGS/PARK HOTELS & RESORTS",
+     "amt": 2000.0
+    },
+    {
+     "n": "HGEA POLITICAL CONTRIBUTION ACCOUNT",
+     "amt": 2000.0
+    },
+    {
+     "n": "HAWAII REALTORS POLITICAL ACTION COMMITTEE",
+     "amt": 2000.0
+    },
+    {
+     "n": "IRONWORKERS FOR BETTER GOVERNMENT",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Luke Evslin",
+   "office": "State House",
+   "district": "16",
+   "committee": null,
+   "committee_id": "CC11346",
+   "party": null,
+   "total": 33250.0,
+   "n_contrib": 73,
+   "by_type": {
+    "individuals": 6000.0,
+    "pacs_orgs": 25600.0,
+    "party": 0.0,
+    "self": 1650.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Hawaii Realtors Political Action Committee",
+     "amt": 2250.0
+    },
+    {
+     "n": "ILWU Local 142 Hawaii Political Action",
+     "amt": 2000.0
+    },
+    {
+     "n": "MK Advocacy Group LLC",
+     "amt": 2000.0
+    },
+    {
+     "n": "United Public Workers Political Action Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "Hawaii Operating Engineers Industry Stabilization",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Daynette Morikawa",
+   "office": "State House",
+   "district": "17",
+   "committee": null,
+   "committee_id": "CC10631",
+   "party": null,
+   "total": 37400.0,
+   "n_contrib": 84,
+   "by_type": {
+    "individuals": 4900.0,
+    "pacs_orgs": 32500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Friends of Scott Saiki",
+     "amt": 2000.0
+    },
+    {
+     "n": "Altria Client Services",
+     "amt": 2000.0
+    },
+    {
+     "n": "HGEA AFSCME Local 152, AFL-CIO",
+     "amt": 2000.0
+    },
+    {
+     "n": "Patsy T Mink PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Friends of Nadine",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Joe Gedeon",
+   "office": "State House",
+   "district": "18",
+   "committee": null,
+   "committee_id": "CC12065",
+   "party": null,
+   "total": 89706.6,
+   "n_contrib": 149,
+   "by_type": {
+    "individuals": 68056.6,
+    "pacs_orgs": 19650.0,
+    "party": 0.0,
+    "self": 2000.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Hawaii Republican Party",
+     "amt": 2000.0
+    },
+    {
+     "n": "Hilton Waikiki Beach Hotel",
+     "amt": 2000.0
+    },
+    {
+     "n": "Hawaii Regional Council of Carpenters Political Ac",
+     "amt": 2000.0
+    },
+    {
+     "n": "Republican State Leadership Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "The Beach Trust",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Mark Hashem",
+   "office": "State House",
+   "district": "19",
+   "committee": null,
+   "committee_id": "CC10626",
+   "party": null,
+   "total": 33814.49,
+   "n_contrib": 93,
+   "by_type": {
+    "individuals": 9400.0,
+    "pacs_orgs": 24414.49,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "IRONWORKERS FOR BETTER GOVERNMENT 2",
+     "amt": 2000.0
+    },
+    {
+     "n": "MK Advocacy Group LLC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Hawaii Realtors PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Plumbers & Pipefitters PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Altria Client Services Inc",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Tina Grandinetti",
+   "office": "State House",
+   "district": "20",
+   "committee": null,
+   "committee_id": "CC11962",
+   "party": null,
+   "total": 21555.0,
+   "n_contrib": 41,
+   "by_type": {
+    "individuals": 8055.0,
+    "pacs_orgs": 11450.0,
+    "party": 0.0,
+    "self": 2050.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "UNITE HERE LOCAL 5",
+     "amt": 2000.0
+    },
+    {
+     "n": "PATSY T MINK PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "ILWU LOCAL 142",
+     "amt": 2000.0
+    },
+    {
+     "n": "FRIENDS OF NICOLE LOWEN",
+     "amt": 2000.0
+    },
+    {
+     "n": "PLUMBERS AND FITTERS UA LOCAL 675",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Andrew Garrett",
+   "office": "State House",
+   "district": "22",
+   "committee": null,
+   "committee_id": "CC11350",
+   "party": null,
+   "total": 41900.0,
+   "n_contrib": 80,
+   "by_type": {
+    "individuals": 13400.0,
+    "pacs_orgs": 28500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Hawaii Realtors Political Action Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "Friends of Gil Keith-Agaran",
+     "amt": 2000.0
+    },
+    {
+     "n": "ILWU Local 142 Hawaii Political Action Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "UH Professional Assembly Political Candidate Contr",
+     "amt": 2000.0
+    },
+    {
+     "n": "United Public Workers Political Action Committee",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Ikaika Olds",
+   "office": "State House",
+   "district": "23",
+   "committee": null,
+   "committee_id": "CC11743",
+   "party": null,
+   "total": 28990.97,
+   "n_contrib": 43,
+   "by_type": {
+    "individuals": 7490.97,
+    "pacs_orgs": 21500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Hawaii Realtors PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Friends of Nadine",
+     "amt": 2000.0
+    },
+    {
+     "n": "ILWU Local 142 PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Friends of Nicole Lowen",
+     "amt": 2000.0
+    },
+    {
+     "n": "HGEA Political Contribution Account",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Adrian Tam",
+   "office": "State House",
+   "district": "24",
+   "committee": null,
+   "committee_id": "CC11554",
+   "party": null,
+   "total": 74545.0,
+   "n_contrib": 118,
+   "by_type": {
+    "individuals": 32395.0,
+    "pacs_orgs": 41650.0,
+    "party": 0.0,
+    "self": 500.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Park Hotels and Resorts",
+     "amt": 2000.0
+    },
+    {
+     "n": "Hawaii REALTORS Political Action Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "Hawaii Hotel Alliance",
+     "amt": 2000.0
+    },
+    {
+     "n": "Friends of Scott Saiki",
+     "amt": 2000.0
+    },
+    {
+     "n": "MK Advocacy Group LLC",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kim Coco Iwamoto",
+   "office": "State House",
+   "district": "25",
+   "committee": null,
+   "committee_id": "CC11265",
+   "party": null,
+   "total": 9260.0,
+   "n_contrib": 40,
+   "by_type": {
+    "individuals": 7260.0,
+    "pacs_orgs": 2000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "UNITE HERE Local 5",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
    "cand": "Sept. 15 Test",
    "office": "State House",
    "district": "26",
@@ -5580,6 +4712,74 @@
     "other": 0.0
    },
    "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Jenna Takenouchi",
+   "office": "State House",
+   "district": "27",
+   "committee": null,
+   "committee_id": "CC11744",
+   "party": null,
+   "total": 42150.0,
+   "n_contrib": 76,
+   "by_type": {
+    "individuals": 7750.0,
+    "pacs_orgs": 34400.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "ILWU Local 142 Hawaii Political Action Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "MK Advocacy Group",
+     "amt": 2000.0
+    },
+    {
+     "n": "Hawaii REALTORS PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "United Public Workers Political Action Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "Hawaii Carpenters Political Action Fund",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Ikaika Hussey",
+   "office": "State House",
+   "district": "29",
+   "committee": null,
+   "committee_id": "CC11311",
+   "party": null,
+   "total": 6500.0,
+   "n_contrib": 7,
+   "by_type": {
+    "individuals": 3500.0,
+    "pacs_orgs": 3000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "ILWU Local 142",
+     "amt": 2000.0
+    },
+    {
+     "n": "IBEW Local 1186",
+     "amt": 1000.0
+    }
+   ],
    "src": null
   },
   {
@@ -5602,6 +4802,606 @@
    "src": null
   },
   {
+   "cand": "Shirley Templo",
+   "office": "State House",
+   "district": "30",
+   "committee": null,
+   "committee_id": "CC11885",
+   "party": null,
+   "total": 14083.5,
+   "n_contrib": 33,
+   "by_type": {
+    "individuals": 2142.1,
+    "pacs_orgs": 9300.0,
+    "party": 0.0,
+    "self": 2641.4,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Patsy T. Mink PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Hawaii Realtor PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "Charter Communication Inc",
+     "amt": 1000.0
+    },
+    {
+     "n": "Friends of Nadine",
+     "amt": 1000.0
+    },
+    {
+     "n": "IBEW 1260 PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Linda Ichiyama",
+   "office": "State House",
+   "district": "31",
+   "committee": null,
+   "committee_id": "CC10561",
+   "party": null,
+   "total": 59350.0,
+   "n_contrib": 132,
+   "by_type": {
+    "individuals": 15725.0,
+    "pacs_orgs": 43625.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Hawaii Realtors PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "MK Advocacy Group LLC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Altria Client Services LLC",
+     "amt": 2000.0
+    },
+    {
+     "n": "IBEW LOCAL 1260 PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Charter Communications, Inc",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Garner Shimizu",
+   "office": "State House",
+   "district": "32",
+   "committee": null,
+   "committee_id": "CC11909",
+   "party": null,
+   "total": 62310.0,
+   "n_contrib": 145,
+   "by_type": {
+    "individuals": 51060.0,
+    "pacs_orgs": 8250.0,
+    "party": 2000.0,
+    "self": 1000.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Hawaii Republican Party",
+     "amt": 2000.0
+    },
+    {
+     "n": "Republican State Leadership Committee - Hawaii PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "GOPAC Election Fund",
+     "amt": 2000.0
+    },
+    {
+     "n": "Oahu League of Republican Women",
+     "amt": 1000.0
+    },
+    {
+     "n": "HGEA PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Samuel Kong",
+   "office": "State House",
+   "district": "33",
+   "committee": null,
+   "committee_id": "CC11102",
+   "party": null,
+   "total": 20225.0,
+   "n_contrib": 47,
+   "by_type": {
+    "individuals": 10825.0,
+    "pacs_orgs": 9400.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Hawaii Association of Realtors PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "ILWU Local 142",
+     "amt": 2000.0
+    },
+    {
+     "n": "IBEW Local 1260",
+     "amt": 500.0
+    },
+    {
+     "n": "Plumbers & Pipefitters UA Local 675",
+     "amt": 500.0
+    },
+    {
+     "n": "Hawaiian Electric CEG",
+     "amt": 400.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Gregg Takayama",
+   "office": "State House",
+   "district": "34",
+   "committee": null,
+   "committee_id": "CC10914",
+   "party": null,
+   "total": 30650.0,
+   "n_contrib": 96,
+   "by_type": {
+    "individuals": 10325.0,
+    "pacs_orgs": 20325.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Hawaii Realtors PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "MK Advocacy Group LLC",
+     "amt": 1500.0
+    },
+    {
+     "n": "IBEW Local 1260 PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "HAH Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Altria Client Services Inc",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Cory Chun",
+   "office": "State House",
+   "district": "35",
+   "committee": null,
+   "committee_id": "CC11752",
+   "party": null,
+   "total": 33710.0,
+   "n_contrib": 72,
+   "by_type": {
+    "individuals": 4760.0,
+    "pacs_orgs": 27700.0,
+    "party": 0.0,
+    "self": 1250.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Hawaii Realtors Political Action Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "ILWU Local 142 Hawaii PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "United Public Workers Political Action Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "Local Union 293",
+     "amt": 2000.0
+    },
+    {
+     "n": "Matson Navigation Company, Inc.",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Mae Patricia La Chica",
+   "office": "State House",
+   "district": "37",
+   "committee": null,
+   "committee_id": "CC11408",
+   "party": null,
+   "total": 40262.81,
+   "n_contrib": 87,
+   "by_type": {
+    "individuals": 9707.0,
+    "pacs_orgs": 29555.81,
+    "party": 0.0,
+    "self": 1000.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Friends of Nadine",
+     "amt": 2000.0
+    },
+    {
+     "n": "Hawaii Realtors PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Friends of Chris Todd",
+     "amt": 2000.0
+    },
+    {
+     "n": "Hawaii Laborers PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Hawaii Regional Council of Carpenters PAC",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Lauren Matsumoto",
+   "office": "State House",
+   "district": "38",
+   "committee": null,
+   "committee_id": "CC10863",
+   "party": null,
+   "total": 30655.0,
+   "n_contrib": 61,
+   "by_type": {
+    "individuals": 14705.0,
+    "pacs_orgs": 13950.0,
+    "party": 2000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Hawaii Republican Party",
+     "amt": 2000.0
+    },
+    {
+     "n": "Local Union 293 State Legislature Fund",
+     "amt": 2000.0
+    },
+    {
+     "n": "ILWU Local 142 PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Altria Client Services LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Oahu League of Republican Women",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Julie Reyes Oda",
+   "office": "State House",
+   "district": "40",
+   "committee": null,
+   "committee_id": "CC11839",
+   "party": null,
+   "total": 35174.74,
+   "n_contrib": 55,
+   "by_type": {
+    "individuals": 11173.74,
+    "pacs_orgs": 21800.0,
+    "party": 2000.0,
+    "self": 201.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Hawaii Republican Party",
+     "amt": 2000.0
+    },
+    {
+     "n": "Ironworkers for Better Government Stabilization Fu",
+     "amt": 2000.0
+    },
+    {
+     "n": "Hawaii Realtors PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "ILWU Local 142 PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Operating Engineers Local No. 3 Statewide PAC",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "David Alcos",
+   "office": "State House",
+   "district": "41",
+   "committee": null,
+   "committee_id": "CC11643",
+   "party": null,
+   "total": 14075.0,
+   "n_contrib": 20,
+   "by_type": {
+    "individuals": 4325.0,
+    "pacs_orgs": 9100.0,
+    "party": 0.0,
+    "self": 650.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Hawaii Republican Party State Account",
+     "amt": 2000.0
+    },
+    {
+     "n": "Ewa Beach Auto Repair",
+     "amt": 2000.0
+    },
+    {
+     "n": "ILWU Local 142",
+     "amt": 2000.0
+    },
+    {
+     "n": "Hawaii Realtors Political Action Committee",
+     "amt": 1900.0
+    },
+    {
+     "n": "Plumbers & Pipefitters Political Action Committe",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Diamond Garcia",
+   "office": "State House",
+   "district": "42",
+   "committee": null,
+   "committee_id": "CC11430",
+   "party": null,
+   "total": 42523.05,
+   "n_contrib": 55,
+   "by_type": {
+    "individuals": 23423.05,
+    "pacs_orgs": 17100.0,
+    "party": 2000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Hawaii Republican Party",
+     "amt": 2000.0
+    },
+    {
+     "n": "Hawaii Unified Industries LLC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Hawaii Regional Council of Carpenters",
+     "amt": 2000.0
+    },
+    {
+     "n": "Republican State Leadership Comittee HI PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Hawaii Realtors Political Action Committee",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kanani Souza",
+   "office": "State House",
+   "district": "43",
+   "committee": null,
+   "committee_id": "CC11574",
+   "party": null,
+   "total": 10450.0,
+   "n_contrib": 11,
+   "by_type": {
+    "individuals": 950.0,
+    "pacs_orgs": 9500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Local Union 293 State Legislature Fund",
+     "amt": 2000.0
+    },
+    {
+     "n": "ILWU Local 142 Hawaii Political Action Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "United Public Workers Political Action Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "HSTA Political Action Fund",
+     "amt": 1500.0
+    },
+    {
+     "n": "Ironworkers Local 625 Stabilization Fund 2",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Darius Kila",
+   "office": "State House",
+   "district": "44",
+   "committee": null,
+   "committee_id": "CC11780",
+   "party": null,
+   "total": 152841.06,
+   "n_contrib": 236,
+   "by_type": {
+    "individuals": 65091.06,
+    "pacs_orgs": 77750.0,
+    "party": 0.0,
+    "self": 10000.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "IRONWORKERS LOCAL 625",
+     "amt": 2000.0
+    },
+    {
+     "n": "ILWU Local 142 Hawaii Political Action Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "MK ADVOCACY GROUP LLC",
+     "amt": 2000.0
+    },
+    {
+     "n": "TURO INC",
+     "amt": 2000.0
+    },
+    {
+     "n": "YOUNG BROTHERS LIMITED PAC",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Chris Muraoka",
+   "office": "State House",
+   "district": "45",
+   "committee": null,
+   "committee_id": "CC11981",
+   "party": null,
+   "total": 39522.54,
+   "n_contrib": 72,
+   "by_type": {
+    "individuals": 18522.54,
+    "pacs_orgs": 21000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "ILWU Local 142 Hawaii Political Action",
+     "amt": 2000.0
+    },
+    {
+     "n": "Hawaii Realtors Political Action Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "EC Trucking LLC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Ironworkers for Better Government",
+     "amt": 2000.0
+    },
+    {
+     "n": "Hawaii Regional Council of Carpenters",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Amy Perruso",
+   "office": "State House",
+   "district": "46",
+   "committee": null,
+   "committee_id": "CC11345",
+   "party": null,
+   "total": 23020.0,
+   "n_contrib": 35,
+   "by_type": {
+    "individuals": 5270.0,
+    "pacs_orgs": 15000.0,
+    "party": 0.0,
+    "self": 2750.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Unite Here Local 5",
+     "amt": 2000.0
+    },
+    {
+     "n": "Patsy T Mink PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "HGEA Political Contribution Account",
+     "amt": 2000.0
+    },
+    {
+     "n": "UH Professional Assembly",
+     "amt": 2000.0
+    },
+    {
+     "n": "United Public Workers Political Action Committee",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
    "cand": "Rocklin Youngstrom",
    "office": "State House",
    "district": "46",
@@ -5621,6 +5421,126 @@
    "src": null
   },
   {
+   "cand": "Sean Quinlan",
+   "office": "State House",
+   "district": "47",
+   "committee": null,
+   "committee_id": "CC11250",
+   "party": null,
+   "total": 44100.0,
+   "n_contrib": 58,
+   "by_type": {
+    "individuals": 11550.0,
+    "pacs_orgs": 32550.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "MK Advocacy Group",
+     "amt": 2000.0
+    },
+    {
+     "n": "Hawaii Association of Realtors PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Hawaii Laborers",
+     "amt": 2000.0
+    },
+    {
+     "n": "Sports Betting Alliance",
+     "amt": 2000.0
+    },
+    {
+     "n": "Hawaii Regional Council of Carpenters",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Lisa Kitagawa",
+   "office": "State House",
+   "district": "48",
+   "committee": null,
+   "committee_id": "CC11341",
+   "party": null,
+   "total": 41800.0,
+   "n_contrib": 90,
+   "by_type": {
+    "individuals": 8300.0,
+    "pacs_orgs": 33500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Hawaii Realtors PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Island Insurance PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Friends of Scott Saiki",
+     "amt": 2000.0
+    },
+    {
+     "n": "Turo, Inc.",
+     "amt": 2000.0
+    },
+    {
+     "n": "IBEW Local 1260 Political Action Committee",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Scot Matayoshi",
+   "office": "State House",
+   "district": "49",
+   "committee": null,
+   "committee_id": "CC11339",
+   "party": null,
+   "total": 115385.0,
+   "n_contrib": 201,
+   "by_type": {
+    "individuals": 49535.0,
+    "pacs_orgs": 65850.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "United Health Group Inc",
+     "amt": 2000.0
+    },
+    {
+     "n": "TURO Inc.",
+     "amt": 2000.0
+    },
+    {
+     "n": "Hawaii Realtors Political Action Committee",
+     "amt": 2000.0
+    },
+    {
+     "n": "MK Advocacy Group LLC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Friends of Scott Saiki",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
    "cand": "Alejandra Rodas",
    "office": "State House",
    "district": "49",
@@ -5637,6 +5557,86 @@
     "other": 0.0
    },
    "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Michael Lee",
+   "office": "State House",
+   "district": "50",
+   "committee": null,
+   "committee_id": "CC11820",
+   "party": null,
+   "total": 56875.0,
+   "n_contrib": 117,
+   "by_type": {
+    "individuals": 10275.0,
+    "pacs_orgs": 46200.0,
+    "party": 0.0,
+    "self": 400.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Turo Inc.",
+     "amt": 2000.0
+    },
+    {
+     "n": "Friends of Scott Saiki",
+     "amt": 2000.0
+    },
+    {
+     "n": "Friends of Scot Matayoshi",
+     "amt": 2000.0
+    },
+    {
+     "n": "Island Insurance PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Hawaii Realtors' Political Action Committee",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Lisa Marten",
+   "office": "State House",
+   "district": "51",
+   "committee": null,
+   "committee_id": "CC11541",
+   "party": null,
+   "total": 12100.0,
+   "n_contrib": 28,
+   "by_type": {
+    "individuals": 1650.0,
+    "pacs_orgs": 10450.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Hawaii Realtor PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Patsy Mink PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "HAH Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Friends of Scott Saiki",
+     "amt": 1000.0
+    },
+    {
+     "n": "Unite Here Local 5",
+     "amt": 1000.0
+    }
+   ],
    "src": null
   }
  ]
