@@ -3738,7 +3738,7 @@ function paintHeadlines(){
     if(!items||!items.length){ if(box) box.remove(); return; }
     if(!box){ box=document.createElement('div'); box.className='wys-hl'; var a=card.querySelector('.wys-news'); (a&&a.parentElement?a.parentElement:card).insertBefore(box,a||null); }
     var sig=JSON.stringify(items.slice(0,2))+LIVE_AT+Math.floor(Date.now()/600000); if(box.dataset.sig===sig) return; box.dataset.sig=sig;
-    box.innerHTML='<div class="k"><span>In the news</span><span>'+(LIVE_AT?((Date.now()-Date.parse(LIVE_AT)<5400000?'live · ':'')+'updated '+esc2(ago(LIVE_AT))):'')+'</span></div><ul>'+items.slice(0,2).map(function(x){ var u=/^https:\/\//.test(x.u||'')?x.u:''; return '<li>'+(u?'<a href="'+esc2(u)+'" target="_blank" rel="noopener">'+esc2(x.t)+'</a>':esc2(x.t))+' <span class="m">'+(x.k==='release'?'Press release · ':'')+esc2(x.s||'')+(x.k==='release'?'':rating(x.s))+(x.d?' · '+esc2(ago(x.d)):'')+'</span></li>'; }).join('')+'</ul>'+ratingCredit();
+    box.innerHTML='<div class="k"><span>In the news</span><span>'+(LIVE_AT?((Date.now()-Date.parse(LIVE_AT)<5400000?'live · ':'')+'updated '+esc2(ago(LIVE_AT))):'')+'</span></div><ul>'+items.slice(0,2).map(function(x){ var u=/^https:\/\//.test(x.u||'')?x.u:''; return '<li>'+(u?'<a href="'+esc2(u)+'" target="_blank" rel="noopener">'+esc2(x.t)+'</a>':esc2(x.t))+' <span class="m">'+(x.k==='release'?'Press release · ':x.k==='newsletter'?'Independent newsletter · ':'')+esc2(x.s||'')+(x.k==='release'?'':rating(x.s))+(x.d?' · '+esc2(ago(x.d)):'')+'</span></li>'; }).join('')+'</ul>'+ratingCredit();
   });
 }
 var DBN=null, SUBS={}, NSUB=0, FILES={}, STAMP={};
@@ -4336,7 +4336,7 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
       /* Your state's officials first, then the rest of the country. Never by side. */
       L=L.filter(function(x){return st&&x.st===st;}).slice(0,1).concat(L.filter(function(x){return !(st&&x.st===st);})).slice(0,3);
       var body=L.length?'<ul>'+L.map(function(x){
-        return '<li><a href="'+e(x.u)+'" target="_blank" rel="noopener">'+e(x.t)+'</a><span class="m">'+e(x.s)+(window.wysRating?window.wysRating(x.s):'')+' · '+e(x.n)+(x.st?' ('+e(x.st)+')':'')+(x.d?' · '+e(ago(x.d)):'')+'</span></li>';
+        return '<li><a href="'+e(x.u)+'" target="_blank" rel="noopener">'+e(x.t)+'</a><span class="m">'+(x.k==='newsletter'?'Independent newsletter · ':'')+e(x.s)+(window.wysRating?window.wysRating(x.s):'')+' · '+e(x.n)+(x.st?' ('+e(x.st)+')':'')+(x.d?' · '+e(ago(x.d)):'')+'</span></li>';
       }).join('')+'</ul>':'<p class="tn-note">No headlines on this issue in the last 7 days.</p>';
       return '<div class="tn-i"><p class="tn-n">'+e(iss.n)+'</p>'+body+'</div>';
     }).join('');

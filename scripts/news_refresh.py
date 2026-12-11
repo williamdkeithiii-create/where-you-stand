@@ -33,6 +33,15 @@ RELEASE_TITLE = re.compile(RULES['press_release_titles'], re.I)
 CONTEXT = re.compile(RULES['legislative_context'], re.I)
 SPORTS = re.compile(RULES['sports_entertainment_sources'], re.I)
 TITLES = RULES['legislator_titles']
+SUBSTACK_OK = [x['name'].lower() for x in RULES.get('substack', {}).get('publications', [])]
+
+
+def substack_status(src):
+    """None if not Substack; True if a vetted Substack publication; False if an unvetted one."""
+    s = src.lower()
+    if 'substack' not in s and not any(n == s.strip() for n in SUBSTACK_OK):
+        return None
+    return any(n in s for n in SUBSTACK_OK)
 NOW = datetime.now(timezone.utc)
 
 
@@ -68,6 +77,9 @@ def keep(item, name, tier):
         return False
     if NOT_NEWS_SRC.search(item.get('s', '')) or NOT_NEWS_TITLE.search(item.get('t', '')):
         return False
+    sub = substack_status(item.get('s', ''))
+    if sub is False:   # Substack newsletters only from the vetted list (news_rules.json "substack")
+        return False
     if not names_person(name, item, tier):
         return False
     try:
@@ -77,6 +89,8 @@ def keep(item, name, tier):
         return False
     if is_release(item) or re.search(r'\b' + re.escape(name_parts(name)[1]) + r'\b', item.get('s', '').lower()):
         item['k'] = 'release'
+    elif sub:
+        item['k'] = 'newsletter'
     else:
         item.pop('k', None)
     return True

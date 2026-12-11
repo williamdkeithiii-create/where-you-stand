@@ -23,6 +23,7 @@ FIPS = {'01': 'Alabama', '02': 'Alaska', '04': 'Arizona', '05': 'Arkansas', '06'
 RULES = json.load(open(os.path.join(os.path.dirname(os.path.abspath(sys.argv[0])), 'news_rules.json')))
 NOT_NEWS_SRC = re.compile(RULES['not_news_sources'], re.I)
 NOT_NEWS_TITLE = re.compile(RULES['not_news_titles'], re.I)
+SUBSTACK_OK = [x['name'].lower() for x in RULES.get('substack', {}).get('publications', [])]
 RELEASE = re.compile(RULES['press_release_sources'], re.I)
 RELEASE_TITLE = re.compile(RULES['press_release_titles'], re.I)
 GOV = re.compile(r'legislat|lawmaker|\bgov\.|governor|state senate|state house|assembly|general assembly|\bbill\b|state agency|department of|attorney general|statehouse|capitol|budget|special session', re.I)
@@ -48,6 +49,7 @@ def state_items(name):
         t, u, src, pub = tag(it, 'title'), tag(it, 'link'), tag(it, 'source'), tag(it, 'pubDate')
         if src and t.endswith(' - ' + src): t = t[:-len(' - ' + src)]
         short = name.replace('District of Columbia', 'D.C.')
+        if 'substack' in src.lower() and not any(n in src.lower() for n in SUBSTACK_OK): continue   # only vetted Substack newsletters
         if NOT_NEWS_SRC.search(src) or NOT_NEWS_TITLE.search(t): continue   # profile, stock-tracker, obituary and aggregator sites (news_rules.json)
         if not u.startswith('https://') or (name.lower() not in t.lower() and short.lower() not in t.lower()) or not GOV.search(t): continue
         k = re.sub(r'\W+', '', t.lower())[:60]

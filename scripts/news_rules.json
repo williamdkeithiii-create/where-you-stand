@@ -23,5 +23,87 @@
     "spending": "\\bspending\\b|\\bdeficit\\b|\\bbudgets?\\b|national debt|debt ceiling|rescission",
     "funding": "shutdown|appropriations|government funding|continuing resolution|funding bill",
     "tariffs": "tariff|trade war|trade deal"
+  },
+  "substack": {
+    "_about": "Substack newsletters, vetted Dec 11, 2026 to the same bar as other sources: original reporting, not opinion or advocacy. Only these publications are used; any other Substack source in Google News results is dropped. read_feeds turns on reading their RSS feeds (scripts/substack_news.py). Labeled on the page as an independent newsletter. Test branch only until Will says yes.",
+    "read_feeds": true,
+    "label": "Independent newsletter",
+    "max_per_person": 1,
+    "skip_titles": "(^|\\b)(editorial|opinion|op-ed|column|essay|podcast|subscribe|giveaway|support local journalism|paid subscription)\\b",
+    "publications": [
+      {
+        "name": "Regular Order",
+        "by": "Jamie Dupree",
+        "feed": "https://jamiedupree.substack.com/feed",
+        "beat": "Congress",
+        "st": "US"
+      },
+      {
+        "name": "The Inner Circle",
+        "by": "Rachael Bade",
+        "feed": "https://rachaelbade.substack.com/feed",
+        "beat": "Congress",
+        "st": "US"
+      },
+      {
+        "name": "Seeking Rents",
+        "by": "Jason Garcia",
+        "feed": "https://jasongarcia.substack.com/feed",
+        "beat": "Florida Capitol",
+        "st": "FL"
+      },
+      {
+        "name": "Albany: Under the Radar",
+        "by": "New York Focus and NYU",
+        "feed": "https://albanyundertheradar.substack.com/feed",
+        "beat": "New York Capitol, in session",
+        "st": "NY"
+      },
+      {
+        "name": "L.A. Reported",
+        "by": "nonprofit newsroom",
+        "feed": "https://lareported.substack.com/feed",
+        "beat": "Los Angeles County",
+        "st": "CA"
+      },
+      {
+        "name": "The Laramie Reporter",
+        "by": "Jeff Victor",
+        "feed": "https://laramiereporter.substack.com/feed",
+        "beat": "Laramie and Wyoming",
+        "st": "WY"
+      },
+      {
+        "name": "Cochise Regional News",
+        "by": "",
+        "feed": "https://cochiseregionalnews.substack.com/feed",
+        "beat": "Cochise County",
+        "st": "AZ"
+      },
+      {
+        "name": "The Chestertown Report",
+        "by": "",
+        "feed": "https://chestertownreport.substack.com/feed",
+        "beat": "Kent County",
+        "st": "MD"
+      },
+      {
+        "name": "Sammamish Local News",
+        "by": "student reporters",
+        "feed": "https://sammamishlocalnews.substack.com/feed",
+        "beat": "Sammamish",
+        "st": "WA"
+      }
+    ],
+    "flagged_not_added": [
+      {
+        "name": "Ken Klippenstein",
+        "why": "mixes reporting with commentary"
+      },
+      {
+        "name": "Lee Fang",
+        "why": "reporting, but posts rarely"
+      }
+    ]
   }
 }

@@ -61,7 +61,7 @@ def build(root, now=None):
                     d = parse_date(x.get('d'))
                     if not d or now - d > MAX_AGE:
                         continue
-                    pool.append({'t': t, 'u': u, 's': s, 'd': x.get('d'), 'n': name, 'st': st, '_d': d})
+                    pool.append({'t': t, 'u': u, 's': s, 'd': x.get('d'), 'n': name, 'st': st, '_d': d, **({'k': 'newsletter'} if x.get('k') == 'newsletter' else {})})
 
     pool.sort(key=lambda x: x['_d'], reverse=True)
     out = {}
