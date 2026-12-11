@@ -1,0 +1,130 @@
+name: iPhone app on a cloud Mac (no Mac needed)
+# Test build: every push to ios-build that touches the app. Builds the app for the iPhone simulator,
+# runs it with a test ZIP and saves screenshots, then checks that a release (device) build compiles.
+# Release: run by hand (Actions > this workflow > Run workflow, release = yes) once the App Store Connect
+# key and Firebase file are saved as secrets. Signs in the cloud and sends the build to TestFlight.
+on:
+  push:
+    branches: [ios-build]
+    paths: ['app/**', '.github/workflows/ios-cloud.yml']
+  workflow_dispatch:
+    inputs:
+      release:
+        description: 'Sign and send to TestFlight (needs the App Store Connect secrets)'
+        type: choice
+        options: ['no', 'yes']
+        default: 'no'
+      version:
+        description: 'Version people see in the App Store'
+        default: '1.0.0'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ios-cloud-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: macos-26
+    timeout-minutes: 60
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Xcode version
+        run: xcodebuild -version && xcrun simctl list runtimes | grep iOS || true
+      - name: Install the app's packages (Capacitor and the Firebase push plugin)
+        run: npm install --no-audit --no-fund
+      - name: Copy the newest grades into the app
+        run: cp ../data/app.json www/app-data.json
+      - name: Make the Xcode project
+        run: npx cap add ios
+      - name: Icon, launch screen, Info.plist, privacy file, push hand-off
+        run: bash ios-setup/prep-ios.sh
+      - name: Firebase file (real one from secrets for a release, test copy otherwise)
+        env:
+          GSI: ${{ secrets.GOOGLE_SERVICE_INFO_PLIST_B64 }}
+        run: |
+          if [ -n "$GSI" ]; then echo "$GSI" | base64 --decode > ios/App/App/GoogleService-Info.plist; echo "real Firebase file"
+          else cp ios-setup/ci/Dummy-GoogleService-Info.plist ios/App/App/GoogleService-Info.plist; echo "test Firebase file (alerts won't register)"; fi
+      - name: Project steps that used to need Xcode (bundle files, push entitlement, version)
+        run: |
+          ruby -e "require 'xcodeproj'" 2>/dev/null || gem install xcodeproj --no-document --user-install
+          ruby ios-setup/ci/project.rb "${{ inputs.version || '1.0.0' }}" "${{ github.run_number }}"
+      - name: Sync web files and plugins into iOS
+        run: npx cap sync ios
+
+      # ---------- test on the simulator ----------
+      - name: Test copy with a ZIP filled in (not shipped)
+        run: |
+          rm -rf /tmp/testwww && cp -R ios/App/App/public /tmp/testwww
+          cp ios-setup/ci/test-hook.js ios/App/App/public/test-hook.js
+          sed -i '' 's#<script src="app.js"></script>#<script src="test-hook.js"></script><script src="app.js"></script>#' ios/App/App/public/index.html
+          grep -c test-hook ios/App/App/public/index.html
+      - name: Build for the simulator
+        working-directory: app/ios/App
+        run: |
+          set -o pipefail
+          xcodebuild -workspace App.xcworkspace -scheme App -configuration Debug \
+            -destination 'generic/platform=iOS Simulator' -derivedDataPath /tmp/dd \
+            CODE_SIGNING_ALLOWED=NO build | tail -40
+      - name: Run it on an iPhone simulator and take screenshots
+        run: |
+          set -x
+          UDID=$(xcrun simctl list devices available -j | python3 -c "import json,sys;d=json.load(sys.stdin)['devices'];c=[x for k,v in d.items() if 'iOS' in k for x in v if x['name'].startswith('iPhone') and 'Pro Max' in x['name']] or [x for k,v in d.items() if 'iOS' in k for x in v if x['name'].startswith('iPhone')];print(c[-1]['udid'])")
+          xcrun simctl boot "$UDID" || true
+          xcrun simctl bootstatus "$UDID" -b
+          APP=$(find /tmp/dd/Build/Products -name 'App.app' -maxdepth 3 | head -1)
+          xcrun simctl install "$UDID" "$APP"
+          mkdir -p /tmp/shots
+          xcrun simctl launch "$UDID" com.currenthue.whereyoustand
+          for s in 6 14 22 30 38 46; do sleep 8; xcrun simctl io "$UDID" screenshot "/tmp/shots/app-$s.png"; done
+          sleep 22; xcrun simctl io "$UDID" screenshot /tmp/shots/full-site-in-app.png
+          sleep 10; xcrun simctl io "$UDID" screenshot /tmp/shots/full-site-in-app-2.png
+          xcrun simctl spawn "$UDID" log show --last 3m --predicate 'process == "App"' --style compact > /tmp/shots/app-log.txt 2>&1 || true
+          grep -iE 'crash|fatal|error' /tmp/shots/app-log.txt | head -40 || true
+          xcrun simctl terminate "$UDID" com.currenthue.whereyoustand || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: iphone-screenshots
+          path: /tmp/shots
+      - name: Put the real web files back (no test hook)
+        run: rm -rf ios/App/App/public && cp -R /tmp/testwww ios/App/App/public && ! grep -q test-hook ios/App/App/public/index.html
+
+      # ---------- device (release) build ----------
+      - name: Release build compiles for a real iPhone (unsigned check)
+        if: ${{ inputs.release != 'yes' }}
+        working-directory: app/ios/App
+        run: |
+          set -o pipefail
+          xcodebuild -workspace App.xcworkspace -scheme App -configuration Release \
+            -destination 'generic/platform=iOS' -derivedDataPath /tmp/ddr \
+            CODE_SIGNING_ALLOWED=NO build | tail -20
+      - name: Sign in the cloud and send to TestFlight
+        if: ${{ inputs.release == 'yes' }}
+        working-directory: app/ios/App
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8_B64: ${{ secrets.ASC_KEY_P8_B64 }}
+          TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+        run: |
+          set -eo pipefail
+          for v in ASC_KEY_ID ASC_ISSUER_ID ASC_KEY_P8_B64 TEAM_ID; do [ -n "${!v}" ] || { echo "Missing secret $v"; exit 1; }; done
+          KEY=$RUNNER_TEMP/AuthKey_$ASC_KEY_ID.p8; echo "$ASC_KEY_P8_B64" | base64 --decode > "$KEY"
+          AUTH="-allowProvisioningUpdates -authenticationKeyPath $KEY -authenticationKeyID $ASC_KEY_ID -authenticationKeyIssuerID $ASC_ISSUER_ID"
+          xcodebuild -workspace App.xcworkspace -scheme App -configuration Release \
+            -destination 'generic/platform=iOS' -archivePath $RUNNER_TEMP/App.xcarchive \
+            DEVELOPMENT_TEAM=$TEAM_ID $AUTH archive | tail -30
+          sed "s/TEAM_ID/$TEAM_ID/" ../../ios-setup/ci/ExportOptions.plist > $RUNNER_TEMP/ExportOptions.plist
+          xcodebuild -exportArchive -archivePath $RUNNER_TEMP/App.xcarchive \
+            -exportOptionsPlist $RUNNER_TEMP/ExportOptions.plist -exportPath $RUNNER_TEMP/out $AUTH | tail -30
+          rm -f "$KEY"
+          echo "Sent to App Store Connect. It shows in TestFlight after Apple finishes processing."
