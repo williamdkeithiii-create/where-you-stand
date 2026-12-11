@@ -12,8 +12,8 @@ st, fu, hd, h = go(BASE + 'public/search/searchCandidateContributions')
 print('search page', st, fu)
 # Candidate search (registration list): statewide candidates, 2026
 for name, path, form in [
-    ('cand', 'public/search/searchResults/searchCandidates', {'lastName': '', 'firstName': '', 'middleInitial': '', 'electionYear': '2026', 'candidateTypeCode': 'SW', 'officeCode': '', 'countyCode': '', 'partyCode': ''}),
-    ('contr', 'public/search/searchResults/searchFinancials', {'financialSearchType': 'CONTR', 'contrSearchTypeCode': 'CANDIDATE', 'contrCanLastName': '', 'contrCanFirstName': '', 'contrCommitteeName': '', 'contributorLastName': '', 'contributorFirstName': '', 'contrPartyCode': '', 'contrCandidateTypeCode': 'SW', 'contrOfficeCode': '', 'contrContributorTypeCode': '', 'contrAmountRangeCode': '', 'electionYear': '2026', 'contrSearchFromDate': '', 'contrSearchToDate': ''})]:
+    ('cand', 'public/searchResults/searchCandidates', {'lastName': '', 'firstName': '', 'middleInitial': '', 'electionYear': '2026', 'candidateTypeCode': 'SW', 'officeCode': '', 'countyCode': '', 'partyCode': ''}),
+    ('contr', 'public/searchResults/searchFinancials', {'financialSearchType': 'CONTR', 'contrSearchTypeCode': 'CANDIDATE', 'contrCanLastName': '', 'contrCanFirstName': '', 'contrCommitteeName': '', 'contributorLastName': '', 'contributorFirstName': '', 'contrPartyCode': '', 'contrCandidateTypeCode': 'SW', 'contrOfficeCode': '', 'contrContributorTypeCode': '', 'contrAmountRangeCode': '', 'electionYear': '2026', 'contrSearchFromDate': '', 'contrSearchToDate': ''})]:
     try:
         st, fu, hd, h = go(BASE + path, form)
     except Exception as e:
