@@ -1,18 +1,42 @@
 #!/usr/bin/env python3
-"""Probe 3: Delaware CFRS receipts search form (no results requested). Exits 1."""
-import re, sys, time, html, urllib.request, http.cookiejar
+"""Probe 4: one Delaware CFRS receipts search (State Office, since 2025-01-01) and its export link. Prints the
+header, row count and code-like column values only. Exits 1 so nothing is committed."""
+import csv, io, re, sys, time, html, urllib.parse, urllib.request, http.cookiejar
+from collections import Counter
 UA = 'where-you-stand-data/1.0 (public voter guide; GitHub Actions)'
 op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
-B = 'https://cfrs.elections.delaware.gov/Public/'
-def get(u):
+B = 'https://cfrs.elections.delaware.gov'
+def req(u, data=None):
     time.sleep(3)
-    r = op.open(urllib.request.Request(u, headers={'User-Agent': UA}), timeout=120)
-    return r.geturl(), r.read().decode('utf-8', 'replace')
-_, h0 = get(B + 'ViewReceiptsMain')
-i = h0.find('function showReceiptsListDetails'); print('FN', h0[i:i + 800])
-url, h = get(B + 'ViewReceipts')
-print('URL', url, len(h))
-for k in ['<select', 'function showReceiptsList', 'Export', 'export', 'FilingPeriodName', 'ddlOffice', 'Jurisdiction']:
-    for m in list(re.finditer(re.escape(k), h))[:4]:
-        print('>>>', k, '\n', h[m.start():m.start() + (2500 if 'function' in k else 900)])
+    body = urllib.parse.urlencode(data).encode() if data is not None else None
+    r = op.open(urllib.request.Request(u, data=body, headers={'User-Agent': UA}), timeout=300)
+    return r.geturl(), r.headers.get('Content-Type'), r.read()
+req(B + '/Public/ViewReceiptsMain')
+req(B + '/Public/ViewReceipts')
+form = {'hdnTP': '', 'txtContributorName': '', 'txtFirstName': '', 'txtStreet': '', 'txtTown': '', 'MemberId': '',
+        'txtZipCode': '', 'txtZipExt': '', 'dtStartDate': '01/01/2025', 'dtEndDate': '12/11/2026',
+        'txtAmountRangeFrom': '', 'txtAmountRangeTo': '', 'txtReceivingRegistrant': '', 'hdnFixedAssets': '',
+        'btnSearch': 'Search', 'hdnddlOffice': 'SO', 'hdnddlCounty': '', 'hdnddlOfficeSought': '', 'hdnddljurisdiction': '',
+        'FilingYear': '', 'FilingPeriodName': '', 'ContributorType': '', 'ContributionType': '', 'ddlOffice': 'SO',
+        'ddlCounty': '', 'ddlOfficeSought': '', 'ddljurisdiction': ''}
+url, ct, b = req(B + '/Public/ViewReceipts?theme=vista', form)
+h = b.decode('utf-8', 'replace')
+print('RESULT', url, ct, len(h))
+for m in re.finditer(r'<a[^>]*id="export"[^>]*>', h): print('EXPORT', m.group(0))
+for m in re.finditer(r'(\d[\d,]*)\s*(items|records|Records|Items)', h): print('COUNT', m.group(0)); break
+for m in re.finditer(r'href="([^"]*(Export|export|Csv|CSV|Excel)[^"]*)"', h): print('HREF', html.unescape(m.group(1)))
+i = h.find('t-grid'); print('GRIDHEAD', re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '|', h[i:i + 3000]))[:1200] if i > 0 else 'no grid')
+m = re.search(r'<a[^>]*id="export"[^>]*href="([^"]+)"', h) or re.search(r'href="([^"]*Export[^"]*)"', h)
+if m:
+    eu = urllib.parse.urljoin(url, html.unescape(m.group(1)))
+    eu2 = re.sub(r'page=[^&]*', 'page=1', eu)
+    u2, ct2, f = req(eu2)
+    print('EXPORTED', u2.split('?')[0], ct2, len(f))
+    t = f.decode('utf-8-sig', 'replace')
+    rd = csv.reader(io.StringIO(t)); hdr = next(rd); rows = list(rd)
+    print('HEADER', hdr); print('rows', len(rows))
+    for i, hh in enumerate(hdr):
+        c = Counter(r[i] for r in rows if i < len(r))
+        safe = re.search(r'type|office|district|period|year|date|amount|status|county|jurisdiction', hh, re.I) and not re.search(r'name|addr|employ|occup', hh, re.I)
+        print(f'  {hh}: distinct={len(c)}', (c.most_common(25) if safe and len(c) < 300 else '(values not shown)'))
 sys.exit(1)
