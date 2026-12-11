@@ -3,9 +3,16 @@
 import re, time, urllib.parse, urllib.request
 UA = 'where-you-stand-data/1.0 (public voter guide; GitHub Actions)'
 B = 'https://cfrs.sos.nd.gov'
+import urllib.error
 def get(u):
-    time.sleep(1.5)
-    r = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': UA}), timeout=120)
+    time.sleep(3)
+    try:
+        r = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': UA}), timeout=120)
+    except urllib.error.HTTPError as e:
+        b = e.read().decode('utf-8', 'replace')
+        print('HTTP', e.code, u, 'server', e.headers.get('Server'), 'headers', [k for k in e.headers.keys()])
+        print('  body:', ' '.join(re.sub(r'<[^>]+>', ' ', b).split())[:300])
+        raise SystemExit(1)
     return r.read().decode('utf-8', 'replace')
 h = get(B + '/public/home')
 main = re.findall(r'<script[^>]*src="(/assets/index-[^"]+)"', h)[0]
