@@ -2227,7 +2227,8 @@ sel.addEventListener('change',function(){
   var card=el('article',null,'mcard');
   var sw=null; try{ Object.keys(GOV_NOW).forEach(function(k){ if(NAME_BY_ABBR[k]===st&&!GOV_NOW[k].same) sw=GOV_NOW[k]; }); }catch(e){}
   if(!g&&sw){ card.appendChild(el('div',st+' governor','mnum')); card.appendChild(el('h3',sw.name)); var dd=''; try{ dd=new Date(sw.at).toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric',timeZone:sw.tz}); }catch(e){} card.appendChild(el('p','Grade coming. '+sw.name+' took office'+(dd?' on '+dd:'')+'. The grade will come from the promises in their first State of the State, under the same rules as every governor.','msrc')); out.appendChild(card); return; }
-  if(!g){ card.appendChild(el('p', st==='Connecticut' ? 'Not enough record. The governor\u2019s first State of the State had only 4 specific, checkable promises, and the rules need at least 5.' : 'Grade coming. This governor is still being checked against the rules.','msrc')); out.appendChild(card); return; }
+  if(!g){ card.appendChild(el('div',st+' governor','mnum')); try{ var gv=GOVS.filter(function(x){return NAME_BY_ABBR[x.st]===st;})[0]; if(gv&&gv.governor) card.appendChild(el('h3',gv.governor)); }catch(e){}
+    card.appendChild(el('p', st==='Connecticut' ? 'Not enough record. The governor\u2019s first State of the State had only 4 specific, checkable promises, and the rules need at least 5.' : 'Grade coming. This governor is still being checked against the rules.','msrc')); out.appendChild(card); return; }
   card.appendChild(el('div',st+' governor','mnum'));
   var h=el('h3',g.name+(g.party?' ('+g.party+')':'')); card.appendChild(h);
   var big=el('p'); big.appendChild(el('strong','Grade '+g.grade+' · '+g.pct+'%')); card.appendChild(big);
