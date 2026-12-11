@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
-"""Tennessee state campaign money (probe stage 2): run one contribution search and one candidate search the way the
-public pages do, and print only the results pages' structure (links, table headers, row counts). Exits non-zero.
+"""Tennessee state campaign money (probe stage 3): sizes of contribution searches by contributor kind, and the shape
+of the CSV export and the 'More' batch. Prints counts and headers only (no names). Exits non-zero.
 """
+import csv
 import http.cookiejar
+import io
 import re
 import sys
 import time
@@ -12,47 +14,46 @@ import urllib.request
 UA = 'where-you-stand-data/1.0 (public voter guide; GitHub Actions)'
 cj = http.cookiejar.CookieJar()
 op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(cj))
+B = 'https://apps.tn.gov/tncamp/public/'
+NREQ = 0
 
 
 def req(u, data=None):
-    time.sleep(3)
+    global NREQ
+    time.sleep(2)
+    NREQ += 1
     body = urllib.parse.urlencode(data, doseq=True).encode() if data is not None else None
     r = op.open(urllib.request.Request(u, data=body, headers={'User-Agent': UA}), timeout=300)
-    print('  ->', r.status, r.geturl(), r.headers.get('Content-Type'), r.headers.get('Content-Disposition'))
-    return r.read().decode('utf-8', 'replace')
+    return r.read().decode('latin-1', 'replace'), r.headers.get('Content-Type')
 
 
-def shape(h):
-    print('  bytes', len(h), 'title', re.findall(r'<title>(.*?)</title>', h, re.S)[:1])
-    print('  headers:', [re.sub(r'<[^>]+>|\s+', ' ', x).strip() for x in re.findall(r'<th[^>]*>(.*?)</th>', h, re.S)][:30])
-    print('  rows:', len(re.findall(r'<tr', h)))
-    for m in sorted(set(re.findall(r'(?:href|action)\s*=\s*["\']([^"\']+)["\']', h))):
-        if 'css' not in m and not m.startswith('https://www.tn.gov'):
-            print('  link:', m[:200])
-    for m in re.findall(r'(?i)[^<>]{0,80}(?:download|csv|export|records|results|of \d+)[^<>]{0,80}', h)[:20]:
-        print('  text:', ' '.join(m.split())[:200])
-    print('  forms:', re.findall(r'<form[^>]*>', h)[:4])
-    print('  inputs:', [t[:160] for t in re.findall(r'<input[^>]*>', h)][:30])
+def search(frm, ey, ry):
+    req(B + 'cesearch.htm')
+    f = [('searchType', 'contributions'), ('toType', 'candidate'), (frm, 'true'), ('electionYearSelection', ey),
+         ('yearSelection', ry), ('typeOf', 'all'), ('amountSelection', 'equal'), ('typeField', 'true'),
+         ('amountField', 'true'), ('dateField', 'true'), ('electionYearField', 'true'), ('reportNameField', 'true'),
+         ('recipientNameField', 'true'), ('contributorNameField', 'true'), ('candidatePACNameField', 'true'),
+         ('_continue', 'Search')]
+    h, _ = req(B + 'cesearch.htm', f)
+    m = re.search(r'([\d,]+) results? found', h)
+    more = 'More records available' in h
+    return (m.group(1) if m else ('one' if 'One item found' in h else 'none')), more, h
 
 
-B = 'https://apps.tn.gov/tncamp/public/'
-js = req(B.replace('public/', 'js/cesearch.js'))
-print('cesearch.js:', js[:3000])
-req(B + 'cesearch.htm')
-h = req(B + 'cesearch.htm', [
-    ('searchType', 'contributions'), ('toType', 'candidate'), ('fromCandidate', 'true'), ('fromPAC', 'true'),
-    ('fromIndividual', 'true'), ('fromOrganization', 'true'), ('electionYearSelection', '234'), ('yearSelection', '2026'),
-    ('typeOf', 'all'), ('amountSelection', 'equal'), ('typeField', 'true'), ('amountField', 'true'),
-    ('dateField', 'true'), ('electionYearField', 'true'), ('recipientNameField', 'true'),
-    ('contributorNameField', 'true'), ('candidatePACNameField', 'true'), ('_continue', 'Search')])
-print('== contribution search')
-shape(h)
-req(B + 'cpsearch.htm')
-h = req(B + 'cpsearch.htm', [('searchType', 'candidate'), ('officeSelection', '2'), ('electionYearSelection', '234'),
-                             ('nameField', 'true'), ('partyField', 'true'), ('officeField', 'true'),
-                             ('districtField', 'true'), ('electionYearField', 'true'), ('committeeField', 'true'),
-                             ('_continue', 'Search')])
-print('== candidate search (Governor, 2026)')
-shape(h)
-print('  sample cells:', [re.sub(r'<[^>]+>|\s+', ' ', x).strip() for x in re.findall(r'<td[^>]*>(.*?)</td>', h, re.S)][:24])
+for frm in ('fromIndividual', 'fromOrganization', 'fromPAC', 'fromCandidate'):
+    n, more, h = search(frm, '234', '2025')
+    print(frm, 'election 2026 / report 2025:', n, 'more' if more else '')
+n, more, h = search('fromOrganization', '234', '2025')
+c, ct = req(B + 'ceresults.htm?d-1341904-e=1&6578706f7274=1')
+rows = list(csv.reader(io.StringIO(c)))
+print('export content-type', ct, 'rows', len(rows), 'header', rows[:1])
+k = 0
+while more and k < 3:
+    h, _ = req(B + 'ceresultsnext.htm')
+    m = re.search(r'([\d,]+) results? found', h)
+    more = 'More records available' in h
+    c, ct = req(B + 'ceresults.htm?d-1341904-e=1&6578706f7274=1')
+    print('next batch:', m.group(1) if m else None, 'more' if more else '', 'export rows', len(list(csv.reader(io.StringIO(c)))))
+    k += 1
+print('requests', NREQ)
 sys.exit(3)
