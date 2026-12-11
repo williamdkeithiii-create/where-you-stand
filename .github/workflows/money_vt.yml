@@ -13,7 +13,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  COMMIT_DATA: 'no'
+  COMMIT_DATA: 'yes'
 
 jobs:
   money:
