@@ -1,53 +1,39 @@
 #!/usr/bin/env python3
-"""Probe Idaho Sunshine public Data Download: CSV layout (column names + category counts only, no names)."""
-import csv, io, re, json, os, sys, zipfile, urllib.request, urllib.parse
+"""Probe Idaho Sunshine: API endpoint names and category columns (no names)."""
+import csv, io, re, json, urllib.request
 from collections import Counter
 csv.field_size_limit(1 << 30)
 UA = 'where-you-stand-data/1.0 (public voter guide; GitHub Actions)'
 BASE = 'https://sunshine.voteidaho.gov/'
 API = 'https://api-sunshine.voteidaho.gov/api/'
 H = {'User-Agent': UA, 'Accept': 'application/json, text/plain, */*', 'Origin': 'https://sunshine.voteidaho.gov', 'Referer': BASE}
-SKIP = re.compile(r'name|first|last|middle|suffix|address|street|city|employ|occup|desc|memo|payee|contributor|zip|phone|email|purpose|explan|lender|vendor|agent|treasurer|title', re.I)
-
-def call(path, body):
-    h = dict(H); h['Content-Type'] = 'application/json'
-    r = urllib.request.urlopen(urllib.request.Request(API + path, data=json.dumps(body).encode(), headers=h, method='POST'), timeout=1800)
-    return r.status, dict(r.headers), r.read()
-
-main = urllib.request.urlopen(urllib.request.Request(BASE + 'main.d9f11cdb491e2a85.js', headers={'User-Agent': UA}), timeout=120).read().decode('utf-8', 'replace')
-print('main.js size', len(main))
-# find chunk(s) mentioning GetExportPublicDownloadData
-idx = urllib.request.urlopen(urllib.request.Request(BASE, headers={'User-Agent': UA}), timeout=120).read().decode('utf-8', 'replace')
-chunks = set(re.findall(r'"?(\d+)"?:"([0-9a-f]{16})"', main))
-print('chunk map entries', len(chunks))
-for cid, h in sorted(chunks):
-    if cid != '9576':
-        continue
-    js = urllib.request.urlopen(urllib.request.Request(BASE + f'{cid}.{h}.js', headers={'User-Agent': UA}), timeout=120).read().decode('utf-8', 'replace')
-    for m in re.finditer(r'GetExportPublicDownloadData', js):
-        print('[ctx]', js[max(0, m.start()-700):m.start()+300]); print()
-
-for year in (2026,):
-    body = {'transactionTypeCode': 'TCON', 'type': 'CSV', 'filingYear': year}
+def get(u):
+    return urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': UA}), timeout=120).read().decode('utf-8', 'replace')
+idx = get(BASE)
+scripts = re.findall(r'src="([^"]+\.js)"', idx)
+print('index scripts', scripts)
+main = ''.join(get(BASE + s) for s in scripts)
+# lazy chunk file names
+names = set(re.findall(r'(\d{2,5})\s*:\s*"([0-9a-f]{16,20})"', main))
+print('chunk names', len(names))
+allsrc = main
+for cid, h in sorted(names)[:200]:
     try:
-        st, hd, b = call('ExportData/GetExportPublicDownloadData', body)
+        allsrc += get(f'{BASE}{cid}.{h}.js')
     except Exception as e:
-        print('EXPORT', year, 'error', e); continue
-    print('EXPORT', year, st, len(b), {k: v for k, v in hd.items() if k.lower() in ('content-type', 'content-disposition', 'content-length')})
-    if b[:2] == b'PK':
-        z = zipfile.ZipFile(io.BytesIO(b)); print('zip members', [(i.filename, i.file_size) for i in z.infolist()])
-        b = z.read(z.infolist()[0])
-    if b[:1] in (b'{', b'['):
-        print('JSON head', b[:300]); continue
-    text = b.decode('utf-8-sig', 'replace')
-    rows = list(csv.reader(io.StringIO(text)))
-    print('rows', len(rows)); hdr = rows[0]; print('HEADER', hdr)
-    for i, c in enumerate(hdr):
-        vals = Counter(r[i] for r in rows[1:] if len(r) > i)
-        if SKIP.search(c):
-            print('COL', i, c, 'distinct', len(vals), '(values not shown)'); continue
-        if len(vals) <= 40:
-            print('COL', i, c, 'distinct', len(vals), vals.most_common(40))
-        else:
-            ex = [v for v, _ in vals.most_common(200) if re.fullmatch(r'[-0-9./: $,TZ]*', v)][:3]
-            print('COL', i, c, 'distinct', len(vals), 'numeric/date examples', ex)
+        pass
+eps = Counter(re.findall(r'["`/]((?:Public\w*|Candidate\w*|Search\w*|Lookup\w*|Common\w*|Office\w*|Election\w*|Filer\w*|Registration\w*)/[A-Za-z]+)', allsrc))
+for e, n in sorted(eps.items()):
+    print('EP', e)
+for m in list(re.finditer(r'PublicSearch|publicSearch|searchCandidate|SearchCandidate', allsrc))[:5]:
+    print('[ctx]', allsrc[max(0, m.start()-300):m.start()+400].replace('\n', ' ')); print()
+req = urllib.request.Request(API + 'ExportData/GetExportPublicDownloadData', data=json.dumps({'transactionTypeCode': 'TCON', 'type': 'CSV', 'filingYear': 2025}).encode(), headers=dict(H, **{'Content-Type': 'application/json'}), method='POST')
+b = urllib.request.urlopen(req, timeout=1800).read()
+rows = list(csv.reader(io.StringIO(b.decode('utf-8-sig', 'replace'))))
+hdr = rows[0]; ix = {c: i for i, c in enumerate(hdr)}
+print('2025 rows', len(rows), 'cols', len(hdr), 'row widths', Counter(len(r) for r in rows).most_common(5))
+ok = [r for r in rows[1:] if len(r) == len(hdr)]
+for c in ('Registration Type', 'Transaction Type', 'Transaction Sub Type', 'Contributor Type', 'Election Type', 'Election Year', 'Amended', 'Timed Report Name', 'Report Name'):
+    print('COL', c, Counter(r[ix[c]] for r in ok).most_common(25))
+d = sorted(r[ix['Transaction Date']] for r in ok if re.fullmatch(r'\d\d/\d\d/\d{4}', r[ix['Transaction Date']]))
+print('2025 date sample', d[:1], d[-1:], Counter(x[-4:] for x in d).most_common())
