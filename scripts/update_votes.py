@@ -135,7 +135,7 @@ if st == 200 and st2 == 200:
     haveS = set(attS.get('rolls', []))
     start = (max(haveS) if haveS else 0) + 1
     latestS = None; addedS = 0
-    # senate.gov often posts a vote's own page before it adds the vote to the menu, so also try the next number
+    # the vote's own page may be posted before the votes menu lists it (not yet confirmed), so also try the next number
     for vn in range(start, max(newest, start - 1) + 2):
         if addedS >= MAX_PER_RUN: break
         time.sleep(10)  # senate.gov asks for slow requests
