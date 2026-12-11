@@ -4016,8 +4016,9 @@ html.wh-on .sd-card,html.wh-on .sd-tbl th,html.wh-on .sd-tbl td{border-color:#e3
 function E(t,c,x){var e=document.createElement(t); if(c) e.className=c; if(x!=null) e.textContent=x; return e;}
 function A(href,txt){var a=document.createElement('a'); if(/^https:\/\//.test(href)){a.href=href;a.target='_blank';a.rel='noopener';} a.textContent=txt; return a;}
 function T(num,label){var a=E('a','sd-tel',label||num); a.href='tel:'+num.replace(/[^0-9]/g,''); return a;}
-function stName(ab){ try{ if(typeof NAME_BY_ABBR!=='undefined'&&NAME_BY_ABBR[ab]) return NAME_BY_ABBR[ab]; }catch(e){} return ab==='DC'?'District of Columbia':ab; }
-function abOfFips(f){ try{ for(var k in FIPS_BY_ABBR){ if(String(FIPS_BY_ABBR[k]).padStart(2,'0')===f) return k; } }catch(e){} return null; }
+var TERN={DC:'District of Columbia',PR:'Puerto Rico',GU:'Guam',VI:'U.S. Virgin Islands',AS:'American Samoa',MP:'Northern Mariana Islands'};
+function stName(ab){ try{ if(typeof NAME_BY_ABBR!=='undefined'&&NAME_BY_ABBR[ab]) return NAME_BY_ABBR[ab]; }catch(e){} return TERN[ab]||ab; }
+function abOfFips(f){ try{ for(var k in FIPS_BY_ABBR){ if(String(FIPS_BY_ABBR[k]).padStart(2,'0')===f) return k; } }catch(e){} return {'11':'DC','72':'PR','66':'GU','78':'VI','60':'AS','69':'MP'}[f]||null; } /* territories have Census numbers and a delegate too */
 var wrap=document.querySelector('.wrap'); if(!wrap) return;
 
 var HELP=[
