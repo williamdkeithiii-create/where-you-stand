@@ -1,35 +1,24 @@
 #!/usr/bin/env python3
-"""Probe the Idaho Sunshine public data-download flow (static code only). Prints code context, no transaction data."""
-import re, time, urllib.request
+"""Probe Idaho Sunshine public Data Download: list of files and the CSV layout (column names + category counts only)."""
+import csv, io, re, json, os, tempfile, urllib.request, urllib.parse
+from collections import Counter
+csv.field_size_limit(1 << 30)
 UA = 'where-you-stand-data/1.0 (public voter guide; GitHub Actions)'
 BASE = 'https://sunshine.voteidaho.gov/'
-def get(u):
-    return urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': UA}), timeout=120).read().decode('utf-8', 'replace')
-main = get(BASE + 'main.d9f11cdb491e2a85.js')
-rt = get(BASE + 'runtime.09030fe23891844a.js')
-print('runtime head:', rt[:200])
-m = re.search(r'\.u=\w+=>\(?(\{[^}]*\})\[\w+\]\|\|\w+\)\+"\."\+(\{[^}]*\})\[\w+\]\+"\.js"', rt) or re.search(r'\.u=\w+=>(.{0,40})"\."\+(\{[^}]*\})\[\w+\]\+"\.js"', rt)
-print('chunk map found:', bool(m))
-hashes = dict(re.findall(r'(\d+):"([0-9a-f]{16})"', m.group(2))) if m else {}
-names = dict(re.findall(r'(\d+):"([\w-]+)"', m.group(1))) if m and m.group(1).startswith('{') else {}
-print('chunks:', len(hashes))
-def show(js, kw, before=1200, after=2000, n=2, tag=''):
-    for mm in list(re.finditer(re.escape(kw), js))[:n]:
-        print('[%s%s @%d] ...%s...' % (tag, kw, mm.start(), js[max(0, mm.start()-before):mm.end()+after]))
-        print()
-show(main, 'getTempUserToken', 300, 600, 3)
-show(main, 'TempUserToken', 600, 900, 4)
-show(main, 'HnCode', 200, 300, 2)
-KW = ['DownloadNonRegisteredUser', 'getDataDownloadDetails(', 'getDownloadDataDocument(', 'exportPublicDownloadData(', 'TempUserToken', 'recaptcha', 'captcha']
-for cid, h in hashes.items():
-    fn = (names.get(cid, cid)) + '.' + h + '.js'
-    try:
-        js = get(BASE + fn)
-    except Exception as e:
-        print('fail', fn, e); continue
-    time.sleep(0.3)
-    hit = [k for k in KW if k in js]
-    if hit:
-        print('== chunk', fn, len(js), hit)
-        for k in hit:
-            show(js, k, 1500, 2500, 2, fn + ' ')
+API = 'https://api-sunshine.voteidaho.gov/api/'
+H = {'User-Agent': UA, 'Accept': 'application/json, text/plain, */*', 'Origin': 'https://sunshine.voteidaho.gov', 'Referer': BASE}
+def call(path, body=None, method='POST', raw=False):
+    data = json.dumps(body).encode() if (body is not None and method == 'POST') else None
+    h = dict(H)
+    if data: h['Content-Type'] = 'application/json'
+    u = API + path + ('?' + urllib.parse.urlencode(body) if (method == 'GET' and body) else '')
+    r = urllib.request.urlopen(urllib.request.Request(u, data=data, headers=h, method=method), timeout=900)
+    b = r.read()
+    return r.status, dict(r.headers), b
+main = urllib.request.urlopen(urllib.request.Request(BASE + 'main.d9f11cdb491e2a85.js', headers={'User-Agent': UA}), timeout=120).read().decode('utf-8', 'replace')
+for mm in list(re.finditer(r'downloadDocument\((\w+),(\w+)\)\{', main))[:3]:
+    print('[def downloadDocument]', main[mm.start():mm.start()+1500]); print()
+for mm in list(re.finditer(r'downloadCSVDocument\(\w+,\w+\)\{', main))[:2]:
+    print('[def downloadCSVDocument]', main[mm.start():mm.start()+1200]); print()
+st, hd, b = call('PublicFiledReportAndDownload/GetDataDownloadDetails', {'DataType': None, 'pageNumber': 1, 'pageSize': 100, 'sortBy': None, 'sortType': None})
+print('LIST', st, len(b)); print(b[:6000].decode('utf-8', 'replace'))
