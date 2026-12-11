@@ -26,9 +26,28 @@ eps0 = Counter(re.findall(r'["`/]((?:Public\w*|Candidate\w*|Search\w*|Lookup\w*|
 for m in list(re.finditer(r'PublicSearch|publicSearch|searchCandidate|SearchCandidate', allsrc))[:5]:
     print('[ctx]', allsrc[max(0, m.start()-300):m.start()+400].replace('\n', ' ')); print()
 
-for ep in ('GetPublicFilingReports', 'GetCandidateDetails', 'GetCandidateCommitteDetails', 'GetAllCandidateDetails', 'GetOfficeSoughtLookup', 'GetPublicFilerProfileFiling', 'GetFilerDetailsById', 'GetCombinedFinancialTotalsDetails'):
-    for m in list(re.finditer(ep, allsrc))[:2]:
-        print('[ep]', ep, '::', allsrc[max(0, m.start()-250):m.start()+250].replace('\n', ' ')); print()
-for kw in ('candidateProfile', 'CandidateProfile', 'searchCandidate'):
-    for m in list(re.finditer(kw, allsrc))[:6]:
-        print('[kw]', kw, '::', allsrc[max(0, m.start()-200):m.start()+300].replace('\n', ' ')); print()
+
+for ep in ('.GetCandidateDetails', '.GetCandidateAndCommitteeDetails'):
+    for m in list(re.finditer(re.escape(ep) + r'\b', allsrc))[:3]:
+        print('[use]', ep, '::', allsrc[max(0, m.start()-900):m.start()+200].replace('\n', ' ')); print()
+H2 = dict(H, **{'Content-Type': 'application/json'})
+def post(path, body):
+    try:
+        r = urllib.request.urlopen(urllib.request.Request(API + path, data=json.dumps(body).encode(), headers=H2, method='POST'), timeout=300)
+        return r.status, r.read()
+    except urllib.error.HTTPError as e:
+        return e.code, e.read()[:300]
+for path in ('PublicFilerDetails/GetCandidateDetails', 'PublicFilerDetails/GetCandidateCommitteDetails'):
+    st, b = post(path, {'pageNumber': 1, 'pageSize': 20, 'sortBy': None, 'sortType': None})
+    print('TRY', path, st, len(b))
+    try:
+        d = json.loads(b); dd = d.get('data') if isinstance(d, dict) else None
+        items = (dd or {}).get('items') if isinstance(dd, dict) else dd
+        print(' keys', list(d.keys()), 'data type', type(dd).__name__, 'total', (dd or {}).get('totalItems') if isinstance(dd, dict) else None)
+        if items:
+            print(' item keys', list(items[0].keys()))
+            for k in items[0]:
+                if re.search(r'office|district|party|year|election|type|status', k, re.I):
+                    print('  ', k, Counter(str(i.get(k)) for i in items).most_common(8))
+    except Exception as e:
+        print(' not json', b[:200])
