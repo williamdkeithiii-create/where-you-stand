@@ -1494,7 +1494,7 @@ function stMoneyHTML(D,M){
   const bar=parts.map((v,i)=>v>0?`<i style="width:${(100*v/tot).toFixed(2)}%;background:${SRC[i][1]}" title="${SRC[i][0]}: ${usd(v)}"></i>`:'').join('');
   const leg=parts.map((v,i)=>v>0?`<span style="--c:${SRC[i][1]}">${SRC[i][0]} <b>${money(v)}</b></span>`:'').join('');
   return `<div class="mny">
-   <div class="row"><div><div class="mh">Raised since ${esc(stDate(D.from))}</div><div class="big">${usd(M.t)}</div></div>${M.n?`<div style="text-align:right"><div class="mh">Contributions</div><div class="big" style="color:var(--ink)">${Number(M.n).toLocaleString()}</div></div>`:''}</div>
+   <div class="row"><div><div class="mh">This campaign account raised since ${esc(stDate(D.from))}</div><div class="big">${usd(M.t)}</div></div>${M.n?`<div style="text-align:right"><div class="mh">Contributions</div><div class="big" style="color:var(--ink)">${Number(M.n).toLocaleString()}</div></div>`:''}</div>
    ${bar?`<div><div class="mh" style="margin-bottom:4px">Where the money came from</div><div class="mbar">${bar}</div><div class="mleg" style="margin-top:5px">${leg}</div></div>`:''}
    ${(M.g||[]).length?`<div><div class="mh" style="margin-bottom:4px">Top PAC and group donors</div><ul class="mlist">${M.g.map(x=>`<li><span>${esc(x[0])}</span><b>${usd(x[1])}</b></li>`).join('')}</ul></div>`:''}
    <div class="note">Campaign committee: ${esc(M.c||'')}.</div>${foot}</div>`;

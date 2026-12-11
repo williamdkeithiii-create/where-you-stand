@@ -51,7 +51,7 @@ const srv = http.createServer((q, s) => { let f = path.join(root, decodeURICompo
         const x = d.querySelector('.mxd'), t = x.textContent.replace(/\s+/g, ' '); const M = FL.by[k] && FL.by[k][nm];
         if (!/Individual donors are not listed/.test(t)) out.wrong.push(k + ' no privacy line');
         if (M) { out.money++;
-          if (!t.includes('Raised since Jan 1, 2025') || !x.querySelector('.big') || x.querySelector('.big').textContent !== fmt(M.t)) out.wrong.push(k + ' total');
+          if (!t.includes('This campaign account raised since Jan 1, 2025') || !x.querySelector('.big') || x.querySelector('.big').textContent !== fmt(M.t)) out.wrong.push(k + ' total');
           const li = [...x.querySelectorAll('.mlist li span')].map(s => s.textContent); if (JSON.stringify(li) !== JSON.stringify((M.g || []).map(g => g[0]))) out.wrong.push(k + ' groups');
           if (!/Oct 29, 2026/.test(t)) out.wrong.push(k + ' through date');
           if (out.sample.length < 3) out.sample.push(k + ' ' + nm + ': ' + t.slice(0, 110));
@@ -67,7 +67,7 @@ const srv = http.createServer((q, s) => { let f = path.join(root, decodeURICompo
       d.id = 'flOpen'; (document.querySelector('main') || document.body).appendChild(d); d.querySelector('.mx').click();
       for (let i = 0; i < 50 && /Loading/.test(d.querySelector('.mxd').textContent); i++) await new Promise(r => setTimeout(r, 100));
       const x = d.querySelector('.mxd'); return { t: x.textContent.replace(/\s+/g, ' ').slice(0, 160), bar: x.querySelectorAll('.mbar i').length, li: x.querySelectorAll('.mlist li').length, w: Math.round(x.getBoundingClientRect().width) }; });
-    ok(/Raised since Jan 1, 2025\s*\$1,064,774/.test(big.t) && big.bar > 0 && big.li > 0, 'open panel (U12038): ' + big.t + ' | bar parts ' + big.bar + ', groups ' + big.li + ', width ' + big.w);
+    ok(/This campaign account raised since Jan 1, 2025\s*\$1,064,774/.test(big.t) && big.bar > 0 && big.li > 0, 'open panel (U12038): ' + big.t + ' | bar parts ' + big.bar + ', groups ' + big.li + ', width ' + big.w);
     // other states: no money button anywhere
     const other = await p.evaluate(() => { const seen = {}, withBtn = [];
       for (const k of Object.keys(LEGN)) { const f = k.slice(1, 3); if (f === '12') continue; seen[f] = (seen[f] || 0) + 1; if (seen[f] > 2) continue;
