@@ -241,7 +241,9 @@ def main():
                     # person or a candidate's own name, so it is never used in a group name.
                     who = last
                     kind = 'party' if PARTY_RE.search(who) else 'pacs_orgs'
-                    group = None if (first and code == 'Candidate') else who
+                    # A first name next to a one-word last name is a person's name split
+                    # across the two fields, so it is never used as a group name.
+                    group = None if (first and (code == 'Candidate' or len(toks(last)) <= 1)) else who
                 else:
                     kind = 'other'
                 if group and norm(group) == norm(cname):
