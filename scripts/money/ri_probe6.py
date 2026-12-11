@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Probe: list State Representative organizations, pick one, search all receipt types, export.
+"""Probe: (download CSV header and type counts) list State Representative organizations, pick one, search all receipt types, export.
 Prints headers, counts and type totals only; no donor names.
 Earlier: pick one organization from the picker, then run a dated PAC-type search for it.
 Previous: organization picker on the public Contributions search, then a search for one sitting statewide
@@ -83,13 +83,23 @@ r = op.open(urllib.request.Request(u, data=urllib.parse.urlencode(f).encode(), h
 data = r.read()
 print('EXPORT', r.geturl().split('?')[0], r.headers.get('Content-Type'), r.headers.get('Content-Disposition'), len(data))
 txt = data.decode('utf-8', 'replace')
-lines = txt.splitlines()
-print('EXPORT lines', len(lines), 'HEADER', lines[0][:600] if lines else None)
+m = re.search(r"var txtPage= '([^']+)'", txt)
+dl = m.group(1)
+print('DOWNLOAD host/path', dl.split('?')[0])
+time.sleep(2)
+r = op.open(urllib.request.Request(dl, headers={'User-Agent': UA}), timeout=120)
+raw = r.read()
+print('CSV', r.headers.get('Content-Type'), len(raw))
+lines = raw.decode('utf-8', 'replace').splitlines()
+print('CSV lines', len(lines), 'HEADER', lines[0][:800] if lines else None)
 import csv, collections
-try:
-    rd = list(csv.DictReader(lines))
-    for col in rd[0].keys() if rd else []:
-        if re.search(r'(?i)type|desc|date|amount|report|status|org', col):
-            print('  COL', col, collections.Counter(x[col] for x in rd).most_common(8) if re.search(r'(?i)type|desc|status', col) else (rd[0][col] if re.search(r'(?i)date|amount', col) else ''))
-except Exception as e:
-    print('csv err', e, txt[:200].count(','))
+rd = list(csv.DictReader(lines))
+for col in (rd[0].keys() if rd else []):
+    if re.search(r'(?i)type|status|incomplete|code', col) and not re.search(r'(?i)name|addr|employ|occup', col):
+        print('  COL', col, collections.Counter(x[col] for x in rd).most_common(12))
+    elif re.search(r'(?i)date', col):
+        print('  DATECOL', col, rd[0][col])
+    elif re.search(r'(?i)amount', col):
+        print('  AMTCOL', col, rd[0][col], round(sum(float((x[col] or '0').replace('$','').replace(',','') or 0) for x in rd), 2))
+    else:
+        print('  OTHERCOL', col)
