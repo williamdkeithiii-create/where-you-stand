@@ -37,7 +37,7 @@ const targets = JSON.parse(fs.readFileSync(listFile, 'utf8'));
       if (t.raw && r) { try { rec.raw = (await r.text()).slice(0, 3000000); } catch (e) { rec.raw = 'ERR ' + e; } }
       if (t.html) rec.html = (await p.content()).slice(0, 3000000);
       if (rec.status === 403 || rec.status === 429 || rec.botcheck) blocked.add(host);
-    } catch (e) { rec.error = String(e).slice(0, 300); }
+    } catch (e) { rec.error = String(e).slice(0, 300); if (/ERR_CONNECTION_REFUSED|ERR_CONNECTION_RESET/.test(rec.error)) blocked.add(host); }
     rec.bad = bad; await p.close(); fs.writeFileSync(path.join(outDir, t.id + '.json'), JSON.stringify(rec));
     summary.push({ id: t.id, url: t.url, net: rec.net, status: rec.status, final: rec.final, title: rec.title, links: (rec.links || []).length, textlen: (rec.text || '').length, botcheck: rec.botcheck, error: rec.error, bad: (rec.bad || []).slice(0, 6), hasLast: rec.hasLast, distHit: rec.distHit, checks: (rec.checks || []).map(c => c[0] + ':' + (c[1] ? 'name' : 'NONAME') + (c[2] === null ? '' : c[2] ? '+dist' : ' NODIST')).join(' ') });
     console.log(JSON.stringify(summary[summary.length - 1]));
