@@ -1,0 +1,135 @@
+{
+ "city": "Portland",
+ "st": "OR",
+ "source": "Portland.gov City Council voting records (each councilor's official voting record page)",
+ "src": "https://www.portland.gov/council/votes",
+ "from": "2025-01-01",
+ "through": null,
+ "notes": "Every council document vote listed on Portland.gov (ordinances, resolutions, reports) since the 12-member council took office; one row per document per meeting; Yea/Nay/Abstain/Absent as recorded by the Council Clerk; 'absent' = recorded Absent on that vote; result = status shown in the document's official URL when present, else null; tally = Yea-Nay among the 12 councilors.",
+ "fetched": "2026-12-11T06:57Z",
+ "requests": 314,
+ "members": {
+  "Candace Avalos": {
+   "seat": "District 1",
+   "votes": 0,
+   "yes": 0,
+   "no": 0,
+   "abstain": 0,
+   "absent": 0,
+   "missed_pct": 0.0,
+   "record": "https://www.portland.gov/council/districts/1/candace-avalos/votes"
+  },
+  "Jamie Dunphy": {
+   "seat": "District 1",
+   "votes": 0,
+   "yes": 0,
+   "no": 0,
+   "abstain": 0,
+   "absent": 0,
+   "missed_pct": 0.0,
+   "record": "https://www.portland.gov/council/districts/1/jamie-dunphy/votes"
+  },
+  "Loretta Smith": {
+   "seat": "District 1",
+   "votes": 0,
+   "yes": 0,
+   "no": 0,
+   "abstain": 0,
+   "absent": 0,
+   "missed_pct": 0.0,
+   "record": "https://www.portland.gov/council/districts/1/loretta-smith/votes"
+  },
+  "Dan Ryan": {
+   "seat": "District 2",
+   "votes": 0,
+   "yes": 0,
+   "no": 0,
+   "abstain": 0,
+   "absent": 0,
+   "missed_pct": 0.0,
+   "record": "https://www.portland.gov/council/districts/2/dan-ryan/votes"
+  },
+  "Elana Pirtle-Guiney": {
+   "seat": "District 2",
+   "votes": 0,
+   "yes": 0,
+   "no": 0,
+   "abstain": 0,
+   "absent": 0,
+   "missed_pct": 0.0,
+   "record": "https://www.portland.gov/council/districts/2/elana-pirtle-guiney/votes"
+  },
+  "Sameer Kanal": {
+   "seat": "District 2",
+   "votes": 0,
+   "yes": 0,
+   "no": 0,
+   "abstain": 0,
+   "absent": 0,
+   "missed_pct": 0.0,
+   "record": "https://www.portland.gov/council/districts/2/sameer-kanal/votes"
+  },
+  "Angelita Morillo": {
+   "seat": "District 3",
+   "votes": 0,
+   "yes": 0,
+   "no": 0,
+   "abstain": 0,
+   "absent": 0,
+   "missed_pct": 0.0,
+   "record": "https://www.portland.gov/council/districts/3/angelita-morillo/votes"
+  },
+  "Steve Novick": {
+   "seat": "District 3",
+   "votes": 0,
+   "yes": 0,
+   "no": 0,
+   "abstain": 0,
+   "absent": 0,
+   "missed_pct": 0.0,
+   "record": "https://www.portland.gov/council/districts/3/steve-novick/votes"
+  },
+  "Tiffany Koyama Lane": {
+   "seat": "District 3",
+   "votes": 0,
+   "yes": 0,
+   "no": 0,
+   "abstain": 0,
+   "absent": 0,
+   "missed_pct": 0.0,
+   "record": "https://www.portland.gov/council/districts/3/tiffany-koyama-lane/votes"
+  },
+  "Eric Zimmerman": {
+   "seat": "District 4",
+   "votes": 0,
+   "yes": 0,
+   "no": 0,
+   "abstain": 0,
+   "absent": 0,
+   "missed_pct": 0.0,
+   "record": "https://www.portland.gov/council/districts/4/eric-zimmerman/votes"
+  },
+  "Mitch Green": {
+   "seat": "District 4",
+   "votes": 0,
+   "yes": 0,
+   "no": 0,
+   "abstain": 0,
+   "absent": 0,
+   "missed_pct": 0.0,
+   "record": "https://www.portland.gov/council/districts/4/mitch-green/votes"
+  },
+  "Olivia Clark": {
+   "seat": "District 4",
+   "votes": 0,
+   "yes": 0,
+   "no": 0,
+   "abstain": 0,
+   "absent": 0,
+   "missed_pct": 0.0,
+   "record": "https://www.portland.gov/council/districts/4/olivia-clark/votes"
+  }
+ },
+ "roll_calls_total": 0,
+ "votes": []
+}
