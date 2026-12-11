@@ -40,7 +40,10 @@ REC = re.compile(r'<div\s+class="node-(\d+) node clearfix node-roll-call-dockets
 TIME = re.compile(r'<time datetime="(\d{4}-\d{2}-\d{2})')
 DOCKET = re.compile(r'<div class="dr-t">\s*(Docket #[^<]*?)\s*<div[^>]*>\s*(.*?)\s*</div>', re.S)
 DESC = re.compile(r'<h5>Description:</h5>(.*?)<h5>Votes:</h5>', re.S)
-VOTE = re.compile(r'<div class="g--8">\s*(.*?)\s*</div>\s*<div class="g--4">\s*(.*?)\s*</div>', re.S)
+VBLOCK = re.compile(r'paragraph--type--roll-call-vote')
+VLAB = re.compile(r'<div class="g--8">(.*?)</div>', re.S)
+VVAL = re.compile(r'<div class="g--4">(.*?)</div>', re.S)
+STATS = {'blank': 0, 'absent': {}, 'not_present': {}}
 RESULT = re.compile(r'\b(?:was|were)\s+((?:not\s+)?(?:passed|adopted|accepted|approved|rejected|defeated|failed|sustained|overridden|confirmed|ordained|enacted|granted|denied|reconsidered|laid on the table|referred|tabled)(?:\s+in\s+(?:an\s+)?amended\s+form)?)', re.I)
 
 
@@ -77,12 +80,24 @@ def parse(page_html):
         desc = DESC.search(body)
         desc_t = text(desc.group(1)) if desc else ''
         by = {}
-        for lab, val in VOTE.findall(body):
-            lab = text(lab).rstrip(':').strip()
-            v = CODE.get(text(val).lower())
+        vpart = body.split('<h5>Votes:</h5>', 1)[-1]
+        for blk in VBLOCK.split(vpart)[1:]:
+            lm, vm = VLAB.search(blk), VVAL.search(blk)
+            if not lm:
+                continue
+            lab = text(lm.group(1)).rstrip(':').strip()
+            name = LABEL.get(lab.lower(), lab)
+            raw = text(vm.group(1)) if vm else ''
+            if not raw:
+                STATS['blank'] += 1  # seat listed with no recorded vote (e.g. vacancy); not counted
+                continue
+            v = CODE.get(raw.lower())
             if v is None:
-                v = 'other:' + text(val)
-            by[LABEL.get(lab.lower(), lab)] = v
+                v = 'other:' + raw
+            if raw.lower() in ('absent', 'not present'):
+                k2 = 'absent' if raw.lower() == 'absent' else 'not_present'
+                STATS[k2][name] = STATS[k2].get(name, 0) + 1
+            by[name] = v
         res = RESULT.findall(desc_t)
         out.append({'node': parts[k], 'date': t.group(1), 'item': text(d.group(1)), 'title': text(d.group(2)),
                     'result': (res[-1].strip().capitalize() if res else None), 'by': by})
@@ -134,6 +149,9 @@ def main():
     for m in members.values():
         m['missed_pct'] = round(100.0 * m['absent'] / m['votes'], 1) if m['votes'] else 0.0
     print('vote labels not on roster (former members):', others)
+    print('blank vote cells skipped:', STATS['blank'])
+    print('Absent by member:', STATS['absent'])
+    print('Not Present by member:', STATS['not_present'])
     if odd:
         print('unmapped vote values:', odd)
 
