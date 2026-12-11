@@ -25,10 +25,18 @@ def get(u):
         return ''
 
 
-for u in ('https://campaignfinance.in.gov/', 'https://campaignfinance.in.gov/PublicSite/Homepage.aspx'):
+for u in ('https://campaignfinance.in.gov/PublicSite/Reporting/DataDownload.aspx',):
     h = get(u)
     print('==', u, len(h), re.findall(r'<title>(.*?)</title>', h, re.S)[:1])
     for m in sorted(set(re.findall(r'(?:href|src|action)\s*=\s*["\']([^"\']+)["\']', h))):
         if not m.endswith(('.css', '.png', '.gif', '.jpg', '.ico', '.svg')):
             print('link:', m[:200])
+    for sel in re.findall(r'<select([^>]*)>(.*?)</select>', h, re.S)[:20]:
+        opts = re.findall(r'<option[^>]*value="([^"]*)"[^>]*>([^<]*)', sel[1])
+        print('select', sel[0].strip()[:150], len(opts), opts[:60])
+    for t in re.findall(r'<input[^>]*>', h)[:60]:
+        if '__VIEWSTATE' not in t and '__EVENTVALIDATION' not in t:
+            print('input:', t[:200])
+    txt = ' '.join(re.sub(r'<script.*?</script>|<style.*?</style>|<[^>]+>', ' ', h, flags=re.S).split())
+    print('text:', txt[:4000])
 sys.exit(3)
