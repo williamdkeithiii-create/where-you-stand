@@ -22,4 +22,4 @@ jobs:
         with:
           python-version: '3.12'
       - name: Probe site
-        run: python3 -I scripts/money/vt_probe.py https://sos.vermont.gov/elections/campaign-finance
+        run: python3 -I scripts/money/vt_probe.py https://campaignfinance.vermont.gov/
