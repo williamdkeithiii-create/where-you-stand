@@ -21,8 +21,10 @@ const srv = http.createServer((req, rsp) => {
     ['zip-phone', '/?zip=90012', 430, 932, true],
     ['quiz-phone', '/?quiz=1', 430, 932, false, true],
   ];
-  for (const [name, url, w, h, full, onb] of jobs) {
-    const ctx = await b.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: full ? 1 : 2 });
+  for (const f of fs.existsSync(path.join(ROOT, 'design-ads')) ? fs.readdirSync(path.join(ROOT, 'design-ads')).filter(f => f.endsWith('.html')) : [])
+    jobs.push(['ad-' + f.replace('.html', ''), '/design-ads/' + f, 1080, f.startsWith('story') ? 1920 : 1350, false, false, 1]);
+  for (const [name, url, w, h, full, onb, dpr] of jobs) {
+    const ctx = await b.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: dpr || (full ? 1 : 2) });
     if (!onb) await ctx.addInitScript(() => { try { localStorage.setItem('wysOnbSeen', '2026-12-11'); } catch (e) {} });
     const p = await ctx.newPage(); const errs = [];
     p.on('pageerror', e => errs.push(String(e).slice(0, 160)));
