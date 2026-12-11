@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Probe Maryland's public Download Data feature: list cards/codes, years, and the shape of the contributions CSV
+"""Probe Maryland's public Download Data feature: the contributions file for 2026 and the current-cycle committee file
 (headers, row counts, code-like column values only; no names printed). Exits 1 so nothing is committed."""
 import csv, io, json, re, sys, time, urllib.request, collections
 UA = 'where-you-stand-data/1.0 (public voter guide; GitHub Actions)'
@@ -12,33 +12,22 @@ def post(path, body):
     time.sleep(3)
     r = urllib.request.urlopen(urllib.request.Request(API + path, data=json.dumps(body).encode(), headers={
         'User-Agent': UA, 'Content-Type': 'application/json', 'Accept': 'application/json, text/plain, */*',
-        'Origin': 'https://campaignfinance.maryland.gov', 'Referer': B}), timeout=600)
+        'Origin': 'https://campaignfinance.maryland.gov', 'Referer': B}), timeout=900)
     return r.headers.get('Content-Type'), r.read()
 cj = get(B + 'chunk-MHFTOXPA.js')
-for m in list(re.finditer(r'id:"contrib"', cj))[:2]:
-    print('CARD', cj[max(0, m.start()-300): m.start()+2500].replace('\n', ' '))
-for m in list(re.finditer(r'TRANSACTION_TYPE_MAP', cj))[:1]:
-    print('MAP', cj[m.start(): m.start()+600])
-ct, b = post('PublicHomeScreen/GetAdditionalYears', {})
-print('YEARS', ct, b[:600])
-codes = sorted(set(re.findall(r'code:"([A-Z]{2,6})"', cj)))
-print('CODES', codes)
-for code in [c for c in codes if c in ('CON', 'COC', 'CONT', 'TCOC', 'CO', 'CONL', 'TCON')][:1] or codes[:0]:
-    for yr in ('2026',):
-        ct, b = post('ExportPublicData/GetExportPublicDownloadData', {'filingYear': yr, 'transactionTypeCode': code, 'type': 'CSV', 'fileName': 'x'})
-        print('DL', code, yr, ct, len(b), b[:4])
-        if b[:2] == b'PK':
-            import zipfile
-            z = zipfile.ZipFile(io.BytesIO(b)); print('ZIP', z.namelist()); b = z.read(z.namelist()[0])
-        t = b.decode('utf-8-sig', 'replace')
-        rows = list(csv.reader(io.StringIO(t)))
-        print('HEADER', rows[0] if rows else None, 'NROWS', len(rows))
-        if len(rows) > 1:
-            hdr = rows[0]
-            for col in hdr:
-                if re.search(r'Type|Desc|Office|Election|Year|Amended|Report', col) and not re.search(r'Name|Address', col):
-                    i = hdr.index(col)
-                    print('COL', col, collections.Counter(r[i] for r in rows[1:] if len(r) > i).most_common(25))
-            di = [i for i, c in enumerate(hdr) if 'TransactionDate' in c.replace(' ', '')]
-            if di: print('DATES', min(r[di[0]] for r in rows[1:] if len(r) > di[0]), max(r[di[0]] for r in rows[1:] if len(r) > di[0]))
+m = re.search(r'info:\{title:"Data Usage Information"', cj)
+print('INFO', cj[m.start(): m.start()+2500])
+def shape(code, yr, skip_rx):
+    ct, b = post('ExportPublicData/GetExportPublicDownloadData', {'filingYear': yr, 'transactionTypeCode': code, 'type': 'CSV', 'fileName': 'x'})
+    print('DL', code, yr, ct, len(b))
+    rows = list(csv.reader(io.StringIO(b.decode('utf-8-sig', 'replace'), newline='')))
+    hdr = rows[0]; print('HEADER', hdr, 'NROWS', len(rows) - 1)
+    for i, col in enumerate(hdr):
+        if re.search(skip_rx, col): continue
+        c = collections.Counter(r[i] for r in rows[1:] if len(r) > i)
+        print('COL', col, len(c), c.most_common(30) if len(c) < 400 or re.search(r'Date|Year|ID', col) else '(many)')
+    return hdr, rows
+hdr, rows = shape('TCON', '2026', r'Name|Address|City|Zip|Description|Amount|TransactionID|Campaign|EntityName')
+di = hdr.index('Transaction Date') if 'Transaction Date' in hdr else None
+hdr2, rows2 = shape('TCMC', '0', r'Name|Address|City|Zip|Email|Phone|Treasurer|Chair|Candidate$|Website')
 sys.exit(1)
