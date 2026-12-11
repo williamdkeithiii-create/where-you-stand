@@ -9,18 +9,21 @@ def get(u):
 h = get(B)
 main = [s for s in re.findall(r'<script[^>]*src="([^"]+)"', h) if s.startswith('main-')][0]
 js = get(B + main)
-chunks = sorted(set(re.findall(r'(chunk-[A-Z0-9]+\.js)', js)))
-allj = {c: get(B + c) for c in chunks}
-allj['main'] = js
+allj = {'main': js}
+todo = sorted(set(re.findall(r'(chunk-[A-Z0-9]+\.js)', js)))
+while todo:
+    c = todo.pop()
+    if c in allj: continue
+    allj[c] = get(B + c)
+    todo += [x for x in set(re.findall(r'(chunk-[A-Z0-9]+\.js)', allj[c])) if x not in allj]
+print('NCHUNKS', len(allj))
 def show(tag, pat, n=3, before=600, after=900):
     for c, cj in allj.items():
         for mm in list(re.finditer(pat, cj))[:n]:
             print(tag, c, '|', cj[max(0, mm.start()-before): mm.start()+after].replace('\n', ' '))
-show('FORM', r'getDownloadForm\(\)\{return', 1, 3000, 200)
-show('CALL1', r'\.getDataDownloadDetails\(', 2, 1500, 800)
-show('CALL2', r'\.(?:GetExportPublicDownloadData|exportPublicDownloadData)\(', 2, 1500, 600)
-show('DLDOC', r'downloadDocument\(\w+,\w+\)\{', 2, 100, 900)
-show('DLCSV', r'downloadCSVDocument\(\w+,\w+,\w+\)\{', 1, 100, 900)
-show('POST', r'post\(\w+,\w+\)\{return this\.http', 1, 300, 500)
-show('ROUTE', r'path:"[^"]*(?:[Dd]ownload|PublicSearch|Contribution)[^"]*"', 10, 50, 150)
+show('CALL1', r'\.getDataDownloadDetails\(', 2, 2500, 1200)
+show('CALL2', r'\.(?:GetExportPublicDownloadData|exportPublicDownloadData)\(', 3, 2500, 600)
+show('CALL3', r'\.downloadPublicGridData\(', 2, 2500, 600)
+show('CALL4', r'GetContributionList', 4, 1500, 600)
+show('RC', r'grecaptcha|ReCaptcha|recaptcha(?!PublicKey)', 4, 300, 300)
 sys.exit(1)
