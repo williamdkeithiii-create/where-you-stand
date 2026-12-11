@@ -16,9 +16,10 @@ pairs = re.findall(r'(\d+):"([0-9a-f]+)"', m.group(1)) if m else []
 print('NCHUNKS', len(pairs))
 for cid, hh in pairs:
     js = get(f'{B}{cid}.{hh}.js')
-    names = sorted(set(re.findall(r'["\'`]([A-Za-z]+/[A-Za-z0-9/]*)["\'`]', js)))
-    names = [n for n in names if re.search(r'Public|Search|Export|Download|Contribution|Report|Campaign', n)]
-    if names: print('NAMES', cid, names[:120])
-    for k in ('recaptcha', 'grecaptcha', 'captcha', 'Terms of', 'disclaimer', 'Disclaimer'):
-        for mm in list(re.finditer(k, js))[:2]: print('CTX', cid, k, js[max(0, mm.start()-200): mm.start()+250].replace('\n', ' '))
+    names = sorted(set(re.findall(r'["\'`]([A-Za-z]+/[A-Za-z0-9/]*Public[A-Za-z0-9/]*)["\'`]', js)))
+    if names: print('PUB', cid, names)
+    for k in (r'Contribution/Public/Get/All/Advanced', r'Contribution/Public/Get/All/Campaign', r'Search/By/Filer/Name', r'Report/Public/Campaign/Get/Reports', r'Export|exportExcel|saveAs|toCsv|\.csv'):
+        for mm in list(re.finditer(k, js))[:2]:
+            print('CTX', cid, k, js[max(0, mm.start()-1200): mm.start()+600].replace('\n', ' '))
+    for mm in list(re.finditer(r'advanced', js, re.I))[:0]: pass
 sys.exit(1)
