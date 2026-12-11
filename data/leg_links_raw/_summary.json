@@ -1,33 +1,6 @@
 [
  {
-  "id": "SD_173",
-  "url": "https://sdlegislature.gov/Legislators/Listing/173",
-  "status": 200,
-  "final": "https://sdlegislature.gov/Legislators/Listing/173",
-  "title": "2025s Legislator Listing | South Dakota Legislature",
-  "links": 131,
-  "textlen": 4314,
-  "botcheck": false,
-  "bad": [
-   "failed https://www.google-analytics.com/g/collect?v=2&tid=G-KGTSX87TKD&gtm=45je6c91v9104342416za208zd9104342416xf1&_p=1796982823994&gcd=13l3l3l3l1l1&npa=0&dm",
-   "failed https://www.google-analytics.com/g/collect?v=2&tid=G-JKF7C2K2X9&gtm=45je6c91v9104342416za208zd9104342416xf1&_p=1796982823994&gcd=13l3l3l3l1l1&npa=0&dm",
-   "failed https://www.google-analytics.com/g/collect?v=2&tid=G-JKF7C2K2X9&gtm=45je6c91v9104342416za200zd9104342416xf1&_p=1796982823994&gcd=13l3l3l3l1l1&npa=0&dm",
-   "failed https://www.google-analytics.com/g/collect?v=2&tid=G-KGTSX87TKD&gtm=45je6c91v9104342416za200zd9104342416xf1&_p=1796982823994&gcd=13l3l3l3l1l1&npa=0&dm"
-  ]
- },
- {
-  "id": "AL_HM",
-  "url": "https://alaleg.gov/house/leaders-and-members/members",
-  "status": 200,
-  "final": "https://alaleg.gov/house/leaders-and-members/members",
-  "title": "The Alabama Legislature",
-  "links": 511,
-  "textlen": 11802,
-  "botcheck": false,
-  "bad": []
- },
- {
-  "id": "MT_click",
+  "id": "MT_clickall",
   "url": "https://legislators.legmt.gov/",
   "status": 200,
   "final": "https://legislators.legmt.gov/#/?sessionId=2",
@@ -36,6 +9,10 @@
   "textlen": 12908,
   "botcheck": false,
   "bad": [
+   "failed https://www.legmt.gov/wp-json/legmt/v1/people/legislators",
+   "failed https://www.legmt.gov/wp-json/legmt/v1/people/legislators",
+   "failed https://www.legmt.gov/wp-json/legmt/v1/people/legislators",
+   "failed https://www.legmt.gov/wp-json/legmt/v1/people/legislators",
    "failed https://www.legmt.gov/wp-json/legmt/v1/people/legislators",
    "failed https://www.legmt.gov/wp-json/legmt/v1/people/legislators"
   ]
