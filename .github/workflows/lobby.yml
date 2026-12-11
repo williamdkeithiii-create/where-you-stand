@@ -11,7 +11,7 @@ permissions:
 jobs:
   lobby:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -19,6 +19,8 @@ jobs:
           python-version: '3.12'
       - run: pip install pyyaml
       - name: Rebuild lobby.json
+        env:
+          FEC_API_KEY: ${{ secrets.FEC_API_KEY }}
         run: |
           YEAR=$(date -u +%Y); if [ "$(date -u +%m%d)" -lt "0201" ]; then YEAR=$((YEAR-2)); else YEAR=$((YEAR-1)); fi
           python3 scripts/build_lobby.py /tmp/lbw /tmp/lobby.json --lda-year $YEAR
@@ -37,3 +39,9 @@ jobs:
           git commit -m "Weekly lobby data $(date -u +%Y-%m-%d)"
           git pull --rebase --autostash
           git push
+      - name: Check every funding figure against the FEC
+        env:
+          FEC_API_KEY: ${{ secrets.FEC_API_KEY }}
+        run: |
+          curl -sS --retry 3 -o /tmp/leg.json https://unitedstates.github.io/congress-legislators/legislators-current.json
+          python3 -I scripts/check_funding.py . /tmp/leg.json --report /tmp/funding.json

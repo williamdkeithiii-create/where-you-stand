@@ -92,7 +92,7 @@ xruns = 0; busy = []; xnote = 'skipped (no APIFY_TOKEN)'
 tok = os.environ.get('APIFY_TOKEN', '').strip()
 X_EVERY = 6 * 3600   # X runs at most every 6 hours (paid); Bluesky and YouTube run every time
 x_last = meta.get('x_last') or (meta.get('last_run', 0) if meta.get('x') == 'ok' else 0)
-if tok and NOW.timestamp() - x_last < X_EVERY - 600:
+if tok and NOW.timestamp() - x_last < X_EVERY - 600 and os.environ.get('FORCE_X') != 'true':
     tok = ''; xnote = 'waiting (runs every 6 hours; last %s)' % z(dt.datetime.fromtimestamp(x_last, dt.timezone.utc))
 if tok:
     xnote = 'ok'
@@ -116,7 +116,7 @@ if tok:
         body = json.dumps({'searchTerms': terms, 'maxItems': 50, 'queryType': 'Latest'}).encode()
         return json.loads(get(url, data=body, headers={'Content-Type': 'application/json'}, timeout=240))
 
-    got = [0]
+    got = [0, 0]   # posts returned by Apify, posts kept
 
     def keep(items, allowed):
         got[0] += len(items) if isinstance(items, list) else 0
@@ -124,8 +124,12 @@ if tok:
             a = ((it.get('author') or {}).get('userName') or '').lower()
             u = it.get('url') or ''
             if a not in allowed or it.get('isReply') or it.get('isRetweet') or not re.match(r'https://(x|twitter)\.com/', u): continue
-            try: d = iso(it.get('createdAt', '')) if 'T' in str(it.get('createdAt', '')) else dt.datetime.strptime(it['createdAt'], '%a %b %d %H:%M:%S %z %Y').astimezone(dt.timezone.utc)
-            except Exception: continue
+            c = str(it.get('createdAt', ''))
+            try: d = dt.datetime.strptime(c, '%a %b %d %H:%M:%S %z %Y').astimezone(dt.timezone.utc)   # X format, e.g. "Thu Dec 10 20:15:54 +0000 2026"
+            except ValueError:
+                try: d = iso(c)
+                except Exception: continue
+            got[1] += 1
             new.setdefault(hmap[a], []).append({'p': 'X', 'i': str(it.get('id')), 't': cut(it.get('text', '')), 'u': u, 'd': z(d), 'l': it.get('likeCount', 0) or 0})
 
     try:
@@ -145,6 +149,9 @@ if tok:
         xnote = 'error: ' + str(e)[:200]
     if xnote == 'ok' and got[0] == 0:
         xnote = 'no results (Apify free queue busy?); retrying next hour'   # nothing billed; x_last not moved
+    elif xnote == 'ok' and got[0] >= 10 and got[1] == 0:
+        xnote = 'ok (WARNING: Apify returned %d posts, none kept; check the parser)' % got[0]
+        x_last = int(NOW.timestamp())   # paid run; still wait 6 hours
 
 # ---- merge ----
 ok_url = re.compile(r'^(https://(x|twitter)\.com/|https://bsky\.app/profile/|https://www\.youtube\.com/watch\?v=[\w-]{11}$)')

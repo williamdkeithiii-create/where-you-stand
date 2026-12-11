@@ -1,0 +1,27 @@
+name: Governor switch rehearsal (test branch)
+
+on:
+  push:
+    branches: [gov-switch]
+    paths: ['index.html', 'data/gov_next.json', 'scripts/test_gov_switch.js', 'scripts/gov_next_apply.py', '.github/workflows/gov_switch_test.yml']
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  rehearse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install a browser for the rehearsal
+        run: |
+          mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm i -s playwright@1.49.1 && npx playwright install --with-deps chromium
+      - name: Check the incoming-governor list and put it in the page (this copy only)
+        run: if [ -f data/gov_next.json ]; then python3 -I scripts/gov_next_apply.py .; fi
+      - name: Rehearse the switch with a simulated clock
+        run: PW=/tmp/pw/node_modules/playwright node scripts/test_gov_switch.js .

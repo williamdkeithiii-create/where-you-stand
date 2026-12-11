@@ -114,12 +114,24 @@ def main():
     # members: FEC id -> bioguide
     leg = __import__('yaml').safe_load(fetch('https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml'))
     f2b = {f: m['id']['bioguide'] for m in leg for f in (m['id'].get('fec') or [])}
+    #    The site also knows campaign ids the list hasn't caught up with yet (a House member's new Senate run),
+    #    so add the id each member's money line uses.
+    try:
+        html = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'index.html'), encoding='utf-8').read()
+        mm = re.search(r"const CONG = JSON\.parse\('(.*?)'\);", html, re.S)
+        for c in json.loads(mm.group(1).encode().decode('unicode_escape').encode('latin1').decode('utf-8')):
+            f = c.get('f') or []
+            if len(f) > 2 and f[2] and c.get('b'): f2b.setdefault(f[2], c['b'])
+    except Exception as e:
+        print('page ids not read:', e, file=sys.stderr)
     # candidates and committees
     cn, pcc = {}, {}
     for r in zlines(bulk(work, f'cn{str(CYCLE)[2:]}.zip')):
         cn[r[0]] = {'D': 'D', 'DEM': 'D', 'R': 'R', 'REP': 'R'}.get(r[2]);
         if r[9]: pcc[r[9]] = r[0]
+    dsg = {}
     for r in zlines(bulk(work, f'cm{str(CYCLE)[2:]}.zip')):
+        if len(r) > 8: dsg[r[0]] = r[8]
         if len(r) > 14 and r[14] and r[0] not in pcc: pcc[r[0]] = r[14]
     gid_of = {p: g[0] for g in GROUPS for p in g[7]}
     T = {g[0]: collections.Counter() for g in GROUPS}
@@ -130,18 +142,92 @@ def main():
         b = f2b.get(cand)
         if b: per[gid][b]['cfae'.index(k)] += amt
     # 1) PAC gifts (pas2, 24K/24Z)
+    #    Amended reports repeat a gift with the same transaction id, so keep one row per (PAC, transaction id), from the latest filing.
+    P = {}
     for r in zlines(bulk(work, f'pas2{str(CYCLE)[2:]}.zip')):
         g = gid_of.get(r[0])
-        if g and r[5] in ('24K', '24Z'): add(g, r[16], 'c', float(r[14] or 0))
-    # 2) outside spending (independent expenditures file incl. 24/48-hour reports), de-duplicated
+        if not (g and r[5] in ('24K', '24Z')): continue
+        k = (r[0], r[17]) if len(r) > 18 and r[17] else (r[0], r[4], r[14], r[13], r[16])
+        if k not in P or int(r[18] or 0) > int(P[k][18] or 0): P[k] = r
+    #    Some reports tag a gift with the wrong candidate id (a gift to one campaign filed under another member),
+    #    so go by the receiving committee's own candidate when FEC links one.
+    for r in P.values(): add(gid_of[r[0]], pcc.get(r[15]) or r[16], 'c', float(r[14] or 0))
+    # 1b) The bulk file runs weeks behind the FEC's live records, so add live gift rows it doesn't have yet
+    #     (same transaction id = same gift). Memo lines count only when they pass the group's money on
+    #     through a joint fundraising committee. Only gifts to a candidate's own campaign committees count.
+    key = os.environ.get('FEC_API_KEY')
+    if key:
+        have = {(r[0], r[17]) for r in P.values() if len(r) > 17 and r[17]}
+        last = collections.defaultdict(str)
+        for r in P.values():
+            d = r[13][4:] + r[13][:4] if len(r[13]) == 8 else ''
+            if d > last[r[0]]: last[r[0]] = d
+        added = 0
+        for pac in sorted(x for x in gid_of if x.startswith('C00')):
+            d = last.get(pac) or f'{CYCLE - 1}0101'
+            since = time.strftime('%Y-%m-%d', time.gmtime(time.mktime(time.strptime(d, '%Y%m%d')) - 90 * 86400))
+            extra = {}
+            try:
+                while True:
+                    q = urllib.parse.urlencode(dict({'api_key': key, 'committee_id': pac, 'two_year_transaction_period': CYCLE,
+                                                     'disbursement_purpose_category': 'CONTRIBUTIONS', 'min_date': since, 'per_page': 100}, **extra))
+                    res = json.loads(fetch('https://api.open.fec.gov/v1/schedules/schedule_b/?' + q))
+                    rows = res.get('results') or []
+                    for x in rows:
+                        rc, t = x.get('recipient_committee_id'), x.get('transaction_id')
+                        if not rc or not t or (pac, t) in have or dsg.get(rc) not in ('P', 'A') or not pcc.get(rc): continue
+                        if (x.get('memo_code') or '') == 'X' and not re.search(r'JFC|JOINT|ALLOCAT', (x.get('disbursement_description') or '').upper()): continue
+                        have.add((pac, t)); added += 1
+                        add(gid_of[pac], pcc[rc], 'c', float(x.get('disbursement_amount') or 0))
+                    li = (res.get('pagination') or {}).get('last_indexes')
+                    if len(rows) < 100 or not li: break
+                    extra = {k: v for k, v in li.items() if v is not None}
+            except SystemExit as e:
+                print('live gifts not read for', pac, e, file=sys.stderr)
+        print('live gift rows added:', added, file=sys.stderr)
+    # 2) outside spending. The FEC's live records first: the latest version of each processed report, plus the newest
+    #    24/48-hour filings it hasn't processed yet (same candidate, amount and side = already counted). The bulk file
+    #    runs weeks behind, so it is used only for a committee whose live records can't be read.
+    key = os.environ.get('FEC_API_KEY')
+    def live(path, params):
+        out, extra = [], {}
+        while True:
+            q = urllib.parse.urlencode(dict(params, api_key=key, per_page=100, **extra))
+            res = json.loads(fetch('https://api.open.fec.gov/v1/' + path + '?' + q))
+            rows = res.get('results') or []; out += rows
+            li = (res.get('pagination') or {}).get('last_indexes')
+            if len(rows) < 100 or not li: return out
+            extra = {k: v for k, v in li.items() if v is not None}
+    done = set()
+    if key:
+        for spe in sorted(gid_of):
+            try:
+                proc = live('schedules/schedule_e/', {'committee_id': spe, 'cycle': CYCLE, 'most_recent': 'true'})
+                raw = live('schedules/schedule_e/efile/', {'committee_id': spe, 'min_date': f'{CYCLE - 1}-01-01'})
+            except SystemExit as e:
+                print('live outside spending not read for', spe, e, file=sys.stderr); continue
+            seen, base = set(), set()
+            for src, rows in (('p', proc), ('e', raw)):
+                for x in rows:
+                    if (x.get('memo_code') or '') == 'X' or not x.get('candidate_id'): continue
+                    amt = round(float(x.get('expenditure_amount') or 0), 2)
+                    k0 = (x.get('candidate_id'), amt, x.get('support_oppose_indicator'))
+                    if src == 'e' and k0 in base: continue
+                    k = k0 + (str(x.get('dissemination_date') or x.get('expenditure_date') or '')[:10],)
+                    if k in seen: continue
+                    seen.add(k)
+                    if src == 'p': base.add(k0)
+                    add(gid_of[spe], x['candidate_id'], 'f' if x.get('support_oppose_indicator') == 'S' else 'a', amt)
+            done.add(spe)
+        print('outside spending read live for', len(done), 'of', len(gid_of), 'committees', file=sys.stderr)
     seen = set()
     p = bulk(work, f'independent_expenditure_{CYCLE}.csv')
     for r in csv.DictReader(open(p, encoding='latin-1')):
         g = gid_of.get(r['spe_id'])
-        if not g: continue
-        key = (r['spe_id'], r['cand_id'], r['exp_amo'], r['dissem_dt'] or r['exp_date'], r['sup_opp'])
-        if key in seen: continue
-        seen.add(key)
+        if not g or r['spe_id'] in done: continue
+        k = (r['spe_id'], r['cand_id'], r['exp_amo'], r['dissem_dt'] or r['exp_date'], r['sup_opp'])
+        if k in seen: continue
+        seen.add(k)
         add(g, r['cand_id'], 'f' if r['sup_opp'] == 'S' else 'a', float(r['exp_amo'] or 0))
     # 3) money earmarked (bundled) through a group: the group's own pass-through records (FEC type 24T),
     #    one row per member gift it forwarded to a campaign. Amended reports repeat rows, so keep one per transaction id.

@@ -75,12 +75,25 @@ footer{font-size:14px;color:var(--muted);text-align:center;margin-top:18px}
 </table>
 
 <h3>1. Record grade (members of Congress)</h3>
-<p>The average of two parts:</p>
+<p>The average of three parts, a third each:</p>
 <ul>
 <li><b>Showing up to vote.</b> From every official roll call we track (House since January 2025, Senate since January 2026). Each 1% of votes missed takes 4 points off 100 (missing 5% of votes scores 80).</li>
-<li><b>Lawmaking.</b> The Center for Effective Lawmaking's rating for 2023–24: Above expectations = 100, Meets = 75, Below = 40. Members without a rating are graded on attendance only.</li>
+<li><b>Lawmaking.</b> The Center for Effective Lawmaking's rating for 2023–24: Above expectations = 100, Meets = 75, Below = 40.</li>
+<li><b>Funding.</b> Who pays for their campaign, and whether that money lines up with their work (see below).</li>
 </ul>
-<p>New members show "Not enough record yet" until they have votes to count.</p>
+<p>A member missing a part is graded on the parts they have. New members show "Not enough record yet" until they have votes to count.</p>
+
+<h4 id="funding">How funding counts</h4>
+<p><b>In short:</b> members score higher when more of their money comes from small donors and people back home, and lower when more comes from PACs or from lobby groups their own committees oversee.</p>
+<p>Four measures, all from official filings for the 2025–26 campaign:</p>
+<ul>
+<li><b>PAC money.</b> The share of money raised that came from political action committees. Less is better.</li>
+<li><b>Small donors.</b> The share from people giving under $200 (the gifts the FEC calls unitemized). More is better.</li>
+<li><b>Home state.</b> The share of itemized gifts from people in the state they represent. More is better.</li>
+<li><b>Committee ties.</b> Of the money from the lobby groups we track, the share from groups whose main industry is overseen by one of the member's committees, such as defense contractors giving to an Armed Services member, or drug makers giving to a health committee member. Less is better. Groups that lobby on nearly everything (the U.S. Chamber of Commerce, Business Roundtable and AARP), and committees that cover everything (Appropriations, Budget, Rules), are left out.</li>
+</ul>
+<p>Each measure is scored by comparing the member with everyone in their own chamber, House with House and Senate with Senate. The member who does best scores 100 and the one who does worst scores 0. The funding part is the average of the measures a member has. A member who raised under $25,000 isn't scored on money.</p>
+<p><b>What this does and doesn't show.</b> It shows whether money and votes line up. It doesn't show that money changed a vote, and it says nothing about whether any gift was improper. Every figure links back to the member's FEC record.</p>
 
 <h3>2. Your personal grade</h3>
 <p>Take the 13-question quiz, or pick your issues and your side. For each issue, we check the member's key House or Senate vote on it. Your grade is the share of those votes that match your side. A member needs votes on at least 2 of your issues to get a personal grade. Your answers stay on your phone (see Privacy).</p>
@@ -106,7 +119,9 @@ footer{font-size:14px;color:var(--muted);text-align:center;margin-top:18px}
 <tr><td>Lawmaking ratings</td><td><a href="https://thelawmakers.org">Center for Effective Lawmaking</a></td><td>Each Congress</td></tr>
 <tr><td>Campaign money</td><td><a href="https://www.fec.gov">Federal Election Commission</a></td><td>As filed</td></tr>
 <tr><td>Lobbying and PACs</td><td><a href="https://lda.senate.gov">Senate lobbying disclosures</a>, <a href="https://www.fec.gov">FEC</a>, <a href="https://efile.fara.gov">Foreign Agents Registration Act filings (DOJ)</a></td><td>Weekly</td></tr>
+<tr><td>Funding part of the record grade</td><td><a href="https://api.open.fec.gov/developers/">FEC data</a> (PAC, small-donor and home-state shares), committee assignments from the public <a href="https://github.com/unitedstates/congress-legislators">congress-legislators</a> data, and the lobby groups above</td><td>Daily</td></tr>
 <tr><td>Time in office (class year)</td><td><a href="https://bioguide.congress.gov">Biographical Directory of the U.S. Congress</a>, via the public <a href="https://github.com/unitedstates/congress-legislators">congress-legislators</a> data</td><td>Weekly</td></tr>
+<tr><td>Photos of members of Congress</td><td>Official portraits, from the public <a href="https://github.com/unitedstates/images">unitedstates/images</a> set and the <a href="https://bioguide.congress.gov">Biographical Directory of the U.S. Congress</a></td><td>Weekly</td></tr>
 <tr><td>ZIP to district</td><td><a href="https://www.census.gov/geographies/reference-files/time-series/geo/relationship-files.html">U.S. Census Bureau relationship files</a></td><td>Each census update</td></tr>
 <tr><td>Community health numbers</td><td><a href="https://www.census.gov/programs-surveys/acs">Census American Community Survey</a> (5-year)</td><td>Monthly check</td></tr>
 <tr><td>Headlines</td><td>News outlets found through Google News. Each headline names its outlet and date and links to the story. Officials' own statements and party caucus releases are marked &ldquo;Press release.&rdquo; Profile, stock-tracking, net-worth and obituary sites are left out, and a state lawmaker's headline has to show it's about that lawmaker, not someone with the same name.</td><td>Hourly (state lawmakers every 8 hours)</td></tr>
