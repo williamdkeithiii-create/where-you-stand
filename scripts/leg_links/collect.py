@@ -18,6 +18,8 @@ for f in glob.glob(os.path.join(RAW, 'V*.json')):
         err = ''
     ok_page = r.get('status') == 200 and str(r.get('final', '')).startswith('https://') and not r.get('botcheck') and not err
     for cid, name_hit, dist_hit, snip in r.get('checks', []):
+        if cid in res and res[cid]['page'] and res[cid]['name']:
+            continue  # a page checked again: keep the pass
         res[cid] = dict(page=ok_page, name=name_hit, dist=dist_hit, snip=snip, url=r['url'], status=r.get('status'), final=r.get('final'), err=r.get('error'))
 out = json.load(open(OUT)) if os.path.exists(OUT) else {'links': {}}
 links = out.setdefault('links', {})
