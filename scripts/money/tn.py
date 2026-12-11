@@ -12,6 +12,7 @@ Writes data/state_money/TN.json. Individual (person) donor names are never writt
 Standard library only. Run: python3 -I scripts/money/tn.py <repo root>
 """
 import csv
+import html
 import datetime as dt
 import http.cookiejar
 import io
@@ -32,7 +33,8 @@ PAGE = B + 'cesearch.htm'
 CYCLE_FROM = '2025-01-01'
 UA = 'where-you-stand-data/1.0 (public voter guide; GitHub Actions)'
 PAUSE = 2.5
-MAX_REQ = 600
+MAX_REQ = 700
+STAGE = os.environ.get('TN_STAGE', '')
 ELECTION_YEARS = {'234': '2026', '239': '2028'}      # values as the page's Election Year list gives them
 REPORT_YEARS = ['2025', '2026']
 OFFICES = {'2': 'Governor', '3': 'State Senate', '4': 'State House'}
@@ -69,6 +71,15 @@ def req(u, data=None, tries=4):
             print(f'  retry {i+1}: {type(e).__name__}: {e}', flush=True)
             time.sleep(10 * (i + 1))
     raise SystemExit(f'could not fetch {u}: {last}')
+
+
+def export_link(h, page):
+    """CSV export link as the results page gives it (falls back to the known contributions table id)."""
+    for m in re.findall(r'href=["\']([^"\']*6578706f7274=1[^"\']*)["\']', h):
+        u = html.unescape(m)
+        if 'e=1' in u or 'e=csv' in u.lower():
+            return urllib.parse.urljoin(B, u)
+    return B + page + '?' + EXPORT
 
 
 def rows_of(text):
@@ -109,10 +120,12 @@ def candidates():
     for ey, eyl in ELECTION_YEARS.items():
         for oc, ol in OFFICES.items():
             req(B + 'cpsearch.htm')
-            req(B + 'cpsearch.htm', [('searchType', 'candidate'), ('officeSelection', oc), ('electionYearSelection', ey),
+            h = req(B + 'cpsearch.htm', [('searchType', 'candidate'), ('officeSelection', oc), ('electionYearSelection', ey),
                                       ('nameField', 'true'), ('partyField', 'true'), ('officeField', 'true'),
                                       ('districtField', 'true'), ('electionYearField', 'true'), ('_continue', 'Search')])
-            rs = rows_of(req(B + 'cpresults.htm?' + EXPORT))
+            rs = rows_of(req(export_link(h, 'cpresults.htm')))
+            if STAGE == 'cands':
+                print('  header:', list(rs[0].keys()) if rs else None, 'sample:', [r.get('name') for r in rs[:4]])
             for r in rs:
                 nm = (r.get('name') or '').strip()
                 d = re.search(r'\d+', r.get('district') or '')
@@ -134,7 +147,7 @@ def contributions(frm, ey, ry):
     batches = 0
     while True:
         if re.search(r'([\d,]+) results? found|One item found', h):
-            out += rows_of(req(B + 'ceresults.htm?' + EXPORT))
+            out += rows_of(req(export_link(h, 'ceresults.htm')))
         batches += 1
         if 'More records available' not in h:
             break
@@ -148,6 +161,12 @@ def main():
     root = sys.argv[1] if len(sys.argv) > 1 else '.'
     today = dt.date.today().isoformat()
     cands = candidates()
+    if STAGE == 'cands':
+        ks = defaultdict(set)
+        for k, v in cands.items():
+            ks[key(v[3])].add(k)
+        print('candidates', len(cands), 'test key', key('BLACKBURN, MARSHA'), ks.get(key('BLACKBURN, MARSHA')))
+        raise SystemExit(3)
     by_key = defaultdict(set)
     for k, v in cands.items():
         by_key[key(v[3])].add(k)
@@ -210,6 +229,8 @@ def main():
     print('recipients not found in candidate lists:', len(unplaced), 'amount', round(sum(unplaced.values())))
     for nm, v in unplaced.most_common(15):
         print('  unplaced recipient:', nm, round(v))
+    if not agg:
+        raise SystemExit('no contributions matched to candidates; nothing written')
     order = ['Governor', 'State Senate', 'State House']
     out_f = []
     for c, a in agg.items():
