@@ -6,7 +6,8 @@ dataset, "Campaign Contributions Received By Hawaii State and County Candidates"
 https://ags.hawaii.gov/campaign/?p=1761). This script reads that dataset through its public query API (no key, no
 login), keeps contributions dated on or after 2025-01-01 to candidates for Governor, Lieutenant Governor, State Senate
 and State House, and sums them per candidate committee (registration number). Committee names come from the
-Commission's "Organizational Reports" dataset when it can be found on the same portal.
+Commission's "Organizational Reports" dataset when it can be found on the same portal. The dataset leaves district
+blank on most recent rows, so sitting legislators' districts come from this site's own roster (index.html) by name.
 
 Writes data/state_money/HI.json. Individual (person) donor names are never written or printed.
 Standard library only. Run: python3 -I scripts/money/hi.py <repo root>
@@ -87,6 +88,45 @@ def committee_names():
     return {}
 
 
+SUFFIX = ('JR', 'SR', 'II', 'III', 'IV')
+
+
+def toks(n):
+    n = re.sub(r'"[^"]*"|\([^)]*\)', ' ', (n or '').replace('*', ' '))
+    if ',' in n:
+        a, b = n.split(',', 1)
+        n = b + ' ' + a
+    return [x for x in re.sub(r"[^A-Z ]", ' ', n.upper().replace("'", '')).split() if x not in SUFFIX and len(x) > 1]
+
+
+def load_roster(root, fips='15'):
+    """Sitting legislators from this site's own roster (index.html): list of (office, district, name tokens)."""
+    out = []
+    try:
+        s = open(os.path.join(root, 'index.html'), encoding='utf-8').read()
+        m = re.search(r"const LEGN=JSON\.parse\('(.*?)'\);", s)
+        raw = re.sub(r"\\(.)", lambda x: x.group(1) if x.group(1) in "\\'\"" else '\\' + x.group(1), m.group(1))
+        d = json.loads(raw)
+    except Exception as e:  # noqa: BLE001
+        print('site roster not readable:', type(e).__name__, e)
+        return out
+    for k, v in d.items():
+        if k[1:3] != fips or not v or v == 'Vacant':
+            continue
+        for nm in v.split(';'):
+            out.append(('State Senate' if k[0] == 'U' else 'State House', str(int(k[3:])), toks(nm)))
+    print('sitting legislators from site roster:', len(out))
+    return out
+
+
+def roster_district(roster, office, cand):
+    t = toks(cand)
+    if not t:
+        return None
+    hits = {dist for off, dist, rt in roster if off == office and rt and rt[-1] in t and (set(rt[:-1]) & set(t[:-1]) or rt[0][:1] == t[0][:1])}
+    return next(iter(hits)) if len(hits) == 1 else None
+
+
 def main():
     root = sys.argv[1] if len(sys.argv) > 1 else '.'
     today = dt.date.today().isoformat()
@@ -97,6 +137,7 @@ def main():
     print('district values', Counter(bool(r.get('district')) for r in rs), 'party values', Counter(r.get('party') for r in rs).most_common(8))
     print('rows', len(rs), 'types', Counter(r.get('contributor_type') for r in rs).most_common())
     cnames = committee_names()
+    roster = load_roster(root)
     agg = {}
     through = None
     stats = Counter()
@@ -162,6 +203,8 @@ def main():
     filers = []
     for reg, a in agg.items():
         a['office'], a['district'], a['party'] = latest(a['offc']), latest(a['distc']), latest(a['partyc'])
+        if a['office'] in ('State Senate', 'State House') and not a['district']:
+            a['district'] = roster_district(roster, a['office'], a['cand'])
         if a['office'] in ('Governor', 'Lieutenant Governor'):
             a['district'] = None
         top = sorted(a['groups'].items(), key=lambda x: -x[1])[:5]
@@ -181,7 +224,7 @@ def main():
                   'candidate committees for Governor, Lieutenant Governor, State Senate and State House, from the '
                   'Commission\'s public-domain open dataset. Includes non-monetary contributions; excludes loans and '
                   'other receipts (separate datasets). Contributions from the candidate and immediate family are '
-                  'counted as self.'),
+                  'counted as self. District is from the data where filled in, otherwise from the current roster for sitting legislators; the data carries no party for this period.'),
         'filers': filers,
     }
     os.makedirs(os.path.join(root, 'data', 'state_money'), exist_ok=True)
