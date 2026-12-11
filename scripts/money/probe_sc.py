@@ -14,12 +14,14 @@ print('RUNTIME', r[:3000])
 m = re.search(r'\{((?:\d+:"[0-9a-f]+",?)+)\}\[\w+\]\+"\.js"', r)
 pairs = re.findall(r'(\d+):"([0-9a-f]+)"', m.group(1)) if m else []
 print('NCHUNKS', len(pairs))
-for cid, hh in pairs:
-    js = get(f'{B}{cid}.{hh}.js')
-    names = sorted(set(re.findall(r'["\'`]([A-Za-z]+/[A-Za-z0-9/]*Public[A-Za-z0-9/]*)["\'`]', js)))
-    if names: print('PUB', cid, names)
-    for k in (r'Contribution/Public/Get/All/Advanced', r'Contribution/Public/Get/All/Campaign', r'Search/By/Filer/Name', r'Report/Public/Campaign/Get/Reports', r'Export|exportExcel|saveAs|toCsv|\.csv'):
-        for mm in list(re.finditer(k, js))[:2]:
-            print('CTX', cid, k, js[max(0, mm.start()-1200): mm.start()+600].replace('\n', ' '))
-    for mm in list(re.finditer(r'advanced', js, re.I))[:0]: pass
+js = {cid: get(f'{B}{cid}.{hh}.js') for cid, hh in pairs}
+def show(tag, pat, n=2, before=1500, after=800):
+    for cid, j in js.items():
+        for mm in list(re.finditer(pat, j))[:n]:
+            print(tag, cid, '|', j[max(0, mm.start()-before): mm.start()+after].replace('\n', ' '))
+show('C1', r'\.getPublicCampaignDisclosureReports\(', 2, 2500, 900)
+show('C2', r'Candidate/Contribution/Get/All/Campaign/(?:Contributions|Grid)', 2, 400, 600)
+show('C3', r'Contribution Total:', 1, 300, 50)
+show('C4', r'class \w+\{[^}]{0,200}static fromJson\(\w+\)\{return\(0,\w+\.k\)\(new \w+,\w+,\["candidateFilerId', 2, 50, 900)
+show('C5', r'getPublicOfficeAndName|getPublicCampaignReportDetails\(', 3, 200, 700)
 sys.exit(1)
