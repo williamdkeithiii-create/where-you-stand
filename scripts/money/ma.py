@@ -195,7 +195,8 @@ def main():
         for it in items:
             rt = it.get('recordTypeId')
             try:
-                amt = float(it.get('amount') or 0)
+                a = str(it.get('amount') or '0').replace('$', '').replace(',', '').strip()
+                amt = -float(a.strip('()')) if a.startswith('(') else float(a)
             except (ValueError, TypeError):
                 why['bad amount'] += 1
                 continue
