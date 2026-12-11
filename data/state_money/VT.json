@@ -1,0 +1,8626 @@
+{
+ "st": "VT",
+ "source": "Vermont Secretary of State, Campaign Finance System",
+ "src": "https://campaignfinance.vermont.gov/",
+ "through": "2026-12-04",
+ "cycle_from": "2025-01-01",
+ "notes": "Contributions reported to candidate committees for state legislative and statewide offices, from the Secretary of State campaign finance system public contribution search (as filed). Excludes loans and refunds. Contributions of $100 or less need not be itemized and are counted as \"other\" when no contributor type is given.",
+ "filers": [
+  {
+   "cand": "Amanda Janoo",
+   "office": "Governor",
+   "district": null,
+   "committee": "JANOO, AMANDA",
+   "committee_id": "301221",
+   "party": null,
+   "total": 1104780.75,
+   "n_contrib": 8976,
+   "by_type": {
+    "individuals": 853789.72,
+    "pacs_orgs": 42542.02,
+    "party": 19484.64,
+    "self": 0.0,
+    "other": 188964.37
+   },
+   "top_groups": [
+    {
+     "n": "VT DEMOCRATIC PARTY",
+     "amt": 10504.64
+    },
+    {
+     "n": "VERMONT NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
+     "amt": 5180.0
+    },
+    {
+     "n": "MIKE FOR VERMONT",
+     "amt": 5180.0
+    },
+    {
+     "n": "PROGRESSIVE VOTERS OF AMERICA",
+     "amt": 5180.0
+    },
+    {
+     "n": "AMERICAN FEDERATION OF TEACHERS, AFL-CIO AF SOLIDARITY 527",
+     "amt": 5180.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Phil Scott",
+   "office": "Governor",
+   "district": null,
+   "committee": "SCOTT, PHIL",
+   "committee_id": "33545",
+   "party": "Republican",
+   "total": 716160.94,
+   "n_contrib": 1389,
+   "by_type": {
+    "individuals": 517734.0,
+    "pacs_orgs": 151090.37,
+    "party": 900.0,
+    "self": 0.0,
+    "other": 46436.57
+   },
+   "top_groups": [
+    {
+     "n": "GOOGLE CLIENT SERVICES, INC.",
+     "amt": 5180.0
+    },
+    {
+     "n": "REYNOLDS AMERICAN INC.",
+     "amt": 5180.0
+    },
+    {
+     "n": "SHELBURNE LIMESTONE CORPORATION",
+     "amt": 5180.0
+    },
+    {
+     "n": "DERF REALTY CORP.",
+     "amt": 5180.0
+    },
+    {
+     "n": "47 NORTH MAIN STREET, LLC",
+     "amt": 5180.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Aly Richards",
+   "office": "Governor",
+   "district": null,
+   "committee": "RICHARDS, ALY",
+   "committee_id": "301230",
+   "party": null,
+   "total": 485170.64,
+   "n_contrib": 1988,
+   "by_type": {
+    "individuals": 437035.71,
+    "pacs_orgs": 1840.96,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 46293.97
+   },
+   "top_groups": [
+    {
+     "n": "LOCAL 7 PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "PROFESSIONAL FIREFIGHTERS OF VERMONT FIREPAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Brian Judd",
+   "office": "Governor",
+   "district": null,
+   "committee": "JUDD, BRIAN",
+   "committee_id": "301483",
+   "party": null,
+   "total": 10592.14,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 10592.14,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Bryan Ponnwitz",
+   "office": "Governor",
+   "district": null,
+   "committee": "PONNWITZ, BRYAN",
+   "committee_id": "301494",
+   "party": null,
+   "total": 1364.67,
+   "n_contrib": 15,
+   "by_type": {
+    "individuals": 244.32,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 1110.35,
+    "other": 10.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "June V Goodband",
+   "office": "Governor",
+   "district": null,
+   "committee": "GOODBAND, JUNE V",
+   "committee_id": "301431",
+   "party": null,
+   "total": 281.25,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 170.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 111.25
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Molly Gray",
+   "office": "Lieutenant Governor",
+   "district": null,
+   "committee": "GRAY, MOLLY",
+   "committee_id": "183319",
+   "party": "Democratic",
+   "total": 608375.01,
+   "n_contrib": 2740,
+   "by_type": {
+    "individuals": 530694.73,
+    "pacs_orgs": 20100.19,
+    "party": 800.0,
+    "self": 0.0,
+    "other": 56780.09
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT-NEA FUND FOR CHILDREN & PUBLIC EDUCATION",
+     "amt": 5180.0
+    },
+    {
+     "n": "WELCH FOR VERMONT",
+     "amt": 5125.0
+    },
+    {
+     "n": "NEXT 50 PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "SENATE FUTURE FUND PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "COMMITTEE TO ELECT HANNAH SESSIONS",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "John Rodgers",
+   "office": "Lieutenant Governor",
+   "district": null,
+   "committee": "RODGERS, JOHN",
+   "committee_id": "285236",
+   "party": "Republican",
+   "total": 454486.53,
+   "n_contrib": 852,
+   "by_type": {
+    "individuals": 297012.34,
+    "pacs_orgs": 78568.0,
+    "party": 61008.8,
+    "self": 0.0,
+    "other": 17897.39
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT REPUBLICAN STATE COMMITTEE",
+     "amt": 20000.0
+    },
+    {
+     "n": "ORLEANS COUNTY REPUBLICAN COMMITTEE",
+     "amt": 16000.0
+    },
+    {
+     "n": "RUTLAND COUNTY REPUBLICAN COMMITTEE",
+     "amt": 15978.8
+    },
+    {
+     "n": "GOOGLE CLIENT SERVICES LLC",
+     "amt": 5180.0
+    },
+    {
+     "n": "CLARENDON & PITTSFORD RAILROAD COMPANY",
+     "amt": 5180.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Ryan Mclaren",
+   "office": "Lieutenant Governor",
+   "district": null,
+   "committee": "MCLAREN, RYAN",
+   "committee_id": "301167",
+   "party": null,
+   "total": 422948.34,
+   "n_contrib": 2143,
+   "by_type": {
+    "individuals": 339529.96,
+    "pacs_orgs": 27304.89,
+    "party": 0.0,
+    "self": 901.6,
+    "other": 55211.89
+   },
+   "top_groups": [
+    {
+     "n": "AMERICAN SOCIETY OF ANESTHESIOLOGISTS POLITICAL ACTION COMMITTEE",
+     "amt": 4800.0
+    },
+    {
+     "n": "LOSO'S PROFESSIONAL JANITORIAL SERVICES INC",
+     "amt": 1200.0
+    },
+    {
+     "n": "SNOW FARM VINEYARD",
+     "amt": 600.0
+    },
+    {
+     "n": "INTERNATIONAL ASSOCIATION OF BRIDGE, STRUCTURAL, ORNAMENTAL, & REINFORCING",
+     "amt": 500.0
+    },
+    {
+     "n": "PROFESSIONAL FIREFIGHTERS OF VERMONT FIREPAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Esther Charlestin",
+   "office": "Lieutenant Governor",
+   "district": null,
+   "committee": "CHARLESTIN, ESTHER",
+   "committee_id": "301112",
+   "party": null,
+   "total": 38421.28,
+   "n_contrib": 214,
+   "by_type": {
+    "individuals": 21102.1,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 10200.0,
+    "other": 7119.18
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "David Zuckerman",
+   "office": "Lieutenant Governor",
+   "district": null,
+   "committee": "ZUCKERMAN, DAVID",
+   "committee_id": "227923",
+   "party": "Progressive/Democratic",
+   "total": 1156.79,
+   "n_contrib": 72,
+   "by_type": {
+    "individuals": 370.0,
+    "pacs_orgs": 142.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 644.79
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Charity Clark",
+   "office": "Attorney General",
+   "district": null,
+   "committee": "CLARK, CHARITY",
+   "committee_id": "301017",
+   "party": null,
+   "total": 192744.5,
+   "n_contrib": 514,
+   "by_type": {
+    "individuals": 149649.0,
+    "pacs_orgs": 30499.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 12596.5
+   },
+   "top_groups": [
+    {
+     "n": "NATIONAL BEER WHOLESALERS ASSOCIATION",
+     "amt": 1000.0
+    },
+    {
+     "n": "COMCAST FINANCIAL AGENCY CORP",
+     "amt": 500.0
+    },
+    {
+     "n": "PUBLIC PROGRESS COMMITTEE INC",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Edwin Howell Kemon",
+   "office": "Attorney General",
+   "district": null,
+   "committee": "KEMON, EDWIN HOWELL",
+   "committee_id": "301500",
+   "party": null,
+   "total": 200.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 200.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Sarah Louise Copeland Hanzas",
+   "office": "Secretary of State",
+   "district": null,
+   "committee": "COPELAND HANZAS, SARAH LOUISE",
+   "committee_id": "242595",
+   "party": "Democratic",
+   "total": 28545.45,
+   "n_contrib": 163,
+   "by_type": {
+    "individuals": 10102.5,
+    "pacs_orgs": 9430.0,
+    "party": 5180.0,
+    "self": 114.25,
+    "other": 3718.7
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT REALTORS ASSOCIATION",
+     "amt": 5180.0
+    },
+    {
+     "n": "DEMOCRATIC ASSOCIATION OF SECRETARIES OF STATE",
+     "amt": 5180.0
+    },
+    {
+     "n": "FAIR VOTE ACTION",
+     "amt": 2500.0
+    },
+    {
+     "n": "ASSOCIATION OF VERMONT CREDIT UNIONS",
+     "amt": 500.0
+    },
+    {
+     "n": "VT STATE LABOR COUNCIL, AFL-CIO",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jim Condos",
+   "office": "Secretary of State",
+   "district": null,
+   "committee": "CONDOS, JIM",
+   "committee_id": "2",
+   "party": "Democratic",
+   "total": 0.01,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.01
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Mike Pieciak",
+   "office": "Treasurer",
+   "district": null,
+   "committee": "PIECIAK, MIKE",
+   "committee_id": "242612",
+   "party": "Democratic",
+   "total": 265398.38,
+   "n_contrib": 2430,
+   "by_type": {
+    "individuals": 186203.31,
+    "pacs_orgs": 13770.0,
+    "party": 4950.0,
+    "self": 0.0,
+    "other": 60475.07
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT ASSOCIATION OF REALTORS PAC INC.",
+     "amt": 5180.0
+    },
+    {
+     "n": "VERMONT DEMOCRATIC PARTY",
+     "amt": 4950.0
+    },
+    {
+     "n": "VERMONT NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
+     "amt": 2590.0
+    },
+    {
+     "n": "EVERYTOWN FOR GUN SAFETY ACTION FUND",
+     "amt": 1000.0
+    },
+    {
+     "n": "ASSOCIATION OF VERMONT CREDIT UNIONS",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Lynn Lafleur",
+   "office": "Treasurer",
+   "district": null,
+   "committee": "LAFLEUR, LYNN",
+   "committee_id": "301505",
+   "party": null,
+   "total": 13006.0,
+   "n_contrib": 25,
+   "by_type": {
+    "individuals": 10074.0,
+    "pacs_orgs": 772.0,
+    "party": 1700.0,
+    "self": 0.0,
+    "other": 460.0
+   },
+   "top_groups": [
+    {
+     "n": "LAMOILLE COUNTY REPUBLICAN COMMITTEE",
+     "amt": 1000.0
+    },
+    {
+     "n": "VERMONT REPUBLICAN STATE COMMITTEE",
+     "amt": 500.0
+    },
+    {
+     "n": "CASTLETON REPUBLICAN PARTY",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Zachary Hampl",
+   "office": "Treasurer",
+   "district": null,
+   "committee": "HAMPL, ZACHARY",
+   "committee_id": "301357",
+   "party": null,
+   "total": 5575.47,
+   "n_contrib": 11,
+   "by_type": {
+    "individuals": 4500.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 1003.0,
+    "other": 72.47
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Tim Ashe",
+   "office": "Auditor",
+   "district": null,
+   "committee": "ASHE, TIM",
+   "committee_id": "301161",
+   "party": null,
+   "total": 77606.31,
+   "n_contrib": 515,
+   "by_type": {
+    "individuals": 57287.0,
+    "pacs_orgs": 500.0,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 19319.31
+   },
+   "top_groups": [
+    {
+     "n": "WINDHAM COUNTY DEMOCRATIC COMMITTEE",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Daniel Parker Towle",
+   "office": "Auditor",
+   "district": null,
+   "committee": "TOWLE, DANIEL PARKER",
+   "committee_id": "301382",
+   "party": null,
+   "total": 7525.0,
+   "n_contrib": 13,
+   "by_type": {
+    "individuals": 7425.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 100.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Charles Ivar Kronick",
+   "office": "Auditor",
+   "district": null,
+   "committee": "KRONICK, CHARLES IVAR",
+   "committee_id": "301502",
+   "party": null,
+   "total": 5354.8,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 5200.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 4.8,
+    "other": 150.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Nicholas Graeter",
+   "office": "Auditor",
+   "district": null,
+   "committee": "GRAETER, NICHOLAS",
+   "committee_id": "301158",
+   "party": null,
+   "total": 535.0,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 500.0,
+    "other": 35.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Nikhil Goyal",
+   "office": "State Senate",
+   "district": null,
+   "committee": "GOYAL, NIKHIL",
+   "committee_id": "301169",
+   "party": null,
+   "total": 184826.57,
+   "n_contrib": 553,
+   "by_type": {
+    "individuals": 168534.0,
+    "pacs_orgs": 2642.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 13650.57
+   },
+   "top_groups": [
+    {
+     "n": "STRINGER COMMITTEE",
+     "amt": 1000.0
+    },
+    {
+     "n": "VERMONT-NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
+     "amt": 582.0
+    },
+    {
+     "n": "COMMITTEE OF INTERNS AND RESIDENTS",
+     "amt": 500.0
+    },
+    {
+     "n": "JANE FONDA CLIMATE PAC",
+     "amt": 450.0
+    },
+    {
+     "n": "VERMONT STATE LABOR COUNCIL AFL-CIO COPE",
+     "amt": 110.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Hannah Doton Sessions",
+   "office": "State Senate",
+   "district": null,
+   "committee": "SESSIONS, HANNAH DOTON",
+   "committee_id": "301164",
+   "party": null,
+   "total": 83016.66,
+   "n_contrib": 520,
+   "by_type": {
+    "individuals": 58557.0,
+    "pacs_orgs": 5800.0,
+    "party": 198.66,
+    "self": 200.0,
+    "other": 18261.0
+   },
+   "top_groups": [
+    {
+     "n": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
+     "amt": 1940.0
+    },
+    {
+     "n": "VERMONT FORWARD PAC",
+     "amt": 1250.0
+    },
+    {
+     "n": "ROCHESTER TOWN DEMOCRATIC COMMITTEE",
+     "amt": 198.66
+    },
+    {
+     "n": "VERMONT STATE LABOR COUNCIL AFL-CIO COPE",
+     "amt": 110.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Benjamin Brickner",
+   "office": "State Senate",
+   "district": null,
+   "committee": "BRICKNER, BENJAMIN",
+   "committee_id": "301254",
+   "party": null,
+   "total": 68526.0,
+   "n_contrib": 185,
+   "by_type": {
+    "individuals": 60446.0,
+    "pacs_orgs": 295.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 7785.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Monique Priestley",
+   "office": "State Senate",
+   "district": null,
+   "committee": "PRIESTLEY, MONIQUE",
+   "committee_id": "301238",
+   "party": null,
+   "total": 67710.96,
+   "n_contrib": 428,
+   "by_type": {
+    "individuals": 50612.4,
+    "pacs_orgs": 7127.48,
+    "party": 300.0,
+    "self": 0.0,
+    "other": 9671.08
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT-NEA FUND FOR CHILDREN & PUBLIC EDUCATION",
+     "amt": 1358.0
+    },
+    {
+     "n": "ORANGE COUNTY DEMOCRATIC COMMITTEE",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Andrew B Klein",
+   "office": "State Senate",
+   "district": null,
+   "committee": "KLEIN, ANDREW B",
+   "committee_id": "301422",
+   "party": null,
+   "total": 67498.01,
+   "n_contrib": 71,
+   "by_type": {
+    "individuals": 49830.0,
+    "pacs_orgs": 500.0,
+    "party": 12664.4,
+    "self": 3017.57,
+    "other": 1486.04
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT REPUBLICAN STATE COMMITTEE",
+     "amt": 12664.4
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Elaine Haney",
+   "office": "State Senate",
+   "district": null,
+   "committee": "HANEY, ELAINE",
+   "committee_id": "301151",
+   "party": null,
+   "total": 56159.96,
+   "n_contrib": 401,
+   "by_type": {
+    "individuals": 40475.0,
+    "pacs_orgs": 1750.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 13934.96
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Ashley R Bartley",
+   "office": "State Senate",
+   "district": null,
+   "committee": "BARTLEY, ASHLEY R",
+   "committee_id": "245174",
+   "party": "Republican",
+   "total": 54438.74,
+   "n_contrib": 148,
+   "by_type": {
+    "individuals": 34071.84,
+    "pacs_orgs": 11035.0,
+    "party": 5334.7,
+    "self": 0.0,
+    "other": 3997.2
+   },
+   "top_groups": [
+    {
+     "n": "MILTON REPUBLICAN PARTY",
+     "amt": 3000.0
+    },
+    {
+     "n": "PMI US CORPORATE SERVICES",
+     "amt": 1500.0
+    },
+    {
+     "n": "VERMONT SENATE REPUBLICAN PAC",
+     "amt": 1334.7
+    },
+    {
+     "n": "DGH ENTERPRISES LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "ORLEANS COUNTY REPUBLICAN COMMITTEE",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Bruce Roy",
+   "office": "State Senate",
+   "district": null,
+   "committee": "ROY, BRUCE",
+   "committee_id": "281624",
+   "party": "Republican",
+   "total": 41958.41,
+   "n_contrib": 68,
+   "by_type": {
+    "individuals": 36096.36,
+    "pacs_orgs": 3740.0,
+    "party": 800.0,
+    "self": 0.0,
+    "other": 1322.05
+   },
+   "top_groups": [
+    {
+     "n": "SHELBURNE REPUBLICAN COMMITTEE",
+     "amt": 800.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kim Gleason",
+   "office": "State Senate",
+   "district": null,
+   "committee": "GLEASON, KIM",
+   "committee_id": "301290",
+   "party": null,
+   "total": 37511.81,
+   "n_contrib": 181,
+   "by_type": {
+    "individuals": 22362.04,
+    "pacs_orgs": 4788.0,
+    "party": 3200.0,
+    "self": 1540.76,
+    "other": 5621.01
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT DEMOCRATIC PARTY",
+     "amt": 2000.0
+    },
+    {
+     "n": "VERMONT-NEA FUND FOR CHILDREN & PUBLIC EDUCATION",
+     "amt": 1358.0
+    },
+    {
+     "n": "CHITTENDEN COUNTY DEMOCRATIC COMMITTEE",
+     "amt": 700.0
+    },
+    {
+     "n": "VERMONT FORWARD PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "GRAND ISLE COUNTY DEMOCRATIC COMMITTEE",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Andrea Murray",
+   "office": "State Senate",
+   "district": null,
+   "committee": "MURRAY, ANDREA",
+   "committee_id": "284763",
+   "party": "Republican",
+   "total": 36725.37,
+   "n_contrib": 61,
+   "by_type": {
+    "individuals": 15689.61,
+    "pacs_orgs": 2636.66,
+    "party": 1204.1,
+    "self": 15295.0,
+    "other": 1900.0
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT SENATE REPUBLICAN PAC",
+     "amt": 1004.1
+    },
+    {
+     "n": "VERMONT REALTORS PAC",
+     "amt": 970.0
+    },
+    {
+     "n": "THE ASSOCIATED GENERAL CONTRACTORS",
+     "amt": 250.0
+    },
+    {
+     "n": "VERMONT CATTLEMEN",
+     "amt": 250.0
+    },
+    {
+     "n": "WINDSOR COUNTY REPUBLICAN COMMITTEE 2026",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Heather Chase",
+   "office": "State Senate",
+   "district": null,
+   "committee": "CHASE, HEATHER",
+   "committee_id": "301184",
+   "party": null,
+   "total": 31745.83,
+   "n_contrib": 106,
+   "by_type": {
+    "individuals": 24420.0,
+    "pacs_orgs": 850.0,
+    "party": 0.0,
+    "self": 3489.63,
+    "other": 2986.2
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Joanna Gade Grossman",
+   "office": "State Senate",
+   "district": null,
+   "committee": "GROSSMAN, JOANNA GADE",
+   "committee_id": "301234",
+   "party": null,
+   "total": 29966.98,
+   "n_contrib": 268,
+   "by_type": {
+    "individuals": 16321.0,
+    "pacs_orgs": 500.0,
+    "party": 0.0,
+    "self": 4652.96,
+    "other": 8493.02
+   },
+   "top_groups": [
+    {
+     "n": "WINTERS FOR VERMONT",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "David Roth",
+   "office": "State Senate",
+   "district": null,
+   "committee": "ROTH, DAVID",
+   "committee_id": "301338",
+   "party": null,
+   "total": 26053.0,
+   "n_contrib": 180,
+   "by_type": {
+    "individuals": 16926.0,
+    "pacs_orgs": 3089.0,
+    "party": 750.0,
+    "self": 0.0,
+    "other": 5288.0
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT-NEA FUND FOR CHILDREN & PUBLIC EDUCATION",
+     "amt": 1940.0
+    },
+    {
+     "n": "CCDC (CALEDONIA COUNTY DEMOCRATIC COMMITTEE)",
+     "amt": 750.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Javen Sears",
+   "office": "State Senate",
+   "district": null,
+   "committee": "SEARS, JAVEN",
+   "committee_id": "301261",
+   "party": null,
+   "total": 26045.58,
+   "n_contrib": 72,
+   "by_type": {
+    "individuals": 22648.58,
+    "pacs_orgs": 1760.25,
+    "party": 362.0,
+    "self": 0.0,
+    "other": 1274.75
+   },
+   "top_groups": [
+    {
+     "n": "CLARENDON & PITTSFORD RAILROAD COMPANY",
+     "amt": 500.0
+    },
+    {
+     "n": "SOUTH BURLINGTON REPUBLICAN COMMITTEE",
+     "amt": 362.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Irene Ava Wrenner",
+   "office": "State Senate",
+   "district": null,
+   "committee": "WRENNER, IRENE AVA",
+   "committee_id": "242529",
+   "party": "Democratic",
+   "total": 24670.4,
+   "n_contrib": 130,
+   "by_type": {
+    "individuals": 18485.4,
+    "pacs_orgs": 110.0,
+    "party": 900.0,
+    "self": 0.0,
+    "other": 5175.0
+   },
+   "top_groups": [
+    {
+     "n": "CHITTENDEN COUNTY DEMOCRATIC COMMITTEE",
+     "amt": 700.0
+    },
+    {
+     "n": "MILTON DEMOCRATIC COMMITTEE",
+     "amt": 200.0
+    },
+    {
+     "n": "VERMONT STATE LABOR COUNCIL, AFL-CIO",
+     "amt": 110.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Dave Wolk",
+   "office": "State Senate",
+   "district": null,
+   "committee": "WOLK, DAVE",
+   "committee_id": "301203",
+   "party": null,
+   "total": 23839.0,
+   "n_contrib": 130,
+   "by_type": {
+    "individuals": 18450.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 5389.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Alexander Bobella",
+   "office": "State Senate",
+   "district": null,
+   "committee": "BOBELLA, ALEXANDER",
+   "committee_id": "301247",
+   "party": null,
+   "total": 21320.46,
+   "n_contrib": 275,
+   "by_type": {
+    "individuals": 10415.0,
+    "pacs_orgs": 3842.0,
+    "party": 2000.0,
+    "self": 0.0,
+    "other": 5063.46
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT DEMOCRATIC PARTY",
+     "amt": 2000.0
+    },
+    {
+     "n": "VERMONT-NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
+     "amt": 582.0
+    },
+    {
+     "n": "VT STATE LABOR COUNCIL, AFL-CIO",
+     "amt": 110.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Elizabeth Ann Hunt",
+   "office": "State Senate",
+   "district": null,
+   "committee": "HUNT, ELIZABETH ANN",
+   "committee_id": "301196",
+   "party": null,
+   "total": 20803.57,
+   "n_contrib": 134,
+   "by_type": {
+    "individuals": 14914.57,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 5889.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Rebecca White",
+   "office": "State Senate",
+   "district": null,
+   "committee": "WHITE, REBECCA",
+   "committee_id": "227110",
+   "party": "Democratic",
+   "total": 20614.0,
+   "n_contrib": 93,
+   "by_type": {
+    "individuals": 9614.0,
+    "pacs_orgs": 6408.0,
+    "party": 300.0,
+    "self": 1940.0,
+    "other": 2352.0
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT-NEA",
+     "amt": 1940.0
+    },
+    {
+     "n": "VERMONT STATE EMPLOYEES' ASSOCIATION - VERMONT POLITICAL AWARENESS COMMITTEE",
+     "amt": 1940.0
+    },
+    {
+     "n": "THE PAC FOR AMERICA'S FUTURE",
+     "amt": 1100.0
+    },
+    {
+     "n": "SPRINGFIELD DEMOCRATIC TOWN COMMITTEE",
+     "amt": 300.0
+    },
+    {
+     "n": "VERMONT STATE LABOR COUNCIL AFL-CIO COPE",
+     "amt": 110.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Elizabeth Cornell Burrows",
+   "office": "State Senate",
+   "district": null,
+   "committee": "BURROWS, ELIZABETH CORNELL",
+   "committee_id": "193356",
+   "party": "Democratic/Progressive",
+   "total": 18080.0,
+   "n_contrib": 77,
+   "by_type": {
+    "individuals": 7590.0,
+    "pacs_orgs": 5490.0,
+    "party": 2000.0,
+    "self": 0.0,
+    "other": 3000.0
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT DEMOCRATIC PARTY",
+     "amt": 2000.0
+    },
+    {
+     "n": "VERMONT POLITICAL AWARENESS COMMITTEE",
+     "amt": 1940.0
+    },
+    {
+     "n": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
+     "amt": 1940.0
+    },
+    {
+     "n": "VERMONT STATE LABOR COUNCIL AFL-CIO COPE",
+     "amt": 110.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Lawre Eugene Whitmire",
+   "office": "State Senate",
+   "district": null,
+   "committee": "WHITMIRE, LAWRE EUGENE",
+   "committee_id": "301381",
+   "party": null,
+   "total": 14878.4,
+   "n_contrib": 29,
+   "by_type": {
+    "individuals": 10059.0,
+    "pacs_orgs": 2000.0,
+    "party": 2419.4,
+    "self": 0.0,
+    "other": 400.0
+   },
+   "top_groups": [
+    {
+     "n": "SHAFTSBURY GOP",
+     "amt": 1750.0
+    },
+    {
+     "n": "VERMONT SENATE REPUBLICAN PAC",
+     "amt": 669.4
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Rose Lucenti",
+   "office": "State Senate",
+   "district": null,
+   "committee": "LUCENTI, ROSE",
+   "committee_id": "301386",
+   "party": null,
+   "total": 11337.07,
+   "n_contrib": 40,
+   "by_type": {
+    "individuals": 3692.07,
+    "pacs_orgs": 3390.0,
+    "party": 0.0,
+    "self": 2600.0,
+    "other": 1655.0
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT POLITICAL AWARENESS COMMITTEE",
+     "amt": 1940.0
+    },
+    {
+     "n": "VERMONT GLOVE",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "A Gregory Rainville",
+   "office": "State Senate",
+   "district": null,
+   "committee": "RAINVILLE, A GREGORY",
+   "committee_id": "301341",
+   "party": null,
+   "total": 9928.56,
+   "n_contrib": 94,
+   "by_type": {
+    "individuals": 5070.0,
+    "pacs_orgs": 1000.0,
+    "party": 0.0,
+    "self": 100.0,
+    "other": 3758.56
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT ASSOC FOR PUBLIC JUSTICE",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Josh Williams",
+   "office": "State Senate",
+   "district": null,
+   "committee": "WILLIAMS, JOSH",
+   "committee_id": "301269",
+   "party": null,
+   "total": 9135.44,
+   "n_contrib": 18,
+   "by_type": {
+    "individuals": 6431.96,
+    "pacs_orgs": 2440.0,
+    "party": 0.0,
+    "self": 3.48,
+    "other": 260.0
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT ASSOCIATION OF REALTORS PAC INC",
+     "amt": 970.0
+    },
+    {
+     "n": "VERMONT REALTORS PAC",
+     "amt": 970.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Robert Wayne Norris",
+   "office": "State Senate",
+   "district": null,
+   "committee": "NORRIS, ROBERT WAYNE",
+   "committee_id": "215392",
+   "party": "Republican",
+   "total": 8690.0,
+   "n_contrib": 16,
+   "by_type": {
+    "individuals": 2650.0,
+    "pacs_orgs": 5440.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 600.0
+   },
+   "top_groups": [
+    {
+     "n": "VT ASSOCIATION OF REALTORS PAC",
+     "amt": 1940.0
+    },
+    {
+     "n": "ALTRIA CLIET SERVICES LLC",
+     "amt": 250.0
+    },
+    {
+     "n": "ASSOCIATED GENERAL CONTRACTORS",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Gabriel Lajeunesse, Lajeunesse",
+   "office": "State Senate",
+   "district": null,
+   "committee": "LAJEUNESSE, GABRIEL LAJEUNESSE,",
+   "committee_id": "301186",
+   "party": null,
+   "total": 8455.8,
+   "n_contrib": 33,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 8099.8,
+    "other": 356.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Robert B Laclair",
+   "office": "State Senate",
+   "district": null,
+   "committee": "LACLAIR, ROBERT B",
+   "committee_id": "21473",
+   "party": "Republican",
+   "total": 8149.25,
+   "n_contrib": 16,
+   "by_type": {
+    "individuals": 5374.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 2500.25,
+    "other": 275.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Gaston Bathalon",
+   "office": "State Senate",
+   "district": null,
+   "committee": "BATHALON, GASTON",
+   "committee_id": "301149",
+   "party": null,
+   "total": 6117.55,
+   "n_contrib": 41,
+   "by_type": {
+    "individuals": 2550.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 2500.0,
+    "other": 1067.55
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Virginia Lyons",
+   "office": "State Senate",
+   "district": null,
+   "committee": "LYONS, VIRGINIA",
+   "committee_id": "223",
+   "party": "Democratic",
+   "total": 5712.19,
+   "n_contrib": 73,
+   "by_type": {
+    "individuals": 1287.5,
+    "pacs_orgs": 3479.63,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 945.06
+   },
+   "top_groups": [
+    {
+     "n": "ASSOCIATION OF VT CREDIT UNIONS",
+     "amt": 400.0
+    },
+    {
+     "n": "CASELLA WASTER SYSTEMS INC",
+     "amt": 200.0
+    },
+    {
+     "n": "VERMONT STATE EMPLOYEES ASSOCIATION",
+     "amt": 125.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Christopher Michael Dube",
+   "office": "State Senate",
+   "district": null,
+   "committee": "DUBE, CHRISTOPHER MICHAEL",
+   "committee_id": "301360",
+   "party": null,
+   "total": 4876.48,
+   "n_contrib": 15,
+   "by_type": {
+    "individuals": 700.0,
+    "pacs_orgs": 2522.0,
+    "party": 0.0,
+    "self": 1179.48,
+    "other": 475.0
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT POLITICAL AWARENESS COMMITTEE",
+     "amt": 1940.0
+    },
+    {
+     "n": "VERMONT-NEA FUND FOR CHILDREN & PUBLIC EDUCATION",
+     "amt": 582.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jonathan Gleason",
+   "office": "State Senate",
+   "district": null,
+   "committee": "GLEASON, JONATHAN",
+   "committee_id": "285442",
+   "party": "Republican",
+   "total": 3187.42,
+   "n_contrib": 8,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 833.32,
+    "party": 2204.1,
+    "self": 0.0,
+    "other": 150.0
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT SENATE REPUBLICAN PAC",
+     "amt": 1004.1
+    },
+    {
+     "n": "WINDSOR COUNTY REPUBLICAN COMMITTEE 2026",
+     "amt": 500.0
+    },
+    {
+     "n": "LUDLOW REPUBLICAN COMMITTEE",
+     "amt": 500.0
+    },
+    {
+     "n": "SHREWSBURY VT GOP",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Christopher Allen Neddo",
+   "office": "State Senate",
+   "district": null,
+   "committee": "NEDDO, CHRISTOPHER ALLEN",
+   "committee_id": "301405",
+   "party": null,
+   "total": 2229.22,
+   "n_contrib": 10,
+   "by_type": {
+    "individuals": 650.0,
+    "pacs_orgs": 500.0,
+    "party": 0.0,
+    "self": 984.22,
+    "other": 95.0
+   },
+   "top_groups": [
+    {
+     "n": "VILLAGE HOMES CORPORATION",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Rusty Earl Sage",
+   "office": "State Senate",
+   "district": null,
+   "committee": "SAGE, RUSTY EARL",
+   "committee_id": "301302",
+   "party": null,
+   "total": 2214.11,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 317.54,
+    "pacs_orgs": 0.0,
+    "party": 1696.57,
+    "self": 0.0,
+    "other": 200.0
+   },
+   "top_groups": [
+    {
+     "n": "VERNON REPUBLICAN TOWN COMMITTEE",
+     "amt": 1696.57
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Amy Danielle Moore",
+   "office": "State Senate",
+   "district": null,
+   "committee": "MOORE, AMY DANIELLE",
+   "committee_id": "301380",
+   "party": null,
+   "total": 2123.72,
+   "n_contrib": 7,
+   "by_type": {
+    "individuals": 1540.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 433.72,
+    "other": 150.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Andrea Treadway",
+   "office": "State Senate",
+   "district": null,
+   "committee": "TREADWAY, ANDREA",
+   "committee_id": "301260",
+   "party": null,
+   "total": 2010.17,
+   "n_contrib": 11,
+   "by_type": {
+    "individuals": 1060.25,
+    "pacs_orgs": 250.0,
+    "party": 0.0,
+    "self": 347.87,
+    "other": 352.05
+   },
+   "top_groups": [
+    {
+     "n": "WOODNOTCH FARMS, INC.",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Rubaina Anjum",
+   "office": "State Senate",
+   "district": null,
+   "committee": "ANJUM, RUBAINA",
+   "committee_id": "301259",
+   "party": null,
+   "total": 1645.0,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 1500.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 90.0,
+    "other": 55.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Robert Wayne Norris",
+   "office": "State Senate",
+   "district": null,
+   "committee": "NORRIS, ROBERT WAYNE",
+   "committee_id": "215392",
+   "party": "Republican",
+   "total": 1450.0,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 1150.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 300.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Lesley J Bienvenue",
+   "office": "State Senate",
+   "district": null,
+   "committee": "BIENVENUE, LESLEY J",
+   "committee_id": "300963",
+   "party": null,
+   "total": 908.23,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 908.23,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Donald Timothy Koch",
+   "office": "State Senate",
+   "district": null,
+   "committee": "KOCH, DONALD TIMOTHY",
+   "committee_id": "280671",
+   "party": "Republican",
+   "total": 10.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 10.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Steven P Heffernan",
+   "office": "State Senate",
+   "district": "ADD",
+   "committee": "HEFFERNAN, STEVEN P",
+   "committee_id": "282663",
+   "party": "Republican",
+   "total": 89575.8,
+   "n_contrib": 152,
+   "by_type": {
+    "individuals": 59637.16,
+    "pacs_orgs": 25724.2,
+    "party": 1669.4,
+    "self": 0.0,
+    "other": 2545.04
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT SENATE REPUBLICAN PAC",
+     "amt": 1669.4
+    },
+    {
+     "n": "MTN. AIR SYSTEMS",
+     "amt": 1000.0
+    },
+    {
+     "n": "DGH ENTERPRISES LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "CLARENDON & PITTSFORD RAILROAD CO.",
+     "amt": 1000.0
+    },
+    {
+     "n": "PHIL SCOTT FOR VERMONT",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Ruth Hardy",
+   "office": "State Senate",
+   "district": "ADD",
+   "committee": "HARDY, RUTH",
+   "committee_id": "151012",
+   "party": "Democratic",
+   "total": 43532.0,
+   "n_contrib": 337,
+   "by_type": {
+    "individuals": 25116.0,
+    "pacs_orgs": 4710.0,
+    "party": 2286.0,
+    "self": 700.0,
+    "other": 10720.0
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT DEMOCRATIC PARTY",
+     "amt": 2000.0
+    },
+    {
+     "n": "VERMONT FORWARD PAC",
+     "amt": 1250.0
+    },
+    {
+     "n": "NECRASON GROUP",
+     "amt": 500.0
+    },
+    {
+     "n": "ASSOCIATION OF VERMONT CREDIT UNIONS",
+     "amt": 400.0
+    },
+    {
+     "n": "ROCHESTER TOWN DEMOCRATIC COMMITTEE",
+     "amt": 286.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Steven P Heffernan",
+   "office": "State Senate",
+   "district": "ADD",
+   "committee": "HEFFERNAN, STEVEN P",
+   "committee_id": "282663",
+   "party": "Republican",
+   "total": 35.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 35.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Seth Bongartz",
+   "office": "State Senate",
+   "district": "BEN",
+   "committee": "BONGARTZ, SETH",
+   "committee_id": "285294",
+   "party": "Democratic",
+   "total": 23142.5,
+   "n_contrib": 77,
+   "by_type": {
+    "individuals": 14405.0,
+    "pacs_orgs": 3020.0,
+    "party": 0.0,
+    "self": 3500.0,
+    "other": 2217.5
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT REALTORS PAC",
+     "amt": 970.0
+    },
+    {
+     "n": "VERMONT ASSOCIATION FOR PUBLIC JUSTICE",
+     "amt": 350.0
+    },
+    {
+     "n": "CASELLA WASTE MANAGEMENT",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Robert Francis Plunkett",
+   "office": "State Senate",
+   "district": "BEN",
+   "committee": "PLUNKETT, ROBERT FRANCIS",
+   "committee_id": "285850",
+   "party": "Democratic",
+   "total": 22727.5,
+   "n_contrib": 80,
+   "by_type": {
+    "individuals": 15155.0,
+    "pacs_orgs": 2750.0,
+    "party": 2000.0,
+    "self": 780.0,
+    "other": 2042.5
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT DEMOCRATIC PARTY",
+     "amt": 2000.0
+    },
+    {
+     "n": "VERMONT POLITICAL AWARENESS COMMITTEE",
+     "amt": 500.0
+    },
+    {
+     "n": "ASSOCIATON OF VERMONT CREDIT UNIONS",
+     "amt": 400.0
+    },
+    {
+     "n": "VERMONT ASSOCIATION FOR PUBLIC JUSTICE",
+     "amt": 350.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Scott Lawrence Beck",
+   "office": "State Senate",
+   "district": "CAL",
+   "committee": "BECK, SCOTT LAWRENCE",
+   "committee_id": "156112",
+   "party": "Republican",
+   "total": 23650.32,
+   "n_contrib": 135,
+   "by_type": {
+    "individuals": 12956.27,
+    "pacs_orgs": 4490.0,
+    "party": 1422.0,
+    "self": 0.0,
+    "other": 4782.05
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT REALTORS PAC",
+     "amt": 1940.0
+    },
+    {
+     "n": "CALEDONIA COUNTY REPUBLICAN COMMITTEE",
+     "amt": 1422.0
+    },
+    {
+     "n": "GOOGLE CLIENT SERVICES, LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION POLITICAL ACCOUNT II",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Tanya Vyhovsky",
+   "office": "State Senate",
+   "district": "CHC",
+   "committee": "VYHOVSKY, TANYA",
+   "committee_id": "242606",
+   "party": "Progressive/Democratic",
+   "total": 26060.08,
+   "n_contrib": 164,
+   "by_type": {
+    "individuals": 16655.0,
+    "pacs_orgs": 6073.83,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 3331.25
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT STATE EMPLOYEES' ASSOCIATION - VERMONT POLITICAL AWARENESS COMMITTEE",
+     "amt": 1940.0
+    },
+    {
+     "n": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
+     "amt": 1940.0
+    },
+    {
+     "n": "COMMITTEE OF INTERNS AND RESIDENTS",
+     "amt": 500.0
+    },
+    {
+     "n": "VERMONT ASSOCIATION FOR PUBLIC JUSTICE",
+     "amt": 350.0
+    },
+    {
+     "n": "VERMONT STATE LABOR COUNCIL AFL-CIO COPE",
+     "amt": 110.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Martine Larocque Gulick",
+   "office": "State Senate",
+   "district": "CHC",
+   "committee": "GULICK, MARTINE LAROCQUE",
+   "committee_id": "138927",
+   "party": "Democratic",
+   "total": 21947.05,
+   "n_contrib": 116,
+   "by_type": {
+    "individuals": 13260.08,
+    "pacs_orgs": 4365.0,
+    "party": 0.0,
+    "self": 1940.0,
+    "other": 2381.97
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT NEA",
+     "amt": 1940.0
+    },
+    {
+     "n": "VERMONT POLITICAL AWARENESS COMMITTEE",
+     "amt": 1815.0
+    },
+    {
+     "n": "COMMITTEE OF INTERNS AND RESIDENTS",
+     "amt": 500.0
+    },
+    {
+     "n": "VT STATE LABOR COUNCIL AFL-CIO",
+     "amt": 110.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kesha Ram Hinsdale",
+   "office": "State Senate",
+   "district": "CHS",
+   "committee": "HINSDALE, KESHA RAM",
+   "committee_id": "183337",
+   "party": "Democratic",
+   "total": 35097.59,
+   "n_contrib": 267,
+   "by_type": {
+    "individuals": 22843.48,
+    "pacs_orgs": 7605.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 4649.11
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT REALTORS PAC",
+     "amt": 1940.0
+    },
+    {
+     "n": "THE PAC FOR AMERICA'S FUTURE",
+     "amt": 1940.0
+    },
+    {
+     "n": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION POLITICAL ACCOUNT II",
+     "amt": 300.0
+    },
+    {
+     "n": "POLITICALLY ACTIVE CONTRACTORS (PAC)",
+     "amt": 250.0
+    },
+    {
+     "n": "VERMONT STATE EMPLOYEES' ASSOCIATION - VERMONT POLITICAL AWARENESS COMMITTEE",
+     "amt": 125.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Thomas Ira Chittenden",
+   "office": "State Senate",
+   "district": "CHS",
+   "committee": "CHITTENDEN, THOMAS IRA",
+   "committee_id": "277602",
+   "party": null,
+   "total": 16443.2,
+   "n_contrib": 103,
+   "by_type": {
+    "individuals": 10137.5,
+    "pacs_orgs": 3300.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 3005.7
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT ASSOCIATION OF REALTORS",
+     "amt": 1940.0
+    },
+    {
+     "n": "EVERYTOWN FOR GUN SAFETY ACTION FUND",
+     "amt": 500.0
+    },
+    {
+     "n": "THE ASSOCIATED GENERAL CONTRACTORS",
+     "amt": 250.0
+    },
+    {
+     "n": "NEW ENGLAND CENTRAL RAILDROAD INC",
+     "amt": 250.0
+    },
+    {
+     "n": "VT STATE LABOR COUNCIL, AFL-CIO",
+     "amt": 110.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Russell H Ingalls",
+   "office": "State Senate",
+   "district": "ESX",
+   "committee": "INGALLS, RUSSELL H",
+   "committee_id": "194691",
+   "party": "Republican",
+   "total": 12423.55,
+   "n_contrib": 14,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 4323.0,
+    "party": 8000.0,
+    "self": 0.0,
+    "other": 100.55
+   },
+   "top_groups": [
+    {
+     "n": "ORLEANS COUNTY REPUBLICAN COMMITTEE",
+     "amt": 8000.0
+    },
+    {
+     "n": "VERMONT ASSOCIATION OF REALTORS PAC INC",
+     "amt": 1940.0
+    },
+    {
+     "n": "KIMTECK CORPORATION",
+     "amt": 333.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Patrick Michael Brennan",
+   "office": "State Senate",
+   "district": "GRI",
+   "committee": "BRENNAN, PATRICK MICHAEL",
+   "committee_id": "278916",
+   "party": "Republican",
+   "total": 71711.3,
+   "n_contrib": 131,
+   "by_type": {
+    "individuals": 55444.9,
+    "pacs_orgs": 10821.7,
+    "party": 2834.7,
+    "self": 0.0,
+    "other": 2610.0
+   },
+   "top_groups": [
+    {
+     "n": "VT ASSOC. OF REALTORS",
+     "amt": 1940.0
+    },
+    {
+     "n": "PMI US CORPORATE SERVICES",
+     "amt": 1500.0
+    },
+    {
+     "n": "VERMONT SENATE REPUBLICAN PAC",
+     "amt": 1334.7
+    },
+    {
+     "n": "GRAND ISLE REPUBLICAN COMMITTEE",
+     "amt": 1000.0
+    },
+    {
+     "n": "LKQ CORPORATION",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Richard A. Westman",
+   "office": "State Senate",
+   "district": "LAM",
+   "committee": "WESTMAN, RICHARD A.",
+   "committee_id": "34644",
+   "party": "Republican",
+   "total": 6734.4,
+   "n_contrib": 20,
+   "by_type": {
+    "individuals": 250.0,
+    "pacs_orgs": 4147.4,
+    "party": 0.0,
+    "self": 1639.3,
+    "other": 697.7
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT ASSOCIATION OF REALTORS",
+     "amt": 970.0
+    },
+    {
+     "n": "ADAM NECRASON GROUP",
+     "amt": 500.0
+    },
+    {
+     "n": "CLARENDON & PITTSFORD RAILROAD COMPANY",
+     "amt": 500.0
+    },
+    {
+     "n": "COMCAST FINANCIAL AGENCY CORPORATION",
+     "amt": 500.0
+    },
+    {
+     "n": "LKQ CORPORATION EMPLOYEE GOOD GOVERNMENT FUND",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "John Benson",
+   "office": "State Senate",
+   "district": "ORA",
+   "committee": "BENSON, JOHN",
+   "committee_id": "301229",
+   "party": null,
+   "total": 69879.38,
+   "n_contrib": 156,
+   "by_type": {
+    "individuals": 54298.63,
+    "pacs_orgs": 10395.0,
+    "party": 1344.7,
+    "self": 0.0,
+    "other": 3841.05
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT SENATE REPUBLICAN PAC",
+     "amt": 1344.7
+    },
+    {
+     "n": "ASSOCIATED GENERAL CONTRACTORS OF VERMONT",
+     "amt": 1000.0
+    },
+    {
+     "n": "VT ASSOCIATION OF REALTORS PAC",
+     "amt": 970.0
+    },
+    {
+     "n": "COLTON ENTERPRISES",
+     "amt": 530.0
+    },
+    {
+     "n": "CLARENDON & PITTSFORD RAILROAD CO",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "John S. Morley Iii",
+   "office": "State Senate",
+   "district": "ORL",
+   "committee": "MORLEY III, JOHN S.",
+   "committee_id": "301369",
+   "party": null,
+   "total": 10274.0,
+   "n_contrib": 18,
+   "by_type": {
+    "individuals": 2751.0,
+    "pacs_orgs": 3623.0,
+    "party": 3000.0,
+    "self": 500.0,
+    "other": 400.0
+   },
+   "top_groups": [
+    {
+     "n": "ORLEANS COUNTY REPUBLICAN COMMITTEE",
+     "amt": 3000.0
+    },
+    {
+     "n": "ALTRIA CLIENT SERVICES LLC",
+     "amt": 350.0
+    },
+    {
+     "n": "KIMTEK CORPORATION",
+     "amt": 333.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "David Hart Weeks",
+   "office": "State Senate",
+   "district": "RUT",
+   "committee": "WEEKS, DAVID HART",
+   "committee_id": "243451",
+   "party": "Republican",
+   "total": 13476.82,
+   "n_contrib": 37,
+   "by_type": {
+    "individuals": 3650.0,
+    "pacs_orgs": 6246.66,
+    "party": 2700.0,
+    "self": 0.0,
+    "other": 880.16
+   },
+   "top_groups": [
+    {
+     "n": "RUTLAND COUNTY REPUBLICAN COMMITTEE",
+     "amt": 2000.0
+    },
+    {
+     "n": "VT ASSOCIATION OF REALTORS",
+     "amt": 1940.0
+    },
+    {
+     "n": "NECRASON GROUP",
+     "amt": 500.0
+    },
+    {
+     "n": "SENATE GOP PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "PHIL SCOTT FOR VERMONT",
+     "amt": 416.66
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Brian Paul Collamore",
+   "office": "State Senate",
+   "district": "RUT",
+   "committee": "COLLAMORE, BRIAN PAUL",
+   "committee_id": "33",
+   "party": "Republican",
+   "total": 8626.66,
+   "n_contrib": 16,
+   "by_type": {
+    "individuals": 1300.0,
+    "pacs_orgs": 4276.66,
+    "party": 2900.0,
+    "self": 0.0,
+    "other": 150.0
+   },
+   "top_groups": [
+    {
+     "n": "RUTLAND COUNTY REPUBLICAN COMMITTEE",
+     "amt": 2200.0
+    },
+    {
+     "n": "VERMONT ASSOCIATION OF REALTORS",
+     "amt": 970.0
+    },
+    {
+     "n": "VERMONT SENATE REPUBLICAN PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "ASSOCIATION OF VT CREDIT UNIONS",
+     "amt": 400.0
+    },
+    {
+     "n": "ALRIA CLIENT SERVICES",
+     "amt": 350.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Terry K Williams",
+   "office": "State Senate",
+   "district": "RUT",
+   "committee": "WILLIAMS, TERRY K",
+   "committee_id": "301126",
+   "party": null,
+   "total": 7007.33,
+   "n_contrib": 21,
+   "by_type": {
+    "individuals": 1200.0,
+    "pacs_orgs": 2420.0,
+    "party": 2700.0,
+    "self": 0.0,
+    "other": 687.33
+   },
+   "top_groups": [
+    {
+     "n": "RUTLAND COUNTY REPUBLICAN COMMITTEE",
+     "amt": 2000.0
+    },
+    {
+     "n": "VERMONT REALTORS ASSN",
+     "amt": 970.0
+    },
+    {
+     "n": "VERMONT SENATE REPUBLICAN PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "VERMONT ASSOCIATION OF CREDIT UNIONS",
+     "amt": 400.0
+    },
+    {
+     "n": "VERMONT STRUCTURAL SLATE CO. INC",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Terry K Williams",
+   "office": "State Senate",
+   "district": "RUT",
+   "committee": "WILLIAMS, TERRY K",
+   "committee_id": "301126",
+   "party": null,
+   "total": 3870.0,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 1170.0,
+    "party": 2700.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RUTLAND COUNTY REPUBLICAN COMMITTEE",
+     "amt": 2000.0
+    },
+    {
+     "n": "VERMONT ASSOCIATION OF REALTORS PAC INC.",
+     "amt": 970.0
+    },
+    {
+     "n": "VERMONT SENATE REPUBLICAN PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "CASTLETON REPUBLICAN PARTY",
+     "amt": 200.0
+    },
+    {
+     "n": "CASELLA WASTE SYSTEMS",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Andrew Perchlik",
+   "office": "State Senate",
+   "district": "WAS",
+   "committee": "PERCHLIK, ANDREW",
+   "committee_id": "242233",
+   "party": "Democratic/Progressive",
+   "total": 10945.1,
+   "n_contrib": 26,
+   "by_type": {
+    "individuals": 2605.1,
+    "pacs_orgs": 4640.0,
+    "party": 0.0,
+    "self": 2400.0,
+    "other": 1300.0
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT_NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
+     "amt": 1940.0
+    },
+    {
+     "n": "VERMONT POLITICALAWARENESS COMMITTEE",
+     "amt": 1940.0
+    },
+    {
+     "n": "ASSOCIATION OF VT CREDIT UNIONS",
+     "amt": 400.0
+    },
+    {
+     "n": "VERMONT FORWARD PAC",
+     "amt": 250.0
+    },
+    {
+     "n": "VT STATE LABOR COUNCIL, AFL-CIO",
+     "amt": 110.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Anne Watson",
+   "office": "State Senate",
+   "district": "WAS",
+   "committee": "WATSON, ANNE",
+   "committee_id": "242516",
+   "party": "Democratic",
+   "total": 6578.0,
+   "n_contrib": 36,
+   "by_type": {
+    "individuals": 1200.0,
+    "pacs_orgs": 3450.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1928.0
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT-NEA FUND FOR CHILDREN & PUBLIC EDUCATION",
+     "amt": 1940.0
+    },
+    {
+     "n": "ASSOCIATOIN OF VERMONT CREDIT UNIONS",
+     "amt": 400.0
+    },
+    {
+     "n": "VERMONT STATE LABOR COUNCIL AFL-CIO COPE",
+     "amt": 110.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Ann E. Cummings",
+   "office": "State Senate",
+   "district": "WAS",
+   "committee": "CUMMINGS, ANN E.",
+   "committee_id": "17850",
+   "party": "Democratic",
+   "total": 1140.0,
+   "n_contrib": 12,
+   "by_type": {
+    "individuals": 300.0,
+    "pacs_orgs": 250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 590.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Wendy K Harrison",
+   "office": "State Senate",
+   "district": "WDH",
+   "committee": "HARRISON, WENDY K",
+   "committee_id": "242605",
+   "party": "Democratic",
+   "total": 2071.13,
+   "n_contrib": 18,
+   "by_type": {
+    "individuals": 400.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 1311.13,
+    "other": 360.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Nader Ahmed Hashim",
+   "office": "State Senate",
+   "district": "WDH",
+   "committee": "HASHIM, NADER AHMED",
+   "committee_id": "241273",
+   "party": "Democratic",
+   "total": 1700.0,
+   "n_contrib": 43,
+   "by_type": {
+    "individuals": 900.0,
+    "pacs_orgs": 750.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 50.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Joe Major",
+   "office": "State Senate",
+   "district": "WSR",
+   "committee": "MAJOR, JOE",
+   "committee_id": "280746",
+   "party": "Democratic",
+   "total": 13312.16,
+   "n_contrib": 44,
+   "by_type": {
+    "individuals": 8277.16,
+    "pacs_orgs": 3310.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1725.0
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT-NEA FOR CHILDREN & PUBLIC EDUCATION",
+     "amt": 1940.0
+    },
+    {
+     "n": "VERMONT ASSOCIATION OF REALTORS PAC INC",
+     "amt": 970.0
+    },
+    {
+     "n": "ASSOCIATION OF VERMONT CREDIT UNIONS",
+     "amt": 400.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Alison Clarkson",
+   "office": "State Senate",
+   "district": "WSR",
+   "committee": "CLARKSON, ALISON",
+   "committee_id": "66128",
+   "party": "Democratic",
+   "total": 50.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 50.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "John Thomas Stroup",
+   "office": "State House",
+   "district": null,
+   "committee": "STROUP, JOHN THOMAS",
+   "committee_id": "301284",
+   "party": null,
+   "total": 28605.24,
+   "n_contrib": 185,
+   "by_type": {
+    "individuals": 18790.0,
+    "pacs_orgs": 1969.24,
+    "party": 1107.0,
+    "self": 799.0,
+    "other": 5940.0
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT DEMOCRATIC PARTY",
+     "amt": 607.0
+    },
+    {
+     "n": "ADDISON COUNTY DEMOCRATIC PARTY COMMITTEE",
+     "amt": 500.0
+    },
+    {
+     "n": "VERMONT FORWARD PAC",
+     "amt": 250.0
+    },
+    {
+     "n": "SUE RAKOWSKI FOR COUNCIL",
+     "amt": 110.18
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Joseph D Luneau",
+   "office": "State House",
+   "district": null,
+   "committee": "LUNEAU, JOSEPH D",
+   "committee_id": "242888",
+   "party": "Republican",
+   "total": 28400.0,
+   "n_contrib": 57,
+   "by_type": {
+    "individuals": 12630.0,
+    "pacs_orgs": 14740.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1030.0
+   },
+   "top_groups": [
+    {
+     "n": "JPL HOLDINGS",
+     "amt": 1280.0
+    },
+    {
+     "n": "PMI US CORPORATE SERVICES",
+     "amt": 1200.0
+    },
+    {
+     "n": "STANISLAS PROPERTY SERVICES LLC",
+     "amt": 500.0
+    },
+    {
+     "n": "COMMON SENSE LEADERSHIP PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "DRIVEN MARKETING SOLUTIONS LLC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Mike Rice",
+   "office": "State House",
+   "district": null,
+   "committee": "RICE, MIKE",
+   "committee_id": "242298",
+   "party": "Democratic",
+   "total": 22928.0,
+   "n_contrib": 132,
+   "by_type": {
+    "individuals": 17565.0,
+    "pacs_orgs": 1500.0,
+    "party": 1300.0,
+    "self": 0.0,
+    "other": 2563.0
+   },
+   "top_groups": [
+    {
+     "n": "RUTLAND COUNTY DEMOCRATIC PARTY",
+     "amt": 1300.0
+    },
+    {
+     "n": "VERMONT FORWARD PAC",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jeff Haylon",
+   "office": "State House",
+   "district": null,
+   "committee": "HAYLON, JEFF",
+   "committee_id": "301270",
+   "party": null,
+   "total": 21508.44,
+   "n_contrib": 228,
+   "by_type": {
+    "individuals": 11220.0,
+    "pacs_orgs": 950.0,
+    "party": 2995.66,
+    "self": 1424.66,
+    "other": 4918.12
+   },
+   "top_groups": [
+    {
+     "n": "BRANDON DEMOCRATIC COMMITTEE",
+     "amt": 1695.66
+    },
+    {
+     "n": "RUTLAND COUNTY DEMOCRATIC PARTY",
+     "amt": 1300.0
+    },
+    {
+     "n": "BRANDON HARVEST GROUP",
+     "amt": 450.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Josie J Henry",
+   "office": "State House",
+   "district": null,
+   "committee": "HENRY, JOSIE J",
+   "committee_id": "301347",
+   "party": null,
+   "total": 20533.5,
+   "n_contrib": 34,
+   "by_type": {
+    "individuals": 12100.0,
+    "pacs_orgs": 1125.0,
+    "party": 6808.5,
+    "self": 0.0,
+    "other": 500.0
+   },
+   "top_groups": [
+    {
+     "n": "GRAND ISLE REPUBLICAN COMMITTEE",
+     "amt": 3000.0
+    },
+    {
+     "n": "MILTON REPUBLICAN PARTY",
+     "amt": 3000.0
+    },
+    {
+     "n": "VERMONT FEDERATION OF REPUBLICAN WOMEN",
+     "amt": 808.5
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Stephanie Frobel Mack",
+   "office": "State House",
+   "district": null,
+   "committee": "MACK, STEPHANIE FROBEL",
+   "committee_id": "301253",
+   "party": null,
+   "total": 19354.24,
+   "n_contrib": 75,
+   "by_type": {
+    "individuals": 16120.03,
+    "pacs_orgs": 1057.23,
+    "party": 733.0,
+    "self": 43.07,
+    "other": 1400.91
+   },
+   "top_groups": [
+    {
+     "n": "VT REP FEDERAL ELECTIONS COMMITTEE",
+     "amt": 515.0
+    },
+    {
+     "n": "ESSEX TOWN REPUBLICAN COMMITTE",
+     "amt": 400.0
+    },
+    {
+     "n": "VT FEDERATION OF REPUBLICAN WOMEN",
+     "amt": 333.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "E. Stuart Coleman",
+   "office": "State House",
+   "district": null,
+   "committee": "COLEMAN, E. STUART",
+   "committee_id": "301389",
+   "party": null,
+   "total": 16805.95,
+   "n_contrib": 49,
+   "by_type": {
+    "individuals": 13571.31,
+    "pacs_orgs": 0.0,
+    "party": 255.0,
+    "self": 0.0,
+    "other": 2979.64
+   },
+   "top_groups": [
+    {
+     "n": "WINDSOR COUNTY REPUBLICAN COMMITTEE 2026",
+     "amt": 255.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "David D Skinner",
+   "office": "State House",
+   "district": null,
+   "committee": "SKINNER, DAVID D",
+   "committee_id": "301326",
+   "party": null,
+   "total": 15872.0,
+   "n_contrib": 75,
+   "by_type": {
+    "individuals": 9857.0,
+    "pacs_orgs": 2811.0,
+    "party": 1200.0,
+    "self": 0.0,
+    "other": 2004.0
+   },
+   "top_groups": [
+    {
+     "n": "DUSTY PINE WOOD DESIGN LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "GRAND ISLE COUNTY DEMOCRATIC COMMITTEE",
+     "amt": 900.0
+    },
+    {
+     "n": "CHITTENDEN DEMOCRATIC COMM",
+     "amt": 300.0
+    },
+    {
+     "n": "VERMONT FORWARD PAC",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Julia Andrews",
+   "office": "State House",
+   "district": null,
+   "committee": "ANDREWS, JULIA",
+   "committee_id": "242594",
+   "party": "Democratic",
+   "total": 15143.0,
+   "n_contrib": 111,
+   "by_type": {
+    "individuals": 8730.0,
+    "pacs_orgs": 2013.0,
+    "party": 785.0,
+    "self": 0.0,
+    "other": 3615.0
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT NEA",
+     "amt": 903.0
+    },
+    {
+     "n": "VERMONT DEMOCRATIC PARTY",
+     "amt": 585.0
+    },
+    {
+     "n": "MILTON DEMOCRATIC COMMITTEE",
+     "amt": 200.0
+    },
+    {
+     "n": "VERMONT LABOR COUNCIL",
+     "amt": 110.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jared Duval",
+   "office": "State House",
+   "district": null,
+   "committee": "DUVAL, JARED",
+   "committee_id": "301275",
+   "party": null,
+   "total": 14934.21,
+   "n_contrib": 116,
+   "by_type": {
+    "individuals": 6068.0,
+    "pacs_orgs": 2359.7,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 6506.51
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT-NEA",
+     "amt": 1290.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Michael Allen Boutin",
+   "office": "State House",
+   "district": null,
+   "committee": "BOUTIN, MICHAEL ALLEN",
+   "committee_id": "301031",
+   "party": null,
+   "total": 14874.69,
+   "n_contrib": 52,
+   "by_type": {
+    "individuals": 6775.87,
+    "pacs_orgs": 3562.01,
+    "party": 2281.76,
+    "self": 700.0,
+    "other": 1555.05
+   },
+   "top_groups": [
+    {
+     "n": "BARRE CITY REPUBLICAN COMMITTEE",
+     "amt": 1781.76
+    },
+    {
+     "n": "PMI US CORPORATE SERVICES",
+     "amt": 1200.0
+    },
+    {
+     "n": "COMMON SENSE LEADERSHIP PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "WASHINGTON COUNTY REPUBLICAN COMMITTEE",
+     "amt": 500.0
+    },
+    {
+     "n": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Ariel Wood Bolles",
+   "office": "State House",
+   "district": null,
+   "committee": "BOLLES, ARIEL WOOD",
+   "committee_id": "301246",
+   "party": null,
+   "total": 14831.75,
+   "n_contrib": 179,
+   "by_type": {
+    "individuals": 5360.0,
+    "pacs_orgs": 2990.0,
+    "party": 1356.75,
+    "self": 0.0,
+    "other": 5125.0
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
+     "amt": 1290.0
+    },
+    {
+     "n": "ADDISON COUNTY DEMOCRATIC PARTY COMMITTEE",
+     "amt": 750.0
+    },
+    {
+     "n": "VERMONT DEMOCRATIC PARTY-FEDERAL",
+     "amt": 606.75
+    },
+    {
+     "n": "VERMONT PUBLIC INTEREST RESEARCH GROUP",
+     "amt": 500.0
+    },
+    {
+     "n": "VERMONT FORWARD PAC",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Amy Elizabeth Bielawski-Branch",
+   "office": "State House",
+   "district": null,
+   "committee": "BIELAWSKI-BRANCH, AMY ELIZABETH",
+   "committee_id": "301255",
+   "party": null,
+   "total": 13245.0,
+   "n_contrib": 72,
+   "by_type": {
+    "individuals": 8920.0,
+    "pacs_orgs": 500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 3825.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Matt Gile",
+   "office": "State House",
+   "district": null,
+   "committee": "GILE, MATT",
+   "committee_id": "301215",
+   "party": null,
+   "total": 13171.92,
+   "n_contrib": 245,
+   "by_type": {
+    "individuals": 7840.0,
+    "pacs_orgs": 2040.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 3291.92
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT-NEA FUND FOR CHILDREN & PUBLIC EDUCATION",
+     "amt": 1290.0
+    },
+    {
+     "n": "COMMITTEE OF INTERNS AND RESIDENTS",
+     "amt": 500.0
+    },
+    {
+     "n": "VERMONT POLITICAL AWARENESS COMMITTEE",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Dave M Hartnett",
+   "office": "State House",
+   "district": null,
+   "committee": "HARTNETT, DAVE M",
+   "committee_id": "301479",
+   "party": null,
+   "total": 13160.0,
+   "n_contrib": 35,
+   "by_type": {
+    "individuals": 8350.0,
+    "pacs_orgs": 1200.0,
+    "party": 0.0,
+    "self": 2500.0,
+    "other": 1110.0
+   },
+   "top_groups": [
+    {
+     "n": "ASSOCIATED GENERAL CONTRACTORS OF VERMONT",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Eric J Bach",
+   "office": "State House",
+   "district": null,
+   "committee": "BACH, ERIC J",
+   "committee_id": "301366",
+   "party": null,
+   "total": 11958.1,
+   "n_contrib": 69,
+   "by_type": {
+    "individuals": 8232.0,
+    "pacs_orgs": 250.0,
+    "party": 700.0,
+    "self": 500.1,
+    "other": 2276.0
+   },
+   "top_groups": [
+    {
+     "n": "CCDC (CALEDONIA COUNTY DEMOCRATIC COMMITTEE)",
+     "amt": 500.0
+    },
+    {
+     "n": "VERMONT FORWARD PAC",
+     "amt": 250.0
+    },
+    {
+     "n": "WASHINGTON COUNTY DEMOCRATIC COMMITTEE",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "John Gregory Tansey",
+   "office": "State House",
+   "district": null,
+   "committee": "TANSEY, JOHN GREGORY",
+   "committee_id": "301155",
+   "party": null,
+   "total": 11850.0,
+   "n_contrib": 44,
+   "by_type": {
+    "individuals": 6500.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 3600.0,
+    "other": 1750.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "David Tucker",
+   "office": "State House",
+   "district": null,
+   "committee": "TUCKER, DAVID",
+   "committee_id": "301244",
+   "party": null,
+   "total": 11841.02,
+   "n_contrib": 111,
+   "by_type": {
+    "individuals": 5800.0,
+    "pacs_orgs": 1255.0,
+    "party": 350.0,
+    "self": 530.8,
+    "other": 3905.22
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT-NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
+     "amt": 645.0
+    },
+    {
+     "n": "CALEDONIA COUNTY DEMOCRATIC COMMITTEE",
+     "amt": 350.0
+    },
+    {
+     "n": "VT STATE LABOR COUNCIL, AFL-CIO",
+     "amt": 110.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Audrey Grant",
+   "office": "State House",
+   "district": null,
+   "committee": "GRANT, AUDREY",
+   "committee_id": "301313",
+   "party": null,
+   "total": 11577.91,
+   "n_contrib": 238,
+   "by_type": {
+    "individuals": 4310.0,
+    "pacs_orgs": 2389.58,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 4378.33
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT NEA",
+     "amt": 903.0
+    },
+    {
+     "n": "CCDC (CALEDONIA COUNTY DEMOCRATIC COMMITTEE)",
+     "amt": 500.0
+    },
+    {
+     "n": "LGBTQ+ VICTORY FUND",
+     "amt": 400.0
+    },
+    {
+     "n": "VERMONT FORWARD PAC",
+     "amt": 250.0
+    },
+    {
+     "n": "VERMONT STATE LABOR COUNCIL AFL-CIO COPE",
+     "amt": 110.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Amanda Cochrane",
+   "office": "State House",
+   "district": null,
+   "committee": "COCHRANE, AMANDA",
+   "committee_id": "301352",
+   "party": null,
+   "total": 11518.0,
+   "n_contrib": 81,
+   "by_type": {
+    "individuals": 8020.0,
+    "pacs_orgs": 0.0,
+    "party": 400.0,
+    "self": 0.0,
+    "other": 3098.0
+   },
+   "top_groups": [
+    {
+     "n": "CALEDONIA COUNTY DEMOCRATIC COMMITTEE",
+     "amt": 400.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Aiden Boyd Otterman",
+   "office": "State House",
+   "district": null,
+   "committee": "OTTERMAN, AIDEN BOYD",
+   "committee_id": "301198",
+   "party": null,
+   "total": 11312.7,
+   "n_contrib": 123,
+   "by_type": {
+    "individuals": 6420.0,
+    "pacs_orgs": 1145.0,
+    "party": 700.0,
+    "self": 127.0,
+    "other": 2920.7
+   },
+   "top_groups": [
+    {
+     "n": "VT-NEA",
+     "amt": 645.0
+    },
+    {
+     "n": "CCDC (CALEDONIA COUNTY DEMOCRATIC COMMITTEE)",
+     "amt": 500.0
+    },
+    {
+     "n": "ORANGE CO DEMOCRATIC COMMITTEE",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jeffrey Peterson",
+   "office": "State House",
+   "district": null,
+   "committee": "PETERSON, JEFFREY",
+   "committee_id": "301141",
+   "party": null,
+   "total": 11015.5,
+   "n_contrib": 104,
+   "by_type": {
+    "individuals": 7565.0,
+    "pacs_orgs": 510.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 2940.5
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT STATE LABOR COUNCIL, AFL-CIO",
+     "amt": 110.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Phoebe Anne Tucker",
+   "office": "State House",
+   "district": null,
+   "committee": "TUCKER, PHOEBE ANNE",
+   "committee_id": "301150",
+   "party": null,
+   "total": 10955.33,
+   "n_contrib": 79,
+   "by_type": {
+    "individuals": 2815.66,
+    "pacs_orgs": 2400.0,
+    "party": 2040.0,
+    "self": 0.0,
+    "other": 3699.67
+   },
+   "top_groups": [
+    {
+     "n": "WINDSOR COUNTY DEMOCRATIC COMMITTEE",
+     "amt": 1540.0
+    },
+    {
+     "n": "VERMONT FORWARD PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "RUTLAND COUNTY DEMOCRATIC PARTY",
+     "amt": 500.0
+    },
+    {
+     "n": "SUSTAIN OUR FUTURE PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "VERMONT STATE LABOR COUNCIL AFL-CIO COPE",
+     "amt": 110.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Pam Mccarthy",
+   "office": "State House",
+   "district": null,
+   "committee": "MCCARTHY, PAM",
+   "committee_id": "301321",
+   "party": null,
+   "total": 10819.98,
+   "n_contrib": 130,
+   "by_type": {
+    "individuals": 6327.94,
+    "pacs_orgs": 500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 3992.04
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Emily Wheeler Reynolds",
+   "office": "State House",
+   "district": null,
+   "committee": "WHEELER REYNOLDS, EMILY",
+   "committee_id": "301344",
+   "party": null,
+   "total": 10548.22,
+   "n_contrib": 124,
+   "by_type": {
+    "individuals": 5440.0,
+    "pacs_orgs": 890.55,
+    "party": 200.0,
+    "self": 0.0,
+    "other": 4017.67
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT-NEA FUND FOR CHILDREN & PUBLIC EDUCATION",
+     "amt": 387.0
+    },
+    {
+     "n": "WASHINGTON COUNTY DEMOCRATIC COMMITTEE",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Thomas West",
+   "office": "State House",
+   "district": null,
+   "committee": "WEST, THOMAS",
+   "committee_id": "301248",
+   "party": null,
+   "total": 10521.5,
+   "n_contrib": 110,
+   "by_type": {
+    "individuals": 5515.0,
+    "pacs_orgs": 1500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 3506.5
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "William Kenneth Hoser",
+   "office": "State House",
+   "district": null,
+   "committee": "HOSER, WILLIAM KENNETH",
+   "committee_id": "301353",
+   "party": null,
+   "total": 10183.71,
+   "n_contrib": 36,
+   "by_type": {
+    "individuals": 5335.0,
+    "pacs_orgs": 1194.14,
+    "party": 2296.66,
+    "self": 0.0,
+    "other": 1357.91
+   },
+   "top_groups": [
+    {
+     "n": "WINDSOR COUNTY DEMOCRATIC COMMITTEE",
+     "amt": 1296.66
+    },
+    {
+     "n": "WINDHAM COUNTY DEMOCRATIC COMMITTEE",
+     "amt": 1000.0
+    },
+    {
+     "n": "VERMONT NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
+     "amt": 645.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jessica Christine Van Oort",
+   "office": "State House",
+   "district": null,
+   "committee": "VAN OORT, JESSICA CHRISTINE",
+   "committee_id": "301268",
+   "party": null,
+   "total": 10056.47,
+   "n_contrib": 101,
+   "by_type": {
+    "individuals": 5006.56,
+    "pacs_orgs": 500.0,
+    "party": 1300.0,
+    "self": 0.0,
+    "other": 3249.91
+   },
+   "top_groups": [
+    {
+     "n": "RUTLAND COUNTY DEMOCRATIC COMMITTEE",
+     "amt": 800.0
+    },
+    {
+     "n": "RUTLAND COUNTY DEMOCRATIC PARTY",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Tanya S Byker",
+   "office": "State House",
+   "district": null,
+   "committee": "BYKER, TANYA S",
+   "committee_id": "301292",
+   "party": null,
+   "total": 9743.1,
+   "n_contrib": 50,
+   "by_type": {
+    "individuals": 7420.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 545.04,
+    "other": 1778.06
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Zach Scheffler",
+   "office": "State House",
+   "district": null,
+   "committee": "SCHEFFLER, ZACH",
+   "committee_id": "280745",
+   "party": "Democratic",
+   "total": 9728.02,
+   "n_contrib": 108,
+   "by_type": {
+    "individuals": 4790.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 1000.0,
+    "other": 3938.02
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Adam Brewster Howard",
+   "office": "State House",
+   "district": null,
+   "committee": "HOWARD, ADAM BREWSTER",
+   "committee_id": "301506",
+   "party": null,
+   "total": 9634.73,
+   "n_contrib": 28,
+   "by_type": {
+    "individuals": 7637.27,
+    "pacs_orgs": 1281.66,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 715.8
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Sonya Spaulding",
+   "office": "State House",
+   "district": null,
+   "committee": "SPAULDING, SONYA",
+   "committee_id": "280215",
+   "party": null,
+   "total": 9492.5,
+   "n_contrib": 102,
+   "by_type": {
+    "individuals": 3013.0,
+    "pacs_orgs": 2263.0,
+    "party": 400.0,
+    "self": 0.0,
+    "other": 3816.5
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT-NEA FUND FOR CHILDREN & PUBLIC EDUCATION",
+     "amt": 903.0
+    },
+    {
+     "n": "VERMONT FORWARD PAC",
+     "amt": 250.0
+    },
+    {
+     "n": "WASHINGTON COUNTY DEMOCRATIC COMMITTEE",
+     "amt": 200.0
+    },
+    {
+     "n": "BARRE CITY DEMOCRATIC COMMITTEE",
+     "amt": 200.0
+    },
+    {
+     "n": "VERMONT STATE LABOR COUNCIL AFL-CIO COPE",
+     "amt": 110.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Robert W Stebbins",
+   "office": "State House",
+   "district": null,
+   "committee": "STEBBINS, ROBERT W",
+   "committee_id": "301271",
+   "party": null,
+   "total": 9161.46,
+   "n_contrib": 52,
+   "by_type": {
+    "individuals": 5815.0,
+    "pacs_orgs": 907.47,
+    "party": 0.0,
+    "self": 25.0,
+    "other": 2413.99
+   },
+   "top_groups": [
+    {
+     "n": "PHIL SCOTT FOR VERMONT",
+     "amt": 907.47
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Lauren Morando Rhim",
+   "office": "State House",
+   "district": null,
+   "committee": "RHIM, LAUREN MORANDO",
+   "committee_id": "301315",
+   "party": null,
+   "total": 9012.0,
+   "n_contrib": 49,
+   "by_type": {
+    "individuals": 6290.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 2722.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Aida Nielsen",
+   "office": "State House",
+   "district": null,
+   "committee": "NIELSEN, AIDA",
+   "committee_id": "301354",
+   "party": null,
+   "total": 8757.44,
+   "n_contrib": 25,
+   "by_type": {
+    "individuals": 700.0,
+    "pacs_orgs": 5607.44,
+    "party": 2150.0,
+    "self": 0.0,
+    "other": 300.0
+   },
+   "top_groups": [
+    {
+     "n": "BRANDON REPUBLICAN TOWN COMMITTEE",
+     "amt": 1200.0
+    },
+    {
+     "n": "RUTLAND COUNTY REPUBLICAN COMMITTEE",
+     "amt": 750.0
+    },
+    {
+     "n": "MILLER & KETCHAM FUNERAL HOME, INC",
+     "amt": 200.0
+    },
+    {
+     "n": "CASTLETON REPUBLICAN PARTY",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "John W Kingston",
+   "office": "State House",
+   "district": null,
+   "committee": "KINGSTON, JOHN W",
+   "committee_id": "301293",
+   "party": null,
+   "total": 8528.47,
+   "n_contrib": 12,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 1000.0,
+    "party": 0.0,
+    "self": 7428.47,
+    "other": 100.0
+   },
+   "top_groups": [
+    {
+     "n": "PHIL SCOTT FOR VERMONT",
+     "amt": 750.0
+    },
+    {
+     "n": "THE VERMONT CONSTRUCTION ASSOCIATION",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Diedre (\"Dee\") Gish",
+   "office": "State House",
+   "district": null,
+   "committee": "GISH, DIEDRE (\"DEE\")",
+   "committee_id": "301342",
+   "party": null,
+   "total": 8016.0,
+   "n_contrib": 69,
+   "by_type": {
+    "individuals": 5475.0,
+    "pacs_orgs": 150.0,
+    "party": 0.0,
+    "self": 110.0,
+    "other": 2281.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Anthony Wayne Micklus",
+   "office": "State House",
+   "district": null,
+   "committee": "MICKLUS, ANTHONY WAYNE",
+   "committee_id": "284146",
+   "party": "Republican",
+   "total": 7690.0,
+   "n_contrib": 13,
+   "by_type": {
+    "individuals": 1800.0,
+    "pacs_orgs": 2840.0,
+    "party": 3000.0,
+    "self": 0.0,
+    "other": 50.0
+   },
+   "top_groups": [
+    {
+     "n": "MILTON REPUBLICAN PARTY",
+     "amt": 3000.0
+    },
+    {
+     "n": "BOARD OF REALTORS POLITICAL ACTION COMMITTEE",
+     "amt": 1290.0
+    },
+    {
+     "n": "COMMON SENSE LEADERSHIP PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION POLITICAL ACCOUNT II",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jonathan E Hescock",
+   "office": "State House",
+   "district": null,
+   "committee": "HESCOCK, JONATHAN E",
+   "committee_id": "301191",
+   "party": null,
+   "total": 6922.55,
+   "n_contrib": 58,
+   "by_type": {
+    "individuals": 2789.55,
+    "pacs_orgs": 0.0,
+    "party": 1300.0,
+    "self": 300.0,
+    "other": 2533.0
+   },
+   "top_groups": [
+    {
+     "n": "RUTLAND COUNTY DEMOCRATIC COMMITTEE",
+     "amt": 800.0
+    },
+    {
+     "n": "RUTLAND COUNTY DEMOCRATIC PARTY",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Dylan Morse",
+   "office": "State House",
+   "district": null,
+   "committee": "MORSE, DYLAN",
+   "committee_id": "301291",
+   "party": null,
+   "total": 6846.7,
+   "n_contrib": 73,
+   "by_type": {
+    "individuals": 2517.3,
+    "pacs_orgs": 691.93,
+    "party": 0.0,
+    "self": 266.71,
+    "other": 3370.76
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Julie Anne Filiberti",
+   "office": "State House",
+   "district": null,
+   "committee": "FILIBERTI, JULIE ANNE",
+   "committee_id": "301355",
+   "party": null,
+   "total": 6630.71,
+   "n_contrib": 72,
+   "by_type": {
+    "individuals": 2333.0,
+    "pacs_orgs": 903.0,
+    "party": 1000.0,
+    "self": 104.69,
+    "other": 2290.02
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT DEMOCRATIC PARTY",
+     "amt": 1000.0
+    },
+    {
+     "n": "VERMONT NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
+     "amt": 903.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jeanne Albert",
+   "office": "State House",
+   "district": null,
+   "committee": "ALBERT, JEANNE",
+   "committee_id": "280546",
+   "party": "Democratic",
+   "total": 6578.0,
+   "n_contrib": 49,
+   "by_type": {
+    "individuals": 3850.0,
+    "pacs_orgs": 500.0,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 1728.0
+   },
+   "top_groups": [
+    {
+     "n": "ADDISON COUNTY DEMOCRATIC PARTY COMMITTEE",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Alanna C Ojibway",
+   "office": "State House",
+   "district": null,
+   "committee": "OJIBWAY, ALANNA C",
+   "committee_id": "301277",
+   "party": null,
+   "total": 6485.0,
+   "n_contrib": 63,
+   "by_type": {
+    "individuals": 4325.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 2160.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Daniel Quipp",
+   "office": "State House",
+   "district": null,
+   "committee": "QUIPP, DANIEL",
+   "committee_id": "301266",
+   "party": null,
+   "total": 6226.49,
+   "n_contrib": 61,
+   "by_type": {
+    "individuals": 2800.0,
+    "pacs_orgs": 208.73,
+    "party": 0.0,
+    "self": 620.0,
+    "other": 2597.76
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Susanna Guthmann Burnham",
+   "office": "State House",
+   "district": null,
+   "committee": "BURNHAM, SUSANNA GUTHMANN",
+   "committee_id": "301320",
+   "party": null,
+   "total": 6140.0,
+   "n_contrib": 30,
+   "by_type": {
+    "individuals": 3180.0,
+    "pacs_orgs": 160.0,
+    "party": 1800.0,
+    "self": 0.0,
+    "other": 1000.0
+   },
+   "top_groups": [
+    {
+     "n": "LAMOILLE COUNTY REPUBLICAN COMMITTEE",
+     "amt": 1300.0
+    },
+    {
+     "n": "WASHINGTON COUNTY REPUBLICAN COMMITTEE",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Caroline Bright",
+   "office": "State House",
+   "district": null,
+   "committee": "BRIGHT, CAROLINE",
+   "committee_id": "66529",
+   "party": "Democratic",
+   "total": 6064.89,
+   "n_contrib": 59,
+   "by_type": {
+    "individuals": 2435.0,
+    "pacs_orgs": 1903.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1726.89
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT-NEA FUND FOR CHILDREN & PUBLIC EDUCATION",
+     "amt": 903.0
+    },
+    {
+     "n": "ASSOCIATION OF PROFESSIONAL FLIGHT ATTENDANTS",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kelsey Pasteris",
+   "office": "State House",
+   "district": null,
+   "committee": "PASTERIS, KELSEY",
+   "committee_id": "301209",
+   "party": null,
+   "total": 5975.96,
+   "n_contrib": 49,
+   "by_type": {
+    "individuals": 3532.0,
+    "pacs_orgs": 250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 2193.96
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Katarina Lisaius",
+   "office": "State House",
+   "district": null,
+   "committee": "LISAIUS, KATARINA",
+   "committee_id": "301414",
+   "party": null,
+   "total": 5803.23,
+   "n_contrib": 46,
+   "by_type": {
+    "individuals": 3720.35,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 393.91,
+    "other": 1688.97
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Golrang Garofano",
+   "office": "State House",
+   "district": null,
+   "committee": "GAROFANO, GOLRANG",
+   "committee_id": "227279",
+   "party": "Democratic",
+   "total": 5692.59,
+   "n_contrib": 78,
+   "by_type": {
+    "individuals": 2177.0,
+    "pacs_orgs": 110.0,
+    "party": 400.0,
+    "self": 200.0,
+    "other": 2805.59
+   },
+   "top_groups": [
+    {
+     "n": "CHITTENDEN COUNTY DEMOCRATIC COMMITTEE",
+     "amt": 400.0
+    },
+    {
+     "n": "VT STATE LABOR COUNCIL AFL-CIO",
+     "amt": 110.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Sylvia Jensen",
+   "office": "State House",
+   "district": null,
+   "committee": "JENSEN, SYLVIA",
+   "committee_id": "301370",
+   "party": null,
+   "total": 5454.0,
+   "n_contrib": 28,
+   "by_type": {
+    "individuals": 1196.5,
+    "pacs_orgs": 1511.0,
+    "party": 500.0,
+    "self": 1000.0,
+    "other": 1246.5
+   },
+   "top_groups": [
+    {
+     "n": "GRAND ISLE COUNTY DEMOCRATIC COMMITTEE",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Thomas F Blakely",
+   "office": "State House",
+   "district": null,
+   "committee": "BLAKELY, THOMAS F",
+   "committee_id": "301235",
+   "party": null,
+   "total": 5422.3,
+   "n_contrib": 62,
+   "by_type": {
+    "individuals": 1001.4,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 2759.9,
+    "other": 1661.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Karen Nicole Dolan",
+   "office": "State House",
+   "district": null,
+   "committee": "DOLAN, KAREN NICOLE",
+   "committee_id": "183420",
+   "party": "Democratic",
+   "total": 5337.05,
+   "n_contrib": 35,
+   "by_type": {
+    "individuals": 560.0,
+    "pacs_orgs": 1753.0,
+    "party": 0.0,
+    "self": 1811.55,
+    "other": 1212.5
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT NEA- FUND FOR CHILDREN AND PUBLIC EDUCATION",
+     "amt": 903.0
+    },
+    {
+     "n": "EVERYTOWN FOR GUN SAFETY ACTION FUND",
+     "amt": 500.0
+    },
+    {
+     "n": "VT ASSOCIATION FOR PUBLIC JUSTICE",
+     "amt": 150.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Mary Elena Howard",
+   "office": "State House",
+   "district": null,
+   "committee": "HOWARD, MARY ELENA",
+   "committee_id": "300977",
+   "party": null,
+   "total": 5305.0,
+   "n_contrib": 64,
+   "by_type": {
+    "individuals": 2150.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 3155.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Nicholas Dilorenzo",
+   "office": "State House",
+   "district": null,
+   "committee": "DILORENZO, NICHOLAS",
+   "committee_id": "301195",
+   "party": null,
+   "total": 5234.72,
+   "n_contrib": 26,
+   "by_type": {
+    "individuals": 2820.25,
+    "pacs_orgs": 200.0,
+    "party": 1200.0,
+    "self": 0.0,
+    "other": 1014.47
+   },
+   "top_groups": [
+    {
+     "n": "ORANGE COUNTY REPUBLICAN COMMITTEE",
+     "amt": 1200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Eileen Dickinson",
+   "office": "State House",
+   "district": null,
+   "committee": "DICKINSON, EILEEN",
+   "committee_id": "32404",
+   "party": "Republican",
+   "total": 5230.0,
+   "n_contrib": 12,
+   "by_type": {
+    "individuals": 1540.0,
+    "pacs_orgs": 1950.0,
+    "party": 0.0,
+    "self": 1290.0,
+    "other": 450.0
+   },
+   "top_groups": [
+    {
+     "n": "COMMON SENSE LEADERSHIP PAC",
+     "amt": 1250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Doug W Wood",
+   "office": "State House",
+   "district": null,
+   "committee": "WOOD, DOUG W",
+   "committee_id": "194468",
+   "party": "Republican",
+   "total": 5092.92,
+   "n_contrib": 23,
+   "by_type": {
+    "individuals": 3094.68,
+    "pacs_orgs": 750.0,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 748.24
+   },
+   "top_groups": [
+    {
+     "n": "COLCHESTER REPUBLICAN TOWNCOMMITTEE",
+     "amt": 500.0
+    },
+    {
+     "n": "ASSOCIATED GENERAL CONTRACTORS",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Al Turkos",
+   "office": "State House",
+   "district": null,
+   "committee": "TURKOS, AL",
+   "committee_id": "301276",
+   "party": null,
+   "total": 5033.0,
+   "n_contrib": 32,
+   "by_type": {
+    "individuals": 3538.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1495.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Praneet Menon",
+   "office": "State House",
+   "district": null,
+   "committee": "MENON, PRANEET",
+   "committee_id": "301173",
+   "party": null,
+   "total": 5019.76,
+   "n_contrib": 13,
+   "by_type": {
+    "individuals": 208.2,
+    "pacs_orgs": 900.0,
+    "party": 1000.0,
+    "self": 2811.56,
+    "other": 100.0
+   },
+   "top_groups": [
+    {
+     "n": "ORLEANS COUNTY REPUBLICAN COMMITTEE",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Edward Waszazak",
+   "office": "State House",
+   "district": null,
+   "committee": "WASZAZAK, EDWARD",
+   "committee_id": "301439",
+   "party": null,
+   "total": 4924.0,
+   "n_contrib": 45,
+   "by_type": {
+    "individuals": 2136.0,
+    "pacs_orgs": 500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 2288.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Henry A Bonges",
+   "office": "State House",
+   "district": null,
+   "committee": "BONGES, HENRY A",
+   "committee_id": "301294",
+   "party": null,
+   "total": 4913.22,
+   "n_contrib": 42,
+   "by_type": {
+    "individuals": 950.0,
+    "pacs_orgs": 1360.0,
+    "party": 1100.0,
+    "self": 0.0,
+    "other": 1503.22
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT DEMOCRATIC PARTY",
+     "amt": 500.0
+    },
+    {
+     "n": "CHITTENDEN COUNTY DEMOCRATIC COMMITTEE",
+     "amt": 400.0
+    },
+    {
+     "n": "MILTON DEMOCRATIC COMMITTEE",
+     "amt": 200.0
+    },
+    {
+     "n": "VERMONT STATE LABOR COUNCIL AFL-CIO COPE",
+     "amt": 110.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Keith Andrew Billado",
+   "office": "State House",
+   "district": null,
+   "committee": "BILLADO, KEITH ANDREW",
+   "committee_id": "301340",
+   "party": null,
+   "total": 4910.47,
+   "n_contrib": 18,
+   "by_type": {
+    "individuals": 2120.0,
+    "pacs_orgs": 1740.0,
+    "party": 0.0,
+    "self": 568.0,
+    "other": 482.47
+   },
+   "top_groups": [
+    {
+     "n": "PHIL SCOTT FOR VERMONT",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Emery Mattheis",
+   "office": "State House",
+   "district": null,
+   "committee": "MATTHEIS, EMERY",
+   "committee_id": "301331",
+   "party": null,
+   "total": 4858.43,
+   "n_contrib": 30,
+   "by_type": {
+    "individuals": 2295.84,
+    "pacs_orgs": 1295.0,
+    "party": 400.0,
+    "self": 0.0,
+    "other": 867.59
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT-NEA",
+     "amt": 645.0
+    },
+    {
+     "n": "VERMONT PUBLIC INTEREST RESEARCH GROUP",
+     "amt": 500.0
+    },
+    {
+     "n": "ORANGE COUNTY DEMOCRATIC COMMITTEE",
+     "amt": 200.0
+    },
+    {
+     "n": "WASHINGTON COUNTY DEMOCRATIC COMM",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Suzanne Diana Kenyon",
+   "office": "State House",
+   "district": null,
+   "committee": "KENYON, SUZANNE DIANA",
+   "committee_id": "301343",
+   "party": null,
+   "total": 4848.04,
+   "n_contrib": 66,
+   "by_type": {
+    "individuals": 2015.0,
+    "pacs_orgs": 1387.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1446.04
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Karen Paul",
+   "office": "State House",
+   "district": null,
+   "committee": "PAUL, KAREN",
+   "committee_id": "273965",
+   "party": "Democratic",
+   "total": 4767.0,
+   "n_contrib": 37,
+   "by_type": {
+    "individuals": 2375.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 2392.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Thomas Clark Otterman",
+   "office": "State House",
+   "district": null,
+   "committee": "OTTERMAN, THOMAS CLARK",
+   "committee_id": "301317",
+   "party": null,
+   "total": 4563.43,
+   "n_contrib": 17,
+   "by_type": {
+    "individuals": 1455.8,
+    "pacs_orgs": 1532.63,
+    "party": 500.0,
+    "self": 500.0,
+    "other": 575.0
+   },
+   "top_groups": [
+    {
+     "n": "PHIL SCOTT FOR VERMONT",
+     "amt": 1282.63
+    },
+    {
+     "n": "ORANGE COUNTY REPUBLICAN COMMITTEE",
+     "amt": 500.0
+    },
+    {
+     "n": "THE ASSOCIATED GENERAL CONTRACTORS",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Brandolyn Bradley",
+   "office": "State House",
+   "district": null,
+   "committee": "BRADLEY, BRANDOLYN",
+   "committee_id": "301242",
+   "party": null,
+   "total": 4534.94,
+   "n_contrib": 49,
+   "by_type": {
+    "individuals": 3371.92,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1163.02
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Chris Lundberg",
+   "office": "State House",
+   "district": null,
+   "committee": "LUNDBERG, CHRIS",
+   "committee_id": "301310",
+   "party": null,
+   "total": 4480.0,
+   "n_contrib": 19,
+   "by_type": {
+    "individuals": 850.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 3005.0,
+    "other": 625.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Chanin Hill",
+   "office": "State House",
+   "district": null,
+   "committee": "HILL, CHANIN",
+   "committee_id": "280845",
+   "party": "Republican",
+   "total": 4266.02,
+   "n_contrib": 15,
+   "by_type": {
+    "individuals": 1291.02,
+    "pacs_orgs": 200.0,
+    "party": 800.0,
+    "self": 1600.0,
+    "other": 375.0
+   },
+   "top_groups": [
+    {
+     "n": "ADDISON COUNTY REPUBLICAN COMMITTEE",
+     "amt": 500.0
+    },
+    {
+     "n": "BRISTOL REPUBLICANS",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Lynn Marie Dike",
+   "office": "State House",
+   "district": null,
+   "committee": "DIKE, LYNN MARIE",
+   "committee_id": "250441",
+   "party": "Republican",
+   "total": 4112.03,
+   "n_contrib": 38,
+   "by_type": {
+    "individuals": 1353.0,
+    "pacs_orgs": 0.0,
+    "party": 1173.0,
+    "self": 0.0,
+    "other": 1586.03
+   },
+   "top_groups": [
+    {
+     "n": "ADDISON COUNTY REPUBLICAN COMMITTEE",
+     "amt": 500.0
+    },
+    {
+     "n": "VERMONT FEDERATION OF REPUBLICAN WOMEN",
+     "amt": 373.0
+    },
+    {
+     "n": "BRISTOL REPUBLICAN COMMITTEE",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Ali N Dieng",
+   "office": "State House",
+   "district": null,
+   "committee": "DIENG, ALI N",
+   "committee_id": "301346",
+   "party": null,
+   "total": 4040.0,
+   "n_contrib": 53,
+   "by_type": {
+    "individuals": 1730.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 250.0,
+    "other": 2060.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Bruce Post",
+   "office": "State House",
+   "district": null,
+   "committee": "POST, BRUCE",
+   "committee_id": "286122",
+   "party": "Republican",
+   "total": 4031.14,
+   "n_contrib": 13,
+   "by_type": {
+    "individuals": 1200.0,
+    "pacs_orgs": 750.0,
+    "party": 1700.0,
+    "self": 0.0,
+    "other": 381.14
+   },
+   "top_groups": [
+    {
+     "n": "ORANGE COUNTY REPUBLICAN COMMITTEE",
+     "amt": 1200.0
+    },
+    {
+     "n": "WINDSOR COUNTY REPUBLICAN COMMITTEE 2026",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Pelin Kohn",
+   "office": "State House",
+   "district": null,
+   "committee": "KOHN, PELIN",
+   "committee_id": "301265",
+   "party": null,
+   "total": 3940.0,
+   "n_contrib": 33,
+   "by_type": {
+    "individuals": 2440.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1500.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Deb Mayfield",
+   "office": "State House",
+   "district": null,
+   "committee": "MAYFIELD, DEB",
+   "committee_id": "301073",
+   "party": null,
+   "total": 3823.29,
+   "n_contrib": 30,
+   "by_type": {
+    "individuals": 1600.0,
+    "pacs_orgs": 1623.0,
+    "party": 400.0,
+    "self": 0.0,
+    "other": 200.29
+   },
+   "top_groups": [
+    {
+     "n": "PHIL SCOTT FOR VERMONT",
+     "amt": 1250.0
+    },
+    {
+     "n": "SHELBURNE REPUBLICAN COMMITTEE",
+     "amt": 400.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Cynthia R Laskevich",
+   "office": "State House",
+   "district": null,
+   "committee": "LASKEVICH, CYNTHIA R",
+   "committee_id": "259151",
+   "party": "Republican",
+   "total": 3720.88,
+   "n_contrib": 7,
+   "by_type": {
+    "individuals": 200.0,
+    "pacs_orgs": 2570.88,
+    "party": 950.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RUTLAND COUNTY REPUBLICAN COMMITTEE",
+     "amt": 750.0
+    },
+    {
+     "n": "CASTLETON REPUBLICAN PARTY",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Christopher Keyser",
+   "office": "State House",
+   "district": null,
+   "committee": "KEYSER, CHRISTOPHER",
+   "committee_id": "289794",
+   "party": "Republican/Progressive",
+   "total": 3680.0,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 2580.0,
+    "party": 0.0,
+    "self": 1000.0,
+    "other": 100.0
+   },
+   "top_groups": [
+    {
+     "n": "COMMON SENSE LEADERSHIP PAC",
+     "amt": 1290.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Heather Whitemore Young",
+   "office": "State House",
+   "district": null,
+   "committee": "YOUNG, HEATHER WHITEMORE",
+   "committee_id": "301406",
+   "party": null,
+   "total": 3676.35,
+   "n_contrib": 19,
+   "by_type": {
+    "individuals": 1250.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 1714.35,
+    "other": 712.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Steven Dolgin",
+   "office": "State House",
+   "district": null,
+   "committee": "DOLGIN, STEVEN",
+   "committee_id": "301312",
+   "party": null,
+   "total": 3637.93,
+   "n_contrib": 9,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 732.01,
+    "party": 812.0,
+    "self": 1893.92,
+    "other": 200.0
+   },
+   "top_groups": [
+    {
+     "n": "CALEDONIA COUNTY REPUBLICAN COMMITTEE",
+     "amt": 812.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Xavier Stevens",
+   "office": "State House",
+   "district": null,
+   "committee": "STEVENS, XAVIER",
+   "committee_id": "301228",
+   "party": null,
+   "total": 3583.83,
+   "n_contrib": 19,
+   "by_type": {
+    "individuals": 420.0,
+    "pacs_orgs": 1513.0,
+    "party": 0.0,
+    "self": 1500.0,
+    "other": 150.83
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT-NEA FUND FOR CHILDREN & PUBLIC EDUCATION",
+     "amt": 903.0
+    },
+    {
+     "n": "VT STATE LABOR COUNCIL, AFL-CIO",
+     "amt": 110.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Gregory Van Wilson",
+   "office": "State House",
+   "district": null,
+   "committee": "WILSON, GREGORY VAN",
+   "committee_id": "301501",
+   "party": null,
+   "total": 3540.0,
+   "n_contrib": 18,
+   "by_type": {
+    "individuals": 2275.0,
+    "pacs_orgs": 500.0,
+    "party": 200.0,
+    "self": 0.0,
+    "other": 565.0
+   },
+   "top_groups": [
+    {
+     "n": "ORANGE COUNTY DEMOCRATIC COMMITTEE",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Alford Edwin Clayton",
+   "office": "State House",
+   "district": null,
+   "committee": "CLAYTON, ALFORD EDWIN",
+   "committee_id": "301223",
+   "party": null,
+   "total": 3440.0,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 1750.0,
+    "pacs_orgs": 1690.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "AL CLAYTON CONSTRUCTION SERVICES LLC",
+     "amt": 1290.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Christopher Siliski",
+   "office": "State House",
+   "district": null,
+   "committee": "SILISKI, CHRISTOPHER",
+   "committee_id": "301516",
+   "party": null,
+   "total": 3406.82,
+   "n_contrib": 12,
+   "by_type": {
+    "individuals": 200.0,
+    "pacs_orgs": 1303.0,
+    "party": 1300.0,
+    "self": 0.0,
+    "other": 603.82
+   },
+   "top_groups": [
+    {
+     "n": "RUTLAND COUNTY DEMOCRATIC PARTY",
+     "amt": 1300.0
+    },
+    {
+     "n": "VERMONT NEA",
+     "amt": 903.0
+    },
+    {
+     "n": "RUTLAND CITY DEM. COMMITTEE",
+     "amt": 400.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Anna Lois Wilson",
+   "office": "State House",
+   "district": null,
+   "committee": "WILSON, ANNA LOIS",
+   "committee_id": "301296",
+   "party": null,
+   "total": 3383.0,
+   "n_contrib": 13,
+   "by_type": {
+    "individuals": 1150.0,
+    "pacs_orgs": 0.0,
+    "party": 833.0,
+    "self": 1100.0,
+    "other": 300.0
+   },
+   "top_groups": [
+    {
+     "n": "ADDISON COUNTY REPUBLICAN COMMITTEE",
+     "amt": 500.0
+    },
+    {
+     "n": "VERMONT FEDERATION OF REPUBLICAN WOMEN",
+     "amt": 333.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Randy Gray",
+   "office": "State House",
+   "district": null,
+   "committee": "GRAY, RANDY",
+   "committee_id": "218027",
+   "party": null,
+   "total": 3350.0,
+   "n_contrib": 17,
+   "by_type": {
+    "individuals": 1790.0,
+    "pacs_orgs": 250.0,
+    "party": 740.0,
+    "self": 0.0,
+    "other": 570.0
+   },
+   "top_groups": [
+    {
+     "n": "SPRINGFIELD VT REPUBLICANS",
+     "amt": 440.0
+    },
+    {
+     "n": "WINDSOR COUNTY REPUBLICAN COMMITTEE 2026",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Rebecca Pitre",
+   "office": "State House",
+   "district": null,
+   "committee": "PITRE, REBECCA",
+   "committee_id": "243377",
+   "party": "Republican",
+   "total": 3335.0,
+   "n_contrib": 25,
+   "by_type": {
+    "individuals": 1435.0,
+    "pacs_orgs": 0.0,
+    "party": 555.0,
+    "self": 220.0,
+    "other": 1125.0
+   },
+   "top_groups": [
+    {
+     "n": "VT FEDERATION OF REPUBLICAN WOMEN",
+     "amt": 555.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Mike Roy",
+   "office": "State House",
+   "district": null,
+   "committee": "ROY, MIKE",
+   "committee_id": "301329",
+   "party": null,
+   "total": 3275.0,
+   "n_contrib": 25,
+   "by_type": {
+    "individuals": 2150.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1125.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Genevieve K Duchesneau",
+   "office": "State House",
+   "district": null,
+   "committee": "DUCHESNEAU, GENEVIEVE K",
+   "committee_id": "301308",
+   "party": null,
+   "total": 3075.55,
+   "n_contrib": 30,
+   "by_type": {
+    "individuals": 575.0,
+    "pacs_orgs": 200.0,
+    "party": 1300.0,
+    "self": 225.0,
+    "other": 775.55
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT DEMOCRATIC PARTY",
+     "amt": 800.0
+    },
+    {
+     "n": "RUTLAND COUNTY DEMOCRATIC PARTY",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Benjamin John Bosley",
+   "office": "State House",
+   "district": null,
+   "committee": "BOSLEY, BENJAMIN JOHN",
+   "committee_id": "301474",
+   "party": null,
+   "total": 3033.68,
+   "n_contrib": 10,
+   "by_type": {
+    "individuals": 1450.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 1200.0,
+    "other": 383.68
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Pearl Beckage",
+   "office": "State House",
+   "district": null,
+   "committee": "BECKAGE, PEARL",
+   "committee_id": "301395",
+   "party": null,
+   "total": 2956.3,
+   "n_contrib": 27,
+   "by_type": {
+    "individuals": 800.0,
+    "pacs_orgs": 0.0,
+    "party": 873.0,
+    "self": 165.8,
+    "other": 1117.5
+   },
+   "top_groups": [
+    {
+     "n": "ESSEX TOWN REPUBLICAN COMMITTEE",
+     "amt": 500.0
+    },
+    {
+     "n": "VT FEDERATION OF REPUBLICAN WOMEN",
+     "amt": 373.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Trang Thu Do",
+   "office": "State House",
+   "district": null,
+   "committee": "DO, TRANG THU",
+   "committee_id": "301448",
+   "party": null,
+   "total": 2944.5,
+   "n_contrib": 43,
+   "by_type": {
+    "individuals": 555.0,
+    "pacs_orgs": 1145.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1244.5
+   },
+   "top_groups": [
+    {
+     "n": "VT-NEA",
+     "amt": 645.0
+    },
+    {
+     "n": "CARTER FOR CITY COUNCIL",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "John \"Jack\" Brigham",
+   "office": "State House",
+   "district": null,
+   "committee": "BRIGHAM, JOHN \"JACK\"",
+   "committee_id": "301397",
+   "party": null,
+   "total": 2850.0,
+   "n_contrib": 9,
+   "by_type": {
+    "individuals": 450.0,
+    "pacs_orgs": 2000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 400.0
+   },
+   "top_groups": [
+    {
+     "n": "PMI US CORPORATE SERVICES",
+     "amt": 1200.0
+    },
+    {
+     "n": "COMMON SENSE LEADERSHIP PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Lance Mills",
+   "office": "State House",
+   "district": null,
+   "committee": "MILLS, LANCE",
+   "committee_id": "243309",
+   "party": "Democratic",
+   "total": 2800.0,
+   "n_contrib": 13,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 1900.0,
+    "party": 200.0,
+    "self": 0.0,
+    "other": 700.0
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT-NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
+     "amt": 1290.0
+    },
+    {
+     "n": "ORANGE COUNTY DEMOCRATIC COMMITTEE",
+     "amt": 200.0
+    },
+    {
+     "n": "VT STATE LABOR COUNCIL, AFL-CIO",
+     "amt": 110.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "James R Lipinski",
+   "office": "State House",
+   "district": null,
+   "committee": "LIPINSKI, JAMES R",
+   "committee_id": "301311",
+   "party": null,
+   "total": 2766.38,
+   "n_contrib": 17,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 1145.0,
+    "party": 1009.7,
+    "self": 225.0,
+    "other": 386.68
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT DEMOCRATIC PARTY",
+     "amt": 679.7
+    },
+    {
+     "n": "VERMONT-NEA FUND FOR CHILDREN & PUBLIC EDUCATION",
+     "amt": 645.0
+    },
+    {
+     "n": "LAMOILLE COUNTY DEMOCRATIC COMMITTEE",
+     "amt": 330.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Lynn Smith",
+   "office": "State House",
+   "district": null,
+   "committee": "SMITH, LYNN",
+   "committee_id": "284035",
+   "party": "Republican",
+   "total": 2612.5,
+   "n_contrib": 11,
+   "by_type": {
+    "individuals": 1600.0,
+    "pacs_orgs": 200.0,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 312.5
+   },
+   "top_groups": [
+    {
+     "n": "ESSEX TOWN REPUBLICAN PARTY",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Adelbert Allen Thompson",
+   "office": "State House",
+   "district": null,
+   "committee": "THOMPSON, ADELBERT ALLEN",
+   "committee_id": "286201",
+   "party": "Republican",
+   "total": 2600.0,
+   "n_contrib": 10,
+   "by_type": {
+    "individuals": 1750.0,
+    "pacs_orgs": 0.0,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 350.0
+   },
+   "top_groups": [
+    {
+     "n": "ADDISON COUNTY REPUBLICAN COMMITTEE",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kevin P Doering",
+   "office": "State House",
+   "district": null,
+   "committee": "DOERING, KEVIN P",
+   "committee_id": "301390",
+   "party": null,
+   "total": 2581.5,
+   "n_contrib": 17,
+   "by_type": {
+    "individuals": 1540.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1041.5
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Woodman Page",
+   "office": "State House",
+   "district": null,
+   "committee": "PAGE, WOODMAN",
+   "committee_id": "166834",
+   "party": "Republican",
+   "total": 2550.0,
+   "n_contrib": 7,
+   "by_type": {
+    "individuals": 600.0,
+    "pacs_orgs": 900.0,
+    "party": 1000.0,
+    "self": 0.0,
+    "other": 50.0
+   },
+   "top_groups": [
+    {
+     "n": "ORLEANS COUNTY REPUBLICAN COMMITTEE",
+     "amt": 1000.0
+    },
+    {
+     "n": "COMMON SENSE LEADERSHIP PAC",
+     "amt": 900.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jean Ray",
+   "office": "State House",
+   "district": null,
+   "committee": "RAY, JEAN",
+   "committee_id": "302556",
+   "party": null,
+   "total": 2455.0,
+   "n_contrib": 11,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 1700.0,
+    "self": 200.0,
+    "other": 555.0
+   },
+   "top_groups": [
+    {
+     "n": "RUTLAND COUNTY DEMOCRATIC PARTY",
+     "amt": 1300.0
+    },
+    {
+     "n": "RUTLAND CITY DEMOCRATIC COMMITTEE",
+     "amt": 400.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Mark Darren Yuengling",
+   "office": "State House",
+   "district": null,
+   "committee": "YUENGLING, MARK DARREN",
+   "committee_id": "280817",
+   "party": null,
+   "total": 2450.66,
+   "n_contrib": 17,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 895.0,
+    "party": 256.66,
+    "self": 498.0,
+    "other": 801.0
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT NEA",
+     "amt": 645.0
+    },
+    {
+     "n": "WINDSOR COUNTY DEMOCRATIC COMMITTEE",
+     "amt": 256.66
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Alex R Thibault",
+   "office": "State House",
+   "district": null,
+   "committee": "THIBAULT, ALEX R",
+   "committee_id": "301400",
+   "party": null,
+   "total": 2450.0,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 1000.0,
+    "pacs_orgs": 750.0,
+    "party": 500.0,
+    "self": 200.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "COLCHESTER REPUBLICANS TOWN COMMITTE",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Joseph Baker",
+   "office": "State House",
+   "district": null,
+   "committee": "BAKER, JOSEPH",
+   "committee_id": "296131",
+   "party": "Republican",
+   "total": 2366.11,
+   "n_contrib": 12,
+   "by_type": {
+    "individuals": 1175.0,
+    "pacs_orgs": 0.0,
+    "party": 684.0,
+    "self": 0.0,
+    "other": 507.11
+   },
+   "top_groups": [
+    {
+     "n": "ADDISON COUNTY REPUBLICAN COMMITTEE",
+     "amt": 684.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Dennis R Labounty",
+   "office": "State House",
+   "district": null,
+   "committee": "LABOUNTY, DENNIS R",
+   "committee_id": "150543",
+   "party": "Democratic",
+   "total": 2263.19,
+   "n_contrib": 7,
+   "by_type": {
+    "individuals": 418.64,
+    "pacs_orgs": 1290.0,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 54.55
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT-NEA FUND FOR CHILDREN & PUBLIC EDUCATION",
+     "amt": 1290.0
+    },
+    {
+     "n": "CCDC (CALEDONIA COUNTY DEMOCRATIC COMMITTEE)",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Susan Kristine Culp",
+   "office": "State House",
+   "district": null,
+   "committee": "CULP, SUSAN KRISTINE",
+   "committee_id": "301432",
+   "party": null,
+   "total": 2166.42,
+   "n_contrib": 15,
+   "by_type": {
+    "individuals": 1103.42,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 500.0,
+    "other": 563.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Michael Laddie Kane",
+   "office": "State House",
+   "district": null,
+   "committee": "KANE, MICHAEL LADDIE",
+   "committee_id": "301217",
+   "party": null,
+   "total": 2087.28,
+   "n_contrib": 36,
+   "by_type": {
+    "individuals": 350.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 366.28,
+    "other": 1371.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Malcolm Teale",
+   "office": "State House",
+   "district": null,
+   "committee": "TEALE, MALCOLM",
+   "committee_id": "295490",
+   "party": "Republican",
+   "total": 1975.0,
+   "n_contrib": 8,
+   "by_type": {
+    "individuals": 175.0,
+    "pacs_orgs": 150.0,
+    "party": 1300.0,
+    "self": 0.0,
+    "other": 350.0
+   },
+   "top_groups": [
+    {
+     "n": "LAMOILLE COUNTY REPUBLICAN COMMITTEE",
+     "amt": 1300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Adriel Jubilee Mcgill",
+   "office": "State House",
+   "district": null,
+   "committee": "MCGILL, ADRIEL JUBILEE",
+   "committee_id": "301096",
+   "party": null,
+   "total": 1881.6,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 350.0,
+    "pacs_orgs": 1531.6,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT-NEA FUND FOR CHILDREN & PUBLIC EDUCATION",
+     "amt": 645.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Stephen W. Webster",
+   "office": "State House",
+   "district": null,
+   "committee": "WEBSTER, STEPHEN W.",
+   "committee_id": "151901",
+   "party": "Republican",
+   "total": 1821.64,
+   "n_contrib": 10,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 1500.0,
+    "party": 0.0,
+    "self": 101.64,
+    "other": 220.0
+   },
+   "top_groups": [
+    {
+     "n": "ASSOCIATED GENERAL CONTRACTORS OF VERMONT, INC.",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Elizabeth Louise Allen-Pennebaker",
+   "office": "State House",
+   "district": null,
+   "committee": "ALLEN-PENNEBAKER, ELIZABETH LOUISE",
+   "committee_id": "301503",
+   "party": null,
+   "total": 1767.76,
+   "n_contrib": 15,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 1767.76,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "William Paul Canfield",
+   "office": "State House",
+   "district": null,
+   "committee": "CANFIELD, WILLIAM PAUL",
+   "committee_id": "21457",
+   "party": "Republican",
+   "total": 1740.0,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 1640.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 100.0
+   },
+   "top_groups": [
+    {
+     "n": "ALTRIA CLIENT SERVICES LLC",
+     "amt": 200.0
+    },
+    {
+     "n": "CASELLA WASTE SYSTEMS INC.",
+     "amt": 150.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Natalie Cashen",
+   "office": "State House",
+   "district": null,
+   "committee": "CASHEN, NATALIE",
+   "committee_id": "301383",
+   "party": null,
+   "total": 1706.55,
+   "n_contrib": 11,
+   "by_type": {
+    "individuals": 350.0,
+    "pacs_orgs": 500.0,
+    "party": 600.0,
+    "self": 0.0,
+    "other": 256.55
+   },
+   "top_groups": [
+    {
+     "n": "CHITTENDEN COUNTY DEMOCRATIC COMMITTEE",
+     "amt": 400.0
+    },
+    {
+     "n": "MILTON DEMOCRATIC COMMITTEE",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Erik Randy Lavallee",
+   "office": "State House",
+   "district": null,
+   "committee": "LAVALLEE, ERIK RANDY",
+   "committee_id": "301426",
+   "party": null,
+   "total": 1662.0,
+   "n_contrib": 9,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 450.0,
+    "party": 812.0,
+    "self": 0.0,
+    "other": 400.0
+   },
+   "top_groups": [
+    {
+     "n": "CALEDONIA COUNTY REPUBLICAN COMMITTEE",
+     "amt": 812.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Michael Fernandez",
+   "office": "State House",
+   "district": null,
+   "committee": "FERNANDEZ, MICHAEL",
+   "committee_id": "301486",
+   "party": null,
+   "total": 1598.47,
+   "n_contrib": 10,
+   "by_type": {
+    "individuals": 1108.47,
+    "pacs_orgs": 200.0,
+    "party": 0.0,
+    "self": 120.0,
+    "other": 170.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Ian Goodnow",
+   "office": "State House",
+   "district": null,
+   "committee": "GOODNOW, IAN",
+   "committee_id": "280508",
+   "party": "Democratic",
+   "total": 1480.0,
+   "n_contrib": 15,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 650.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 830.0
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT ASSOC. FOR PUBLIC JUSTICE",
+     "amt": 150.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Lance Ryan",
+   "office": "State House",
+   "district": null,
+   "committee": "RYAN, LANCE",
+   "committee_id": "301399",
+   "party": null,
+   "total": 1479.53,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 1229.53,
+    "pacs_orgs": 250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "THE ASSOCIATED GENERAL CONTRACTORS",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Melissa Battah",
+   "office": "State House",
+   "district": null,
+   "committee": "BATTAH, MELISSA",
+   "committee_id": "242852",
+   "party": "Democratic",
+   "total": 1425.15,
+   "n_contrib": 12,
+   "by_type": {
+    "individuals": 200.0,
+    "pacs_orgs": 387.0,
+    "party": 400.0,
+    "self": 0.0,
+    "other": 438.15
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT-NEA FUND FOR CHILDREN & PUBLIC EDUCATION",
+     "amt": 387.0
+    },
+    {
+     "n": "WASHINGTON COUNTY DEMOCRATIC COMMITTEE",
+     "amt": 200.0
+    },
+    {
+     "n": "BARRE TOWN DEMOCRATIC COMMITTEE",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Michael Jonathan White",
+   "office": "State House",
+   "district": null,
+   "committee": "WHITE, MICHAEL JONATHAN",
+   "committee_id": "301358",
+   "party": null,
+   "total": 1379.43,
+   "n_contrib": 12,
+   "by_type": {
+    "individuals": 350.0,
+    "pacs_orgs": 0.0,
+    "party": 400.0,
+    "self": 252.43,
+    "other": 377.0
+   },
+   "top_groups": [
+    {
+     "n": "WINDSOR COUNTY REPUBLICAN COMMITTEE",
+     "amt": 400.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Adam Karl Franz",
+   "office": "State House",
+   "district": null,
+   "committee": "FRANZ, ADAM KARL",
+   "committee_id": "301334",
+   "party": null,
+   "total": 1360.0,
+   "n_contrib": 15,
+   "by_type": {
+    "individuals": 380.0,
+    "pacs_orgs": 410.0,
+    "party": 0.0,
+    "self": 100.0,
+    "other": 470.0
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT STATE LABOR COUNCIL AFL-CIO COPE",
+     "amt": 110.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Lori Houghton",
+   "office": "State House",
+   "district": null,
+   "committee": "HOUGHTON, LORI",
+   "committee_id": "301106",
+   "party": null,
+   "total": 1312.5,
+   "n_contrib": 19,
+   "by_type": {
+    "individuals": 325.0,
+    "pacs_orgs": 200.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 787.5
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Mitchel Scott Cypes",
+   "office": "State House",
+   "district": null,
+   "committee": "CYPES, MITCHEL SCOTT",
+   "committee_id": "301510",
+   "party": null,
+   "total": 1292.0,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 500.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 502.0,
+    "other": 290.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Chris Brown",
+   "office": "State House",
+   "district": null,
+   "committee": "BROWN, CHRIS",
+   "committee_id": "301362",
+   "party": null,
+   "total": 1290.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 1290.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Deborah Jo Nevil",
+   "office": "State House",
+   "district": null,
+   "committee": "NEVIL, DEBORAH JO",
+   "committee_id": "301417",
+   "party": null,
+   "total": 1280.0,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 205.0,
+    "pacs_orgs": 825.0,
+    "party": 150.0,
+    "self": 0.0,
+    "other": 100.0
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT NEA",
+     "amt": 645.0
+    },
+    {
+     "n": "LAMOILLE COUNTY DEMOCRTIC COMMITTEE",
+     "amt": 180.0
+    },
+    {
+     "n": "LAMOILLE COUNTY DEMOCRATIC COMMITTEE",
+     "amt": 150.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jason Patrick Thompson",
+   "office": "State House",
+   "district": null,
+   "committee": "THOMPSON, JASON PATRICK",
+   "committee_id": "301519",
+   "party": null,
+   "total": 1200.0,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 1000.0,
+    "self": 0.0,
+    "other": 200.0
+   },
+   "top_groups": [
+    {
+     "n": "LAMOILLE COUNTY REPUBLICANS",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Heather C Chase",
+   "office": "State House",
+   "district": null,
+   "committee": "CHASE, HEATHER C",
+   "committee_id": "242892",
+   "party": "Democratic",
+   "total": 1002.12,
+   "n_contrib": 13,
+   "by_type": {
+    "individuals": 1000.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 2.12
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Richard Paul Thomas",
+   "office": "State House",
+   "district": null,
+   "committee": "THOMAS, RICHARD PAUL",
+   "committee_id": "301496",
+   "party": null,
+   "total": 963.06,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 921.87,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 21.19,
+    "other": 20.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Marsha Cassel",
+   "office": "State House",
+   "district": null,
+   "committee": "CASSEL, MARSHA",
+   "committee_id": "301423",
+   "party": null,
+   "total": 900.0,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 400.0,
+    "pacs_orgs": 0.0,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RUTLAND COUNTY DEMOCRATS",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Devin G. Brennan",
+   "office": "State House",
+   "district": null,
+   "committee": "BRENNAN, DEVIN G.",
+   "committee_id": "301350",
+   "party": null,
+   "total": 773.85,
+   "n_contrib": 10,
+   "by_type": {
+    "individuals": 118.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 200.0,
+    "other": 455.85
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Kyle Hansen",
+   "office": "State House",
+   "district": null,
+   "committee": "HANSEN, KYLE",
+   "committee_id": "301444",
+   "party": null,
+   "total": 689.22,
+   "n_contrib": 7,
+   "by_type": {
+    "individuals": 134.22,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 535.0,
+    "other": 20.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Ian Garth Diamondstone",
+   "office": "State House",
+   "district": null,
+   "committee": "DIAMONDSTONE, IAN GARTH",
+   "committee_id": "301498",
+   "party": null,
+   "total": 660.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 660.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Matthew Parker Towle",
+   "office": "State House",
+   "district": null,
+   "committee": "TOWLE, MATTHEW PARKER",
+   "committee_id": "301335",
+   "party": null,
+   "total": 600.0,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 500.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 100.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "James Robert Coleman",
+   "office": "State House",
+   "district": null,
+   "committee": "COLEMAN, JAMES ROBERT",
+   "committee_id": "301361",
+   "party": null,
+   "total": 551.0,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 500.0,
+    "other": 51.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Leon Johnson",
+   "office": "State House",
+   "district": null,
+   "committee": "JOHNSON, LEON",
+   "committee_id": "301393",
+   "party": null,
+   "total": 500.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 500.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "David M Jacobs",
+   "office": "State House",
+   "district": null,
+   "committee": "JACOBS, DAVID M",
+   "committee_id": "301394",
+   "party": null,
+   "total": 500.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "ORLEANS COUNTY REPUBLICAN COMMITTEE",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Anthony Alan Cook",
+   "office": "State House",
+   "district": null,
+   "committee": "COOK, ANTHONY ALAN",
+   "committee_id": "289973",
+   "party": "Republican",
+   "total": 500.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 500.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Allen R Demar",
+   "office": "State House",
+   "district": null,
+   "committee": "DEMAR, ALLEN R",
+   "committee_id": "301093",
+   "party": null,
+   "total": 465.0,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 465.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Carmela Mayette",
+   "office": "State House",
+   "district": null,
+   "committee": "MAYETTE, CARMELA",
+   "committee_id": "301443",
+   "party": null,
+   "total": 269.55,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 141.53,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 128.02
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Stephanie Zak Jerome",
+   "office": "State House",
+   "district": null,
+   "committee": "JEROME, STEPHANIE ZAK",
+   "committee_id": "151616",
+   "party": "Democratic",
+   "total": 250.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 250.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RUTLAND COUNTY DEMOCRATIC PARTY",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Robert Jeffery Hooper",
+   "office": "State House",
+   "district": null,
+   "committee": "HOOPER, ROBERT JEFFERY",
+   "committee_id": "152270",
+   "party": "Democratic",
+   "total": 250.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Victor Kyrle Harwood",
+   "office": "State House",
+   "district": null,
+   "committee": "HARWOOD, VICTOR KYRLE",
+   "committee_id": "267603",
+   "party": "Republican",
+   "total": 250.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 250.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "SHAFTSBURY REPUBLICAN PARTY",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Robert Millar",
+   "office": "State House",
+   "district": null,
+   "committee": "MILLAR, ROBERT",
+   "committee_id": "270486",
+   "party": "Progressive",
+   "total": 237.78,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 237.78,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Rebecca Pitre",
+   "office": "State House",
+   "district": null,
+   "committee": "PITRE, REBECCA",
+   "committee_id": "243377",
+   "party": "Republican",
+   "total": 200.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 200.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Ryan Farber Silk",
+   "office": "State House",
+   "district": null,
+   "committee": "SILK, RYAN FARBER",
+   "committee_id": "301504",
+   "party": null,
+   "total": 100.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 100.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Lonnie Lea Poland",
+   "office": "State House",
+   "district": null,
+   "committee": "POLAND, LONNIE LEA",
+   "committee_id": "280967",
+   "party": "Democratic",
+   "total": 41.6,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 41.6
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Jill Krowinski",
+   "office": "State House",
+   "district": null,
+   "committee": "KROWINSKI, JILL",
+   "committee_id": "1737",
+   "party": "Democratic",
+   "total": 25.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 25.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Lucas Herring",
+   "office": "State House",
+   "district": null,
+   "committee": "HERRING, LUCAS",
+   "committee_id": "296627",
+   "party": "Democratic",
+   "total": 25.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 25.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Erik Post",
+   "office": "State House",
+   "district": null,
+   "committee": "POST, ERIK",
+   "committee_id": "301499",
+   "party": null,
+   "total": 25.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 25.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Robin P Scheu",
+   "office": "State House",
+   "district": "A-1",
+   "committee": "SCHEU, ROBIN P",
+   "committee_id": "66054",
+   "party": "Democratic",
+   "total": 1528.17,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 392.17,
+    "party": 0.0,
+    "self": 1001.0,
+    "other": 135.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Rob North",
+   "office": "State House",
+   "district": "A-3",
+   "committee": "NORTH, ROB",
+   "committee_id": "286148",
+   "party": "Republican",
+   "total": 16456.11,
+   "n_contrib": 62,
+   "by_type": {
+    "individuals": 7125.0,
+    "pacs_orgs": 6012.11,
+    "party": 684.0,
+    "self": 0.0,
+    "other": 2635.0
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT REALTORS PAC",
+     "amt": 1290.0
+    },
+    {
+     "n": "L R PROVENCHER EARTHWORKS INC",
+     "amt": 1290.0
+    },
+    {
+     "n": "COMMON SENSE LEADERSHIP PAC",
+     "amt": 1250.0
+    },
+    {
+     "n": "ADDISON COUNTY REPUBLICAN COMMITTEE",
+     "amt": 684.0
+    },
+    {
+     "n": "A. A. C. LEASING, LLC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Karen A Lueders",
+   "office": "State House",
+   "district": "A-4",
+   "committee": "LUEDERS, KAREN A",
+   "committee_id": "301359",
+   "party": null,
+   "total": 4230.0,
+   "n_contrib": 23,
+   "by_type": {
+    "individuals": 3040.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1190.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Jim Casey",
+   "office": "State House",
+   "district": "A-R",
+   "committee": "CASEY, JIM",
+   "committee_id": "280801",
+   "party": "Republican",
+   "total": 5571.86,
+   "n_contrib": 13,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 2981.86,
+    "party": 2490.0,
+    "self": 0.0,
+    "other": 100.0
+   },
+   "top_groups": [
+    {
+     "n": "RUTLAND COUNTY REPUBLICAN COMMITTEE",
+     "amt": 2040.0
+    },
+    {
+     "n": "COMMON SENSE LEADERSHIP PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "PMI US CORPORATE SERVICES",
+     "amt": 500.0
+    },
+    {
+     "n": "ADDISON COUNTY REPUBLICAN COMMITTEE",
+     "amt": 250.0
+    },
+    {
+     "n": "CASTLETON REPUBLICAN PARTY",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jonathan Cooper",
+   "office": "State House",
+   "district": "B-1",
+   "committee": "COOPER, JONATHAN",
+   "committee_id": "281166",
+   "party": "Democratic",
+   "total": 7432.22,
+   "n_contrib": 44,
+   "by_type": {
+    "individuals": 3400.0,
+    "pacs_orgs": 895.0,
+    "party": 0.0,
+    "self": 1120.0,
+    "other": 2017.22
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT-NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
+     "amt": 645.0
+    },
+    {
+     "n": "VERMONT FORWARD PAC",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jonathan Cooper",
+   "office": "State House",
+   "district": "B-1",
+   "committee": "COOPER, JONATHAN",
+   "committee_id": "281166",
+   "party": "Democratic",
+   "total": 1120.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 1120.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "William G Greer",
+   "office": "State House",
+   "district": "B-2",
+   "committee": "GREER, WILLIAM G",
+   "committee_id": "280540",
+   "party": "Democratic",
+   "total": 1625.0,
+   "n_contrib": 9,
+   "by_type": {
+    "individuals": 1400.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 225.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "David K. Durfee",
+   "office": "State House",
+   "district": "B-3",
+   "committee": "DURFEE, DAVID K.",
+   "committee_id": "151305",
+   "party": "Democratic",
+   "total": 4814.59,
+   "n_contrib": 34,
+   "by_type": {
+    "individuals": 2734.59,
+    "pacs_orgs": 0.0,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 1580.0
+   },
+   "top_groups": [
+    {
+     "n": "SHAFTSBURY TOWN DEMOCRAT COMMITTEE",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kathleen Collier James",
+   "office": "State House",
+   "district": "B-4",
+   "committee": "JAMES, KATHLEEN COLLIER",
+   "committee_id": "138916",
+   "party": "Democratic",
+   "total": 2728.0,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 2250.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 475.0,
+    "other": 3.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Robert Alan Hunter",
+   "office": "State House",
+   "district": "B-4",
+   "committee": "HUNTER, ROBERT ALAN",
+   "committee_id": "281248",
+   "party": "Democratic",
+   "total": 1960.0,
+   "n_contrib": 19,
+   "by_type": {
+    "individuals": 1150.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 810.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Michael Nigro",
+   "office": "State House",
+   "district": "B-5",
+   "committee": "NIGRO, MICHAEL",
+   "committee_id": "205413",
+   "party": "Democratic",
+   "total": 1614.09,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 1250.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 164.09,
+    "other": 200.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Mary Ann Morrissey",
+   "office": "State House",
+   "district": "B-5",
+   "committee": "MORRISSEY, MARY ANN",
+   "committee_id": "33140",
+   "party": "Republican",
+   "total": 507.56,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 507.56,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Sandra Pinsonault",
+   "office": "State House",
+   "district": "B-R",
+   "committee": "PINSONAULT, SANDRA",
+   "committee_id": "281465",
+   "party": "Republican",
+   "total": 16330.0,
+   "n_contrib": 41,
+   "by_type": {
+    "individuals": 9755.0,
+    "pacs_orgs": 4940.0,
+    "party": 950.0,
+    "self": 0.0,
+    "other": 685.0
+   },
+   "top_groups": [
+    {
+     "n": "COMMON SENSE LEADERSHIP PAC",
+     "amt": 1250.0
+    },
+    {
+     "n": "RUTLAND COUNTY REPUBLICAN COMMITTEE",
+     "amt": 750.0
+    },
+    {
+     "n": "THE ASSOCIATED GENERAL CONTRACTORS",
+     "amt": 250.0
+    },
+    {
+     "n": "ALTRIA CLIENT SERVICES LLC",
+     "amt": 200.0
+    },
+    {
+     "n": "AJT ENTERPRISES",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jana Michelle Brown",
+   "office": "State House",
+   "district": "C-1",
+   "committee": "BROWN, JANA MICHELLE",
+   "committee_id": "193464",
+   "party": "Democratic",
+   "total": 200.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 200.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Angela Arsenault",
+   "office": "State House",
+   "district": "C-2",
+   "committee": "ARSENAULT, ANGELA",
+   "committee_id": "242986",
+   "party": "Democratic",
+   "total": 2550.0,
+   "n_contrib": 23,
+   "by_type": {
+    "individuals": 1100.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1450.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Erin Mcguire Brady",
+   "office": "State House",
+   "district": "C-2",
+   "committee": "BRADY, ERIN MCGUIRE",
+   "committee_id": "193819",
+   "party": "Democratic",
+   "total": 500.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Edye Graning",
+   "office": "State House",
+   "district": "C-3",
+   "committee": "GRANING, EDYE",
+   "committee_id": "242974",
+   "party": "Democratic",
+   "total": 700.0,
+   "n_contrib": 9,
+   "by_type": {
+    "individuals": 200.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 500.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Chea Waters Evans",
+   "office": "State House",
+   "district": "C-5",
+   "committee": "WATERS EVANS, CHEA",
+   "committee_id": "242890",
+   "party": "Democratic",
+   "total": 1400.0,
+   "n_contrib": 10,
+   "by_type": {
+    "individuals": 900.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 500.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Kate A Lalley",
+   "office": "State House",
+   "district": "C-6",
+   "committee": "LALLEY, KATE A",
+   "committee_id": "301048",
+   "party": null,
+   "total": 160.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 160.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "LAKE CHAMPLAIN CHAMBER",
+     "amt": 160.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Shawn J Sweeney",
+   "office": "State House",
+   "district": "C-7",
+   "committee": "SWEENEY, SHAWN J",
+   "committee_id": "280605",
+   "party": "Democratic",
+   "total": 2673.55,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 2580.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 93.55
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Bridget Marie Burkhardt",
+   "office": "State House",
+   "district": "C-8",
+   "committee": "BURKHARDT, BRIDGET MARIE",
+   "committee_id": "281138",
+   "party": "Democratic",
+   "total": 2256.84,
+   "n_contrib": 17,
+   "by_type": {
+    "individuals": 1325.0,
+    "pacs_orgs": 0.0,
+    "party": 114.0,
+    "self": 242.84,
+    "other": 575.0
+   },
+   "top_groups": [
+    {
+     "n": "SOUTH BURLINGTON DEMOCRATIC COMMITTEE",
+     "amt": 114.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Emilie Krasnow",
+   "office": "State House",
+   "district": "C-9",
+   "committee": "KRASNOW, EMILIE",
+   "committee_id": "242608",
+   "party": "Democratic",
+   "total": 7282.0,
+   "n_contrib": 68,
+   "by_type": {
+    "individuals": 4925.0,
+    "pacs_orgs": 0.0,
+    "party": 114.0,
+    "self": 0.0,
+    "other": 2243.0
+   },
+   "top_groups": [
+    {
+     "n": "SOUTH BURLINGTON DEMOCRATIC COMMITTEE",
+     "amt": 114.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kumulia Long",
+   "office": "State House",
+   "district": "C-F",
+   "committee": "LONG, KUMULIA",
+   "committee_id": "301272",
+   "party": null,
+   "total": 2772.91,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 480.3,
+    "pacs_orgs": 2240.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 52.61
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT ASSOCIATION OF REALTORS PAC INC",
+     "amt": 1290.0
+    },
+    {
+     "n": "PHIL SCOTT FOR VERMONT",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kate Nugent",
+   "office": "State House",
+   "district": "C10",
+   "committee": "NUGENT, KATE",
+   "committee_id": "245155",
+   "party": "Democratic",
+   "total": 422.12,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 114.0,
+    "self": 243.12,
+    "other": 65.0
+   },
+   "top_groups": [
+    {
+     "n": "SOUTH BURLINGTON DEMOCRATIC COMMITTEE",
+     "amt": 114.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Brian Minier",
+   "office": "State House",
+   "district": "C11",
+   "committee": "MINIER, BRIAN",
+   "committee_id": "265581",
+   "party": "Democratic",
+   "total": 114.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 114.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "SOUTH BURLINGTON DEMOCRATIC COMMITTEE",
+     "amt": 114.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Martin James Lalonde",
+   "office": "State House",
+   "district": "C12",
+   "committee": "LALONDE, MARTIN JAMES",
+   "committee_id": "243006",
+   "party": "Democratic",
+   "total": 314.0,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 114.0,
+    "self": 0.0,
+    "other": 200.0
+   },
+   "top_groups": [
+    {
+     "n": "SOUTH BURLINGTON DEMOCRATIC COMMITTEE",
+     "amt": 114.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Bram Kleppner",
+   "office": "State House",
+   "district": "C13",
+   "committee": "KLEPPNER, BRAM",
+   "committee_id": "280675",
+   "party": "Democratic",
+   "total": 1180.87,
+   "n_contrib": 38,
+   "by_type": {
+    "individuals": 200.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 25.87,
+    "other": 955.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Bram Kleppner",
+   "office": "State House",
+   "district": "C13",
+   "committee": "KLEPPNER, BRAM",
+   "committee_id": "280675",
+   "party": "Democratic",
+   "total": 1000.61,
+   "n_contrib": 12,
+   "by_type": {
+    "individuals": 1000.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.32,
+    "other": 0.29
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Tiffany W Bluemle",
+   "office": "State House",
+   "district": "C13",
+   "committee": "BLUEMLE, TIFFANY W",
+   "committee_id": "193840",
+   "party": "Democratic",
+   "total": 3.46,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 3.46
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Mary-Katherine Stone",
+   "office": "State House",
+   "district": "C14",
+   "committee": "STONE, MARY-KATHERINE",
+   "committee_id": "242273",
+   "party": "Democratic",
+   "total": 1125.0,
+   "n_contrib": 7,
+   "by_type": {
+    "individuals": 125.0,
+    "pacs_orgs": 1000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "NATIONAL COUNCIL STATE LEGISLATORS (NCSL)",
+     "amt": 500.0
+    },
+    {
+     "n": "COUNCIL STATE GOVERNMENTS (CSG)",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Barbara Rachelson",
+   "office": "State House",
+   "district": "C14",
+   "committee": "RACHELSON, BARBARA",
+   "committee_id": "23991",
+   "party": "Democratic/Progressive",
+   "total": 30.47,
+   "n_contrib": 11,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 30.47
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Troy Headrick",
+   "office": "State House",
+   "district": "C15",
+   "committee": "HEADRICK, TROY",
+   "committee_id": "301124",
+   "party": null,
+   "total": 1532.2,
+   "n_contrib": 16,
+   "by_type": {
+    "individuals": 958.96,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 573.24
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Brian Cina",
+   "office": "State House",
+   "district": "C15",
+   "committee": "CINA, BRIAN",
+   "committee_id": "74799",
+   "party": "Democratic/Progressive",
+   "total": 1147.57,
+   "n_contrib": 25,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 1000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 147.57
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Carol Ode",
+   "office": "State House",
+   "district": "C18",
+   "committee": "ODE, CAROL",
+   "committee_id": "66515",
+   "party": "Democratic",
+   "total": 7451.3,
+   "n_contrib": 55,
+   "by_type": {
+    "individuals": 4430.25,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 3021.05
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Sarita Austin",
+   "office": "State House",
+   "district": "C19",
+   "committee": "AUSTIN, SARITA",
+   "committee_id": "151578",
+   "party": "Democratic",
+   "total": 2100.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 2000.0,
+    "other": 100.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Wendy Adams Critchlow",
+   "office": "State House",
+   "district": "C19",
+   "committee": "CRITCHLOW, WENDY ADAMS",
+   "committee_id": "292556",
+   "party": "Democratic",
+   "total": 745.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 645.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 100.0
+   },
+   "top_groups": [
+    {
+     "n": "NEA",
+     "amt": 645.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Douglas K. Bishop",
+   "office": "State House",
+   "district": "C20",
+   "committee": "BISHOP, DOUGLAS K.",
+   "committee_id": "280506",
+   "party": "Democratic",
+   "total": 11704.39,
+   "n_contrib": 32,
+   "by_type": {
+    "individuals": 7730.0,
+    "pacs_orgs": 1984.39,
+    "party": 0.0,
+    "self": 1290.0,
+    "other": 700.0
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT-NEA FUND FOR CHILDREN & PUBLIC EDUCATION",
+     "amt": 645.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Gayle Susan Pezzo",
+   "office": "State House",
+   "district": "C20",
+   "committee": "PEZZO, GAYLE SUSAN",
+   "committee_id": "280475",
+   "party": "Democratic",
+   "total": 4932.0,
+   "n_contrib": 14,
+   "by_type": {
+    "individuals": 3250.0,
+    "pacs_orgs": 1145.0,
+    "party": 0.0,
+    "self": 277.0,
+    "other": 260.0
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT-NEA FUND FOR CHILDREN & PUBLIC EDUCATION",
+     "amt": 645.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Daisy Berbeco",
+   "office": "State House",
+   "district": "C21",
+   "committee": "BERBECO, DAISY",
+   "committee_id": "242515",
+   "party": "Democratic",
+   "total": 1060.0,
+   "n_contrib": 15,
+   "by_type": {
+    "individuals": 150.0,
+    "pacs_orgs": 250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 660.0
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT STATE EMPLOYEES' ASSOCIATION - VERMONT POLITICAL AWARENESS COMMITTEE",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Leonora Dodge",
+   "office": "State House",
+   "district": "C23",
+   "committee": "DODGE, LEONORA",
+   "committee_id": "242636",
+   "party": "Democratic",
+   "total": 1489.0,
+   "n_contrib": 18,
+   "by_type": {
+    "individuals": 325.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 348.0,
+    "other": 816.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Alyssa Black",
+   "office": "State House",
+   "district": "C24",
+   "committee": "BLACK, ALYSSA",
+   "committee_id": "301103",
+   "party": null,
+   "total": 3267.94,
+   "n_contrib": 19,
+   "by_type": {
+    "individuals": 1500.0,
+    "pacs_orgs": 1150.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 617.94
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT ASSOCIATION FOR PUBLIC JUSTICE",
+     "amt": 650.0
+    },
+    {
+     "n": "VERMONT FORWARD PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Brenda K Steady",
+   "office": "State House",
+   "district": "C25",
+   "committee": "STEADY, BRENDA K",
+   "committee_id": "301131",
+   "party": null,
+   "total": 9013.12,
+   "n_contrib": 21,
+   "by_type": {
+    "individuals": 3120.0,
+    "pacs_orgs": 1350.0,
+    "party": 3000.0,
+    "self": 1003.12,
+    "other": 540.0
+   },
+   "top_groups": [
+    {
+     "n": "MILTON REPUBLICAN PARTY",
+     "amt": 3000.0
+    },
+    {
+     "n": "COMMON SENSE LEADERSHIP PAC",
+     "amt": 1100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Debra Lynn Powers",
+   "office": "State House",
+   "district": "CA1",
+   "committee": "POWERS, DEBRA LYNN",
+   "committee_id": "281860",
+   "party": "Republican",
+   "total": 13860.0,
+   "n_contrib": 9,
+   "by_type": {
+    "individuals": 1200.0,
+    "pacs_orgs": 1000.0,
+    "party": 610.0,
+    "self": 11000.0,
+    "other": 50.0
+   },
+   "top_groups": [
+    {
+     "n": "COMMON SENSE LEADERSHIP PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "CALEDONIA COUNTY REPUBLICAN COMMITTEE",
+     "amt": 610.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Michael James Southworth",
+   "office": "State House",
+   "district": "CA2",
+   "committee": "SOUTHWORTH, MICHAEL JAMES",
+   "committee_id": "280700",
+   "party": "Republican",
+   "total": 1851.0,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 1250.0,
+    "party": 0.0,
+    "self": 600.0,
+    "other": 1.0
+   },
+   "top_groups": [
+    {
+     "n": "PHIL SCOTT FOR VERMONT",
+     "amt": 1250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Beth Marie Quimby",
+   "office": "State House",
+   "district": "CA3",
+   "committee": "QUIMBY, BETH MARIE",
+   "committee_id": "280818",
+   "party": "Republican",
+   "total": 2397.6,
+   "n_contrib": 11,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 1200.0,
+    "party": 812.0,
+    "self": 0.0,
+    "other": 385.6
+   },
+   "top_groups": [
+    {
+     "n": "CALEDONIA COUNTY REPUBLICAN COMMITTEE",
+     "amt": 812.0
+    },
+    {
+     "n": "COMMON SENSE LEADERSHIP PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Deborah Cordz Dolgin",
+   "office": "State House",
+   "district": "CAE",
+   "committee": "DOLGIN, DEBORAH CORDZ",
+   "committee_id": "289764",
+   "party": "Republican",
+   "total": 9648.89,
+   "n_contrib": 15,
+   "by_type": {
+    "individuals": 250.0,
+    "pacs_orgs": 2522.01,
+    "party": 812.0,
+    "self": 5964.59,
+    "other": 100.29
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT REALTORS PAC",
+     "amt": 1290.0
+    },
+    {
+     "n": "CALEDONIA COUNTY REPUBLICAN COMMITTEE",
+     "amt": 812.0
+    },
+    {
+     "n": "COMMON SENSE LEADERSHIP PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Greg Burtt",
+   "office": "State House",
+   "district": "CAW",
+   "committee": "BURTT, GREG",
+   "committee_id": "281688",
+   "party": "Republican",
+   "total": 10300.56,
+   "n_contrib": 26,
+   "by_type": {
+    "individuals": 8323.92,
+    "pacs_orgs": 500.0,
+    "party": 610.0,
+    "self": 0.0,
+    "other": 866.64
+   },
+   "top_groups": [
+    {
+     "n": "CALEDONIA COUNTY REPUBLICAN COMMITTEE",
+     "amt": 610.0
+    },
+    {
+     "n": "COMMON SENSE LEADERSHIP PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "John Kascenska",
+   "office": "State House",
+   "district": "E-C",
+   "committee": "KASCENSKA, JOHN",
+   "committee_id": "285638",
+   "party": "Republican",
+   "total": 1510.0,
+   "n_contrib": 9,
+   "by_type": {
+    "individuals": 200.0,
+    "pacs_orgs": 0.0,
+    "party": 610.0,
+    "self": 700.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "CALEDONIA COUNTY REPUBLICAN COMMITTEE",
+     "amt": 610.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Larry Lee Labor",
+   "office": "State House",
+   "district": "E-O",
+   "committee": "LABOR, LARRY LEE",
+   "committee_id": "255679",
+   "party": "Republican",
+   "total": 1.51,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1.51
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Ashley R Bartley",
+   "office": "State House",
+   "district": "F-1",
+   "committee": "BARTLEY, ASHLEY R",
+   "committee_id": "245174",
+   "party": "Republican",
+   "total": 3024.0,
+   "n_contrib": 15,
+   "by_type": {
+    "individuals": 2200.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 824.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Matthew Edwin Walker",
+   "office": "State House",
+   "district": "F-4",
+   "committee": "WALKER, MATTHEW EDWIN",
+   "committee_id": "281511",
+   "party": "Republican",
+   "total": 7050.0,
+   "n_contrib": 27,
+   "by_type": {
+    "individuals": 1050.0,
+    "pacs_orgs": 4750.0,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 750.0
+   },
+   "top_groups": [
+    {
+     "n": "PMI US COPORATE SERVICES",
+     "amt": 1200.0
+    },
+    {
+     "n": "COMMON SENSE LEADERSHIP PAC",
+     "amt": 1100.0
+    },
+    {
+     "n": "CLARENDON & PITTSFORD RAILROAD COMPANY",
+     "amt": 500.0
+    },
+    {
+     "n": "FRANKLIN COUNTY REPUBLICAN COMMITTEE",
+     "amt": 500.0
+    },
+    {
+     "n": "VERMONT TRANSPORTATION ENERGY NETWORK",
+     "amt": 350.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Thomas Oliver",
+   "office": "State House",
+   "district": "F-4",
+   "committee": "OLIVER, THOMAS",
+   "committee_id": "244797",
+   "party": "Republican",
+   "total": 4900.0,
+   "n_contrib": 13,
+   "by_type": {
+    "individuals": 950.0,
+    "pacs_orgs": 3850.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 100.0
+   },
+   "top_groups": [
+    {
+     "n": "COMMON SENSE LEADERSHIP PAC",
+     "amt": 1100.0
+    },
+    {
+     "n": "ALL SEASONS EXCAVATING AND LANDSCAPING INC",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Lisa A Hango",
+   "office": "State House",
+   "district": "F-5",
+   "committee": "HANGO, LISA A",
+   "committee_id": "193754",
+   "party": "Republican",
+   "total": 700.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 700.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "James Gregoire",
+   "office": "State House",
+   "district": "F-6",
+   "committee": "GREGOIRE, JAMES",
+   "committee_id": "301082",
+   "party": null,
+   "total": 2790.0,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 500.0,
+    "pacs_orgs": 2290.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "COMMON SENSE LEADERSHIP PAC",
+     "amt": 1290.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Michael Ronald Morgan",
+   "office": "State House",
+   "district": "GIC",
+   "committee": "MORGAN, MICHAEL RONALD",
+   "committee_id": "154199",
+   "party": "Republican",
+   "total": 31276.35,
+   "n_contrib": 52,
+   "by_type": {
+    "individuals": 22401.35,
+    "pacs_orgs": 1875.0,
+    "party": 6500.0,
+    "self": 0.0,
+    "other": 500.0
+   },
+   "top_groups": [
+    {
+     "n": "GRAND ISLE REPUBLICAN COMMITTEE",
+     "amt": 3500.0
+    },
+    {
+     "n": "MILTON REPUBLICAN PARTY",
+     "amt": 3000.0
+    },
+    {
+     "n": "COMMON SENSE LEADERSHIP PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "PHIL SCOTT FOR VERMONT",
+     "amt": 125.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Leland Morgan",
+   "office": "State House",
+   "district": "GIC",
+   "committee": "MORGAN, LELAND",
+   "committee_id": "278085",
+   "party": "Republican",
+   "total": 500.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Jed Lipsky",
+   "office": "State House",
+   "district": "L-1",
+   "committee": "LIPSKY, JED",
+   "committee_id": "242757",
+   "party": "Independent",
+   "total": 1645.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 1000.0,
+    "pacs_orgs": 645.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT ASSOCIATION OF REALTORS PAC, INC",
+     "amt": 645.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Richard Bailey",
+   "office": "State House",
+   "district": "L-2",
+   "committee": "BAILEY, RICHARD",
+   "committee_id": "196054",
+   "party": "Republican",
+   "total": 4706.13,
+   "n_contrib": 18,
+   "by_type": {
+    "individuals": 175.0,
+    "pacs_orgs": 2531.13,
+    "party": 1300.0,
+    "self": 0.0,
+    "other": 700.0
+   },
+   "top_groups": [
+    {
+     "n": "LAMOILLE COUNTY REPUBLICAN COMMITTEE",
+     "amt": 1300.0
+    },
+    {
+     "n": "COMMON SENSE LEADERSHIP PAC",
+     "amt": 1100.0
+    },
+    {
+     "n": "ASSOCIATED GENERAL CONTRACTORS OF VERMONT",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Daniel Noyes",
+   "office": "State House",
+   "district": "L-2",
+   "committee": "NOYES, DANIEL",
+   "committee_id": "75572",
+   "party": "Democratic",
+   "total": 1945.0,
+   "n_contrib": 8,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 1290.0,
+    "party": 330.0,
+    "self": 0.0,
+    "other": 325.0
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT-NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
+     "amt": 645.0
+    },
+    {
+     "n": "VERMONT REALTORS PAC",
+     "amt": 645.0
+    },
+    {
+     "n": "LAMOILLE COUNTY DEMOCRATIC COMMITTEE",
+     "amt": 330.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "David Warren Yacovone",
+   "office": "State House",
+   "district": "L-W",
+   "committee": "YACOVONE, DAVID WARREN",
+   "committee_id": "281824",
+   "party": "Democratic",
+   "total": 5664.0,
+   "n_contrib": 22,
+   "by_type": {
+    "individuals": 4000.0,
+    "pacs_orgs": 714.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 950.0
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT NEA",
+     "amt": 384.0
+    },
+    {
+     "n": "LAMOILLE COUNTY DEMORATIC COMMITTEE",
+     "amt": 330.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Saudia Lamont",
+   "office": "State House",
+   "district": "L-W",
+   "committee": "LAMONT, SAUDIA",
+   "committee_id": "242530",
+   "party": "Democratic",
+   "total": 2092.01,
+   "n_contrib": 19,
+   "by_type": {
+    "individuals": 750.0,
+    "pacs_orgs": 0.0,
+    "party": 330.0,
+    "self": 712.01,
+    "other": 300.0
+   },
+   "top_groups": [
+    {
+     "n": "LAMOILLE COUNTY DEMOCRATIC COMMITTEE",
+     "amt": 180.0
+    },
+    {
+     "n": "Lamoille County Democratic Comm",
+     "amt": 150.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Richard M Nelson",
+   "office": "State House",
+   "district": "O-1",
+   "committee": "NELSON, RICHARD M",
+   "committee_id": "294073",
+   "party": "Republican",
+   "total": 7000.0,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 1000.0,
+    "party": 6000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "ORLEANS COUNTY REPUBLICAN COMMITTEE",
+     "amt": 6000.0
+    },
+    {
+     "n": "PMI US CORPORATE SERVICES INC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kenneth Lance Wells",
+   "office": "State House",
+   "district": "O-3",
+   "committee": "WELLS, KENNETH LANCE",
+   "committee_id": "288273",
+   "party": "Republican",
+   "total": 2633.0,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 1533.0,
+    "party": 1000.0,
+    "self": 0.0,
+    "other": 100.0
+   },
+   "top_groups": [
+    {
+     "n": "PMI US CORPORATE SERVICES",
+     "amt": 1200.0
+    },
+    {
+     "n": "ORLEANS COUNTY REPUBLICAN COMMITTEE",
+     "amt": 1000.0
+    },
+    {
+     "n": "KIMTEK CORPORATION",
+     "amt": 333.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Leanne Harple",
+   "office": "State House",
+   "district": "O-4",
+   "committee": "HARPLE, LEANNE",
+   "committee_id": "277872",
+   "party": "Democratic",
+   "total": 4898.62,
+   "n_contrib": 35,
+   "by_type": {
+    "individuals": 2020.0,
+    "pacs_orgs": 1013.0,
+    "party": 0.0,
+    "self": 273.62,
+    "other": 1592.0
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT-NEA FUND FOR CHILDREN & PUBLIC EDUCATION",
+     "amt": 903.0
+    },
+    {
+     "n": "VERMONT STATE LABOR COUNCIL AFL-CIO COPE",
+     "amt": 110.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Mark Alfred Higley",
+   "office": "State House",
+   "district": "O-L",
+   "committee": "HIGLEY, MARK ALFRED",
+   "committee_id": "402",
+   "party": "Republican",
+   "total": 1645.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 645.0,
+    "party": 1000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "ORLEANS COUNTY REPUBLICAN COMMITTEE",
+     "amt": 1000.0
+    },
+    {
+     "n": "VERMONT REALTORS PAC",
+     "amt": 645.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Michael Tagliavia",
+   "office": "State House",
+   "district": "OR1",
+   "committee": "TAGLIAVIA, MICHAEL",
+   "committee_id": "257112",
+   "party": "Republican",
+   "total": 7652.71,
+   "n_contrib": 34,
+   "by_type": {
+    "individuals": 4524.85,
+    "pacs_orgs": 2325.81,
+    "party": 250.0,
+    "self": 0.0,
+    "other": 552.05
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT REALTORS PAC",
+     "amt": 645.0
+    },
+    {
+     "n": "ORANGE COUNTY REPUBLICAN COMMITTEE",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Lawrence Satcowitz",
+   "office": "State House",
+   "district": "OWA",
+   "committee": "SATCOWITZ, LAWRENCE",
+   "committee_id": "151816",
+   "party": "Democratic",
+   "total": 6237.0,
+   "n_contrib": 23,
+   "by_type": {
+    "individuals": 2140.0,
+    "pacs_orgs": 1145.0,
+    "party": 200.0,
+    "self": 2162.0,
+    "other": 590.0
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT NEA",
+     "amt": 645.0
+    },
+    {
+     "n": "WASHINGTON COUNTY DEMOCRATS",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Patricia Ann Mccoy",
+   "office": "State House",
+   "district": "R-1",
+   "committee": "MCCOY, PATRICIA ANN",
+   "committee_id": "33452",
+   "party": "Republican",
+   "total": 4905.0,
+   "n_contrib": 7,
+   "by_type": {
+    "individuals": 150.0,
+    "pacs_orgs": 4755.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "COMMON SENSE LEADERSHIP PAC",
+     "amt": 1290.0
+    },
+    {
+     "n": "PMI US CORPORATE SERVICES INC",
+     "amt": 1000.0
+    },
+    {
+     "n": "GOOGLE CLIENT SERVICES LLC",
+     "amt": 500.0
+    },
+    {
+     "n": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Thomas Burditt",
+   "office": "State House",
+   "district": "R-2",
+   "committee": "BURDITT, THOMAS",
+   "committee_id": "73718",
+   "party": "Republican",
+   "total": 6001.62,
+   "n_contrib": 12,
+   "by_type": {
+    "individuals": 150.0,
+    "pacs_orgs": 2590.0,
+    "party": 950.0,
+    "self": 2111.62,
+    "other": 200.0
+   },
+   "top_groups": [
+    {
+     "n": "RUTLAND COUNTY REPUBLICAN COMMITTEE",
+     "amt": 750.0
+    },
+    {
+     "n": "COMMON SENSE LEADERSHIP PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "CASTLETON REPUBLICAN PARTY",
+     "amt": 200.0
+    },
+    {
+     "n": "VERMONT ASSOCIATION FOR PUBLIC JUSTICE",
+     "amt": 150.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "David A. Bosch",
+   "office": "State House",
+   "district": "R-2",
+   "committee": "BOSCH, DAVID A.",
+   "committee_id": "280766",
+   "party": "Republican",
+   "total": 2520.0,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 1490.0,
+    "party": 950.0,
+    "self": 0.0,
+    "other": 80.0
+   },
+   "top_groups": [
+    {
+     "n": "RUTLAND COUNTY REPUBLICAN COMMITTEE",
+     "amt": 750.0
+    },
+    {
+     "n": "CASTLETON REPUBLICAN PARTY",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Christopher King Howland",
+   "office": "State House",
+   "district": "R-4",
+   "committee": "HOWLAND, CHRISTOPHER KING",
+   "committee_id": "280819",
+   "party": "Republican",
+   "total": 1290.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 1290.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Alicia Lynne Malay",
+   "office": "State House",
+   "district": "R-8",
+   "committee": "MALAY, ALICIA LYNNE",
+   "committee_id": "286630",
+   "party": "Republican",
+   "total": 4581.46,
+   "n_contrib": 11,
+   "by_type": {
+    "individuals": 350.0,
+    "pacs_orgs": 2821.46,
+    "party": 950.0,
+    "self": 360.0,
+    "other": 100.0
+   },
+   "top_groups": [
+    {
+     "n": "COMMON SENSE LEADERSHIP PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "RUTLAND COUNTY REPUBLICAN COMMITTEE",
+     "amt": 750.0
+    },
+    {
+     "n": "CASTLETON REPUBLICAN PARTY",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Alicia Lynne Malay",
+   "office": "State House",
+   "district": "R-8",
+   "committee": "MALAY, ALICIA LYNNE",
+   "committee_id": "286630",
+   "party": "Republican",
+   "total": 2940.0,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 360.0,
+    "pacs_orgs": 1290.0,
+    "party": 0.0,
+    "self": 1290.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Kevin C Winter",
+   "office": "State House",
+   "district": "R-W",
+   "committee": "WINTER, KEVIN C",
+   "committee_id": "280747",
+   "party": "Democratic/Republican",
+   "total": 8935.0,
+   "n_contrib": 18,
+   "by_type": {
+    "individuals": 3295.0,
+    "pacs_orgs": 4540.0,
+    "party": 950.0,
+    "self": 0.0,
+    "other": 150.0
+   },
+   "top_groups": [
+    {
+     "n": "COMMON SENSE LEADERSHIP PAC",
+     "amt": 1250.0
+    },
+    {
+     "n": "RUTLAND COUNTY REPUBLICAN COMMITTEE",
+     "amt": 750.0
+    },
+    {
+     "n": "CASTLETON REPUBLICAN PARTY",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kevin C Winter",
+   "office": "State House",
+   "district": "R-W",
+   "committee": "WINTER, KEVIN C",
+   "committee_id": "280747",
+   "party": "Democratic/Republican",
+   "total": 2840.0,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 1000.0,
+    "pacs_orgs": 1790.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 50.0
+   },
+   "top_groups": [
+    {
+     "n": "COMMON SENSE LEADERSHIP PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Zon Eastes",
+   "office": "State House",
+   "district": "W-1",
+   "committee": "EASTES, ZON",
+   "committee_id": "281017",
+   "party": "Democratic",
+   "total": 7948.21,
+   "n_contrib": 72,
+   "by_type": {
+    "individuals": 3975.0,
+    "pacs_orgs": 0.0,
+    "party": 921.19,
+    "self": 0.0,
+    "other": 3052.02
+   },
+   "top_groups": [
+    {
+     "n": "GUILFORD DEMOCRATIC PARTY COMMITTEE",
+     "amt": 750.0
+    },
+    {
+     "n": "VERNON TOWN DEMOCRATIC COMMITTEE",
+     "amt": 171.19
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Laura Sibilia",
+   "office": "State House",
+   "district": "W-2",
+   "committee": "SIBILIA, LAURA",
+   "committee_id": "193876",
+   "party": "Independent",
+   "total": 590.0,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 200.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 390.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Michelle Christine Bos-Lun",
+   "office": "State House",
+   "district": "W-3",
+   "committee": "BOS-LUN, MICHELLE CHRISTINE",
+   "committee_id": "193507",
+   "party": "Democratic",
+   "total": 7216.0,
+   "n_contrib": 52,
+   "by_type": {
+    "individuals": 4625.0,
+    "pacs_orgs": 110.0,
+    "party": 0.0,
+    "self": 590.0,
+    "other": 1891.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Leslie Goldman",
+   "office": "State House",
+   "district": "W-3",
+   "committee": "GOLDMAN, LESLIE",
+   "committee_id": "193578",
+   "party": "Democratic",
+   "total": 20.52,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 20.52
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Mike Mrowicki",
+   "office": "State House",
+   "district": "W-4",
+   "committee": "MROWICKI, MIKE",
+   "committee_id": "67221",
+   "party": "Democratic",
+   "total": 96.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 96.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Emilie Katherine Kornheiser",
+   "office": "State House",
+   "district": "W-7",
+   "committee": "KORNHEISER, EMILIE KATHERINE",
+   "committee_id": "138881",
+   "party": "Democratic",
+   "total": 3787.0,
+   "n_contrib": 37,
+   "by_type": {
+    "individuals": 2725.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1062.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Kenneth W Goslant",
+   "office": "State House",
+   "district": "WA1",
+   "committee": "GOSLANT, KENNETH W",
+   "committee_id": "167150",
+   "party": "Republican",
+   "total": 800.0,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 400.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 400.0
+   },
+   "top_groups": [
+    {
+     "n": "THE ASSOCIATED GENERAL CONTRACTORS",
+     "amt": 250.0
+    },
+    {
+     "n": "CASELLA WASTE SYSTEMS INC",
+     "amt": 150.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Candice E White",
+   "office": "State House",
+   "district": "WA2",
+   "committee": "WHITE, CANDICE E",
+   "committee_id": "301119",
+   "party": null,
+   "total": 2898.02,
+   "n_contrib": 22,
+   "by_type": {
+    "individuals": 1800.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1098.02
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Dara Torre",
+   "office": "State House",
+   "district": "WA2",
+   "committee": "TORRE, DARA",
+   "committee_id": "243099",
+   "party": "Democratic",
+   "total": 918.99,
+   "n_contrib": 8,
+   "by_type": {
+    "individuals": 500.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 418.99
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Katherine Anne Mccann",
+   "office": "State House",
+   "district": "WA4",
+   "committee": "MCCANN, KATHERINE ANNE",
+   "committee_id": "301122",
+   "party": null,
+   "total": 3439.0,
+   "n_contrib": 32,
+   "by_type": {
+    "individuals": 900.0,
+    "pacs_orgs": 1290.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1249.0
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT-NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
+     "amt": 1290.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Ela Chapin",
+   "office": "State House",
+   "district": "WA5",
+   "committee": "CHAPIN, ELA",
+   "committee_id": "242839",
+   "party": "Democratic",
+   "total": 2355.0,
+   "n_contrib": 20,
+   "by_type": {
+    "individuals": 1350.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1005.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Marc Mihaly",
+   "office": "State House",
+   "district": "WA6",
+   "committee": "MIHALY, MARC",
+   "committee_id": "301074",
+   "party": null,
+   "total": 702.0,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 645.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 57.0
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT REALTORS PAC",
+     "amt": 645.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Theresa A. M. Wood",
+   "office": "State House",
+   "district": "WAC",
+   "committee": "WOOD, THERESA A. M.",
+   "committee_id": "301077",
+   "party": null,
+   "total": 100.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 100.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "David Soucy",
+   "office": "State House",
+   "district": "WAO",
+   "committee": "SOUCY, DAVID",
+   "committee_id": "301388",
+   "party": null,
+   "total": 10050.23,
+   "n_contrib": 38,
+   "by_type": {
+    "individuals": 4440.0,
+    "pacs_orgs": 2850.0,
+    "party": 1500.0,
+    "self": 260.23,
+    "other": 1000.0
+   },
+   "top_groups": [
+    {
+     "n": "TOWN OF BARRE REPUBLICAN COMMITTEE",
+     "amt": 1000.0
+    },
+    {
+     "n": "WASHINGTON COUNTY REPUBLICAN COMMITTEE",
+     "amt": 500.0
+    },
+    {
+     "n": "PMI US CORPORATE SERVICES",
+     "amt": 500.0
+    },
+    {
+     "n": "COMMON SENSE LEADERSHIP PAC",
+     "amt": 250.0
+    },
+    {
+     "n": "ALTRIA CLIENT SERVICES LLC",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Gina Galfetti",
+   "office": "State House",
+   "district": "WAO",
+   "committee": "GALFETTI, GINA",
+   "committee_id": "243005",
+   "party": "Republican",
+   "total": 9110.62,
+   "n_contrib": 29,
+   "by_type": {
+    "individuals": 3727.35,
+    "pacs_orgs": 4562.5,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 320.77
+   },
+   "top_groups": [
+    {
+     "n": "PMI US CORPORATE SERVICES",
+     "amt": 1200.0
+    },
+    {
+     "n": "CAPITAL CANDY CO. INC",
+     "amt": 500.0
+    },
+    {
+     "n": "WASHINGTON COUNTY REPUBLICAN COMMITTEE",
+     "amt": 500.0
+    },
+    {
+     "n": "COMMON SENSE LEADERSHIP PAC",
+     "amt": 250.0
+    },
+    {
+     "n": "ALTRIA CLIENT SERVICES, LLC",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Chris Morrow",
+   "office": "State House",
+   "district": "WWB",
+   "committee": "MORROW, CHRIS",
+   "committee_id": "301415",
+   "party": null,
+   "total": 13060.66,
+   "n_contrib": 74,
+   "by_type": {
+    "individuals": 7275.0,
+    "pacs_orgs": 250.0,
+    "party": 2796.66,
+    "self": 0.0,
+    "other": 2739.0
+   },
+   "top_groups": [
+    {
+     "n": "WINDSOR COUNTY DEMOCRATIC COMMITTEE",
+     "amt": 1796.66
+    },
+    {
+     "n": "WINDHAM COUNTY DEMOCRATIC COMMITTEE",
+     "amt": 1000.0
+    },
+    {
+     "n": "VERMONT FORWARD PAC",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Voranus Coffin",
+   "office": "State House",
+   "district": "Y-2",
+   "committee": "COFFIN, VORANUS",
+   "committee_id": "301025",
+   "party": null,
+   "total": 2800.0,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 500.0,
+    "pacs_orgs": 2300.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "COMMON SENSE LEADERSHIP PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "PHIL SCOTT FOR VERMONT",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kristi C Morris",
+   "office": "State House",
+   "district": "Y-3",
+   "committee": "MORRIS, KRISTI C",
+   "committee_id": "280485",
+   "party": "Democratic",
+   "total": 49224.11,
+   "n_contrib": 12,
+   "by_type": {
+    "individuals": 284.2,
+    "pacs_orgs": 1403.0,
+    "party": 46917.66,
+    "self": 539.25,
+    "other": 80.0
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT DEMOCRATIC PARTY",
+     "amt": 45121.0
+    },
+    {
+     "n": "WINDSOR COUNTY DEMOCRATIC COMMITTEE",
+     "amt": 1796.66
+    },
+    {
+     "n": "VERMONT-NEA FUND FOR CHILDREN & PUBLIC EDUCATION",
+     "amt": 903.0
+    },
+    {
+     "n": "VERMONT STATE EMPLOYEES' ASSOCIATION - VERMONT POLITICAL AWARENESS COMMITTEE",
+     "amt": 250.0
+    },
+    {
+     "n": "VERMONT FORWARD PAC",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Alice Marie Emmons",
+   "office": "State House",
+   "district": "Y-3",
+   "committee": "EMMONS, ALICE MARIE",
+   "committee_id": "266",
+   "party": "Democratic",
+   "total": 4985.98,
+   "n_contrib": 41,
+   "by_type": {
+    "individuals": 950.0,
+    "pacs_orgs": 1153.0,
+    "party": 1282.98,
+    "self": 0.0,
+    "other": 1600.0
+   },
+   "top_groups": [
+    {
+     "n": "VERMONT DEMOCRATIC PARTY",
+     "amt": 1026.32
+    },
+    {
+     "n": "VERMONT-NEA FUND FOR CHILDREN & PUBLIC EDUCATION",
+     "amt": 903.0
+    },
+    {
+     "n": "WINDSOR COUNTY DEMOCRATIC COMMITTEE",
+     "amt": 256.66
+    },
+    {
+     "n": "VERMONT FORWARD PAC",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Michael Nicholson Hoyt",
+   "office": "State House",
+   "district": "Y-4",
+   "committee": "HOYT, MICHAEL NICHOLSON",
+   "committee_id": "301441",
+   "party": null,
+   "total": 1600.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 1600.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Charles A Kimbell",
+   "office": "State House",
+   "district": "Y-5",
+   "committee": "KIMBELL, CHARLES A",
+   "committee_id": "227100",
+   "party": "Democratic",
+   "total": 1736.7,
+   "n_contrib": 11,
+   "by_type": {
+    "individuals": 1200.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 536.7
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Kirk White",
+   "office": "State House",
+   "district": "Y-A",
+   "committee": "WHITE, KIRK",
+   "committee_id": "184514",
+   "party": "Democratic",
+   "total": 4418.66,
+   "n_contrib": 36,
+   "by_type": {
+    "individuals": 1940.0,
+    "pacs_orgs": 500.0,
+    "party": 484.66,
+    "self": 0.0,
+    "other": 1494.0
+   },
+   "top_groups": [
+    {
+     "n": "ROCHESTER DEMOCRATIC COMMITTEE",
+     "amt": 286.0
+    },
+    {
+     "n": "ROCHESTER TOWN DEMOCRATIC COMMITTEE",
+     "amt": 198.66
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Thomas Charlton",
+   "office": "State House",
+   "district": "Y-W",
+   "committee": "CHARLTON, THOMAS",
+   "committee_id": "285469",
+   "party": "Republican",
+   "total": 9688.0,
+   "n_contrib": 19,
+   "by_type": {
+    "individuals": 1750.0,
+    "pacs_orgs": 3445.0,
+    "party": 3820.0,
+    "self": 150.0,
+    "other": 523.0
+   },
+   "top_groups": [
+    {
+     "n": "CHESTER GOP COOPERATIVE, INC.",
+     "amt": 3820.0
+    },
+    {
+     "n": "COMMON SENSE LEADERSHIP PAC",
+     "amt": 1250.0
+    },
+    {
+     "n": "VERMONT ASSOCIATION OF REALTORS PAC INC",
+     "amt": 645.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "John O’Brien",
+   "office": "State House",
+   "district": "YO1",
+   "committee": "O’BRIEN, JOHN",
+   "committee_id": "301309",
+   "party": null,
+   "total": 1200.0,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 1000.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 200.0
+   },
+   "top_groups": [],
+   "src": null
+  }
+ ]
+}
