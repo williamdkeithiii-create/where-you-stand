@@ -261,6 +261,7 @@ async function openPage(browser, base, opts = {}) {
   const live = SITE_DATA();
   const V = await openPage(browser, base, { storage: RETURNING });
   for (const [label, D] of [['app data phones download now', live], ['app data shipped inside the app', shipped]]) {
+    if (!D && label !== 'app data phones download now' && !APP) { console.log('  skip  shipped app data (iPhone checks off)'); continue; }
     if (!D) { ok('V-' + label, 'App and site match', false, 'App data present: ' + label, 'missing'); continue; }
     const r = await V.p.evaluate(D => {
       const CT = (window.__CONTACT || {}).m || {}; const out = { fields: 0, mism: [], per: {} };
