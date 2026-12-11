@@ -14,13 +14,18 @@ const targets = JSON.parse(fs.readFileSync(listFile, 'utf8'));
       await p.waitForTimeout(t.wait || 1500);
       rec.status = r ? r.status() : 0; rec.final = p.url(); rec.title = await p.title();
       rec.text = (await p.evaluate(() => document.body ? document.body.innerText : '')).slice(0, 400000);
-      rec.links = await p.evaluate(() => [...document.querySelectorAll('a[href]')].map(a => [a.href, (a.innerText || a.title || a.getAttribute('aria-label') || '').trim().replace(/\s+/g, ' ').slice(0, 200), (a.closest('tr,li,article,.card,div') || a).innerText.trim().replace(/\s+/g, ' ').slice(0, 300)]));
+      rec.links = await p.evaluate(() => [...document.querySelectorAll('a[href]')].map(a => { const lt = (a.innerText || a.title || a.getAttribute('aria-label') || '').trim().replace(/\s+/g, ' ').slice(0, 200);
+        let ctx = '', el = a; for (let i = 0; i < 8 && el.parentElement; i++) { el = el.parentElement; const t = (el.innerText || '').trim().replace(/\s+/g, ' '); if (t.length > 700) break; if (/\d/.test(t) && t.length > lt.length + 3) { ctx = t; break; } }
+        return [a.href, lt, ctx]; }));
+      if (t.last) { const body = rec.text; const low = body.toLowerCase(); rec.hasLast = low.includes(t.last.toLowerCase());
+        rec.distHit = t.dist ? new RegExp(t.dist, 'i').test(body) : null; const i = low.indexOf(t.last.toLowerCase()); rec.snip = i >= 0 ? body.slice(Math.max(0, i - 80), i + 120).replace(/\s+/g, ' ') : '';
+        delete rec.text; delete rec.links; }
       if (t.html) rec.html = (await p.content()).slice(0, 3000000);
       rec.botcheck = /captcha|are you a robot|verify you are human|access denied|attention required|just a moment/i.test(rec.title + ' ' + rec.text.slice(0, 2000));
       if (rec.status === 403 || rec.status === 429 || rec.botcheck) blocked.add(host);
     } catch (e) { rec.error = String(e).slice(0, 300); }
     await p.close(); fs.writeFileSync(path.join(outDir, t.id + '.json'), JSON.stringify(rec));
-    summary.push({ id: t.id, url: t.url, status: rec.status, final: rec.final, title: rec.title, links: (rec.links || []).length, textlen: (rec.text || '').length, botcheck: rec.botcheck, error: rec.error });
+    summary.push({ id: t.id, url: t.url, status: rec.status, final: rec.final, title: rec.title, links: (rec.links || []).length, textlen: (rec.text || '').length, botcheck: rec.botcheck, error: rec.error, hasLast: rec.hasLast, distHit: rec.distHit });
     console.log(JSON.stringify(summary[summary.length - 1]));
     await new Promise(r => setTimeout(r, 1500));
   }
