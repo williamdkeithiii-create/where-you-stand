@@ -17,9 +17,12 @@ import io
 import json
 import os
 import re
+import shutil
 import sys
+import tempfile
 import time
 import urllib.request
+import zipfile
 from collections import Counter, defaultdict
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -58,20 +61,47 @@ SUFFIX = ('JR', 'SR', 'II', 'III', 'IV', 'V')
 csv.field_size_limit(1 << 30)
 
 
-def open_csv(url, tries=4):
+TMP = tempfile.mkdtemp(prefix='ia_money_')
+
+
+def fetch(url, tries=4):
+    dest = os.path.join(TMP, re.sub(r'[^a-z0-9]+', '_', url.lower())[-60:])
     last = None
     for i in range(tries):
         time.sleep(2)
         try:
-            r = urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': UA}), timeout=900)
-            print(f'  GET {url} -> {r.status} {r.headers.get("Content-Type")} {r.headers.get("Content-Length")}',
-                  flush=True)
-            return csv.reader(io.TextIOWrapper(r, encoding='utf-8-sig', errors='replace', newline=''))
+            with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': UA}), timeout=1800) as r, \
+                    open(dest, 'wb') as f:
+                shutil.copyfileobj(r, f, 1 << 20)
+            print(f'  GET {url} -> {os.path.getsize(dest)/1e6:.1f} MB', flush=True)
+            return dest
         except Exception as e:  # noqa: BLE001
             last = e
             print(f'  retry {i+1} for {url}: {type(e).__name__}: {e}', flush=True)
             time.sleep(15 * (i + 1))
     raise SystemExit(f'could not fetch {url}: {last}')
+
+
+def open_csv(url):
+    """(header, row iterator) over the CSV at url; a zip download is read part by part (one header kept)."""
+    path = fetch(url)
+
+    def gen():
+        if zipfile.is_zipfile(path):
+            with zipfile.ZipFile(path) as z:
+                parts = sorted(n for n in z.namelist() if n.lower().endswith('.csv'))
+                print('  zip parts:', parts, flush=True)
+                for j, n in enumerate(parts):
+                    with z.open(n) as raw:
+                        rdr = csv.reader(io.TextIOWrapper(raw, encoding='utf-8-sig', errors='replace', newline=''))
+                        h = next(rdr, None)
+                        if j == 0:
+                            yield h
+                        yield from rdr
+        else:
+            with open(path, encoding='utf-8-sig', errors='replace', newline='') as f:
+                yield from csv.reader(f)
+    return gen()
 
 
 def norm(s):
@@ -118,9 +148,9 @@ def colmap(hdr, spec):
 
 
 REG_COLS = {
-    'code': ['committeecode', 'committeenumber', 'committeeid', 'commcode', 'committeeno'],
+    'code': ['committeenumber', 'committeecd', 'committeecode', 'committeeid'],
     'ctype': ['committeetype', 'commtype'],
-    'cname': ['committeename', 'commname'],
+    'cname': ['committeename', 'committeenm'],
     'cand': ['candidatename'],
     'cfirst': ['candidatefirst', 'candfirst'],
     'clast': ['candidatelast', 'candlast'],
@@ -131,14 +161,14 @@ REG_COLS = {
 }
 CON_COLS = {
     'date': ['contributionreceiveddate', 'date'],
-    'code': ['committeecode', 'committeenumber', 'committeeid'],
+    'code': ['committeecd', 'committeecode', 'committeenumber'],
     'ctype': ['committeetype'],
-    'cname': ['committeename'],
-    'tx': ['transactiontype', 'contributiontype', 'type'],
-    'ccode': ['contributingcommitteecode', 'contributingcommittee'],
-    'org': ['contributingorganization', 'organization'],
-    'first': ['firstname'],
-    'last': ['lastname'],
+    'cname': ['committeenm', 'committeename'],
+    'tx': ['transactiontype'],
+    'ccode': ['contrcommitteecd', 'contributingcommittee'],
+    'org': ['organizationnm', 'organization'],
+    'first': ['firstnm', 'firstname'],
+    'last': ['lastnm', 'lastname'],
     'amt': ['contributionamount', 'amount'],
 }
 
@@ -146,6 +176,7 @@ CON_COLS = {
 def load_register():
     rdr = open_csv(REGISTER)
     hdr = next(rdr)
+    hdr = [re.sub(r'^.*?(\w+)$', r'\1', h) if i == 0 else h for i, h in enumerate(hdr)]
     ix = colmap(hdr, REG_COLS)
     reg, ctypes = {}, Counter()
     for r in rdr:
@@ -192,6 +223,7 @@ def main():
             off = office_of(ct) or office_of(rg.get('ctype'), rg.get('office'))
         if not off:
             continue
+        stats['state-office rows: committee in register' if rg else 'state-office rows: committee not in register'] += 1
         if EXCLUDE_TX.search(tx):
             stats['excluded (loan/refund/transfer/interest)'] += 1
             continue
