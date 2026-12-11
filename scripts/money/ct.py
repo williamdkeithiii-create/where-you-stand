@@ -154,6 +154,17 @@ def main():
     for r in rows:
         k = (r.get('Committee ID'), r.get('Report Name'), r.get('Period Start'), r.get('Period End'))
         latest[k] = max(latest.get(k, 0), rid(r.get('Report ID')))
+    # Diagnostics on amendments (aggregate numbers only)
+    gsum = defaultdict(lambda: defaultdict(float))
+    for r in rows:
+        k = (r.get('Committee ID'), r.get('Report Name'), r.get('Period Start'), r.get('Period End'))
+        gsum[k][rid(r.get('Report ID'))] += money(r.get('Amount'))
+    multi = {k: v for k, v in gsum.items() if len(v) > 1}
+    full = sum(1 for k, v in multi.items() if v[max(v)] >= 0.9 * max(x for i, x in v.items() if i != max(v)))
+    print('report names:', Counter(r.get('Report Name') for r in rows).most_common(40))
+    print(f'report groups: {len(gsum)}, with more than one report id: {len(multi)}, '
+          f'latest >= 90% of an earlier version: {full}')
+    print('sections:', Counter((r.get('Section Letter'), r.get('Section Name')) for r in rows).most_common(25))
     stats, rtypes, offices = Counter(), Counter(), Counter()
     # Committee names per candidate (to skip transfers between the same candidate's committees)
     cand_cmtes = defaultdict(set)
