@@ -65,7 +65,7 @@ NICK_GROUPS = ['MIKE MICHAEL MICK', 'BOB ROB ROBERT BOBBY ROBBIE', 'JIM JAMES JI
                'JOHN JACK JOHNNY', 'TERRY TERRELL TERRENCE', 'MERV MERVIN', 'ROB ROBERT', 'WOODY WOODROW',
                'BEAU BEAUREGARD', 'FRED FREDERICK', 'RON RONALD', 'DON DONALD', 'KEN KENNETH', 'LARRY LAWRENCE',
                'JERRY GERALD', 'TED THEODORE', 'ANDY ANDREW', 'ALEX ALEXANDER ALEXANDRA', 'NICK NICHOLAS',
-               'JON JONATHAN', 'LIZ ELIZABETH BETH', 'SUE SUSAN SUZANNE', 'DEB DEBRA DEBORAH DEBBIE', 'CINDY CYNTHIA',
+               'JON JONATHAN', 'LIZ ELIZABETH BETH', 'SUE SUSAN SUZANNE', 'DEB DEBRA DEBORAH DEBBIE', 'STAN STANLEY', 'DAVE DAVID WOODY', 'CINDY CYNTHIA',
                'MEG MEGAN', 'JESS JESSICA', 'MANDY AMANDA', 'BECKY REBECCA', 'VICKI VICTORIA', 'DANI DANIELLE']
 NICK = {}
 for _g in NICK_GROUPS:
@@ -236,6 +236,10 @@ def place(cand, committee, filing, roster):
         if len(rs) == 1:
             return 'State Senate', next(iter(rs)), 'roster', None
     o = office_of(committee)
+    if o == 'State Senate' and last:
+        rs = {d for nm, d in roster if given_names(nm)[1] == last}
+        if len(rs) == 1:
+            return o, next(iter(rs)), 'committee name + roster surname', None
     if o:
         m = re.search(r'(?:DISTRICT|LD|DIST)\s*#?\s*0*(\d{1,2})\b', (committee or '').upper())
         return o, (m.group(1) if m and o == 'State Senate' else None), 'committee name', None
