@@ -222,18 +222,21 @@ def main():
     match = {}
     for fn in filers:
         ft = toks(fn)
-        if len(ft) < 2 or ORG_RE.search(fn):
+        nicks = set()
+        for q, r2 in re.findall(r'"([^"]*)"|\(([^)]*)\)', fn):
+            nicks |= set(norm(q or r2).split())
+        if not ft or (len(ft) < 2 and not nicks) or ORG_RE.search(fn):
             continue
+        given = firsts(ft[:-1]) | firsts(list(nicks))
         hits = []
         for off, dist, nm in people:
             pt = toks(nm)
-            plast = {pt[-1], ' '.join(pt[-2:])} | set(nm.upper().replace('-', ' ').split()[-1:])
             fl = ft[-1]
             last_ok = fl == pt[-1] or (len(pt) > 2 and fl == pt[-2]) or (len(ft) > 2 and ft[-2] == pt[-1]) \
                 or (fl in pt[1:] and len(pt) > 2)
             if not last_ok:
                 continue
-            if firsts(ft[:-1]) & firsts(pt[:-1]) or ft[0][:3] == pt[0][:3]:
+            if given & firsts(pt[:-1]) or (len(ft) > 1 and ft[0][:3] == pt[0][:3]):
                 hits.append((off, dist, nm))
         exact = [h for h in hits if toks(h[2])[-1] == ft[-1]]
         if len(exact) == 1:
