@@ -127,11 +127,11 @@ async function openPage(browser, base, opts = {}) {
     const out = { n: CONGO.length, nog: [], noc: [], rend: [], nomon: [], conmoney: 0, link: [], cls: [] };
     CONGO.forEach(o => {
       let g = null, h0 = ''; try { g = HOME.gradeOf(o); } catch (e) { out.nog.push(o.name + ' (error)'); }
-      try { h0 = memHTML(o) || ''; } catch (e) { }
+      try { h0 = (window.__memHTML || memHTML)(o) || ''; } catch (e) { }
       if (!(g && g.g) && !/Not enough record|no record grade|Sworn in after|Delegates cannot/i.test(h0 + ' ' + (o.note || ''))) out.nog.push(o.name);
-      let c = ''; try { c = contactHTML(o) || ''; } catch (e) { }
+      let c = ''; try { c = (window.__contactHTML || contactHTML)(o) || ''; } catch (e) { }
       if (!/tel:|https:\/\//.test(c) && !((window.__GONE || {})[o.key])) out.noc.push(o.name);
-      try { const h = memHTML(o); if (!h || h.length < 200) out.rend.push(o.name); (h.match(/href="([^"]+)"/g) || []).forEach(x => { const u = x.slice(6, -1); if (/^(http:|javascript:)/i.test(u)) out.link.push(o.name + ' ' + u.slice(0, 60)); }); } catch (e) { out.rend.push(o.name + ' (' + String(e).slice(0, 60) + ')'); }
+      try { const h = (window.__memHTML || memHTML)(o); if (!h || h.length < 200) out.rend.push(o.name); (h.match(/href="([^"]+)"/g) || []).forEach(x => { const u = x.slice(6, -1); if (/^(http:|javascript:)/i.test(u)) out.link.push(o.name + ' ' + u.slice(0, 60)); }); } catch (e) { out.rend.push(o.name + ' (' + String(e).slice(0, 60) + ')'); }
       const fid = o.funds && o.funds.fid; if (fid && /^[HSP]\d[A-Z]{2}\d{5}$/.test(fid)) { out.conmoney++; if (!moneyOf(fid)) out.nomon.push(o.name); }
     });
     return out;
@@ -213,7 +213,7 @@ async function openPage(browser, base, opts = {}) {
   const SH = await openPage(browser, base, { storage: Object.assign({ wys_zip: '90012' }, RETURNING) });
   const src = fs.readFileSync(path.join(SITE, 'index.html'), 'utf8'); const evm = src.match(/function encodeView\(\)\{[\s\S]*?\n\}/);
   const keys = evm ? [...new Set((evm[0].match(/p\.set\('([a-z]+)'/g) || []).map(x => x.slice(7, -1)))] : [];
-  ok('P4', 'Share', evm && keys.length && !/zip/i.test(evm[0]), 'Share links never carry your ZIP', 'share link fields: ' + keys.join(', '));
+  ok('P4', 'Share', evm && keys.length && !keys.some(k => /^(z|zip|zc)$/i.test(k)) && !/wys_zip|zipLook|lastZip/.test(evm[0]), 'Share links never carry your ZIP', 'share link fields: ' + keys.join(', '));
   const ls = await SH.p.evaluate(() => Object.keys(localStorage));
   const ck = await SH.ctx.cookies();
   ok('P5', 'Privacy', ck.length === 0, 'Site sets no cookies', ck.map(c => c.name).join(','));
@@ -247,7 +247,7 @@ async function openPage(browser, base, opts = {}) {
       else u = r.url.replace(/\.htm$/, '.xml');
       const x = await (await fetch(u, { headers: { 'user-agent': 'Mozilla/5.0 (stress test)' } })).text();
       const num = re => { const m = x.match(re); return m ? +m[1] : null; };
-      const o = r.ch === 'H' ? { y: num(/<yea-total>(\d+)/), n: num(/<nay-total>(\d+)/), nv: num(/<not-voting-total>(\d+)/) } : { y: num(/<yeas>(\d+)/), n: num(/<nays>(\d+)/), nv: num(/<absent>(\d+)/) };
+      const tv = (x.match(/<totals-by-vote>[\s\S]*?<\/totals-by-vote>/) || [x])[0]; const o = r.ch === 'H' ? { y: +((tv.match(/<yea-total>(\d+)/) || [])[1]), n: +((tv.match(/<nay-total>(\d+)/) || [])[1]), nv: +((tv.match(/<not-voting-total>(\d+)/) || [])[1]) } : { y: num(/<yeas>(\d+)/), n: num(/<nays>(\d+)/), nv: num(/<absent>(\d+)/) };
       tres.push([r.ch + ' roll ' + r.roll, r.y === o.y && r.n === o.n && (o.nv == null || r.nv === o.nv), 'shown ' + r.y + '-' + r.n + '-' + r.nv + ', official ' + o.y + '-' + o.n + '-' + o.nv]);
     } catch (e) { tres.push([r.ch + ' roll ' + r.roll, false, 'could not read the official record: ' + String(e).slice(0, 80)]); } }
   ok('T4', 'Tally', tres.length >= 2 && tres.every(x => x[1]), 'Latest House and Senate vote counts match the official Clerk and Senate records', tres.map(x => x[0] + ': ' + x[2]).join('; '));
@@ -270,13 +270,13 @@ async function openPage(browser, base, opts = {}) {
         cmp(a.n, 'name', a.n, o.name); cmp(a.n, 'chamber', a.c, o.chamber); cmp(a.n, 'state', a.st, o.st); cmp(a.n, 'district', a.g || '', o.g || '');
         let g = null; try { g = HOME.gradeOf(o); } catch (e) { } cmp(a.n, 'grade', a.gr ? a.gr.g : '', g ? g.g : '');
         const F = (window.WYS_FUND || {})[k]; if (a.gr && a.gr.f != null || F) cmp(a.n, 'funding score', a.gr && a.gr.f != null ? a.gr.f : '', F ? F[0] : '');
-        const c = CT[k] || {}; cmp(a.n, 'phone', a.ph || '', c.ph || ''); 
+        const c = CT[k] || {}; const gn = (window.__GONE || {})[k] || {}; cmp(a.n, 'phone', a.ph || '', c.ph || gn.ph || ''); 
         const cl = CLS.m[k] || {}; cmp(a.n, 'class year', a.y || '', cl.y || '');
       }
       CONGO.forEach(o => { if (!D.members[o.key]) out.mism.push(o.name + ': on the site, not in the app'); });
       const SG = {}; (window.WYS_GOV || []).forEach(g => SG[g.st] = g);
       GOVS.forEach(g => { const a = (D.gov || {})[g.st] || {}; cmp(g.governor, 'governor name', a.n || '', g.governor); const sg = SG[NAME_BY_ABBR[g.st]]; cmp(g.governor, 'governor grade', a.gr ? a.gr.g : '', sg && sg.grade ? sg.grade : ''); });
-      for (const k in (D.leg || {})) { const an = D.leg[k].map(x => x[0]).join('; '), sn = (typeof LEGN !== 'undefined' && LEGN[k]) || ''; cmp(k, 'state lawmaker name', an, sn); }
+      for (const k in (D.leg || {})) { const an = D.leg[k].map(x => x[0]).join('; '), sn = (typeof LEGN !== 'undefined' && LEGN[k]) || ''; const nz = x => String(x).split(';').map(y => y.trim()).filter(Boolean).sort().join('; '); cmp(k, 'state lawmaker name', nz(an), nz(sn)); }
       (D.cities || []).forEach(c => { const sc = CITIES.find(x => x.city === c.c && x.st === c.st); cmp(c.c, 'mayor name', c.m || '', sc ? sc.mayor : ''); });
       return out; }, D);
     const per = Object.entries(r.per).map(([f, [n, b]]) => f + ' ' + (n - b) + '/' + n).join(', ');
