@@ -22,18 +22,13 @@ for cid, h in sorted(names)[:200]:
         allsrc += get(f'{BASE}{cid}.{h}.js')
     except Exception as e:
         pass
-eps = Counter(re.findall(r'["`/]((?:Public\w*|Candidate\w*|Search\w*|Lookup\w*|Common\w*|Office\w*|Election\w*|Filer\w*|Registration\w*)/[A-Za-z]+)', allsrc))
-for e, n in sorted(eps.items()):
-    print('EP', e)
+eps0 = Counter(re.findall(r'["`/]((?:Public\w*|Candidate\w*|Search\w*|Lookup\w*|Common\w*|Office\w*|Election\w*|Filer\w*|Registration\w*)/[A-Za-z]+)', allsrc))
 for m in list(re.finditer(r'PublicSearch|publicSearch|searchCandidate|SearchCandidate', allsrc))[:5]:
     print('[ctx]', allsrc[max(0, m.start()-300):m.start()+400].replace('\n', ' ')); print()
-req = urllib.request.Request(API + 'ExportData/GetExportPublicDownloadData', data=json.dumps({'transactionTypeCode': 'TCON', 'type': 'CSV', 'filingYear': 2025}).encode(), headers=dict(H, **{'Content-Type': 'application/json'}), method='POST')
-b = urllib.request.urlopen(req, timeout=1800).read()
-rows = list(csv.reader(io.StringIO(b.decode('utf-8-sig', 'replace'))))
-hdr = rows[0]; ix = {c: i for i, c in enumerate(hdr)}
-print('2025 rows', len(rows), 'cols', len(hdr), 'row widths', Counter(len(r) for r in rows).most_common(5))
-ok = [r for r in rows[1:] if len(r) == len(hdr)]
-for c in ('Registration Type', 'Transaction Type', 'Transaction Sub Type', 'Contributor Type', 'Election Type', 'Election Year', 'Amended', 'Timed Report Name', 'Report Name'):
-    print('COL', c, Counter(r[ix[c]] for r in ok).most_common(25))
-d = sorted(r[ix['Transaction Date']] for r in ok if re.fullmatch(r'\d\d/\d\d/\d{4}', r[ix['Transaction Date']]))
-print('2025 date sample', d[:1], d[-1:], Counter(x[-4:] for x in d).most_common())
+
+for ep in ('GetPublicFilingReports', 'GetCandidateDetails', 'GetCandidateCommitteDetails', 'GetAllCandidateDetails', 'GetOfficeSoughtLookup', 'GetPublicFilerProfileFiling', 'GetFilerDetailsById', 'GetCombinedFinancialTotalsDetails'):
+    for m in list(re.finditer(ep, allsrc))[:2]:
+        print('[ep]', ep, '::', allsrc[max(0, m.start()-250):m.start()+250].replace('\n', ' ')); print()
+for kw in ('candidateProfile', 'CandidateProfile', 'searchCandidate'):
+    for m in list(re.finditer(kw, allsrc))[:6]:
+        print('[kw]', kw, '::', allsrc[max(0, m.start()-200):m.start()+300].replace('\n', ' ')); print()
