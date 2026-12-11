@@ -23,6 +23,7 @@ MAYOR = "Kirk Watson"
 KEEP = 300
 VOTED = {'Yes': 'Y', 'No': 'N', 'Abstain': 'Abs', 'Recused': 'Abs', 'Absent': 'A', 'Off Dais': 'A'}
 NREQ = [0]
+BOARD = {'Director', 'President'}
 
 
 def get(params):
@@ -79,8 +80,12 @@ def main():
         items.setdefault(r['item_id'], []).append(r)
     stats = {n: collections.Counter() for n in list(ROSTER.values()) + [MAYOR]}
     votes, total = [], 0
+    board = 0
     for iid, rs in items.items():
         if not any(r.get('vote_cast') in VOTED for r in rs):
+            continue
+        if any(r.get('voter_title') in BOARD for r in rs):
+            board += 1  # council members sitting as another board (e.g. Austin Housing Finance Corp.)
             continue
         total += 1
         by = {}
@@ -121,13 +126,13 @@ def main():
         del v['_k']
     out = {'city': 'Austin', 'st': 'TX', 'source': 'City of Austin City Clerk, Council Voting Record (data.austintexas.gov)',
            'src': SRC, 'from': a, 'through': votes[0]['date'] if votes else b,
-           'notes': ('Final recorded vote on each agenda item at City Council meetings (consent items listed one by one, '
-                     'as the Clerk records them; items withdrawn or with no action are not counted); '
+           'notes': ('Final recorded vote on each City Council agenda item (consent items listed one by one, as the Clerk records them; '
+                     'items withdrawn or with no action, and votes taken as the Austin Housing Finance Corp. board, are not counted); '
                      'absent = Absent + Off Dais, abstain = Abstain + Recused; Mayor votes as a council member; '
                      'the Clerk notes the approved minutes are the official record.'),
            'members': members, 'votes': votes,
            'unmatched': [list(k) + [c] for k, c in unmatched.most_common()],
-           'roll_calls': total, 'records': len(recs), 'requests': NREQ[0]}
+           'roll_calls': total, 'board_items_excluded': board, 'records': len(recs), 'requests': NREQ[0]}
     json.dump(out, sys.stdout, indent=1, ensure_ascii=False)
 
 
