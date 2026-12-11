@@ -83,14 +83,18 @@ jobs:
           APP=$(find /tmp/dd/Build/Products -name 'App.app' -maxdepth 3 | head -1)
           xcrun simctl install "$UDID" "$APP"
           mkdir -p /tmp/shots
-          xcrun simctl launch "$UDID" com.currenthue.whereyoustand
+          xcrun simctl launch --stdout=/tmp/shots/stdout.txt --stderr=/tmp/shots/stderr.txt "$UDID" com.currenthue.whereyoustand
           for s in 6 14 22 30 38 46; do sleep 8; xcrun simctl io "$UDID" screenshot "/tmp/shots/app-$s.png"; done
           sleep 22; xcrun simctl io "$UDID" screenshot /tmp/shots/full-site-in-app.png
           sleep 10; xcrun simctl io "$UDID" screenshot /tmp/shots/full-site-in-app-2.png
           xcrun simctl spawn "$UDID" log show --last 3m --predicate 'process == "App"' --style compact > /tmp/shots/app-log.txt 2>&1 || true
           grep -iE 'crash|fatal|error' /tmp/shots/app-log.txt | head -40 || true
           echo "App still running at the end?"; xcrun simctl spawn "$UDID" launchctl list | grep -i whereyoustand || echo "NOT RUNNING"
-          ls ~/Library/Logs/DiagnosticReports/ 2>/dev/null | grep -i '^App' && head -c 4000 ~/Library/Logs/DiagnosticReports/App*.ips || echo "No crash report"
+          echo "=====APP STDERR"; tail -60 /tmp/shots/stderr.txt || true; echo "=====APP STDOUT"; tail -40 /tmp/shots/stdout.txt || true
+          echo "=====CRASH REPORTS"; ls -t ~/Library/Logs/DiagnosticReports/ 2>/dev/null | head -10
+          R=$(ls -t ~/Library/Logs/DiagnosticReports/*.ips 2>/dev/null | head -1); [ -n "$R" ] && head -c 6000 "$R" || echo "No crash report"
+          echo "=====WHY IT STOPPED"; xcrun simctl spawn "$UDID" log show --last 6m --style compact --predicate 'eventMessage CONTAINS "whereyoustand" AND (eventMessage CONTAINS[c] "termin" OR eventMessage CONTAINS[c] "crash" OR eventMessage CONTAINS[c] "exit")' 2>&1 | tail -30 || true
+          echo "=====APP LOG TAIL"; tail -40 /tmp/shots/app-log.txt || true
           # Small copies of the screenshots printed into the log, so they can be read without downloading the artifact
           for f in /tmp/shots/*.png; do n=$(basename "$f" .png); sips -Z 560 -s format jpeg -s formatOptions 45 "$f" --out "/tmp/$n.jpg" >/dev/null; echo "=====SHOT $n BEGIN"; base64 -b 120 -i "/tmp/$n.jpg"; echo "=====SHOT $n END"; done
           xcrun simctl terminate "$UDID" com.currenthue.whereyoustand || true
