@@ -8,7 +8,7 @@ op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiej
 B = 'https://cfrs.elections.delaware.gov'
 def req(u, data=None):
     time.sleep(3)
-    body = urllib.parse.urlencode(data).encode() if data is not None else None
+    body = urllib.parse.urlencode(data, doseq=True).encode() if data is not None else None
     r = op.open(urllib.request.Request(u, data=body, headers={'User-Agent': UA}), timeout=300)
     return r.geturl(), r.headers.get('Content-Type'), r.read()
 req(B + '/Public/ViewReceiptsMain')
@@ -22,7 +22,21 @@ form = {'hdnTP': '', 'txtContributorName': '', 'txtFirstName': '', 'txtStreet': 
         'btnSearch': 'Search', 'hdnddlOffice': 'SO', 'hdnddlCounty': '', 'hdnddlOfficeSought': '', 'hdnddljurisdiction': '',
         'FilingYear': '', 'FilingPeriodName': '', 'ContributorType': '', 'ContributionType': '', 'ddlOffice': 'SO',
         'ddlCounty': '', 'ddlOfficeSought': '', 'ddljurisdiction': ''}
-url, ct, b = req(B + '/Public/ViewReceipts?theme=vista', form)
+fs = h0[h0.find('<form'):h0.find('</form>')]
+names = []
+for m in re.finditer(r'<(input|select|textarea)\b([^>]*)>', fs, re.I):
+    n = re.search(r"name\s*=\s*['\"]([^'\"]+)", m.group(2))
+    t = re.search(r"type\s*=\s*['\"]([^'\"]+)", m.group(2))
+    if n: names.append((n.group(1), (t.group(1) if t else m.group(1)).lower()))
+print('FORM NAMES', names)
+full = []
+for n, t in names:
+    if t in ('checkbox', 'button', 'image'): continue
+    if t == 'submit' and n != 'btnSearch': continue
+    full.append((n, form.get(n, '')))
+for n in form:
+    if n not in dict(full): full.append((n, form[n]))
+url, ct, b = req(B + '/Public/ViewReceipts?theme=vista', full)
 h = b.decode('utf-8', 'replace')
 print('RESULT', url, ct, len(h), repr(h[:200]))
 for m in re.finditer(r'<a[^>]*id="export"[^>]*>', h): print('EXPORT', m.group(0))
