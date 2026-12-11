@@ -68,10 +68,6 @@
      "amt": 2875.0
     },
     {
-     "n": "Wynn Mosman Business Account",
-     "amt": 1000.0
-    },
-    {
      "n": "R and L Lezamiz, Inc",
      "amt": 1000.0
     },
@@ -82,6 +78,10 @@
     {
      "n": "Lake City Law Group PLLC",
      "amt": 1000.0
+    },
+    {
+     "n": "Ralston Group Properties",
+     "amt": 750.0
     }
    ],
    "src": null
@@ -390,10 +390,6 @@
      "amt": 10000.0
     },
     {
-     "n": "J.M. AULD RENTAL ACCOUNT",
-     "amt": 10000.0
-    },
-    {
      "n": "Freedom Northwest Credit Union",
      "amt": 10000.0
     },
@@ -403,6 +399,10 @@
     },
     {
      "n": "Altria Client Services LLC",
+     "amt": 10000.0
+    },
+    {
+     "n": "PMI US Corporate Services",
      "amt": 10000.0
     }
    ],
@@ -1100,6 +1100,46 @@
     {
      "n": "Leadership for Idaho PAC",
      "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Robin Weldy",
+   "office": "State Senate",
+   "district": "6",
+   "committee": "Weldy for Idaho",
+   "committee_id": "3469",
+   "party": "Democratic",
+   "total": 28742.79,
+   "n_contrib": 248,
+   "by_type": {
+    "individuals": 24892.79,
+    "pacs_orgs": 3800.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 50.0
+   },
+   "top_groups": [
+    {
+     "n": "Gem State Victory Fund",
+     "amt": 1000.0
+    },
+    {
+     "n": "IDLCC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Nez Perce County Democrats",
+     "amt": 600.0
+    },
+    {
+     "n": "Adams County Democrats",
+     "amt": 500.0
+    },
+    {
+     "n": "Bennett Lumber Products, Inc.",
+     "amt": 200.0
     }
    ],
    "src": null
@@ -2707,12 +2747,12 @@
      "amt": 1000.0
     },
     {
-     "n": "James P. Hughes D.D.S business account",
-     "amt": 1000.0
-    },
-    {
      "n": "Confidential Solutions",
      "amt": 100.0
+    },
+    {
+     "n": "Ron Miller Books Inc",
+     "amt": 25.0
     }
    ],
    "src": null
