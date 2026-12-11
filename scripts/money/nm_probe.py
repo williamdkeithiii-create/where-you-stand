@@ -20,7 +20,7 @@ for pre in ('api/', 'api///'):
 print('bytes', os.path.getsize(p))
 with open(p, 'rb') as f:
     print('first bytes', f.read(3))
-SKIP = re.compile(r'name|address|street|city|zip|employer|occupation|description|memo|purpose|first|last|middle|suffix|prefix', re.I)
+SKIP = re.compile(r'contrib|donor|payee|lender|individual|entity|source|from|name|address|street|city|zip|employer|occupation|description|memo|purpose|first|last|middle|suffix|prefix', re.I)
 OK = re.compile(r'committee name|candidate name|filer name|office|district|party', re.I)
 with open(p, encoding='utf-8-sig', errors='replace', newline='') as f:
     rd = csv.reader(f)
@@ -34,7 +34,9 @@ with open(p, encoding='utf-8-sig', errors='replace', newline='') as f:
             cnt[i][v] += 1
 print('rows', n)
 for h, c in zip(hdr, cnt):
-    allow = (not SKIP.search(h)) or (OK.search(h) and not re.search(r'contrib|donor|payee|lender|individual', h, re.I))
+    allow = (not SKIP.search(h)) or (OK.search(h) and not re.search(r'contrib|donor|payee|lender|individual|entity|source|from', h, re.I))
+    if allow and len(c) > 3000 and not re.search('office|type|district|party|committee|candidate', h, re.I):
+        allow = False
     if allow:
         print('COL', h, 'distinct', len(c), c.most_common(25) if len(c) < 5000 or re.search('office|type|district|party', h, re.I) else '(many)')
     else:
