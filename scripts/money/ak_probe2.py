@@ -59,7 +59,7 @@ for yr in ('2026', '2024'):
     r, b = get(C, g)
     rows = show(r, b, 'candidates ' + yr)
     if rows:
-        for x in rows[1:4]: print('   ', x)
+        pass
         hd = rows[0]
         for col in hd:
             if re.search(r'(?i)office|status|party|type', col):
