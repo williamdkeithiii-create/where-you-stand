@@ -102,6 +102,19 @@ def key(n):
     return (t[0], t[-1]) if len(t) >= 2 else ('', t[0] if t else '')
 
 
+def display(n):
+    """'LAST (NOTE), FIRST M.' as the Registry lists it -> 'First M. Last' (nicknames in quotes kept)."""
+    n = re.sub(r'\((?:GOVERNOR|SENATE|HOUSE)[^)]*\)', ' ', n or '', flags=re.I)
+    parts = [' '.join(x.split()) for x in n.split(',') if x.strip()]
+    if not parts:
+        return ''
+    last, rest = parts[0], parts[1:]
+    suf = [x for x in rest if x.upper().replace('.', '') in SUFFIX]
+    first = [x for x in rest if x not in suf]
+    out = ' '.join(first + [last] + suf)
+    return ' '.join(w if w.replace('.', '') in ('II', 'III', 'IV') else w.title() for w in out.split())
+
+
 def pdate(s):
     m = re.match(r'(\d{1,2})/(\d{1,2})/(\d{4})', (s or '').strip())
     return '%s-%02d-%02d' % (m.group(3), int(m.group(1)), int(m.group(2))) if m else None
@@ -240,7 +253,7 @@ def main():
     for c, a in agg.items():
         top = sorted(a['groups'].items(), key=lambda x: -x[1])[:5]
         out_f.append({
-            'cand': c[3], 'office': c[0], 'district': c[1], 'committee': c[3], 'committee_id': None, 'party': c[2],
+            'cand': display(c[3]), 'office': c[0], 'district': c[1], 'committee': c[3], 'committee_id': None, 'party': c[2],
             'total': round(a['total'], 2), 'n_contrib': a['n'],
             'by_type': {k: round(a['by'].get(k, 0.0), 2) for k in ('individuals', 'pacs_orgs', 'party', 'self', 'other')},
             'top_groups': [{'n': a['gname'][g], 'amt': round(v, 2)} for g, v in top],
