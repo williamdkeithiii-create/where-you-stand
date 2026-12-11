@@ -294,13 +294,33 @@ def ex_DE():
     return out
 
 def ex_PR():
-    out = []
-    r = raw('PR_S')
-    for m in re.finditer(r'href="(/[a-z0-9\-]+)"[^>]*>\s*<div[^>]*><img[^>]*alt="foto de ([^"]+)"', r.get('html', '')):
-        out.append(('U', None, m.group(2), 'https://senado.pr.gov' + m.group(1), 'PR_S'))
+    out = ex_PRH()
+    h = (raw('PR_S') or {}).get('html', '')
+    for m in re.finditer(r'alt="foto de ([^"]+)"', h):
+        hs = re.findall(r'href="(/[a-z0-9\-]+)"', h[max(0, m.start() - 600):m.start()])
+        if hs:
+            out.append(('U', None, m.group(1), 'https://senado.pr.gov' + hs[-1], 'PR_S'))
     return out
 
-EX = {'30': ex_MT, '10': ex_DE, '72': ex_PR, '54': ex_WV, '38': ex_ND, '44': ex_RI, '46': ex_SD, '35': ex_NM, '49': ex_UT, '41': ex_OR, '36': ex_NY, '56': ex_WY, '02': ex_AK,
+def ex_AL():
+    out = []
+    for f in ('AL_S', 'AL_HM'):
+        h = (raw(f) or {}).get('html', '')
+        for m in re.finditer(r'aria-label="View profile for ([^"]+)"[^>]*href="(/(senate|house)/leaders-and-members/[a-z0-9\-]+)"', h):
+            seg = re.sub(r'<[^>]+>', ' ', h[m.end():m.end() + 6000])
+            d = re.search(r'(Senate|House) District (\d+)', seg)
+            if d:
+                out.append(('U' if m.group(3) == 'senate' else 'L', d.group(2), m.group(1), 'https://alaleg.gov' + m.group(2), f))
+    return out
+
+def ex_PRH():
+    out = []
+    t = (raw('PR_H') or {}).get('text', '')
+    for m in re.finditer(r'\n([A-ZÁÉÍÓÚÑÜ][A-ZÁÉÍÓÚÑÜ‘’\'"“”. \-]{4,})\n(?:[^\n]*\n){0,4}?Distrito:\s*\n(?:\s*\n)*\s*(\d+)\s*[–-]', t):
+        out.append(('L', m.group(2), m.group(1).title(), 'https://www.camara.pr.gov/representante/', 'PR_H'))
+    return out
+
+EX = {'01': ex_AL, '30': ex_MT, '10': ex_DE, '72': ex_PR, '54': ex_WV, '38': ex_ND, '44': ex_RI, '46': ex_SD, '35': ex_NM, '49': ex_UT, '41': ex_OR, '36': ex_NY, '56': ex_WY, '02': ex_AK,
       '31': ex_NE, '32': ex_NV, '24': ex_MD, '20': ex_KS, '22': ex_LA, '05': ex_AR, '17': ex_IL, '08': ex_CO, '13': ex_GA}
 
 def run(states=None):
