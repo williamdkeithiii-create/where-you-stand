@@ -1,54 +1,12 @@
 [
 {
-"id": "V460000",
-"url": "https://akleg.gov/legislator.php?id=TTN",
+"id": "V410000",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=1",
 "checks": [
 [
-"U0200M|Cathy Tilton",
+"U31001|Bob Hallstrom",
 [
-"tilton"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*m\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460001",
-"url": "https://akleg.gov/legislator.php?id=alr",
-"checks": [
-[
-"L02023|Jamie Allard",
-[
-"allard"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*23\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460002",
-"url": "https://akleg.gov/legislator.php?id=bjk",
-"checks": [
-[
-"U0200D|Jesse Bjorkman",
-[
-"bjorkman"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*d\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460003",
-"url": "https://akleg.gov/legislator.php?id=byn",
-"checks": [
-[
-"L02001|Jeremy Bynum",
-[
-"bynum"
+"hallstrom"
 ],
 "(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*1\\b"
 ]
@@ -56,377 +14,13 @@
 "fast": 1
 },
 {
-"id": "V460004",
-"url": "https://akleg.gov/legislator.php?id=cai",
+"id": "V410001",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=10",
 "checks": [
 [
-"L02035|Ashley Carrick",
+"U31010|Wendy DeBoer",
 [
-"carrick"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*35\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460005",
-"url": "https://akleg.gov/legislator.php?id=cla",
-"checks": [
-[
-"U0200H|Matt Claman",
-[
-"claman"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*h\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460006",
-"url": "https://akleg.gov/legislator.php?id=cos",
-"checks": [
-[
-"L02015|Mia Costello",
-[
-"costello"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*15\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460007",
-"url": "https://akleg.gov/legislator.php?id=cou",
-"checks": [
-[
-"L02011|Julie Coulombe",
-[
-"coulombe"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*11\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460008",
-"url": "https://akleg.gov/legislator.php?id=crn",
-"checks": [
-[
-"U0200R|Mike Cronk",
-[
-"cronk"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*r\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460009",
-"url": "https://akleg.gov/legislator.php?id=dnb",
-"checks": [
-[
-"U0200J|Forrest Dunbar",
-[
-"dunbar"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*j\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460010",
-"url": "https://akleg.gov/legislator.php?id=edg",
-"checks": [
-[
-"L02037|Bryce Edgmon",
-[
-"edgmon"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*37\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460011",
-"url": "https://akleg.gov/legislator.php?id=ela",
-"checks": [
-[
-"L02008|Bill Elam",
-[
-"elam"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*8\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460012",
-"url": "https://akleg.gov/legislator.php?id=fie",
-"checks": [
-[
-"L02017|Zack Fields",
-[
-"fields"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*17\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460013",
-"url": "https://akleg.gov/legislator.php?id=fon",
-"checks": [
-[
-"L02039|Neal Foster",
-[
-"foster"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*39\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460014",
-"url": "https://akleg.gov/legislator.php?id=frb",
-"checks": [
-[
-"L02040|Robyn Frier",
-[
-"frier"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*40\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460015",
-"url": "https://akleg.gov/legislator.php?id=gal",
-"checks": [
-[
-"L02014|Alyse Galvin",
-[
-"galvin"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*14\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460016",
-"url": "https://akleg.gov/legislator.php?id=gie",
-"checks": [
-[
-"U0200E|Cathy Giessel",
-[
-"giessel"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*e\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460017",
-"url": "https://akleg.gov/legislator.php?id=gra",
-"checks": [
-[
-"U0200G|Elvi Gray-Jackson",
-[
-"gray-jackson"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*g\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460018",
-"url": "https://akleg.gov/legislator.php?id=gry",
-"checks": [
-[
-"L02020|Andrew Gray",
-[
-"gray"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*20\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460019",
-"url": "https://akleg.gov/legislator.php?id=hla",
-"checks": [
-[
-"L02009|Ky Holland",
-[
-"holland"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*9\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460020",
-"url": "https://akleg.gov/legislator.php?id=hll",
-"checks": [
-[
-"L02016|Carolyn Hall",
-[
-"hall"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*16\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460021",
-"url": "https://akleg.gov/legislator.php?id=hms",
-"checks": [
-[
-"L02002|Rebecca Himschoot",
-[
-"himschoot"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*2\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460022",
-"url": "https://akleg.gov/legislator.php?id=hnn",
-"checks": [
-[
-"L02004|Sara Hannan",
-[
-"hannan"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*4\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460023",
-"url": "https://akleg.gov/legislator.php?id=hof",
-"checks": [
-[
-"U0200S|Lyman Hoffman",
-[
-"hoffman"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*s\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460024",
-"url": "https://akleg.gov/legislator.php?id=jhs",
-"checks": [
-[
-"L02025|DeLena Johnson",
-[
-"johnson"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*25\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460025",
-"url": "https://akleg.gov/legislator.php?id=jim",
-"checks": [
-[
-"L02038|Nellie Jimmie",
-[
-"jimmie"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*38\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460026",
-"url": "https://akleg.gov/legislator.php?id=jos",
-"checks": [
-[
-"L02013|Andy Josephson",
-[
-"josephson"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*13\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460027",
-"url": "https://akleg.gov/legislator.php?id=kau",
-"checks": [
-[
-"U0200F|James Kaufman",
-[
-"kaufman"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*f\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460028",
-"url": "https://akleg.gov/legislator.php?id=kaw",
-"checks": [
-[
-"U0200P|Scott Kawasaki",
-[
-"kawasaki"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*p\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460029",
-"url": "https://akleg.gov/legislator.php?id=kie",
-"checks": [
-[
-"U0200B|Jesse Kiehl",
-[
-"kiehl"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*b\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460030",
-"url": "https://akleg.gov/legislator.php?id=kop",
-"checks": [
-[
-"L02010|Chuck Kopp",
-[
-"kopp"
+"deboer"
 ],
 "(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*10\\b"
 ]
@@ -434,181 +28,27 @@
 "fast": 1
 },
 {
-"id": "V460031",
-"url": "https://akleg.gov/legislator.php?id=mca",
+"id": "V410002",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=11",
 "checks": [
 [
-"L02030|Kevin McCabe",
+"U31011|Terrell McKinney",
 [
-"mccabe"
+"mckinney"
 ],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*30\\b"
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*11\\b"
 ]
 ],
 "fast": 1
 },
 {
-"id": "V460032",
-"url": "https://akleg.gov/legislator.php?id=mna",
+"id": "V410003",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=12",
 "checks": [
 [
-"L02019|Genevieve Mina",
+"U31012|Merv Riepe",
 [
-"mina"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*19\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460033",
-"url": "https://akleg.gov/legislator.php?id=moo",
-"checks": [
-[
-"L02028|Elexie Moore",
-[
-"moore"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*28\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460034",
-"url": "https://akleg.gov/legislator.php?id=mrr",
-"checks": [
-[
-"U0200L|Kelly Merrick",
-[
-"merrick"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*l\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460035",
-"url": "https://akleg.gov/legislator.php?id=mye",
-"checks": [
-[
-"U0200Q|Robb Myers",
-[
-"myers"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*q\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460036",
-"url": "https://akleg.gov/legislator.php?id=ned",
-"checks": [
-[
-"L02018|David Nelson",
-[
-"nelson"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*18\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460037",
-"url": "https://akleg.gov/legislator.php?id=neg",
-"checks": [
-[
-"L02029|Garret Nelson",
-[
-"nelson"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*29\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460038",
-"url": "https://akleg.gov/legislator.php?id=ols",
-"checks": [
-[
-"U0200T|Donny Olson",
-[
-"olson"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*t\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460039",
-"url": "https://akleg.gov/legislator.php?id=pra",
-"checks": [
-[
-"L02033|Mike Prax",
-[
-"prax"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*33\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460040",
-"url": "https://akleg.gov/legislator.php?id=rac",
-"checks": [
-[
-"U0200O|George Rauscher",
-[
-"rauscher"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*o\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460041",
-"url": "https://akleg.gov/legislator.php?id=ruf",
-"checks": [
-[
-"L02007|Justin Ruffridge",
-[
-"ruffridge"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*7\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460042",
-"url": "https://akleg.gov/legislator.php?id=sad",
-"checks": [
-[
-"L02024|Dan Saddler",
-[
-"saddler"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*24\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460043",
-"url": "https://akleg.gov/legislator.php?id=scg",
-"checks": [
-[
-"L02012|Calvin Schrage",
-[
-"schrage"
+"riepe"
 ],
 "(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*12\\b"
 ]
@@ -616,55 +56,209 @@
 "fast": 1
 },
 {
-"id": "V460044",
-"url": "https://akleg.gov/legislator.php?id=scw",
+"id": "V410004",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=13",
 "checks": [
 [
-"L02036|Becky Schwanke",
+"U31013|Ashlei Spivey",
 [
-"schwanke"
+"spivey"
 ],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*36\\b"
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*13\\b"
 ]
 ],
 "fast": 1
 },
 {
-"id": "V460045",
-"url": "https://akleg.gov/legislator.php?id=smn",
+"id": "V410005",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=14",
 "checks": [
 [
-"U0200A|Bert Stedman",
+"U31014|John Arch",
 [
-"stedman"
+"arch"
 ],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*a\\b"
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*14\\b"
 ]
 ],
 "fast": 1
 },
 {
-"id": "V460046",
-"url": "https://akleg.gov/legislator.php?id=spp",
+"id": "V410006",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=15",
 "checks": [
 [
-"L02032|Will Stapp",
+"U31015|Woody Wordekemper",
 [
-"stapp"
+"wordekemper"
 ],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*32\\b"
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*15\\b"
 ]
 ],
 "fast": 1
 },
 {
-"id": "V460047",
-"url": "https://akleg.gov/legislator.php?id=stc",
+"id": "V410007",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=16",
 "checks": [
 [
-"L02026|Steve St. Clair",
+"U31016|Ben Hansen",
 [
-"clair"
+"hansen"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*16\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410008",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=17",
+"checks": [
+[
+"U31017|Glen Meyer",
+[
+"meyer"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*17\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410009",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=18",
+"checks": [
+[
+"U31018|Christy Armendariz",
+[
+"armendariz"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*18\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410010",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=19",
+"checks": [
+[
+"U31019|Robert Dover",
+[
+"dover"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*19\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410011",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=2",
+"checks": [
+[
+"U31002|Rob Clements",
+[
+"clements"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*2\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410012",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=20",
+"checks": [
+[
+"U31020|John Fredrickson",
+[
+"fredrickson"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*20\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410013",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=21",
+"checks": [
+[
+"U31021|Beau Ballard",
+[
+"ballard"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*21\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410014",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=22",
+"checks": [
+[
+"U31022|Mike Moser",
+[
+"moser"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*22\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410015",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=23",
+"checks": [
+[
+"U31023|Jared Storm",
+[
+"storm"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*23\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410016",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=24",
+"checks": [
+[
+"U31024|Jana Hughes",
+[
+"hughes"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*24\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410017",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=25",
+"checks": [
+[
+"U31025|Carolyn Bosn",
+[
+"bosn"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*25\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410018",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=26",
+"checks": [
+[
+"U31026|George Dungan",
+[
+"dungan"
 ],
 "(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*26\\b"
 ]
@@ -672,83 +266,13 @@
 "fast": 1
 },
 {
-"id": "V460048",
-"url": "https://akleg.gov/legislator.php?id=stg",
+"id": "V410019",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=27",
 "checks": [
 [
-"U0200C|Gary Stevens",
+"U31027|Jason Prokop",
 [
-"stevens"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*c\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460049",
-"url": "https://akleg.gov/legislator.php?id=sto",
-"checks": [
-[
-"L02003|Andi Story",
-[
-"story"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*3\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460050",
-"url": "https://akleg.gov/legislator.php?id=sts",
-"checks": [
-[
-"L02005|Louise Stutes",
-[
-"stutes"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*5\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460051",
-"url": "https://akleg.gov/legislator.php?id=tmz",
-"checks": [
-[
-"L02034|Frank Tomaszewski",
-[
-"tomaszewski"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*34\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460052",
-"url": "https://akleg.gov/legislator.php?id=tob",
-"checks": [
-[
-"U0200I|Löki Tobin",
-[
-"tobin"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*i\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460053",
-"url": "https://akleg.gov/legislator.php?id=und",
-"checks": [
-[
-"L02027|Jubilee Underwood",
-[
-"underwood"
+"prokop"
 ],
 "(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*27\\b"
 ]
@@ -756,69 +280,167 @@
 "fast": 1
 },
 {
-"id": "V460054",
-"url": "https://akleg.gov/legislator.php?id=van",
+"id": "V410020",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=28",
 "checks": [
 [
-"L02006|Sarah Vance",
+"U31028|Jane Raybould",
 [
-"vance"
+"raybould"
 ],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*6\\b"
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*28\\b"
 ]
 ],
 "fast": 1
 },
 {
-"id": "V460055",
-"url": "https://akleg.gov/legislator.php?id=wie",
+"id": "V410021",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=29",
 "checks": [
 [
-"U0200K|Bill Wielechowski",
+"U31029|Eliot Bostar",
 [
-"wielechowski"
+"bostar"
 ],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*k\\b"
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*29\\b"
 ]
 ],
 "fast": 1
 },
 {
-"id": "V460056",
-"url": "https://akleg.gov/legislator.php?id=yun",
+"id": "V410022",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=3",
 "checks": [
 [
-"U0200N|Rob Yundt",
+"U31003|Victor Rountree",
 [
-"yundt"
+"rountree"
 ],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*n\\b"
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*3\\b"
 ]
 ],
 "fast": 1
 },
 {
-"id": "V460057",
-"url": "https://house.utleg.gov/rep/ABBOTN",
+"id": "V410023",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=30",
 "checks": [
 [
-"L49057|Nelson Abbott",
+"U31030|Myron Dorn",
 [
-"abbott"
+"dorn"
 ],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*57\\b"
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*30\\b"
 ]
 ],
 "fast": 1
 },
 {
-"id": "V460058",
-"url": "https://house.utleg.gov/rep/ACTONCK",
+"id": "V410024",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=31",
 "checks": [
 [
-"L49038|Cheryl Acton",
+"U31031|Kathleen Kauth",
 [
-"acton"
+"kauth"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*31\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410025",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=32",
+"checks": [
+[
+"U31032|Tom Brandt",
+[
+"brandt"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*32\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410026",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=33",
+"checks": [
+[
+"U31033|Dan Lonowski",
+[
+"lonowski"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*33\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410027",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=34",
+"checks": [
+[
+"U31034|Loren Lippincott",
+[
+"lippincott"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*34\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410028",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=35",
+"checks": [
+[
+"U31035|Dan Quick",
+[
+"quick"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*35\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410029",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=36",
+"checks": [
+[
+"U31036|Rick Holdcroft",
+[
+"holdcroft"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*36\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410030",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=37",
+"checks": [
+[
+"U31037|Stan Clouse",
+[
+"clouse"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*37\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410031",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=38",
+"checks": [
+[
+"U31038|Dave Murman",
+[
+"murman"
 ],
 "(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*38\\b"
 ]
@@ -826,27 +448,55 @@
 "fast": 1
 },
 {
-"id": "V460059",
-"url": "https://house.utleg.gov/rep/ALBRECR",
+"id": "V410032",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=39",
 "checks": [
 [
-"L49070|Carl Albrecht",
+"U31039|Tony Sorrentino",
 [
-"albrecht"
+"sorrentino"
 ],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*70\\b"
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*39\\b"
 ]
 ],
 "fast": 1
 },
 {
-"id": "V460060",
-"url": "https://house.utleg.gov/rep/ARTHUJ",
+"id": "V410033",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=4",
 "checks": [
 [
-"L49041|John Arthur",
+"U31004|Brad von Gillern",
 [
-"arthur"
+"gillern"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*4\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410034",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=40",
+"checks": [
+[
+"U31040|Barry DeKay",
+[
+"dekay"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*40\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410035",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=41",
+"checks": [
+[
+"U31041|Fred Meyer",
+[
+"meyer"
 ],
 "(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*41\\b"
 ]
@@ -854,587 +504,13 @@
 "fast": 1
 },
 {
-"id": "V460061",
-"url": "https://house.utleg.gov/rep/AUXIET",
+"id": "V410036",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=42",
 "checks": [
 [
-"L49004|Tiara Auxier",
+"U31042|Mike Jacobson",
 [
-"auxier"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*4\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460062",
-"url": "https://house.utleg.gov/rep/BALLAMG",
-"checks": [
-[
-"L49020|Melissa Ballard",
-[
-"ballard"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*20\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460063",
-"url": "https://house.utleg.gov/rep/BARLOSE",
-"checks": [
-[
-"L49017|Stewart Barlow",
-[
-"barlow"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*17\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460064",
-"url": "https://house.utleg.gov/rep/BISHORW",
-"checks": [
-[
-"L49006|Rob Bishop",
-[
-"bishop"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*6\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460065",
-"url": "https://house.utleg.gov/rep/BOLINB",
-"checks": [
-[
-"L49029|Bridger Bolinder",
-[
-"bolinder"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*29\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460066",
-"url": "https://house.utleg.gov/rep/BROOKW",
-"checks": [
-[
-"L49075|Walt Brooks",
-[
-"brooks"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*75\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460067",
-"url": "https://house.utleg.gov/rep/CHEVRK",
-"checks": [
-[
-"L49054|Kristen Chevrier",
-[
-"chevrier"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*54\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460068",
-"url": "https://house.utleg.gov/rep/CHEWSH",
-"checks": [
-[
-"L49068|Scott Chew",
-[
-"chew"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*68\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460069",
-"url": "https://house.utleg.gov/rep/CHRISKJ",
-"checks": [
-[
-"L49053|Kay Christofferson",
-[
-"christofferson"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*53\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460070",
-"url": "https://house.utleg.gov/rep/CUTLEP",
-"checks": [
-[
-"L49018|Paul Cutler",
-[
-"cutler"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*18\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460071",
-"url": "https://house.utleg.gov/rep/DAILEJ",
-"checks": [
-[
-"L49022|Jen Dailey-Provost",
-[
-"dailey-provost"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*22\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460072",
-"url": "https://house.utleg.gov/rep/DEFAYA",
-"checks": [
-[
-"L49015|Ariel Defay",
-[
-"defay"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*15\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460073",
-"url": "https://house.utleg.gov/rep/DOMINR",
-"checks": [
-[
-"L49035|Rosalba Dominguez",
-[
-"dominguez"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*35\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460074",
-"url": "https://house.utleg.gov/rep/DUNNIJA",
-"checks": [
-[
-"L49036|Jim Dunnigan",
-[
-"dunnigan"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*36\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460075",
-"url": "https://house.utleg.gov/rep/ELIASS",
-"checks": [
-[
-"L49043|Steve Eliason",
-[
-"eliason"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*43\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460076",
-"url": "https://house.utleg.gov/rep/ELISOJ",
-"checks": [
-[
-"L49072|Joseph Elison",
-[
-"elison"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*72\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460077",
-"url": "https://house.utleg.gov/rep/FIEFID",
-"checks": [
-[
-"L49048|Doug Fiefia",
-[
-"fiefia"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*48\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460078",
-"url": "https://house.utleg.gov/rep/FITISJ",
-"checks": [
-[
-"L49030|Jake Fitisemanu",
-[
-"fitisemanu"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*30\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460079",
-"url": "https://house.utleg.gov/rep/GRICIS",
-"checks": [
-[
-"L49050|Stephanie Gricius",
-[
-"gricius"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*50\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460080",
-"url": "https://house.utleg.gov/rep/HALLK",
-"checks": [
-[
-"L49011|Katy Hall",
-[
-"hall"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*11\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460081",
-"url": "https://house.utleg.gov/rep/HAWKIJ",
-"checks": [
-[
-"L49055|Jon Hawkins",
-[
-"hawkins"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*55\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460082",
-"url": "https://house.utleg.gov/rep/HAYESS",
-"checks": [
-[
-"L49032|Sahara Hayes",
-[
-"hayes"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*32\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460083",
-"url": "https://house.utleg.gov/rep/HOLLIS",
-"checks": [
-[
-"L49021|Sandra Hollins",
-[
-"hollins"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*21\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460084",
-"url": "https://house.utleg.gov/rep/IVORYK",
-"checks": [
-[
-"L49039|Ken Ivory",
-[
-"ivory"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*39\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460085",
-"url": "https://house.utleg.gov/rep/JACKC",
-"checks": [
-[
-"L49073|Colin Jack",
-[
-"jack"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*73\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460086",
-"url": "https://house.utleg.gov/rep/KOFORJ",
-"checks": [
-[
-"L49010|Jill Koford",
-[
-"koford"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*10\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460087",
-"url": "https://house.utleg.gov/rep/KOHLEM",
-"checks": [
-[
-"L49059|Mike Kohler",
-[
-"kohler"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*59\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460088",
-"url": "https://house.utleg.gov/rep/KYLEJB",
-"checks": [
-[
-"L49008|Jason Kyle",
-[
-"kyle"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*8\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460089",
-"url": "https://house.utleg.gov/rep/LARSOJ",
-"checks": [
-[
-"L49064|Jackie Larson",
-[
-"larson"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*64\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460090",
-"url": "https://house.utleg.gov/rep/LHANSEN",
-"checks": [
-[
-"L49051|Leah Hansen",
-[
-"hansen"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*51\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460091",
-"url": "https://house.utleg.gov/rep/LISONK",
-"checks": [
-[
-"L49014|Karianne Lisonbee",
-[
-"lisonbee"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*14\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460092",
-"url": "https://house.utleg.gov/rep/LOUBEA",
-"checks": [
-[
-"L49027|Anthony Loubet",
-[
-"loubet"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*27\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460093",
-"url": "https://house.utleg.gov/rep/MACPHM",
-"checks": [
-[
-"L49026|Matt MacPherson",
-[
-"macpherson"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*26\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460094",
-"url": "https://house.utleg.gov/rep/MALOYC",
-"checks": [
-[
-"L49052|Cory Maloy",
-[
-"maloy"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*52\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460095",
-"url": "https://house.utleg.gov/rep/MATTHA",
-"checks": [
-[
-"L49037|Ashlee Matthews",
-[
-"matthews"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*37\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460096",
-"url": "https://house.utleg.gov/rep/MAUGAV",
-"checks": [
-[
-"L49031|Verona Mauga",
-[
-"mauga"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*31\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460097",
-"url": "https://house.utleg.gov/rep/MILLET",
-"checks": [
-[
-"L49045|Tracy Miller",
-[
-"miller"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*45\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460098",
-"url": "https://house.utleg.gov/rep/MILLGR",
-"checks": [
-[
-"L49024|Grant Miller",
-[
-"miller"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*24\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460099",
-"url": "https://house.utleg.gov/rep/MONSOL",
-"checks": [
-[
-"L49069|Logan Monson",
-[
-"monson"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*69\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460100",
-"url": "https://house.utleg.gov/rep/MOSSCS",
-"checks": [
-[
-"L49034|Carol Moss",
-[
-"moss"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*34\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460101",
-"url": "https://house.utleg.gov/rep/NGUYEH",
-"checks": [
-[
-"L49023|Hoang Nguyen",
-[
-"nguyen"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*23\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460102",
-"url": "https://house.utleg.gov/rep/OKERLC",
-"checks": [
-[
-"L49042|Clint Okerlund",
-[
-"okerlund"
+"jacobson"
 ],
 "(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*42\\b"
 ]
@@ -1442,279 +518,27 @@
 "fast": 1
 },
 {
-"id": "V460103",
-"url": "https://house.utleg.gov/rep/OWENSDO",
+"id": "V410037",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=43",
 "checks": [
 [
-"L49033|Doug Owens",
+"U31043|Tanya Storer",
 [
-"owens"
+"storer"
 ],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*33\\b"
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*43\\b"
 ]
 ],
 "fast": 1
 },
 {
-"id": "V460104",
-"url": "https://house.utleg.gov/rep/PACEG",
+"id": "V410038",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=44",
 "checks": [
 [
-"L49060|Grant Pace",
+"U31044|Teresa Ibach",
 [
-"pace"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*60\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460105",
-"url": "https://house.utleg.gov/rep/PECKNI",
-"checks": [
-[
-"L49028|Nicholeen Peck",
-[
-"peck"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*28\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460106",
-"url": "https://house.utleg.gov/rep/PETERK",
-"checks": [
-[
-"L49013|Karen Peterson",
-[
-"peterson"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*13\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460107",
-"url": "https://house.utleg.gov/rep/PETERM",
-"checks": [
-[
-"L49002|Mike Petersen",
-[
-"petersen"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*2\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460108",
-"url": "https://house.utleg.gov/rep/PETERT",
-"checks": [
-[
-"L49001|Tom Peterson",
-[
-"peterson"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*1\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460109",
-"url": "https://house.utleg.gov/rep/PETERVL",
-"checks": [
-[
-"L49056|Val Peterson",
-[
-"peterson"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*56\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460110",
-"url": "https://house.utleg.gov/rep/PIERUC",
-"checks": [
-[
-"L49049|Candice Pierucci",
-[
-"pierucci"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*49\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460111",
-"url": "https://house.utleg.gov/rep/ROBERC",
-"checks": [
-[
-"L49046|Cal Roberts",
-[
-"roberts"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*46\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460112",
-"url": "https://house.utleg.gov/rep/ROMERAY",
-"checks": [
-[
-"L49025|Angela Romero",
-[
-"romero"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*25\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460113",
-"url": "https://house.utleg.gov/rep/SAWYEJ",
-"checks": [
-[
-"L49009|Jake Sawyer",
-[
-"sawyer"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*9\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460114",
-"url": "https://house.utleg.gov/rep/SCHULM",
-"checks": [
-[
-"L49012|Mike Schultz",
-[
-"schultz"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*12\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460115",
-"url": "https://house.utleg.gov/rep/SHALLD",
-"checks": [
-[
-"L49058|Dave Shallenberger",
-[
-"shallenberger"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*58\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460116",
-"url": "https://house.utleg.gov/rep/SHELLT",
-"checks": [
-[
-"L49066|Troy Shelley",
-[
-"shelley"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*66\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460117",
-"url": "https://house.utleg.gov/rep/SHEPHL",
-"checks": [
-[
-"L49061|Lisa Shepherd",
-[
-"shepherd"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*61\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460118",
-"url": "https://house.utleg.gov/rep/SHIPPRP",
-"checks": [
-[
-"L49071|Rex Shipp",
-[
-"shipp"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*71\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460119",
-"url": "https://house.utleg.gov/rep/SNIDEC",
-"checks": [
-[
-"L49005|Casey Snider",
-[
-"snider"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*5\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460120",
-"url": "https://house.utleg.gov/rep/STODDA",
-"checks": [
-[
-"L49040|Andrew Stoddard",
-[
-"stoddard"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*40\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460121",
-"url": "https://house.utleg.gov/rep/STRONMA",
-"checks": [
-[
-"L49047|Mark Strong",
-[
-"strong"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*47\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460122",
-"url": "https://house.utleg.gov/rep/TEUSCJ",
-"checks": [
-[
-"L49044|Jordan Teuscher",
-[
-"teuscher"
+"ibach"
 ],
 "(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*44\\b"
 ]
@@ -1722,83 +546,531 @@
 "fast": 1
 },
 {
-"id": "V460123",
-"url": "https://house.utleg.gov/rep/THOMJA",
+"id": "V410039",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=45",
 "checks": [
 [
-"L49003|Jason Thompson",
+"U31045|Rita Sanders",
 [
-"thompson"
+"sanders"
 ],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*3\\b"
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*45\\b"
 ]
 ],
 "fast": 1
 },
 {
-"id": "V460124",
-"url": "https://house.utleg.gov/rep/THURSNK",
+"id": "V410040",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=46",
 "checks": [
 [
-"L49062|Norm Thurston",
+"U31046|Danielle Conrad",
 [
-"thurston"
+"conrad"
 ],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*62\\b"
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*46\\b"
 ]
 ],
 "fast": 1
 },
 {
-"id": "V460125",
-"url": "https://house.utleg.gov/rep/WALTER",
+"id": "V410041",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=47",
 "checks": [
 [
-"L49074|Neil Walter",
+"U31047|Paul Strommen",
 [
-"walter"
+"strommen"
 ],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*74\\b"
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*47\\b"
 ]
 ],
 "fast": 1
 },
 {
-"id": "V460126",
-"url": "https://house.utleg.gov/rep/WARDR",
+"id": "V410042",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=48",
 "checks": [
 [
-"L49019|Ray Ward",
+"U31048|Brian Hardin",
 [
-"ward"
+"hardin"
 ],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*19\\b"
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*48\\b"
 ]
 ],
 "fast": 1
 },
 {
-"id": "V460127",
-"url": "https://house.utleg.gov/rep/WATKICF",
+"id": "V410043",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=49",
 "checks": [
 [
-"L49067|Christine Watkins",
+"U31049|Bob Andersen",
 [
-"watkins"
+"andersen"
 ],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*67\\b"
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*49\\b"
 ]
 ],
 "fast": 1
 },
 {
-"id": "V460128",
-"url": "https://house.utleg.gov/rep/WELTOD",
+"id": "V410044",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=5",
 "checks": [
 [
-"L49065|Doug Welton",
+"U31005|Margo Juarez",
 [
-"welton"
+"juarez"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*5\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410045",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=6",
+"checks": [
+[
+"U31006|Machaela Cavanaugh",
+[
+"cavanaugh"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*6\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410046",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=7",
+"checks": [
+[
+"U31007|Dunixi Guereca",
+[
+"guereca"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*7\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410047",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=8",
+"checks": [
+[
+"U31008|Megan Hunt",
+[
+"hunt"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*8\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410048",
+"url": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=9",
+"checks": [
+[
+"U31009|John Cavanaugh",
+[
+"cavanaugh"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*9\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410049",
+"url": "https://nyassembly.gov/mem/Al-Taylor",
+"checks": [
+[
+"L36071|Al Taylor",
+[
+"taylor"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*71\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410050",
+"url": "https://nyassembly.gov/mem/Alex-Bores",
+"checks": [
+[
+"L36073|Alex Bores",
+[
+"bores"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*73\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410051",
+"url": "https://nyassembly.gov/mem/Alicia-Hyndman",
+"checks": [
+[
+"L36029|Alicia Hyndman",
+[
+"hyndman"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*29\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410052",
+"url": "https://nyassembly.gov/mem/Amanda-Septimo",
+"checks": [
+[
+"L36084|Amanda Septimo",
+[
+"septimo"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*84\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410053",
+"url": "https://nyassembly.gov/mem/Andrew-Hevesi",
+"checks": [
+[
+"L36028|Andrew Hevesi",
+[
+"hevesi"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*28\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410054",
+"url": "https://nyassembly.gov/mem/Angelo-Santabarbara",
+"checks": [
+[
+"L36111|Angelo Santabarbara",
+[
+"santabarbara"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*111\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410055",
+"url": "https://nyassembly.gov/mem/Anna-R-Kelles",
+"checks": [
+[
+"L36125|Anna Kelles",
+[
+"kelles"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*125\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410056",
+"url": "https://nyassembly.gov/mem/Brian-Cunningham",
+"checks": [
+[
+"L36043|Brian Cunningham",
+[
+"cunningham"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*43\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410057",
+"url": "https://nyassembly.gov/mem/Carl-E-Heastie",
+"checks": [
+[
+"L36083|Carl Heastie",
+[
+"heastie"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*83\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410058",
+"url": "https://nyassembly.gov/mem/Catalina-Cruz",
+"checks": [
+[
+"L36039|Catalina Cruz",
+[
+"cruz"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*39\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410059",
+"url": "https://nyassembly.gov/mem/Chantel-Jackson",
+"checks": [
+[
+"L36079|Chantel Jackson",
+[
+"jackson"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*79\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410060",
+"url": "https://nyassembly.gov/mem/Chris-Burdick",
+"checks": [
+[
+"L36093|Chris Burdick",
+[
+"burdick"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*93\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410061",
+"url": "https://nyassembly.gov/mem/Claire-Valdez",
+"checks": [
+[
+"L36037|Claire Valdez",
+[
+"valdez"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*37\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410062",
+"url": "https://nyassembly.gov/mem/Clyde-Vanel",
+"checks": [
+[
+"L36033|Clyde Vanel",
+[
+"vanel"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*33\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410063",
+"url": "https://nyassembly.gov/mem/Crystal-D-Peoples-Stokes",
+"checks": [
+[
+"L36141|Crystal Peoples-Stokes",
+[
+"peoples-stokes"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*141\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410064",
+"url": "https://nyassembly.gov/mem/Dana-Levenberg",
+"checks": [
+[
+"L36095|Dana Levenberg",
+[
+"levenberg"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*95\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410065",
+"url": "https://nyassembly.gov/mem/David-I-Weprin",
+"checks": [
+[
+"L36024|David Weprin",
+[
+"weprin"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*24\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410066",
+"url": "https://nyassembly.gov/mem/Deborah-J-Glick",
+"checks": [
+[
+"L36066|Deborah Glick",
+[
+"glick"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*66\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410067",
+"url": "https://nyassembly.gov/mem/Demond-Meeks",
+"checks": [
+[
+"L36137|Demond Meeks",
+[
+"meeks"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*137\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410068",
+"url": "https://nyassembly.gov/mem/Diana-C-Moreno",
+"checks": [
+[
+"L36036|Diana Moreno",
+[
+"moreno"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*36\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410069",
+"url": "https://nyassembly.gov/mem/Donna-A-Lupardo",
+"checks": [
+[
+"L36123|Donna Lupardo",
+[
+"lupardo"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*123\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410070",
+"url": "https://nyassembly.gov/mem/Edward-Gibbs",
+"checks": [
+[
+"L36068|Eddie Gibbs",
+[
+"gibbs"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*68\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410071",
+"url": "https://nyassembly.gov/mem/Emerita-Torres",
+"checks": [
+[
+"L36085|Emérita Torres",
+[
+"torres"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*85\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410072",
+"url": "https://nyassembly.gov/mem/Emily-Gallagher",
+"checks": [
+[
+"L36050|Emily Gallagher",
+[
+"gallagher"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*50\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410073",
+"url": "https://nyassembly.gov/mem/Erik-M-Dilan",
+"checks": [
+[
+"L36054|Erik Dilan",
+[
+"dilan"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*54\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410074",
+"url": "https://nyassembly.gov/mem/Frank-Jereis",
+"checks": [
+[
+"L36090|Frank Jereis",
+[
+"jereis"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*90\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410075",
+"url": "https://nyassembly.gov/mem/George-Alvarez",
+"checks": [
+[
+"L36078|George Alvarez",
+[
+"alvarez"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*78\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410076",
+"url": "https://nyassembly.gov/mem/Grace-Lee",
+"checks": [
+[
+"L36065|Grace Lee",
+[
+"lee"
 ],
 "(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*65\\b"
 ]
@@ -1806,1525 +1078,1967 @@
 "fast": 1
 },
 {
-"id": "V460129",
-"url": "https://house.utleg.gov/rep/WHYTESL",
+"id": "V410077",
+"url": "https://nyassembly.gov/mem/Harry-B-Bronson",
 "checks": [
 [
-"L49063|Stephen Whyte",
+"L36138|Harry Bronson",
 [
-"whyte"
+"bronson"
 ],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*63\\b"
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*138\\b"
 ]
 ],
 "fast": 1
 },
 {
-"id": "V460130",
-"url": "https://house.utleg.gov/rep/WILCORD",
+"id": "V410078",
+"url": "https://nyassembly.gov/mem/J-Gary-Pretlow",
 "checks": [
 [
-"L49007|Ryan Wilcox",
+"L36089|Gary Pretlow",
 [
-"wilcox"
+"pretlow"
 ],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*7\\b"
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*89\\b"
 ]
 ],
 "fast": 1
 },
 {
-"id": "V460131",
-"url": "https://sdlegislature.gov/Legislators/Profile/4840",
+"id": "V410079",
+"url": "https://nyassembly.gov/mem/Jaime-R-Williams",
 "checks": [
 [
-"L46010|Bobbi Andera",
+"L36059|Jaime Williams",
 [
-"andera"
+"williams"
 ],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*10\\b"
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*59\\b"
 ]
 ],
-"wait": 5000
+"fast": 1
 },
 {
-"id": "V460132",
-"url": "https://sdlegislature.gov/Legislators/Profile/4841",
+"id": "V410080",
+"url": "https://nyassembly.gov/mem/Jeffrey-Dinowitz",
 "checks": [
 [
-"L46012|Amber Arlint",
+"L36081|Jeffrey Dinowitz",
 [
-"arlint"
+"dinowitz"
 ],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*12\\b"
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*81\\b"
 ]
 ],
-"wait": 5000
+"fast": 1
 },
 {
-"id": "V460133",
-"url": "https://sdlegislature.gov/Legislators/Profile/4842",
+"id": "V410081",
+"url": "https://nyassembly.gov/mem/Jen-Lunsford",
 "checks": [
 [
-"L46018|Julie Auch",
+"L36135|Jen Lunsford",
 [
-"auch"
+"lunsford"
 ],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*18\\b"
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*135\\b"
 ]
 ],
-"wait": 5000
+"fast": 1
 },
 {
-"id": "V460134",
-"url": "https://sdlegislature.gov/Legislators/Profile/4843",
+"id": "V410082",
+"url": "https://nyassembly.gov/mem/Jenifer-Rajkumar",
 "checks": [
 [
-"L46006|Aaron Aylward",
+"L36038|Jenifer Rajkumar",
 [
-"aylward"
+"rajkumar"
 ],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*6\\b"
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*38\\b"
 ]
 ],
-"wait": 5000
+"fast": 1
 },
 {
-"id": "V460135",
-"url": "https://sdlegislature.gov/Legislators/Profile/4844",
+"id": "V410083",
+"url": "https://nyassembly.gov/mem/Jessica-Gonzalez-Rojas",
 "checks": [
 [
-"L46019|Jessica Bahmuller",
+"L36034|Jessica González-Rojas",
 [
-"bahmuller"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*19\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460136",
-"url": "https://sdlegislature.gov/Legislators/Profile/4845",
-"checks": [
-[
-"L46020|Jeff Bathke",
-[
-"bathke"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*20\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460137",
-"url": "https://sdlegislature.gov/Legislators/Profile/4846",
-"checks": [
-[
-"L46034|Heather Baxter",
-[
-"baxter"
+"gonzalez-rojas"
 ],
 "(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*34\\b"
 ]
 ],
-"wait": 5000
+"fast": 1
 },
 {
-"id": "V460138",
-"url": "https://sdlegislature.gov/Legislators/Profile/4847",
+"id": "V410084",
+"url": "https://nyassembly.gov/mem/Jo-Anne-Simon",
 "checks": [
 [
-"U46012|Arch Beal",
+"L36052|Jo Anne Simon",
 [
-"beal"
+"simon"
 ],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*12\\b"
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*52\\b"
 ]
 ],
-"wait": 5000
+"fast": 1
 },
 {
-"id": "V460139",
-"url": "https://sdlegislature.gov/Legislators/Profile/4848",
+"id": "V410085",
+"url": "https://nyassembly.gov/mem/John-Lemondes",
 "checks": [
 [
-"U46035|Greg Blanc",
+"L36126|John Lemondes",
 [
-"blanc"
+"lemondes"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*126\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410086",
+"url": "https://nyassembly.gov/mem/John-T-McDonald-III",
+"checks": [
+[
+"L36108|John McDonald",
+[
+"mcdonald"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*108\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410087",
+"url": "https://nyassembly.gov/mem/John-Zaccaro-Jr",
+"checks": [
+[
+"L36080|John Zaccaro",
+[
+"zaccaro",
+""
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*80\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410088",
+"url": "https://nyassembly.gov/mem/Jonathan-G-Jacobson",
+"checks": [
+[
+"L36104|Jonathan Jacobson",
+[
+"jacobson"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*104\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410089",
+"url": "https://nyassembly.gov/mem/Jonathan-Rivera",
+"checks": [
+[
+"L36149|Jon Rivera",
+[
+"rivera"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*149\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410090",
+"url": "https://nyassembly.gov/mem/Jordan-J.G-Wright",
+"checks": [
+[
+"L36070|Jordan Wright",
+[
+"wright"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*70\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410091",
+"url": "https://nyassembly.gov/mem/Kalman-Yeger",
+"checks": [
+[
+"L36041|Kalman Yeger",
+[
+"yeger"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*41\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410092",
+"url": "https://nyassembly.gov/mem/Karines-Reyes",
+"checks": [
+[
+"L36087|Karines Reyes",
+[
+"reyes"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*87\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410093",
+"url": "https://nyassembly.gov/mem/Karl-Brabenec",
+"checks": [
+[
+"L36098|Karl Brabenec",
+[
+"brabenec"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*98\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410094",
+"url": "https://nyassembly.gov/mem/Keith-Powers",
+"checks": [
+[
+"L36074|Keith Powers",
+[
+"powers"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*74\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410095",
+"url": "https://nyassembly.gov/mem/Khaleel-M-Anderson",
+"checks": [
+[
+"L36031|Khaleel Anderson",
+[
+"anderson"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*31\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410096",
+"url": "https://nyassembly.gov/mem/Kwani-B-O'Pharrow",
+"checks": [
+[
+"L36011|Kwani O'Pharrow",
+[
+"o'pharrow"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*11\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410097",
+"url": "https://nyassembly.gov/mem/Landon-C-Dais",
+"checks": [
+[
+"L36077|Landon Dais",
+[
+"dais"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*77\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410098",
+"url": "https://nyassembly.gov/mem/Larinda-C-Hooks",
+"checks": [
+[
+"L36035|Larinda Hooks",
+[
+"hooks"
 ],
 "(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*35\\b"
 ]
 ],
-"wait": 5000
+"fast": 1
 },
 {
-"id": "V460140",
-"url": "https://sdlegislature.gov/Legislators/Profile/4849",
+"id": "V410099",
+"url": "https://nyassembly.gov/mem/Latrice-M-Walker",
 "checks": [
 [
-"U46029|John Carley",
+"L36055|Latrice Walker",
 [
-"carley"
+"walker"
 ],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*29\\b"
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*55\\b"
 ]
 ],
-"wait": 5000
+"fast": 1
 },
 {
-"id": "V460141",
-"url": "https://sdlegislature.gov/Legislators/Profile/4850",
+"id": "V410100",
+"url": "https://nyassembly.gov/mem/Marcela-Mitaynes",
 "checks": [
 [
-"U46008|Casey Crabtree",
+"L36051|Marcela Mitaynes",
 [
-"crabtree"
+"mitaynes"
 ],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*8\\b"
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*51\\b"
 ]
 ],
-"wait": 5000
+"fast": 1
 },
 {
-"id": "V460142",
-"url": "https://sdlegislature.gov/Legislators/Profile/4851",
+"id": "V410101",
+"url": "https://nyassembly.gov/mem/Maritza-Davila",
 "checks": [
 [
-"L46006|Tim Czmowski",
+"L36053|Maritza Davila",
 [
-"czmowski"
+"davila"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*53\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410102",
+"url": "https://nyassembly.gov/mem/Mary-Beth-Walsh",
+"checks": [
+[
+"L36112|Mary Beth Walsh",
+[
+"walsh"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*112\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410103",
+"url": "https://nyassembly.gov/mem/MaryJane-Shimsky",
+"checks": [
+[
+"L36092|MaryJane Shimsky",
+[
+"shimsky"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*92\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410104",
+"url": "https://nyassembly.gov/mem/Michael-Durso",
+"checks": [
+[
+"L36009|Michael Durso",
+[
+"durso"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*9\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410105",
+"url": "https://nyassembly.gov/mem/Michael-Novakhov",
+"checks": [
+[
+"L36045|Misha Novakhov",
+[
+"novakhov"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*45\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410106",
+"url": "https://nyassembly.gov/mem/Michaelle-C-Solages",
+"checks": [
+[
+"L36022|Michaelle Solages",
+[
+"solages"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*22\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410107",
+"url": "https://nyassembly.gov/mem/Monique-Chandler-Waterman",
+"checks": [
+[
+"L36058|Monique Chandler-Waterman",
+[
+"chandler-waterman"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*58\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410108",
+"url": "https://nyassembly.gov/mem/Nikki-Lucas",
+"checks": [
+[
+"L36060|Nikki Lucas",
+[
+"lucas"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*60\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410109",
+"url": "https://nyassembly.gov/mem/Noah-Burroughs",
+"checks": [
+[
+"L36018|Noah Burroughs",
+[
+"burroughs"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*18\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410110",
+"url": "https://nyassembly.gov/mem/Paula-Elaine-Kay",
+"checks": [
+[
+"L36100|Paula Kay",
+[
+"kay"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*100\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410111",
+"url": "https://nyassembly.gov/mem/Phara-Souffrant-Forrest",
+"checks": [
+[
+"L36057|Phara Souffrant Forrest",
+[
+"forrest"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*57\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410112",
+"url": "https://nyassembly.gov/mem/Phil-Ramos",
+"checks": [
+[
+"L36006|Phil Ramos",
+[
+"ramos"
 ],
 "(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*6\\b"
 ]
 ],
-"wait": 5000
+"fast": 1
 },
 {
-"id": "V460143",
-"url": "https://sdlegislature.gov/Legislators/Profile/4852",
+"id": "V410113",
+"url": "https://nyassembly.gov/mem/Phil-Steck",
 "checks": [
 [
-"U46017|Sydney Davis",
+"L36110|Phil Steck",
+[
+"steck"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*110\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410114",
+"url": "https://nyassembly.gov/mem/Rebecca-A-Seawright",
+"checks": [
+[
+"L36076|Rebecca Seawright",
+[
+"seawright"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*76\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410115",
+"url": "https://nyassembly.gov/mem/Rebecca-Kassay",
+"checks": [
+[
+"L36004|Rebecca Kassay",
+[
+"kassay"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*4\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410116",
+"url": "https://nyassembly.gov/mem/Robert-C-Carroll",
+"checks": [
+[
+"L36044|Robert Carroll",
+[
+"carroll"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*44\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410117",
+"url": "https://nyassembly.gov/mem/Rodneyse-Bichotte-Hermelyn",
+"checks": [
+[
+"L36042|Rodneyse Bichotte Hermelyn",
+[
+"hermelyn"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*42\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410118",
+"url": "https://nyassembly.gov/mem/Ron-Kim",
+"checks": [
+[
+"L36040|Ron Kim",
+[
+"kim"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*40\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410119",
+"url": "https://nyassembly.gov/mem/Sam-Berger",
+"checks": [
+[
+"L36027|Sam Berger",
+[
+"berger"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*27\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410120",
+"url": "https://nyassembly.gov/mem/Sarah-Clark",
+"checks": [
+[
+"L36136|Sarah Clark",
+[
+"clark"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*136\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410121",
+"url": "https://nyassembly.gov/mem/Sarahana-Shrestha",
+"checks": [
+[
+"L36103|Sarahana Shrestha",
+[
+"shrestha"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*103\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410122",
+"url": "https://nyassembly.gov/mem/Simcha-Eichenstein",
+"checks": [
+[
+"L36048|Simcha Eichenstein",
+[
+"eichenstein"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*48\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410123",
+"url": "https://nyassembly.gov/mem/Stacey-Pheffer-Amato",
+"checks": [
+[
+"L36023|Stacey Pheffer Amato",
+[
+"amato"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*23\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410124",
+"url": "https://nyassembly.gov/mem/Stefani-Zinerman",
+"checks": [
+[
+"L36056|Stefani Zinerman",
+[
+"zinerman"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*56\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410125",
+"url": "https://nyassembly.gov/mem/Steve-Stern",
+"checks": [
+[
+"L36010|Steve Stern",
+[
+"stern"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*10\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410126",
+"url": "https://nyassembly.gov/mem/Steven-Otis",
+"checks": [
+[
+"L36091|Steve Otis",
+[
+"otis"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*91\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410127",
+"url": "https://nyassembly.gov/mem/Steven-Raga",
+"checks": [
+[
+"L36030|Steven Raga",
+[
+"raga"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*30\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410128",
+"url": "https://nyassembly.gov/mem/Tony-Simone",
+"checks": [
+[
+"L36075|Tony Simone",
+[
+"simone"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*75\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410129",
+"url": "https://nyassembly.gov/mem/Vivian-E-Cook",
+"checks": [
+[
+"L36032|Vivian Cook",
+[
+"cook"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*32\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410130",
+"url": "https://nyassembly.gov/mem/William-A-Barclay",
+"checks": [
+[
+"L36120|Will Barclay",
+[
+"barclay"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*120\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410131",
+"url": "https://nyassembly.gov/mem/William-B-Magnarelli",
+"checks": [
+[
+"L36129|Bill Magnarelli",
+[
+"magnarelli"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*129\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410132",
+"url": "https://nyassembly.gov/mem/William-Colton",
+"checks": [
+[
+"L36047|William Colton",
+[
+"colton"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*47\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410133",
+"url": "https://nyassembly.gov/mem/William-Conrad",
+"checks": [
+[
+"L36140|Bill Conrad",
+[
+"conrad"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*140\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410134",
+"url": "https://nyassembly.gov/mem/Yudelka-Tapia",
+"checks": [
+[
+"L36086|Yudelka Tapia",
+[
+"tapia"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*86\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410135",
+"url": "https://senado.pr.gov/brenda-p%C3%A9rez-soto",
+"checks": [
+[
+"U72003|Brenda Pérez Soto",
+[
+"soto"
+],
+"arecibo"
+]
+],
+"fast": 1
+},
+{
+"id": "V410136",
+"url": "https://senado.pr.gov/h%C3%A9ctor-gabriel-gonz%C3%A1lez-l%C3%B3pez",
+"checks": [
+[
+"U72003|Gaby González",
+[
+"gonzalez",
+"lopez"
+],
+"arecibo"
+]
+],
+"fast": 1
+},
+{
+"id": "V410137",
+"url": "https://senado.pr.gov/h%C3%A9ctor-joaqu%C3%ADn-s%C3%A1nchez-%C3%A1lvarez",
+"checks": [
+[
+"U72008|Héctor Sánchez Álvarez",
+[
+"alvarez"
+],
+"carolina"
+]
+],
+"fast": 1
+},
+{
+"id": "V410138",
+"url": "https://senado.pr.gov/hon-carmelo-j-r-os-santiago",
+"checks": [
+[
+"U72002|Carmelo Ríos Santiago",
+[
+"santiago"
+],
+"bayamon"
+]
+],
+"fast": 1
+},
+{
+"id": "V410139",
+"url": "https://senado.pr.gov/hon-juan-oscar-morales",
+"checks": [
+[
+"U72001|Juan Oscar Morales",
+[
+"morales",
+"rodriguez"
+],
+"san juan"
+]
+],
+"fast": 1
+},
+{
+"id": "V410140",
+"url": "https://senado.pr.gov/hon-karen-michelle-rom%C3%A1n-rodr%C3%ADguez",
+"checks": [
+[
+"U72004|Karen Román",
+[
+"roman",
+"rodriguez"
+],
+"mayaguez"
+]
+],
+"fast": 1
+},
+{
+"id": "V410141",
+"url": "https://senado.pr.gov/hon-marially-gonz-lez-huertas",
+"checks": [
+[
+"U72005|Marially González",
+[
+"gonzalez",
+"huertas"
+],
+"ponce"
+]
+],
+"fast": 1
+},
+{
+"id": "V410142",
+"url": "https://senado.pr.gov/hon-marissa-jim-nez-santoni",
+"checks": [
+[
+"U72008|Marissa Jiménez",
+[
+"jimenez",
+"santoni"
+],
+"carolina"
+]
+],
+"fast": 1
+},
+{
+"id": "V410143",
+"url": "https://senado.pr.gov/hon-migdalia-padilla-alvelo",
+"checks": [
+[
+"U72002|Migdalia Padilla Alvelo",
+[
+"alvelo"
+],
+"bayamon"
+]
+],
+"fast": 1
+},
+{
+"id": "V410144",
+"url": "https://senado.pr.gov/hon-nitza-mor-n-trinidad",
+"checks": [
+[
+"U72001|Nitza Morán",
+[
+"moran",
+"trinidad"
+],
+"san juan"
+]
+],
+"fast": 1
+},
+{
+"id": "V410145",
+"url": "https://senado.pr.gov/hon-wanda-m-soto-tolentino",
+"checks": [
+[
+"U72007|Wandy Soto",
+[
+"soto",
+"tolentino"
+],
+"humacao"
+]
+],
+"fast": 1
+},
+{
+"id": "V410146",
+"url": "https://senado.pr.gov/jamie-barlucea-rodr%C3%ADguez",
+"checks": [
+[
+"U72005|Jamie Barlucea",
+[
+"barlucea",
+"rodriguez"
+],
+"ponce"
+]
+],
+"fast": 1
+},
+{
+"id": "V410147",
+"url": "https://senado.pr.gov/jeison-rosa-ramos",
+"checks": [
+[
+"U72004|Jeison Rosa",
+[
+"rosa",
+"ramos"
+],
+"mayaguez"
+]
+],
+"fast": 1
+},
+{
+"id": "V410148",
+"url": "https://senado.pr.gov/luis-daniel-col%C3%B3n-la-santa",
+"checks": [
+[
+"U72007|Luis Daniel Colón La Santa",
+[
+"santa"
+],
+"humacao"
+]
+],
+"fast": 1
+},
+{
+"id": "V410149",
+"url": "https://senado.pr.gov/rafael-santos-ortiz",
+"checks": [
+[
+"U72006|Rafy Santos",
+[
+"santos",
+"ortiz"
+],
+"guayama"
+]
+],
+"fast": 1
+},
+{
+"id": "V410150",
+"url": "https://senado.pr.gov/wilmer-reyes-berr%C3%ADos",
+"checks": [
+[
+"U72006|Wilmer Reyes Berríos",
+[
+"berrios"
+],
+"guayama"
+]
+],
+"fast": 1
+},
+{
+"id": "V410151",
+"url": "https://www.camara.pr.gov/team/angel-a-fourquet-cordero/",
+"checks": [
+[
+"L72024|Ángel Fourquet",
+[
+"fourquet",
+"cordero"
+],
+"\\b0*24\\s*[-–]"
+]
+],
+"fast": 1
+},
+{
+"id": "V410152",
+"url": "https://www.camara.pr.gov/team/angel-morey-noble/",
+"checks": [
+[
+"L72006|Ángel Morey Noble",
+[
+"noble"
+],
+"\\b0*6\\s*[-–]"
+]
+],
+"fast": 1
+},
+{
+"id": "V410153",
+"url": "https://www.camara.pr.gov/team/angel-r-pena-ramirez/",
+"checks": [
+[
+"L72033|Ángel Peña Ramírez",
+[
+"ramirez"
+],
+"\\b0*33\\s*[-–]"
+]
+],
+"fast": 1
+},
+{
+"id": "V410154",
+"url": "https://www.camara.pr.gov/team/axel-chino-roque-gracia/",
+"checks": [
+[
+"L72028|Chino Roque",
+[
+"roque",
+"gracia"
+],
+"\\b0*28\\s*[-–]"
+]
+],
+"fast": 1
+},
+{
+"id": "V410155",
+"url": "https://www.camara.pr.gov/team/carlos-johnny-mendez-nunez/",
+"checks": [
+[
+"L72036|Johnny Méndez Núñez",
+[
+"nunez"
+],
+"\\b0*36\\s*[-–]"
+]
+],
+"fast": 1
+},
+{
+"id": "V410156",
+"url": "https://www.camara.pr.gov/team/carmen-medina-calderon/",
+"checks": [
+[
+"L72037|Carmen Medina Calderón",
+[
+"calderon"
+],
+"\\b0*37\\s*[-–]"
+]
+],
+"fast": 1
+},
+{
+"id": "V410157",
+"url": "https://www.camara.pr.gov/team/christian-muriel-sanchez/",
+"checks": [
+[
+"L72034|Christian Muriel",
+[
+"muriel",
+"sanchez"
+],
+"\\b0*34\\s*[-–]"
+]
+],
+"fast": 1
+},
+{
+"id": "V410158",
+"url": "https://www.camara.pr.gov/team/domingo-j-torres-garcia/",
+"checks": [
+[
+"L72025|Domingo Torres García",
+[
+"garcia",
+"ppd"
+],
+"\\b0*25\\s*[-–]"
+]
+],
+"fast": 1
+},
+{
+"id": "V410159",
+"url": "https://www.camara.pr.gov/team/eddie-charbonier-chinea/",
+"checks": [
+[
+"L72001|Eddie Charbonier",
+[
+"charbonier",
+"chinea"
+],
+"\\b0*1\\s*[-–]"
+]
+],
+"fast": 1
+},
+{
+"id": "V410160",
+"url": "https://www.camara.pr.gov/team/edgar-robles-rivera/",
+"checks": [
+[
+"L72014|Edgar Robles",
+[
+"robles",
+"rivera"
+],
+"\\b0*14\\s*[-–]"
+]
+],
+"fast": 1
+},
+{
+"id": "V410161",
+"url": "https://www.camara.pr.gov/team/edgardo-feliciano-sanchez/",
+"checks": [
+[
+"L72012|Edgardo Feliciano",
+[
+"feliciano",
+"sanchez"
+],
+"\\b0*12\\s*[-–]"
+]
+],
+"fast": 1
+},
+{
+"id": "V410162",
+"url": "https://www.camara.pr.gov/team/elinette-gonzalez-aguayo/",
+"checks": [
+[
+"L72011|Elinette González Aguayo",
+[
+"aguayo"
+],
+"\\b0*11\\s*[-–]"
+]
+],
+"fast": 1
+},
+{
+"id": "V410163",
+"url": "https://www.camara.pr.gov/team/emilio-carlo-acosta/",
+"checks": [
+[
+"L72020|Emilio Carlo",
+[
+"carlo",
+"acosta"
+],
+"\\b0*20\\s*[-–]"
+]
+],
+"fast": 1
+},
+{
+"id": "V410164",
+"url": "https://www.camara.pr.gov/team/ensol-a-rodriguez-torres/",
+"checks": [
+[
+"L72023|Ensol Rodríguez",
+[
+"rodriguez",
+"torres"
+],
+"\\b0*23\\s*[-–]"
+]
+],
+"fast": 1
+},
+{
+"id": "V410165",
+"url": "https://www.camara.pr.gov/team/estrella-martinez-soto/",
+"checks": [
+[
+"L72027|Estrella Martínez Soto",
+[
+"soto"
+],
+"\\b0*27\\s*[-–]"
+]
+],
+"fast": 1
+},
+{
+"id": "V410166",
+"url": "https://www.camara.pr.gov/team/felix-pacheco-burgos/",
+"checks": [
+[
+"L72009|Félix Pacheco",
+[
+"pacheco",
+"burgos"
+],
+"\\b0*9\\s*[-–]"
+]
+],
+"fast": 1
+},
+{
+"id": "V410167",
+"url": "https://www.camara.pr.gov/team/fernando-sanabria-colon/",
+"checks": [
+[
+"L72030|Fernando Sanabria Colón",
+[
+"colon"
+],
+"\\b0*30\\s*[-–]"
+]
+],
+"fast": 1
+},
+{
+"id": "V410168",
+"url": "https://www.camara.pr.gov/team/gretchen-hau/",
+"checks": [
+[
+"L72029|Gretchen Hau",
+[
+"hau"
+],
+"\\b0*29\\s*[-–]"
+]
+],
+"fast": 1
+},
+{
+"id": "V410169",
+"url": "https://www.camara.pr.gov/team/jerry-nieves-rosario/",
+"checks": [
+[
+"L72013|Jerry Nieves",
+[
+"nieves",
+"rosario"
+],
+"\\b0*13\\s*[-–]"
+]
+],
+"fast": 1
+},
+{
+"id": "V410170",
+"url": "https://www.camara.pr.gov/team/joe-joito-colon-rodriguez/",
+"checks": [
+[
+"L72022|Joito Colón",
+[
+"colon",
+"rodriguez"
+],
+"\\b0*22\\s*[-–]"
+]
+],
+"fast": 1
+},
+{
+"id": "V410171",
+"url": "https://www.camara.pr.gov/team/joel-i-franqui-atiles/",
+"checks": [
+[
+"L72015|Joel Franqui Atiles",
+[
+"atiles"
+],
+"\\b0*15\\s*[-–]"
+]
+],
+"fast": 1
+},
+{
+"id": "V410172",
+"url": "https://www.camara.pr.gov/team/jorge-navarro-suarez/",
+"checks": [
+[
+"L72005|Jorge Navarro Suárez",
+[
+"suarez"
+],
+"\\b0*5\\s*[-–]"
+]
+],
+"fast": 1
+},
+{
+"id": "V410173",
+"url": "https://www.camara.pr.gov/team/jose-conny-varela/",
+"checks": [
+[
+"L72032|Conny Varela",
+[
+"varela"
+],
+"\\b0*32\\s*[-–]"
+]
+],
+"fast": 1
+},
+{
+"id": "V410174",
+"url": "https://www.camara.pr.gov/team/jose-hernandez-concepcion/",
+"checks": [
+[
+"L72003|Cheíto Hernández",
+[
+"hernandez",
+"concepcion"
+],
+"\\b0*3\\s*[-–]"
+]
+],
+"fast": 1
+},
+{
+"id": "V410175",
+"url": "https://www.camara.pr.gov/team/lilibeth-lilly-rosas/",
+"checks": [
+[
+"L72019|Lilly Rosas",
+[
+"rosas"
+],
+"\\b0*19\\s*[-–]"
+]
+],
+"fast": 1
+},
+{
+"id": "V410176",
+"url": "https://www.camara.pr.gov/team/luis-josean-jimenez-torres/",
+"checks": [
+[
+"L72026|Josean Jiménez",
+[
+"jimenez",
+"torres"
+],
+"\\b0*26\\s*[-–]"
+]
+],
+"fast": 1
+},
+{
+"id": "V410177",
+"url": "https://www.camara.pr.gov/team/luis-perez-ortiz/",
+"checks": [
+[
+"L72007|Luis Pérez",
+[
+"perez",
+"ortiz"
+],
+"\\b0*7\\s*[-–]"
+]
+],
+"fast": 1
+},
+{
+"id": "V410178",
+"url": "https://www.camara.pr.gov/team/odalys-gonzalez-gonzalez/",
+"checks": [
+[
+"L72018|Odalys González",
+[
+"gonzalez"
+],
+"\\b0*18\\s*[-–]"
+]
+],
+"fast": 1
+},
+{
+"id": "V410179",
+"url": "https://www.camara.pr.gov/team/omayra-m-martinez-vazquez/",
+"checks": [
+[
+"L72021|Omayra Martínez",
+[
+"martinez",
+"vazquez"
+],
+"\\b0*21\\s*[-–]"
+]
+],
+"fast": 1
+},
+{
+"id": "V410180",
+"url": "https://www.camara.pr.gov/team/pedro-j-pelle-santiago-guzman/",
+"checks": [
+[
+"L72010|Pellé Santiago",
+[
+"santiago",
+"guzman"
+],
+"\\b0*10\\s*[-–]"
+]
+],
+"fast": 1
+},
+{
+"id": "V410181",
+"url": "https://www.camara.pr.gov/team/reinaldo-reyfigueroa/",
+"checks": [
+[
+"L72016|Rey Figueroa",
+[
+"figueroa"
+],
+"\\b0*16\\s*[-–]"
+]
+],
+"fast": 1
+},
+{
+"id": "V410182",
+"url": "https://www.camara.pr.gov/team/ricardo-chino-rey-ocasio-ramos/",
+"checks": [
+[
+"L72002|Chino Ocasio",
+[
+"ocasio",
+"ramos"
+],
+"\\b0*2\\s*[-–]"
+]
+],
+"fast": 1
+},
+{
+"id": "V410183",
+"url": "https://www.camara.pr.gov/team/roberto-lopez-roman/",
+"checks": [
+[
+"L72031|Roberto López",
+[
+"lopez",
+"roman"
+],
+"\\b0*31\\s*[-–]"
+]
+],
+"fast": 1
+},
+{
+"id": "V410184",
+"url": "https://www.camara.pr.gov/team/roberto-rivera-ruiz-de-porras/",
+"checks": [
+[
+"L72039|Roberto Rivera Ruiz de Porras",
+[
+"porras"
+],
+"\\b0*39\\s*[-–]"
+]
+],
+"fast": 1
+},
+{
+"id": "V410185",
+"url": "https://www.camara.pr.gov/team/sergio-estevez-velez/",
+"checks": [
+[
+"L72040|Sergio Estévez",
+[
+"estevez",
+"velez"
+],
+"\\b0*40\\s*[-–]"
+]
+],
+"fast": 1
+},
+{
+"id": "V410186",
+"url": "https://www.camara.pr.gov/team/sol-y-higgins-cuadrado/",
+"checks": [
+[
+"L72035|Sol Higgins",
+[
+"higgins",
+"cuadrado"
+],
+"\\b0*35\\s*[-–]"
+]
+],
+"fast": 1
+},
+{
+"id": "V410187",
+"url": "https://www.camara.pr.gov/team/victor-l-pares-otero/",
+"checks": [
+[
+"L72004|Víctor Parés",
+[
+"pares",
+"otero"
+],
+"\\b0*4\\s*[-–]"
+]
+],
+"fast": 1
+},
+{
+"id": "V410188",
+"url": "https://www.camara.pr.gov/team/wanda-del-valle-correa/",
+"checks": [
+[
+"L72038|Wanda Del Valle Correa",
+[
+"correa"
+],
+"\\b0*38\\s*[-–]"
+]
+],
+"fast": 1
+},
+{
+"id": "V410189",
+"url": "https://www.camara.pr.gov/team/wilson-j-roman-lopez/",
+"checks": [
+[
+"L72017|Wilson Román",
+[
+"roman",
+"pnp"
+],
+"\\b0*17\\s*[-–]"
+]
+],
+"fast": 1
+},
+{
+"id": "V410190",
+"url": "https://www.camara.pr.gov/team/yashira-lebron-rodriguez/",
+"checks": [
+[
+"L72008|Yashira Lebrón",
+[
+"lebron",
+"rodriguez"
+],
+"\\b0*8\\s*[-–]"
+]
+],
+"fast": 1
+},
+{
+"id": "V410191",
+"url": "https://www.oregonlegislature.gov/Jama",
+"checks": [
+[
+"U41024|Kayse Jama",
+[
+"jama"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*24\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410192",
+"url": "https://www.oregonlegislature.gov/Levye",
+"checks": [
+[
+"L41053|Em Levy",
+[
+"levy"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*53\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410193",
+"url": "https://www.oregonlegislature.gov/Nguyend",
+"checks": [
+[
+"L41038|Daniel Nguyen",
+[
+"nguyen"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*38\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410194",
+"url": "https://www.oregonlegislature.gov/andersen",
+"checks": [
+[
+"L41019|Tom Andersen",
+[
+"andersen"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*19\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410195",
+"url": "https://www.oregonlegislature.gov/anderson",
+"checks": [
+[
+"U41005|Dick Anderson",
+[
+"anderson"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*5\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410196",
+"url": "https://www.oregonlegislature.gov/boice",
+"checks": [
+[
+"L41001|Court Boice",
+[
+"boice"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*1\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410197",
+"url": "https://www.oregonlegislature.gov/boshartdavis",
+"checks": [
+[
+"L41015|Shelly Davis",
 [
 "davis"
 ],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*17\\b"
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*15\\b"
 ]
 ],
-"wait": 5000
+"fast": 1
 },
 {
-"id": "V460144",
-"url": "https://sdlegislature.gov/Legislators/Profile/4853",
+"id": "V410198",
+"url": "https://www.oregonlegislature.gov/bowman",
 "checks": [
 [
-"L46007|Roger DeGroot",
+"L41025|Ben Bowman",
 [
-"degroot"
+"bowman"
 ],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*7\\b"
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*25\\b"
 ]
 ],
-"wait": 5000
+"fast": 1
 },
 {
-"id": "V460145",
-"url": "https://sdlegislature.gov/Legislators/Profile/4854",
+"id": "V410199",
+"url": "https://www.oregonlegislature.gov/breese-iverson",
 "checks": [
 [
-"U46031|Randy Deibert",
+"L41059|Vikki Breese Iverson",
 [
-"deibert"
+"iverson",
+"breese-iverson"
 ],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*31\\b"
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*59\\b"
 ]
 ],
-"wait": 5000
+"fast": 1
 },
 {
-"id": "V460146",
-"url": "https://sdlegislature.gov/Legislators/Profile/4855",
+"id": "V410200",
+"url": "https://www.oregonlegislature.gov/broadman",
 "checks": [
 [
-"L46034|Mike Derby",
+"U41027|Anthony Broadman",
 [
-"derby"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*34\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460147",
-"url": "https://sdlegislature.gov/Legislators/Profile/4856",
-"checks": [
-[
-"L46032|Steve Duffy",
-[
-"duffy"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*32\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460148",
-"url": "https://sdlegislature.gov/Legislators/Profile/4857",
-"checks": [
-[
-"U46032|Helene Duhamel",
-[
-"duhamel"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*32\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460149",
-"url": "https://sdlegislature.gov/Legislators/Profile/4858",
-"checks": [
-[
-"L4626A|Eric Emery",
-[
-"emery"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*26a\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460150",
-"url": "https://sdlegislature.gov/Legislators/Profile/4859",
-"checks": [
-[
-"L46031|Mary Fitzgerald",
-[
-"fitzgerald"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*31\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460151",
-"url": "https://sdlegislature.gov/Legislators/Profile/4860",
-"checks": [
-[
-"L46001|Nick Fosness",
-[
-"fosness"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*1\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460152",
-"url": "https://sdlegislature.gov/Legislators/Profile/4861",
-"checks": [
-[
-"U46027|Red Dawn Foster",
-[
-"foster"
+"broadman"
 ],
 "(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*27\\b"
 ]
 ],
-"wait": 5000
+"fast": 1
 },
 {
-"id": "V460153",
-"url": "https://sdlegislature.gov/Legislators/Profile/4862",
+"id": "V410201",
+"url": "https://www.oregonlegislature.gov/bunch",
 "checks": [
 [
-"L46005|Josephine Garcia",
+"L41051|Matt Bunch",
 [
-"garcia"
+"bunch"
 ],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*5\\b"
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*51\\b"
 ]
 ],
-"wait": 5000
+"fast": 1
 },
 {
-"id": "V460154",
-"url": "https://sdlegislature.gov/Legislators/Profile/4863",
+"id": "V410202",
+"url": "https://www.oregonlegislature.gov/campos",
 "checks": [
 [
-"L46030|Tim Goodwin",
+"U41018|Wlnsvey Campos",
 [
-"goodwin"
+"campos"
 ],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*30\\b"
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*18\\b"
 ]
 ],
-"wait": 5000
+"fast": 1
 },
 {
-"id": "V460155",
-"url": "https://sdlegislature.gov/Legislators/Profile/4864",
+"id": "V410203",
+"url": "https://www.oregonlegislature.gov/cate",
 "checks": [
 [
-"L46023|Spencer Gosch",
+"L41011|Jami Cate",
 [
-"gosch"
+"cate"
 ],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*23\\b"
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*11\\b"
 ]
 ],
-"wait": 5000
+"fast": 1
 },
 {
-"id": "V460156",
-"url": "https://sdlegislature.gov/Legislators/Profile/4865",
+"id": "V410204",
+"url": "https://www.oregonlegislature.gov/chaichi",
 "checks": [
 [
-"L46022|Lana Greenfield",
+"L41035|Farrah Chaichi",
 [
-"greenfield"
+"chaichi"
 ],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*22\\b"
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*35\\b"
 ]
 ],
-"wait": 5000
+"fast": 1
 },
 {
-"id": "V460157",
-"url": "https://sdlegislature.gov/Legislators/Profile/4866",
+"id": "V410205",
+"url": "https://www.oregonlegislature.gov/chotzen",
 "checks": [
 [
-"U46026|Tamara Grove",
+"L41046|Willy Chotzen",
 [
-"grove"
+"chotzen"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*46\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410206",
+"url": "https://www.oregonlegislature.gov/diehl",
+"checks": [
+[
+"L41017|Ed Diehl",
+[
+"diehl"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*17\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410207",
+"url": "https://www.oregonlegislature.gov/dobson",
+"checks": [
+[
+"L41039|April Dobson",
+[
+"dobson"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*39\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410208",
+"url": "https://www.oregonlegislature.gov/drazan",
+"checks": [
+[
+"U41026|Christine Drazan",
+[
+"drazan"
 ],
 "(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*26\\b"
 ]
 ],
-"wait": 5000
+"fast": 1
 },
 {
-"id": "V460158",
-"url": "https://sdlegislature.gov/Legislators/Profile/4867",
+"id": "V410209",
+"url": "https://www.oregonlegislature.gov/edwards",
 "checks": [
 [
-"L46021|Jim Halverson",
+"L41031|Darcey Edwards",
 [
-"halverson"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*21\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460159",
-"url": "https://sdlegislature.gov/Legislators/Profile/4868",
-"checks": [
-[
-"L46025|Jon Hansen",
-[
-"hansen"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*25\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460160",
-"url": "https://sdlegislature.gov/Legislators/Profile/4869",
-"checks": [
-[
-"L46010|Erin Healy",
-[
-"healy"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*10\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460161",
-"url": "https://sdlegislature.gov/Legislators/Profile/4870",
-"checks": [
-[
-"L46007|Mellissa Heermann",
-[
-"heermann"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*7\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460162",
-"url": "https://sdlegislature.gov/Legislators/Profile/4871",
-"checks": [
-[
-"L46025|Les Heinemann",
-[
-"heinemann"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*25\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460163",
-"url": "https://sdlegislature.gov/Legislators/Profile/4872",
-"checks": [
-[
-"U46009|Joy Hohn",
-[
-"hohn"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*9\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460164",
-"url": "https://sdlegislature.gov/Legislators/Profile/4873",
-"checks": [
-[
-"U46034|Taffy Howard",
-[
-"howard"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*34\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460165",
-"url": "https://sdlegislature.gov/Legislators/Profile/4874",
-"checks": [
-[
-"L46013|John Hughes",
-[
-"hughes"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*13\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460166",
-"url": "https://sdlegislature.gov/Legislators/Profile/4875",
-"checks": [
-[
-"U46030|Amber Hulse",
-[
-"hulse"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*30\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460167",
-"url": "https://sdlegislature.gov/Legislators/Profile/4876",
-"checks": [
-[
-"L4628A|Jana Hunt",
-[
-"hunt"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*28a\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460168",
-"url": "https://sdlegislature.gov/Legislators/Profile/4877",
-"checks": [
-[
-"L4628B|Travis Ismay",
-[
-"ismay"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*28b\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460169",
-"url": "https://sdlegislature.gov/Legislators/Profile/4878",
-"checks": [
-[
-"L46012|Greg Jamison",
-[
-"jamison"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*12\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460170",
-"url": "https://sdlegislature.gov/Legislators/Profile/4879",
-"checks": [
-[
-"U46016|Kevin Jensen",
-[
-"jensen"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*16\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460171",
-"url": "https://sdlegislature.gov/Legislators/Profile/4880",
-"checks": [
-[
-"L46033|Phil Jensen",
-[
-"jensen"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*33\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460172",
-"url": "https://sdlegislature.gov/Legislators/Profile/4881",
-"checks": [
-[
-"L46004|Dylan Jordan",
-[
-"jordan"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*4\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460173",
-"url": "https://sdlegislature.gov/Legislators/Profile/4882",
-"checks": [
-[
-"L46029|Terri Jorgenson",
-[
-"jorgenson"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*29\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460174",
-"url": "https://sdlegislature.gov/Legislators/Profile/4883",
-"checks": [
-[
-"U46011|Chris Karr",
-[
-"karr"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*11\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460175",
-"url": "https://sdlegislature.gov/Legislators/Profile/4884",
-"checks": [
-[
-"L46017|Chris Kassin",
-[
-"kassin"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*17\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460176",
-"url": "https://sdlegislature.gov/Legislators/Profile/4885",
-"checks": [
-[
-"L46014|Tony Kayser",
-[
-"kayser"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*14\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460177",
-"url": "https://sdlegislature.gov/Legislators/Profile/4886",
-"checks": [
-[
-"L46013|Jack Kolbeck",
-[
-"kolbeck"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*13\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460178",
-"url": "https://sdlegislature.gov/Legislators/Profile/4887",
-"checks": [
-[
-"U46002|Steve Kolbeck",
-[
-"kolbeck"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*2\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460179",
-"url": "https://sdlegislature.gov/Legislators/Profile/4888",
-"checks": [
-[
-"L46002|David Kull",
-[
-"kull"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*2\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460180",
-"url": "https://sdlegislature.gov/Legislators/Profile/4889",
-"checks": [
-[
-"L46030|Trish Ladner",
-[
-"ladner"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*30\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460181",
-"url": "https://sdlegislature.gov/Legislators/Profile/4890",
-"checks": [
-[
-"U46023|Mark Lapka",
-[
-"lapka"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*23\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460182",
-"url": "https://sdlegislature.gov/Legislators/Profile/4891",
-"checks": [
-[
-"U46010|Liz Larson",
-[
-"larson"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*10\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460183",
-"url": "https://sdlegislature.gov/Legislators/Profile/4892",
-"checks": [
-[
-"L46016|Karla Lems",
-[
-"lems"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*16\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460184",
-"url": "https://sdlegislature.gov/Legislators/Profile/4893",
-"checks": [
-[
-"L46001|Logan Manhart",
-[
-"manhart"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*1\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460185",
-"url": "https://sdlegislature.gov/Legislators/Profile/4894",
-"checks": [
-[
-"U46028|Sam Marty",
-[
-"marty"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*28\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460186",
-"url": "https://sdlegislature.gov/Legislators/Profile/4895",
-"checks": [
-[
-"L46033|Curt Massie",
-[
-"massie"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*33\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460187",
-"url": "https://sdlegislature.gov/Legislators/Profile/4896",
-"checks": [
-[
-"L46027|Liz May",
-[
-"may"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*27\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460188",
-"url": "https://sdlegislature.gov/Legislators/Profile/4897",
-"checks": [
-[
-"U46024|Jim Mehlhaff",
-[
-"mehlhaff"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*24\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460189",
-"url": "https://sdlegislature.gov/Legislators/Profile/4898",
-"checks": [
-[
-"U46020|Paul Miskimins",
-[
-"miskimins"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*20\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460190",
-"url": "https://sdlegislature.gov/Legislators/Profile/4899",
-"checks": [
-[
-"L46023|Scott Moore",
-[
-"moore"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*23\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460191",
-"url": "https://sdlegislature.gov/Legislators/Profile/4900",
-"checks": [
-[
-"L46024|Will Mortenson",
-[
-"mortenson"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*24\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460192",
-"url": "https://sdlegislature.gov/Legislators/Profile/4901",
-"checks": [
-[
-"L46015|Erik Muckey",
-[
-"muckey"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*15\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460193",
-"url": "https://sdlegislature.gov/Legislators/Profile/4902",
-"checks": [
-[
-"L46035|Tina Mulally",
-[
-"mulally"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*35\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460194",
-"url": "https://sdlegislature.gov/Legislators/Profile/4903",
-"checks": [
-[
-"L46011|Brian Mulder",
-[
-"mulder"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*11\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460195",
-"url": "https://sdlegislature.gov/Legislators/Profile/4904",
-"checks": [
-[
-"U46018|Lauren Nelson",
-[
-"nelson"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*18\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460196",
-"url": "https://sdlegislature.gov/Legislators/Profile/4905",
-"checks": [
-[
-"L46020|Kaley Nolz",
-[
-"nolz"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*20\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460197",
-"url": "https://sdlegislature.gov/Legislators/Profile/4906",
-"checks": [
-[
-"L46003|Al Novstrup",
-[
-"novstrup"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*3\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460198",
-"url": "https://sdlegislature.gov/Legislators/Profile/4907",
-"checks": [
-[
-"L46031|Scott Odenbach",
-[
-"odenbach"
+"edwards"
 ],
 "(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*31\\b"
 ]
 ],
-"wait": 5000
+"fast": 1
 },
 {
-"id": "V460199",
-"url": "https://sdlegislature.gov/Legislators/Profile/4908",
+"id": "V410210",
+"url": "https://www.oregonlegislature.gov/elmer",
 "checks": [
 [
-"U46006|Ernie Otten",
+"L41024|Lucetta Elmer",
 [
-"otten"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*6\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460200",
-"url": "https://sdlegislature.gov/Legislators/Profile/4909",
-"checks": [
-[
-"L46021|Marty Overweg",
-[
-"overweg"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*21\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460201",
-"url": "https://sdlegislature.gov/Legislators/Profile/4910",
-"checks": [
-[
-"U46003|Carl Perry",
-[
-"perry"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*3\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460202",
-"url": "https://sdlegislature.gov/Legislators/Profile/4911",
-"checks": [
-[
-"L46019|Drew Peterson",
-[
-"peterson"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*19\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460203",
-"url": "https://sdlegislature.gov/Legislators/Profile/4912",
-"checks": [
-[
-"U46013|Sue Peterson",
-[
-"peterson"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*13\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460204",
-"url": "https://sdlegislature.gov/Legislators/Profile/4913",
-"checks": [
-[
-"U46025|Tom Pischke",
-[
-"pischke"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*25\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460205",
-"url": "https://sdlegislature.gov/Legislators/Profile/4914",
-"checks": [
-[
-"L46027|Peri Pourier",
-[
-"pourier"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*27\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460206",
-"url": "https://sdlegislature.gov/Legislators/Profile/4915",
-"checks": [
-[
-"L46035|Tony Randolph",
-[
-"randolph"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*35\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460207",
-"url": "https://sdlegislature.gov/Legislators/Profile/4916",
-"checks": [
-[
-"U46007|Tim Reed",
-[
-"reed"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*7\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460208",
-"url": "https://sdlegislature.gov/Legislators/Profile/4917",
-"checks": [
-[
-"L46014|Taylor Rehfeldt",
-[
-"rehfeldt"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*14\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460209",
-"url": "https://sdlegislature.gov/Legislators/Profile/4918",
-"checks": [
-[
-"L4626B|Rebecca Reimer",
-[
-"reimer"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*26b\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460210",
-"url": "https://sdlegislature.gov/Legislators/Profile/4919",
-"checks": [
-[
-"L46008|Tim Reisch",
-[
-"reisch"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*8\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460211",
-"url": "https://sdlegislature.gov/Legislators/Profile/4920",
-"checks": [
-[
-"L46029|Kathy Rice",
-[
-"rice"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*29\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460212",
-"url": "https://sdlegislature.gov/Legislators/Profile/4921",
-"checks": [
-[
-"L46005|Matt Roby",
-[
-"roby"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*5\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460213",
-"url": "https://sdlegislature.gov/Legislators/Profile/4922",
-"checks": [
-[
-"L46004|Kent Roe",
-[
-"roe"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*4\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460214",
-"url": "https://sdlegislature.gov/Legislators/Profile/4923",
-"checks": [
-[
-"U46001|Michael Rohl",
-[
-"rohl"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*1\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460215",
-"url": "https://sdlegislature.gov/Legislators/Profile/4924",
-"checks": [
-[
-"U46004|Stephanie Sauder",
-[
-"sauder"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*4\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460216",
-"url": "https://sdlegislature.gov/Legislators/Profile/4925",
-"checks": [
-[
-"L46003|Brandei Schaefbauer",
-[
-"schaefbauer"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*3\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460217",
-"url": "https://sdlegislature.gov/Legislators/Profile/4926",
-"checks": [
-[
-"U46019|Kyle Schoenfish",
-[
-"schoenfish"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*19\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460218",
-"url": "https://sdlegislature.gov/Legislators/Profile/4927",
-"checks": [
-[
-"L46009|Tesa Schwans",
-[
-"schwans"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*9\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460219",
-"url": "https://sdlegislature.gov/Legislators/Profile/4928",
-"checks": [
-[
-"L46017|William Shorma",
-[
-"shorma"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*17\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460220",
-"url": "https://sdlegislature.gov/Legislators/Profile/4929",
-"checks": [
-[
-"L46002|John Sjaarda",
-[
-"sjaarda"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*2\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460221",
-"url": "https://sdlegislature.gov/Legislators/Profile/4930",
-"checks": [
-[
-"U46015|Jamie Smith",
-[
-"smith"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*15\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460222",
-"url": "https://sdlegislature.gov/Legislators/Profile/4931",
-"checks": [
-[
-"L46009|Bethany Soye",
-[
-"soye"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*9\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460223",
-"url": "https://sdlegislature.gov/Legislators/Profile/4932",
-"checks": [
-[
-"L46018|Mike Stevens",
-[
-"stevens"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*18\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460224",
-"url": "https://sdlegislature.gov/Legislators/Profile/4933",
-"checks": [
-[
-"L46032|Nicole Uhre-Balk",
-[
-"uhre-balk"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*32\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460225",
-"url": "https://sdlegislature.gov/Legislators/Profile/4934",
-"checks": [
-[
-"L46022|Kevin Van Diepen",
-[
-"diepen"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*22\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460226",
-"url": "https://sdlegislature.gov/Legislators/Profile/4936",
-"checks": [
-[
-"U46005|Glen Vilhauer",
-[
-"vilhauer"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*5\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460227",
-"url": "https://sdlegislature.gov/Legislators/Profile/4937",
-"checks": [
-[
-"U46033|Curt Voight",
-[
-"voight"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*33\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460228",
-"url": "https://sdlegislature.gov/Legislators/Profile/4938",
-"checks": [
-[
-"U46021|MyKala Voita",
-[
-"voita"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*21\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460229",
-"url": "https://sdlegislature.gov/Legislators/Profile/4939",
-"checks": [
-[
-"L46008|Tim Walburg",
-[
-"walburg"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*8\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460230",
-"url": "https://sdlegislature.gov/Legislators/Profile/4940",
-"checks": [
-[
-"L46011|Keri Weems",
-[
-"weems"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*11\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460231",
-"url": "https://sdlegislature.gov/Legislators/Profile/4941",
-"checks": [
-[
-"L46024|Mike Weisgram",
-[
-"weisgram"
+"elmer"
 ],
 "(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*24\\b"
 ]
 ],
-"wait": 5000
+"fast": 1
 },
 {
-"id": "V460232",
-"url": "https://sdlegislature.gov/Legislators/Profile/4942",
+"id": "V410211",
+"url": "https://www.oregonlegislature.gov/evans",
 "checks": [
 [
-"U46022|Brandon Wipf",
+"L41020|Paul Evans",
 [
-"wipf"
+"evans"
 ],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*22\\b"
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*20\\b"
 ]
 ],
-"wait": 5000
+"fast": 1
 },
 {
-"id": "V460233",
-"url": "https://sdlegislature.gov/Legislators/Profile/4943",
+"id": "V410212",
+"url": "https://www.oregonlegislature.gov/fahey",
 "checks": [
 [
-"L46015|Kadyn Wittman",
+"L41014|Julie Fahey",
 [
-"wittman"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*15\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460234",
-"url": "https://sdlegislature.gov/Legislators/Profile/4944",
-"checks": [
-[
-"U46014|Larry Zikmund",
-[
-"zikmund"
+"fahey"
 ],
 "(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*14\\b"
 ]
 ],
-"wait": 5000
+"fast": 1
 },
 {
-"id": "V460235",
-"url": "https://sdlegislature.gov/Legislators/Profile/4946",
+"id": "V410213",
+"url": "https://www.oregonlegislature.gov/fragala",
 "checks": [
 [
-"L46016|John Shubeck",
+"L41008|Lisa Fragala",
 [
-"shubeck"
+"fragala"
 ],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*16\\b"
-]
-],
-"wait": 5000
-},
-{
-"id": "V460236",
-"url": "https://senate.utah.gov/sen/ADAMSJS",
-"checks": [
-[
-"U49007|Stuart Adams",
-[
-"adams"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*7\\b"
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*8\\b"
 ]
 ],
 "fast": 1
 },
 {
-"id": "V460237",
-"url": "https://senate.utah.gov/sen/BALDEH",
+"id": "V410214",
+"url": "https://www.oregonlegislature.gov/frederick",
 "checks": [
 [
-"U49022|Heidi Balderree",
+"U41022|Lew Frederick",
 [
-"balderree"
+"frederick"
 ],
 "(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*22\\b"
 ]
@@ -3332,265 +3046,41 @@
 "fast": 1
 },
 {
-"id": "V460238",
-"url": "https://senate.utah.gov/sen/BLOUIN",
+"id": "V410215",
+"url": "https://www.oregonlegislature.gov/gamba",
 "checks": [
 [
-"U49013|Nate Blouin",
+"L41041|Mark Gamba",
+[
+"gamba"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*41\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410216",
+"url": "https://www.oregonlegislature.gov/gelser",
+"checks": [
+[
+"U41008|Sara Gelser Blouin",
 [
 "blouin"
 ],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*13\\b"
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*8\\b"
 ]
 ],
 "fast": 1
 },
 {
-"id": "V460239",
-"url": "https://senate.utah.gov/sen/BRAMMB",
+"id": "V410217",
+"url": "https://www.oregonlegislature.gov/girod",
 "checks": [
 [
-"U49021|Brady Brammer",
+"U41009|Fred Girod",
 [
-"brammer"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*21\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460240",
-"url": "https://senate.utah.gov/sen/BUSSEM",
-"checks": [
-[
-"U49011|Emily Buss",
-[
-"buss"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*11\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460241",
-"url": "https://senate.utah.gov/sen/CULLIKA",
-"checks": [
-[
-"U49019|Kirk Cullimore",
-[
-"cullimore"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*19\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460242",
-"url": "https://senate.utah.gov/sen/ESCAML",
-"checks": [
-[
-"U49010|Luz Escamilla",
-[
-"escamilla"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*10\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460243",
-"url": "https://senate.utah.gov/sen/FILLML",
-"checks": [
-[
-"U49017|Lincoln Fillmore",
-[
-"fillmore"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*17\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460244",
-"url": "https://senate.utah.gov/sen/GROVEK",
-"checks": [
-[
-"U49023|Keith Grover",
-[
-"grover"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*23\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460245",
-"url": "https://senate.utah.gov/sen/HARPEWA",
-"checks": [
-[
-"U49016|Wayne Harper",
-[
-"harper"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*16\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460246",
-"url": "https://senate.utah.gov/sen/HINKIDP",
-"checks": [
-[
-"U49026|David Hinkins",
-[
-"hinkins"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*26\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460247",
-"url": "https://senate.utah.gov/sen/IPSONDL",
-"checks": [
-[
-"U49029|Don Ipson",
-[
-"ipson"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*29\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460248",
-"url": "https://senate.utah.gov/sen/JOHNSJD",
-"checks": [
-[
-"U49003|John Johnson",
-[
-"johnson"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*3\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460249",
-"url": "https://senate.utah.gov/sen/KWANK",
-"checks": [
-[
-"U49012|Karen Kwan",
-[
-"kwan"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*12\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460250",
-"url": "https://senate.utah.gov/sen/MCCAYD",
-"checks": [
-[
-"U49018|Dan McCay",
-[
-"mccay"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*18\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460251",
-"url": "https://senate.utah.gov/sen/MCKELMK",
-"checks": [
-[
-"U49025|Mike McKell",
-[
-"mckell"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*25\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460252",
-"url": "https://senate.utah.gov/sen/MILLNA",
-"checks": [
-[
-"U49005|Ann Millner",
-[
-"millner"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*5\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460253",
-"url": "https://senate.utah.gov/sen/MUSSECR",
-"checks": [
-[
-"U49004|Cal Musselman",
-[
-"musselman"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*4\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460254",
-"url": "https://senate.utah.gov/sen/OWENSD",
-"checks": [
-[
-"U49027|Derrin Owens",
-[
-"owens"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*27\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460255",
-"url": "https://senate.utah.gov/sen/PITCHS",
-"checks": [
-[
-"U49014|Stephanie Pitcher",
-[
-"pitcher"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*14\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460256",
-"url": "https://senate.utah.gov/sen/PLUMBJ",
-"checks": [
-[
-"U49009|Jen Plumb",
-[
-"plumb"
+"girod"
 ],
 "(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*9\\b"
 ]
@@ -3598,69 +3088,55 @@
 "fast": 1
 },
 {
-"id": "V460257",
-"url": "https://senate.utah.gov/sen/RIEBEK",
+"id": "V410218",
+"url": "https://www.oregonlegislature.gov/golden",
 "checks": [
 [
-"U49015|Kathleen Riebe",
+"U41003|Jeff Golden",
 [
-"riebe"
+"golden"
 ],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*15\\b"
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*3\\b"
 ]
 ],
 "fast": 1
 },
 {
-"id": "V460258",
-"url": "https://senate.utah.gov/sen/SANDASD",
+"id": "V410219",
+"url": "https://www.oregonlegislature.gov/gomberg",
 "checks": [
 [
-"U49001|Scott Sandall",
+"L41010|David Gomberg",
 [
-"sandall"
+"gomberg"
 ],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*1\\b"
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*10\\b"
 ]
 ],
 "fast": 1
 },
 {
-"id": "V460259",
-"url": "https://senate.utah.gov/sen/STEVEJW",
+"id": "V410220",
+"url": "https://www.oregonlegislature.gov/gorsek",
 "checks": [
 [
-"U49006|Jerry Stevenson",
+"U41025|Chris Gorsek",
 [
-"stevenson"
+"gorsek"
 ],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*6\\b"
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*25\\b"
 ]
 ],
 "fast": 1
 },
 {
-"id": "V460260",
-"url": "https://senate.utah.gov/sen/STRATKJ",
+"id": "V410221",
+"url": "https://www.oregonlegislature.gov/grayber",
 "checks": [
 [
-"U49024|Keven Stratton",
+"L41028|Dacia Grayber",
 [
-"stratton"
-],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*24\\b"
-]
-],
-"fast": 1
-},
-{
-"id": "V460261",
-"url": "https://senate.utah.gov/sen/VICKEEJ",
-"checks": [
-[
-"U49028|Evan Vickers",
-[
-"vickers"
+"grayber"
 ],
 "(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*28\\b"
 ]
@@ -3668,27 +3144,406 @@
 "fast": 1
 },
 {
-"id": "V460262",
-"url": "https://senate.utah.gov/sen/WEILET",
+"id": "V410222",
+"url": "https://www.oregonlegislature.gov/harbick",
 "checks": [
 [
-"U49008|Todd Weiler",
+"L41012|Darin Harbick",
 [
-"weiler"
+"harbick"
 ],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*8\\b"
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*12\\b"
 ]
 ],
 "fast": 1
 },
 {
-"id": "V460263",
-"url": "https://senate.utah.gov/sen/WILSOCH",
+"id": "V410223",
+"url": "https://www.oregonlegislature.gov/hartman",
 "checks": [
 [
-"U49002|Chris Wilson",
+"L41040|Annessa Hartman",
 [
-"wilson"
+"hartman"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*40\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410224",
+"url": "https://www.oregonlegislature.gov/hayden",
+"checks": [
+[
+"U41006|Cedric Hayden",
+[
+"hayden"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*6\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410225",
+"url": "https://www.oregonlegislature.gov/helfrich",
+"checks": [
+[
+"L41052|Jeff Helfrich",
+[
+"helfrich"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*52\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410226",
+"url": "https://www.oregonlegislature.gov/helm",
+"checks": [
+[
+"L41027|Ken Helm",
+[
+"helm"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*27\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410227",
+"url": "https://www.oregonlegislature.gov/hudson",
+"checks": [
+[
+"L41049|Zach Hudson",
+[
+"hudson"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*49\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410228",
+"url": "https://www.oregonlegislature.gov/isadore",
+"checks": [
+[
+"L41033|Shannon Isadore",
+[
+"isadore"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*33\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410229",
+"url": "https://www.oregonlegislature.gov/javadi",
+"checks": [
+[
+"L41032|Cyrus Javadi",
+[
+"javadi"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*32\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410230",
+"url": "https://www.oregonlegislature.gov/kropf",
+"checks": [
+[
+"L41054|Jason Kropf",
+[
+"kropf"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*54\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410231",
+"url": "https://www.oregonlegislature.gov/levy",
+"checks": [
+[
+"L41058|Bobby Levy",
+[
+"levy"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*58\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410232",
+"url": "https://www.oregonlegislature.gov/lewis",
+"checks": [
+[
+"L41018|Rick Lewis",
+[
+"lewis"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*18\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410233",
+"url": "https://www.oregonlegislature.gov/lieber",
+"checks": [
+[
+"U41014|Kate Lieber",
+[
+"lieber"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*14\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410234",
+"url": "https://www.oregonlegislature.gov/linthicumd",
+"checks": [
+[
+"U41028|Diane Linthicum",
+[
+"linthicum"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*28\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410235",
+"url": "https://www.oregonlegislature.gov/lively",
+"checks": [
+[
+"L41007|John Lively",
+[
+"lively"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*7\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410236",
+"url": "https://www.oregonlegislature.gov/manning",
+"checks": [
+[
+"U41007|James Manning",
+[
+"manning",
+""
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*7\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410237",
+"url": "https://www.oregonlegislature.gov/mannix",
+"checks": [
+[
+"L41021|Kevin Mannix",
+[
+"mannix"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*21\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410238",
+"url": "https://www.oregonlegislature.gov/marsh",
+"checks": [
+[
+"L41005|Pam Marsh",
+[
+"marsh"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*5\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410239",
+"url": "https://www.oregonlegislature.gov/mcdonald",
+"checks": [
+[
+"L41016|Sarah McDonald",
+[
+"mcdonald"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*16\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410240",
+"url": "https://www.oregonlegislature.gov/mcintire",
+"checks": [
+[
+"L41056|Emily McIntire",
+[
+"mcintire"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*56\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410241",
+"url": "https://www.oregonlegislature.gov/mclain",
+"checks": [
+[
+"L41029|Susan McLain",
+[
+"mclain"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*29\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410242",
+"url": "https://www.oregonlegislature.gov/mclane",
+"checks": [
+[
+"U41030|Mike McLane",
+[
+"mclane"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*30\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410243",
+"url": "https://www.oregonlegislature.gov/meek",
+"checks": [
+[
+"U41020|Mark Meek",
+[
+"meek"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*20\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410244",
+"url": "https://www.oregonlegislature.gov/munoz",
+"checks": [
+[
+"L41022|Lesly Muñoz",
+[
+"munoz"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*22\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410245",
+"url": "https://www.oregonlegislature.gov/nash",
+"checks": [
+[
+"U41029|Todd Nash",
+[
+"nash"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*29\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410246",
+"url": "https://www.oregonlegislature.gov/nathanson",
+"checks": [
+[
+"L41013|Nancy Nathanson",
+[
+"nathanson"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*13\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410247",
+"url": "https://www.oregonlegislature.gov/nelson",
+"checks": [
+[
+"L41044|Travis Nelson",
+[
+"nelson"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*44\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410248",
+"url": "https://www.oregonlegislature.gov/neron",
+"checks": [
+[
+"U41013|Courtney Neron Misslin",
+[
+"misslin"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*13\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410249",
+"url": "https://www.oregonlegislature.gov/nosse",
+"checks": [
+[
+"L41042|Rob Nosse",
+[
+"nosse"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*42\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410250",
+"url": "https://www.oregonlegislature.gov/osborne",
+"checks": [
+[
+"L41002|Virgle Osborne",
+[
+"osborne"
 ],
 "(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*2\\b"
 ]
@@ -3696,15 +3551,421 @@
 "fast": 1
 },
 {
-"id": "V460264",
-"url": "https://senate.utah.gov/sen/WINTER",
+"id": "V410251",
+"url": "https://www.oregonlegislature.gov/owens",
 "checks": [
 [
-"U49020|Ron Winterton",
+"L41060|Mark Owens",
 [
-"winterton"
+"owens"
 ],
-"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*20\\b"
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*60\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410252",
+"url": "https://www.oregonlegislature.gov/patterson",
+"checks": [
+[
+"U41010|Deb Patterson",
+[
+"patterson"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*10\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410253",
+"url": "https://www.oregonlegislature.gov/pham",
+"checks": [
+[
+"U41023|Khanh Pham",
+[
+"pham"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*23\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410254",
+"url": "https://www.oregonlegislature.gov/phamh",
+"checks": [
+[
+"L41036|Hai Pham",
+[
+"pham"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*36\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410255",
+"url": "https://www.oregonlegislature.gov/prozanski",
+"checks": [
+[
+"U41004|Floyd Prozanski",
+[
+"prozanski"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*4\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410256",
+"url": "https://www.oregonlegislature.gov/reschke",
+"checks": [
+[
+"L41055|Werner Reschke",
+[
+"reschke"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*55\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410257",
+"url": "https://www.oregonlegislature.gov/reynolds",
+"checks": [
+[
+"U41017|Lisa Reynolds",
+[
+"reynolds"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*17\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410258",
+"url": "https://www.oregonlegislature.gov/riekesmith",
+"checks": [
+[
+"L41026|Sue Rieke Smith",
+[
+"smith"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*26\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410259",
+"url": "https://www.oregonlegislature.gov/robinsonn",
+"checks": [
+[
+"U41002|Noah Robinson",
+[
+"robinson"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*2\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410260",
+"url": "https://www.oregonlegislature.gov/ruiz",
+"checks": [
+[
+"L41050|Ricki Ruiz",
+[
+"ruiz"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*50\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410261",
+"url": "https://www.oregonlegislature.gov/sanchez",
+"checks": [
+[
+"L41043|Tawna Sanchez",
+[
+"sanchez"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*43\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410262",
+"url": "https://www.oregonlegislature.gov/scharf",
+"checks": [
+[
+"L41023|Anna Scharf",
+[
+"scharf"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*23\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410263",
+"url": "https://www.oregonlegislature.gov/skarlatos",
+"checks": [
+[
+"L41004|Alek Skarlatos",
+[
+"skarlatos"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*4\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410264",
+"url": "https://www.oregonlegislature.gov/smithd",
+"checks": [
+[
+"U41001|David Smith",
+[
+"smith"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*1\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410265",
+"url": "https://www.oregonlegislature.gov/smithg",
+"checks": [
+[
+"L41057|Greg Smith",
+[
+"smith"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*57\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410266",
+"url": "https://www.oregonlegislature.gov/sollman",
+"checks": [
+[
+"U41015|Janeen Sollman",
+[
+"sollman"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*15\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410267",
+"url": "https://www.oregonlegislature.gov/sosa",
+"checks": [
+[
+"L41030|Nathan Sosa",
+[
+"sosa"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*30\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410268",
+"url": "https://www.oregonlegislature.gov/starr",
+"checks": [
+[
+"U41012|Bruce Starr",
+[
+"starr"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*12\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410269",
+"url": "https://www.oregonlegislature.gov/taylor",
+"checks": [
+[
+"U41021|Kathleen Taylor",
+[
+"taylor"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*21\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410270",
+"url": "https://www.oregonlegislature.gov/thatcher",
+"checks": [
+[
+"U41011|Kim Thatcher",
+[
+"thatcher"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*11\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410271",
+"url": "https://www.oregonlegislature.gov/tran",
+"checks": [
+[
+"L41045|Thuy Tran",
+[
+"tran"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*45\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410272",
+"url": "https://www.oregonlegislature.gov/valderrama",
+"checks": [
+[
+"L41047|Andrea Valderrama",
+[
+"valderrama"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*47\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410273",
+"url": "https://www.oregonlegislature.gov/wagner",
+"checks": [
+[
+"U41019|Rob Wagner",
+[
+"wagner"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*19\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410274",
+"url": "https://www.oregonlegislature.gov/wallan",
+"checks": [
+[
+"L41006|Kim Wallan",
+[
+"wallan"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*6\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410275",
+"url": "https://www.oregonlegislature.gov/walters",
+"checks": [
+[
+"L41037|Jules Walters",
+[
+"walters"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*37\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410276",
+"url": "https://www.oregonlegislature.gov/watanabe",
+"checks": [
+[
+"L41034|Mari Watanabe",
+[
+"watanabe"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*34\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410277",
+"url": "https://www.oregonlegislature.gov/weber",
+"checks": [
+[
+"U41016|Suzanne Weber",
+[
+"weber"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*16\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410278",
+"url": "https://www.oregonlegislature.gov/wise",
+"checks": [
+[
+"L41048|Lamar Wise",
+[
+"wise"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*48\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410279",
+"url": "https://www.oregonlegislature.gov/wright",
+"checks": [
+[
+"L41009|Boomer Wright",
+[
+"wright"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*9\\b"
+]
+],
+"fast": 1
+},
+{
+"id": "V410280",
+"url": "https://www.oregonlegislature.gov/yunker",
+"checks": [
+[
+"L41003|Dwayne Yunker",
+[
+"yunker"
+],
+"(district|dist\\.?|distrito|hd|sd|no\\.)\\s*[:\\-]?\\s*(no\\.\\s*)?0*3\\b"
 ]
 ],
 "fast": 1
