@@ -33,7 +33,7 @@ NICK = [('william', 'bill', 'will', 'billy', 'willie', 'liam'), ('robert', 'bob'
         ('gabriel', 'gabe'), ('jacob', 'jake'), ('judith', 'judy'), ('cameron', 'cam'), ('emmanuel', 'manny'), ('manuel', 'manny'), ('frank', 'francis'),
         ('randall', 'randy'), ('kimberly', 'kim'), ('rodney', 'rod'), ('roderick', 'rod'), ('bradley', 'brad'), ('clifford', 'cliff'), ('edwin', 'ed'), ('stanley', 'stan'),
         ('harold', 'hal'), ('russell', 'russ'), ('louis', 'lou'), ('gwendolyn', 'gwen'), ('valerie', 'val'), ('herbert', 'herb'), ('jonathan', 'jon'), ('melvin', 'mel'),
-        ('sylvester', 'sly'), ('abraham', 'abe'), ('leslie', 'les'), ('dennis', 'denny'), ('suzanne', 'sue'), ('christine', 'chris'), ('kristopher', 'kris'), ('kristin', 'kris')]
+        ('sylvester', 'sly'), ('abraham', 'abe'), ('leslie', 'les'), ('dennis', 'denny'), ('suzanne', 'sue'), ('christine', 'chris'), ('kristopher', 'kris'), ('kristin', 'kris'), ('rafael', 'rafy', 'rafa'), ('wanda', 'wandy'), ('gabriel', 'gaby', 'gabe'), ('debra', 'debbie', 'deb')]
 NK = collections.defaultdict(set)
 for g in NICK:
     for a in g:
@@ -296,10 +296,9 @@ def ex_DE():
 def ex_PR():
     out = ex_PRH()
     h = (raw('PR_S') or {}).get('html', '')
-    for m in re.finditer(r'alt="foto de ([^"]+)"', h):
-        hs = re.findall(r'href="(/[a-z0-9\-]+)"', h[max(0, m.start() - 600):m.start()])
-        if hs:
-            out.append(('U', None, m.group(1), 'https://senado.pr.gov' + hs[-1], 'PR_S'))
+    from urllib.parse import quote
+    for m in re.finditer(r'<a [^>]*href="(/[^"/]+)"[^>]*>\s*<div[^>]*>\s*<img[^>]*alt="foto de ([^"]+)"', h):
+        out.append(('U', None, m.group(2), 'https://senado.pr.gov' + quote(m.group(1)), 'PR_S'))
     return out
 
 def ex_AL():
