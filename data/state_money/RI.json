@@ -1,0 +1,4392 @@
+{
+ "st": "RI",
+ "source": "Rhode Island Board of Elections, Campaign Finance (ERTS public site)",
+ "src": "https://www.ricampaignfinance.com/RIPublic/Contributions.aspx",
+ "through": "2026-11-30",
+ "cycle_from": "2025-01-01",
+ "notes": "Receipts dated 2025-01-01 on, read from the Board of Elections public Contributions search one committee at a time, for the committees of sitting state legislators and statewide officers and of every active committee registered for a statewide office; legislative challengers are not included. Loans, interest and refunds are left out. Aggregate (unitemized) and in-kind receipts are counted by donor type. \"self\" is the candidate's own itemized contributions. Top groups are PAC and party donors only; individual donors are never listed. Party is the party the site lists the organization under. District numbers come from the official legislator list.",
+ "filers": [
+  {
+   "cand": "HELENA BUONANNO FOULKES",
+   "office": "Governor",
+   "district": null,
+   "committee": "HELENA BUONANNO FOULKES",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 6565529.06,
+   "n_contrib": 8131,
+   "by_type": {
+    "individuals": 5954724.89,
+    "pacs_orgs": 85555.15,
+    "party": 525249.02,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RI DEMOCRATIC STATE COMMITTEE",
+     "amt": 524999.02
+    },
+    {
+     "n": "HINCKLEY ALLEN & SNYDER PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "PROVIDENCE FIRE FIGHTERS HEALTH AND SAFETY PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "PROVIDENCE FIRE FIGHTERS LEADERSHIP PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "PROVIDENCE FIREFIGHTERS LOCAL 799 IAFF (International Association of Firefighters)",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "DANIEL J MCKEE",
+   "office": "Governor",
+   "district": null,
+   "committee": "DANIEL J MCKEE",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 1934353.5,
+   "n_contrib": 2890,
+   "by_type": {
+    "individuals": 1840698.7,
+    "pacs_orgs": 97623.8,
+    "party": 0.0,
+    "self": 31.0,
+    "other": -4000.0
+   },
+   "top_groups": [
+    {
+     "n": "DEMOCRATIC GOVERNORS ASSOCIATION-RI",
+     "amt": 4000.0
+    },
+    {
+     "n": "RI HEALTH CARE ASSOCIATION PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "NORTHEAST MARINE PILOTS PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "ORGANOGENESIS INC PAC, AKA ORGANOPAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "RHODE ISLAND ENERGY PAC (RIE PAC)",
+     "amt": 3500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kenneth J Block",
+   "office": "Governor",
+   "district": null,
+   "committee": "Kenneth J Block",
+   "committee_id": null,
+   "party": "Unaffiliated",
+   "total": 237079.06,
+   "n_contrib": 747,
+   "by_type": {
+    "individuals": 230579.06,
+    "pacs_orgs": 3000.0,
+    "party": 0.0,
+    "self": 3500.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "THE LEAGUE OF RHODE ISLAND BUSINESSES",
+     "amt": 2000.0
+    },
+    {
+     "n": "MD EYE PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "ALLAN W FUNG",
+   "office": "Governor",
+   "district": null,
+   "committee": "ALLAN W FUNG",
+   "committee_id": null,
+   "party": "Unaffiliated",
+   "total": 27480.0,
+   "n_contrib": 41,
+   "by_type": {
+    "individuals": 27480.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "ELAINE M PELINO",
+   "office": "Governor",
+   "district": null,
+   "committee": "ELAINE M PELINO",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 15543.92,
+   "n_contrib": 44,
+   "by_type": {
+    "individuals": 15543.92,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "JASJIT GOTRA",
+   "office": "Governor",
+   "district": null,
+   "committee": "JASJIT GOTRA",
+   "committee_id": null,
+   "party": "Unaffiliated",
+   "total": 10130.13,
+   "n_contrib": 91,
+   "by_type": {
+    "individuals": 10130.13,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "STEVEN R GREGERSEN",
+   "office": "Governor",
+   "district": null,
+   "committee": "STEVEN R GREGERSEN",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 1508.25,
+   "n_contrib": 14,
+   "by_type": {
+    "individuals": 1430.56,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 77.69,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "LUIS DANIEL MUNOZ",
+   "office": "Governor",
+   "district": null,
+   "committee": "LUIS DANIEL MUNOZ",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 163.0,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 163.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "SABINA MATOS",
+   "office": "Lieutenant Governor",
+   "district": null,
+   "committee": "SABINA MATOS",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 683977.94,
+   "n_contrib": 1340,
+   "by_type": {
+    "individuals": 285027.94,
+    "pacs_orgs": 45850.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 353100.0
+   },
+   "top_groups": [
+    {
+     "n": "PLUMBERS & PIPEFITTERS LOCAL 51 PAC",
+     "amt": 3500.0
+    },
+    {
+     "n": "IRON WORKERS LOCAL 37",
+     "amt": 3500.0
+    },
+    {
+     "n": "INTERNATIONAL UNION OF PAINTERS & ALLIED TRADES POLITICAL ACTION TOGETHER POLITICAL COMMITTEE - RI",
+     "amt": 2750.0
+    },
+    {
+     "n": "SPECTRUM RI PAC (FORMERLY COX PAC: COMMITTEE FOR FAIR BROADBAND COMPETITION)",
+     "amt": 2500.0
+    },
+    {
+     "n": "TEAMSTERS LU251 DRIVE PAC",
+     "amt": 2300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "XAYKHAM REXFORD KHAMSYVORAVONG",
+   "office": "Lieutenant Governor",
+   "district": null,
+   "committee": "XAYKHAM REXFORD KHAMSYVORAVONG",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 519413.88,
+   "n_contrib": 1253,
+   "by_type": {
+    "individuals": 505603.0,
+    "pacs_orgs": 9710.88,
+    "party": 100.0,
+    "self": 4000.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "PROVIDENCE FIRE FIGHTERS LEADERSHIP PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "HINCKLEY ALLEN & SNYDER PAC",
+     "amt": 1410.88
+    },
+    {
+     "n": "PROVIDENCE FIREFIGHTERS LOCAL 799 IAFF (International Association of Firefighters)",
+     "amt": 1200.0
+    },
+    {
+     "n": "RI FEDERATION OF TEACHERS COPE PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "PROVIDENCE FIRE FIGHTERS PUBLIC SAFETY PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "CYNTHIA A ARMOUR COYNE",
+   "office": "Lieutenant Governor",
+   "district": null,
+   "committee": "CYNTHIA A ARMOUR COYNE",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 239320.57,
+   "n_contrib": 1107,
+   "by_type": {
+    "individuals": 231485.45,
+    "pacs_orgs": 3350.0,
+    "party": 338.54,
+    "self": 4146.58,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RI STATE ASSOCIATION OF FIREFIGHTERS",
+     "amt": 1500.0
+    },
+    {
+     "n": "RI TROOPERS ASSOCIATION PAC",
+     "amt": 750.0
+    },
+    {
+     "n": "RI NAGE/IBPO PAC (National Assoc of Gov Employ/International Brotherhood)",
+     "amt": 350.0
+    },
+    {
+     "n": "BARRINGTON DEMOCRATIC TOWN COMMITTEE",
+     "amt": 338.54
+    },
+    {
+     "n": "LINCOLN LOCAL 3023 PAC",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JOHN J LOUGHLIN II",
+   "office": "Lieutenant Governor",
+   "district": null,
+   "committee": "JOHN J LOUGHLIN II",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 236228.87,
+   "n_contrib": 707,
+   "by_type": {
+    "individuals": 145971.87,
+    "pacs_orgs": 4900.0,
+    "party": 2250.0,
+    "self": 0.0,
+    "other": 83107.0
+   },
+   "top_groups": [
+    {
+     "n": "RI REPUBLICAN STATE COMMITTEE",
+     "amt": 2000.0
+    },
+    {
+     "n": "THE LEAGUE OF RI BUSINESSES PROVIDENCE",
+     "amt": 1700.0
+    },
+    {
+     "n": "IUOE LOCAL 57 (International Union of Operating Engineers)",
+     "amt": 1000.0
+    },
+    {
+     "n": "THE LEAGUE OF RI BUSINESSES NORTH SMITHFIELD",
+     "amt": 500.0
+    },
+    {
+     "n": "RHODE ISLAND SECOND AMENDMENT PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "SUSAN ANDERBOIS",
+   "office": "Lieutenant Governor",
+   "district": null,
+   "committee": "SUSAN ANDERBOIS",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 226164.49,
+   "n_contrib": 1775,
+   "by_type": {
+    "individuals": 225358.69,
+    "pacs_orgs": 350.0,
+    "party": 0.0,
+    "self": 455.8,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RHODE ISLAND GOOD GOVERNMENT PAC",
+     "amt": 250.0
+    },
+    {
+     "n": "IBEW LOCAL 99 PAC (International Brotherhood of Electrical Workers)",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "ROSS MCCURDY",
+   "office": "Lieutenant Governor",
+   "district": null,
+   "committee": "ROSS MCCURDY",
+   "committee_id": null,
+   "party": "Unaffiliated",
+   "total": 1995.2,
+   "n_contrib": 31,
+   "by_type": {
+    "individuals": 1864.01,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 131.19,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "HEIDI ROGERS",
+   "office": "Lieutenant Governor",
+   "district": null,
+   "committee": "HEIDI ROGERS",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 371.85,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 371.85,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "FOSTER REPUBLICAN TOWN COMMITTEE",
+     "amt": 371.85
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "KIMBERLY AHERN",
+   "office": "Attorney General",
+   "district": null,
+   "committee": "KIMBERLY AHERN",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 1151490.57,
+   "n_contrib": 2942,
+   "by_type": {
+    "individuals": 1118140.57,
+    "pacs_orgs": 29350.0,
+    "party": 0.0,
+    "self": 4000.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "IRON WORKERS LOCAL 37",
+     "amt": 2000.0
+    },
+    {
+     "n": "PLUMBERS & PIPEFITTERS LOCAL 51 PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "HINCKLEY ALLEN & SNYDER PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "INTERNATIONAL UNION OF PAINTERS & ALLIED TRADES POLITICAL ACTION TOGETHER POLITICAL COMMITTEE - RI",
+     "amt": 1000.0
+    },
+    {
+     "n": "PAWTUCKET FIREFIGHTERS LOCAL 1261 PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "KEITH HOFFMANN",
+   "office": "Attorney General",
+   "district": null,
+   "committee": "KEITH HOFFMANN",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 934809.81,
+   "n_contrib": 2145,
+   "by_type": {
+    "individuals": 903098.96,
+    "pacs_orgs": 3773.8,
+    "party": 0.0,
+    "self": 27937.05,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "DISTRICT 1199 SEIU POLITICAL ACTION COMMITTEE-RI",
+     "amt": 2000.0
+    },
+    {
+     "n": "RI FEDERATION OF TEACHERS COPE PAC",
+     "amt": 750.0
+    },
+    {
+     "n": "HINCKLEY ALLEN & SNYDER PAC",
+     "amt": 473.8
+    },
+    {
+     "n": "RISA PAC (RI Society Anesthesiologist)",
+     "amt": 250.0
+    },
+    {
+     "n": "PROVIDENCE FIRE FIGHTERS HEALTH AND SAFETY PAC",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JOSEPH J SOLOMON JR.",
+   "office": "Attorney General",
+   "district": null,
+   "committee": "JOSEPH J SOLOMON JR.",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 421905.0,
+   "n_contrib": 1049,
+   "by_type": {
+    "individuals": 378405.0,
+    "pacs_orgs": 42275.0,
+    "party": 0.0,
+    "self": 3225.0,
+    "other": -2000.0
+   },
+   "top_groups": [
+    {
+     "n": "WARWICK FIREFIGHTER PAC 1",
+     "amt": 4000.0
+    },
+    {
+     "n": "WARWICK FOP LODGE #7 PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "EGFFA PAC (East Greenwich Fire Fighters Association)",
+     "amt": 2750.0
+    },
+    {
+     "n": "WARWICK FIREFIGHTERS UNION PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "INTERNATIONAL BROTHERHOOD OF POLICE OFFICERS LOCAL 301",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "PETER F NERONHA",
+   "office": "Attorney General",
+   "district": null,
+   "committee": "PETER F NERONHA",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 9805.01,
+   "n_contrib": 37,
+   "by_type": {
+    "individuals": 9805.01,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "CHARLES C. CALENDA",
+   "office": "Attorney General",
+   "district": null,
+   "committee": "CHARLES C. CALENDA",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 4688.16,
+   "n_contrib": 41,
+   "by_type": {
+    "individuals": 4688.16,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "ALAN L GORDON",
+   "office": "Attorney General",
+   "district": null,
+   "committee": "ALAN L GORDON",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 1885.97,
+   "n_contrib": 22,
+   "by_type": {
+    "individuals": 1835.97,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 50.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "GREGG MICHAEL AMORE",
+   "office": "Secretary of State",
+   "district": null,
+   "committee": "GREGG MICHAEL AMORE",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 216997.13,
+   "n_contrib": 949,
+   "by_type": {
+    "individuals": 162124.23,
+    "pacs_orgs": 54422.9,
+    "party": 750.0,
+    "self": 0.0,
+    "other": -300.0
+   },
+   "top_groups": [
+    {
+     "n": "IRON WORKERS LOCAL 37",
+     "amt": 3000.0
+    },
+    {
+     "n": "IBEW LOCAL 2323 PAC (International Brotherhood of Electrical Workers)",
+     "amt": 3000.0
+    },
+    {
+     "n": "RI STATE ASSOCIATION OF FIREFIGHTERS",
+     "amt": 2700.0
+    },
+    {
+     "n": "EAST PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "UNITED FOOD & COMMERCIAL WORKERS UNION LOCAL 328 RI PAC",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "PAMELA MARIE AZAR",
+   "office": "Secretary of State",
+   "district": null,
+   "committee": "PAMELA MARIE AZAR",
+   "committee_id": null,
+   "party": "Unaffiliated",
+   "total": 2200.0,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 200.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 2000.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "James A. Diossa",
+   "office": "Treasurer",
+   "district": null,
+   "committee": "James A. Diossa",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 461053.4,
+   "n_contrib": 675,
+   "by_type": {
+    "individuals": 428378.4,
+    "pacs_orgs": 32675.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "HINCKLEY ALLEN & SNYDER PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "PANNONE LOPES DEVEREAUX & O'GARA LLC RI STATE PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "AMALGAMATED TRANSIT UNION COPE-RHODE ISLAND",
+     "amt": 2000.0
+    },
+    {
+     "n": "RI LABORER'S POLITICAL LEAGUE",
+     "amt": 2000.0
+    },
+    {
+     "n": "RI TROOPERS ASSOCIATION PAC",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MICHOLAS ANSHON CREDLE",
+   "office": "Treasurer",
+   "district": null,
+   "committee": "MICHOLAS ANSHON CREDLE",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 15136.51,
+   "n_contrib": 90,
+   "by_type": {
+    "individuals": 13920.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 1216.51,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "VALARIE J LAWSON",
+   "office": "State Senate",
+   "district": "14",
+   "committee": "VALARIE J LAWSON",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 508613.04,
+   "n_contrib": 1173,
+   "by_type": {
+    "individuals": 367610.0,
+    "pacs_orgs": 141303.04,
+    "party": 250.0,
+    "self": 0.0,
+    "other": -550.0
+   },
+   "top_groups": [
+    {
+     "n": "RI HEALTH CARE ASSOCIATION PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "RHODE ISLAND PARTNERSHIP FOR HOME CARE POLITICAL ACTION COMMITTEE",
+     "amt": 4000.0
+    },
+    {
+     "n": "RI FEDERATION OF TEACHERS COPE PAC",
+     "amt": 3500.0
+    },
+    {
+     "n": "RI STATE ASSOCIATION OF FIREFIGHTERS",
+     "amt": 3500.0
+    },
+    {
+     "n": "PLUMBERS & PIPEFITTERS LOCAL 51 PAC",
+     "amt": 3500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "DAVID P TIKOIAN",
+   "office": "State Senate",
+   "district": "22",
+   "committee": "DAVID P TIKOIAN",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 290827.01,
+   "n_contrib": 1098,
+   "by_type": {
+    "individuals": 252577.01,
+    "pacs_orgs": 38750.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": -500.0
+   },
+   "top_groups": [
+    {
+     "n": "UTILITY CONTRACTORS ASSOCIATION OF RI PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "RHODE ISLAND ENERGY PAC (RIE PAC)",
+     "amt": 2000.0
+    },
+    {
+     "n": "SMITHFIELD FIREFIGHTERS PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "ORGANOGENESIS INC PAC, AKA ORGANOPAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "RI TROOPERS ASSOCIATION PAC",
+     "amt": 1250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "TODD PATALANO",
+   "office": "State Senate",
+   "district": "26",
+   "committee": "TODD PATALANO",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 170475.0,
+   "n_contrib": 650,
+   "by_type": {
+    "individuals": 142125.0,
+    "pacs_orgs": 28350.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "INTERNATIONAL BROTHERHOOD OF POLICE OFFICERS LOCAL 301",
+     "amt": 4000.0
+    },
+    {
+     "n": "CRANSTON POLICE UNION ADVANCEMENT",
+     "amt": 3000.0
+    },
+    {
+     "n": "CRANSTON FIREFIGHTERS LOCAL 1363 COPE",
+     "amt": 3000.0
+    },
+    {
+     "n": "WARWICK FIREFIGHTERS UNION PAC",
+     "amt": 1250.0
+    },
+    {
+     "n": "AMALGAMATED TRANSIT UNION COPE-RHODE ISLAND",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "LOUIS P DIPALMA",
+   "office": "State Senate",
+   "district": "12",
+   "committee": "LOUIS P DIPALMA",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 118745.0,
+   "n_contrib": 410,
+   "by_type": {
+    "individuals": 89580.0,
+    "pacs_orgs": 29165.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RI STATE ASSOCIATION OF FIREFIGHTERS",
+     "amt": 1925.0
+    },
+    {
+     "n": "IUOE LOCAL 57 (International Union of Operating Engineers)",
+     "amt": 1500.0
+    },
+    {
+     "n": "RI HEALTH CARE ASSOCIATION PAC",
+     "amt": 1250.0
+    },
+    {
+     "n": "PEOPLE, RI COUNCIL 94, AFSCME AFL-CIO PAC",
+     "amt": 1200.0
+    },
+    {
+     "n": "RHODE ISLAND ENERGY PAC (RIE PAC)",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JACOB BISSAILLON",
+   "office": "State Senate",
+   "district": "1",
+   "committee": "JACOB BISSAILLON",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 116564.69,
+   "n_contrib": 519,
+   "by_type": {
+    "individuals": 93614.69,
+    "pacs_orgs": 22950.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "PROVIDENCE FIREFIGHTERS LOCAL 799 IAFF (International Association of Firefighters)",
+     "amt": 1750.0
+    },
+    {
+     "n": "EGFFA PAC (East Greenwich Fire Fighters Association)",
+     "amt": 1500.0
+    },
+    {
+     "n": "AMALGAMATED TRANSIT UNION COPE-RHODE ISLAND",
+     "amt": 1000.0
+    },
+    {
+     "n": "IBEW LOCAL 2323 PAC (International Brotherhood of Electrical Workers)",
+     "amt": 1000.0
+    },
+    {
+     "n": "REALTORS PAC OF RI",
+     "amt": 800.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "LEONIDAS P RAPTAKIS",
+   "office": "State Senate",
+   "district": "33",
+   "committee": "LEONIDAS P RAPTAKIS",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 113415.96,
+   "n_contrib": 320,
+   "by_type": {
+    "individuals": 100465.96,
+    "pacs_orgs": 12950.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RI BROTHERHOOD OF CORRECTIONAL OFFICERS PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "RI SENATE LEADERSHIP PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "COVENTRY TEACHERS ALLIANCE LOCAL 1075",
+     "amt": 1000.0
+    },
+    {
+     "n": "IUOE LOCAL 57 (International Union of Operating Engineers)",
+     "amt": 1000.0
+    },
+    {
+     "n": "RI DENTAL PAC",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "HANNA M GALLO",
+   "office": "State Senate",
+   "district": "27",
+   "committee": "HANNA M GALLO",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 103080.0,
+   "n_contrib": 220,
+   "by_type": {
+    "individuals": 83330.0,
+    "pacs_orgs": 19750.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "EGFFA PAC (East Greenwich Fire Fighters Association)",
+     "amt": 1750.0
+    },
+    {
+     "n": "RI DENTAL PAC",
+     "amt": 1750.0
+    },
+    {
+     "n": "RI ASSOCIATION OF ORAL & MAXILLOFACIAL SURGEONS PAC",
+     "amt": 1750.0
+    },
+    {
+     "n": "NEA RI RETIRED PAC (National Education Association RI Retired)",
+     "amt": 1000.0
+    },
+    {
+     "n": "CRANSTON FIREFIGHTERS LOCAL 1363 COPE",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MATTHEW L LAMOUNTAIN",
+   "office": "State Senate",
+   "district": "31",
+   "committee": "MATTHEW L LAMOUNTAIN",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 100050.0,
+   "n_contrib": 465,
+   "by_type": {
+    "individuals": 75375.0,
+    "pacs_orgs": 25300.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": -625.0
+   },
+   "top_groups": [
+    {
+     "n": "IBEW LOCAL 99 PAC (International Brotherhood of Electrical Workers)",
+     "amt": 1400.0
+    },
+    {
+     "n": "EGFFA PAC (East Greenwich Fire Fighters Association)",
+     "amt": 1250.0
+    },
+    {
+     "n": "TEAMSTERS LU251 DRIVE PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "REALTORS PAC OF RI",
+     "amt": 1000.0
+    },
+    {
+     "n": "RI HOSPITALITY PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "ANDREW R DIMITRI",
+   "office": "State Senate",
+   "district": "25",
+   "committee": "ANDREW R DIMITRI",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 89237.0,
+   "n_contrib": 437,
+   "by_type": {
+    "individuals": 72287.0,
+    "pacs_orgs": 16950.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "JOHNSTON ASSOCIATION FIREFIGHTERS LOCAL 1950",
+     "amt": 2500.0
+    },
+    {
+     "n": "JOHNSTON FEDERATION OF TEACHERS LOCAL 1702 PAC",
+     "amt": 1250.0
+    },
+    {
+     "n": "IUOE LOCAL 57 (International Union of Operating Engineers)",
+     "amt": 1000.0
+    },
+    {
+     "n": "RI LABORERS' PUBLIC EMPLOYEES PAC",
+     "amt": 750.0
+    },
+    {
+     "n": "THE LEAGUE OF RHODE ISLAND BUSINESSES",
+     "amt": 750.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "ALANA M DIMARIO",
+   "office": "State Senate",
+   "district": "36",
+   "committee": "ALANA M DIMARIO",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 81784.74,
+   "n_contrib": 422,
+   "by_type": {
+    "individuals": 78318.0,
+    "pacs_orgs": 2966.74,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "NARRAGANSETT DEMOCRATIC TOWN COMMITTEE",
+     "amt": 500.0
+    },
+    {
+     "n": "DISTRICT 1199 SEIU POLITICAL ACTION COMMITTEE-RI",
+     "amt": 300.0
+    },
+    {
+     "n": "UNITED FOOD & COMMERCIAL WORKERS UNION LOCAL 328 RI PAC",
+     "amt": 250.0
+    },
+    {
+     "n": "UTILITY WORKERS UNION OF AMERICA LOCAL 310",
+     "amt": 250.0
+    },
+    {
+     "n": "RI FEDERATION OF TEACHERS COPE PAC",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "LORI URSO",
+   "office": "State Senate",
+   "district": "8",
+   "committee": "LORI URSO",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 63142.89,
+   "n_contrib": 296,
+   "by_type": {
+    "individuals": 48590.0,
+    "pacs_orgs": 13552.89,
+    "party": 0.0,
+    "self": 1000.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RI SENATE LEADERSHIP PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "RI LABORERS' PAC",
+     "amt": 750.0
+    },
+    {
+     "n": "TEAMSTERS LU251 DRIVE PAC",
+     "amt": 700.0
+    },
+    {
+     "n": "RI FEDERATION OF TEACHERS COPE PAC",
+     "amt": 550.0
+    },
+    {
+     "n": "UNITED FOOD & COMMERCIAL WORKERS UNION LOCAL 328 RI PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JESSICA DE LA CRUZ",
+   "office": "State Senate",
+   "district": "23",
+   "committee": "JESSICA DE LA CRUZ",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 57348.7,
+   "n_contrib": 233,
+   "by_type": {
+    "individuals": 48048.7,
+    "pacs_orgs": 8300.0,
+    "party": 1000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RI BROTHERHOOD OF CORRECTIONAL OFFICERS PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "IUOE LOCAL 57 (International Union of Operating Engineers)",
+     "amt": 2000.0
+    },
+    {
+     "n": "NORTH SMITHFIELD REPUBLICAN TOWN COMMITTEE",
+     "amt": 1000.0
+    },
+    {
+     "n": "REALTORS PAC OF RI",
+     "amt": 1000.0
+    },
+    {
+     "n": "RHODE ISLAND ENERGY PAC (RIE PAC)",
+     "amt": 800.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BRIAN J THOMPSON",
+   "office": "State Senate",
+   "district": "20",
+   "committee": "BRIAN J THOMPSON",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 56354.15,
+   "n_contrib": 295,
+   "by_type": {
+    "individuals": 32229.15,
+    "pacs_orgs": 24125.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "SHEET METAL WORKERS POLITICAL ACTION LEAGUE",
+     "amt": 3300.0
+    },
+    {
+     "n": "INTERNATIONAL UNION OF PAINTERS & ALLIED TRADES POLITICAL ACTION TOGETHER POLITICAL COMMITTEE - RI",
+     "amt": 1250.0
+    },
+    {
+     "n": "IRON WORKERS LOCAL 37",
+     "amt": 1000.0
+    },
+    {
+     "n": "IUOE LOCAL 57 (International Union of Operating Engineers)",
+     "amt": 1000.0
+    },
+    {
+     "n": "PLUMBERS & PIPEFITTERS LOCAL 51 PAC",
+     "amt": 800.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MARK P MCKENNEY",
+   "office": "State Senate",
+   "district": "30",
+   "committee": "MARK P MCKENNEY",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 51970.0,
+   "n_contrib": 308,
+   "by_type": {
+    "individuals": 35820.0,
+    "pacs_orgs": 16150.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "INDEPENDENT INSURANCE AGENTS RI PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "RHODE ISLAND PARTNERSHIP FOR HOME CARE POLITICAL ACTION COMMITTEE",
+     "amt": 1000.0
+    },
+    {
+     "n": "WARWICK FIREFIGHTERS UNION PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "EGFFA PAC (East Greenwich Fire Fighters Association)",
+     "amt": 750.0
+    },
+    {
+     "n": "RI TROOPERS ASSOCIATION PAC",
+     "amt": 750.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MELISSA A MURRAY",
+   "office": "State Senate",
+   "district": "24",
+   "committee": "MELISSA A MURRAY",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 48151.0,
+   "n_contrib": 265,
+   "by_type": {
+    "individuals": 34248.0,
+    "pacs_orgs": 13903.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "INTERNATIONAL UNION OF PAINTERS & ALLIED TRADES POLITICAL ACTION TOGETHER POLITICAL COMMITTEE - RI",
+     "amt": 1000.0
+    },
+    {
+     "n": "RHODE ISLAND PARTNERSHIP FOR HOME CARE POLITICAL ACTION COMMITTEE",
+     "amt": 1000.0
+    },
+    {
+     "n": "WOONSOCKET TEACHER GUILD AFT 951",
+     "amt": 752.0
+    },
+    {
+     "n": "NEARI PACE (National Education Association of RI)",
+     "amt": 700.0
+    },
+    {
+     "n": "SHEET METAL WORKERS POLITICAL ACTION LEAGUE",
+     "amt": 650.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "VICTORIA GU",
+   "office": "State Senate",
+   "district": "38",
+   "committee": "VICTORIA GU",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 45982.44,
+   "n_contrib": 213,
+   "by_type": {
+    "individuals": 38480.0,
+    "pacs_orgs": 5175.0,
+    "party": 557.36,
+    "self": 1770.08,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "TEAMSTERS LU251 DRIVE PAC",
+     "amt": 1200.0
+    },
+    {
+     "n": "FRIENDS OF SOUTH SHORE VILLAGE PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "WESTERLY DEMOCRATIC TOWN COMMITTEE",
+     "amt": 557.36
+    },
+    {
+     "n": "RI SENATE LEADERSHIP PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "RI SALT WATER ANGLERS PAC",
+     "amt": 400.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "STEFANO FAMIGLIETTI",
+   "office": "State Senate",
+   "district": "4",
+   "committee": "STEFANO FAMIGLIETTI",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 44590.0,
+   "n_contrib": 124,
+   "by_type": {
+    "individuals": 38690.0,
+    "pacs_orgs": 5900.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RI BROTHERHOOD OF CORRECTIONAL OFFICERS PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "RI SENATE LEADERSHIP PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "THE LEAGUE OF RHODE ISLAND BUSINESSES",
+     "amt": 500.0
+    },
+    {
+     "n": "PROVIDENCE FIREFIGHTERS LOCAL 799 IAFF (International Association of Firefighters)",
+     "amt": 500.0
+    },
+    {
+     "n": "WARWICK FIREFIGHTER PAC 1",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "SAMUEL W BELL",
+   "office": "State Senate",
+   "district": "5",
+   "committee": "SAMUEL W BELL",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 40598.56,
+   "n_contrib": 213,
+   "by_type": {
+    "individuals": 33944.0,
+    "pacs_orgs": 2350.0,
+    "party": 0.0,
+    "self": 4304.56,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RI SENATE LEADERSHIP PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "DISTRICT 1199 SEIU POLITICAL ACTION COMMITTEE-RI",
+     "amt": 300.0
+    },
+    {
+     "n": "UNITED FOOD & COMMERCIAL WORKERS UNION LOCAL 328 RI PAC",
+     "amt": 250.0
+    },
+    {
+     "n": "RI AFL-CIO PAC",
+     "amt": 200.0
+    },
+    {
+     "n": "RI EMPLOYMENT SECURITY ALLIANCE, LOCAL 401 AFL-CIO",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MEGHAN ELIZABETH KALLMAN",
+   "office": "State Senate",
+   "district": "15",
+   "committee": "MEGHAN ELIZABETH KALLMAN",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 39433.74,
+   "n_contrib": 218,
+   "by_type": {
+    "individuals": 36267.0,
+    "pacs_orgs": 3166.74,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RI ALLIANCE SSE SEIU COPE (Social Service Employees)",
+     "amt": 500.0
+    },
+    {
+     "n": "DISTRICT 1199 SEIU POLITICAL ACTION COMMITTEE-RI",
+     "amt": 300.0
+    },
+    {
+     "n": "PROVIDENCE FIREFIGHTERS LOCAL 799 IAFF (International Association of Firefighters)",
+     "amt": 250.0
+    },
+    {
+     "n": "UNITED FOOD & COMMERCIAL WORKERS UNION LOCAL 328 RI PAC",
+     "amt": 250.0
+    },
+    {
+     "n": "RI STATE ASSOCIATION OF FIREFIGHTERS",
+     "amt": 225.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "LAMMIS J VARGAS",
+   "office": "State Senate",
+   "district": "28",
+   "committee": "LAMMIS J VARGAS",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 38859.0,
+   "n_contrib": 221,
+   "by_type": {
+    "individuals": 21909.0,
+    "pacs_orgs": 17150.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": -200.0
+   },
+   "top_groups": [
+    {
+     "n": "CRANSTON FIREFIGHTERS LOCAL 1363 COPE",
+     "amt": 2000.0
+    },
+    {
+     "n": "CRANSTON TEACHERS' ALLIANCE",
+     "amt": 1500.0
+    },
+    {
+     "n": "AMALGAMATED TRANSIT UNION COPE-RHODE ISLAND",
+     "amt": 1500.0
+    },
+    {
+     "n": "INTERNATIONAL BROTHERHOOD OF POLICE OFFICERS LOCAL 301",
+     "amt": 1200.0
+    },
+    {
+     "n": "CREDIT UNION PAC OF RI",
+     "amt": 750.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JOHN P BURKE",
+   "office": "State Senate",
+   "district": "9",
+   "committee": "JOHN P BURKE",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 35715.0,
+   "n_contrib": 228,
+   "by_type": {
+    "individuals": 24290.0,
+    "pacs_orgs": 11425.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RI DENTAL PAC",
+     "amt": 800.0
+    },
+    {
+     "n": "INTERNATIONAL UNION OF PAINTERS & ALLIED TRADES POLITICAL ACTION TOGETHER POLITICAL COMMITTEE - RI",
+     "amt": 750.0
+    },
+    {
+     "n": "RI HOSPITALITY PAC",
+     "amt": 700.0
+    },
+    {
+     "n": "WEST WARWICK FIREFIGHTERS LOCAL 1104",
+     "amt": 600.0
+    },
+    {
+     "n": "RI SENATE LEADERSHIP PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "DAWN M EUER",
+   "office": "State Senate",
+   "district": "13",
+   "committee": "DAWN M EUER",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 33089.9,
+   "n_contrib": 267,
+   "by_type": {
+    "individuals": 31935.9,
+    "pacs_orgs": 1000.0,
+    "party": 154.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RI ALLIANCE SSE SEIU COPE (Social Service Employees)",
+     "amt": 500.0
+    },
+    {
+     "n": "DISTRICT 1199 SEIU POLITICAL ACTION COMMITTEE-RI",
+     "amt": 300.0
+    },
+    {
+     "n": "JAMESTOWN DEMOCRATIC TOWN COMMITTEE",
+     "amt": 154.0
+    },
+    {
+     "n": "RI COLLEGE/AFT COPE",
+     "amt": 100.0
+    },
+    {
+     "n": "NASW PACE RI (National Association of Social Workers for Candidate Election)",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BRIDGET GERACI VALVERDE",
+   "office": "State Senate",
+   "district": "35",
+   "committee": "BRIDGET GERACI VALVERDE",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 30414.0,
+   "n_contrib": 153,
+   "by_type": {
+    "individuals": 28014.0,
+    "pacs_orgs": 2275.0,
+    "party": 0.0,
+    "self": 125.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RISA PAC (RI Society Anesthesiologist)",
+     "amt": 500.0
+    },
+    {
+     "n": "EGFFA PAC (East Greenwich Fire Fighters Association)",
+     "amt": 250.0
+    },
+    {
+     "n": "RI STATE ASSOCIATION OF FIREFIGHTERS",
+     "amt": 225.0
+    },
+    {
+     "n": "RI MEDICAL PAC",
+     "amt": 200.0
+    },
+    {
+     "n": "RI FEDERATION OF TEACHERS COPE PAC",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "PAMELA J LAURIA",
+   "office": "State Senate",
+   "district": "32",
+   "committee": "PAMELA J LAURIA",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 25420.55,
+   "n_contrib": 112,
+   "by_type": {
+    "individuals": 20322.0,
+    "pacs_orgs": 4300.0,
+    "party": 798.55,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RI DENTAL PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "PANNONE LOPES DEVEREAUX & O'GARA LLC RI STATE PAC",
+     "amt": 325.0
+    },
+    {
+     "n": "RI MEDICAL PAC",
+     "amt": 300.0
+    },
+    {
+     "n": "BARRINGTON DEMOCRATIC TOWN COMMITTEE",
+     "amt": 298.55
+    },
+    {
+     "n": "RI RADIOLOGY SOCIETY PAC",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "TIARA MACK",
+   "office": "State Senate",
+   "district": "6",
+   "committee": "TIARA MACK",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 25148.41,
+   "n_contrib": 438,
+   "by_type": {
+    "individuals": 24748.41,
+    "pacs_orgs": 400.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RI FEDERATION OF TEACHERS COPE PAC",
+     "amt": 100.0
+    },
+    {
+     "n": "IBEW LOCAL 99 PAC (International Brotherhood of Electrical Workers)",
+     "amt": 100.0
+    },
+    {
+     "n": "INDEPENDENT INSURANCE AGENTS RI PAC",
+     "amt": 100.0
+    },
+    {
+     "n": "PANNONE LOPES DEVEREAUX & O'GARA LLC RI STATE PAC",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Samuel D Zurier",
+   "office": "State Senate",
+   "district": "3",
+   "committee": "Samuel D Zurier",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 17860.0,
+   "n_contrib": 57,
+   "by_type": {
+    "individuals": 17860.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Ana B Quezada",
+   "office": "State Senate",
+   "district": "2",
+   "committee": "Ana B Quezada",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 13815.52,
+   "n_contrib": 26,
+   "by_type": {
+    "individuals": 11215.52,
+    "pacs_orgs": 2600.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "JS PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "REALTORS PAC OF RI",
+     "amt": 500.0
+    },
+    {
+     "n": "INDEPENDENT INSURANCE AGENTS RI PAC",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "THOMAS PAOLINO",
+   "office": "State Senate",
+   "district": "17",
+   "committee": "THOMAS PAOLINO",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 12788.96,
+   "n_contrib": 35,
+   "by_type": {
+    "individuals": 12288.96,
+    "pacs_orgs": 500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RHODE ISLAND REPUBLICAN CONSERVATIVE CAUCUS",
+     "amt": 300.0
+    },
+    {
+     "n": "REALTORS PAC OF RI",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JONATHON ACOSTA",
+   "office": "State Senate",
+   "district": "16",
+   "committee": "JONATHON ACOSTA",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 12482.0,
+   "n_contrib": 101,
+   "by_type": {
+    "individuals": 11632.0,
+    "pacs_orgs": 850.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RI STATE ASSOCIATION OF FIREFIGHTERS",
+     "amt": 250.0
+    },
+    {
+     "n": "RI MEDICAL PAC",
+     "amt": 100.0
+    },
+    {
+     "n": "CENTRAL FALLS TEACHERS' UNION LOCAL 1567",
+     "amt": 100.0
+    },
+    {
+     "n": "IBEW LOCAL 99 PAC (International Brotherhood of Electrical Workers)",
+     "amt": 100.0
+    },
+    {
+     "n": "RI FEDERATION OF TEACHERS COPE PAC",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Gordon E Rogers",
+   "office": "State Senate",
+   "district": "21",
+   "committee": "Gordon E Rogers",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 12045.0,
+   "n_contrib": 29,
+   "by_type": {
+    "individuals": 10545.0,
+    "pacs_orgs": 1500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RHODE ISLAND SECOND AMENDMENT PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "REALTORS PAC OF RI",
+     "amt": 500.0
+    },
+    {
+     "n": "PINEAPPLE PAC",
+     "amt": 250.0
+    },
+    {
+     "n": "GUN OWNERS PAC",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Elaine J Morgan",
+   "office": "State Senate",
+   "district": "34",
+   "committee": "Elaine J Morgan",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 10033.61,
+   "n_contrib": 32,
+   "by_type": {
+    "individuals": 6883.61,
+    "pacs_orgs": 2150.0,
+    "party": 1000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RI REPUBLICAN STATE COMMITTEE",
+     "amt": 1000.0
+    },
+    {
+     "n": "TRANSFORM RI PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "RHODE ISLAND SECOND AMENDMENT PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "RHODE ISLAND REPUBLICAN CONSERVATIVE CAUCUS",
+     "amt": 300.0
+    },
+    {
+     "n": "GUN OWNERS PAC",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "LINDA L UJIFUSA",
+   "office": "State Senate",
+   "district": "11",
+   "committee": "LINDA L UJIFUSA",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 3533.86,
+   "n_contrib": 15,
+   "by_type": {
+    "individuals": 2300.0,
+    "pacs_orgs": 965.0,
+    "party": 268.86,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "PORTSMOUTH FIREFIGHTERS ASSOCIATION",
+     "amt": 500.0
+    },
+    {
+     "n": "PORTSMOUTH DEMOCRATIC TOWN COMMITTEE",
+     "amt": 268.86
+    },
+    {
+     "n": "RI MEDICAL PAC",
+     "amt": 200.0
+    },
+    {
+     "n": "RI PRIMARY CARE PAC",
+     "amt": 140.0
+    },
+    {
+     "n": "RI EM PAC (Emergency Medicine)",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "RYAN WILLIAM PEARSON",
+   "office": "State Senate",
+   "district": "19",
+   "committee": "RYAN WILLIAM PEARSON",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 1975.0,
+   "n_contrib": 13,
+   "by_type": {
+    "individuals": 1675.0,
+    "pacs_orgs": 300.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RI HOSPITALITY PAC",
+     "amt": 250.0
+    },
+    {
+     "n": "NASW PACE RI (National Association of Social Workers for Candidate Election)",
+     "amt": 50.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "DAVID MORALES",
+   "office": "State House",
+   "district": "7",
+   "committee": "DAVID MORALES",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 732546.14,
+   "n_contrib": 7764,
+   "by_type": {
+    "individuals": 704040.78,
+    "pacs_orgs": 29000.58,
+    "party": 0.0,
+    "self": 504.78,
+    "other": -1000.0
+   },
+   "top_groups": [
+    {
+     "n": "GRADUATE LABOR ORGANIZATION PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "32BJ UNITED AMERICAN DREAM FUND",
+     "amt": 2500.0
+    },
+    {
+     "n": "PLUMBERS & PIPEFITTERS LOCAL 51 PAC",
+     "amt": 2200.0
+    },
+    {
+     "n": "PROVIDENCE FIRE FIGHTERS PUBLIC SAFETY PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "RI ALLIANCE SSE SEIU COPE (Social Service Employees)",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Christopher R Blazejewski",
+   "office": "State House",
+   "district": "2",
+   "committee": "Christopher R Blazejewski",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 473268.93,
+   "n_contrib": 1103,
+   "by_type": {
+    "individuals": 358221.03,
+    "pacs_orgs": 115047.9,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "EGFFA PAC (East Greenwich Fire Fighters Association)",
+     "amt": 4000.0
+    },
+    {
+     "n": "RHODE ISLAND ENERGY PAC (RIE PAC)",
+     "amt": 3250.0
+    },
+    {
+     "n": "RI BROTHERHOOD OF CORRECTIONAL OFFICERS PAC",
+     "amt": 3250.0
+    },
+    {
+     "n": "RI HEALTH CARE ASSOCIATION PAC",
+     "amt": 3250.0
+    },
+    {
+     "n": "WARWICK FIREFIGHTERS UNION PAC",
+     "amt": 3250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JASON PATRICK KNIGHT",
+   "office": "State House",
+   "district": "67",
+   "committee": "JASON PATRICK KNIGHT",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 330181.64,
+   "n_contrib": 1371,
+   "by_type": {
+    "individuals": 321706.64,
+    "pacs_orgs": 4375.0,
+    "party": 0.0,
+    "self": 4100.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "PLUMBERS & PIPEFITTERS LOCAL 51 PAC",
+     "amt": 750.0
+    },
+    {
+     "n": "INDEPENDENT CONSTABLE ASSOCIATION PAC",
+     "amt": 400.0
+    },
+    {
+     "n": "RI STATE ASSOCIATION OF FIREFIGHTERS",
+     "amt": 375.0
+    },
+    {
+     "n": "PROVIDENCE FIREFIGHTERS LOCAL 799 IAFF (International Association of Firefighters)",
+     "amt": 250.0
+    },
+    {
+     "n": "RI LABORER'S POLITICAL LEAGUE",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "KATHERINE S KAZARIAN",
+   "office": "State House",
+   "district": "63",
+   "committee": "KATHERINE S KAZARIAN",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 131094.68,
+   "n_contrib": 461,
+   "by_type": {
+    "individuals": 90844.68,
+    "pacs_orgs": 40250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RI ALLIANCE SSE SEIU COPE (Social Service Employees)",
+     "amt": 2000.0
+    },
+    {
+     "n": "EGFFA PAC (East Greenwich Fire Fighters Association)",
+     "amt": 1750.0
+    },
+    {
+     "n": "ENTERPRISE HOLDINGS, INC/ ENTERPRISE MOBILITY PAC OF RHODE ISLAND",
+     "amt": 1600.0
+    },
+    {
+     "n": "CRANSTON FIREFIGHTERS LOCAL 1363 COPE",
+     "amt": 1500.0
+    },
+    {
+     "n": "COVENTRY PROFESSIONAL FIREFIGHTERS PAC",
+     "amt": 1250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JACQUELYN BAGINSKI",
+   "office": "State House",
+   "district": "17",
+   "committee": "JACQUELYN BAGINSKI",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 83690.0,
+   "n_contrib": 290,
+   "by_type": {
+    "individuals": 56015.0,
+    "pacs_orgs": 27375.0,
+    "party": 0.0,
+    "self": 300.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "CRANSTON FIREFIGHTERS LOCAL 1363 COPE",
+     "amt": 4000.0
+    },
+    {
+     "n": "INTERNATIONAL BROTHERHOOD OF POLICE OFFICERS LOCAL 301",
+     "amt": 3000.0
+    },
+    {
+     "n": "RHODE ISLAND GOOD GOVERNMENT PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "IBEW LOCAL 2323 PAC (International Brotherhood of Electrical Workers)",
+     "amt": 1000.0
+    },
+    {
+     "n": "RI TROOPERS ASSOCIATION PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "SCOTT A SLATER",
+   "office": "State House",
+   "district": "10",
+   "committee": "SCOTT A SLATER",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 77835.1,
+   "n_contrib": 319,
+   "by_type": {
+    "individuals": 66585.1,
+    "pacs_orgs": 11250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RI HOSPITALITY PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "RI LABORERS' PAC",
+     "amt": 800.0
+    },
+    {
+     "n": "REALTORS PAC OF RI",
+     "amt": 650.0
+    },
+    {
+     "n": "PROVIDENCE FIREFIGHTERS LOCAL 799 IAFF (International Association of Firefighters)",
+     "amt": 500.0
+    },
+    {
+     "n": "RI LABORERS' PUBLIC EMPLOYEES PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "CHRISTOPHER G PAPLAUSKAS",
+   "office": "State House",
+   "district": "15",
+   "committee": "CHRISTOPHER G PAPLAUSKAS",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 74368.5,
+   "n_contrib": 294,
+   "by_type": {
+    "individuals": 62198.0,
+    "pacs_orgs": 11170.5,
+    "party": 1000.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "INTERNATIONAL BROTHERHOOD OF POLICE OFFICERS LOCAL 301",
+     "amt": 4000.0
+    },
+    {
+     "n": "CRANSTON FIREFIGHTERS LOCAL 1363 COPE",
+     "amt": 2500.0
+    },
+    {
+     "n": "RI REPUBLICAN STATE COMMITTEE",
+     "amt": 1000.0
+    },
+    {
+     "n": "RI LABORERS' PAC",
+     "amt": 650.0
+    },
+    {
+     "n": "CRANSTON POLICE UNION ADVANCEMENT",
+     "amt": 650.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "STEPHEN M CASEY",
+   "office": "State House",
+   "district": "50",
+   "committee": "STEPHEN M CASEY",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 66055.54,
+   "n_contrib": 325,
+   "by_type": {
+    "individuals": 37255.54,
+    "pacs_orgs": 28800.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RI STATE ASSOCIATION OF FIREFIGHTERS",
+     "amt": 2700.0
+    },
+    {
+     "n": "INTERNATIONAL UNION OF PAINTERS & ALLIED TRADES POLITICAL ACTION TOGETHER POLITICAL COMMITTEE - RI",
+     "amt": 1250.0
+    },
+    {
+     "n": "JOHNSTON ASSOCIATION FIREFIGHTERS LOCAL 1950",
+     "amt": 1250.0
+    },
+    {
+     "n": "RI HOSPITALITY PAC",
+     "amt": 1250.0
+    },
+    {
+     "n": "SHEET METAL WORKERS POLITICAL ACTION LEAGUE",
+     "amt": 1200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Raymond A Hull",
+   "office": "State House",
+   "district": "6",
+   "committee": "Raymond A Hull",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 64260.0,
+   "n_contrib": 347,
+   "by_type": {
+    "individuals": 49085.0,
+    "pacs_orgs": 15175.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "IFPTE LOCAL 400 (International Federation of Professional & Technical Engineers)",
+     "amt": 1500.0
+    },
+    {
+     "n": "ENTERPRISE HOLDINGS, INC/ ENTERPRISE MOBILITY PAC OF RHODE ISLAND",
+     "amt": 1000.0
+    },
+    {
+     "n": "WARWICK FIREFIGHTERS UNION PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "PROVIDENCE FIREFIGHTERS LOCAL 799 IAFF (International Association of Firefighters)",
+     "amt": 500.0
+    },
+    {
+     "n": "RI TROOPERS ASSOCIATION PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "THOMAS NORET",
+   "office": "State House",
+   "district": "25",
+   "committee": "THOMAS NORET",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 59620.0,
+   "n_contrib": 619,
+   "by_type": {
+    "individuals": 48095.0,
+    "pacs_orgs": 11625.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": -100.0
+   },
+   "top_groups": [
+    {
+     "n": "COVENTRY PROFESSIONAL FIREFIGHTERS PAC",
+     "amt": 1250.0
+    },
+    {
+     "n": "RI TROOPERS ASSOCIATION PAC",
+     "amt": 750.0
+    },
+    {
+     "n": "RI BROTHERHOOD OF CORRECTIONAL OFFICERS PAC",
+     "amt": 750.0
+    },
+    {
+     "n": "WEST WARWICK FIREFIGHTERS LOCAL 1104",
+     "amt": 600.0
+    },
+    {
+     "n": "RI STATE ASSOCIATION OF FIREFIGHTERS",
+     "amt": 550.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MEGAN COTTER",
+   "office": "State House",
+   "district": "39",
+   "committee": "MEGAN COTTER",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 59532.75,
+   "n_contrib": 384,
+   "by_type": {
+    "individuals": 46436.88,
+    "pacs_orgs": 13095.87,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RI ALLIANCE SSE SEIU COPE (Social Service Employees)",
+     "amt": 2000.0
+    },
+    {
+     "n": "UNITED FOOD & COMMERCIAL WORKERS UNION LOCAL 328 RI PAC",
+     "amt": 1750.0
+    },
+    {
+     "n": "RI STATE ASSOCIATION OF FIREFIGHTERS",
+     "amt": 1150.0
+    },
+    {
+     "n": "OCEAN STATE FORWARD PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "DISTRICT 1199 SEIU POLITICAL ACTION COMMITTEE-RI",
+     "amt": 750.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "ANTHONY J DESIMONE",
+   "office": "State House",
+   "district": "5",
+   "committee": "ANTHONY J DESIMONE",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 58500.0,
+   "n_contrib": 294,
+   "by_type": {
+    "individuals": 48650.0,
+    "pacs_orgs": 9850.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "OCEAN STATE FORWARD PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "RI LABORERS' PUBLIC EMPLOYEES PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "RI LABORER'S POLITICAL LEAGUE",
+     "amt": 600.0
+    },
+    {
+     "n": "UNITED FOOD & COMMERCIAL WORKERS UNION LOCAL 328 RI PAC",
+     "amt": 575.0
+    },
+    {
+     "n": "PROVIDENCE FIREFIGHTERS LOCAL 799 IAFF (International Association of Firefighters)",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "CAROL HAGAN MCENTEE",
+   "office": "State House",
+   "district": "33",
+   "committee": "CAROL HAGAN MCENTEE",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 53400.0,
+   "n_contrib": 236,
+   "by_type": {
+    "individuals": 37700.0,
+    "pacs_orgs": 15700.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "OCEAN STATE FORWARD PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "RI HOSPITALITY PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "REALTORS PAC OF RI",
+     "amt": 800.0
+    },
+    {
+     "n": "RHODE ISLAND COALITION OF HOUSING PROVIDERS",
+     "amt": 750.0
+    },
+    {
+     "n": "NEA RI RETIRED PAC (National Education Association RI Retired)",
+     "amt": 700.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "ALEX FINKELMAN",
+   "office": "State House",
+   "district": "74",
+   "committee": "ALEX FINKELMAN",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 41625.0,
+   "n_contrib": 108,
+   "by_type": {
+    "individuals": 35875.0,
+    "pacs_orgs": 5250.0,
+    "party": 0.0,
+    "self": 500.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "REALTORS PAC OF RI",
+     "amt": 850.0
+    },
+    {
+     "n": "INDEPENDENT INSURANCE AGENTS RI PAC",
+     "amt": 700.0
+    },
+    {
+     "n": "RI HOSPITALITY PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "PANNONE LOPES DEVEREAUX & O'GARA LLC RI STATE PAC",
+     "amt": 400.0
+    },
+    {
+     "n": "RI AFL-CIO PAC",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "TINA SPEARS",
+   "office": "State House",
+   "district": "36",
+   "committee": "TINA SPEARS",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 40986.88,
+   "n_contrib": 190,
+   "by_type": {
+    "individuals": 31205.0,
+    "pacs_orgs": 9775.0,
+    "party": 0.0,
+    "self": 6.88,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RI ALLIANCE SSE SEIU COPE (Social Service Employees)",
+     "amt": 1000.0
+    },
+    {
+     "n": "FRIENDS OF SOUTH SHORE VILLAGE PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "OCEAN STATE FORWARD PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "PEOPLE, RI COUNCIL 94, AFSCME AFL-CIO PAC",
+     "amt": 550.0
+    },
+    {
+     "n": "RHODE ISLAND GOOD GOVERNMENT PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BRIAN PATRICK KENNEDY",
+   "office": "State House",
+   "district": "38",
+   "committee": "BRIAN PATRICK KENNEDY",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 40725.0,
+   "n_contrib": 142,
+   "by_type": {
+    "individuals": 31600.0,
+    "pacs_orgs": 9125.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "OCEAN STATE FORWARD PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "REALTORS PAC OF RI",
+     "amt": 900.0
+    },
+    {
+     "n": "INDEPENDENT INSURANCE AGENTS RI PAC",
+     "amt": 625.0
+    },
+    {
+     "n": "RHODE ISLAND ENERGY PAC (RIE PAC)",
+     "amt": 500.0
+    },
+    {
+     "n": "RI HEALTH CARE ASSOCIATION PAC",
+     "amt": 400.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jon D Brien",
+   "office": "State House",
+   "district": "49",
+   "committee": "Jon D Brien",
+   "committee_id": null,
+   "party": "Unaffiliated",
+   "total": 40257.9,
+   "n_contrib": 228,
+   "by_type": {
+    "individuals": 33255.0,
+    "pacs_orgs": 6852.9,
+    "party": 0.0,
+    "self": 150.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RI BROTHERHOOD OF CORRECTIONAL OFFICERS PAC",
+     "amt": 550.0
+    },
+    {
+     "n": "RI AUTOMOBILE DEALERS PAC",
+     "amt": 502.9
+    },
+    {
+     "n": "RHODE ISLAND SECOND AMENDMENT PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "RI HOSPITALITY PAC",
+     "amt": 450.0
+    },
+    {
+     "n": "RI NAGE/IBPO PAC (National Assoc of Gov Employ/International Brotherhood)",
+     "amt": 350.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "EVAN PATRICK SHANLEY",
+   "office": "State House",
+   "district": "24",
+   "committee": "EVAN PATRICK SHANLEY",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 34792.0,
+   "n_contrib": 183,
+   "by_type": {
+    "individuals": 22542.0,
+    "pacs_orgs": 12250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "INTERNATIONAL UNION OF PAINTERS & ALLIED TRADES POLITICAL ACTION TOGETHER POLITICAL COMMITTEE - RI",
+     "amt": 1500.0
+    },
+    {
+     "n": "EGFFA PAC (East Greenwich Fire Fighters Association)",
+     "amt": 1500.0
+    },
+    {
+     "n": "IBEW LOCAL 2323 PAC (International Brotherhood of Electrical Workers)",
+     "amt": 1000.0
+    },
+    {
+     "n": "TEAMSTERS LU251 DRIVE PAC",
+     "amt": 800.0
+    },
+    {
+     "n": "WARWICK FIREFIGHTERS UNION PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MARIE A HOPKINS",
+   "office": "State House",
+   "district": "21",
+   "committee": "MARIE A HOPKINS",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 34065.05,
+   "n_contrib": 261,
+   "by_type": {
+    "individuals": 21468.85,
+    "pacs_orgs": 10675.0,
+    "party": 1921.2,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RHODE ISLAND SECOND AMENDMENT PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "THE LEAGUE OF RI BUSINESSES WARWICK",
+     "amt": 2000.0
+    },
+    {
+     "n": "WARWICK REPUBLICAN CITY COMMITTEE",
+     "amt": 1921.2
+    },
+    {
+     "n": "HOUSE REPUBLICAN LEADERSHIP PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "THE LEAGUE OF RHODE ISLAND BUSINESSES",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MATTHEW S DAWSON",
+   "office": "State House",
+   "district": "65",
+   "committee": "MATTHEW S DAWSON",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 32045.0,
+   "n_contrib": 190,
+   "by_type": {
+    "individuals": 23945.0,
+    "pacs_orgs": 5350.0,
+    "party": 2250.0,
+    "self": 500.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "OCEAN STATE FORWARD PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "RI HOSPITALITY PAC",
+     "amt": 750.0
+    },
+    {
+     "n": "RI STATE ASSOCIATION OF FIREFIGHTERS",
+     "amt": 550.0
+    },
+    {
+     "n": "EAST PROVIDENCE WARD ONE DEMOCRATIC CITY COMMITTEE",
+     "amt": 500.0
+    },
+    {
+     "n": "RI ALLIANCE SSE SEIU COPE (Social Service Employees)",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JOSEPH M MCNAMARA",
+   "office": "State House",
+   "district": "19",
+   "committee": "JOSEPH M MCNAMARA",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 29750.0,
+   "n_contrib": 174,
+   "by_type": {
+    "individuals": 15100.0,
+    "pacs_orgs": 14650.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RI ASSOCIATION OF ORAL & MAXILLOFACIAL SURGEONS PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "RI DENTAL PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "OCEAN STATE FORWARD PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "RI HOSPITALITY PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "RHODE ISLAND ENERGY PAC (RIE PAC)",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Grace Diaz",
+   "office": "State House",
+   "district": "11",
+   "committee": "Grace Diaz",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 28536.07,
+   "n_contrib": 168,
+   "by_type": {
+    "individuals": 22261.07,
+    "pacs_orgs": 6275.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RI BROTHERHOOD OF CORRECTIONAL OFFICERS PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "PEOPLE, RI COUNCIL 94, AFSCME AFL-CIO PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "RHODE ISLAND GOOD GOVERNMENT PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "PROVIDENCE FIRE FIGHTERS LEADERSHIP PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "PROVIDENCE FIREFIGHTERS LOCAL 799 IAFF (International Association of Firefighters)",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "DAVID A BENNETT",
+   "office": "State House",
+   "district": "20",
+   "committee": "DAVID A BENNETT",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 27952.47,
+   "n_contrib": 150,
+   "by_type": {
+    "individuals": 12550.0,
+    "pacs_orgs": 15902.47,
+    "party": 0.0,
+    "self": 0.0,
+    "other": -500.0
+   },
+   "top_groups": [
+    {
+     "n": "RHODE ISLAND ENERGY PAC (RIE PAC)",
+     "amt": 1550.0
+    },
+    {
+     "n": "INTERNATIONAL UNION OF PAINTERS & ALLIED TRADES POLITICAL ACTION TOGETHER POLITICAL COMMITTEE - RI",
+     "amt": 1000.0
+    },
+    {
+     "n": "RHODE ISLAND PROFESSIONAL FIREFIGHTERS",
+     "amt": 800.0
+    },
+    {
+     "n": "PANNONE LOPES DEVEREAUX & O'GARA LLC RI STATE PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "NEARI PACE (National Education Association of RI)",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JENNIFER SMITH BOYLAN",
+   "office": "State House",
+   "district": "66",
+   "committee": "JENNIFER SMITH BOYLAN",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 27369.55,
+   "n_contrib": 172,
+   "by_type": {
+    "individuals": 22946.0,
+    "pacs_orgs": 3875.0,
+    "party": 548.55,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RI NAGE/IBPO PAC (National Assoc of Gov Employ/International Brotherhood)",
+     "amt": 300.0
+    },
+    {
+     "n": "BARRINGTON DEMOCRATIC TOWN COMMITTEE",
+     "amt": 298.55
+    },
+    {
+     "n": "RI SALT WATER ANGLERS PAC",
+     "amt": 250.0
+    },
+    {
+     "n": "IUOE LOCAL 57 (International Union of Operating Engineers)",
+     "amt": 250.0
+    },
+    {
+     "n": "RI MEDICAL PAC",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MARVIN L ABNEY",
+   "office": "State House",
+   "district": "73",
+   "committee": "MARVIN L ABNEY",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 24975.0,
+   "n_contrib": 103,
+   "by_type": {
+    "individuals": 13850.0,
+    "pacs_orgs": 11125.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "PEOPLE, RI COUNCIL 94, AFSCME AFL-CIO PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "RHODE ISLAND PARTNERSHIP FOR HOME CARE POLITICAL ACTION COMMITTEE",
+     "amt": 1000.0
+    },
+    {
+     "n": "ENTERPRISE HOLDINGS, INC/ ENTERPRISE MOBILITY PAC OF RHODE ISLAND",
+     "amt": 1000.0
+    },
+    {
+     "n": "REALTORS PAC OF RI",
+     "amt": 550.0
+    },
+    {
+     "n": "RI HOSPITALITY PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BRANDON T VOAS",
+   "office": "State House",
+   "district": "57",
+   "committee": "BRANDON T VOAS",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 24425.0,
+   "n_contrib": 78,
+   "by_type": {
+    "individuals": 15650.0,
+    "pacs_orgs": 8775.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RI ALLIANCE SSE SEIU COPE (Social Service Employees)",
+     "amt": 2000.0
+    },
+    {
+     "n": "OCEAN STATE FORWARD PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "RI FEDERATION OF TEACHERS COPE PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "RI STATE ASSOCIATION OF FIREFIGHTERS",
+     "amt": 425.0
+    },
+    {
+     "n": "CENTRAL FALLS FIREFIGHTERS LOCAL1485 AFL-CIO",
+     "amt": 400.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JUNE SAGER SPEAKMAN",
+   "office": "State House",
+   "district": "68",
+   "committee": "JUNE SAGER SPEAKMAN",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 22403.0,
+   "n_contrib": 158,
+   "by_type": {
+    "individuals": 16461.4,
+    "pacs_orgs": 5425.0,
+    "party": 0.0,
+    "self": 516.6,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "REALTORS PAC OF RI",
+     "amt": 600.0
+    },
+    {
+     "n": "RI STATE ASSOCIATION OF FIREFIGHTERS",
+     "amt": 550.0
+    },
+    {
+     "n": "NEARI PACE (National Education Association of RI)",
+     "amt": 500.0
+    },
+    {
+     "n": "RI FEDERATION OF TEACHERS COPE PAC",
+     "amt": 350.0
+    },
+    {
+     "n": "IBEW LOCAL 99 PAC (International Brotherhood of Electrical Workers)",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BRANDON POTTER",
+   "office": "State House",
+   "district": "16",
+   "committee": "BRANDON POTTER",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 21392.0,
+   "n_contrib": 152,
+   "by_type": {
+    "individuals": 16067.0,
+    "pacs_orgs": 5325.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RI MEDICAL PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "PANNONE LOPES DEVEREAUX & O'GARA LLC RI STATE PAC",
+     "amt": 400.0
+    },
+    {
+     "n": "CRANSTON FIREFIGHTERS LOCAL 1363 COPE",
+     "amt": 300.0
+    },
+    {
+     "n": "CRANSTON TEACHERS' ALLIANCE",
+     "amt": 300.0
+    },
+    {
+     "n": "PEOPLE, RI COUNCIL 94, AFSCME AFL-CIO PAC",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JOHN G EDWARDS",
+   "office": "State House",
+   "district": "70",
+   "committee": "JOHN G EDWARDS",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 20775.0,
+   "n_contrib": 104,
+   "by_type": {
+    "individuals": 7525.0,
+    "pacs_orgs": 13750.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": -500.0
+   },
+   "top_groups": [
+    {
+     "n": "RI STATE ASSOCIATION OF FIREFIGHTERS",
+     "amt": 1500.0
+    },
+    {
+     "n": "IUOE LOCAL 57 (International Union of Operating Engineers)",
+     "amt": 750.0
+    },
+    {
+     "n": "COVENTRY PROFESSIONAL FIREFIGHTERS PAC",
+     "amt": 700.0
+    },
+    {
+     "n": "PANNONE LOPES DEVEREAUX & O'GARA LLC RI STATE PAC",
+     "amt": 525.0
+    },
+    {
+     "n": "PROVIDENCE FIREFIGHTERS LOCAL 799 IAFF (International Association of Firefighters)",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "KAREN ALZATE",
+   "office": "State House",
+   "district": "60",
+   "committee": "KAREN ALZATE",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 20222.0,
+   "n_contrib": 155,
+   "by_type": {
+    "individuals": 15397.0,
+    "pacs_orgs": 4825.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RI NERCC PAC (New England Regional Council of Carpenters)",
+     "amt": 500.0
+    },
+    {
+     "n": "PANNONE LOPES DEVEREAUX & O'GARA LLC RI STATE PAC",
+     "amt": 450.0
+    },
+    {
+     "n": "PROVIDENCE RI CENTRAL FEDERATED COUNCIL AFL-CIO",
+     "amt": 350.0
+    },
+    {
+     "n": "PEOPLE, RI COUNCIL 94, AFSCME AFL-CIO PAC",
+     "amt": 350.0
+    },
+    {
+     "n": "RI FEDERATION OF TEACHERS COPE PAC",
+     "amt": 350.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JENNIFER A STEWART",
+   "office": "State House",
+   "district": "59",
+   "committee": "JENNIFER A STEWART",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 20160.0,
+   "n_contrib": 146,
+   "by_type": {
+    "individuals": 18485.0,
+    "pacs_orgs": 1675.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "PAWTUCKET FIREFIGHTERS LOCAL 1261 PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "RI STATE ASSOCIATION OF FIREFIGHTERS",
+     "amt": 200.0
+    },
+    {
+     "n": "TEAMSTERS LU251 DRIVE PAC",
+     "amt": 200.0
+    },
+    {
+     "n": "IBEW LOCAL 99 PAC (International Brotherhood of Electrical Workers)",
+     "amt": 150.0
+    },
+    {
+     "n": "RI ASSOCIATION OF NURSE ANESTHETISTS PAC",
+     "amt": 125.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "ARTHUR HANDY",
+   "office": "State House",
+   "district": "18",
+   "committee": "ARTHUR HANDY",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 20067.87,
+   "n_contrib": 126,
+   "by_type": {
+    "individuals": 14647.0,
+    "pacs_orgs": 5420.87,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "OCEAN STATE FORWARD PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "PEOPLE, RI COUNCIL 94, AFSCME AFL-CIO PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "CRANSTON TEACHERS' ALLIANCE",
+     "amt": 450.0
+    },
+    {
+     "n": "PANNONE LOPES DEVEREAUX & O'GARA LLC RI STATE PAC",
+     "amt": 400.0
+    },
+    {
+     "n": "RI LABORERS' PUBLIC EMPLOYEES PAC",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "CHARLENE LIMA",
+   "office": "State House",
+   "district": "14",
+   "committee": "CHARLENE LIMA",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 19650.0,
+   "n_contrib": 48,
+   "by_type": {
+    "individuals": 13350.0,
+    "pacs_orgs": 6300.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RI HEALTH CARE ASSOCIATION PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "RI FEDERATION OF TEACHERS COPE PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "BUILDING INDUSTRY PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "CRANSTON FIREFIGHTERS LOCAL 1363 COPE",
+     "amt": 500.0
+    },
+    {
+     "n": "INTERNATIONAL BROTHERHOOD OF POLICE OFFICERS LOCAL 301",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Deborah A Fellela",
+   "office": "State House",
+   "district": "43",
+   "committee": "Deborah A Fellela",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 19375.0,
+   "n_contrib": 117,
+   "by_type": {
+    "individuals": 9700.0,
+    "pacs_orgs": 9675.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "JOHNSTON ASSOCIATION FIREFIGHTERS LOCAL 1950",
+     "amt": 2500.0
+    },
+    {
+     "n": "JOHNSTON FEDERATION OF TEACHERS LOCAL 1702 PAC",
+     "amt": 1250.0
+    },
+    {
+     "n": "IBEW LOCAL 99 PAC (International Brotherhood of Electrical Workers)",
+     "amt": 600.0
+    },
+    {
+     "n": "PEOPLE, RI COUNCIL 94, AFSCME AFL-CIO PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "RI FEDERATION OF TEACHERS COPE PAC",
+     "amt": 400.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "LEONELA FELIX",
+   "office": "State House",
+   "district": "61",
+   "committee": "LEONELA FELIX",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 19158.65,
+   "n_contrib": 103,
+   "by_type": {
+    "individuals": 15811.27,
+    "pacs_orgs": 3347.38,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "OCEAN STATE FORWARD PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "RI WORKING FAMILIES PARTY PAC",
+     "amt": 397.38
+    },
+    {
+     "n": "RI AFL-CIO PAC",
+     "amt": 300.0
+    },
+    {
+     "n": "RI STATE ASSOCIATION OF FIREFIGHTERS",
+     "amt": 200.0
+    },
+    {
+     "n": "RI FEDERATION OF TEACHERS COPE PAC",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MICHAEL W CHIPPENDALE",
+   "office": "State House",
+   "district": "40",
+   "committee": "MICHAEL W CHIPPENDALE",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 18298.43,
+   "n_contrib": 47,
+   "by_type": {
+    "individuals": 7748.43,
+    "pacs_orgs": 10550.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RHODE ISLAND YOUNG REPUBLICANS",
+     "amt": 1500.0
+    },
+    {
+     "n": "REALTORS PAC OF RI",
+     "amt": 1200.0
+    },
+    {
+     "n": "RI BROTHERHOOD OF CORRECTIONAL OFFICERS PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "THE LEAGUE OF RHODE ISLAND BUSINESSES",
+     "amt": 1000.0
+    },
+    {
+     "n": "RHODE ISLAND SECOND AMENDMENT PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "SUSAN R DONOVAN",
+   "office": "State House",
+   "district": "69",
+   "committee": "SUSAN R DONOVAN",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 17578.86,
+   "n_contrib": 112,
+   "by_type": {
+    "individuals": 9385.0,
+    "pacs_orgs": 7925.0,
+    "party": 268.86,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RHODE ISLAND PARTNERSHIP FOR HOME CARE POLITICAL ACTION COMMITTEE",
+     "amt": 1000.0
+    },
+    {
+     "n": "NEARI PACE (National Education Association of RI)",
+     "amt": 500.0
+    },
+    {
+     "n": "CVS RHODE ISLAND STATE PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "PANNONE LOPES DEVEREAUX & O'GARA LLC RI STATE PAC",
+     "amt": 400.0
+    },
+    {
+     "n": "RI HEALTH CARE ASSOCIATION PAC",
+     "amt": 400.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MARY ANN SHALLCROSS SMITH",
+   "office": "State House",
+   "district": "46",
+   "committee": "MARY ANN SHALLCROSS SMITH",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 17565.0,
+   "n_contrib": 129,
+   "by_type": {
+    "individuals": 11965.0,
+    "pacs_orgs": 5600.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RI BROTHERHOOD OF CORRECTIONAL OFFICERS PAC",
+     "amt": 450.0
+    },
+    {
+     "n": "UNITED FOOD & COMMERCIAL WORKERS UNION LOCAL 328 RI PAC",
+     "amt": 400.0
+    },
+    {
+     "n": "REALTORS PAC OF RI",
+     "amt": 300.0
+    },
+    {
+     "n": "RI ASSOCIATION OF NURSE ANESTHETISTS PAC",
+     "amt": 225.0
+    },
+    {
+     "n": "RI STATE ASSOCIATION OF FIREFIGHTERS",
+     "amt": 225.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JUSTINE CALDWELL",
+   "office": "State House",
+   "district": "30",
+   "committee": "JUSTINE CALDWELL",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 17335.0,
+   "n_contrib": 115,
+   "by_type": {
+    "individuals": 12185.0,
+    "pacs_orgs": 5150.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "EGFFA PAC (East Greenwich Fire Fighters Association)",
+     "amt": 1500.0
+    },
+    {
+     "n": "IBEW LOCAL 99 PAC (International Brotherhood of Electrical Workers)",
+     "amt": 450.0
+    },
+    {
+     "n": "RHODE ISLAND ENERGY PAC (RIE PAC)",
+     "amt": 300.0
+    },
+    {
+     "n": "RI HEALTH CARE ASSOCIATION PAC",
+     "amt": 300.0
+    },
+    {
+     "n": "PROVIDENCE RI CENTRAL FEDERATED COUNCIL AFL-CIO",
+     "amt": 275.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "NATHAN W BIAH",
+   "office": "State House",
+   "district": "3",
+   "committee": "NATHAN W BIAH",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 16700.0,
+   "n_contrib": 109,
+   "by_type": {
+    "individuals": 13125.0,
+    "pacs_orgs": 3575.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "CREDIT UNION PAC OF RI",
+     "amt": 500.0
+    },
+    {
+     "n": "RI BROTHERHOOD OF CORRECTIONAL OFFICERS PAC",
+     "amt": 400.0
+    },
+    {
+     "n": "PROVIDENCE FIREFIGHTERS LOCAL 799 IAFF (International Association of Firefighters)",
+     "amt": 250.0
+    },
+    {
+     "n": "PEOPLE, RI COUNCIL 94, AFSCME AFL-CIO PAC",
+     "amt": 250.0
+    },
+    {
+     "n": "RI TROOPERS ASSOCIATION PAC",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "TERRI-DENISE CORTVRIEND",
+   "office": "State House",
+   "district": "72",
+   "committee": "TERRI-DENISE CORTVRIEND",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 15984.54,
+   "n_contrib": 103,
+   "by_type": {
+    "individuals": 10934.54,
+    "pacs_orgs": 5050.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "PORTSMOUTH FIREFIGHTERS ASSOCIATION",
+     "amt": 1500.0
+    },
+    {
+     "n": "RI STATE ASSOCIATION OF FIREFIGHTERS",
+     "amt": 400.0
+    },
+    {
+     "n": "PANNONE LOPES DEVEREAUX & O'GARA LLC RI STATE PAC",
+     "amt": 350.0
+    },
+    {
+     "n": "RI NAGE/IBPO PAC (National Assoc of Gov Employ/International Brotherhood)",
+     "amt": 300.0
+    },
+    {
+     "n": "PEOPLE, RI COUNCIL 94, AFSCME AFL-CIO PAC",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "TERESA TANZI",
+   "office": "State House",
+   "district": "34",
+   "committee": "TERESA TANZI",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 15893.0,
+   "n_contrib": 113,
+   "by_type": {
+    "individuals": 10493.0,
+    "pacs_orgs": 5400.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "AMALGAMATED TRANSIT UNION COPE-RHODE ISLAND",
+     "amt": 500.0
+    },
+    {
+     "n": "RI Democratic Women's Caucus PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "PEOPLE, RI COUNCIL 94, AFSCME AFL-CIO PAC",
+     "amt": 450.0
+    },
+    {
+     "n": "PANNONE LOPES DEVEREAUX & O'GARA LLC RI STATE PAC",
+     "amt": 400.0
+    },
+    {
+     "n": "RI FEDERATION OF TEACHERS COPE PAC",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "REBECCA KISLAK",
+   "office": "State House",
+   "district": "4",
+   "committee": "REBECCA KISLAK",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 15785.0,
+   "n_contrib": 182,
+   "by_type": {
+    "individuals": 12985.0,
+    "pacs_orgs": 2800.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RI UAW PAC (United Auto Workers)",
+     "amt": 500.0
+    },
+    {
+     "n": "RI RADIOLOGY SOCIETY PAC",
+     "amt": 250.0
+    },
+    {
+     "n": "PANNONE LOPES DEVEREAUX & O'GARA LLC RI STATE PAC",
+     "amt": 250.0
+    },
+    {
+     "n": "RI FEDERATION OF TEACHERS COPE PAC",
+     "amt": 200.0
+    },
+    {
+     "n": "RI MEDICAL PAC",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "LAUREN H CARSON",
+   "office": "State House",
+   "district": "75",
+   "committee": "LAUREN H CARSON",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 15650.0,
+   "n_contrib": 116,
+   "by_type": {
+    "individuals": 12625.0,
+    "pacs_orgs": 3025.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RI STATE ASSOCIATION OF FIREFIGHTERS",
+     "amt": 325.0
+    },
+    {
+     "n": "PEOPLE, RI COUNCIL 94, AFSCME AFL-CIO PAC",
+     "amt": 250.0
+    },
+    {
+     "n": "RI HEALTH CARE ASSOCIATION PAC",
+     "amt": 200.0
+    },
+    {
+     "n": "RI AFL-CIO PAC",
+     "amt": 200.0
+    },
+    {
+     "n": "RI SALT WATER ANGLERS PAC",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MIA A ACKERMAN",
+   "office": "State House",
+   "district": "45",
+   "committee": "MIA A ACKERMAN",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 15597.84,
+   "n_contrib": 36,
+   "by_type": {
+    "individuals": 11360.0,
+    "pacs_orgs": 3925.0,
+    "party": 0.0,
+    "self": 312.84,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "PANNONE LOPES DEVEREAUX & O'GARA LLC RI STATE PAC",
+     "amt": 550.0
+    },
+    {
+     "n": "REALTORS PAC OF RI",
+     "amt": 500.0
+    },
+    {
+     "n": "PROVIDENCE FIRE FIGHTERS PUBLIC SAFETY PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "PROVIDENCE FIREFIGHTERS LOCAL 799 IAFF (International Association of Firefighters)",
+     "amt": 500.0
+    },
+    {
+     "n": "PROVIDENCE FIRE FIGHTERS HEALTH AND SAFETY PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MICHELLE MCGAW",
+   "office": "State House",
+   "district": "71",
+   "committee": "MICHELLE MCGAW",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 15569.82,
+   "n_contrib": 158,
+   "by_type": {
+    "individuals": 11250.96,
+    "pacs_orgs": 4050.0,
+    "party": 268.86,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "PORTSMOUTH FIREFIGHTERS ASSOCIATION",
+     "amt": 750.0
+    },
+    {
+     "n": "PORTSMOUTH DEMOCRATIC TOWN COMMITTEE",
+     "amt": 268.86
+    },
+    {
+     "n": "RI FEDERATION OF TEACHERS COPE PAC",
+     "amt": 250.0
+    },
+    {
+     "n": "RI STATE ASSOCIATION OF FIREFIGHTERS",
+     "amt": 200.0
+    },
+    {
+     "n": "RI AFL-CIO PAC",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JENNI AZANERO FURTADO",
+   "office": "State House",
+   "district": "64",
+   "committee": "JENNI AZANERO FURTADO",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 15021.11,
+   "n_contrib": 102,
+   "by_type": {
+    "individuals": 8621.11,
+    "pacs_orgs": 6150.0,
+    "party": 250.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "OCEAN STATE FORWARD PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "EAST PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "NEA RI RETIRED PAC (National Education Association RI Retired)",
+     "amt": 450.0
+    },
+    {
+     "n": "UNITED FOOD & COMMERCIAL WORKERS UNION LOCAL 328 RI PAC",
+     "amt": 450.0
+    },
+    {
+     "n": "RI FEDERATION OF TEACHERS COPE PAC",
+     "amt": 350.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "EDITH H AJELLO",
+   "office": "State House",
+   "district": "1",
+   "committee": "EDITH H AJELLO",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 14294.99,
+   "n_contrib": 25,
+   "by_type": {
+    "individuals": 11474.87,
+    "pacs_orgs": 2820.12,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RI ALLIANCE SSE SEIU COPE (Social Service Employees)",
+     "amt": 1000.0
+    },
+    {
+     "n": "OCEAN STATE FORWARD PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "RI WORKING FAMILIES PARTY PAC",
+     "amt": 620.12
+    },
+    {
+     "n": "PLANNED PARENTHOOD VOTES RI PAC",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "CHERIE CRUZ",
+   "office": "State House",
+   "district": "58",
+   "committee": "CHERIE CRUZ",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 13000.0,
+   "n_contrib": 50,
+   "by_type": {
+    "individuals": 11375.0,
+    "pacs_orgs": 1625.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "SHEET METAL WORKERS POLITICAL ACTION LEAGUE",
+     "amt": 500.0
+    },
+    {
+     "n": "RI STATE ASSOCIATION OF FIREFIGHTERS",
+     "amt": 350.0
+    },
+    {
+     "n": "GRADUATE LABOR ORGANIZATION PAC",
+     "amt": 250.0
+    },
+    {
+     "n": "NEARI PACE (National Education Association of RI)",
+     "amt": 200.0
+    },
+    {
+     "n": "PANNONE LOPES DEVEREAUX & O'GARA LLC RI STATE PAC",
+     "amt": 150.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "KATHLEEN A FOGARTY",
+   "office": "State House",
+   "district": "35",
+   "committee": "KATHLEEN A FOGARTY",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 10700.0,
+   "n_contrib": 55,
+   "by_type": {
+    "individuals": 4725.0,
+    "pacs_orgs": 5975.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "IFPTE LOCAL 400 (International Federation of Professional & Technical Engineers)",
+     "amt": 1500.0
+    },
+    {
+     "n": "OCEAN STATE FORWARD PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "PEOPLE, RI COUNCIL 94, AFSCME AFL-CIO PAC",
+     "amt": 600.0
+    },
+    {
+     "n": "UNITED FOOD & COMMERCIAL WORKERS UNION LOCAL 328 RI PAC",
+     "amt": 250.0
+    },
+    {
+     "n": "UTILITY WORKERS UNION OF AMERICA LOCAL 310",
+     "amt": 200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "MARY DUFFY MESSIER",
+   "office": "State House",
+   "district": "62",
+   "committee": "MARY DUFFY MESSIER",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 10540.0,
+   "n_contrib": 87,
+   "by_type": {
+    "individuals": 6940.0,
+    "pacs_orgs": 3600.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RI BROTHERHOOD OF CORRECTIONAL OFFICERS PAC",
+     "amt": 450.0
+    },
+    {
+     "n": "PEOPLE, RI COUNCIL 94, AFSCME AFL-CIO PAC",
+     "amt": 450.0
+    },
+    {
+     "n": "PANNONE LOPES DEVEREAUX & O'GARA LLC RI STATE PAC",
+     "amt": 375.0
+    },
+    {
+     "n": "NEARI PACE (National Education Association of RI)",
+     "amt": 275.0
+    },
+    {
+     "n": "RI NAGE/IBPO PAC (National Assoc of Gov Employ/International Brotherhood)",
+     "amt": 225.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "PATRICIA A SERPA",
+   "office": "State House",
+   "district": "27",
+   "committee": "PATRICIA A SERPA",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 10175.0,
+   "n_contrib": 58,
+   "by_type": {
+    "individuals": 4475.0,
+    "pacs_orgs": 5750.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": -50.0
+   },
+   "top_groups": [
+    {
+     "n": "RHODE ISLAND PARTNERSHIP FOR HOME CARE POLITICAL ACTION COMMITTEE",
+     "amt": 1000.0
+    },
+    {
+     "n": "CVS RHODE ISLAND STATE PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "RHODE ISLAND ENERGY PAC (RIE PAC)",
+     "amt": 500.0
+    },
+    {
+     "n": "INDEPENDENT INSURANCE AGENTS RI PAC",
+     "amt": 300.0
+    },
+    {
+     "n": "WEST WARWICK FIREFIGHTERS LOCAL 1104",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "SAMUEL A AZZINARO",
+   "office": "State House",
+   "district": "37",
+   "committee": "SAMUEL A AZZINARO",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 9917.6,
+   "n_contrib": 28,
+   "by_type": {
+    "individuals": 5850.0,
+    "pacs_orgs": 2900.0,
+    "party": 1134.7,
+    "self": 32.9,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "WESTERLY DEMOCRATIC TOWN COMMITTEE",
+     "amt": 1134.7
+    },
+    {
+     "n": "OCEAN STATE FORWARD PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "RI BROTHERHOOD OF CORRECTIONAL OFFICERS PAC",
+     "amt": 650.0
+    },
+    {
+     "n": "RHODE ISLAND ENERGY PAC (RIE PAC)",
+     "amt": 600.0
+    },
+    {
+     "n": "PEOPLE, RI COUNCIL 94, AFSCME AFL-CIO PAC",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JOSHUA J.D. GIRALDO",
+   "office": "State House",
+   "district": "56",
+   "committee": "JOSHUA J.D. GIRALDO",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 8807.78,
+   "n_contrib": 127,
+   "by_type": {
+    "individuals": 5257.78,
+    "pacs_orgs": 3600.0,
+    "party": 0.0,
+    "self": 50.0,
+    "other": -100.0
+   },
+   "top_groups": [
+    {
+     "n": "CENTRAL FALLS FIREFIGHTERS LOCAL1485 AFL-CIO",
+     "amt": 500.0
+    },
+    {
+     "n": "RI RADIOLOGY SOCIETY PAC",
+     "amt": 250.0
+    },
+    {
+     "n": "RI MEDICAL PAC",
+     "amt": 250.0
+    },
+    {
+     "n": "RI HOSPITALITY PAC",
+     "amt": 250.0
+    },
+    {
+     "n": "RI ASSOCIATION OF NURSE ANESTHETISTS PAC",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "RAMON A PEREZ",
+   "office": "State House",
+   "district": "13",
+   "committee": "RAMON A PEREZ",
+   "committee_id": null,
+   "party": "Unaffiliated",
+   "total": 7550.0,
+   "n_contrib": 19,
+   "by_type": {
+    "individuals": 5950.0,
+    "pacs_orgs": 1600.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "OCEAN STATE FORWARD PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "COLLECTIVE POWER FOR EDUCATION PAC",
+     "amt": 250.0
+    },
+    {
+     "n": "PROVIDENCE FIRE FIGHTERS HEALTH AND SAFETY PAC",
+     "amt": 250.0
+    },
+    {
+     "n": "PANNONE LOPES DEVEREAUX & O'GARA LLC RI STATE PAC",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "BRIAN C NEWBERRY",
+   "office": "State House",
+   "district": "48",
+   "committee": "BRIAN C NEWBERRY",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 5650.0,
+   "n_contrib": 17,
+   "by_type": {
+    "individuals": 4150.0,
+    "pacs_orgs": 1500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "REALTORS PAC OF RI",
+     "amt": 500.0
+    },
+    {
+     "n": "RHODE ISLAND SECOND AMENDMENT PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "RI ASSOCIATION OF ORAL & MAXILLOFACIAL SURGEONS PAC",
+     "amt": 250.0
+    },
+    {
+     "n": "RI DENTAL PAC",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "ENRIQUE GEORGE SANCHEZ",
+   "office": "State House",
+   "district": "9",
+   "committee": "ENRIQUE GEORGE SANCHEZ",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 5001.0,
+   "n_contrib": 74,
+   "by_type": {
+    "individuals": 4981.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 20.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "PAUL M SANTUCCI",
+   "office": "State House",
+   "district": "53",
+   "committee": "PAUL M SANTUCCI",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 4925.02,
+   "n_contrib": 8,
+   "by_type": {
+    "individuals": 3214.0,
+    "pacs_orgs": 0.0,
+    "party": 1711.02,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "SMITHFIELD REPUBLICAN TOWN COMMITTEE",
+     "amt": 1711.02
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "DAVID J PLACE",
+   "office": "State House",
+   "district": "47",
+   "committee": "DAVID J PLACE",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 4382.04,
+   "n_contrib": 8,
+   "by_type": {
+    "individuals": 1791.02,
+    "pacs_orgs": 2591.02,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "GUN OWNERS PAC",
+     "amt": 1041.02
+    },
+    {
+     "n": "REALTORS PAC OF RI",
+     "amt": 1000.0
+    },
+    {
+     "n": "RI BROTHERHOOD OF CORRECTIONAL OFFICERS PAC",
+     "amt": 550.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JOHN JOSEPH LOMBARDI",
+   "office": "State House",
+   "district": "8",
+   "committee": "JOHN JOSEPH LOMBARDI",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 2900.0,
+   "n_contrib": 8,
+   "by_type": {
+    "individuals": 2800.0,
+    "pacs_orgs": 100.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RHODE ISLAND ENERGY PAC (RIE PAC)",
+     "amt": 100.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "ALEX D MARSZALKOWSKI",
+   "office": "State House",
+   "district": "52",
+   "committee": "ALEX D MARSZALKOWSKI",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 1750.0,
+   "n_contrib": 7,
+   "by_type": {
+    "individuals": 1250.0,
+    "pacs_orgs": 500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "RI HOSPITALITY PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "SHERRY ROBERTS",
+   "office": "State House",
+   "district": "29",
+   "committee": "SHERRY ROBERTS",
+   "committee_id": null,
+   "party": "Republican",
+   "total": 500.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "REALTORS PAC OF RI",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JOSE F BATISTA",
+   "office": "State House",
+   "district": "12",
+   "committee": "JOSE F BATISTA",
+   "committee_id": null,
+   "party": "Democratic",
+   "total": 200.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 200.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  }
+ ]
+}
