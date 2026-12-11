@@ -111,7 +111,7 @@ def committees():
                     continue
                 m = re.search(r'DISTRICT\s+(\d+)', it.get('jurisdiction') or '', re.I)
                 name = ' '.join(x for x in (it.get('candidateFirstName'), it.get('candidateLastName')) if x)
-                out[cid] = {'cand': name.title(), 'office': label,
+                out[cid] = {'cand': ' '.join(name.split()).title(), 'office': label,
                             'district': str(int(m.group(1))) if m and label in ('State Senate', 'State House') else None,
                             'party': it.get('party') or None, 'committee': (it.get('committeeName') or '').strip(),
                             'status': it.get('committeeStatus'), 'id': it.get('id')}
