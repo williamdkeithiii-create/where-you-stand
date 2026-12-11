@@ -1,0 +1,40 @@
+name: Weekly LA City Council attendance (City Clerk)
+
+on:
+  schedule:
+    - cron: '41 11 * * 1'   # Mondays
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: local-la
+  cancel-in-progress: false
+
+jobs:
+  la:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Attendance for the last 12 full months from the Clerk's vote system
+        run: |
+          mkdir -p data/local
+          END=$(date -u -d "$(date -u +%Y-%m-01) -1 day" +%m/%d/%Y)
+          START=$(date -u -d "$(date -u +%Y-%m-01) -12 month" +%m/%d/%Y)
+          python3 -I scripts/local/la_city_attendance.py "$START" "$END" > /tmp/la.json
+          python3 -c "import json;d=json.load(open('/tmp/la.json'));assert len(d['members'])>=10 and all(m['votes']>0 for m in d['members'])"
+          mv /tmp/la.json data/local/la_city_attendance.json
+      - name: Save changes
+        run: |
+          git config user.name "where-you-stand-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/local/la_city_attendance.json
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -q -m "LA City Council attendance $(date -u +%Y-%m-%d)"
+          for i in 1 2 3 4 5; do git pull -q --rebase --autostash && git push -q && exit 0; sleep $((i*7)); done
+          exit 1
