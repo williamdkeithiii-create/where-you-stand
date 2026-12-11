@@ -19,15 +19,22 @@ r, js = get(B + '/orestar/JavaScriptServlet', ref=B + '/orestar/gotoPublicTransa
 js = js.decode('utf-8', 'replace')
 print('servlet bytes', len(js))
 for line in js.splitlines():
-    if re.search(r'token|csrf|X-Requested', line, re.I):
+    if re.search(r'xhr\.open|PAGE|injectGetForms\s*=|isLoadedWrapper|tokenName|domainStrict|%', line):
         print('  JS:', line.strip()[:200])
 form = {'cneSearchButtonName': 'search', 'cneSearchPageIdx': '0', 'cneSearchFilerCommitteeTxtSearchType': 'C',
         'cneSearchTranStartDate': '11/03/2025', 'cneSearchTranEndDate': '11/03/2025', 'cneSearchTranType': 'C',
         'cneSearchContributorTxtSearchType': 'C'}
-m = re.search(r'OWASP_CSRFTOKEN["\']?\s*[,:=]\s*["\']([A-Z0-9-]{20,})', js)
-if m:
-    form['OWASP_CSRFTOKEN'] = m.group(1); print('token found')
-r, b = get(B + act, form, ref=B + '/orestar/gotoPublicTransactionSearch.do')
+time.sleep(2)
+rq = urllib.request.Request(B + '/orestar/JavaScriptServlet', data=b'', headers={'User-Agent': UA,
+     'FETCH-CSRF-TOKEN': '1', 'X-Requested-With': 'XMLHttpRequest', 'Referer': B + '/orestar/gotoPublicTransactionSearch.do'})
+tp = op.open(rq, timeout=60).read().decode().strip()
+tn, tv = tp.split(':', 1)
+print('token name', tn, 'value len', len(tv))
+form[tn] = tv
+time.sleep(3)
+rq = urllib.request.Request(B + act, data=urllib.parse.urlencode(form).encode(), headers={'User-Agent': UA,
+     'Referer': B + '/orestar/gotoPublicTransactionSearch.do', tn: tv})
+r = op.open(rq, timeout=120); b = r.read()
 s = b.decode('utf-8', 'replace')
 print('results status', r.status, r.geturl(), len(b))
 p = P(); p.feed(s)
