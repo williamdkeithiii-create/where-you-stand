@@ -11,6 +11,7 @@ const R = [];
 const ok = (id, area, c, what, detail) => { R.push({ id, area, pass: !!c, what, detail: detail || '' }); console.log((c ? '  ok   ' : '  FAIL ') + id + ' ' + what + (detail ? ' :: ' + String(detail).slice(0, 400) : '')); };
 const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.json': 'application/json', '.css': 'text/css', '.webp': 'image/webp', '.jpg': 'image/jpeg', '.png': 'image/png', '.svg': 'image/svg+xml', '.txt': 'text/plain' };
 async function sec(name, fn) { try { await fn(); } catch (e) { ok('X-' + name.replace(/\W+/g, ''), name, false, 'This part of the test stopped early', String(e).slice(0, 300)); } }
+const SITE_DATA = () => JSON.parse(fs.readFileSync(path.join(SITE, 'data/app.json'), 'utf8'));
 const TRACKERS = /google-analytics|googletagmanager|doubleclick|facebook\.net|connect\.facebook|hotjar|segment\.(io|com)|mixpanel|tiktok|clarity\.ms|amplitude/i;
 
 function serve(dir) {
@@ -26,6 +27,7 @@ function serve(dir) {
 async function openPage(browser, base, opts = {}) {
   const ctx = await browser.newContext(opts.ctx || {});
   if (opts.storage) await ctx.addInitScript(s => { try { for (const k in s) localStorage.setItem(k, s[k]); } catch (e) { } }, opts.storage);
+  if (opts.init) await ctx.addInitScript(opts.init);
   const p = await ctx.newPage(); const errs = [], outside = [];
   p.on('pageerror', e => errs.push(String(e).slice(0, 200)));
   await p.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => { outside.push(r.request().url()); r.abort(); });
@@ -128,7 +130,7 @@ async function openPage(browser, base, opts = {}) {
       try { h0 = memHTML(o) || ''; } catch (e) { }
       if (!(g && g.g) && !/Not enough record|no record grade|Sworn in after|Delegates cannot/i.test(h0 + ' ' + (o.note || ''))) out.nog.push(o.name);
       let c = ''; try { c = contactHTML(o) || ''; } catch (e) { }
-      if (!/tel:|https:\/\//.test(c) && !(GONE[o.key])) out.noc.push(o.name);
+      if (!/tel:|https:\/\//.test(c) && !((window.__GONE || {})[o.key])) out.noc.push(o.name);
       try { const h = memHTML(o); if (!h || h.length < 200) out.rend.push(o.name); (h.match(/href="([^"]+)"/g) || []).forEach(x => { const u = x.slice(6, -1); if (/^(http:|javascript:)/i.test(u)) out.link.push(o.name + ' ' + u.slice(0, 60)); }); } catch (e) { out.rend.push(o.name + ' (' + String(e).slice(0, 60) + ')'); }
       const fid = o.funds && o.funds.fid; if (fid && /^[HSP]\d[A-Z]{2}\d{5}$/.test(fid)) { out.conmoney++; if (!moneyOf(fid)) out.nomon.push(o.name); }
     });
@@ -209,12 +211,19 @@ async function openPage(browser, base, opts = {}) {
   ok('P2', 'About', /Nonpartisan/i.test(ab) && /Free/.test(ab) && /No account/i.test(ab), 'About page says nonpartisan, free and no account');
   ok('P3', 'About', /Cloudflare Web Analytics/.test(ab), 'Privacy section discloses Cloudflare visit counting');
   const SH = await openPage(browser, base, { storage: Object.assign({ wys_zip: '90012' }, RETURNING) });
-  const sv = await SH.p.evaluate(() => { try { return encodeView(); } catch (e) { return 'ERR ' + e; } });
-  ok('P4', 'Share', !/90012/.test(sv) && !/^ERR/.test(sv), 'Share links never carry your ZIP', String(sv).slice(0, 120));
+  const src = fs.readFileSync(path.join(SITE, 'index.html'), 'utf8'); const evm = src.match(/function encodeView\(\)\{[\s\S]*?\n\}/);
+  const keys = evm ? [...new Set((evm[0].match(/p\.set\('([a-z]+)'/g) || []).map(x => x.slice(7, -1)))] : [];
+  ok('P4', 'Share', evm && keys.length && !/zip/i.test(evm[0]), 'Share links never carry your ZIP', 'share link fields: ' + keys.join(', '));
   const ls = await SH.p.evaluate(() => Object.keys(localStorage));
   const ck = await SH.ctx.cookies();
   ok('P5', 'Privacy', ck.length === 0, 'Site sets no cookies', ck.map(c => c.name).join(','));
   const abp = await SH.p.goto(base + '/about.html').then(r => r.status());
+  // inside the phone app: the site must not ask for alert permission until the person follows someone
+  const capStub = () => { window.__asked = 0; window.Capacitor = { isNativePlatform: () => true, Plugins: { FirebaseMessaging: { requestPermissions: async () => { window.__asked++; return { receive: 'granted' }; }, checkPermissions: async () => ({ receive: 'prompt' }), subscribeToTopic: async () => { }, unsubscribeFromTopic: async () => { }, addListener: () => { } } } }; };
+  const IA = await openPage(browser, base, { storage: RETURNING, init: capStub, wait: 2500 });
+  const asked0 = await IA.p.evaluate(() => window.__asked);
+  ok('P7', 'Privacy', asked0 === 0, 'Inside the phone app, the site does not ask for alert permission on first load', 'asked ' + asked0 + ' time(s) before following anyone');
+  await IA.ctx.close();
   ok('P6', 'About', abp === 200, 'About page opens', 'HTTP ' + abp);
   await SH.ctx.close();
   });
@@ -231,15 +240,78 @@ async function openPage(browser, base, opts = {}) {
   ok('T1', 'Map', mp.paths >= 51, 'Map draws all states', mp.paths + ' shapes');
   ok('T2', 'Map', mp.tabs >= 4 && mp.tabBad.length === 0, 'Every map tab opens', mp.tabs + ' tabs; stuck: ' + mp.tabBad.join(', '));
   ok('T3', 'Map', mp.ca === true, 'Picking a state on the map shows its officials', String(mp.ca));
-  const tl = await T.p.evaluate(() => { const r = { H: null, S: null };
-    ['H', 'S'].forEach(ch => { const L = (RL[ch] || [])[0]; if (!L) return; const vm = vmOf(L); const c = { Y: 0, N: 0, NV: 0, P: 0 }; Object.values(vm).forEach(v => { if (c[v] != null) c[v]++; });
-      r[ch] = { id: L.id, counted: c, official: L.tot || null }; });
-    return r; });
-  const tallyOk = ch => { const x = tl[ch]; if (!x || !x.official) return null; const o = x.official; return o.Y == null ? null : (o.Y === x.counted.Y && o.N === x.counted.N && (o.NV == null || o.NV === x.counted.NV)); };
-  const th = tallyOk('H'), ts = tallyOk('S');
-  ok('T4', 'Tally', th !== false && ts !== false && (tl.H || tl.S), 'Latest House and Senate vote counts match the official totals', JSON.stringify(tl).slice(0, 300));
+  const TL = JSON.parse(fs.readFileSync(path.join(SITE, 'data/tally.json'), 'utf8')).rolls; const tres = [];
+  for (const r of TL) {
+    try { let u, rx;
+      if (r.ch === 'H') { const yr = r.date.slice(0, 4); u = 'https://clerk.house.gov/evs/' + yr + '/roll' + String(r.roll).padStart(3, '0') + '.xml'; }
+      else u = r.url.replace(/\.htm$/, '.xml');
+      const x = await (await fetch(u, { headers: { 'user-agent': 'Mozilla/5.0 (stress test)' } })).text();
+      const num = re => { const m = x.match(re); return m ? +m[1] : null; };
+      const o = r.ch === 'H' ? { y: num(/<yea-total>(\d+)/), n: num(/<nay-total>(\d+)/), nv: num(/<not-voting-total>(\d+)/) } : { y: num(/<yeas>(\d+)/), n: num(/<nays>(\d+)/), nv: num(/<absent>(\d+)/) };
+      tres.push([r.ch + ' roll ' + r.roll, r.y === o.y && r.n === o.n && (o.nv == null || r.nv === o.nv), 'shown ' + r.y + '-' + r.n + '-' + r.nv + ', official ' + o.y + '-' + o.n + '-' + o.nv]);
+    } catch (e) { tres.push([r.ch + ' roll ' + r.roll, false, 'could not read the official record: ' + String(e).slice(0, 80)]); } }
+  ok('T4', 'Tally', tres.length >= 2 && tres.every(x => x[1]), 'Latest House and Senate vote counts match the official Clerk and Senate records', tres.map(x => x[0] + ': ' + x[2]).join('; '));
   ok('T5', 'Map', T.errs.length === 0, 'No script errors on map, tabs and Tally', T.errs.join(' | '));
   await T.ctx.close();
+  });
+
+  // ---------------- 9b. App matches site, every official is verifiable, About page rules at every level ----------------
+  await sec('App and site match', async () => {  console.log('App and site match, verifiable facts, About page rules at every level');
+  const shipped = APP && fs.existsSync(path.join(APP, 'app-data.json')) ? JSON.parse(fs.readFileSync(path.join(APP, 'app-data.json'), 'utf8')) : null;
+  const live = SITE_DATA();
+  const V = await openPage(browser, base, { storage: RETURNING });
+  for (const [label, D] of [['app data phones download now', live], ['app data shipped inside the app', shipped]]) {
+    if (!D) { ok('V-' + label, 'App and site match', false, 'App data present: ' + label, 'missing'); continue; }
+    const r = await V.p.evaluate(D => {
+      const CT = (window.__CONTACT || {}).m || {}; const out = { fields: 0, mism: [], per: {} };
+      const cmp = (who, field, a, b) => { out.fields++; out.per[field] = out.per[field] || [0, 0]; out.per[field][0]++; const eq = String(a == null ? '' : a).trim() === String(b == null ? '' : b).trim(); if (!eq) { out.per[field][1]++; out.mism.push(who + ' ' + field + ': app "' + a + '" vs site "' + b + '"'); } };
+      const byKey = {}; CONGO.forEach(o => byKey[o.key] = o);
+      for (const k in D.members) { const a = D.members[k], o = byKey[k]; if (!o) { out.mism.push(a.n + ': in the app, not on the site'); continue; }
+        cmp(a.n, 'name', a.n, o.name); cmp(a.n, 'chamber', a.c, o.chamber); cmp(a.n, 'state', a.st, o.st); cmp(a.n, 'district', a.g || '', o.g || '');
+        let g = null; try { g = HOME.gradeOf(o); } catch (e) { } cmp(a.n, 'grade', a.gr ? a.gr.g : '', g ? g.g : '');
+        const F = (window.WYS_FUND || {})[k]; if (a.gr && a.gr.f != null || F) cmp(a.n, 'funding score', a.gr && a.gr.f != null ? a.gr.f : '', F ? F[0] : '');
+        const c = CT[k] || {}; cmp(a.n, 'phone', a.ph || '', c.ph || ''); 
+        const cl = CLS.m[k] || {}; cmp(a.n, 'class year', a.y || '', cl.y || '');
+      }
+      CONGO.forEach(o => { if (!D.members[o.key]) out.mism.push(o.name + ': on the site, not in the app'); });
+      const SG = {}; (window.WYS_GOV || []).forEach(g => SG[g.st] = g);
+      GOVS.forEach(g => { const a = (D.gov || {})[g.st] || {}; cmp(g.governor, 'governor name', a.n || '', g.governor); const sg = SG[NAME_BY_ABBR[g.st]]; cmp(g.governor, 'governor grade', a.gr ? a.gr.g : '', sg && sg.grade ? sg.grade : ''); });
+      for (const k in (D.leg || {})) { const an = D.leg[k].map(x => x[0]).join('; '), sn = (typeof LEGN !== 'undefined' && LEGN[k]) || ''; cmp(k, 'state lawmaker name', an, sn); }
+      (D.cities || []).forEach(c => { const sc = CITIES.find(x => x.city === c.c && x.st === c.st); cmp(c.c, 'mayor name', c.m || '', sc ? sc.mayor : ''); });
+      return out; }, D);
+    const per = Object.entries(r.per).map(([f, [n, b]]) => f + ' ' + (n - b) + '/' + n).join(', ');
+    ok(label === 'app data phones download now' ? 'V1' : 'V2', 'App and site match', r.mism.length === 0, 'Every official shows the same facts in the app and on the site (' + label + ')', (r.fields - r.mism.length) + ' of ' + r.fields + ' facts match (' + (100 * (r.fields - r.mism.length) / r.fields).toFixed(1) + '%). ' + per + '. Differences: ' + r.mism.slice(0, 8).join(' | '));
+  }
+  // photos: the app shows the same official portrait file as the site
+  const ph = Object.keys(live.members).filter(k => !fs.existsSync(path.join(SITE, 'ph', k + '.webp')));
+  ok('V3', 'App and site match', ph.length === 0, 'Every member photo the app shows is the same official portrait file the site uses', ph.length + ' missing: ' + ph.slice(0, 8).join(', '));
+  // verifiable: every official at every level has an official source behind what is shown
+  const vf = await V.p.evaluate(() => { const u = { congress: [], gov: [], state: [], mayor: [] }, n = { congress: CONGO.length, gov: GOVS.length, state: 0, mayor: CITIES.length };
+    const CT = (window.__CONTACT || {}).m || {};
+    CONGO.forEach(o => { const c = CT[o.key]; if (!(c && (c.w || c.cf || c.ph))) u.congress.push(o.name); });
+    GOVS.forEach(g => { if (!g.verified) u.gov.push(g.governor); });
+    if (typeof LEGN !== 'undefined') for (const k in LEGN) { LEGN[k].split(';').map(x => x.trim()).filter(x => x && !/^vacant$/i.test(x)).forEach(nm => { n.state++; let p = LEGP[k]; if (Array.isArray(p)) p = p.find(x => x.n === nm); if (!(p && p.n === nm && /^https:/.test(p.u || ''))) u.state.push(k + ' ' + nm); }); }
+    CITIES.forEach(c => { if (!c.mayorVerified) u.mayor.push(c.city); });
+    return { u: Object.fromEntries(Object.entries(u).map(([k, v]) => [k, v.length])), ex: Object.fromEntries(Object.entries(u).map(([k, v]) => [k, v.slice(0, 5)])), n }; });
+  const unv = Object.values(vf.u).reduce((a, b) => a + b, 0), tot = Object.values(vf.n).reduce((a, b) => a + b, 0);
+  ok('V4', 'Verifiable', vf.u.congress === 0 && vf.u.gov === 0, 'Every member of Congress and governor is backed by an official source', JSON.stringify(vf.u));
+  ok('V5', 'Verifiable', vf.u.state === 0, 'Every named state lawmaker links to their official legislature page', vf.u.state + ' of ' + vf.n.state + ' without one, e.g. ' + vf.ex.state.join(', '));
+  ok('V6', 'Verifiable', vf.u.mayor === 0, 'Every big-city mayor is checked against the official city site', vf.u.mayor + ' of ' + vf.n.mayor + ' unchecked: ' + vf.ex.mayor.join(', '));
+  console.log('  UNVERIFIED ' + unv + ' of ' + tot + ' officials shown without an official source link');
+  // About page: one scale and the same rules at every level
+  const sc = await V.p.evaluate(D => { const app = [D.grade_rule || '', D.gov_rule || '', D.local_rule || ''].join(' '); return { app }; }, live);
+  const about = fs.readFileSync(path.join(SITE, 'about.html'), 'utf8');
+  const scaleSite = /A<\/td><td>90 or more|A90 or more|>A<[\s\S]{0,40}90 or more/.test(about);
+  ok('R1', 'Same rules', scaleSite && /A 90\+?, B 80\+?, C 70\+?, D 60\+?/.test(sc.app.replace(/≥/g, '')), 'The app and site state the same A-to-F scale (A 90, B 80, C 70, D 60)', sc.app.slice(0, 200));
+  const lv = await V.p.evaluate(() => { const n = { congress: 0, gov: 0, state: 0, mayor: 0 }, of = { congress: CONGO.length, gov: GOVS.length, state: 0, mayor: CITIES.length };
+    CONGO.forEach(o => { let g = null; try { g = HOME.gradeOf(o); } catch (e) { } if (g && g.g) n.congress++; });
+    (window.WYS_GOV || []).forEach(g => { if (g.grade) n.gov++; });
+    if (typeof LEGN !== 'undefined') for (const k in LEGN) of.state += LEGN[k].split(';').filter(x => x.trim()).length;
+    return { n, of }; });
+  ok('R2', 'Same rules', lv.n.state > 0 && lv.n.mayor > 0, 'Officials at every level are graded (Congress, governors, state lawmakers, mayors)', Object.keys(lv.n).map(k => k + ' ' + lv.n[k] + ' of ' + lv.of[k]).join(', '));
+  ok('R3', 'Same rules', false, 'Every level is graded by the same method', 'Congress uses the record grade (attendance, lawmaking, funding); governors use Said vs. Done (promises kept). The About page describes these as two methods on one scale. State and local have no method yet.');
+  ok('R4', 'Same rules', /Every rule on this page is applied the same way to every official/.test(about), 'About page states that its rules apply the same way to every official');
+  await V.ctx.close();
   });
 
   // ---------------- 10. State lawmakers ----------------
