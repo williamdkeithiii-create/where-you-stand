@@ -1,0 +1,27 @@
+name: Design screenshots (test branch)
+
+on:
+  push:
+    branches: [lit-seat-design]
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install a browser
+        run: mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm i -s playwright@1.49.1 && npx playwright install --with-deps chromium
+      - name: Take screenshots
+        run: PW=/tmp/pw/node_modules/playwright node scripts/design_shots.js . shots
+      - uses: actions/upload-artifact@v4
+        with:
+          name: design-shots
+          path: shots
