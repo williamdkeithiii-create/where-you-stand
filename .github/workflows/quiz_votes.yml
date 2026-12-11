@@ -1,5 +1,8 @@
 name: Quiz votes pull (test branch, read-only)
 on:
+  push:
+    branches: [quiz-neutral]
+    paths: ['scripts/quiz_votes.py', '.github/workflows/quiz_votes.yml']
   workflow_dispatch: {}
 permissions:
   contents: read

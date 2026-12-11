@@ -48,3 +48,4 @@ for m in re.finditer(r'<vote>(.*?)</vote>', menu, re.S):
                     'title': tag(tag(x, 'document'), 'document_title'), 'res': tag(x, 'vote_result_text'), 'v': v}
     print('S', vn, d, yt, nt, out['S'][vn]['q'][:120], '|', out['S'][vn]['title'][:120], file=sys.stderr)
 open('quiz_votes.json', 'w').write(json.dumps(out))
+# run 1
