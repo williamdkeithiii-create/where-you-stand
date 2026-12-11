@@ -15,12 +15,12 @@ url, st, h = get(B + 'public/home')
 print('==', url, st, len(h)); print(h[:800])
 print('ROBOTS', get(B + 'robots.txt')[2][:400])
 seen = {}
-todo = [urllib.parse.urljoin(url, s) for s in re.findall(r'<script[^>]*src="([^"]+)"', h)]
+todo = [urllib.parse.urljoin(B, s) for s in re.findall(r'<script[^>]*src="([^"]+)"', h)]
 while todo and len(seen) < 150:
     su = todo.pop()
     if su in seen or not su.startswith(B): continue
     _, st2, js = get(su); seen[su] = js
-    todo += [urllib.parse.urljoin(su, x) for x in set(re.findall(r'["\']((?:\./)?(?:chunk-[A-Za-z0-9]+|[0-9a-z\-]+\.[0-9a-f]{8,}(?:\.chunk)?)\.js)["\']', js))]
+    todo += [urllib.parse.urljoin(B, x) for x in set(re.findall(r'["\']((?:\./)?(?:chunk-[A-Za-z0-9]+|[0-9a-z\-]+\.[0-9a-f]{8,}(?:\.chunk)?)\.js)["\']', js))]
 print('NSCRIPTS', len(seen), [(k, len(v)) for k, v in seen.items()])
 for su, js in seen.items():
     for m in re.finditer(r'(apiUrl|baseUrl|BaseUrl|webApiUrl|apiEndpoint|ApiUrl)\s*[:=]\s*["\'][^"\']+["\']', js): print('ENV', su, m.group(0))
