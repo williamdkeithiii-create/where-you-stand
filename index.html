@@ -1056,20 +1056,20 @@ const ISSUES = [
   {k:'health', n:'Health care', s:'Extend the extra federal help that lowers Affordable Care Act premiums.', w:['Keeps coverage within reach for millions who buy their own insurance.','Costs taxpayers billions and does not fix high health care prices.']},
   {k:'tariffs', n:'Tariffs', s:'Require a vote of Congress before the president can put new tariffs on imports.', w:['The Constitution gives Congress the power over taxes and trade.','The president needs tariffs as a fast tool in trade talks.']},
   {k:'housing', n:'Housing', s:'Speed up home building by easing federal rules on zoning, building design and environmental reviews.', w:['More homes could bring down rents and prices.','Could weaken fire-safety and environmental protections.']},
+  {k:'energy', n:'Clean energy', s:'Keep federal tax credits for clean energy and electric vehicles.', w:['Cuts the pollution that warms the planet and brings factory jobs to the U.S.','Costs taxpayers hundreds of billions and lets Washington pick winners.']},
   {k:'permits', n:'Energy permits', s:'Speed up federal permits for power plants, power lines and pipelines, and make data centers pay for the power they use.', w:['More power on the grid could lower electric bills.','Could weaken environmental protections and limits the public\u2019s chance to challenge projects in court.']},
   {k:'immigration', n:'Immigration', s:'Give ICE and the Border Patrol about $70 billion over the next three years.', w:['Steady funding for border security and for removing people who are in the U.S. without legal status.','Adds billions with no new rules on masks, ID badges or warrants for agents.']},
   {k:'warpowers', n:'Iran war', s:'Pull U.S. forces out of the fight with Iran unless Congress votes to approve it.', w:['The Constitution gives Congress the power to decide on war.','Ties the president\u2019s hands while U.S. troops and allies are under threat.']},
   {k:'stocks', n:'Stock trading', s:'Ban members of Congress, the president and federal judges from trading stocks, while letting them keep stocks they already own.', w:['Stops officials from trading on inside information.','Does not go far enough: officials keep the stocks they already own, so conflicts remain.']},
   {k:'taxes', n:'Taxes', s:'Make the 2017 income tax cuts permanent.', w:['Keeps tax rates from going back up on most families and businesses.','Adds trillions to the national debt, and the biggest savings go to high earners.']},
-  {k:'israel', n:'Israel aid', s:'Keep U.S. military aid and arms sales to Israel.', w:['Backs a close ally and its missile defense.','Aid should be limited or tied to how the war in Gaza is fought.']},
-  {k:'spending', n:'Spending', s:'Cancel $9 billion Congress already approved for foreign aid and public broadcasting.', w:['Cuts spending that taxpayers should not have to cover.','Takes back money Congress already promised to programs people rely on.']}
+  {k:'israel', n:'Israel aid', s:'Keep U.S. military aid and arms sales to Israel.', w:['Backs a close ally and its missile defense.','Aid should be limited or tied to how the war in Gaza is fought.']}
 ];
-/* Quiz cut to 10 (Dec 2026) and matched to the topics trending now: guns, school scholarships, clean-energy credits, crypto and the shutdown deal retired */
-const RETIRED_ISSUES=['police','wage','homelessness','limits','crypto','funding','energy','guns','school'];
+/* Quiz cut to 10 (Dec 2026) and matched to the topics trending now: guns, school scholarships, the $9B spending cut, crypto and the shutdown deal retired */
+const RETIRED_ISSUES=['police','wage','homelessness','limits','crypto','funding','spending','guns','school'];
 const LABELS = ['Strongly disagree','Disagree','Neutral','Agree','Strongly agree'];
 const SIDES=i=>i&&i.w?'Supporters say: '+i.w[0]+'\nOpponents say: '+i.w[1]:'';
 const SHORT = ['−−','−','0','+','++'];
-const SAMPLE = {taxes:-1,health:1,immigration:1,israel:0,warpowers:1,housing:2,permits:1,stocks:2,spending:-1,tariffs:2};
+const SAMPLE = {taxes:-1,health:1,immigration:1,israel:0,warpowers:1,housing:2,energy:1,permits:1,stocks:2,tariffs:2};
 let answers = {}; ISSUES.forEach(i=>answers[i.k]=null); let weights = {}; ISSUES.forEach(i=>weights[i.k]=1);
 let isSample = false;
 try{const s=JSON.parse(localStorage.getItem('wys2')||'null'); if(s&&!s.sample){answers=s.a;weights=s.w;}}catch(e){}
