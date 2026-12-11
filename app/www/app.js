@@ -92,11 +92,14 @@
     var facts = [];
     if (G && G.m != null) facts.push('Missed ' + G.m + '% of votes');
     if (G && G.lg) facts.push('Lawmaking: ' + G.lg + ' expectations');
+    if (G && G.f != null) facts.push('Funding: ' + G.f + ' of 100');
     if (!G) facts.push(TER[(m.g || '').slice(0, 2)] ? 'Delegates can\'t vote on final passage, so there is no record grade.' : 'Not enough record yet for a grade.');
     var who = [PARTY[m.p] || m.p, office(m), m.y ? m.y + (m.since ? ' since ' + m.since : '') : ''].filter(Boolean).join(' · ');
     var tel = m.ph ? m.ph.replace(/[^0-9]/g, '') : '';
+    /* official portrait from the site (same file the full site shows); removed if it can't load, e.g. offline */
+    var pic = /^[A-Z]\d{6}$/.test(k) ? '<img class="pic" src="' + SITE + '/ph/' + k + '.webp" alt="" width="56" height="56" loading="lazy" onerror="this.remove()">' : '';
     return '<article class="card" data-k="' + esc(k) + '">' +
-      '<div class="head">' + badge + '<div class="who"><b>' + esc(m.n) + '</b><span>' + esc(who) + '</span></div></div>' +
+      '<div class="head">' + pic + badge + '<div class="who"><b>' + esc(m.n) + '</b><span>' + esc(who) + '</span></div></div>' +
       '<p class="facts">' + esc(facts.join(' · ')) + '</p>' +
       (m.gone ? '<p class="gone">' + esc(m.gone) + '</p>' : '') +
       '<div class="acts">' +
@@ -162,10 +165,10 @@
 
   async function show(z, quiet) {
     var err = $('ziperr'); err.hidden = true;
-    if (!/^\d{5}$/.test(z)) { err.textContent = 'Enter a 5-digit ZIP code.'; err.hidden = false; return; }
+    if (!/^\d{5}$/.test(z)) { err.textContent = 'Enter a 5-digit ZIP code.'; err.hidden = false; if (!quiet) $('reps').innerHTML = ''; return; }
     var X; try { X = await loadZip(); } catch (e) { err.textContent = 'ZIP lookup isn\'t working on this phone. Open the full Where You Stand to pick your district on the map.'; err.hidden = false; return; }
     var h = zipLook(X, z);
-    if (!h) { if (!quiet) { err.textContent = 'No district found for ' + z + '. It may be a PO box or business ZIP. Try your home ZIP.'; err.hidden = false; } return; }
+    if (!h) { if (!quiet) { err.textContent = 'No district found for ' + z + '. It may be a PO box or business ZIP. Try your home ZIP.'; err.hidden = false; $('reps').innerHTML = ''; /* don't leave the last ZIP's reps under the error */ } return; }
     lastZip = z; put(K.zip, z);
     var r = repsFor(h.CD), html = '';
     html += '<h2>' + (r.house.length || r.vac.length ? 'Your House member' : '') + '</h2>';
@@ -183,10 +186,11 @@
   function paintVotes(t) {
     if (!t || !t.rolls || !t.rolls.length) return;
     $('vlist').innerHTML = t.rolls.slice(0, 2).map(function (v) {
-      return '<div class="v"><span class="ch">' + (v.ch === 'S' ? 'SENATE' : 'HOUSE') + ' · ' + esc(v.date || '') + '</span>' +
+      /* each vote opens the live Tally for that chamber (tap a seat there to see how each member voted) */
+      return '<a class="v" href="' + SITE + '/?source=app#congress?ch=' + (v.ch === 'S' ? 'S' : 'H') + '&amp;c=vote" aria-label="Open the live Tally for this vote"><span class="ch">' + (v.ch === 'S' ? 'SENATE' : 'HOUSE') + ' · ' + esc(v.date || '') + '</span>' +
         '<span class="t">' + esc(v.bill ? v.bill + ': ' : '') + esc(v.res || '') + '</span>' +
-        '<span class="y">Yes ' + esc(v.y) + '</span><span class="n">No ' + esc(v.n) + '</span></div>';
-    }).join('');
+        '<span class="y">Yes ' + esc(v.y) + '</span><span class="n">No ' + esc(v.n) + '</span><span class="go">See every seat ›</span></a>';
+    }).join('') + '<a class="btn wide" href="' + SITE + '/?source=app#congress?ch=H">Open the live Tally</a>';
     $('votes').hidden = false;
   }
   async function loadVotes() {
@@ -238,7 +242,18 @@
   }
   document.addEventListener('resume', function () { refreshData().then(function (n) { if (n && lastZip) show(lastZip, true); stamp(); }); loadVotes(); syncTopics(); });
 
+  /* First launch: ask once to take the issue quiz (it runs on the site inside the app). Not asked again after either button. */
+  function quizAsk() {
+    if (get('wysAppQuizAsked')) return;
+    put('wysAppQuizAsked', new Date().toISOString().slice(0, 10));
+    var d = $('quizAsk'); if (!d) return;
+    d.hidden = false; $('quizGo').focus();
+    $('quizLater').onclick = function () { d.hidden = true; };
+    d.addEventListener('keydown', function (e) { if (e.key === 'Escape') d.hidden = true; });
+  }
+
   (async function start() {
+    quizAsk();
     await loadData();
     if (!D) { $('reps').innerHTML = '<p class="note">Couldn\'t load the grades. Check your connection and reopen the app.</p>'; return; }
     stamp();
