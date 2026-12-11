@@ -52,6 +52,7 @@ jobs:
           GSI: ${{ secrets.GOOGLE_SERVICE_INFO_PLIST_B64 }}
         run: |
           if [ -n "$GSI" ]; then echo "$GSI" | base64 --decode > ios/App/App/GoogleService-Info.plist; echo "real Firebase file"
+          elif [ "${{ github.event.inputs.release }}" = "yes" ]; then echo "::error::A release needs the real Firebase file: save GOOGLE_SERVICE_INFO_PLIST_B64 in GitHub secrets"; exit 1
           else cp ios-setup/ci/Dummy-GoogleService-Info.plist ios/App/App/GoogleService-Info.plist; echo "test Firebase file (alerts won't register)"; fi
       - name: Project steps that used to need Xcode (bundle files, push entitlement, version)
         run: |
