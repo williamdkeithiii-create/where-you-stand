@@ -1,46 +1,46 @@
 #!/usr/bin/env python3
-"""Kentucky state campaign money (probe stage): read the structure of the Registry of Election Finance public search
-(https://secure.kentucky.gov/kref/publicsearch/CandidateSearch). Prints page structure only. Exits non-zero.
+"""Kentucky state campaign money (probe stage 3): run one contributions-to-candidates search (page size 10) and print
+the results page structure (headers, counts, links); list the contribution type options and offices for 2026.
+No contributor names printed. Exits non-zero.
 """
+import json
 import re
 import sys
+import time
 import urllib.error
+import urllib.parse
 import urllib.request
 
 UA = 'where-you-stand-data/1.0 (public voter guide; GitHub Actions)'
+K = 'https://secure.kentucky.gov/kref/publicsearch/'
 
 
 def get(u):
+    time.sleep(2)
     try:
-        r = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': UA}), timeout=120)
+        r = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': UA}), timeout=300)
+        print('  ->', r.status, r.headers.get('Content-Type'), r.headers.get('Content-Disposition'))
         return r.read().decode('utf-8', 'replace')
     except urllib.error.HTTPError as e:
-        b = e.read().decode('utf-8', 'replace')
-        print('HTTP', e.code, e.headers.get('Server'), re.findall(r'<title>(.*?)</title>', b, re.S)[:1], ' '.join(re.sub(r'<[^>]+>', ' ', b).split())[:200])
+        print('HTTP', e.code)
         return ''
 
 
-K = 'https://secure.kentucky.gov/kref/publicsearch/'
-js = get(K + 'js/kref.js')
-print('== kref.js', len(js))
-for m in re.findall(r'[^\n]*(?:url|ajax|Export|export|csv|Csv|download|Download|href)[^\n]*', js)[:80]:
-    print('  js:', m.strip()[:220])
-print('election dates:', get(K + 'GetAllElectionDates')[:1500])
-for u in (K + 'AllContributors', K + 'ToCandidateSearch', K + 'OfficeSearch'):
-    h = get(u)
-    print('==', u, len(h))
-    print('forms:', re.findall(r'<form[^>]*>', h)[:6])
-    for t in re.findall(r'<(?:input|button)[^>]*>', h)[:80]:
-        print('input:', t[:200])
-    for sel in re.findall(r'<select([^>]*)>(.*?)</select>', h, re.S)[:20]:
-        opts = re.findall(r'<option[^>]*value="([^"]*)"[^>]*>([^<]*)', sel[1])
-        print('select', sel[0].strip()[:120], len(opts), opts[:40])
-    for m in sorted(set(re.findall(r'(?:href|src|action)\s*=\s*["\']([^"\']+)["\']', h))):
-        if not m.endswith(('.css', '.png', '.gif', '.jpg', '.ico', '.svg')):
-            print('link:', m[:200])
-    for m in sorted(set(re.findall(r'["\'](/kref/[^"\'\s]+)["\']', h)))[:80]:
-        if 'assets' not in m and 'css' not in m:
-            print('path:', m)
-    for m in re.findall(r'<script>(.*?)</script>', h, re.S)[:5]:
-        print('inline script:', ' '.join(m.split())[:1500])
+h = get(K + 'ToCandidateSearch')
+sel = re.search(r'id="ContributionTypes"[^>]*>(.*?)</select>', h, re.S)
+print('contribution types:', re.findall(r'<option[^>]*value="([^"]*)"[^>]*>([^<]*)', sel.group(1)))
+print('election types 11/3/2026:', get(K + 'BallotSearch/GetElectionTypeByDate?' + urllib.parse.urlencode({'electionDate': '11/3/2026'}))[:500])
+for et in ('GENERAL', 'General', 'G'):
+    print('offices', et, get(K + 'GetOfficeByDate_Type?' + urllib.parse.urlencode({'electionDate': '11/3/2026', 'electionType': et}))[:800])
+q = {'ContributionSearchType': 'Candidate', 'MinimalDate': '2025-01-01', 'PageSize': '10', 'PageIndex': '0',
+     'ElectionDate': '01/01/0001'}
+h = get(K + 'ToCandidateSearch?' + urllib.parse.urlencode(q))
+print('bytes', len(h))
+print('headers:', [re.sub(r'<[^>]+>|\s+', ' ', x).strip() for x in re.findall(r'<th[^>]*>(.*?)</th>', h, re.S)][:30])
+print('rows:', len(re.findall(r'<tr', h)))
+for m in re.findall(r'(?i)[^<>]{0,100}(?:records|results|total|export|csv|download|excel|page \d+ of)[^<>]{0,100}', h)[:25]:
+    print('text:', ' '.join(m.split())[:220])
+for m in sorted(set(re.findall(r'(?:href|action|formaction)\s*=\s*["\']([^"\']+)["\']', h))):
+    if 'assets' not in m and not m.endswith(('.css', '.js')):
+        print('link:', m[:250])
 sys.exit(3)
