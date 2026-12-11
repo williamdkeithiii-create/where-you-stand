@@ -102,14 +102,14 @@ try:
         med, mx = statistics.median(allv), max(allv)
         detail = (f"{len(allv)} new votes in 4 days; House typical {fmt(statistics.median(lags['H']) if lags['H'] else None)}, "
                   f"Senate typical {fmt(statistics.median(lags['S']) if lags['S'] else None)}; slowest {fmt(mx)}")
-        log(med <= 0.75 and mx <= 3, 'F1', 'Congress votes reach the site within 45 minutes (typical) and 3 hours (slowest)', detail)
+        log(med <= 0.75 and mx <= 3, 'LF1', 'Congress votes reach the site within 45 minutes (typical) and 3 hours (slowest)', detail)
         summary['vote_lag'] = {'n': len(allv), 'median_h': med, 'max_h': mx,
                                'house_median_h': statistics.median(lags['H']) if lags['H'] else None,
                                'senate_median_h': statistics.median(lags['S']) if lags['S'] else None}
     else:
-        log(False, 'F1', 'Congress votes reach the site quickly', 'no new votes in the last 4 days to measure')
+        log(False, 'LF1', 'Congress votes reach the site quickly', 'no new votes in the last 4 days to measure')
 except Exception as e:
-    log(False, 'F1', 'Congress votes reach the site quickly', 'check crashed: ' + str(e)[:150])
+    log(False, 'LF1', 'Congress votes reach the site quickly', 'check crashed: ' + str(e)[:150])
 
 # ---------- F2: are we behind the official sources right now? ----------
 try:
@@ -129,17 +129,17 @@ try:
     menu = get(f'https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_{cong}_{sess}.xml')
     nums = [int(n) for n in re.findall(r'<vote_number>(\d+)</vote_number>', menu)]
     if nums and max(nums) > smax: behind.append(f'Senate roll {max(nums)} (we have {smax})')
-    log(not behind, 'F2', 'Site has the newest official House and Senate votes right now',
+    log(not behind, 'LF2', 'Site has the newest official House and Senate votes right now',
         ('missing: ' + ', '.join(behind)) if behind else f'House {hmax}, Senate {smax} are the newest')
     summary['behind_now'] = behind
 except Exception as e:
-    print('  info  F2 skipped, official sites unreachable here: ' + str(e)[:80], flush=True)
+    print('  info  LF2 skipped, official sites unreachable here: ' + str(e)[:80], flush=True)
 
 # ---------- F3..F8: how often each feed changes ----------
 summary['feeds'] = [
-    cadence('Headlines and social posts (hourly update)', 'F4', commits(7, grep='^Hourly update'), 1),
-    cadence('Campaign money', 'F6', commits(7, grep='^Campaign money'), 24),
-    cadence('State lawmaker headlines (data/state.json)', 'F7', commits(7, 'data/state.json'), 8),
+    cadence('Headlines and social posts (hourly update)', 'LF4', commits(7, grep='^Hourly update'), 1),
+    cadence('Campaign money', 'LF6', commits(7, grep='^Campaign money'), 24),
+    cadence('State lawmaker headlines (data/state.json)', 'LF7', commits(7, 'data/state.json'), 8),
 ]
 # Feeds that are weekly or slower by design (reported, not failed)
 slow = []
@@ -165,19 +165,19 @@ try:
                 except ValueError: pass
     newest = max(dates) if dates else None
     days = (NOW.astimezone(ET).date() - newest).days if newest else None
-    log(days is not None and days <= 1, 'F8', 'Newest state headline is from today or yesterday', f'newest {newest}, {len(dates)} dated headlines')
+    log(days is not None and days <= 1, 'LF8', 'Newest state headline is from today or yesterday', f'newest {newest}, {len(dates)} dated headlines')
 except Exception as e:
-    log(False, 'F8', 'Newest state headline is from today or yesterday', str(e)[:120])
+    log(False, 'LF8', 'Newest state headline is from today or yesterday', str(e)[:120])
 
 # ---------- F9..F10: the phone app ----------
 if APP_JS and os.path.exists(APP_JS):
     js = open(APP_JS).read()
     live = 'data/app.json' in js and 'data/tally.json' in js
-    log(live, 'F9', 'Phone app reads the same live files as the site (app.json, tally.json)', '' if live else 'app does not read both live files')
+    log(live, 'LF9', 'Phone app reads the same live files as the site (app.json, tally.json)', '' if live else 'app does not read both live files')
     interval = re.search(r'setInterval\([^)]*(refreshData|loadVotes)', js) is not None
     resume = "addEventListener('resume'" in js
     pushes = 'send_vote_alerts' in git('show', 'HEAD:.github/workflows/votes.yml')
-    log(interval, 'F10', 'Phone app picks up new data while it stays open',
+    log(interval, 'LF10', 'Phone app picks up new data while it stays open',
         ('refreshes on a timer' if interval else 'refreshes only on launch and when brought back' + (' (resume)' if resume else '')) +
         ('; vote alerts are pushed after each vote check' if pushes else ''))
     summary['app'] = {'reads_live_files': live, 'timer_refresh': interval, 'resume_refresh': resume, 'vote_push_alerts': pushes}
@@ -201,8 +201,8 @@ def runs_ok(cid, wf, label, need, max_gap_h):
     except Exception as e:
         print(f'  info  {cid} skipped: ' + str(e)[:100], flush=True)
 
-runs_ok('F3', 'update.yml', 'Hourly update (headlines, social posts, app file)', 20, 2)
-runs_ok('F11', 'votes.yml', 'Vote checks', 48, 1)
+runs_ok('LF3', 'update.yml', 'Hourly update (headlines, social posts, app file)', 20, 2)
+runs_ok('LF11', 'votes.yml', 'Vote checks', 48, 1)
 
 p = sum(1 for r in res if r['ok'])
 print(f'FRESHNESS RESULT {p} of {len(res)}', flush=True)
