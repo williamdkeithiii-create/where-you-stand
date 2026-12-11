@@ -4,8 +4,8 @@
 Source: Kentucky Registry of Election Finance (KREF) public search, https://secure.kentucky.gov/kref/publicsearch/
 For each election (2026 primary and general; 2027 statewide primary; 2028 if listed) and each state office on that
 ballot, the script downloads the search site's own CSV export ("ExportContributors") of contributions to candidates,
-then totals them per candidate. Loans, loan repayments, interest, carry-forward balances and debt assumptions are
-left out. Contributor person names are never written: top_groups lists only organization names (From Organization
+then totals them per candidate. Loans, loan repayments, account transfers, interest, carry-forward balances and debt
+assumptions are left out. Contributor person names are never written: top_groups lists only organization names (From Organization
 Name), filtered by the privacy check.
 Run: python3 -I scripts/money/ky.py <repo root>
 """
@@ -48,7 +48,7 @@ TYPE_MAP = {
 }
 SKIP_TYPES = {'BALANCE_CARRYFORWARD', 'INTEREST', 'CANDIDATE_DEBT_ASSUMPTION', 'ECF_TRANSFER', 'GENERAL_FUNDS',
               'INCOME_TAX_CHECKOFF'}
-SKIP_MODES = {'LOAN', 'LOAN_REPAYMENT'}
+SKIP_MODES = {'LOAN', 'LOAN_REPAYMENT', 'TRANSFER'}  # transfers move money between the candidate's own accounts
 MAX_REQ = 120
 nreq = 0
 
@@ -146,8 +146,6 @@ def main(root):
             bucket = TYPE_MAP.get(ctype, 'other')
             if bucket == 'individuals' and clast and clast == key[0] and cfirst and cfirst[:3] == key[1][:3]:
                 bucket = 'self'
-            if mode == 'TRANSFER' and (not org and clast == key[0]):
-                continue  # transfer from the candidate's own account/committee
             f = filers.setdefault(key, {'cand': (first + ' ' + last).strip().title(), 'office': office,
                                         'district': dist, 'n': 0, 'total': 0.0,
                                         'by_type': dict.fromkeys(('individuals', 'pacs_orgs', 'party', 'self', 'other'), 0.0),
@@ -179,8 +177,8 @@ def main(root):
         'src': SRC, 'through': through.isoformat() if through else None, 'cycle_from': CYCLE.isoformat(),
         'notes': ('Contributions to candidates for State Representative, State Senator and the statewide offices on the '
                   '2026-2028 ballots, as reported to KREF, received on or after 2025-01-01. Primary and general '
-                  'election accounts are added together. Loans, loan repayments, interest, carried-forward balances '
-                  'and debt assumptions are excluded. Unitemized, anonymous and cash receipts count as other. Party '
+                  'election accounts are added together. Loans, loan repayments, transfers between accounts, interest, '
+                  'carried-forward balances and debt assumptions are excluded. Unitemized, anonymous and cash receipts count as other. Party '
                   'and caucus committees count as party. Party affiliation is not in the export.'),
         'filers': out,
     }
