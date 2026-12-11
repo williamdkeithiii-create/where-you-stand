@@ -22,7 +22,7 @@ const srv = http.createServer((req, rsp) => {
     ['app-phone', '/app/www/index.html', 430, 932, true],
   ];
   for (const [name, url, w, h, full] of jobs) {
-    const ctx = await b.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: 2 });
+    const ctx = await b.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: full ? 1 : 2 });
     const p = await ctx.newPage(); const errs = [];
     p.on('pageerror', e => errs.push(String(e).slice(0, 160)));
     try {

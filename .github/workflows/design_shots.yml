@@ -3,10 +3,11 @@ name: Design screenshots (test branch)
 on:
   push:
     branches: [lit-seat-design]
+    paths-ignore: ['design-shots/**']
   workflow_dispatch: {}
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   shots:
@@ -21,7 +22,8 @@ jobs:
         run: mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm i -s playwright@1.49.1 && npx playwright install --with-deps chromium
       - name: Take screenshots
         run: PW=/tmp/pw/node_modules/playwright node scripts/design_shots.js . shots
-      - uses: actions/upload-artifact@v4
-        with:
-          name: design-shots
-          path: shots
+      - name: Save the screenshots on this test branch (folder design-shots)
+        run: |
+          rm -rf design-shots && mv shots design-shots
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add design-shots && git commit -q -m "Design screenshots" && git push -q origin HEAD:lit-seat-design || echo "nothing to save"
