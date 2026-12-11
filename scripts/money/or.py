@@ -137,15 +137,17 @@ def search(start, end, ctype='', amt=None):
         form['cneSearchTranAmountFrom'], form['cneSearchTranAmountTo'] = amt
     form.update(_tok)
     h = req(_action, form).decode('utf-8', 'replace')
-    m = re.search(r'([\d,]+) records found', h)
+    t = ' '.join(re.sub(r'<[^>]+>', ' ', h).replace('&nbsp;', ' ').split())
+    m = re.search(r'([\d,]+) records? found', t, re.I)
     if m:
         return int(m.group(1).replace(',', ''))
-    if re.search(r'no records|0 records', h, re.I):
+    if re.search(r'\bno (?:records|transactions|results)\b', t, re.I):
         return 0
     if 'csrfInvalid' in h or 'orestarStart' in h:
         print('  token refused; fetching a new one', flush=True)
         fetch_token(TX_PAGE)
         return search(start, end, ctype, amt)
+    print('  no record count; page text near "found":', [x[:160] for x in re.findall(r'.{0,80}(?:found|no ).{0,80}', t, re.I)][:4])
     raise SystemExit('search returned no record count')
 
 
@@ -277,8 +279,8 @@ def main():
     cmtes = committees()
     print('candidate committees found:', len(cmtes), Counter(c['office'] for c in cmtes.values()))
     by_cand = defaultdict(set)
-    for cid, c in cmtes.items():
-        by_cand[norm(c['cand'])].add(cid)
+    for k, c in cmtes.items():
+        by_cand[norm(c['cand'])].add(k)
 
     rows = pull(CYCLE_FROM, today, '', 'all contributions')
     typed = {}
