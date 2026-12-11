@@ -38,6 +38,13 @@ def toks(name):
 
 
 def looks_personal(name):
+    parts = [x for x in re.split(r'/|\bC/O\b|\bATTN:?', name or '', flags=re.I) if x.strip()]
+    if len(parts) > 1:
+        return any(_looks_personal(x) for x in parts)
+    return _looks_personal(name)
+
+
+def _looks_personal(name):
     t = toks(name)
     if not t:
         return True

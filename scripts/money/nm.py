@@ -74,6 +74,13 @@ def toks(name):
 
 
 def looks_personal(name):
+    parts = [x for x in re.split(r'/|\bC/O\b|\bATTN:?', name or '', flags=re.I) if x.strip()]
+    if len(parts) > 1:
+        return any(_looks_personal(x) for x in parts)
+    return _looks_personal(name)
+
+
+def _looks_personal(name):
     t = toks(name)
     if not t:
         return True
@@ -228,14 +235,13 @@ def main():
                     kind = 'self' if is_self else 'individuals'
                 elif code == 'Candidate/Officeholder':
                     kind = 'self' if (is_self or norm(last).split()[-1:] == [ck[0]]) else 'other'
-                elif code in ('Political Committee', 'Candidate'):
-                    who = last if not first else (first + ' ' + last)
+                elif code in ('Political Committee', 'Candidate', 'Other (e.g. business entity)',
+                              'Lobbying Organization', 'Organization'):
+                    # The org name is in Last Name; First Name, when present, is a contact
+                    # person or a candidate's own name, so it is never used in a group name.
+                    who = last
                     kind = 'party' if PARTY_RE.search(who) else 'pacs_orgs'
-                    group = who
-                elif code in ('Other (e.g. business entity)', 'Lobbying Organization', 'Organization'):
-                    who = last if not first else (first + ' ' + last)
-                    kind = 'party' if PARTY_RE.search(who) else 'pacs_orgs'
-                    group = who
+                    group = None if (first and code == 'Candidate') else who
                 else:
                     kind = 'other'
                 if group and norm(group) == norm(cname):
