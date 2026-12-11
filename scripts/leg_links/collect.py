@@ -23,7 +23,7 @@ for f in glob.glob(os.path.join(RAW, 'V*.json')):
         res[cid] = dict(page=ok_page, name=name_hit, dist=dist_hit, snip=snip, url=r['url'], status=r.get('status'), final=r.get('final'), err=r.get('error'))
 out = json.load(open(OUT)) if os.path.exists(OUT) else {'links': {}}
 links = out.setdefault('links', {})
-fails, nodist, unchecked = [], [], []
+fails, nodist, unchecked, held = [], [], [], []
 for cid, v in sorted(found.items()):
     key, name = cid.split('|', 1)
     c = res.get(cid)
@@ -31,6 +31,10 @@ for cid, v in sorted(found.items()):
         unchecked.append(cid); continue
     if not (c['page'] and c['name']) or ('page must show the district' in v['how'] and c['dist'] is not True):
         fails.append((cid, c)); continue
+    if v['how'].startswith('surname'):
+        g = res.get(cid + '#given')
+        if not (g and g['page'] and g['dist']):
+            held.append((cid, v['off'], v['u'], 'not checked' if not g else 'page does not show this given name')); continue
     if c['dist'] is False:
         nodist.append((cid, c['url']))
     row = {'n': name, 'u': v['u'], 'src': v['src'], 'how': v['how']}
@@ -40,6 +44,9 @@ for cid, v in sorted(found.items()):
     lst[:] = [x for x in lst if x['n'] != name] + [row]
 json.dump(out, open(OUT, 'w'), indent=0, ensure_ascii=False, sort_keys=True)
 n = sum(len(v) for v in links.values())
+print('held (given name not on the page)', len(held))
+for h in held:
+    print('HELD', *h)
 print('links kept', n, '| checked here', len(res), '| failed', len(fails), '| name ok but district not shown', len(nodist), '| not yet checked', len(unchecked))
 print('by state', dict(sorted(collections.Counter(k[1:3] for k, v in links.items() for _ in v).items())))
 for cid, c in fails:

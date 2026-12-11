@@ -39,7 +39,11 @@ for k, v in cands.items():
     if key[1:3] not in states:
         continue
     byurl.setdefault(v['u'], []).append([k, lasts(name, v.get('off')), dre(key)])
-SPA = ('legislators.legmt.gov', 'sdlegislature.gov', 'wyoleg.gov')
+    if v['how'].startswith('surname'):
+        # the official list has a different given name: the member's own page must also show the given name this site uses
+        g = fold(re.sub(r',?\s+(jr|sr|ii|iii|iv)\.?$', '', name.strip(), flags=re.I)).split()[0].strip('.,')
+        byurl[v['u']].append([k + '#given', [], r'\b' + re.escape(g) + r'\b'])
+SPA = ('legislators.legmt.gov', 'sdlegislature.gov', 'wyoleg.gov', 'www.legis.ga.gov')
 ROSTER = ('https://www.house.mi.gov/AllRepresentatives',)  # member lists: names can sit in collapsed rows, so the whole page text is read
 T = [dict({'id': 'V%s%04d' % (states[0], i), 'url': u, 'checks': c}, **({'wait': 5000} if any(x in u for x in SPA) else {'fast': 1}), **({'full': 1} if u in ROSTER else {})) for i, (u, c) in enumerate(sorted(byurl.items()))]
 json.dump(T, open(out, 'w'), indent=0, ensure_ascii=False)
