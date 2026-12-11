@@ -176,7 +176,14 @@ def state_local(html):
 
     cities = []
     for c in parse_literal(html, 'const CITIES='):
-        o = {'c': c['city'], 'st': c['st'], 'm': c.get('mayor') or ''}
+        m = c.get('mayor') or ''
+        if c.get('next') and c.get('nextFrom'):
+            import datetime as _dt
+            if _dt.date.today().isoformat() >= c['nextFrom']:
+                m = c['next']
+        o = {'c': c['city'], 'st': c['st'], 'm': m}
+        if c.get('next') and m != c.get('next'):
+            o['next'] = {'n': c['next'], 'from': c['nextFrom']}
         if c.get('councilUrl', '').startswith('https://'):
             o['u'] = c['councilUrl']
         gr = ok_grade(city_gr.get(c['city'] + '|' + c['st']))
