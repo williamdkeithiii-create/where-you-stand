@@ -12,7 +12,7 @@ import re
 import sys
 
 ORG_WORDS = set('''
-PAC PACS COMMITTEE COMMITTEES CMTE COMM INC INCORPORATED CORP CORPORATION COMPANY COMPANIES CO LTD LP LLP
+PAC PACS COMMITTEE COMMITTEES CMTE COMM CORPORATION COMPANY COMPANIES
 ASSOCIATION ASSOCIATIONS ASSOC ASSN UNION UNIONS LOCAL PARTY FUND FUNDS COUNCIL FEDERATION BROTHERHOOD SOCIETY
 CLUB GROUP PARTNERS PARTNERSHIP HOLDINGS ENTERPRISES SERVICES SERVICE FOUNDATION ALLIANCE COALITION LEAGUE
 INSTITUTE BANK BANCORP BANCSHARES CREDIT ORGANIZATION CAUCUS VICTORY FRIENDS CITIZENS DEMOCRATIC DEMOCRATS
@@ -32,8 +32,9 @@ WOMEN VOTERS VOTE PEOPLE MAJORITY SENATE HOUSE ASSEMBLY LEGISLATIVE TRUST BUSINE
 AGRICULTURE AGRICULTURAL AG BANKERS CPAS ACCOUNTANTS NEBRASKA KANSAS OKLAHOMA IOWA MISSOURI ARKANSAS
 NEBRASKANS KANSANS OKLAHOMANS IOWANS MISSOURIANS ARKANSANS OMAHA LINCOLN WICHITA TULSA DES MOINES KANSAS CITY
 LOUIS LITTLE ROCK CORPORATE TRADE MANUFACTURERS PRODUCERS GROWERS LIVESTOCK DAIRY PORK CORN SOYBEAN ETHANOL
+FOODS FOOD GAMING ADVOCATES PARENTHOOD ORDER LODGE AFSCME IAFF NEA AFT DBA AFFILIATES
 '''.split())
-PRACTICE = {'PA', 'PC', 'PLLC', 'LLC', 'MD', 'DDS', 'DMD', 'DO', 'CPA', 'ESQ', 'JD', 'OD', 'DVM', 'PHD', 'RN',
+PRACTICE = {'PA', 'PC', 'PLLC', 'LLC', 'INC', 'INCORPORATED', 'CORP', 'CO', 'LTD', 'LP', 'LLP', 'MD', 'DDS', 'DMD', 'DO', 'CPA', 'ESQ', 'JD', 'OD', 'DVM', 'PHD', 'RN',
             'CHTD', 'CHARTERED', 'PROF', 'PROFESSIONAL', 'LAW', 'OFFICE', 'OFFICES', 'OF', 'ATTORNEY', 'AT', 'THE'}
 TRUST_PERSONAL = re.compile(r'\b(REVOCABLE|IRREVOCABLE|LIVING|FAMILY|TRUSTEE|TTEE|ESTATE OF|DECLARATION)\b')
 SUFFIX = {'JR', 'SR', 'II', 'III', 'IV'}
@@ -50,7 +51,8 @@ def person_like(name):
     if not raw:
         return True
     up = raw.upper()
-    if re.match(r"^[A-Za-z'\-]+,\s*[A-Za-z]", raw) and not set(_toks(raw)) & (ORG_WORDS - {'TRUST'}):
+    m = re.match(r"^[A-Za-z'\-]+,\s*([A-Za-z]+)", raw)
+    if m and m.group(1).upper() not in PRACTICE and not set(_toks(raw)) & (ORG_WORDS - {'TRUST'}):
         return True                                   # "Last, First"
     t = _toks(raw)
     if 'TRUST' in t or 'TRUSTS' in t:
@@ -64,7 +66,7 @@ def person_like(name):
     if set(core) & ORG_WORDS:
         return False
     sfx = [x for x in t if x in PRACTICE]
-    personal_sfx = [x for x in sfx if x not in ('LLC', 'THE', 'OF')]
+    personal_sfx = [x for x in sfx if x not in ('LLC', 'INC', 'INCORPORATED', 'CORP', 'CO', 'LP', 'LLP', 'THE', 'OF')]
     if sfx and 2 <= len(core) <= 3 or personal_sfx and len(core) == 1:
         return True                                   # one-person practice: "<Person> P.A./LLC/MD"
     if 2 <= len(core) <= 3 and all(x.isalpha() for x in core):

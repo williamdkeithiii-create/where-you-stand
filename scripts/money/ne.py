@@ -57,6 +57,22 @@ EXCLUDE_TYPE = re.compile(r'LOAN|REFUND|PLEDGE MADE|^PLEDGE$|DEBT FORGIVENESS|FO
 OTHER_FUNDS_KEEP = re.compile(r'ANONYMOUS|UNKNOWN', re.I)
 PARTY_RE = re.compile(r'\b(PARTY|DEMOCRATIC|DEMOCRATS|REPUBLICAN|REPUBLICANS|GOP|LIBERTARIAN|LEGAL MARIJUANA NOW)\b', re.I)
 SUFFIX = ('JR', 'SR', 'II', 'III', 'IV', 'V')
+NICK_GROUPS = ['MIKE MICHAEL MICK', 'BOB ROB ROBERT BOBBY ROBBIE', 'JIM JAMES JIMMY', 'JOE JOSEPH JOEY',
+               'TOM THOMAS TOMMY', 'BILL WILLIAM WILL BILLY', 'DAN DANIEL DANNY', 'DAVE DAVID', 'STEVE STEVEN STEPHEN',
+               'TONY ANTHONY', 'BEN BENJAMIN', 'RICK RICHARD RICH DICK', 'CHRIS CHRISTOPHER CHRISTINE CHRISTINA',
+               'KATHY KATHLEEN KATHERINE KATE KATIE', 'BRAD BRADLEY', 'TIM TIMOTHY', 'GREG GREGORY', 'JEFF JEFFREY',
+               'MATT MATTHEW', 'PAT PATRICK PATRICIA', 'SAM SAMUEL SAMANTHA', 'NATE NATHAN NATHANIEL', 'ED EDWARD',
+               'JOHN JACK JOHNNY', 'TERRY TERRELL TERRENCE', 'MERV MERVIN', 'ROB ROBERT', 'WOODY WOODROW',
+               'BEAU BEAUREGARD', 'FRED FREDERICK', 'RON RONALD', 'DON DONALD', 'KEN KENNETH', 'LARRY LAWRENCE',
+               'JERRY GERALD', 'TED THEODORE', 'ANDY ANDREW', 'ALEX ALEXANDER ALEXANDRA', 'NICK NICHOLAS',
+               'JON JONATHAN', 'LIZ ELIZABETH BETH', 'SUE SUSAN SUZANNE', 'DEB DEBRA DEBORAH DEBBIE', 'CINDY CYNTHIA',
+               'MEG MEGAN', 'JESS JESSICA', 'MANDY AMANDA', 'BECKY REBECCA', 'VICKI VICTORIA', 'DANI DANIELLE']
+NICK = {}
+for _g in NICK_GROUPS:
+    for _n in _g.split():
+        NICK.setdefault(_n, set()).update(_g.split())
+PARTY_WORDS = {'REPUBLICAN': 'Republican', 'DEMOCRATIC': 'Democratic', 'LIBERTARIAN': 'Libertarian',
+               'NONPARTISAN': 'Nonpartisan'}
 
 csv.field_size_limit(1 << 30)
 
@@ -101,7 +117,10 @@ def given_names(n):
     nick = set()
     for q, p in re.findall(r'"([^"]*)"|\(([^)]*)\)', n or ''):
         nick |= set(norm(q or p).split())
-    return {x for x in t[:-1] if len(x) > 1} | nick, (t[-1] if t else '')
+    g = {x for x in t[:-1] if len(x) > 1} | nick
+    for x in list(g):
+        g |= NICK.get(x, set())
+    return g, (t[-1] if t else '')
 
 
 def pdate(s):
@@ -157,6 +176,7 @@ def load_filing_list(tmp):
         return []
     out, office, dist = [], None, None
     for line in txt.splitlines():
+        line = re.sub(r'\S+@\S+', ' ', line)
         u = line.upper()
         if re.search(r'UNITED STATES|CONGRESS|GOVERNOR|SECRETARY OF STATE|TREASURER|ATTORNEY GENERAL|AUDITOR|'
                      r'LEGISLATURE|PUBLIC SERVICE|BOARD OF EDUCATION|REGENT|COLLEGE|NATURAL RESOURCES|'
@@ -195,31 +215,31 @@ def load_roster(root):
 
 
 def place(cand, committee, filing, roster):
-    """(office, district, how) for a candidate, or (None, None, None)."""
+    """(office, district, how, party) for a candidate, or (None, None, None, None)."""
     given, last = given_names(cand)
-    f = first_last(cand)[0]
     if last:
-        hits = set()
+        hits, party = set(), set()
         for toks, off, dist in filing:
-            if off and last in toks and (given & set(toks) or (f and any(t[:1] == f[:1] and len(t) > 1 and t != last
-                                                                         for t in toks if t in given | {f}))):
+            if off and last in toks and given & set(toks):
                 hits.add((off, dist))
+                party |= {PARTY_WORDS[t] for t in toks if t in PARTY_WORDS}
         if len(hits) == 1:
             o, d = next(iter(hits))
             if o != 'State Senate' or d:
-                return o, d, 'filing list'
+                p = next(iter(party)) if len(party) == 1 else None
+                return o, d, 'filing list', (None if o == 'State Senate' else p)
         rs = set()
         for nm, d in roster:
             g2, l2 = given_names(nm)
-            if l2 == last and (g2 & given or first_last(nm)[0][:1] == f[:1]):
+            if l2 == last and g2 & given:
                 rs.add(d)
         if len(rs) == 1:
-            return 'State Senate', next(iter(rs)), 'roster'
+            return 'State Senate', next(iter(rs)), 'roster', None
     o = office_of(committee)
     if o:
         m = re.search(r'(?:DISTRICT|LD|DIST)\s*#?\s*0*(\d{1,2})\b', (committee or '').upper())
-        return o, (m.group(1) if m and o == 'State Senate' else None), 'committee name'
-    return None, None, None
+        return o, (m.group(1) if m and o == 'State Senate' else None), 'committee name', None
+    return None, None, None, None
 
 
 def main():
@@ -322,26 +342,33 @@ def main():
     print('other funds types:', ofund.most_common(10))
     print('stats:', dict(stats))
 
-    filers, how, skipped = [], Counter(), Counter()
+    filers, how, skipped, unplaced = [], Counter(), Counter(), []
     for oid, a in agg.items():
         if a['n'] == 0:
             continue
-        off, dist, h = place(a['cand'], a['committee'], filing, roster)
+        off, dist, h, party = place(a['cand'], a['committee'], filing, roster)
         if not off:
             skipped['candidate committees not for state legislative/statewide office (or unplaced)'] += 1
             skipped['  their total'] += round(a['total'])
+            unplaced.append((round(a['total']), a['cand'], a['committee']))
             continue
         how[h] += 1
         top = sorted(a['groups'].items(), key=lambda x: -x[1])[:5]
         filers.append({
             'cand': a['cand'] or None, 'office': off, 'district': dist,
-            'committee': a['committee'], 'committee_id': oid, 'party': None,
+            'committee': a['committee'], 'committee_id': oid, 'party': party,
             'total': round(a['total'], 2), 'n_contrib': a['n'],
             'by_type': {k: round(a['by'].get(k, 0.0), 2) for k in ('individuals', 'pacs_orgs', 'party', 'self', 'other')},
             'top_groups': [{'n': a['gname'][g], 'amt': round(v, 2)} for g, v in top],
             'src': None,
         })
     print('placed by:', dict(how), 'skipped:', dict(skipped))
+    print('largest unplaced candidate committees (local offices are expected here):')
+    for u in sorted(unplaced, reverse=True)[:40]:
+        print('  ', u)
+    for f in filers:
+        if f['office'] == 'State Senate' and not f['district']:
+            print('  senate filer without district:', f['cand'], f['committee'], f['total'])
     filers.sort(key=lambda f: (OFFICE_ORDER.index(f['office']), int(f['district'] or 0), -f['total']))
     out = {
         'st': 'NE', 'source': 'Nebraska Accountability and Disclosure Commission', 'src': PAGE,
