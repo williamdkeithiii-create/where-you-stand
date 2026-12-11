@@ -178,6 +178,7 @@ def main():
     # Pass 1: filer names, categorical columns (no contributor names printed).
     filers = Counter()
     cat = defaultdict(Counter)
+    shape = defaultdict(Counter)
     nrows = 0
     for r in rdr:
         if len(r) != len(hdr):
@@ -192,10 +193,24 @@ def main():
         for c in (c_ctype, c_type, c_office):
             if c:
                 cat[c][d.get(c, '').strip()] += 1
+        if dd and dd >= CYCLE_FROM and c_ctype:
+            # Aggregate shape of each contributor type code (counts only, no names).
+            k = d.get(c_ctype, '').strip()
+            nm = d.get(c_cname, '')
+            shape[k]['rows'] += 1
+            shape[k]['org_word'] += bool(ORG_RE.search(nm))
+            shape[k]['pac'] += bool(re.search(r'\bPAC\b|POLITICAL ACTION', nm, re.I))
+            shape[k]['campaign'] += bool(OWN_RE.search(nm))
+            shape[k]['party'] += bool(PARTY_RE.search(nm))
+            shape[k]['person_like'] += likely_person(nm)
     f.close()
     print('rows:', nrows)
     for c, v in cat.items():
         print('values of', c, v.most_common(40))
+    for k, v in sorted(shape.items(), key=lambda x: -x[1]['rows']):
+        print('contributor type %-4s cycle rows %7d | org word %3d%% | PAC %3d%% | campaign %3d%% | party %3d%% | '
+              'person-like %3d%%' % (k, v['rows'], *(100 * v[x] // max(v['rows'], 1)
+                                     for x in ('org_word', 'pac', 'campaign', 'party', 'person_like'))))
 
     # Match filer records to sitting officials.
     match = {}
