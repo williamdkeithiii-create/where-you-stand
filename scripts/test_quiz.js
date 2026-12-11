@@ -12,7 +12,7 @@ const base = process.argv[2] || 'http://127.0.0.1:8000/';
   ok(n === 10, 'Quiz has 10 questions', n);
   ok(await page.evaluate(() => ISSUES.every(i => i.w && i.w.length === 2 && i.s.length < 150)), 'Every question has both sides and a short statement');
   ok(await page.evaluate(() => ISSUES.every(i => (KEYV[i.k] || []).length > 0)), 'Every question still maps to real roll-call votes');
-  await page.evaluate(() => window.WYS_ME.open(2)); await page.waitForTimeout(400);
+  await page.evaluate(() => { const d = document.getElementById('wysOnb'); if (d) d.hidden = true; window.WYS_ME.open(2); }); await page.waitForTimeout(400);
   const first = await page.evaluate(() => document.querySelector('#wysOnb').innerText);
   ok(/No right or wrong answers/.test(first), 'Question 1 shows the welcome line');
   const seen = [];
