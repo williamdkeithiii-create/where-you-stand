@@ -911,7 +911,7 @@ html.wh-on .wys-me{top:8px;bottom:auto;right:12px;padding:7px 12px;font-size:12p
 .wh-gm{display:inline-block;margin-top:6px;font-size:12.5px;font-weight:800;color:#2a6f55;background:#e3f3ec;border-radius:999px;padding:5px 12px;cursor:pointer}
 .wh-gm:hover,.wh-gm:focus{background:#cdebdd;outline:none}
 .wh-my::after{content:'YOUR GRADE';position:absolute;top:56px;font-family:inherit;font-size:9px;letter-spacing:.1em;color:#6b6a66;font-weight:800;white-space:nowrap}
-.wh-sec{margin:22px 0 10px;font-size:20px;font-weight:900}.wh-st{text-decoration:none}.wh-ext{font-size:12.5px;font-weight:700;text-decoration:underline;margin-top:2px}.wh-snote{font-size:13px;opacity:.75;margin:8px 0 0}.wh-cpick{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:700;margin:0 0 10px}.wh-cpick select{font:inherit;min-height:44px;max-width:320px;padding:0 10px;border-radius:12px}
+.wh-my.soon::after{content:none}.wh-sec{margin:22px 0 10px;font-size:20px;font-weight:900}.wh-st{text-decoration:none}.wh-ext{font-size:12.5px;font-weight:700;text-decoration:underline;margin-top:2px}.wh-snote{font-size:13px;opacity:.75;margin:8px 0 0}.wh-cpick{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:700;margin:0 0 10px}.wh-cpick select{font:inherit;min-height:44px;max-width:320px;padding:0 10px;border-radius:12px}
 .wh-agree{font-size:12.5px;font-weight:800;color:#3d3c38;margin-top:2px}
 .wh-why{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
 .wh-ii{font-size:11px;font-weight:700;padding:2px 7px;border-radius:999px;background:#efece4;color:#6b6a66}
@@ -3611,7 +3611,7 @@ const HOME=(()=>{
   let ZH=null, ZHz='';
   async function loadHit(){ const z=ME.P.zip; if(!z||ZHz===z) return; ZHz=z; ZH=null; try{ ZH=zipLook(await loadZip(),z); }catch(e){ ZH=null; } if(document.documentElement.classList.contains('wh-on')) render(); }
   const LOWN={'06':'Assemblymember','36':'Assemblymember','32':'Assemblymember','55':'Assemblymember','34':'Assemblymember','24':'Delegate','51':'Delegate','54':'Delegate'};
-  const coming=`<span class="wh-my rec none" title="Grade coming">?</span>`;
+  const coming=`<span class="wh-my none soon" title="Grade coming">?</span>`;
   function scard(n,role,u,ul){ const inner=`${coming}<span class="wh-avw"><span class="av">${avIn({name:n},80)}</span></span><b>${esc(n)}</b><em>${esc(role)}</em><span class="wh-agree">Grade coming</span>${u?`<span class="wh-ext">${esc(ul||'Official page')} ↗</span>`:''}`;
     return u?`<a class="wh-rep wh-st" href="${esc(u)}" target="_blank" rel="noopener">${inner}</a>`:`<div class="wh-rep wh-st">${inner}</div>`; }
   function stateHTML(){ const P=ME.P, ab=P.st; if(!ab) return ''; const fips=ID_BY_ABBR[ab]||''; let html=govHTML(), n=0; const seen={};
