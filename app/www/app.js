@@ -93,6 +93,7 @@
     if (G && G.m != null) facts.push('Missed ' + G.m + '% of votes');
     if (G && G.lg) facts.push('Lawmaking: ' + G.lg + ' expectations');
     if (G && G.f != null) facts.push('Funding: ' + G.f + ' of 100');
+    if (!G && m.fs != null) facts.push('Funding: ' + m.fs + ' of 100');
     if (!G) facts.push(TER[(m.g || '').slice(0, 2)] ? 'Delegates can\'t vote on final passage, so there is no record grade.' : 'Not enough record yet for a grade.');
     var who = [PARTY[m.p] || m.p, office(m), m.y ? m.y + (m.since ? ' since ' + m.since : '') : ''].filter(Boolean).join(' · ');
     var tel = m.ph ? m.ph.replace(/[^0-9]/g, '') : '';
