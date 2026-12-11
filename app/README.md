@@ -17,7 +17,17 @@ The app also adds:
 3. Apple: upload your APNs key (Apple Developer → Keys) in Firebase → Cloud Messaging.
 4. Accounts: Apple Developer ($99/year, enrolled on the Current Hue Gmail), Google Play Console ($25 once).
 
-## Build (on the Mac)
+## Build in the cloud (no Mac needed)
+
+GitHub builds and tests the iPhone app on a cloud Mac: `.github/workflows/ios-cloud.yml` (Actions → "iPhone app on a cloud Mac"). Every push to `ios-build` runs it on an iPhone simulator and prints screenshots into the log. To send a build to TestFlight, run it by hand with **release = yes**. That needs these GitHub secrets (Settings → Secrets → Actions):
+
+- `ASC_KEY_ID`, `ASC_ISSUER_ID`, `ASC_KEY_P8_B64`: an App Store Connect API key (App Store Connect → Users and Access → Integrations → Keys); the `.p8` file saved as base64
+- `APPLE_TEAM_ID`: the 10-character team ID (Apple Developer → Membership)
+- `GOOGLE_SERVICE_INFO_PLIST_B64`: the iOS Firebase file, saved as base64
+
+The test run uses a stand-in Firebase file (`ios-setup/ci/`); a release stops if the real one is missing. The home-screen widget still needs Xcode and moves to version 1.1. Nothing in this repo needs to live only on one computer.
+
+## Build on a Mac (optional)
 
 ```
 cd ~/where-you-stand/app
