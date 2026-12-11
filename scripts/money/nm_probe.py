@@ -1,27 +1,41 @@
 #!/usr/bin/env python3
-"""Probe the New Mexico CFIS public Data Download page (structure only). Prints no transaction rows."""
-import json, re, urllib.request
+"""Probe the New Mexico CFIS Data Download CSV layout. Prints column names and category counts only, never donor names."""
+import csv, io, re, tempfile, os, urllib.request
+from collections import Counter
+csv.field_size_limit(1 << 30)
 UA = 'where-you-stand-data/1.0 (public voter guide; GitHub Actions)'
 BASE = 'https://login.cfis.sos.state.nm.us/'
-def get(u, n=None):
-    r = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': UA, 'Accept': 'application/json, text/plain, */*'}), timeout=120)
-    b = r.read(n) if n else r.read()
-    return r.status, dict(r.headers), b.decode('utf-8', 'replace')
-st, hd, p = get(BASE + 'modules/partials/public/dataDownload.html')
-print('partial', st, len(p)); print(re.sub(r'\n\s*\n', '\n', p)[:12000])
-st, hd, js = get(BASE + 'build/gcrControllers.js?version=20261201.1')
-for m in re.finditer(r'dataDownloadController', js):
-    print('--- controller at', m.start()); print(js[m.start()-100:m.start()+7000])
-    break
-st, hd, cj = get(BASE + 'build/cfis.js?version=20261201.1')
-i = cj.find('serviceUrl')
-for m in list(re.finditer(r'serviceUrl\s*=', cj))[:5]:
-    print('serviceUrl def:', cj[m.start()-200:m.start()+200].replace('\n', ' '))
-for path in ['api/DataDownload/GetCheckDatadownload?pageNumber=1&pageSize=50&sortDir=desc&sortedBy=',
-             'api///DataDownload/GetCheckDatadownload?pageNumber=1&pageSize=50&sortDir=desc&sortedBy=']:
+tmp = tempfile.mkdtemp()
+p = os.path.join(tmp, 'c.csv')
+for pre in ('api/', 'api///'):
+    u = BASE + pre + 'DataDownload/GetCSVDownloadReport?year=2025&transactionType=CON&reportFormat=csv&fileName=CON_2025.csv'
     try:
-        st, hd, t = get(BASE + path)
-        print('LIST', path, st, hd.get('Content-Type'), len(t)); print(t[:6000])
+        r = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': UA}), timeout=600)
+        print(pre, r.status, dict(r.headers))
+        with open(p, 'wb') as f:
+            f.write(r.read())
         break
     except Exception as e:
-        print('LIST fail', path, e)
+        print('fail', pre, e)
+print('bytes', os.path.getsize(p))
+with open(p, 'rb') as f:
+    print('first bytes', f.read(3))
+SKIP = re.compile(r'name|address|street|city|zip|employer|occupation|description|memo|purpose|first|last|middle|suffix|prefix', re.I)
+OK = re.compile(r'committee name|candidate name|filer name|office|district|party', re.I)
+with open(p, encoding='utf-8-sig', errors='replace', newline='') as f:
+    rd = csv.reader(f)
+    hdr = next(rd)
+    print('columns', len(hdr), hdr)
+    cnt = [Counter() for _ in hdr]
+    n = 0
+    for r in rd:
+        n += 1
+        for i, v in enumerate(r[:len(hdr)]):
+            cnt[i][v] += 1
+print('rows', n)
+for h, c in zip(hdr, cnt):
+    allow = (not SKIP.search(h)) or (OK.search(h) and not re.search(r'contrib|donor|payee|lender|individual', h, re.I))
+    if allow:
+        print('COL', h, 'distinct', len(c), c.most_common(25) if len(c) < 5000 or re.search('office|type|district|party', h, re.I) else '(many)')
+    else:
+        print('COL', h, 'distinct', len(c), '(hidden)')
