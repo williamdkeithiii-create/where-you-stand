@@ -85,6 +85,8 @@ print('EXPORT', r.geturl().split('?')[0], r.headers.get('Content-Type'), r.heade
 txt = data.decode('utf-8', 'replace')
 m = re.search(r"var txtPage= '([^']+)'", txt)
 dl = m.group(1)
+# The export link names the bare host over http, which answers 522 (origin unreachable); the same path on the site's own www host.
+dl = re.sub(r'^https?://(www\.)?ricampaignfinance\.com', 'https://www.ricampaignfinance.com', dl)
 print('DOWNLOAD host/path', dl.split('?')[0])
 time.sleep(2)
 r = op.open(urllib.request.Request(dl, headers={'User-Agent': UA}), timeout=120)
