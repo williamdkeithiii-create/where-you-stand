@@ -21,5 +21,33 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Probe SEEC files (code columns only)
-        run: python3 -I scripts/money/probe_ct.py
+      - name: Build Connecticut money file from official state files
+        run: python3 -I scripts/money/ct.py .
+      - name: Privacy check (fails without committing if a top group looks like a person)
+        run: python3 -I scripts/money/privacy_check.py data/state_money/CT.json
+      - name: Summary (no individual names)
+        run: |
+          python3 -I - <<'PY'
+          import json
+          from collections import Counter
+          d = json.load(open('data/state_money/CT.json'))
+          f = d['filers']
+          print('through', d['through'], 'filers', len(f), 'total', round(sum(x['total'] for x in f), 2))
+          print(Counter(x['office'] for x in f))
+          print('party', Counter(x['party'] for x in f))
+          print('legislative filers with district', sum(1 for x in f if x['district']))
+          for x in sorted(f, key=lambda x: -x['total'])[:10]:
+              print(x['office'], x['district'], x['cand'], x['total'], x['n_contrib'])
+          for x in f:
+              if x['office'] not in ('State Senate', 'State House'):
+                  print('statewide:', x['office'], x['cand'], x['committee'], x['party'], x['total'])
+          PY
+      - name: Save changes
+        run: |
+          git config user.name "where-you-stand-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/state_money/CT.json
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -q -m "State money CT $(date -u +%Y-%m-%d) [skip ci]"
+          for i in 1 2 3 4 5; do git pull -q --rebase --autostash origin money-ct && git push -q origin HEAD:money-ct && exit 0; sleep $((i*7)); done
+          exit 1
