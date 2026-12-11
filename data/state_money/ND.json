@@ -1,0 +1,6336 @@
+{
+ "st": "ND",
+ "source": "North Dakota Secretary of State, Campaign Finance Reporting System (CFRS)",
+ "src": "https://www.sos.nd.gov/elections/campaign-finance-statement-interests/search-reports",
+ "through": "2026-11-03",
+ "cycle_from": "2025-01-01",
+ "notes": "Contributions reported in CFRS (2025 onward) from the public Data Download files, for candidate committees for state legislative and statewide executive offices. Includes monetary, in-kind and the reported totals of small contributions (\"$200 or less\" / \"$100 or less\"), which carry no contributor type and are counted as other. Excludes reimbursements, loans, refunds and transfers between a candidate's own committees. Office, district and party come from the CFRS public candidate-committee list; a committee without an office there is matched by name to the current legislative roster. Governor and Lieutenant Governor file as one ticket. Reports for 2024 and earlier are in the older archive and are not included.",
+ "filers": [
+  {
+   "cand": "Kelly Armstrong",
+   "office": "Governor",
+   "district": null,
+   "committee": null,
+   "committee_id": "1010001383",
+   "party": "Republican",
+   "total": 852196.67,
+   "n_contrib": 93,
+   "by_type": {
+    "individuals": 719963.71,
+    "pacs_orgs": 126472.57,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 5760.39
+   },
+   "top_groups": [
+    {
+     "n": "ND Oil PAC",
+     "amt": 10000.0
+    },
+    {
+     "n": "Lignite Energy Council PAC (CoalPAC)",
+     "amt": 5000.0
+    },
+    {
+     "n": "North Dakotans for Public Schools",
+     "amt": 5000.0
+    },
+    {
+     "n": "Prairie Leadership Partners",
+     "amt": 5000.0
+    },
+    {
+     "n": "MIDWEST WATER AND CONSERVATION PAC",
+     "amt": 3000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Drew H Wrigley",
+   "office": "Attorney General",
+   "district": null,
+   "committee": null,
+   "committee_id": "1010001304",
+   "party": "Republican",
+   "total": 204594.75,
+   "n_contrib": 78,
+   "by_type": {
+    "individuals": 102250.0,
+    "pacs_orgs": 75525.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 26819.75
+   },
+   "top_groups": [
+    {
+     "n": "Dakota PAC",
+     "amt": 10000.0
+    },
+    {
+     "n": "Lignite Energy Council PAC (CoalPAC)",
+     "amt": 5000.0
+    },
+    {
+     "n": "TruKota PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "ND Oil PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "North Dakota Oil PAC",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Timothy Charles Lamb",
+   "office": "Attorney General",
+   "district": null,
+   "committee": "Lamb for Attorney General",
+   "committee_id": "1010001352",
+   "party": "Democratic-NPL",
+   "total": 6590.0,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 250.0,
+    "pacs_orgs": 0.0,
+    "party": 1020.0,
+    "self": 2000.0,
+    "other": 3320.0
+   },
+   "top_groups": [
+    {
+     "n": "North Dakota Democratic-NPL Party - District 21",
+     "amt": 520.0
+    },
+    {
+     "n": "North Dakota Democratic-NPL Party - District 24",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Michael Howe",
+   "office": "Secretary of State",
+   "district": null,
+   "committee": "Howe For North Dakota",
+   "committee_id": "1010001299",
+   "party": "Republican",
+   "total": 219318.13,
+   "n_contrib": 200,
+   "by_type": {
+    "individuals": 170493.13,
+    "pacs_orgs": 29000.0,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 19325.0
+   },
+   "top_groups": [
+    {
+     "n": "ND Association of Realtors PAC (NDRPAC)",
+     "amt": 7500.0
+    },
+    {
+     "n": "ND Oil PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "ND Rural Electric Political Action Committee (NDREPAC)",
+     "amt": 3000.0
+    },
+    {
+     "n": "TruKota PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "Lignite Energy Council PAC (CoalPAC)",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Doug Goehring",
+   "office": "Agriculture Commissioner",
+   "district": null,
+   "committee": "Friends of Goehring",
+   "committee_id": "1010001002",
+   "party": "Republican",
+   "total": 145999.64,
+   "n_contrib": 85,
+   "by_type": {
+    "individuals": 54750.0,
+    "pacs_orgs": 74450.0,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 16299.64
+   },
+   "top_groups": [
+    {
+     "n": "ND Association of Realtors PAC (NDRPAC)",
+     "amt": 7500.0
+    },
+    {
+     "n": "DAKOTA PAC",
+     "amt": 6000.0
+    },
+    {
+     "n": "ND Oil PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "ND Rural Electric Political Action Committee (NDREPAC)",
+     "amt": 4200.0
+    },
+    {
+     "n": "ND Ethanol Producers Association PAC (NDEPA)",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Vern Thompson",
+   "office": "Agriculture Commissioner",
+   "district": null,
+   "committee": "THOMPSON4ND",
+   "committee_id": "1010001596",
+   "party": "Democratic-NPL",
+   "total": 137252.41,
+   "n_contrib": 415,
+   "by_type": {
+    "individuals": 112341.65,
+    "pacs_orgs": 2743.76,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 22167.0
+   },
+   "top_groups": [
+    {
+     "n": "Thompson4ND - US Congress",
+     "amt": 1222.94
+    },
+    {
+     "n": "CASS COUNTY DEMS UNITED",
+     "amt": 520.82
+    },
+    {
+     "n": "District Dem-NPL",
+     "amt": 500.0
+    },
+    {
+     "n": "District 24 - Democratic-NPL",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jill Kringstad",
+   "office": "Public Service Commissioner",
+   "district": null,
+   "committee": "Jill Kringstad for ND",
+   "committee_id": "1010001457",
+   "party": "Republican",
+   "total": 312420.18,
+   "n_contrib": 121,
+   "by_type": {
+    "individuals": 126594.18,
+    "pacs_orgs": 167062.16,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 18763.84
+   },
+   "top_groups": [
+    {
+     "n": "Armstrong for Governor",
+     "amt": 94612.16
+    },
+    {
+     "n": "Dakota PAC",
+     "amt": 10000.0
+    },
+    {
+     "n": "ND Association of Realtors",
+     "amt": 7500.0
+    },
+    {
+     "n": "North Dakota Oil PAC",
+     "amt": 6000.0
+    },
+    {
+     "n": "ND Rural Electric Political Action Committee (NDREPAC)",
+     "amt": 5700.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Sheri Haugen-Hoffart",
+   "office": "Public Service Commissioner",
+   "district": null,
+   "committee": "Sheri Haugen-Hoffart for North Dakota",
+   "committee_id": "1010001307",
+   "party": "Republican",
+   "total": 148970.1,
+   "n_contrib": 108,
+   "by_type": {
+    "individuals": 40400.0,
+    "pacs_orgs": 59200.0,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 48870.1
+   },
+   "top_groups": [
+    {
+     "n": "ND Rural Electric Political Action Committee (NDREPAC)",
+     "amt": 9200.0
+    },
+    {
+     "n": "ND Oil PAC",
+     "amt": 8500.0
+    },
+    {
+     "n": "ND Association of Realtors PAC (NDRPAC)",
+     "amt": 7500.0
+    },
+    {
+     "n": "Lignite Energy Council PAC (CoalPAC)",
+     "amt": 5000.0
+    },
+    {
+     "n": "Dakota PAC - John Hoeven",
+     "amt": 5000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Christopher J Mr. Olson",
+   "office": "Public Service Commissioner",
+   "district": null,
+   "committee": null,
+   "committee_id": "1010001591",
+   "party": "Republican",
+   "total": 109952.87,
+   "n_contrib": 71,
+   "by_type": {
+    "individuals": 102162.87,
+    "pacs_orgs": 4000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 3790.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "John Martin Dr. Pederson",
+   "office": "Public Service Commissioner",
+   "district": null,
+   "committee": "Friends of John Pederson",
+   "committee_id": "1010001559",
+   "party": "Democratic-NPL",
+   "total": 22692.17,
+   "n_contrib": 25,
+   "by_type": {
+    "individuals": 9135.87,
+    "pacs_orgs": 520.81,
+    "party": 500.0,
+    "self": 500.0,
+    "other": 12035.49
+   },
+   "top_groups": [
+    {
+     "n": "Cass County Dems United",
+     "amt": 520.81
+    },
+    {
+     "n": "North Dakota Democratic-NPL Party - District 24",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Deven Styczynski",
+   "office": "Public Service Commissioner",
+   "district": null,
+   "committee": null,
+   "committee_id": "1010001510",
+   "party": "Republican",
+   "total": 22463.82,
+   "n_contrib": 9,
+   "by_type": {
+    "individuals": 8263.62,
+    "pacs_orgs": 10000.0,
+    "party": 0.0,
+    "self": 242.2,
+    "other": 3958.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Scot Kelsh",
+   "office": "Public Service Commissioner",
+   "district": null,
+   "committee": "Friends of Scot Kelsh",
+   "committee_id": "1010001606",
+   "party": "Democratic-NPL",
+   "total": 7910.41,
+   "n_contrib": 15,
+   "by_type": {
+    "individuals": 7335.41,
+    "pacs_orgs": 0.0,
+    "party": 575.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "North Dakota Democratic-NPL Party - District 24",
+     "amt": 575.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Brian Kroshus",
+   "office": "Tax Commissioner",
+   "district": null,
+   "committee": null,
+   "committee_id": "1010001306",
+   "party": "Republican",
+   "total": 30460.55,
+   "n_contrib": 21,
+   "by_type": {
+    "individuals": 1000.0,
+    "pacs_orgs": 26250.0,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 2710.55
+   },
+   "top_groups": [
+    {
+     "n": "ND Association of Realtors PAC (NDRPAC)",
+     "amt": 7500.0
+    },
+    {
+     "n": "ND Oil PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "Lignite Energy Council PAC (CoalPAC)",
+     "amt": 2500.0
+    },
+    {
+     "n": "ND Rural Electric Political Action Committee (NDREPAC)",
+     "amt": 2000.0
+    },
+    {
+     "n": "ND Beer Wholesalers State PAC (NDBWA)",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Mark Nelson",
+   "office": "Tax Commissioner",
+   "district": null,
+   "committee": null,
+   "committee_id": "1010001624",
+   "party": "Democratic-NPL",
+   "total": 700.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 200.0
+   },
+   "top_groups": [
+    {
+     "n": "North Dakota Democratic-NPL Party - District 24",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Levi Bachmeier",
+   "office": "Superintendent of Public Instruction",
+   "district": null,
+   "committee": "Levi Bachmeier for North Dakota",
+   "committee_id": "1010001473",
+   "party": null,
+   "total": 127510.04,
+   "n_contrib": 74,
+   "by_type": {
+    "individuals": 69621.6,
+    "pacs_orgs": 22232.77,
+    "party": 750.0,
+    "self": 0.0,
+    "other": 34905.67
+   },
+   "top_groups": [
+    {
+     "n": "Dakota PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "ND Association of Realtors PAC (NDRPAC)",
+     "amt": 5000.0
+    },
+    {
+     "n": "ND Oil PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "Lignite Energy Council PAC (CoalPAC)",
+     "amt": 2500.0
+    },
+    {
+     "n": "Primacy PAC",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Tracy Layne Foss",
+   "office": "Superintendent of Public Instruction",
+   "district": null,
+   "committee": null,
+   "committee_id": "1010001560",
+   "party": null,
+   "total": 11151.83,
+   "n_contrib": 13,
+   "by_type": {
+    "individuals": 2110.41,
+    "pacs_orgs": 500.0,
+    "party": 500.0,
+    "self": 2000.0,
+    "other": 6041.42
+   },
+   "top_groups": [
+    {
+     "n": "North Dakota Democratic-NPL Party - District 24",
+     "amt": 500.0
+    },
+    {
+     "n": "Cass County Dems United",
+     "amt": 250.0
+    },
+    {
+     "n": "United Political Action Committee",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Charles Tuttle",
+   "office": "Superintendent of Public Instruction",
+   "district": null,
+   "committee": null,
+   "committee_id": "1010001627",
+   "party": null,
+   "total": 700.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 700.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Brad Douglas Bekkedahl",
+   "office": "State Senate",
+   "district": "1",
+   "committee": "Bekkedahl For Senate",
+   "committee_id": "1010001038",
+   "party": "Republican",
+   "total": 11950.26,
+   "n_contrib": 24,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 11200.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 750.26
+   },
+   "top_groups": [
+    {
+     "n": "ND Oil PAC",
+     "amt": 1250.0
+    },
+    {
+     "n": "GA Group PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Health Policy Consortium - PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "ND Rural Electric Political Action Committee (NDREPAC)",
+     "amt": 1000.0
+    },
+    {
+     "n": "ND Long Term Care PAC (NDLTCA)",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Mark J Enget",
+   "office": "State Senate",
+   "district": "2",
+   "committee": null,
+   "committee_id": "1010001379",
+   "party": "Republican",
+   "total": 200.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 200.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Bob Mr. Paulson",
+   "office": "State Senate",
+   "district": "3",
+   "committee": null,
+   "committee_id": "1010001364",
+   "party": "Republican",
+   "total": 10400.52,
+   "n_contrib": 13,
+   "by_type": {
+    "individuals": 500.0,
+    "pacs_orgs": 9900.52,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "ND Senate Republican Caucus (NDSR)",
+     "amt": 3000.0
+    },
+    {
+     "n": "Minot Area Republicans Council (MARC)",
+     "amt": 2000.0
+    },
+    {
+     "n": "ND Senate Majority Leadership Fund",
+     "amt": 1000.0
+    },
+    {
+     "n": "Automobile Dealers Association of North Dakota (CARPAC)",
+     "amt": 750.26
+    },
+    {
+     "n": "Credit Union Political Action Committee",
+     "amt": 750.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Michael Thiesen",
+   "office": "State Senate",
+   "district": "3",
+   "committee": "Friends of Michael Thiesen",
+   "committee_id": "1010001584",
+   "party": "Democratic-NPL",
+   "total": 3646.53,
+   "n_contrib": 26,
+   "by_type": {
+    "individuals": 466.0,
+    "pacs_orgs": 1500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1680.53
+   },
+   "top_groups": [
+    {
+     "n": "Legislative Victory Fund",
+     "amt": 1000.0
+    },
+    {
+     "n": "PAC IBEW 714",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Charles L Walen",
+   "office": "State Senate",
+   "district": "4",
+   "committee": null,
+   "committee_id": "1010001378",
+   "party": "Republican",
+   "total": 300.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 300.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "ND Oil PAC",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jay Mr. Fisher",
+   "office": "State Senate",
+   "district": "5",
+   "committee": null,
+   "committee_id": "1010001614",
+   "party": "Republican",
+   "total": 7090.26,
+   "n_contrib": 19,
+   "by_type": {
+    "individuals": 240.0,
+    "pacs_orgs": 3900.0,
+    "party": 2000.0,
+    "self": 0.0,
+    "other": 950.26
+   },
+   "top_groups": [
+    {
+     "n": "North Dakota Republican Party - District 05",
+     "amt": 2000.0
+    },
+    {
+     "n": "ND Farm Bureau PAC (NDFB)",
+     "amt": 600.0
+    },
+    {
+     "n": "ND Senate Majority Leadership Fund",
+     "amt": 500.0
+    },
+    {
+     "n": "ND Senate Republican Caucus (NDSR)",
+     "amt": 500.0
+    },
+    {
+     "n": "Blue Cross Blue Shield ND PAC (BCBSND) (HealthPAC)",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Randall A Burckhard",
+   "office": "State Senate",
+   "district": "5",
+   "committee": "Burckhard for Senate",
+   "committee_id": "1010001042",
+   "party": "Republican",
+   "total": 300.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 300.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "ND Oil PAC",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Paul J Thomas",
+   "office": "State Senate",
+   "district": "6",
+   "committee": null,
+   "committee_id": "1010001409",
+   "party": "Republican",
+   "total": 300.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 300.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "ND Oil PAC",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Michelle Axtman",
+   "office": "State Senate",
+   "district": "7",
+   "committee": null,
+   "committee_id": "1010001295",
+   "party": "Republican",
+   "total": 71987.02,
+   "n_contrib": 63,
+   "by_type": {
+    "individuals": 14027.15,
+    "pacs_orgs": 43500.26,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 14459.61
+   },
+   "top_groups": [
+    {
+     "n": "ND Senate Republican Caucus (NDSR)",
+     "amt": 10500.0
+    },
+    {
+     "n": "ND Oil PAC",
+     "amt": 3850.0
+    },
+    {
+     "n": "Basin Electric PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "Bismarck Area Republican Council (BARC)",
+     "amt": 2950.0
+    },
+    {
+     "n": "Lignite Energy Council PAC (CoalPAC)",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jerri Lynn Mrs. Hopfauf",
+   "office": "State Senate",
+   "district": "7",
+   "committee": null,
+   "committee_id": "1010001546",
+   "party": "Republican",
+   "total": 10400.0,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 6700.0,
+    "pacs_orgs": 1000.0,
+    "party": 2500.0,
+    "self": 0.0,
+    "other": 200.0
+   },
+   "top_groups": [
+    {
+     "n": "North Dakota Republican Party - District 07",
+     "amt": 2500.0
+    },
+    {
+     "n": "Sons of Liberty",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kevin Horneman",
+   "office": "State Senate",
+   "district": "7",
+   "committee": null,
+   "committee_id": "1010001533",
+   "party": "Democratic-NPL",
+   "total": 9608.91,
+   "n_contrib": 7,
+   "by_type": {
+    "individuals": 1500.0,
+    "pacs_orgs": 4800.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 3308.91
+   },
+   "top_groups": [
+    {
+     "n": "Local 714 IBEW PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jeffery Magrum",
+   "office": "State Senate",
+   "district": "8",
+   "committee": null,
+   "committee_id": "1010001305",
+   "party": "Republican",
+   "total": 1.21,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1.21
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Ryan G Braunberger",
+   "office": "State Senate",
+   "district": "10",
+   "committee": "Friends of Ryan Braunberger",
+   "committee_id": "1010001319",
+   "party": "Democratic-NPL",
+   "total": 9305.41,
+   "n_contrib": 15,
+   "by_type": {
+    "individuals": 3840.41,
+    "pacs_orgs": 250.0,
+    "party": 900.0,
+    "self": 0.0,
+    "other": 4315.0
+   },
+   "top_groups": [
+    {
+     "n": "North Dakota Democratic-NPL Party - District 24",
+     "amt": 500.0
+    },
+    {
+     "n": "North Dakota Democratic-NPL Party - District 10",
+     "amt": 400.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Tim Mathern",
+   "office": "State Senate",
+   "district": "11",
+   "committee": "Mathern for Senate",
+   "committee_id": "1010001035",
+   "party": "Democratic-NPL",
+   "total": 16940.58,
+   "n_contrib": 19,
+   "by_type": {
+    "individuals": 6319.25,
+    "pacs_orgs": 5350.0,
+    "party": 0.0,
+    "self": 105.06,
+    "other": 5166.27
+   },
+   "top_groups": [
+    {
+     "n": "ND Long Term Care PAC (NDLTCA)",
+     "amt": 1500.0
+    },
+    {
+     "n": "ND Association of Realtors PAC (NDRPAC)",
+     "amt": 1000.0
+    },
+    {
+     "n": "Broadband Association of North Dakota PAC-T (BAND)",
+     "amt": 600.0
+    },
+    {
+     "n": "Health Policy Consortium - PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "United Political Action Committee",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Christine Ann Dr. O'Riley",
+   "office": "State Senate",
+   "district": "11",
+   "committee": null,
+   "committee_id": "1010001597",
+   "party": "Republican",
+   "total": 13335.53,
+   "n_contrib": 34,
+   "by_type": {
+    "individuals": 9589.61,
+    "pacs_orgs": 1000.0,
+    "party": 0.0,
+    "self": 1422.25,
+    "other": 1323.67
+   },
+   "top_groups": [
+    {
+     "n": "ND Senate Republican Caucus (NDSR)",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Judy Lee",
+   "office": "State Senate",
+   "district": "13",
+   "committee": "Judy Lee for Senate",
+   "committee_id": "1010001096",
+   "party": "Republican",
+   "total": 52831.02,
+   "n_contrib": 65,
+   "by_type": {
+    "individuals": 10370.5,
+    "pacs_orgs": 28875.52,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 13585.0
+   },
+   "top_groups": [
+    {
+     "n": "ND Senate Republican Caucus (NDSR)",
+     "amt": 10500.0
+    },
+    {
+     "n": "ND Oil PAC",
+     "amt": 2650.0
+    },
+    {
+     "n": "ND Rural Electric Political Action Committee (NDREPAC)",
+     "amt": 1500.0
+    },
+    {
+     "n": "ND Bankers Association Political Action Committee - State (NDBANKPAC)",
+     "amt": 1250.0
+    },
+    {
+     "n": "ND Long Term Care PAC (NDLTCA)",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Landis LaVern Mr. Larson",
+   "office": "State Senate",
+   "district": "13",
+   "committee": "Friends of Landis Larson",
+   "committee_id": "1010001539",
+   "party": "Democratic-NPL",
+   "total": 2632.52,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 250.0,
+    "pacs_orgs": 1000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1382.52
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Kristin H Dr. Kenner",
+   "office": "State Senate",
+   "district": "15",
+   "committee": null,
+   "committee_id": "1010001557",
+   "party": "Republican",
+   "total": 18025.52,
+   "n_contrib": 45,
+   "by_type": {
+    "individuals": 8251.0,
+    "pacs_orgs": 6400.52,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 3374.0
+   },
+   "top_groups": [
+    {
+     "n": "ND Senate Republican Caucus (NDSR)",
+     "amt": 1000.0
+    },
+    {
+     "n": "ND Chamber PAC",
+     "amt": 800.0
+    },
+    {
+     "n": "Independent Community Banks Political Action Committee",
+     "amt": 750.0
+    },
+    {
+     "n": "Automobile Dealers Association of North Dakota (CARPAC)",
+     "amt": 500.26
+    },
+    {
+     "n": "ND Rural Electric Political Action Committee (NDREPAC)",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kent Weston",
+   "office": "State Senate",
+   "district": "15",
+   "committee": null,
+   "committee_id": "1010001389",
+   "party": "Republican",
+   "total": 15550.26,
+   "n_contrib": 10,
+   "by_type": {
+    "individuals": 4000.0,
+    "pacs_orgs": 10950.26,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 600.0
+   },
+   "top_groups": [
+    {
+     "n": "ND Senate Republican Caucus (NDSR)",
+     "amt": 7500.0
+    },
+    {
+     "n": "Hannah Grain Co.",
+     "amt": 2000.0
+    },
+    {
+     "n": "Broadband Association of North Dakota PAC-T (BAND)",
+     "amt": 600.0
+    },
+    {
+     "n": "Automobile Dealers Association of North Dakota (CARPAC)",
+     "amt": 500.26
+    },
+    {
+     "n": "GA Group PAC",
+     "amt": 350.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Judy Estenson",
+   "office": "State Senate",
+   "district": "15",
+   "committee": null,
+   "committee_id": "1010001353",
+   "party": "Republican",
+   "total": 2000.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 2000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "David Clemens",
+   "office": "State Senate",
+   "district": "16",
+   "committee": null,
+   "committee_id": "1010001236",
+   "party": "Republican",
+   "total": 300.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 300.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Jonathan Sickler",
+   "office": "State Senate",
+   "district": "17",
+   "committee": "Sickler for Senate",
+   "committee_id": "1010001359",
+   "party": "Republican",
+   "total": 34096.6,
+   "n_contrib": 55,
+   "by_type": {
+    "individuals": 3820.51,
+    "pacs_orgs": 24471.65,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 5804.44
+   },
+   "top_groups": [
+    {
+     "n": "ND Senate Republican Caucus (NDSR)",
+     "amt": 11750.0
+    },
+    {
+     "n": "ND Senate Majority Leadership Fund",
+     "amt": 2000.0
+    },
+    {
+     "n": "GA Group PAC",
+     "amt": 1746.13
+    },
+    {
+     "n": "ND Oil PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "ND Association of Realtors PAC (NDRPAC)",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Catherine Benton",
+   "office": "State Senate",
+   "district": "17",
+   "committee": null,
+   "committee_id": "1010001549",
+   "party": "Democratic-NPL",
+   "total": 20118.65,
+   "n_contrib": 15,
+   "by_type": {
+    "individuals": 7050.0,
+    "pacs_orgs": 300.0,
+    "party": 6285.0,
+    "self": 0.0,
+    "other": 6483.65
+   },
+   "top_groups": [
+    {
+     "n": "North Dakota Democratic-NPL Party - District 17",
+     "amt": 6285.0
+    },
+    {
+     "n": "Friends of Sarah Grossbauer",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Janne Myrdal",
+   "office": "State Senate",
+   "district": "19",
+   "committee": null,
+   "committee_id": "1010001354",
+   "party": "Republican",
+   "total": 13100.52,
+   "n_contrib": 29,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 11200.52,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1900.0
+   },
+   "top_groups": [
+    {
+     "n": "ND Senate Republican Caucus (NDSR)",
+     "amt": 2750.0
+    },
+    {
+     "n": "ND Oil PAC",
+     "amt": 1050.0
+    },
+    {
+     "n": "ND Rural Electric Political Action Committee (NDREPAC)",
+     "amt": 1000.0
+    },
+    {
+     "n": "ND Senate Majority Leadership Fund",
+     "amt": 1000.0
+    },
+    {
+     "n": "Broadband Association of North Dakota PAC-T (BAND)",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jefferey Hermanson",
+   "office": "State Senate",
+   "district": "19",
+   "committee": "Friends of Jefferey E Hermanson",
+   "committee_id": "1010001569",
+   "party": "Democratic-NPL",
+   "total": 3383.85,
+   "n_contrib": 16,
+   "by_type": {
+    "individuals": 250.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 1981.22,
+    "other": 1152.63
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Mary Joe Ms. Schneider",
+   "office": "State Senate",
+   "district": "21",
+   "committee": "Friends of Mary Schneider",
+   "committee_id": "1010001086",
+   "party": "Democratic-NPL",
+   "total": 5580.77,
+   "n_contrib": 12,
+   "by_type": {
+    "individuals": 600.0,
+    "pacs_orgs": 3398.37,
+    "party": 981.36,
+    "self": 0.0,
+    "other": 601.04
+   },
+   "top_groups": [
+    {
+     "n": "North Dakota Democratic-NPL Party - District 21",
+     "amt": 981.36
+    },
+    {
+     "n": "ND Rural Electric Political Action Committee (NDREPAC)",
+     "amt": 750.0
+    },
+    {
+     "n": "ND Long Term Care PAC (NDLTCA)",
+     "amt": 300.0
+    },
+    {
+     "n": "Broadband Association of North Dakota PAC-T (BAND)",
+     "amt": 300.0
+    },
+    {
+     "n": "ND Oil PAC",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kathy Ms. Hogan",
+   "office": "State Senate",
+   "district": "21",
+   "committee": "Friends of Kathy Hogan for Senate",
+   "committee_id": "1010001263",
+   "party": "Democratic-NPL",
+   "total": 375.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 375.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Mark Weber",
+   "office": "State Senate",
+   "district": "22",
+   "committee": null,
+   "committee_id": "1010001278",
+   "party": "Republican",
+   "total": 300.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 300.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Todd Beard",
+   "office": "State Senate",
+   "district": "23",
+   "committee": null,
+   "committee_id": "1010001331",
+   "party": "Republican",
+   "total": 5400.0,
+   "n_contrib": 11,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 5400.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "ND Senate Republican Caucus (NDSR)",
+     "amt": 1250.0
+    },
+    {
+     "n": "ND Oil PAC",
+     "amt": 1050.0
+    },
+    {
+     "n": "ND Ethanol Producers Association PAC (NDEPA)",
+     "amt": 750.0
+    },
+    {
+     "n": "ND Senate Majority Leadership Fund",
+     "amt": 500.0
+    },
+    {
+     "n": "ND Rural Electric Political Action Committee (NDREPAC)",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Michael A Wobbema",
+   "office": "State Senate",
+   "district": "24",
+   "committee": "Mike Wobbema for North Dakota Senate",
+   "committee_id": "1010001281",
+   "party": "Republican",
+   "total": 6040.68,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 6040.68,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Larry Edward Mr. Luick",
+   "office": "State Senate",
+   "district": "25",
+   "committee": "Reelect Luick for Senate",
+   "committee_id": "1010001098",
+   "party": "Republican",
+   "total": 35734.52,
+   "n_contrib": 35,
+   "by_type": {
+    "individuals": 6450.0,
+    "pacs_orgs": 22050.52,
+    "party": 1000.0,
+    "self": 0.0,
+    "other": 6234.0
+   },
+   "top_groups": [
+    {
+     "n": "ND Senate Republican Caucus (NDSR)",
+     "amt": 13000.0
+    },
+    {
+     "n": "ND Senate Majority Leadership Fund",
+     "amt": 2000.0
+    },
+    {
+     "n": "ND Association of Realtors PAC (NDRPAC)",
+     "amt": 1000.0
+    },
+    {
+     "n": "North Dakota Republican Party - District 25",
+     "amt": 1000.0
+    },
+    {
+     "n": "3-R Club",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Robert Mr. Heitkamp",
+   "office": "State Senate",
+   "district": "25",
+   "committee": null,
+   "committee_id": "1010001542",
+   "party": "Democratic-NPL",
+   "total": 25845.88,
+   "n_contrib": 17,
+   "by_type": {
+    "individuals": 5585.0,
+    "pacs_orgs": 2451.0,
+    "party": 10500.0,
+    "self": 0.0,
+    "other": 7309.88
+   },
+   "top_groups": [
+    {
+     "n": "North Dakota Democratic-NPL Party - District 25",
+     "amt": 10000.0
+    },
+    {
+     "n": "Legislative Victory Fund",
+     "amt": 1500.0
+    },
+    {
+     "n": "North Dakota Democratic-NPL Party - District 24",
+     "amt": 500.0
+    },
+    {
+     "n": "ND Association of Builders PAC (NDAB)",
+     "amt": 500.0
+    },
+    {
+     "n": "ND Rural Electric Political Action Committee (NDREPAC)",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Dale Patten",
+   "office": "State Senate",
+   "district": "26",
+   "committee": null,
+   "committee_id": "1010001347",
+   "party": "Republican",
+   "total": 1500.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 1500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "ND Oil PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kristin Ann Roers",
+   "office": "State Senate",
+   "district": "27",
+   "committee": "Vote for Kristin Roers",
+   "committee_id": "1010001254",
+   "party": "Republican",
+   "total": 20240.11,
+   "n_contrib": 33,
+   "by_type": {
+    "individuals": 1689.1,
+    "pacs_orgs": 13325.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 5226.01
+   },
+   "top_groups": [
+    {
+     "n": "Lignite Energy Council PAC (CoalPAC)",
+     "amt": 2000.0
+    },
+    {
+     "n": "ND Senate Republican Caucus (NDSR)",
+     "amt": 1250.0
+    },
+    {
+     "n": "ND Chamber PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "ND Rural Electric Political Action Committee (NDREPAC)",
+     "amt": 1000.0
+    },
+    {
+     "n": "ND Oil PAC",
+     "amt": 850.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Terry M Wanzek",
+   "office": "State Senate",
+   "district": "29",
+   "committee": null,
+   "committee_id": "1010001365",
+   "party": "Republican",
+   "total": 18251.52,
+   "n_contrib": 29,
+   "by_type": {
+    "individuals": 1250.0,
+    "pacs_orgs": 15251.52,
+    "party": 0.0,
+    "self": 1000.0,
+    "other": 750.0
+   },
+   "top_groups": [
+    {
+     "n": "TruKota PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "ND Senate Republican Caucus (NDSR)",
+     "amt": 2000.0
+    },
+    {
+     "n": "ND Oil PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "GA Group PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "ND Association of Realtors PAC (NDRPAC)",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "John Kelly",
+   "office": "State Senate",
+   "district": "29",
+   "committee": null,
+   "committee_id": "1010001568",
+   "party": "Democratic-NPL",
+   "total": 6933.76,
+   "n_contrib": 29,
+   "by_type": {
+    "individuals": 300.0,
+    "pacs_orgs": 250.0,
+    "party": 1000.0,
+    "self": 0.0,
+    "other": 5383.76
+   },
+   "top_groups": [
+    {
+     "n": "North Dakota Democratic-NPL Party - District 24",
+     "amt": 500.0
+    },
+    {
+     "n": "North Dakota Democratic-NPL Party - District 12",
+     "amt": 500.0
+    },
+    {
+     "n": "Legislative Victory Fund",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Diane Larson",
+   "office": "State Senate",
+   "district": "30",
+   "committee": null,
+   "committee_id": "1010001206",
+   "party": "Republican",
+   "total": 749.65,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 315.0,
+    "party": 434.65,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "North Dakota Republican Party - District 34",
+     "amt": 434.65
+    },
+    {
+     "n": "Bismarck Area Republican Council (BARC)",
+     "amt": 315.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Donald G Hon. Schaible",
+   "office": "State Senate",
+   "district": "31",
+   "committee": null,
+   "committee_id": "1010001288",
+   "party": "Republican",
+   "total": 75022.26,
+   "n_contrib": 75,
+   "by_type": {
+    "individuals": 10550.0,
+    "pacs_orgs": 40375.26,
+    "party": 6500.0,
+    "self": 0.0,
+    "other": 17597.0
+   },
+   "top_groups": [
+    {
+     "n": "ND Senate Republican Caucus (NDSR)",
+     "amt": 10500.0
+    },
+    {
+     "n": "North Dakota Republican Party - District 31",
+     "amt": 6500.0
+    },
+    {
+     "n": "Lonnie Laffen Memorial PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "ND Oil PAC",
+     "amt": 4350.0
+    },
+    {
+     "n": "TruKota PAC",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Mary Mrs. Graner",
+   "office": "State Senate",
+   "district": "31",
+   "committee": null,
+   "committee_id": "1010001589",
+   "party": "Republican",
+   "total": 21471.47,
+   "n_contrib": 21,
+   "by_type": {
+    "individuals": 17221.47,
+    "pacs_orgs": 1250.0,
+    "party": 0.0,
+    "self": 3000.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Credit Union Political Action Committee",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kelly L Ms. Spilman",
+   "office": "State Senate",
+   "district": "31",
+   "committee": null,
+   "committee_id": "1010001536",
+   "party": "Democratic-NPL",
+   "total": 6560.0,
+   "n_contrib": 7,
+   "by_type": {
+    "individuals": 3300.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 3260.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Dick Dever",
+   "office": "State Senate",
+   "district": "32",
+   "committee": null,
+   "committee_id": "1010001212",
+   "party": "Republican",
+   "total": 315.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 315.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Bismarck Area Republican Council (BARC)",
+     "amt": 315.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Keith Boehm",
+   "office": "State Senate",
+   "district": "33",
+   "committee": "Boehm for ND",
+   "committee_id": "1010001345",
+   "party": "Republican",
+   "total": 16900.52,
+   "n_contrib": 33,
+   "by_type": {
+    "individuals": 500.0,
+    "pacs_orgs": 15500.52,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 900.0
+   },
+   "top_groups": [
+    {
+     "n": "ND Senate Republican Caucus (NDSR)",
+     "amt": 2000.0
+    },
+    {
+     "n": "ND Oil PAC",
+     "amt": 1050.0
+    },
+    {
+     "n": "Professional Insurance Agents of North Dakota PAC (PIAND)",
+     "amt": 1000.0
+    },
+    {
+     "n": "ND Senate Majority Leadership Fund",
+     "amt": 1000.0
+    },
+    {
+     "n": "TruKota PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Signe Snortland",
+   "office": "State Senate",
+   "district": "33",
+   "committee": null,
+   "committee_id": "1010001528",
+   "party": "Democratic-NPL",
+   "total": 8563.54,
+   "n_contrib": 64,
+   "by_type": {
+    "individuals": 4300.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 500.0,
+    "other": 3763.54
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Sean Cleary",
+   "office": "State Senate",
+   "district": "35",
+   "committee": "Cleary for ND",
+   "committee_id": "1010001294",
+   "party": "Republican",
+   "total": 53089.2,
+   "n_contrib": 78,
+   "by_type": {
+    "individuals": 19951.0,
+    "pacs_orgs": 19875.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 13263.2
+   },
+   "top_groups": [
+    {
+     "n": "ND Senate Republican Caucus (NDSR)",
+     "amt": 4000.0
+    },
+    {
+     "n": "Bismarck Area Republican Council (BARC)",
+     "amt": 2950.0
+    },
+    {
+     "n": "Broadband Association of North Dakota PAC-T (BAND)",
+     "amt": 1100.0
+    },
+    {
+     "n": "GA Group PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "ND Association of Realtors PAC (NDRPAC)",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Joe Dale Pittman",
+   "office": "State Senate",
+   "district": "35",
+   "committee": null,
+   "committee_id": "1010001530",
+   "party": "Democratic-NPL",
+   "total": 3923.63,
+   "n_contrib": 23,
+   "by_type": {
+    "individuals": 2250.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1673.63
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Dean Rummel",
+   "office": "State Senate",
+   "district": "37",
+   "committee": null,
+   "committee_id": "1010001313",
+   "party": "Republican",
+   "total": 14982.84,
+   "n_contrib": 30,
+   "by_type": {
+    "individuals": 3400.0,
+    "pacs_orgs": 9975.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1607.84
+   },
+   "top_groups": [
+    {
+     "n": "ND Oil PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Lignite Energy Council PAC (CoalPAC)",
+     "amt": 1000.0
+    },
+    {
+     "n": "ND Rural Electric Political Action Committee (NDREPAC)",
+     "amt": 1000.0
+    },
+    {
+     "n": "GA Group PAC",
+     "amt": 750.0
+    },
+    {
+     "n": "ND Association of Realtors PAC (NDRPAC)",
+     "amt": 750.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "david hogue",
+   "office": "State Senate",
+   "district": "38",
+   "committee": "friends of david hogue",
+   "committee_id": "1010001029",
+   "party": "Republican",
+   "total": 1000.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 500.0,
+    "pacs_orgs": 500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "ND Oil PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Greg Mr. Kessel",
+   "office": "State Senate",
+   "district": "39",
+   "committee": null,
+   "committee_id": "1010001327",
+   "party": "Republican",
+   "total": 40100.26,
+   "n_contrib": 58,
+   "by_type": {
+    "individuals": 3250.0,
+    "pacs_orgs": 21950.0,
+    "party": 3000.0,
+    "self": 0.0,
+    "other": 11900.26
+   },
+   "top_groups": [
+    {
+     "n": "North Dakota Republican Party - District 39",
+     "amt": 3000.0
+    },
+    {
+     "n": "ND Oil PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "ND Senate Republican Caucus (NDSR)",
+     "amt": 2000.0
+    },
+    {
+     "n": "ND Beer Wholesalers State PAC (NDBWA)",
+     "amt": 1500.0
+    },
+    {
+     "n": "ND Senate Majority Leadership Fund",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kyle R. Davison",
+   "office": "State Senate",
+   "district": "41",
+   "committee": "Friends of Kyle Davison",
+   "committee_id": "1010001041",
+   "party": "Republican",
+   "total": 51732.72,
+   "n_contrib": 36,
+   "by_type": {
+    "individuals": 6000.0,
+    "pacs_orgs": 27250.0,
+    "party": 3632.72,
+    "self": 2000.0,
+    "other": 12850.0
+   },
+   "top_groups": [
+    {
+     "n": "ND Senate Republican Caucus (NDSR)",
+     "amt": 13000.0
+    },
+    {
+     "n": "North Dakota Republican Party - District 41",
+     "amt": 3406.72
+    },
+    {
+     "n": "ND Senate Majority Leadership Fund",
+     "amt": 2500.0
+    },
+    {
+     "n": "GA Group PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Blue Cross Blue Shield ND PAC (BCBSND) (HealthPAC)",
+     "amt": 2000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Nyamal Dei",
+   "office": "State Senate",
+   "district": "41",
+   "committee": null,
+   "committee_id": "1010001611",
+   "party": "Democratic-NPL",
+   "total": 5936.41,
+   "n_contrib": 10,
+   "by_type": {
+    "individuals": 2611.41,
+    "pacs_orgs": 0.0,
+    "party": 3000.0,
+    "self": 0.0,
+    "other": 325.0
+   },
+   "top_groups": [
+    {
+     "n": "North Dakota Democratic-NPL Party - District 41",
+     "amt": 3000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jeffrey P Mr. Barta",
+   "office": "State Senate",
+   "district": "43",
+   "committee": null,
+   "committee_id": "1010001336",
+   "party": "Republican",
+   "total": 46050.52,
+   "n_contrib": 37,
+   "by_type": {
+    "individuals": 1250.0,
+    "pacs_orgs": 37675.52,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 7125.0
+   },
+   "top_groups": [
+    {
+     "n": "North Dakota State Senate Republican Caucus",
+     "amt": 13000.0
+    },
+    {
+     "n": "Lonnie Laffen Memorial PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "Professional Insurance Agents of North Dakota",
+     "amt": 2000.0
+    },
+    {
+     "n": "North Dakota Oil PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "GA Group PAC",
+     "amt": 1250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Mary Kathleen Adams",
+   "office": "State Senate",
+   "district": "43",
+   "committee": null,
+   "committee_id": "1010001616",
+   "party": "Democratic-NPL",
+   "total": 6383.0,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 1900.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 4483.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Joshua Boschee",
+   "office": "State Senate",
+   "district": "44",
+   "committee": "Friends of Joshua Boschee",
+   "committee_id": "1010001418",
+   "party": "Democratic-NPL",
+   "total": 15030.4,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 3325.0,
+    "pacs_orgs": 10000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1705.4
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Ronald Mr. Sorvaag",
+   "office": "State Senate",
+   "district": "45",
+   "committee": "Sorvaag for Senate",
+   "committee_id": "1010001037",
+   "party": "Republican",
+   "total": 32018.46,
+   "n_contrib": 43,
+   "by_type": {
+    "individuals": 8750.0,
+    "pacs_orgs": 18626.52,
+    "party": 400.0,
+    "self": 0.0,
+    "other": 4241.94
+   },
+   "top_groups": [
+    {
+     "n": "Lonnie Laffen Memorial PAC",
+     "amt": 5000.0
+    },
+    {
+     "n": "ND Senate Republican Caucus (NDSR)",
+     "amt": 3750.0
+    },
+    {
+     "n": "ND Oil PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "ND Senate Majority Leadership Fund",
+     "amt": 1000.0
+    },
+    {
+     "n": "GA Group PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Daniel K Mitchell",
+   "office": "State Senate",
+   "district": "45",
+   "committee": null,
+   "committee_id": "1010001592",
+   "party": "Democratic-NPL",
+   "total": 1595.0,
+   "n_contrib": 10,
+   "by_type": {
+    "individuals": 250.0,
+    "pacs_orgs": 0.0,
+    "party": 250.0,
+    "self": 700.0,
+    "other": 395.0
+   },
+   "top_groups": [
+    {
+     "n": "North Dakota Democratic-NPL Party - District 45",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Michelle Powers",
+   "office": "State Senate",
+   "district": "46",
+   "committee": null,
+   "committee_id": "1010001406",
+   "party": "Republican",
+   "total": 500.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Broadband Association of North Dakota PAC-T (BAND)",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Mike Dwyer",
+   "office": "State Senate",
+   "district": "47",
+   "committee": null,
+   "committee_id": "1010001262",
+   "party": "Republican",
+   "total": 12902.52,
+   "n_contrib": 22,
+   "by_type": {
+    "individuals": 402.0,
+    "pacs_orgs": 11850.52,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 650.0
+   },
+   "top_groups": [
+    {
+     "n": "Bismarck Area Republican Council (BARC)",
+     "amt": 2800.0
+    },
+    {
+     "n": "ND Senate Republican Caucus (NDSR)",
+     "amt": 2000.0
+    },
+    {
+     "n": "ND Association of Realtors PAC (NDRPAC)",
+     "amt": 1000.0
+    },
+    {
+     "n": "Bismarck Mandan Republican Women",
+     "amt": 850.0
+    },
+    {
+     "n": "Blue Cross Blue Shield ND PAC (BCBSND) (HealthPAC)",
+     "amt": 750.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Bill Patrie",
+   "office": "State Senate",
+   "district": "47",
+   "committee": null,
+   "committee_id": "1010001554",
+   "party": "Democratic-NPL",
+   "total": 9831.97,
+   "n_contrib": 18,
+   "by_type": {
+    "individuals": 4400.0,
+    "pacs_orgs": 850.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 4581.97
+   },
+   "top_groups": [
+    {
+     "n": "Broadband Association of North Dakota PAC-T (BAND)",
+     "amt": 600.0
+    },
+    {
+     "n": "ND Rural Electric Political Action Committee (NDREPAC)",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "David Richter",
+   "office": "State House",
+   "district": "1",
+   "committee": null,
+   "committee_id": "1010001257",
+   "party": "Republican",
+   "total": 7751.52,
+   "n_contrib": 21,
+   "by_type": {
+    "individuals": 500.0,
+    "pacs_orgs": 6751.52,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 500.0
+   },
+   "top_groups": [
+    {
+     "n": "ND Oil PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "ND House Republican Leadership Fund (HRLF)",
+     "amt": 1000.0
+    },
+    {
+     "n": "ND Rural Electric Political Action Committee (NDREPAC)",
+     "amt": 750.0
+    },
+    {
+     "n": "ND Republican House Caucus",
+     "amt": 500.0
+    },
+    {
+     "n": "GA Group PAC",
+     "amt": 350.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Steven H Thoring",
+   "office": "State House",
+   "district": "1",
+   "committee": null,
+   "committee_id": "1010001517",
+   "party": "Democratic-NPL",
+   "total": 3262.9,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 1500.0,
+    "pacs_orgs": 0.0,
+    "party": 250.0,
+    "self": 0.0,
+    "other": 1512.9
+   },
+   "top_groups": [
+    {
+     "n": "North Dakota Democratic-NPL Party",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Laurie Jean Ms. Garbel",
+   "office": "State House",
+   "district": "1",
+   "committee": null,
+   "committee_id": "1010001538",
+   "party": "Republican",
+   "total": 3100.52,
+   "n_contrib": 9,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 2100.52,
+    "party": 0.0,
+    "self": 400.0,
+    "other": 600.0
+   },
+   "top_groups": [
+    {
+     "n": "ND Oil PAC",
+     "amt": 750.0
+    },
+    {
+     "n": "ND Republican House Caucus",
+     "amt": 500.0
+    },
+    {
+     "n": "Automobile Dealers Association of North Dakota (CARPAC)",
+     "amt": 300.26
+    },
+    {
+     "n": "ND Chamber PAC",
+     "amt": 300.0
+    },
+    {
+     "n": "Pioneer-PAC",
+     "amt": 250.26
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Alex McCann Mr. Johnson",
+   "office": "State House",
+   "district": "1",
+   "committee": null,
+   "committee_id": "1010001576",
+   "party": "Democratic-NPL",
+   "total": 250.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Legislative Victory Fund",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Bert Anderson",
+   "office": "State House",
+   "district": "2",
+   "committee": "Anderson for House",
+   "committee_id": "1010001173",
+   "party": "Republican",
+   "total": 300.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 300.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "ND Oil PAC",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Blaine Mr. DesLauriers",
+   "office": "State House",
+   "district": "3",
+   "committee": "Blaine DesLauriers for ND",
+   "committee_id": "1010001478",
+   "party": "Republican",
+   "total": 63049.29,
+   "n_contrib": 67,
+   "by_type": {
+    "individuals": 24139.68,
+    "pacs_orgs": 19825.52,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 19084.09
+   },
+   "top_groups": [
+    {
+     "n": "ND Oil PAC",
+     "amt": 3350.0
+    },
+    {
+     "n": "Minot Area Republicans Council (MARC)",
+     "amt": 2000.0
+    },
+    {
+     "n": "Independent Community Banks Political Action Committee",
+     "amt": 1500.0
+    },
+    {
+     "n": "Lignite Energy Council PAC (CoalPAC)",
+     "amt": 1000.0
+    },
+    {
+     "n": "ND Bankers Association Political Action Committee - State (NDBANKPAC)",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Timothy Mr. Mihalick",
+   "office": "State House",
+   "district": "3",
+   "committee": "Tim Mihalick for ND",
+   "committee_id": "1010001479",
+   "party": "Republican",
+   "total": 45068.84,
+   "n_contrib": 56,
+   "by_type": {
+    "individuals": 6521.23,
+    "pacs_orgs": 19825.52,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 18722.09
+   },
+   "top_groups": [
+    {
+     "n": "ND Oil PAC",
+     "amt": 3350.0
+    },
+    {
+     "n": "Minot Area Republicans Council (MARC)",
+     "amt": 2000.0
+    },
+    {
+     "n": "Independent Community Banks Political Action Committee",
+     "amt": 1500.0
+    },
+    {
+     "n": "Lignite Energy Council PAC (CoalPAC)",
+     "amt": 1000.0
+    },
+    {
+     "n": "ND Bankers Association Political Action Committee - State (NDBANKPAC)",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jeff Alan Mr. Hoverson",
+   "office": "State House",
+   "district": "3",
+   "committee": null,
+   "committee_id": "1010001256",
+   "party": "Republican",
+   "total": 5770.0,
+   "n_contrib": 7,
+   "by_type": {
+    "individuals": 3570.0,
+    "pacs_orgs": 1200.0,
+    "party": 0.0,
+    "self": 1000.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Sons of Liberty",
+     "amt": 1200.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Crystal Mrs. Hendrickson",
+   "office": "State House",
+   "district": "3",
+   "committee": null,
+   "committee_id": "1010001600",
+   "party": "Republican",
+   "total": 2315.0,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 1500.0,
+    "pacs_orgs": 815.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Sons of Liberty Minot Chapter",
+     "amt": 815.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Tara Hiatt",
+   "office": "State House",
+   "district": "3",
+   "committee": "Friends of Tara Hiatt",
+   "committee_id": "1010001604",
+   "party": "Democratic-NPL",
+   "total": 510.54,
+   "n_contrib": 9,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 510.54
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Natalie Brooke Ms. Mclaughlin",
+   "office": "State House",
+   "district": "3",
+   "committee": "Friends of Natalie Mclaughlin",
+   "committee_id": "1010001588",
+   "party": "Democratic-NPL",
+   "total": 284.45,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 284.45
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Lisa Deville",
+   "office": "State House",
+   "district": "4",
+   "committee": null,
+   "committee_id": "1010001356",
+   "party": "Democratic-NPL",
+   "total": 300.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 300.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Scott Louser",
+   "office": "State House",
+   "district": "5",
+   "committee": "Louser For House",
+   "committee_id": "1010001028",
+   "party": "Republican",
+   "total": 28599.52,
+   "n_contrib": 28,
+   "by_type": {
+    "individuals": 400.0,
+    "pacs_orgs": 15000.52,
+    "party": 2000.0,
+    "self": 0.0,
+    "other": 11199.0
+   },
+   "top_groups": [
+    {
+     "n": "ND Association of Realtors PAC (NDRPAC)",
+     "amt": 7500.0
+    },
+    {
+     "n": "Minot Area Republicans Council (MARC)",
+     "amt": 2000.0
+    },
+    {
+     "n": "North Dakota Republican Party - District 05",
+     "amt": 2000.0
+    },
+    {
+     "n": "ND Oil PAC",
+     "amt": 800.0
+    },
+    {
+     "n": "ND Republican House Caucus",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Roger Brabandt",
+   "office": "State House",
+   "district": "5",
+   "committee": null,
+   "committee_id": "1010001593",
+   "party": "Republican",
+   "total": 6300.52,
+   "n_contrib": 8,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 3800.52,
+    "party": 2000.0,
+    "self": 500.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Minot Area Republicans Council (MARC)",
+     "amt": 2000.0
+    },
+    {
+     "n": "North Dakota Republican Party - District 05",
+     "amt": 2000.0
+    },
+    {
+     "n": "ND Republican House Caucus",
+     "amt": 500.0
+    },
+    {
+     "n": "ND Oil PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Automobile Dealers Association of North Dakota (CARPAC)",
+     "amt": 300.26
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Zachary Raknerud",
+   "office": "State House",
+   "district": "5",
+   "committee": "Friends of Zach Raknerud",
+   "committee_id": "1010001571",
+   "party": "Democratic-NPL",
+   "total": 6117.55,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 250.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 1500.0,
+    "other": 4367.55
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Jay Fisher",
+   "office": "State House",
+   "district": "5",
+   "committee": null,
+   "committee_id": "1010001258",
+   "party": "Republican",
+   "total": 300.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 300.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "ND Oil PAC",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kyle R Erickson",
+   "office": "State House",
+   "district": "5",
+   "committee": null,
+   "committee_id": "1010001545",
+   "party": "Democratic-NPL",
+   "total": 20.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 20.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "DANIEL VOLLMER",
+   "office": "State House",
+   "district": "6",
+   "committee": null,
+   "committee_id": "1010001401",
+   "party": "Republican",
+   "total": 300.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 300.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "ND Oil PAC",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Gregory A Mr. Vetter",
+   "office": "State House",
+   "district": "7",
+   "committee": null,
+   "committee_id": "1010001500",
+   "party": "Republican",
+   "total": 53140.39,
+   "n_contrib": 82,
+   "by_type": {
+    "individuals": 14500.0,
+    "pacs_orgs": 29475.52,
+    "party": 0.0,
+    "self": 500.0,
+    "other": 8664.87
+   },
+   "top_groups": [
+    {
+     "n": "Armstrong for Governor",
+     "amt": 5000.0
+    },
+    {
+     "n": "ND Oil PAC",
+     "amt": 3350.0
+    },
+    {
+     "n": "ND Republican House Caucus",
+     "amt": 3000.0
+    },
+    {
+     "n": "Independent Community Banks Political Action Committee",
+     "amt": 1500.0
+    },
+    {
+     "n": "Bismarck Area Republican Council (BARC)",
+     "amt": 1350.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Steve Sauter",
+   "office": "State House",
+   "district": "7",
+   "committee": "Sauter for ND",
+   "committee_id": "1010001521",
+   "party": "Republican",
+   "total": 38772.43,
+   "n_contrib": 63,
+   "by_type": {
+    "individuals": 1760.25,
+    "pacs_orgs": 24100.52,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 12911.66
+   },
+   "top_groups": [
+    {
+     "n": "ND Oil PAC",
+     "amt": 3350.0
+    },
+    {
+     "n": "North Dakota Republican House Caucus",
+     "amt": 3000.0
+    },
+    {
+     "n": "Bismarck Area Republican Council (BARC)",
+     "amt": 1350.0
+    },
+    {
+     "n": "Lignite Energy Council PAC (CoalPAC)",
+     "amt": 1000.0
+    },
+    {
+     "n": "TruKota PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Rick Dr. Becker",
+   "office": "State House",
+   "district": "7",
+   "committee": "BeckerBackers",
+   "committee_id": "1010001523",
+   "party": "Republican",
+   "total": 30573.71,
+   "n_contrib": 18,
+   "by_type": {
+    "individuals": 23850.0,
+    "pacs_orgs": 2350.0,
+    "party": 2500.0,
+    "self": 0.0,
+    "other": 1873.71
+   },
+   "top_groups": [
+    {
+     "n": "North Dakota Republican Party - District 07",
+     "amt": 2500.0
+    },
+    {
+     "n": "Credit Union Political Action Committee",
+     "amt": 350.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jason Arthur Dr. Thoms",
+   "office": "State House",
+   "district": "7",
+   "committee": null,
+   "committee_id": "1010001515",
+   "party": "Democratic-NPL",
+   "total": 19244.33,
+   "n_contrib": 13,
+   "by_type": {
+    "individuals": 13155.96,
+    "pacs_orgs": 1000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 5088.37
+   },
+   "top_groups": [
+    {
+     "n": "Patrie for ND",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Gaylynn L Becker",
+   "office": "State House",
+   "district": "7",
+   "committee": null,
+   "committee_id": "1010001520",
+   "party": "Republican",
+   "total": 15110.0,
+   "n_contrib": 10,
+   "by_type": {
+    "individuals": 6700.0,
+    "pacs_orgs": 1350.0,
+    "party": 2500.0,
+    "self": 4000.0,
+    "other": 560.0
+   },
+   "top_groups": [
+    {
+     "n": "North Dakota Republican Party - District 07",
+     "amt": 2500.0
+    },
+    {
+     "n": "Credit Union Political Action Committee",
+     "amt": 350.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Tiffany Mrs. Williams-Rice",
+   "office": "State House",
+   "district": "7",
+   "committee": "Tiffany Williams-Rice for ND",
+   "committee_id": "1010001566",
+   "party": "Democratic-NPL",
+   "total": 6158.29,
+   "n_contrib": 78,
+   "by_type": {
+    "individuals": 2150.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 863.69,
+    "other": 3144.6
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Jason D Dockter",
+   "office": "State House",
+   "district": "7",
+   "committee": "Dockter for House",
+   "committee_id": "1010001026",
+   "party": "Republican",
+   "total": 1950.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 1950.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Bismarck Area Republican Council (BARC)",
+     "amt": 1450.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Matthew Eric Heilman",
+   "office": "State House",
+   "district": "7",
+   "committee": null,
+   "committee_id": "1010001311",
+   "party": "Republican",
+   "total": 1400.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 1300.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 100.0
+   },
+   "top_groups": [
+    {
+     "n": "Bismarck Area Republican Council (BARC)",
+     "amt": 1300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jayme M Ms. Davis",
+   "office": "State House",
+   "district": "9",
+   "committee": null,
+   "committee_id": "1010001315",
+   "party": "Democratic-NPL",
+   "total": 11783.89,
+   "n_contrib": 26,
+   "by_type": {
+    "individuals": 2000.0,
+    "pacs_orgs": 8600.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1183.89
+   },
+   "top_groups": [
+    {
+     "n": "ND CREDIT UNION PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "BAND PAC-T",
+     "amt": 300.0
+    },
+    {
+     "n": "NDLTCA-PAC",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Collette Brown",
+   "office": "State House",
+   "district": "9",
+   "committee": null,
+   "committee_id": "1010001426",
+   "party": "Democratic-NPL",
+   "total": 25.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 25.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Steven Swiontek",
+   "office": "State House",
+   "district": "10",
+   "committee": null,
+   "committee_id": "1010001316",
+   "party": "Republican",
+   "total": 52600.0,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 52000.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 600.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Jared Hendrix",
+   "office": "State House",
+   "district": "10",
+   "committee": null,
+   "committee_id": "1010001404",
+   "party": "Republican",
+   "total": 2500.0,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 2500.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Anastassiya Ms. Andrianova",
+   "office": "State House",
+   "district": "11",
+   "committee": "Friends of Anastassiya Andrianova",
+   "committee_id": "1010001564",
+   "party": "Democratic-NPL",
+   "total": 9057.33,
+   "n_contrib": 53,
+   "by_type": {
+    "individuals": 4800.0,
+    "pacs_orgs": 250.0,
+    "party": 600.0,
+    "self": 0.0,
+    "other": 3407.33
+   },
+   "top_groups": [
+    {
+     "n": "North Dakota Democratic-NPL Party - District 11",
+     "amt": 600.0
+    },
+    {
+     "n": "Cass County Dems United",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Doug Mr. Sharbono",
+   "office": "State House",
+   "district": "11",
+   "committee": "Doug Sharbono for ND",
+   "committee_id": "1010001636",
+   "party": "Republican",
+   "total": 5530.0,
+   "n_contrib": 9,
+   "by_type": {
+    "individuals": 4250.0,
+    "pacs_orgs": 500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 780.0
+   },
+   "top_groups": [
+    {
+     "n": "ND Republican House Caucus",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Cara E Cody-Braun",
+   "office": "State House",
+   "district": "11",
+   "committee": "Cara4ND",
+   "committee_id": "1010001631",
+   "party": "Independent",
+   "total": 4990.0,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 1000.0,
+    "pacs_orgs": 0.0,
+    "party": 600.0,
+    "self": 0.0,
+    "other": 3390.0
+   },
+   "top_groups": [
+    {
+     "n": "North Dakota Democratic-NPL Party - District 11",
+     "amt": 600.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Liz Conmy",
+   "office": "State House",
+   "district": "11",
+   "committee": null,
+   "committee_id": "1010001321",
+   "party": "Democratic-NPL",
+   "total": 733.05,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 550.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 183.05
+   },
+   "top_groups": [
+    {
+     "n": "ND Oil PAC",
+     "amt": 300.0
+    },
+    {
+     "n": "GA Group PAC",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Gretchen Kristen Dobervich",
+   "office": "State House",
+   "district": "11",
+   "committee": null,
+   "committee_id": "1010001241",
+   "party": "Democratic-NPL",
+   "total": 300.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 300.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "ND Oil PAC",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Austen Hugh Schauer",
+   "office": "State House",
+   "district": "13",
+   "committee": null,
+   "committee_id": "1010001264",
+   "party": "Republican",
+   "total": 53431.82,
+   "n_contrib": 131,
+   "by_type": {
+    "individuals": 13009.24,
+    "pacs_orgs": 27620.28,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 12802.3
+   },
+   "top_groups": [
+    {
+     "n": "District 13 Republican Candidates",
+     "amt": 8044.76
+    },
+    {
+     "n": "ND Republican House Caucus",
+     "amt": 3500.0
+    },
+    {
+     "n": "ND Oil PAC",
+     "amt": 2650.0
+    },
+    {
+     "n": "ND Rural Electric Political Action Committee (NDREPAC)",
+     "amt": 1500.0
+    },
+    {
+     "n": "ND Bankers Association Political Action Committee - State (NDBANKPAC)",
+     "amt": 1250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jim Jonas",
+   "office": "State House",
+   "district": "13",
+   "committee": "Jonas For North Dakota",
+   "committee_id": "1010001320",
+   "party": "Republican",
+   "total": 38806.5,
+   "n_contrib": 42,
+   "by_type": {
+    "individuals": 1000.0,
+    "pacs_orgs": 16025.0,
+    "party": 8507.79,
+    "self": 4906.94,
+    "other": 8366.77
+   },
+   "top_groups": [
+    {
+     "n": "North Dakota Republican Party - District 13",
+     "amt": 8507.79
+    },
+    {
+     "n": "ND Republican House Caucus",
+     "amt": 3500.0
+    },
+    {
+     "n": "ND Oil PAC",
+     "amt": 2350.0
+    },
+    {
+     "n": "ND Rural Electric Political Action Committee (NDREPAC)",
+     "amt": 1500.0
+    },
+    {
+     "n": "United Political Action Committee",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Margaret Anne Ms. Gadaire",
+   "office": "State House",
+   "district": "13",
+   "committee": null,
+   "committee_id": "1010001527",
+   "party": "Democratic-NPL",
+   "total": 1770.62,
+   "n_contrib": 7,
+   "by_type": {
+    "individuals": 300.0,
+    "pacs_orgs": 250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1220.62
+   },
+   "top_groups": [
+    {
+     "n": "Cass County Dems United",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Brenda Jo Mrs. Gillund",
+   "office": "State House",
+   "district": "13",
+   "committee": null,
+   "committee_id": "1010001551",
+   "party": "Democratic-NPL",
+   "total": 1670.0,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 500.0,
+    "pacs_orgs": 250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 920.0
+   },
+   "top_groups": [
+    {
+     "n": "Cass County Dems United",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Everett Duckworth",
+   "office": "State House",
+   "district": "13",
+   "committee": null,
+   "committee_id": "1010001466",
+   "party": "Republican",
+   "total": 1109.0,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 288.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 671.0,
+    "other": 150.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Corry G Mr. Kenner",
+   "office": "State House",
+   "district": "15",
+   "committee": null,
+   "committee_id": "1010001556",
+   "party": "Republican",
+   "total": 15879.7,
+   "n_contrib": 38,
+   "by_type": {
+    "individuals": 3360.0,
+    "pacs_orgs": 7350.52,
+    "party": 0.0,
+    "self": 2895.18,
+    "other": 2274.0
+   },
+   "top_groups": [
+    {
+     "n": "ND Oil PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Independent Community Banks Political Action Committee",
+     "amt": 750.0
+    },
+    {
+     "n": "ND Rural Electric Political Action Committee (NDREPAC)",
+     "amt": 500.0
+    },
+    {
+     "n": "ND Chamber PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "ND Bankers Association Political Action Committee - State (NDBANKPAC)",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kathy D Mrs. Frelich",
+   "office": "State House",
+   "district": "15",
+   "committee": null,
+   "committee_id": "1010001332",
+   "party": "Republican",
+   "total": 7250.52,
+   "n_contrib": 16,
+   "by_type": {
+    "individuals": 1000.0,
+    "pacs_orgs": 5850.52,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 400.0
+   },
+   "top_groups": [
+    {
+     "n": "ND Long Term Care PAC (NDLTCA)",
+     "amt": 1000.0
+    },
+    {
+     "n": "ND Republican House Caucus",
+     "amt": 1000.0
+    },
+    {
+     "n": "Professional Insurance Agents of North Dakota PAC (PIAND)",
+     "amt": 750.0
+    },
+    {
+     "n": "ND Rural Electric Political Action Committee (NDREPAC)",
+     "amt": 500.0
+    },
+    {
+     "n": "GA Group PAC",
+     "amt": 350.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Donna Henderson",
+   "office": "State House",
+   "district": "15",
+   "committee": null,
+   "committee_id": "1010001415",
+   "party": "Republican",
+   "total": 3200.0,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 3000.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 200.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Frances Drury",
+   "office": "State House",
+   "district": "15",
+   "committee": null,
+   "committee_id": "1010001620",
+   "party": "Democratic-NPL",
+   "total": 2100.0,
+   "n_contrib": 7,
+   "by_type": {
+    "individuals": 300.0,
+    "pacs_orgs": 250.0,
+    "party": 1000.0,
+    "self": 0.0,
+    "other": 550.0
+   },
+   "top_groups": [
+    {
+     "n": "North Dakota Democratic-NPL Party - District 15",
+     "amt": 1000.0
+    },
+    {
+     "n": "Legislative Victory Fund",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Ben Koppelman",
+   "office": "State House",
+   "district": "16",
+   "committee": "Friends of Ben Koppelman",
+   "committee_id": "1010001133",
+   "party": "Republican",
+   "total": 1000.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 1000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Primacy PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Reed Johnson",
+   "office": "State House",
+   "district": "17",
+   "committee": null,
+   "committee_id": "1010001513",
+   "party": "Republican",
+   "total": 16118.17,
+   "n_contrib": 33,
+   "by_type": {
+    "individuals": 250.0,
+    "pacs_orgs": 12625.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 3243.17
+   },
+   "top_groups": [
+    {
+     "n": "Armstrong for Governor",
+     "amt": 5000.0
+    },
+    {
+     "n": "ND Republican House Caucus",
+     "amt": 3000.0
+    },
+    {
+     "n": "ND Oil PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "ND Rural Electric Political Action Committee (NDREPAC)",
+     "amt": 750.0
+    },
+    {
+     "n": "ND Chamber PAC",
+     "amt": 350.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Mark Sanford",
+   "office": "State House",
+   "district": "17",
+   "committee": "Mark Sanford",
+   "committee_id": "1010001014",
+   "party": "Republican",
+   "total": 12430.0,
+   "n_contrib": 43,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 6175.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 6255.0
+   },
+   "top_groups": [
+    {
+     "n": "North Dakota Petroleum Association",
+     "amt": 1000.0
+    },
+    {
+     "n": "ND Association of Realtors PAC (NDRPAC)",
+     "amt": 1000.0
+    },
+    {
+     "n": "ND Rural Electric Political Action Committee (NDREPAC)",
+     "amt": 1000.0
+    },
+    {
+     "n": "ND Republican House Caucus",
+     "amt": 500.0
+    },
+    {
+     "n": "ND Bankers Association Political Action Committee - State (NDBANKPAC)",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Steve Vetter",
+   "office": "State House",
+   "district": "18",
+   "committee": null,
+   "committee_id": "1010001235",
+   "party": "Republican",
+   "total": 600.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 600.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Nels Christianson",
+   "office": "State House",
+   "district": "18",
+   "committee": null,
+   "committee_id": "1010001403",
+   "party": "Republican",
+   "total": 500.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Broadband Association of North Dakota PAC-T (BAND)",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "David Monson",
+   "office": "State House",
+   "district": "19",
+   "committee": null,
+   "committee_id": "1010001300",
+   "party": "Republican",
+   "total": 6350.52,
+   "n_contrib": 15,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 6150.52,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 200.0
+   },
+   "top_groups": [
+    {
+     "n": "ND Oil PAC",
+     "amt": 1050.0
+    },
+    {
+     "n": "ND Ethanol Producers Association PAC (NDEPA)",
+     "amt": 750.0
+    },
+    {
+     "n": "ND Rural Electric Political Action Committee (NDREPAC)",
+     "amt": 750.0
+    },
+    {
+     "n": "ND Long Term Care PAC (NDLTCA)",
+     "amt": 600.0
+    },
+    {
+     "n": "ND Republican House Caucus",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jolene Mrs. Hermanson",
+   "office": "State House",
+   "district": "19",
+   "committee": "Jolene Hermanson",
+   "committee_id": "1010001573",
+   "party": "Democratic-NPL",
+   "total": 1987.65,
+   "n_contrib": 19,
+   "by_type": {
+    "individuals": 250.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 235.02,
+    "other": 1502.63
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Karen A Anderson",
+   "office": "State House",
+   "district": "19",
+   "committee": null,
+   "committee_id": "1010001329",
+   "party": "Republican",
+   "total": 1000.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 1000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "ND Republican House Caucus",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Lynnell S Ms. Popowski",
+   "office": "State House",
+   "district": "19",
+   "committee": null,
+   "committee_id": "1010001581",
+   "party": "Democratic-NPL",
+   "total": 100.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 100.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "David Rustebakke",
+   "office": "State House",
+   "district": "20",
+   "committee": null,
+   "committee_id": "1010001603",
+   "party": "Republican",
+   "total": 1950.0,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 500.0,
+    "pacs_orgs": 250.0,
+    "party": 0.0,
+    "self": 1000.0,
+    "other": 200.0
+   },
+   "top_groups": [
+    {
+     "n": "ND Chamber PAC",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "JARED HAGERT",
+   "office": "State House",
+   "district": "20",
+   "committee": null,
+   "committee_id": "1010001285",
+   "party": "Republican",
+   "total": 1200.0,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1200.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Laura Michael Dronen",
+   "office": "State House",
+   "district": "21",
+   "committee": "Friends of Laura Dronen",
+   "committee_id": "1010001563",
+   "party": "Democratic-NPL",
+   "total": 13131.24,
+   "n_contrib": 16,
+   "by_type": {
+    "individuals": 5137.52,
+    "pacs_orgs": 1250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 6743.72
+   },
+   "top_groups": [
+    {
+     "n": "ND Rural Electric Political Action Committee (NDREPAC)",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "LaurieBeth Hager",
+   "office": "State House",
+   "district": "21",
+   "committee": null,
+   "committee_id": "1010001260",
+   "party": "Democratic-NPL",
+   "total": 5178.58,
+   "n_contrib": 9,
+   "by_type": {
+    "individuals": 1701.0,
+    "pacs_orgs": 550.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 2927.58
+   },
+   "top_groups": [
+    {
+     "n": "ND Long Term Care PAC (NDLTCA)",
+     "amt": 300.0
+    },
+    {
+     "n": "ND Rural Electric Political Action Committee (NDREPAC)",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Brandy L Pyle",
+   "office": "State House",
+   "district": "22",
+   "committee": null,
+   "committee_id": "1010001227",
+   "party": "Republican",
+   "total": 477.71,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 477.71,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Jonathan Warrey",
+   "office": "State House",
+   "district": "22",
+   "committee": null,
+   "committee_id": "1010001363",
+   "party": "Republican",
+   "total": 300.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 300.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Corey A Johnson",
+   "office": "State House",
+   "district": "23",
+   "committee": null,
+   "committee_id": "1010001463",
+   "party": "Republican",
+   "total": 25325.52,
+   "n_contrib": 45,
+   "by_type": {
+    "individuals": 1950.0,
+    "pacs_orgs": 13800.52,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 9575.0
+   },
+   "top_groups": [
+    {
+     "n": "ND Oil PAC",
+     "amt": 3350.0
+    },
+    {
+     "n": "ND Association of Realtors PAC (NDRPAC)",
+     "amt": 2000.0
+    },
+    {
+     "n": "TruKota PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "ND Rural Electric Political Action Committee (NDREPAC)",
+     "amt": 750.0
+    },
+    {
+     "n": "ND Chamber PAC",
+     "amt": 750.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Michael Mr. Steele",
+   "office": "State House",
+   "district": "23",
+   "committee": null,
+   "committee_id": "1010001577",
+   "party": "Democratic-NPL",
+   "total": 2282.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 932.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1350.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Dennis Nehring",
+   "office": "State House",
+   "district": "23",
+   "committee": null,
+   "committee_id": "1010001440",
+   "party": "Republican",
+   "total": 1350.52,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 1350.52,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "ND Rep House Caucus",
+     "amt": 500.0
+    },
+    {
+     "n": "NDLTC-PAC",
+     "amt": 300.0
+    },
+    {
+     "n": "Pioneer Pac",
+     "amt": 250.26
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Mark Casler for ND",
+   "office": "State House",
+   "district": "23",
+   "committee": null,
+   "committee_id": "1010001438",
+   "party": "Democratic-NPL",
+   "total": 996.0,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 300.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 696.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Daniel Johnston Sr",
+   "office": "State House",
+   "district": "24",
+   "committee": null,
+   "committee_id": "1010001407",
+   "party": "Republican",
+   "total": 2000.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 2000.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "dwight kiefert",
+   "office": "State House",
+   "district": "24",
+   "committee": null,
+   "committee_id": "1010001270",
+   "party": "Republican",
+   "total": 300.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 300.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "ND Oil PAC",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Terry F Goerger",
+   "office": "State House",
+   "district": "25",
+   "committee": "Terry Goerger for ND",
+   "committee_id": "1010001579",
+   "party": "Republican",
+   "total": 41830.05,
+   "n_contrib": 51,
+   "by_type": {
+    "individuals": 4525.3,
+    "pacs_orgs": 23498.69,
+    "party": 0.0,
+    "self": 5000.0,
+    "other": 8806.06
+   },
+   "top_groups": [
+    {
+     "n": "Armstrong for Governor",
+     "amt": 11548.69
+    },
+    {
+     "n": "ND Oil PAC",
+     "amt": 3000.0
+    },
+    {
+     "n": "ND Chamber PAC",
+     "amt": 1150.0
+    },
+    {
+     "n": "ND Association of Realtors PAC (NDRPAC)",
+     "amt": 1000.0
+    },
+    {
+     "n": "United Political Action Committee",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Alisa Mitskog",
+   "office": "State House",
+   "district": "25",
+   "committee": null,
+   "committee_id": "1010001215",
+   "party": "Democratic-NPL",
+   "total": 31250.52,
+   "n_contrib": 33,
+   "by_type": {
+    "individuals": 1400.0,
+    "pacs_orgs": 16000.52,
+    "party": 10750.0,
+    "self": 0.0,
+    "other": 3100.0
+   },
+   "top_groups": [
+    {
+     "n": "North Dakota Democratic-NPL Party - District 25",
+     "amt": 10250.0
+    },
+    {
+     "n": "ND Oil PAC",
+     "amt": 4750.0
+    },
+    {
+     "n": "United Political Action Committee",
+     "amt": 1500.0
+    },
+    {
+     "n": "ND Rural Electric Political Action Committee (NDREPAC)",
+     "amt": 1000.0
+    },
+    {
+     "n": "ND Association of Realtors PAC (NDRPAC)",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kathy Skroch",
+   "office": "State House",
+   "district": "25",
+   "committee": null,
+   "committee_id": "1010001482",
+   "party": "Republican",
+   "total": 18509.92,
+   "n_contrib": 29,
+   "by_type": {
+    "individuals": 14109.4,
+    "pacs_orgs": 2100.52,
+    "party": 2000.0,
+    "self": 0.0,
+    "other": 300.0
+   },
+   "top_groups": [
+    {
+     "n": "North Dakota Republican Party - District 25",
+     "amt": 2000.0
+    },
+    {
+     "n": "North Dakota Republican House Caucus",
+     "amt": 800.0
+    },
+    {
+     "n": "ND Ethanol Producers Association PAC (NDEPA)",
+     "amt": 500.0
+    },
+    {
+     "n": "Automobile Dealers Association of North Dakota (CARPAC)",
+     "amt": 300.26
+    },
+    {
+     "n": "Pioneer-PAC",
+     "amt": 250.26
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Matt Evans",
+   "office": "State House",
+   "district": "25",
+   "committee": "Friends of Matt Evans",
+   "committee_id": "1010001586",
+   "party": "Republican",
+   "total": 7900.0,
+   "n_contrib": 13,
+   "by_type": {
+    "individuals": 6800.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1100.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Brent Schwan",
+   "office": "State House",
+   "district": "26",
+   "committee": null,
+   "committee_id": "1010001472",
+   "party": "Republican",
+   "total": 11997.92,
+   "n_contrib": 17,
+   "by_type": {
+    "individuals": 4500.0,
+    "pacs_orgs": 3801.0,
+    "party": 2000.0,
+    "self": 1146.92,
+    "other": 550.0
+   },
+   "top_groups": [
+    {
+     "n": "North Dakota Republican Party - District 26",
+     "amt": 2000.0
+    },
+    {
+     "n": "ND Oil PAC",
+     "amt": 1350.0
+    },
+    {
+     "n": "ND Republican House Caucus",
+     "amt": 500.0
+    },
+    {
+     "n": "ND Rural Electric Political Action Committee (NDREPAC)",
+     "amt": 500.0
+    },
+    {
+     "n": "Independent Community Banks Political Action Committee",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kelby E Timmons",
+   "office": "State House",
+   "district": "26",
+   "committee": "Kelby Timmons for House of Representatives",
+   "committee_id": "1010001340",
+   "party": "Republican",
+   "total": 140.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 140.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Gregory Stemen",
+   "office": "State House",
+   "district": "27",
+   "committee": null,
+   "committee_id": "1010001290",
+   "party": "Republican",
+   "total": 40347.21,
+   "n_contrib": 47,
+   "by_type": {
+    "individuals": 7750.0,
+    "pacs_orgs": 19525.27,
+    "party": 0.0,
+    "self": 2500.0,
+    "other": 10571.94
+   },
+   "top_groups": [
+    {
+     "n": "ND Oil PAC",
+     "amt": 2600.0
+    },
+    {
+     "n": "Armstrong for Governor",
+     "amt": 2150.01
+    },
+    {
+     "n": "ND Rural Electric Political Action Committee (NDREPAC)",
+     "amt": 1500.0
+    },
+    {
+     "n": "ND Bankers Association Political Action Committee - State (NDBANKPAC)",
+     "amt": 1000.0
+    },
+    {
+     "n": "ND Republican House Caucus",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Shawn Kessel",
+   "office": "State House",
+   "district": "27",
+   "committee": null,
+   "committee_id": "1010001471",
+   "party": "Republican",
+   "total": 30999.01,
+   "n_contrib": 60,
+   "by_type": {
+    "individuals": 5050.0,
+    "pacs_orgs": 11425.52,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 14523.49
+   },
+   "top_groups": [
+    {
+     "n": "ND Association of Realtors PAC (NDRPAC)",
+     "amt": 2000.0
+    },
+    {
+     "n": "ND Oil PAC",
+     "amt": 1350.0
+    },
+    {
+     "n": "ND Rural Electric Political Action Committee (NDREPAC)",
+     "amt": 1250.0
+    },
+    {
+     "n": "ND Chamber PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "ND Bankers Association Political Action Committee - State (NDBANKPAC)",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jolene Bruce",
+   "office": "State House",
+   "district": "27",
+   "committee": "Bruce for 27",
+   "committee_id": "1010001618",
+   "party": "Independent",
+   "total": 2370.0,
+   "n_contrib": 14,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 500.0,
+    "party": 1400.0,
+    "self": 50.0,
+    "other": 420.0
+   },
+   "top_groups": [
+    {
+     "n": "North Dakota Democratic-NPL Party - District 27",
+     "amt": 1400.0
+    },
+    {
+     "n": "Cass County Democratic-NPL of North Dakota",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Grant Allex",
+   "office": "State House",
+   "district": "27",
+   "committee": "Grant Allex",
+   "committee_id": "1010001575",
+   "party": "Republican",
+   "total": 60.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 60.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Michael Brandenburg",
+   "office": "State House",
+   "district": "28",
+   "committee": "Brandenburg for House",
+   "committee_id": "1010001179",
+   "party": "Republican",
+   "total": 6000.0,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 1000.0,
+    "pacs_orgs": 5000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "GA Group PAC",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "jim grueneich",
+   "office": "State House",
+   "district": "28",
+   "committee": null,
+   "committee_id": "1010001335",
+   "party": "Republican",
+   "total": 290.0,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 290.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Craig Headland",
+   "office": "State House",
+   "district": "29",
+   "committee": "Headland for house",
+   "committee_id": "1010001073",
+   "party": "Republican",
+   "total": 20500.52,
+   "n_contrib": 39,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 19900.52,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 600.0
+   },
+   "top_groups": [
+    {
+     "n": "Trukota Pac",
+     "amt": 2000.0
+    },
+    {
+     "n": "ND Oil PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "ND House Republican Leadership Fund (HRLF)",
+     "amt": 1000.0
+    },
+    {
+     "n": "Primacy PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "ND Republican House Caucus",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Dianne Norris",
+   "office": "State House",
+   "district": "29",
+   "committee": null,
+   "committee_id": "1010001617",
+   "party": "Democratic-NPL",
+   "total": 8143.42,
+   "n_contrib": 47,
+   "by_type": {
+    "individuals": 2850.0,
+    "pacs_orgs": 250.0,
+    "party": 1000.0,
+    "self": 504.77,
+    "other": 3538.65
+   },
+   "top_groups": [
+    {
+     "n": "North Dakota Democratic-NPL Party - District 24",
+     "amt": 500.0
+    },
+    {
+     "n": "North Dakota Democratic-NPL Party - District 12",
+     "amt": 500.0
+    },
+    {
+     "n": "Legislative Victory Fund",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kevin Wolsky",
+   "office": "State House",
+   "district": "29",
+   "committee": null,
+   "committee_id": "1010001547",
+   "party": "Republican",
+   "total": 4726.26,
+   "n_contrib": 12,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 3526.26,
+    "party": 500.0,
+    "self": 700.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Primacy PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "North Dakota Republican Party",
+     "amt": 500.0
+    },
+    {
+     "n": "North Dakota Association of Realtors",
+     "amt": 500.0
+    },
+    {
+     "n": "ND Rural Electric Political Action Committee (NDREPAC)",
+     "amt": 500.0
+    },
+    {
+     "n": "Automobile Dealers Association of North Dakota (CARPAC)",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "DON VIGESAA",
+   "office": "State House",
+   "district": "29",
+   "committee": "DON VIGESAA",
+   "committee_id": "1010001312",
+   "party": "Republican",
+   "total": 505.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 5.0
+   },
+   "top_groups": [
+    {
+     "n": "North Dakota Oil PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "mike nathe",
+   "office": "State House",
+   "district": "30",
+   "committee": "mike nathe for house",
+   "committee_id": "1010001185",
+   "party": "Republican",
+   "total": 1815.0,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 1815.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "ND Oil PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "district 34",
+     "amt": 315.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Glenn Bosch",
+   "office": "State House",
+   "district": "30",
+   "committee": null,
+   "committee_id": "1010001228",
+   "party": "Republican",
+   "total": 1599.65,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 815.0,
+    "party": 784.65,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "North Dakota Republican Party - District 34",
+     "amt": 784.65
+    },
+    {
+     "n": "ND Oil PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "Bismarck Area Republican Council (BARC)",
+     "amt": 315.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Dawson A Holle",
+   "office": "State House",
+   "district": "31",
+   "committee": null,
+   "committee_id": "1010001314",
+   "party": "Republican",
+   "total": 42701.44,
+   "n_contrib": 35,
+   "by_type": {
+    "individuals": 16830.68,
+    "pacs_orgs": 10150.0,
+    "party": 6500.0,
+    "self": 2000.0,
+    "other": 7220.76
+   },
+   "top_groups": [
+    {
+     "n": "North Dakota Republican Party - District 31",
+     "amt": 6500.0
+    },
+    {
+     "n": "Northern Lights Dairy",
+     "amt": 5000.0
+    },
+    {
+     "n": "ND Republican House Caucus",
+     "amt": 1500.0
+    },
+    {
+     "n": "Primacy PAC",
+     "amt": 1250.0
+    },
+    {
+     "n": "Bismarck Mandan Republican Women",
+     "amt": 850.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kevin Keith Remington",
+   "office": "State House",
+   "district": "31",
+   "committee": null,
+   "committee_id": "1010001484",
+   "party": "Republican",
+   "total": 29570.0,
+   "n_contrib": 21,
+   "by_type": {
+    "individuals": 4000.0,
+    "pacs_orgs": 6050.0,
+    "party": 0.0,
+    "self": 15000.0,
+    "other": 4520.0
+   },
+   "top_groups": [
+    {
+     "n": "ND Oil PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "ND Rural Electric Political Action Committee (NDREPAC)",
+     "amt": 750.0
+    },
+    {
+     "n": "ND Association of Realtors PAC (NDRPAC)",
+     "amt": 750.0
+    },
+    {
+     "n": "ND Chamber PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "ND Bankers Association Political Action Committee - State (NDBANKPAC)",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jim E Mr. Schmidt",
+   "office": "State House",
+   "district": "31",
+   "committee": null,
+   "committee_id": "1010001503",
+   "party": "Republican",
+   "total": 23166.7,
+   "n_contrib": 27,
+   "by_type": {
+    "individuals": 9250.0,
+    "pacs_orgs": 6050.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 7866.7
+   },
+   "top_groups": [
+    {
+     "n": "ND Oil PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "ND Rural Electric Political Action Committee (NDREPAC)",
+     "amt": 750.0
+    },
+    {
+     "n": "ND Association of Realtors PAC (NDRPAC)",
+     "amt": 750.0
+    },
+    {
+     "n": "ND Association of Builders PAC (NDAB)",
+     "amt": 500.0
+    },
+    {
+     "n": "ND Chamber PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Karen Rohr",
+   "office": "State House",
+   "district": "31",
+   "committee": "Friends of Karen Rohr",
+   "committee_id": "1010001054",
+   "party": "Republican",
+   "total": 20750.0,
+   "n_contrib": 25,
+   "by_type": {
+    "individuals": 4050.0,
+    "pacs_orgs": 4900.0,
+    "party": 6500.0,
+    "self": 0.0,
+    "other": 5300.0
+   },
+   "top_groups": [
+    {
+     "n": "North Dakota Republican Party - District 31",
+     "amt": 6500.0
+    },
+    {
+     "n": "ND Republican House Caucus",
+     "amt": 1000.0
+    },
+    {
+     "n": "Bismarck Mandan Republican Women",
+     "amt": 850.0
+    },
+    {
+     "n": "Blue Cross Blue Shield ND PAC (BCBSND) (HealthPAC)",
+     "amt": 750.0
+    },
+    {
+     "n": "Credit Union Political Action Committee",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Tim F Mr. Spilman",
+   "office": "State House",
+   "district": "31",
+   "committee": null,
+   "committee_id": "1010001537",
+   "party": "Democratic-NPL",
+   "total": 6270.0,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 3050.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 3220.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Rissa Ms. Williams",
+   "office": "State House",
+   "district": "31",
+   "committee": null,
+   "committee_id": "1010001558",
+   "party": "Democratic-NPL",
+   "total": 2815.53,
+   "n_contrib": 26,
+   "by_type": {
+    "individuals": 1750.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1065.53
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Anna Sophia Mrs. Novak",
+   "office": "State House",
+   "district": "33",
+   "committee": null,
+   "committee_id": "1010001318",
+   "party": "Republican",
+   "total": 50025.52,
+   "n_contrib": 76,
+   "by_type": {
+    "individuals": 4550.0,
+    "pacs_orgs": 37350.52,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 8125.0
+   },
+   "top_groups": [
+    {
+     "n": "Armstrong for Governor",
+     "amt": 5000.0
+    },
+    {
+     "n": "TruKota PAC",
+     "amt": 4000.0
+    },
+    {
+     "n": "ND Republican House Caucus",
+     "amt": 3500.0
+    },
+    {
+     "n": "ND Oil PAC",
+     "amt": 3250.0
+    },
+    {
+     "n": "ND Rural Electric Political Action Committee (NDREPAC)",
+     "amt": 2500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Michael Heger",
+   "office": "State House",
+   "district": "33",
+   "committee": null,
+   "committee_id": "1010001525",
+   "party": "Republican",
+   "total": 44007.19,
+   "n_contrib": 49,
+   "by_type": {
+    "individuals": 2650.0,
+    "pacs_orgs": 32100.52,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 9256.67
+   },
+   "top_groups": [
+    {
+     "n": "Armstrong for Governor",
+     "amt": 10000.0
+    },
+    {
+     "n": "North Dakota Republican House Caucus",
+     "amt": 3000.0
+    },
+    {
+     "n": "Lignite Energy Council PAC (CoalPAC)",
+     "amt": 2000.0
+    },
+    {
+     "n": "ND Oil PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "ND Rural Electric Political Action Committee (NDREPAC)",
+     "amt": 1750.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Kimball Mr. Banks",
+   "office": "State House",
+   "district": "33",
+   "committee": null,
+   "committee_id": "1010001529",
+   "party": "Democratic-NPL",
+   "total": 6764.54,
+   "n_contrib": 56,
+   "by_type": {
+    "individuals": 2750.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 696.0,
+    "other": 3318.54
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Stacie Kruckenberg",
+   "office": "State House",
+   "district": "33",
+   "committee": "Kruckenberg for ND",
+   "committee_id": "1010001565",
+   "party": "Democratic-NPL",
+   "total": 5871.74,
+   "n_contrib": 17,
+   "by_type": {
+    "individuals": 1250.0,
+    "pacs_orgs": 209.65,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 4412.09
+   },
+   "top_groups": [
+    {
+     "n": "ND Rural Electric Political Action Committee (NDREPAC)",
+     "amt": 209.65
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Bill William L Tveit",
+   "office": "State House",
+   "district": "33",
+   "committee": null,
+   "committee_id": "1010001259",
+   "party": "Republican",
+   "total": 5381.14,
+   "n_contrib": 10,
+   "by_type": {
+    "individuals": 2740.9,
+    "pacs_orgs": 750.0,
+    "party": 0.0,
+    "self": 1000.0,
+    "other": 890.24
+   },
+   "top_groups": [
+    {
+     "n": "North Dakota Republican House Caucus",
+     "amt": 500.0
+    },
+    {
+     "n": "ND Bankers Association Political Action Committee - State (NDBANKPAC)",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jesus Albry Aguirre",
+   "office": "State House",
+   "district": "33",
+   "committee": null,
+   "committee_id": "1010001580",
+   "party": "Republican",
+   "total": 1447.69,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 1447.69,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Todd Porter",
+   "office": "State House",
+   "district": "34",
+   "committee": "Porter for house",
+   "committee_id": "1010001145",
+   "party": "Republican",
+   "total": 1500.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 500.0,
+    "pacs_orgs": 1000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "ND Oil PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Bob Martinson",
+   "office": "State House",
+   "district": "35",
+   "committee": null,
+   "committee_id": "1010001334",
+   "party": "Republican",
+   "total": 25164.89,
+   "n_contrib": 43,
+   "by_type": {
+    "individuals": 2750.0,
+    "pacs_orgs": 20025.52,
+    "party": 0.0,
+    "self": 889.37,
+    "other": 1500.0
+   },
+   "top_groups": [
+    {
+     "n": "ND Republican House Caucus",
+     "amt": 4000.0
+    },
+    {
+     "n": "Bismarck Area Republican Council (BARC)",
+     "amt": 2950.0
+    },
+    {
+     "n": "TruKota PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "ND House Republican Leadership Fund (HRLF)",
+     "amt": 1000.0
+    },
+    {
+     "n": "ND Association of Realtors PAC (NDRPAC)",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Karen Mrs. Karls",
+   "office": "State House",
+   "district": "35",
+   "committee": "Karen Karls for House",
+   "committee_id": "1010001009",
+   "party": "Republican",
+   "total": 17225.52,
+   "n_contrib": 27,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 14875.52,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 2350.0
+   },
+   "top_groups": [
+    {
+     "n": "ND Republican House Caucus",
+     "amt": 3500.0
+    },
+    {
+     "n": "Bismarck Area Republican Council (BARC)",
+     "amt": 2950.0
+    },
+    {
+     "n": "ND House Republican Leadership Fund (HRLF)",
+     "amt": 1000.0
+    },
+    {
+     "n": "ND Association of Realtors PAC (NDRPAC)",
+     "amt": 1000.0
+    },
+    {
+     "n": "Bismarck Mandan Republican Women",
+     "amt": 850.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Taylor Ms. Johnson",
+   "office": "State House",
+   "district": "35",
+   "committee": null,
+   "committee_id": "1010001535",
+   "party": "Democratic-NPL",
+   "total": 6438.22,
+   "n_contrib": 73,
+   "by_type": {
+    "individuals": 2325.0,
+    "pacs_orgs": 500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 3613.22
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Lynne Marie Ms. Lafer-Halvorson",
+   "office": "State House",
+   "district": "35",
+   "committee": "Lynne Lafer Halvorson for ND",
+   "committee_id": "1010001524",
+   "party": "Democratic-NPL",
+   "total": 4195.0,
+   "n_contrib": 37,
+   "by_type": {
+    "individuals": 1000.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 500.0,
+    "other": 2695.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Ty Dressler",
+   "office": "State House",
+   "district": "36",
+   "committee": null,
+   "committee_id": "1010001408",
+   "party": "Republican",
+   "total": 500.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Kylan Klauzer",
+   "office": "State House",
+   "district": "37",
+   "committee": null,
+   "committee_id": "1010001516",
+   "party": "Republican",
+   "total": 27253.85,
+   "n_contrib": 33,
+   "by_type": {
+    "individuals": 18178.33,
+    "pacs_orgs": 8575.52,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Armstrong For Governor",
+     "amt": 2500.0
+    },
+    {
+     "n": "ND Oil PAC",
+     "amt": 1350.0
+    },
+    {
+     "n": "ND Rural Electric Political Action Committee (NDREPAC)",
+     "amt": 1000.0
+    },
+    {
+     "n": "ND Association of Builders PAC (NDAB)",
+     "amt": 500.0
+    },
+    {
+     "n": "North Dakota Republican Party",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Vicky Steiner",
+   "office": "State House",
+   "district": "37",
+   "committee": "Vicky Steiner",
+   "committee_id": "1010001082",
+   "party": "Republican",
+   "total": 17815.52,
+   "n_contrib": 20,
+   "by_type": {
+    "individuals": 5250.0,
+    "pacs_orgs": 3650.52,
+    "party": 3000.0,
+    "self": 5015.0,
+    "other": 900.0
+   },
+   "top_groups": [
+    {
+     "n": "North Dakota Republican Party - District 37",
+     "amt": 3000.0
+    },
+    {
+     "n": "ND Republican House Caucus",
+     "amt": 1000.0
+    },
+    {
+     "n": "Home and Land Company",
+     "amt": 500.0
+    },
+    {
+     "n": "ND Rural Electric Political Action Committee (NDREPAC)",
+     "amt": 500.0
+    },
+    {
+     "n": "Automobile Dealers Association of North Dakota (CARPAC)",
+     "amt": 300.26
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Shelley Jean Dr. Lenz",
+   "office": "State House",
+   "district": "37",
+   "committee": null,
+   "committee_id": "1010001595",
+   "party": "Democratic-NPL",
+   "total": 17582.79,
+   "n_contrib": 11,
+   "by_type": {
+    "individuals": 3000.0,
+    "pacs_orgs": 1250.0,
+    "party": 0.0,
+    "self": 13007.79,
+    "other": 325.0
+   },
+   "top_groups": [
+    {
+     "n": "North Dakota Association of Realtors",
+     "amt": 1000.0
+    },
+    {
+     "n": "Legislative Victory Fund",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Susan Josephson",
+   "office": "State House",
+   "district": "37",
+   "committee": null,
+   "committee_id": "1010001612",
+   "party": "Democratic-NPL",
+   "total": 150.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 150.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Dan Ruby",
+   "office": "State House",
+   "district": "38",
+   "committee": "Dan Ruby",
+   "committee_id": "1010001146",
+   "party": "Republican",
+   "total": 750.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 750.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Keith Kempenich",
+   "office": "State House",
+   "district": "39",
+   "committee": "Keith Kempenich",
+   "committee_id": "1010001083",
+   "party": "Republican",
+   "total": 17650.52,
+   "n_contrib": 26,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 17500.52,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 150.0
+   },
+   "top_groups": [
+    {
+     "n": "District 39 Republicans",
+     "amt": 5500.0
+    },
+    {
+     "n": "ND Oil PAC",
+     "amt": 2650.0
+    },
+    {
+     "n": "NORTH DAKOTA REPUBLICAN HOUSE CAUCUS",
+     "amt": 1000.0
+    },
+    {
+     "n": "NORTH DAKOTA RURAL ELECTRIC PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "NDFB PAC",
+     "amt": 750.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "mike schatz",
+   "office": "State House",
+   "district": "39",
+   "committee": "mike schatz",
+   "committee_id": "1010001342",
+   "party": "Republican",
+   "total": 17300.0,
+   "n_contrib": 16,
+   "by_type": {
+    "individuals": 13050.0,
+    "pacs_orgs": 2550.0,
+    "party": 500.0,
+    "self": 0.0,
+    "other": 1200.0
+   },
+   "top_groups": [
+    {
+     "n": "Professional Insurance Agents of North Dakota PAC (PIAND)",
+     "amt": 1000.0
+    },
+    {
+     "n": "ND Bankers Association Political Action Committee - State (NDBANKPAC)",
+     "amt": 550.0
+    },
+    {
+     "n": "ND House Republican Leadership Fund (HRLF)",
+     "amt": 500.0
+    },
+    {
+     "n": "ND Rural Electric Political Action Committee (NDREPAC)",
+     "amt": 500.0
+    },
+    {
+     "n": "North Dakota Republican Party",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jason Mr. Dodge",
+   "office": "State House",
+   "district": "39",
+   "committee": null,
+   "committee_id": "1010001550",
+   "party": "Republican",
+   "total": 12450.0,
+   "n_contrib": 6,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 1750.0,
+    "party": 5500.0,
+    "self": 5000.0,
+    "other": 200.0
+   },
+   "top_groups": [
+    {
+     "n": "North Dakota Republican Party - District 39",
+     "amt": 5500.0
+    },
+    {
+     "n": "ND Oil PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "ND Chamber PAC",
+     "amt": 500.0
+    },
+    {
+     "n": "ND Farm Bureau PAC (NDFB)",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Sandra Faye Ms. Baertsch",
+   "office": "State House",
+   "district": "39",
+   "committee": null,
+   "committee_id": "1010001601",
+   "party": "Democratic-NPL",
+   "total": 5453.15,
+   "n_contrib": 12,
+   "by_type": {
+    "individuals": 3750.0,
+    "pacs_orgs": 1000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 703.15
+   },
+   "top_groups": [
+    {
+     "n": "Dakota Democratic-NPL Party-D39",
+     "amt": 500.0
+    },
+    {
+     "n": "Independent Community Banks Political Action Committee",
+     "amt": 250.0
+    },
+    {
+     "n": "Legislative Victory Fund",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Matthew P Ruby",
+   "office": "State House",
+   "district": "40",
+   "committee": null,
+   "committee_id": "1010001384",
+   "party": "Republican",
+   "total": 2250.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 2250.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "James Richard Jr. Mr. Slagle",
+   "office": "State House",
+   "district": "41",
+   "committee": null,
+   "committee_id": "1010001531",
+   "party": "Republican",
+   "total": 28578.51,
+   "n_contrib": 47,
+   "by_type": {
+    "individuals": 10202.0,
+    "pacs_orgs": 10991.54,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 7384.97
+   },
+   "top_groups": [
+    {
+     "n": "ND Republican House Caucus",
+     "amt": 2500.0
+    },
+    {
+     "n": "ND House Republican Leadership Fund (HRLF)",
+     "amt": 2000.0
+    },
+    {
+     "n": "Primacy PAC",
+     "amt": 1041.02
+    },
+    {
+     "n": "Rural Healthcare Innovation Fund",
+     "amt": 1000.0
+    },
+    {
+     "n": "ND Oil PAC",
+     "amt": 850.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jennifer Benson",
+   "office": "State House",
+   "district": "41",
+   "committee": "Benson for House",
+   "committee_id": "1010001498",
+   "party": "Republican",
+   "total": 20150.26,
+   "n_contrib": 29,
+   "by_type": {
+    "individuals": 8550.0,
+    "pacs_orgs": 2600.26,
+    "party": 2000.0,
+    "self": 1000.0,
+    "other": 6000.0
+   },
+   "top_groups": [
+    {
+     "n": "North Dakota Republican Party",
+     "amt": 2000.0
+    },
+    {
+     "n": "Primacy PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "ND Republican House Caucus",
+     "amt": 500.0
+    },
+    {
+     "n": "ND Oil PAC",
+     "amt": 350.0
+    },
+    {
+     "n": "Pioneer-PAC",
+     "amt": 250.26
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Christopher Dr. Tiongson",
+   "office": "State House",
+   "district": "41",
+   "committee": null,
+   "committee_id": "1010001587",
+   "party": "Democratic-NPL",
+   "total": 16672.81,
+   "n_contrib": 19,
+   "by_type": {
+    "individuals": 8420.07,
+    "pacs_orgs": 2760.0,
+    "party": 1000.0,
+    "self": 0.0,
+    "other": 4492.74
+   },
+   "top_groups": [
+    {
+     "n": "United Political Action Committee",
+     "amt": 1500.0
+    },
+    {
+     "n": "North Dakota Democratic-NPL Party - District 41",
+     "amt": 1000.0
+    },
+    {
+     "n": "ND Association of Realtors PAC (NDRPAC)",
+     "amt": 1000.0
+    },
+    {
+     "n": "Cass County Dems United",
+     "amt": 260.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Stacy Michelle Heidenreich",
+   "office": "State House",
+   "district": "41",
+   "committee": null,
+   "committee_id": "1010001594",
+   "party": "Democratic-NPL",
+   "total": 8403.04,
+   "n_contrib": 25,
+   "by_type": {
+    "individuals": 500.0,
+    "pacs_orgs": 2060.41,
+    "party": 1000.0,
+    "self": 0.0,
+    "other": 4842.63
+   },
+   "top_groups": [
+    {
+     "n": "North Dakota Democratic-NPL Party - District 41",
+     "amt": 1000.0
+    },
+    {
+     "n": "ND Association of Realtors PAC (NDRPAC)",
+     "amt": 1000.0
+    },
+    {
+     "n": "ND Bankers Association Political Action Committee - State (NDBANKPAC)",
+     "amt": 800.0
+    },
+    {
+     "n": "Cass County Dems United",
+     "amt": 260.41
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Dustin McNally",
+   "office": "State House",
+   "district": "42",
+   "committee": null,
+   "committee_id": "1010001462",
+   "party": "Republican",
+   "total": 30077.79,
+   "n_contrib": 25,
+   "by_type": {
+    "individuals": 2051.27,
+    "pacs_orgs": 24475.0,
+    "party": 0.0,
+    "self": 190.0,
+    "other": 3361.52
+   },
+   "top_groups": [
+    {
+     "n": "Armstrong For Governor",
+     "amt": 16450.0
+    },
+    {
+     "n": "ND Oil PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "TruKota PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "ND Rural Electric Political Action Committee (NDREPAC)",
+     "amt": 750.0
+    },
+    {
+     "n": "ND Chamber PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Nicole Dr. Derenne",
+   "office": "State House",
+   "district": "42",
+   "committee": "Nicole Derenne for District 42",
+   "committee_id": "1010001574",
+   "party": "Democratic-NPL",
+   "total": 18723.08,
+   "n_contrib": 24,
+   "by_type": {
+    "individuals": 5690.0,
+    "pacs_orgs": 6500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 6533.08
+   },
+   "top_groups": [
+    {
+     "n": "Dem-NPL District 42",
+     "amt": 5000.0
+    },
+    {
+     "n": "North Dakota United PAC",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Constance Lea Mrs. Osowski",
+   "office": "State House",
+   "district": "42",
+   "committee": null,
+   "committee_id": "1010001552",
+   "party": "Republican",
+   "total": 8746.22,
+   "n_contrib": 13,
+   "by_type": {
+    "individuals": 2800.0,
+    "pacs_orgs": 5746.22,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 200.0
+   },
+   "top_groups": [
+    {
+     "n": "Friends of Doug Osowski",
+     "amt": 4445.7
+    },
+    {
+     "n": "ND Republican House Caucus",
+     "amt": 500.0
+    },
+    {
+     "n": "CAR PAC",
+     "amt": 300.26
+    },
+    {
+     "n": "Pioneer PAC",
+     "amt": 250.26
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Ethan Harsell",
+   "office": "State House",
+   "district": "42",
+   "committee": null,
+   "committee_id": "1010001540",
+   "party": "Republican",
+   "total": 3087.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 1800.0,
+    "other": 1287.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Douglas Paul Osowski",
+   "office": "State House",
+   "district": "42",
+   "committee": null,
+   "committee_id": "1010001412",
+   "party": "Republican",
+   "total": 800.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 300.0,
+    "pacs_orgs": 500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "BAND PACT",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Mike Holmes",
+   "office": "State House",
+   "district": "43",
+   "committee": null,
+   "committee_id": "1010001534",
+   "party": "Republican",
+   "total": 32796.17,
+   "n_contrib": 31,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 14476.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 18320.17
+   },
+   "top_groups": [
+    {
+     "n": "Lignite Energy Council PAC (CoalPAC)",
+     "amt": 5000.0
+    },
+    {
+     "n": "ND Rural Electric Political Action Committee (NDREPAC)",
+     "amt": 1750.0
+    },
+    {
+     "n": "ND Oil PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "ND Chamber PAC",
+     "amt": 951.0
+    },
+    {
+     "n": "Minnkota Power Action Committee",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Tyler York",
+   "office": "State House",
+   "district": "43",
+   "committee": null,
+   "committee_id": "1010001585",
+   "party": "Democratic-NPL",
+   "total": 23804.0,
+   "n_contrib": 109,
+   "by_type": {
+    "individuals": 12750.0,
+    "pacs_orgs": 1500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 9554.0
+   },
+   "top_groups": [
+    {
+     "n": "United Political Action Committee",
+     "amt": 1500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jill T Mrs. Chandler",
+   "office": "State House",
+   "district": "43",
+   "committee": null,
+   "committee_id": "1010001541",
+   "party": "Republican",
+   "total": 12160.52,
+   "n_contrib": 16,
+   "by_type": {
+    "individuals": 4700.0,
+    "pacs_orgs": 1800.52,
+    "party": 0.0,
+    "self": 5010.0,
+    "other": 650.0
+   },
+   "top_groups": [
+    {
+     "n": "ND Association of Realtors PAC (NDRPAC)",
+     "amt": 500.0
+    },
+    {
+     "n": "ND Republican House Caucus",
+     "amt": 500.0
+    },
+    {
+     "n": "Automobile Dealers Association of North Dakota (CARPAC)",
+     "amt": 300.26
+    },
+    {
+     "n": "Pioneer-PAC",
+     "amt": 250.26
+    },
+    {
+     "n": "ND Bankers Association Political Action Committee - State (NDBANKPAC)",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Eric James Murphy",
+   "office": "State House",
+   "district": "43",
+   "committee": null,
+   "committee_id": "1010001351",
+   "party": "Republican",
+   "total": 10150.0,
+   "n_contrib": 27,
+   "by_type": {
+    "individuals": 4500.0,
+    "pacs_orgs": 3900.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1750.0
+   },
+   "top_groups": [
+    {
+     "n": "United Political Action Committee",
+     "amt": 1000.0
+    },
+    {
+     "n": "Independent Community Banks Political Action Committee",
+     "amt": 500.0
+    },
+    {
+     "n": "ND Bankers Association Political Action Committee - State (NDBANKPAC)",
+     "amt": 500.0
+    },
+    {
+     "n": "North Dakota Republican House Caucus",
+     "amt": 500.0
+    },
+    {
+     "n": "ND Oil PAC",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Lukas Arthur Mr. Maughan",
+   "office": "State House",
+   "district": "43",
+   "committee": null,
+   "committee_id": "1010001570",
+   "party": "Democratic-NPL",
+   "total": 2910.89,
+   "n_contrib": 29,
+   "by_type": {
+    "individuals": 1500.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1410.89
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Zachary M Ista",
+   "office": "State House",
+   "district": "43",
+   "committee": null,
+   "committee_id": "1010001289",
+   "party": "Democratic-NPL",
+   "total": 1200.0,
+   "n_contrib": 4,
+   "by_type": {
+    "individuals": 300.0,
+    "pacs_orgs": 800.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 100.0
+   },
+   "top_groups": [
+    {
+     "n": "ND Oil PAC",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Austin Foss",
+   "office": "State House",
+   "district": "44",
+   "committee": "Friends of Austin Foss",
+   "committee_id": "1010001425",
+   "party": "Democratic-NPL",
+   "total": 825.0,
+   "n_contrib": 5,
+   "by_type": {
+    "individuals": 650.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 175.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Karla Rose Ms. Hanson",
+   "office": "State House",
+   "district": "44",
+   "committee": null,
+   "committee_id": "1010001202",
+   "party": "Democratic-NPL",
+   "total": 200.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 200.0
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Scott Wagner",
+   "office": "State House",
+   "district": "45",
+   "committee": null,
+   "committee_id": "1010001322",
+   "party": "Republican",
+   "total": 24975.52,
+   "n_contrib": 41,
+   "by_type": {
+    "individuals": 4750.0,
+    "pacs_orgs": 14025.52,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 6200.0
+   },
+   "top_groups": [
+    {
+     "n": "ND Republican House Caucus",
+     "amt": 4500.0
+    },
+    {
+     "n": "ND House Republican Leadership Fund (HRLF)",
+     "amt": 3500.0
+    },
+    {
+     "n": "ND Oil PAC",
+     "amt": 1500.0
+    },
+    {
+     "n": "ND Association of Realtors PAC (NDRPAC)",
+     "amt": 1000.0
+    },
+    {
+     "n": "ND Rural Electric Political Action Committee (NDREPAC)",
+     "amt": 750.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Carrie McLeod",
+   "office": "State House",
+   "district": "45",
+   "committee": "Carrie McLeod",
+   "committee_id": "1010001377",
+   "party": "Republican",
+   "total": 20025.52,
+   "n_contrib": 22,
+   "by_type": {
+    "individuals": 2500.0,
+    "pacs_orgs": 14625.52,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 2900.0
+   },
+   "top_groups": [
+    {
+     "n": "ND Republican House Caucus",
+     "amt": 3000.0
+    },
+    {
+     "n": "ND House Republican Leadership Fund (HRLF)",
+     "amt": 2000.0
+    },
+    {
+     "n": "North Dakota Republican House Caucus",
+     "amt": 1500.0
+    },
+    {
+     "n": "House Republican Leadership Fund",
+     "amt": 1500.0
+    },
+    {
+     "n": "ND Oil PAC",
+     "amt": 1300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Ross Donald Mr. Lockhart",
+   "office": "State House",
+   "district": "45",
+   "committee": "Friends of Ross Lockhart",
+   "committee_id": "1010001475",
+   "party": "Democratic-NPL",
+   "total": 7109.7,
+   "n_contrib": 11,
+   "by_type": {
+    "individuals": 1850.0,
+    "pacs_orgs": 250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 5009.7
+   },
+   "top_groups": [
+    {
+     "n": "Cass County Democratic Women Plus",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Donald Jr. Mr. Lippert",
+   "office": "State House",
+   "district": "45",
+   "committee": null,
+   "committee_id": "1010001548",
+   "party": "Democratic-NPL",
+   "total": 3754.81,
+   "n_contrib": 30,
+   "by_type": {
+    "individuals": 1019.0,
+    "pacs_orgs": 1250.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1485.81
+   },
+   "top_groups": [
+    {
+     "n": "Cass County Dems United",
+     "amt": 250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jim Kasper",
+   "office": "State House",
+   "district": "46",
+   "committee": "Kasper for House",
+   "committee_id": "1010001182",
+   "party": "Republican",
+   "total": 1000.0,
+   "n_contrib": 1,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 1000.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "Primacy PAC",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Desiree D Morton",
+   "office": "State House",
+   "district": "46",
+   "committee": null,
+   "committee_id": "1010001413",
+   "party": "Republican",
+   "total": 600.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 500.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 100.0
+   },
+   "top_groups": [
+    {
+     "n": "Association of North Dakota Insurers Political Action Committee (ANDIPAC)",
+     "amt": 500.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Jon Lee",
+   "office": "State House",
+   "district": "47",
+   "committee": "Jon Lee for ND House District 47",
+   "committee_id": "1010001474",
+   "party": "Republican",
+   "total": 16568.09,
+   "n_contrib": 29,
+   "by_type": {
+    "individuals": 3750.0,
+    "pacs_orgs": 7475.52,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 5342.57
+   },
+   "top_groups": [
+    {
+     "n": "North Dakota Republican House Caucus",
+     "amt": 2000.0
+    },
+    {
+     "n": "ND Oil PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Bismarck Mandan Republican Women",
+     "amt": 850.0
+    },
+    {
+     "n": "ND Rural Electric Political Action Committee (NDREPAC)",
+     "amt": 500.0
+    },
+    {
+     "n": "BNI COAL PAC ND",
+     "amt": 350.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Michael Roger Motschenbacher",
+   "office": "State House",
+   "district": "47",
+   "committee": null,
+   "committee_id": "1010001301",
+   "party": "Republican",
+   "total": 13592.64,
+   "n_contrib": 27,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 11825.52,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 1767.12
+   },
+   "top_groups": [
+    {
+     "n": "Bismarck Area Republican Council (BARC)",
+     "amt": 2950.0
+    },
+    {
+     "n": "ND Republican House Caucus",
+     "amt": 2500.0
+    },
+    {
+     "n": "ND Association of Realtors PAC (NDRPAC)",
+     "amt": 1000.0
+    },
+    {
+     "n": "Bismarck Mandan Republican Women",
+     "amt": 850.0
+    },
+    {
+     "n": "ND Oil PAC",
+     "amt": 800.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Rosann Mrs. Jacobs-Fode",
+   "office": "State House",
+   "district": "47",
+   "committee": null,
+   "committee_id": "1010001543",
+   "party": "Democratic-NPL",
+   "total": 3769.31,
+   "n_contrib": 54,
+   "by_type": {
+    "individuals": 750.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 3019.31
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Lawrence R Klemin",
+   "office": "State House",
+   "district": "47",
+   "committee": null,
+   "committee_id": "1010001211",
+   "party": "Republican",
+   "total": 1750.0,
+   "n_contrib": 2,
+   "by_type": {
+    "individuals": 0.0,
+    "pacs_orgs": 1750.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "ND Oil PAC",
+     "amt": 300.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "Andrew Alexis Varvel",
+   "office": "State House",
+   "district": "47",
+   "committee": "VoteVarvel",
+   "committee_id": "1010001490",
+   "party": "Independent",
+   "total": 1316.43,
+   "n_contrib": 3,
+   "by_type": {
+    "individuals": 500.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 720.0,
+    "other": 96.43
+   },
+   "top_groups": [],
+   "src": null
+  },
+  {
+   "cand": "Cole Montoya",
+   "office": "State House",
+   "district": "47",
+   "committee": null,
+   "committee_id": "1010001555",
+   "party": "Democratic-NPL",
+   "total": 1102.53,
+   "n_contrib": 9,
+   "by_type": {
+    "individuals": 500.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 602.53
+   },
+   "top_groups": [],
+   "src": null
+  }
+ ]
+}
