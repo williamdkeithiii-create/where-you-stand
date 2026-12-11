@@ -135,12 +135,14 @@ if st == 200 and st2 == 200:
     haveS = set(attS.get('rolls', []))
     start = (max(haveS) if haveS else 0) + 1
     latestS = None; addedS = 0
-    for vn in range(start, newest + 1):
+    # senate.gov often posts a vote's own page before it adds the vote to the menu, so also try the next number
+    for vn in range(start, max(newest, start - 1) + 2):
         if addedS >= MAX_PER_RUN: break
         time.sleep(10)  # senate.gov asks for slow requests
         st, x = get('https://www.senate.gov/legislative/LIS/roll_call_votes/vote%d%d/vote_%d_%d_%05d.xml' % (cong, sess, cong, sess, vn))
         if st != 200 or '<roll_call_vote>' not in x:
-            out['skipped'].append('S-%d not available (%s)' % (vn, st)); break
+            if vn <= newest: out['skipped'].append('S-%d not available (%s)' % (vn, st))
+            break
         cnt_x = tag(x, 'count')
         T = {'Y': num(tag(cnt_x, 'yeas')), 'N': num(tag(cnt_x, 'nays')), 'P': num(tag(cnt_x, 'present')), 'NV': num(tag(cnt_x, 'absent'))}
         v = {}; raw = {'Y': 0, 'N': 0, 'P': 0, 'NV': 0}; bad = False
