@@ -18,4 +18,4 @@ jobs:
         with:
           python-version: '3.12'
       - name: Probe public site (no results)
-        run: python3 -I scripts/money/probe_wv.py
+        run: bash scripts/money/wv_chain.sh /tmp/wv_ca.pem && python3 -I scripts/money/probe_wv.py
