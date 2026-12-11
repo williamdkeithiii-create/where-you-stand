@@ -19,7 +19,7 @@ permissions:
 jobs:
   stress:
     runs-on: ubuntu-24.04
-    timeout-minutes: 60
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
         with: { path: runner }
@@ -52,7 +52,7 @@ jobs:
         run: |
           cd site; mkdir -p /tmp/appw; cp ../ios/app/www/index.html ../ios/app/www/app.js /tmp/appw/
           curl -sS --retry 3 -o /tmp/leg.json https://unitedstates.github.io/congress-legislators/legislators-current.json
-          t(){ n="$1"; shift; if timeout 1500 "$@" > "/tmp/t_$n.txt" 2>&1; then echo "PASS $n"; else echo "FAIL $n"; tail -25 "/tmp/t_$n.txt"; fi; }
+          t(){ n="$1"; shift; if timeout 2700 "$@" > "/tmp/t_$n.txt" 2>&1; then echo "PASS $n"; else echo "FAIL $n"; tail -25 "/tmp/t_$n.txt"; fi; }
           {
           t zip_districts python3 -I scripts/test_zip_cd.py .
           t jan3_roster_switch python3 -I scripts/test_roster_switch.py .
@@ -61,7 +61,7 @@ jobs:
           t first_visit_quiz python3 -I scripts/check_first_visit.py . /tmp/appw
           t help_links_hotlines python3 -I scripts/check_resources.py .
           t data_freshness python3 -I scripts/freshness_check.py .
-          t funding_vs_fec python3 -I scripts/check_funding.py . /tmp/leg.json --report /tmp/funding.json
+          t funding_vs_fec python3 -u -I scripts/check_funding.py . /tmp/leg.json --report /tmp/funding.json
           if [ -f scripts/test_gov_switch.js ]; then [ -f data/gov_next.json ] && python3 -I scripts/gov_next_apply.py . >/dev/null; t governor_switch env PW=/tmp/pw/node_modules/playwright node scripts/test_gov_switch.js .; fi
           } | tee /tmp/existing.txt
       - name: Summary

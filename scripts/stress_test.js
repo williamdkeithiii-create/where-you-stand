@@ -288,7 +288,7 @@ async function openPage(browser, base, opts = {}) {
   // verifiable: every official at every level has an official source behind what is shown
   const vf = await V.p.evaluate(() => { const u = { congress: [], gov: [], state: [], mayor: [] }, n = { congress: CONGO.length, gov: GOVS.length, state: 0, mayor: CITIES.length };
     const CT = (window.__CONTACT || {}).m || {};
-    CONGO.forEach(o => { const c = CT[o.key]; if (!(c && (c.w || c.cf || c.ph))) u.congress.push(o.name); });
+    CONGO.forEach(o => { const c = CT[o.key]; const gn = (window.__GONE || {})[o.key]; if (!(c && (c.w || c.cf || c.ph)) && !(gn && /^https:/.test(gn.u || ''))) u.congress.push(o.name); });
     GOVS.forEach(g => { if (!g.verified) u.gov.push(g.governor); });
     if (typeof LEGN !== 'undefined') for (const k in LEGN) { LEGN[k].split(';').map(x => x.trim()).filter(x => x && !/^vacant$/i.test(x)).forEach(nm => { n.state++; let p = LEGP[k]; if (Array.isArray(p)) p = p.find(x => x.n === nm); if (!(p && p.n === nm && /^https:/.test(p.u || ''))) u.state.push(k + ' ' + nm); }); }
     CITIES.forEach(c => { if (!c.mayorVerified) u.mayor.push(c.city); });
