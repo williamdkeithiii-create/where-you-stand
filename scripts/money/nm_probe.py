@@ -1,30 +1,27 @@
 #!/usr/bin/env python3
-"""Probe the New Mexico CFIS public site (structure only: script files, API routes). Prints no transaction data."""
-import re, sys, urllib.request, urllib.parse
+"""Probe the New Mexico CFIS public Data Download page (structure only). Prints no transaction rows."""
+import json, re, urllib.request
 UA = 'where-you-stand-data/1.0 (public voter guide; GitHub Actions)'
 BASE = 'https://login.cfis.sos.state.nm.us/'
-def get(u):
-    r = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': UA}), timeout=60)
-    return r.status, r.headers.get('Content-Type'), r.read().decode('utf-8', 'replace')
-st, ct, h = get(BASE)
-print('index', st, ct, len(h))
-print(h[:1500])
-srcs = re.findall(r'<script[^>]+src="([^"]+)"', h)
-print('scripts:', srcs)
-seen = set()
-for s in srcs:
-    u = urllib.parse.urljoin(BASE, s)
+def get(u, n=None):
+    r = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': UA, 'Accept': 'application/json, text/plain, */*'}), timeout=120)
+    b = r.read(n) if n else r.read()
+    return r.status, dict(r.headers), b.decode('utf-8', 'replace')
+st, hd, p = get(BASE + 'modules/partials/public/dataDownload.html')
+print('partial', st, len(p)); print(re.sub(r'\n\s*\n', '\n', p)[:12000])
+st, hd, js = get(BASE + 'build/gcrControllers.js?version=20261201.1')
+for m in re.finditer(r'dataDownloadController', js):
+    print('--- controller at', m.start()); print(js[m.start()-100:m.start()+7000])
+    break
+st, hd, cj = get(BASE + 'build/cfis.js?version=20261201.1')
+i = cj.find('serviceUrl')
+for m in list(re.finditer(r'serviceUrl\s*=', cj))[:5]:
+    print('serviceUrl def:', cj[m.start()-200:m.start()+200].replace('\n', ' '))
+for path in ['api/DataDownload/GetCheckDatadownload?pageNumber=1&pageSize=50&sortDir=desc&sortedBy=',
+             'api///DataDownload/GetCheckDatadownload?pageNumber=1&pageSize=50&sortDir=desc&sortedBy=']:
     try:
-        st, ct, js = get(u)
+        st, hd, t = get(BASE + path)
+        print('LIST', path, st, hd.get('Content-Type'), len(t)); print(t[:6000])
+        break
     except Exception as e:
-        print('fail', u, e); continue
-    print('==', u, st, len(js))
-    for m in sorted(set(re.findall(r'["\'`]([^"\'`\s]{0,80}(?:api|Api|API)[^"\'`\s]{0,120})["\'`]', js)))[:200]:
-        print('  str:', m)
-    for kw in ('ataDownload', 'ownload', 'Export', 'CSV', 'csv'):
-        for mm in list(re.finditer(kw, js))[:25]:
-            snip = js[max(0, mm.start()-200):mm.end()+250].replace('\n', ' ')
-            key = snip[150:300]
-            if key in seen: continue
-            seen.add(key)
-            print('  [%s] ...%s...' % (kw, snip))
+        print('LIST fail', path, e)
