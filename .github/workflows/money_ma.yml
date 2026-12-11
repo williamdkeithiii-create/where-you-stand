@@ -22,4 +22,4 @@ jobs:
         with:
           python-version: '3.12'
       - name: Probe site
-        run: python3 -I scripts/money/ma_probe3.py
+        run: python3 -I scripts/money/ma_probe4.py
