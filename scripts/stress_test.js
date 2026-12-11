@@ -269,7 +269,7 @@ async function openPage(browser, base, opts = {}) {
       for (const k in D.members) { const a = D.members[k], o = byKey[k]; if (!o) { out.mism.push(a.n + ': in the app, not on the site'); continue; }
         cmp(a.n, 'name', a.n, o.name); cmp(a.n, 'chamber', a.c, o.chamber); cmp(a.n, 'state', a.st, o.st); cmp(a.n, 'district', a.g || '', o.g || '');
         let g = null; try { g = HOME.gradeOf(o); } catch (e) { } cmp(a.n, 'grade', a.gr ? a.gr.g : '', g ? g.g : '');
-        const F = (window.WYS_FUND || {})[k]; if (a.gr && a.gr.f != null || F) cmp(a.n, 'funding score', a.gr && a.gr.f != null ? a.gr.f : '', F ? F[0] : '');
+        const F = (window.WYS_FUND || {})[k]; if (a.gr && a.gr.f != null || F) cmp(a.n, 'funding score', a.gr && a.gr.f != null ? a.gr.f : (a.fs != null ? a.fs : ''), F ? F[0] : '');
         const c = CT[k] || {}; const gn = (window.__GONE || {})[k] || {}; cmp(a.n, 'phone', a.ph || '', c.ph || gn.ph || ''); 
         const cl = CLS.m[k] || {}; cmp(a.n, 'class year', a.y || '', cl.y || '');
       }
