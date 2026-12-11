@@ -19,10 +19,11 @@ const srv = http.createServer((req, rsp) => {
     ['home-desktop-full', '/', 1366, 900, true],
     ['about-phone', '/about.html', 430, 932, true],
     ['zip-phone', '/?zip=90012', 430, 932, true],
-    ['app-phone', '/app/www/index.html', 430, 932, true],
+    ['quiz-phone', '/?quiz=1', 430, 932, false, true],
   ];
-  for (const [name, url, w, h, full] of jobs) {
+  for (const [name, url, w, h, full, onb] of jobs) {
     const ctx = await b.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: full ? 1 : 2 });
+    if (!onb) await ctx.addInitScript(() => { try { localStorage.setItem('wysOnbSeen', '2026-12-11'); } catch (e) {} });
     const p = await ctx.newPage(); const errs = [];
     p.on('pageerror', e => errs.push(String(e).slice(0, 160)));
     try {

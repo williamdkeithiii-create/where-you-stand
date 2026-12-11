@@ -4293,6 +4293,44 @@ html.wh-sub header.bar{display:none!important}
 .gtabs button{font-size:14px;font-weight:700}
 .mr-nav button[aria-current]{color:var(--accent)}
 </style>
+<style id="wysLitSeat">
+/* Lit Seat look A (test branch, Dec 2026): navy + one mint accent, IBM Plex. Overrides the light style above. */
+:root{--bg:#0B0F14;--panel:#141A22;--panel2:#10161D;--line:#222B36;--line2:#2A3440;--ink:#E6EDF3;--muted:#AEB7C2;--dim:#7C8794;
+ --accent:#2EE59D;--accent-ink:#06231A;--you:#F5C542;--warn:#FF6B5B;--lo:#14212A;--hi:#2EE59D;--none:#141C25;--surface:#141A22;color-scheme:dark}
+html,body,html.wh-on body,body::before{background:var(--bg)!important;color:var(--ink)}
+a{color:#5EF0BD}
+.panel{border-color:var(--line);box-shadow:none}
+.ph{background:var(--panel)}
+.eyebrow{font-family:"IBM Plex Mono",ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+select,input,textarea{background:#0B0F14!important;color:var(--ink);border-color:var(--line2)}
+input::placeholder,textarea::placeholder{color:#7C8794}
+.btn{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+#mrArch{background:#1E1A0E;border-color:#4A3D17;color:var(--ink)}
+html.wh-sub .wh-back,html.wh-sub .wys-me,html.wh-on .wys-me,.wh-back{background:var(--panel)!important;color:var(--ink)!important;border:1px solid var(--line2)!important;box-shadow:0 4px 14px rgba(0,0,0,.4)!important}
+html.wh-on header.bar,header.bar{background:rgba(11,15,20,.92)!important;border-color:var(--line)!important}
+html.wh-on header.bar .brand,.wh,.wh-hello h1{color:var(--ink)!important}
+.wh-rep,.wh-tiles button{background:var(--panel)!important;color:var(--ink)!important;border:1px solid var(--line)!important;box-shadow:none!important}
+.wh-rep:hover,.wh-tiles button:hover{border-color:#3A4654!important}
+.wh-zip,.wh-plus,.wh-gm,.wh-sharp{background:#10261D!important;color:#5EF0BD!important}
+.wh-chip,.wh-ii,.sd-chip{background:#1B232D!important;color:#C9D1DA!important}
+.wh-chip.y,.sd-chip.y,.cls-y.cls-sophomore{background:#14243A!important;color:#9CC3FF!important}
+.wh-chip.n,.wh-ii.no,.sd-chip.n,.wh-gone{background:#2A1618!important;color:#FFA6A0!important}
+.wh-chip.miss,.sd-chip.x,.cls-y.cls-senior,.wh-folt{background:#2A2010!important;color:#F5C542!important}
+.wh-ii.ok,.cls-y{background:#10261D!important;color:#8FF2C6!important}
+.cls-y.cls-junior{background:#22183A!important;color:#CDB4FF!important}
+.wh-quiz,.wys-rev .rv-go,#topicNews .tn-go,.wys-re .re-btn{background:var(--accent)!important;color:var(--accent-ink)!important}
+html.wh-on .wys-rev,.wys-rev,#topicNews,.wys-re,html.wh-on .wys-re{background:var(--panel)!important;color:var(--ink)!important;border-color:var(--line)!important}
+html.wh-on .wys-rev li,#topicNews li,html.wh-on .wys-re .re-vote,html.wh-on .wys-re .re-p,html.wh-on .wys-re .re-need div,html.wh-on .sd-card,html.wh-on .sd-tbl th,html.wh-on .sd-tbl td,.sd-tbl th,.sd-tbl td{border-color:var(--line)!important}
+#topicNews .tn-n{color:var(--accent)!important}
+.sd-bar{background:#1B232D!important}
+#wysSdoh,#wysReentry,#wysReviews{border-color:var(--line)!important;background:var(--panel)}
+#wysSdoh>summary p,#wysReentry>summary p,#wysFoot span{color:var(--muted)!important}
+#wysFoot a,#wysResLbl .rl-k{color:#5EF0BD!important}
+#wysResLbl .rl-t{color:var(--ink)!important}
+.onb-card{background:#141A22!important;border-color:var(--line2)!important}
+#congWrap{--bg:#0B0F14;--panel:#141A22;--panel2:#10161D;--line:#222B36;--line2:#2A3440;--ink:#E6EDF3;--muted:#AEB7C2;--dim:#7C8794;--accent:#2EE59D;--accent-ink:#06231A;--link:#5EF0BD;--none:#141C25;--off:#1B232D;--nio:#3A4654;color-scheme:dark}
+</style>
+
 <script>(function(){function add(){var R=document.getElementById('myRaces'); if(!R||document.getElementById('mrArch')) return; var d=document.createElement('div'); d.id='mrArch'; d.setAttribute('role','note');
 d.innerHTML='<b>2026 election: archive</b>Voting ended Nov 3, 2026. The members of Congress elected that day are sworn in Jan 3, 2027, and show on Home from then. For every other race and ballot measure, check your state\u2019s <a href="https://www.usa.gov/election-results">official results</a>.';
 var h=R.querySelector('.ph'); if(h&&h.nextSibling) R.insertBefore(d,h.nextSibling); else R.prepend(d);}
