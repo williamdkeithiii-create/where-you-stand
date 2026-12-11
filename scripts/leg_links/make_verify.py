@@ -26,7 +26,7 @@ def dre(key):
         return PR_SEN.get(d)
     if st == '02' and key[0] == 'U':
         d = key[5]
-    g = r'(district|dist\.?|distrito|hd|sd|no\.)\s*:?\s*(no\.\s*)?0*' + re.escape(d.lower()) + r'\b'
+    g = r'(district|dist\.?|distrito|hd|sd|no\.)\s*[:\-]?\s*(no\.\s*)?0*' + re.escape(d.lower()) + r'\b'
     if st == '56':
         g += r'|\b[hs]0*' + re.escape(d) + r'\b'
     if st == '72' and key[0] == 'L':

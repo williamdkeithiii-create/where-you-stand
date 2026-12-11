@@ -51,8 +51,8 @@ def first_ok(a, b):
 
 def split_name(s):
     """Official name to (given tokens, last tokens). Handles 'Last, First M.' and quoted nicknames."""
-    nick = re.findall(r'[\"“”‘’\'(]([A-Za-z.]+)[\"“”‘’\')]', s)
-    s2 = re.sub(r'\(.*?\)|[\"“”].*?[\"“”]|‘.*?’', ' ', s)
+    nick = re.findall(r'[\"“”‘’\'(«]([A-Za-z.]+)[\"“”‘’\')»]', s)
+    s2 = re.sub(r'\(.*?\)|[\"“”].*?[\"“”]|‘.*?’|«.*?»', ' ', s)
     s2 = re.sub(r',\s*(jr|sr|ii|iii|iv)\.?\b', ' ', s2, flags=re.I)
     if ',' in s2:
         last, first = s2.split(',', 1)
@@ -314,13 +314,22 @@ def ex_AL():
     return out
 
 def ex_PRH():
+    """Puerto Rico House: each representative's own page (camara.pr.gov/team/...) with the district shown beside it."""
     out = []
-    t = (raw('PR_H') or {}).get('text', '')
-    for m in re.finditer(r'\n([A-ZÁÉÍÓÚÑÜ][A-ZÁÉÍÓÚÑÜ‘’\'"“”. \-]{4,})\n(?:[^\n]*\n){0,4}?Distrito:\s*\n(?:\s*\n)*\s*(\d+)\s*[–-]', t):
-        out.append(('L', m.group(2), m.group(1).title(), 'https://www.camara.pr.gov/representante/', 'PR_H'))
+    for u, t, c in links('PR_H', r'^https://www\.camara\.pr\.gov/team/[a-z0-9\-]+/$'):
+        m = re.match(r'(.+?)\s+(?:Presidente|Presidenta|Vice-Presidente|Vice-Presidenta|Portavoz\S*|Secretari\S*)?\s*Distrito:\s*(\d+)\s*[\u2013-]', t)
+        if m:
+            out.append(('L', m.group(2), m.group(1).title(), u, 'PR_H'))
+    return out
+def ex_MI():
+    """Michigan House: the official list (house.mi.gov/AllRepresentatives). A member it shows without a page of their own gets the list itself."""
+    out = []
+    h = (raw('MI_H') or {}).get('html', '')
+    for m in re.finditer(r'<div class="page-search-target">\s*([^<]+?),\s*Rep\.\s*([^<]+?)\s+District-(\d+)\s*</div>', h):
+        out.append(('L', m.group(3), m.group(2) + ' ' + m.group(1), 'https://www.house.mi.gov/AllRepresentatives', 'MI_H'))
     return out
 
-EX = {'01': ex_AL, '30': ex_MT, '10': ex_DE, '72': ex_PR, '54': ex_WV, '38': ex_ND, '44': ex_RI, '46': ex_SD, '35': ex_NM, '49': ex_UT, '41': ex_OR, '36': ex_NY, '56': ex_WY, '02': ex_AK,
+EX = {'26': ex_MI, '01': ex_AL, '30': ex_MT, '10': ex_DE, '72': ex_PR, '54': ex_WV, '38': ex_ND, '44': ex_RI, '46': ex_SD, '35': ex_NM, '49': ex_UT, '41': ex_OR, '36': ex_NY, '56': ex_WY, '02': ex_AK,
       '31': ex_NE, '32': ex_NV, '24': ex_MD, '20': ex_KS, '22': ex_LA, '05': ex_AR, '17': ex_IL, '08': ex_CO, '13': ex_GA}
 
 def run(states=None):
