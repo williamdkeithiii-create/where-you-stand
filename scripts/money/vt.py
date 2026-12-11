@@ -69,6 +69,40 @@ STRONG_ORG = re.compile(
     re.I)
 
 
+# Same rule as the workflow's privacy gate (scripts/money/vt_privacy.py), applied here first so a
+# questionable name is dropped rather than published.
+PG_ORG = re.compile(r"\b(PAC|PACS|COMMITTEE|CMTE|INC|INCORPORATED|LLC|LLP|LTD|PLLC|CORP|CORPORATION|COMPANY|CO|UNION|"
+                 r"ASSOCIATION|ASSN|PARTY|FUND|COUNCIL|FEDERATION|LOCAL|FOUNDATION|LEAGUE|COALITION|ALLIANCE|CAUCUS|"
+                 r"BANK|HOSPITAL|NETWORK|AFL-CIO|SEIU|IBEW|NEA|AFT|INSTITUTE|SOCIETY|CHAMBER|COOPERATIVE|CO-OP|"
+                 r"REALTORS|INDUSTRIES|ENTERPRISES|HOLDINGS|SERVICES|GROUP|PARTNERS|PARTNERSHIP|DEMOCRATS|"
+                 r"REPUBLICANS|DEMOCRATIC|REPUBLICAN|PROGRESSIVE|GOP|VERMONT|VERMONTERS|NATIONAL|AMERICAN|AMERICA|"
+                 r"FARM|FARMS|ENERGY|POWER|INSURANCE|HEALTH|SYSTEMS|CONSULTING|MANAGEMENT|SOLUTIONS|UTILITIES|"
+                 r"CAPITAL|PROJECT|ACTION|CLUB|VICTORY|ORGANIZATION|BROTHERHOOD|TEAMSTERS|CONTRACTORS|BUILDERS|FIRM)\b",
+                 re.I)
+PG_WEAK = re.compile(r"\b(LLC|PLLC|PC|PA|LLP|INC|LTD|CO|FIRM)\b\.?", re.I)
+PG_TRUST = re.compile(r"\b(PG_TRUST|REVOCABLE|IRREVOCABLE|LIVING|FAMILY|ESTATE|PG_TRUSTEE)\b", re.I)
+PG_HONOR = re.compile(r"\b(MR|MRS|MS|DR|JR|SR|II|III|IV|ESQ|MD|DDS|CPA)\b\.?", re.I)
+
+
+def privacy_flag(name):
+    n = ' '.join((name or '').replace('&', ' and ').split())
+    if not n or not PG_ORG.search(n):
+        return 'no organization word'
+    strong = PG_ORG.search(PG_WEAK.sub(' ', PG_TRUST.sub(' ', n)))
+    if PG_TRUST.search(n) and not strong:
+        return 'personal trust'
+    if not strong:
+        core = [w for w in re.split(r"[\s,.]+", PG_WEAK.sub(' ', n)) if w]
+        if len(core) <= 3:
+            return 'one-person practice'
+    if PG_HONOR.search(n) and not strong:
+        return 'title or suffix'
+    if re.fullmatch(r"[A-Za-z'-]+,\s*[A-Za-z'.-]+(\s+[A-Za-z]\.?)?", n):
+        return 'Last, First pattern'
+    return None
+
+
+
 def likely_person(name):
     """True when a name is probably a person, a personal trust or a one-person practice."""
     n = ' '.join((name or '').replace('&', ' AND ').split())
@@ -83,7 +117,7 @@ def likely_person(name):
             return True
     if not ORG_RE.search(n):
         return True
-    return False
+    return bool(privacy_flag(n))
 
 
 def post(path, body, tries=4):

@@ -39,6 +39,11 @@ jobs:
           print(Counter(x['office'] for x in f))
           print('party', Counter(x['party'] for x in f))
           print('legislative filers with district', sum(1 for x in f if x['district']))
+          bt = Counter()
+          for x in f:
+              bt.update(x['by_type'])
+          print('by_type totals', {k: round(v) for k, v in bt.items()})
+          print('filers with top_groups', sum(1 for x in f if x['top_groups']))
           for x in sorted(f, key=lambda x: -x['total'])[:10]:
               print(x['office'], x['district'], x['cand'], x['total'], x['n_contrib'])
           for x in f:
