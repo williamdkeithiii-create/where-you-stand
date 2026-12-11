@@ -429,86 +429,6 @@
    "src": null
   },
   {
-   "cand": "DAVE WORDEKEMPER",
-   "office": "State Senate",
-   "district": null,
-   "committee": "DAVE WORDEKEMPER FOR LEGISLATURE",
-   "committee_id": "9310",
-   "party": null,
-   "total": 18938.1,
-   "n_contrib": 75,
-   "by_type": {
-    "individuals": 883.27,
-    "pacs_orgs": 18054.83,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "NEBRASKA REALTORS PAC",
-     "amt": 2500.0
-    },
-    {
-     "n": "REYNOLDS AMERICAN INC. / RAI SERVICES",
-     "amt": 1500.0
-    },
-    {
-     "n": "NEBRASKA STATE EDUCATION ASSOCIATION PAC",
-     "amt": 1043.27
-    },
-    {
-     "n": "NEBRASKA CATTLEMEN INC NC STATE PAC",
-     "amt": 1000.0
-    },
-    {
-     "n": "PACIFIC LIFE INSURANCE COMPANY",
-     "amt": 1000.0
-    }
-   ],
-   "src": null
-  },
-  {
-   "cand": "STANLEY CLOUSE",
-   "office": "State Senate",
-   "district": null,
-   "committee": "CLOUSE FOR LEGISLATURE",
-   "committee_id": "9192",
-   "party": null,
-   "total": 18157.78,
-   "n_contrib": 61,
-   "by_type": {
-    "individuals": 1403.0,
-    "pacs_orgs": 16754.78,
-    "party": 0.0,
-    "self": 0.0,
-    "other": 0.0
-   },
-   "top_groups": [
-    {
-     "n": "CARE PAC",
-     "amt": 1000.0
-    },
-    {
-     "n": "ALTRIA CLIENT SERVICES LLC & ITS AFFILIATES",
-     "amt": 1000.0
-    },
-    {
-     "n": "INVENERGY, LLC",
-     "amt": 1000.0
-    },
-    {
-     "n": "KAAPA ETHANOL HOLDINGS, LLC",
-     "amt": 1000.0
-    },
-    {
-     "n": "PEETZ & COMPANY",
-     "amt": 750.0
-    }
-   ],
-   "src": null
-  },
-  {
    "cand": "MIKE ALBRECHT",
    "office": "State Senate",
    "district": null,
@@ -1714,6 +1634,46 @@
     },
     {
      "n": "KIEWIT CORPORATION",
+     "amt": 1000.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "DAVE WORDEKEMPER",
+   "office": "State Senate",
+   "district": "15",
+   "committee": "DAVE WORDEKEMPER FOR LEGISLATURE",
+   "committee_id": "9310",
+   "party": null,
+   "total": 18938.1,
+   "n_contrib": 75,
+   "by_type": {
+    "individuals": 883.27,
+    "pacs_orgs": 18054.83,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "NEBRASKA REALTORS PAC",
+     "amt": 2500.0
+    },
+    {
+     "n": "REYNOLDS AMERICAN INC. / RAI SERVICES",
+     "amt": 1500.0
+    },
+    {
+     "n": "NEBRASKA STATE EDUCATION ASSOCIATION PAC",
+     "amt": 1043.27
+    },
+    {
+     "n": "NEBRASKA CATTLEMEN INC NC STATE PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "PACIFIC LIFE INSURANCE COMPANY",
      "amt": 1000.0
     }
    ],
@@ -3038,6 +2998,46 @@
     {
      "n": "COMMUNITY ORGANIZATION FOR PUBLIC SAFETY PAC (COPS PAC)",
      "amt": 5250.0
+    }
+   ],
+   "src": null
+  },
+  {
+   "cand": "STANLEY CLOUSE",
+   "office": "State Senate",
+   "district": "37",
+   "committee": "CLOUSE FOR LEGISLATURE",
+   "committee_id": "9192",
+   "party": null,
+   "total": 18157.78,
+   "n_contrib": 61,
+   "by_type": {
+    "individuals": 1403.0,
+    "pacs_orgs": 16754.78,
+    "party": 0.0,
+    "self": 0.0,
+    "other": 0.0
+   },
+   "top_groups": [
+    {
+     "n": "CARE PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "ALTRIA CLIENT SERVICES LLC & ITS AFFILIATES",
+     "amt": 1000.0
+    },
+    {
+     "n": "INVENERGY, LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "KAAPA ETHANOL HOLDINGS, LLC",
+     "amt": 1000.0
+    },
+    {
+     "n": "PEETZ & COMPANY",
+     "amt": 750.0
     }
    ],
    "src": null
