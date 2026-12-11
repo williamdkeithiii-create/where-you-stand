@@ -4,7 +4,7 @@
  "src": "https://secure.kentucky.gov/kref/publicsearch/ToCandidateSearch",
  "through": "2026-12-03",
  "cycle_from": "2025-01-01",
- "notes": "Contributions to candidates for State Representative, State Senator and the statewide offices on the 2026-2028 ballots, as reported to KREF, received on or after 2025-01-01. Primary and general election accounts are added together. Loans, loan repayments, interest, carried-forward balances and debt assumptions are excluded. Unitemized, anonymous and cash receipts count as other. Party and caucus committees count as party. Party affiliation is not in the export.",
+ "notes": "Contributions to candidates for State Representative, State Senator and the statewide offices on the 2026-2028 ballots, as reported to KREF, received on or after 2025-01-01. Primary and general election accounts are added together. Loans, loan repayments, transfers between accounts, interest, carried-forward balances and debt assumptions are excluded. Unitemized, anonymous and cash receipts count as other. Party and caucus committees count as party. Party affiliation is not in the export.",
  "filers": [
   {
    "cand": "Russell Coleman",
@@ -375,14 +375,14 @@
    "committee": null,
    "committee_id": null,
    "party": null,
-   "total": 286478.58,
-   "n_contrib": 96,
+   "total": 202916.29,
+   "n_contrib": 95,
    "by_type": {
     "individuals": 81300.0,
     "pacs_orgs": 18150.0,
     "party": 5750.0,
     "self": 0.0,
-    "other": 181278.58
+    "other": 97716.29
    },
    "top_groups": [
     {
@@ -398,11 +398,11 @@
      "amt": 2200.0
     },
     {
-     "n": "Kentucky Bankers Committee",
+     "n": "AGC of Kentucky PAC",
      "amt": 2000.0
     },
     {
-     "n": "AGC of Kentucky PAC",
+     "n": "Kentucky Bankers Committee",
      "amt": 2000.0
     }
    ],
@@ -554,14 +554,14 @@
    "committee": null,
    "committee_id": null,
    "party": null,
-   "total": 304377.74,
-   "n_contrib": 57,
+   "total": 61750.0,
+   "n_contrib": 55,
    "by_type": {
     "individuals": 2900.0,
     "pacs_orgs": 58850.0,
     "party": 0.0,
     "self": 0.0,
-    "other": 242627.74
+    "other": 0.0
    },
    "top_groups": [
     {
@@ -573,15 +573,15 @@
      "amt": 2200.0
     },
     {
-     "n": "KDA Bourbon Trail PAC",
+     "n": "Kentucky Realtors Political Action Committee",
      "amt": 2200.0
     },
     {
-     "n": "Bluegrass Committee / A Multi Candidate Committee",
+     "n": "Plumbers & Pipefitters Local 502 - PAF State Fund",
      "amt": 2200.0
     },
     {
-     "n": "KY Assoc of Health Care Facilities - Political Action Committee",
+     "n": "Brown-Forman Corporation-Non Partisan CMTE for Responsible Government",
      "amt": 2200.0
     }
    ],
@@ -669,19 +669,19 @@
      "amt": 2200.0
     },
     {
-     "n": "Tyson Foods Inc PAC",
-     "amt": 1000.0
-    },
-    {
      "n": "Charter Kentucky Employee PAC",
      "amt": 1000.0
     },
     {
-     "n": "Kentucky Soybean Assoc",
+     "n": "Tyson Foods Inc PAC",
      "amt": 1000.0
     },
     {
      "n": "Marathon Petroleum Corp Employees PAC",
+     "amt": 1000.0
+    },
+    {
+     "n": "Kentucky Soybean Assoc",
      "amt": 1000.0
     }
    ],
@@ -694,14 +694,14 @@
    "committee": null,
    "committee_id": null,
    "party": null,
-   "total": 40755.06,
-   "n_contrib": 79,
+   "total": 34655.0,
+   "n_contrib": 75,
    "by_type": {
     "individuals": 19505.0,
     "pacs_orgs": 1750.0,
     "party": 12650.0,
     "self": 300.0,
-    "other": 6550.06
+    "other": 450.0
    },
    "top_groups": [
     {
@@ -813,14 +813,14 @@
    "committee": null,
    "committee_id": null,
    "party": null,
-   "total": 127108.95,
-   "n_contrib": 141,
+   "total": 73320.67,
+   "n_contrib": 140,
    "by_type": {
     "individuals": 43318.17,
     "pacs_orgs": 20050.0,
     "party": 9752.5,
     "self": 0.0,
-    "other": 53988.28
+    "other": 200.0
    },
    "top_groups": [
     {
@@ -877,14 +877,14 @@
    "committee": null,
    "committee_id": null,
    "party": null,
-   "total": 49443.78,
-   "n_contrib": 32,
+   "total": 26900.0,
+   "n_contrib": 30,
    "by_type": {
     "individuals": 0.0,
     "pacs_orgs": 26900.0,
     "party": 0.0,
     "self": 0.0,
-    "other": 22543.78
+    "other": 0.0
    },
    "top_groups": [
     {
@@ -896,15 +896,15 @@
      "amt": 2200.0
     },
     {
-     "n": "Kentucky Bakers Committee PAC",
-     "amt": 2000.0
-    },
-    {
      "n": "Kentucky Agents PAC",
      "amt": 2000.0
     },
     {
      "n": "Ky Oil & Gas Assoc PAC",
+     "amt": 2000.0
+    },
+    {
+     "n": "Kentucky Bakers Committee PAC",
      "amt": 2000.0
     }
    ],
@@ -917,14 +917,14 @@
    "committee": null,
    "committee_id": null,
    "party": null,
-   "total": 99285.8,
-   "n_contrib": 136,
+   "total": 87250.0,
+   "n_contrib": 135,
    "by_type": {
     "individuals": 54875.0,
     "pacs_orgs": 23750.0,
     "party": 7900.0,
     "self": 0.0,
-    "other": 12760.8
+    "other": 725.0
    },
    "top_groups": [
     {
@@ -1068,14 +1068,14 @@
    "committee": null,
    "committee_id": null,
    "party": null,
-   "total": 84150.28,
-   "n_contrib": 82,
+   "total": 63030.95,
+   "n_contrib": 81,
    "by_type": {
     "individuals": 22646.06,
     "pacs_orgs": 40250.0,
     "party": 0.0,
     "self": 134.89,
-    "other": 21119.33
+    "other": 0.0
    },
    "top_groups": [
     {
@@ -1167,14 +1167,14 @@
    "committee": null,
    "committee_id": null,
    "party": null,
-   "total": 47093.02,
-   "n_contrib": 32,
+   "total": 25300.0,
+   "n_contrib": 31,
    "by_type": {
     "individuals": 3700.0,
     "pacs_orgs": 21600.0,
     "party": 0.0,
     "self": 0.0,
-    "other": 21793.02
+    "other": 0.0
    },
    "top_groups": [
     {
@@ -1367,14 +1367,14 @@
    "committee": null,
    "committee_id": null,
    "party": null,
-   "total": 22189.12,
-   "n_contrib": 24,
+   "total": 16450.0,
+   "n_contrib": 23,
    "by_type": {
     "individuals": 0.0,
     "pacs_orgs": 16450.0,
     "party": 0.0,
     "self": 0.0,
-    "other": 5739.12
+    "other": 0.0
    },
    "top_groups": [
     {
@@ -1407,14 +1407,14 @@
    "committee": null,
    "committee_id": null,
    "party": null,
-   "total": 26722.93,
-   "n_contrib": 15,
+   "total": 10950.0,
+   "n_contrib": 14,
    "by_type": {
     "individuals": 250.0,
     "pacs_orgs": 10400.0,
     "party": 0.0,
     "self": 300.0,
-    "other": 15772.93
+    "other": 0.0
    },
    "top_groups": [
     {
@@ -1617,11 +1617,11 @@
      "amt": 1000.0
     },
     {
-     "n": "Ky Auto Dealers Association (Kadet)",
+     "n": "Charter Spectrum Employee Pac",
      "amt": 1000.0
     },
     {
-     "n": "Charter Spectrum Employee Pac",
+     "n": "Ky Auto Dealers Association (Kadet)",
      "amt": 1000.0
     }
    ],
@@ -1900,14 +1900,14 @@
    "committee": null,
    "committee_id": null,
    "party": null,
-   "total": 118725.81,
-   "n_contrib": 26,
+   "total": 50198.64,
+   "n_contrib": 25,
    "by_type": {
     "individuals": 19600.0,
     "pacs_orgs": 1750.0,
     "party": 0.0,
     "self": 25000.0,
-    "other": 72375.81
+    "other": 3848.64
    },
    "top_groups": [
     {
@@ -2072,14 +2072,14 @@
    "committee": null,
    "committee_id": null,
    "party": null,
-   "total": 152445.45,
-   "n_contrib": 169,
+   "total": 132673.75,
+   "n_contrib": 168,
    "by_type": {
     "individuals": 30392.56,
     "pacs_orgs": 39950.0,
     "party": 61127.89,
     "self": 643.3,
-    "other": 20331.7
+    "other": 560.0
    },
    "top_groups": [
     {
@@ -2152,14 +2152,14 @@
    "committee": null,
    "committee_id": null,
    "party": null,
-   "total": 292435.73,
-   "n_contrib": 276,
+   "total": 281603.3,
+   "n_contrib": 275,
    "by_type": {
     "individuals": 164953.3,
     "pacs_orgs": 106650.0,
     "party": 10000.0,
     "self": 0.0,
-    "other": 10832.43
+    "other": 0.0
    },
    "top_groups": [
     {
@@ -2192,14 +2192,14 @@
    "committee": null,
    "committee_id": null,
    "party": null,
-   "total": 45461.79,
-   "n_contrib": 185,
+   "total": 44177.5,
+   "n_contrib": 184,
    "by_type": {
     "individuals": 30187.5,
     "pacs_orgs": 13600.0,
     "party": 0.0,
     "self": 0.0,
-    "other": 1674.29
+    "other": 390.0
    },
    "top_groups": [
     {
@@ -2329,14 +2329,14 @@
    "committee": null,
    "committee_id": null,
    "party": null,
-   "total": 178546.07,
-   "n_contrib": 188,
+   "total": 111794.14,
+   "n_contrib": 187,
    "by_type": {
     "individuals": 49595.14,
     "pacs_orgs": 50650.0,
     "party": 5000.0,
     "self": 0.0,
-    "other": 73300.93
+    "other": 6549.0
    },
    "top_groups": [
     {
@@ -2534,7 +2534,7 @@
      "amt": 17073.11
     },
     {
-     "n": "Democracy Matters Kentucky",
+     "n": "Plumbers & Pipefitters Local 502",
      "amt": 3500.0
     },
     {
@@ -2542,7 +2542,7 @@
      "amt": 3500.0
     },
     {
-     "n": "Plumbers & Pipefitters Local 502",
+     "n": "Democracy Matters Kentucky",
      "amt": 3500.0
     },
     {
@@ -2599,14 +2599,14 @@
    "committee": null,
    "committee_id": null,
    "party": null,
-   "total": 141240.8,
-   "n_contrib": 88,
+   "total": 72250.0,
+   "n_contrib": 87,
    "by_type": {
     "individuals": 38100.0,
     "pacs_orgs": 34150.0,
     "party": 0.0,
     "self": 0.0,
-    "other": 68990.8
+    "other": 0.0
    },
    "top_groups": [
     {
@@ -2639,14 +2639,14 @@
    "committee": null,
    "committee_id": null,
    "party": null,
-   "total": 19199.56,
-   "n_contrib": 124,
+   "total": 14507.56,
+   "n_contrib": 123,
    "by_type": {
     "individuals": 10287.56,
     "pacs_orgs": 4200.0,
     "party": 0.0,
     "self": 0.0,
-    "other": 4712.0
+    "other": 20.0
    },
    "top_groups": [
     {
@@ -2726,14 +2726,14 @@
    "committee": null,
    "committee_id": null,
    "party": null,
-   "total": 47691.44,
-   "n_contrib": 6,
+   "total": 6000.0,
+   "n_contrib": 5,
    "by_type": {
     "individuals": 100.0,
     "pacs_orgs": 5900.0,
     "party": 0.0,
     "self": 0.0,
-    "other": 41691.44
+    "other": 0.0
    },
    "top_groups": [
     {
@@ -2802,14 +2802,14 @@
    "committee": null,
    "committee_id": null,
    "party": null,
-   "total": 76026.0,
-   "n_contrib": 1713,
+   "total": 73946.16,
+   "n_contrib": 1711,
    "by_type": {
     "individuals": 43394.55,
     "pacs_orgs": 4330.0,
     "party": 0.0,
     "self": 6385.49,
-    "other": 21915.96
+    "other": 19836.12
    },
    "top_groups": [
     {
@@ -2841,11 +2841,11 @@
    },
    "top_groups": [
     {
-     "n": "IBEW 369",
+     "n": "Insulators International Political Action Committee",
      "amt": 2200.0
     },
     {
-     "n": "Insulators International Political Action Committee",
+     "n": "IBEW 369",
      "amt": 2200.0
     },
     {
@@ -3023,14 +3023,14 @@
    "committee": null,
    "committee_id": null,
    "party": null,
-   "total": 100659.59,
-   "n_contrib": 54,
+   "total": 44900.0,
+   "n_contrib": 52,
    "by_type": {
     "individuals": 11300.0,
     "pacs_orgs": 29600.0,
     "party": 0.0,
     "self": 0.0,
-    "other": 59759.59
+    "other": 4000.0
    },
    "top_groups": [
     {
@@ -3082,14 +3082,14 @@
    "committee": null,
    "committee_id": null,
    "party": null,
-   "total": 34483.29,
-   "n_contrib": 34,
+   "total": 33751.0,
+   "n_contrib": 33,
    "by_type": {
     "individuals": 18101.0,
     "pacs_orgs": 9650.0,
     "party": 6000.0,
     "self": 0.0,
-    "other": 732.29
+    "other": 0.0
    },
    "top_groups": [
     {
@@ -3592,14 +3592,14 @@
    "committee": null,
    "committee_id": null,
    "party": null,
-   "total": 162710.03,
-   "n_contrib": 121,
+   "total": 141729.52,
+   "n_contrib": 120,
    "by_type": {
     "individuals": 22900.0,
     "pacs_orgs": 33050.0,
     "party": 85779.52,
     "self": 0.0,
-    "other": 20980.51
+    "other": 0.0
    },
    "top_groups": [
     {
@@ -4443,14 +4443,14 @@
    "committee": null,
    "committee_id": null,
    "party": null,
-   "total": 150229.1,
-   "n_contrib": 159,
+   "total": 115250.0,
+   "n_contrib": 158,
    "by_type": {
     "individuals": 57650.0,
     "pacs_orgs": 51350.0,
     "party": 5900.0,
     "self": 0.0,
-    "other": 35329.1
+    "other": 350.0
    },
    "top_groups": [
     {
@@ -4665,14 +4665,14 @@
    "committee": null,
    "committee_id": null,
    "party": null,
-   "total": 35144.18,
-   "n_contrib": 118,
+   "total": 34756.76,
+   "n_contrib": 117,
    "by_type": {
     "individuals": 31436.76,
     "pacs_orgs": 2550.0,
     "party": 0.0,
     "self": 100.0,
-    "other": 1057.42
+    "other": 670.0
    },
    "top_groups": [
     {
@@ -4863,25 +4863,6 @@
    "src": "https://secure.kentucky.gov/kref/publicsearch/ExportContributors?ElectionDate=5%2F19%2F2026&ElectionType=PRIMARY&OfficeSought=STATE+REPRESENTATIVE&MinimalDate=01%2F01%2F2025&ContributionSearchType=Candidate"
   },
   {
-   "cand": "Les Yates",
-   "office": "State House",
-   "district": "73",
-   "committee": null,
-   "committee_id": null,
-   "party": null,
-   "total": 17957.64,
-   "n_contrib": 10,
-   "by_type": {
-    "individuals": 1250.0,
-    "pacs_orgs": 0.0,
-    "party": 0.0,
-    "self": 190.84,
-    "other": 16516.8
-   },
-   "top_groups": [],
-   "src": "https://secure.kentucky.gov/kref/publicsearch/ExportContributors?ElectionDate=5%2F19%2F2026&ElectionType=PRIMARY&OfficeSought=STATE+REPRESENTATIVE&MinimalDate=01%2F01%2F2025&ContributionSearchType=Candidate"
-  },
-  {
    "cand": "Rory Houlihan",
    "office": "State House",
    "district": "73",
@@ -4896,6 +4877,25 @@
     "party": 0.0,
     "self": 7257.0,
     "other": 100.0
+   },
+   "top_groups": [],
+   "src": "https://secure.kentucky.gov/kref/publicsearch/ExportContributors?ElectionDate=5%2F19%2F2026&ElectionType=PRIMARY&OfficeSought=STATE+REPRESENTATIVE&MinimalDate=01%2F01%2F2025&ContributionSearchType=Candidate"
+  },
+  {
+   "cand": "Les Yates",
+   "office": "State House",
+   "district": "73",
+   "committee": null,
+   "committee_id": null,
+   "party": null,
+   "total": 1790.84,
+   "n_contrib": 9,
+   "by_type": {
+    "individuals": 1250.0,
+    "pacs_orgs": 0.0,
+    "party": 0.0,
+    "self": 190.84,
+    "other": 350.0
    },
    "top_groups": [],
    "src": "https://secure.kentucky.gov/kref/publicsearch/ExportContributors?ElectionDate=5%2F19%2F2026&ElectionType=PRIMARY&OfficeSought=STATE+REPRESENTATIVE&MinimalDate=01%2F01%2F2025&ContributionSearchType=Candidate"
@@ -4993,11 +4993,11 @@
      "amt": 4700.0
     },
     {
-     "n": "Pumbers and Pipefitters Local 502 PAC State Fund",
+     "n": "Ironworkers PAC Local 70",
      "amt": 3500.0
     },
     {
-     "n": "Ironworkers PAC Local 70",
+     "n": "Pumbers and Pipefitters Local 502 PAC State Fund",
      "amt": 3500.0
     },
     {
@@ -5276,14 +5276,14 @@
    "committee": null,
    "committee_id": null,
    "party": null,
-   "total": 278540.28,
-   "n_contrib": 177,
+   "total": 190102.5,
+   "n_contrib": 176,
    "by_type": {
     "individuals": 77700.0,
     "pacs_orgs": 110783.0,
     "party": 1419.5,
     "self": 0.0,
-    "other": 88637.78
+    "other": 200.0
    },
    "top_groups": [
     {
@@ -5521,11 +5521,11 @@
      "amt": 500.0
     },
     {
-     "n": "Marathon Petroleum Corporation",
+     "n": "Lifepoint Health PAC",
      "amt": 500.0
     },
     {
-     "n": "Lifepoint Health PAC",
+     "n": "Marathon Petroleum Corporation",
      "amt": 500.0
     }
    ],
@@ -5578,14 +5578,14 @@
    "committee": null,
    "committee_id": null,
    "party": null,
-   "total": 42305.79,
-   "n_contrib": 31,
+   "total": 29850.0,
+   "n_contrib": 30,
    "by_type": {
     "individuals": 500.0,
     "pacs_orgs": 29350.0,
     "party": 0.0,
     "self": 0.0,
-    "other": 12455.79
+    "other": 0.0
    },
    "top_groups": [
     {
@@ -5913,14 +5913,14 @@
    "committee": null,
    "committee_id": null,
    "party": null,
-   "total": 119678.38,
-   "n_contrib": 491,
+   "total": 108874.59,
+   "n_contrib": 490,
    "by_type": {
     "individuals": 69844.59,
     "pacs_orgs": 37900.0,
     "party": 0.0,
     "self": 0.0,
-    "other": 11933.79
+    "other": 1130.0
    },
    "top_groups": [
     {
@@ -6092,14 +6092,14 @@
    "committee": null,
    "committee_id": null,
    "party": null,
-   "total": 70371.77,
-   "n_contrib": 40,
+   "total": 55850.0,
+   "n_contrib": 39,
    "by_type": {
     "individuals": 24250.0,
     "pacs_orgs": 0.0,
     "party": 20000.0,
     "self": 0.0,
-    "other": 26121.77
+    "other": 11600.0
    },
    "top_groups": [
     {
@@ -6239,11 +6239,11 @@
      "amt": 1000.0
     },
     {
-     "n": "Creating Opportunities Markets and Enthusiasm in Rural Ky",
+     "n": "Ky Realtors",
      "amt": 1000.0
     },
     {
-     "n": "Ky. Bankers Committee for State Government",
+     "n": "GOPAC Election Fund",
      "amt": 1000.0
     }
    ],
@@ -6256,14 +6256,14 @@
    "committee": null,
    "committee_id": null,
    "party": null,
-   "total": 35250.32,
-   "n_contrib": 189,
+   "total": 23794.85,
+   "n_contrib": 188,
    "by_type": {
     "individuals": 18274.75,
     "pacs_orgs": 2200.0,
     "party": 300.0,
     "self": 375.1,
-    "other": 14100.47
+    "other": 2645.0
    },
    "top_groups": [
     {
@@ -6292,14 +6292,14 @@
    "committee": null,
    "committee_id": null,
    "party": null,
-   "total": 76086.07,
-   "n_contrib": 20,
+   "total": 17650.0,
+   "n_contrib": 18,
    "by_type": {
     "individuals": 2500.0,
     "pacs_orgs": 15150.0,
     "party": 0.0,
     "self": 0.0,
-    "other": 58436.07
+    "other": 0.0
    },
    "top_groups": [
     {
@@ -6319,7 +6319,7 @@
      "amt": 1250.0
     },
     {
-     "n": "KY Capitalism and Freedom Committee",
+     "n": "American Electric Power Committee for Responsible Government",
      "amt": 1000.0
     }
    ],
@@ -6591,14 +6591,14 @@
    "committee": null,
    "committee_id": null,
    "party": null,
-   "total": 332120.57,
-   "n_contrib": 1178,
+   "total": 331120.57,
+   "n_contrib": 1177,
    "by_type": {
     "individuals": 252255.52,
     "pacs_orgs": 18800.0,
     "party": 32500.0,
     "self": 2200.0,
-    "other": 26365.05
+    "other": 25365.05
    },
    "top_groups": [
     {
@@ -6682,11 +6682,11 @@
    },
    "top_groups": [
     {
-     "n": "Better Schools KY",
+     "n": "UAW V CAP",
      "amt": 2200.0
     },
     {
-     "n": "UAW V CAP",
+     "n": "Better Schools KY",
      "amt": 2200.0
     },
     {
@@ -6791,14 +6791,14 @@
    "committee": null,
    "committee_id": null,
    "party": null,
-   "total": 217140.66,
-   "n_contrib": 28,
+   "total": 28800.0,
+   "n_contrib": 27,
    "by_type": {
     "individuals": 100.0,
     "pacs_orgs": 28700.0,
     "party": 0.0,
     "self": 0.0,
-    "other": 188340.66
+    "other": 0.0
    },
    "top_groups": [
     {
@@ -6871,14 +6871,14 @@
    "committee": null,
    "committee_id": null,
    "party": null,
-   "total": 245761.64,
-   "n_contrib": 236,
+   "total": 231329.0,
+   "n_contrib": 235,
    "by_type": {
     "individuals": 156829.0,
     "pacs_orgs": 74250.0,
     "party": 0.0,
     "self": 0.0,
-    "other": 14682.64
+    "other": 250.0
    },
    "top_groups": [
     {
@@ -6975,14 +6975,14 @@
    "committee": null,
    "committee_id": null,
    "party": null,
-   "total": 92158.29,
-   "n_contrib": 332,
+   "total": 78274.44,
+   "n_contrib": 331,
    "by_type": {
     "individuals": 41342.85,
     "pacs_orgs": 14100.0,
     "party": 18823.45,
     "self": 772.14,
-    "other": 17119.85
+    "other": 3236.0
    },
    "top_groups": [
     {
@@ -7265,14 +7265,14 @@
    "committee": null,
    "committee_id": null,
    "party": null,
-   "total": 67001.98,
-   "n_contrib": 86,
+   "total": 58340.0,
+   "n_contrib": 85,
    "by_type": {
     "individuals": 41250.0,
     "pacs_orgs": 16700.0,
     "party": 0.0,
     "self": 0.0,
-    "other": 9051.98
+    "other": 390.0
    },
    "top_groups": [
     {
@@ -7305,14 +7305,14 @@
    "committee": null,
    "committee_id": null,
    "party": null,
-   "total": 37275.09,
-   "n_contrib": 18,
+   "total": 3230.0,
+   "n_contrib": 17,
    "by_type": {
     "individuals": 650.0,
     "pacs_orgs": 2500.0,
     "party": 0.0,
     "self": 0.0,
-    "other": 34125.09
+    "other": 80.0
    },
    "top_groups": [
     {
@@ -7453,14 +7453,14 @@
    "committee": null,
    "committee_id": null,
    "party": null,
-   "total": 105419.05,
-   "n_contrib": 71,
+   "total": 44415.34,
+   "n_contrib": 70,
    "by_type": {
     "individuals": 11250.0,
     "pacs_orgs": 2101.56,
     "party": 26470.37,
     "self": 4553.41,
-    "other": 61043.71
+    "other": 40.0
    },
    "top_groups": [
     {
@@ -7517,14 +7517,14 @@
    "committee": null,
    "committee_id": null,
    "party": null,
-   "total": 137002.74,
-   "n_contrib": 187,
+   "total": 131700.82,
+   "n_contrib": 186,
    "by_type": {
     "individuals": 52631.27,
     "pacs_orgs": 33450.0,
     "party": 43500.0,
     "self": 2069.55,
-    "other": 5351.92
+    "other": 50.0
    },
    "top_groups": [
     {
@@ -7612,7 +7612,7 @@
      "amt": 3500.0
     },
     {
-     "n": "Optometric PAC",
+     "n": "KY Capitalism & Freedom PAC",
      "amt": 2200.0
     },
     {
@@ -7620,7 +7620,7 @@
      "amt": 2200.0
     },
     {
-     "n": "KY Capitalism & Freedom PAC",
+     "n": "Optometric PAC",
      "amt": 2200.0
     }
    ],
@@ -7633,14 +7633,14 @@
    "committee": null,
    "committee_id": null,
    "party": null,
-   "total": 66169.85,
-   "n_contrib": 65,
+   "total": 43068.32,
+   "n_contrib": 64,
    "by_type": {
     "individuals": 27078.32,
     "pacs_orgs": 12350.0,
     "party": 0.0,
     "self": 3500.0,
-    "other": 23241.53
+    "other": 140.0
    },
    "top_groups": [
     {
@@ -7789,14 +7789,14 @@
    "committee": null,
    "committee_id": null,
    "party": null,
-   "total": 128741.34,
-   "n_contrib": 14,
+   "total": 13400.0,
+   "n_contrib": 13,
    "by_type": {
     "individuals": 4200.0,
     "pacs_orgs": 9200.0,
     "party": 0.0,
     "self": 0.0,
-    "other": 115341.34
+    "other": 0.0
    },
    "top_groups": [
     {
@@ -7829,14 +7829,14 @@
    "committee": null,
    "committee_id": null,
    "party": null,
-   "total": 170952.19,
-   "n_contrib": 177,
+   "total": 165160.08,
+   "n_contrib": 176,
    "by_type": {
     "individuals": 106210.08,
     "pacs_orgs": 56450.0,
     "party": 2000.0,
     "self": 0.0,
-    "other": 6292.11
+    "other": 500.0
    },
    "top_groups": [
     {
