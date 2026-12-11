@@ -42,7 +42,7 @@ async function one(browser, port, zip, city, wantLeg, round) {
   if (!g) { await ctx.close(); return; }
   const st = await p.evaluate(g => { const id = g.slice(0, 2); const s = STATES.find(x => x.id === id); return s ? ABBR[s.n] : null; }, g);
   await p.evaluate(([zip, g, st, city]) => {
-    localStorage.setItem('wysProfile', JSON.stringify({ zip, g, st, done: true, follows: [] }));
+    localStorage.setItem('wysProfile', JSON.stringify({ v: 1, zip, g, st, issues: [], follows: [], alerts: true, seen: {}, done: true }));
     localStorage.setItem('wysOnbSeen', '1');
     if (city) localStorage.setItem('wysHomeCity', city); else localStorage.removeItem('wysHomeCity');
   }, [zip, g, st, city]);
@@ -66,7 +66,7 @@ async function one(browser, port, zip, city, wantLeg, round) {
   }
   if (zip === '90012') ok(/Resigned Dec 3, 2026 · grade covers time in office · seat open/.test(r.t), `${zip}: resigned label reads the new wording`);
   // the picker works by hand too: choose "Somewhere else", then the city again
-  if (city) {
+  if (city && r.sel) {
     await p.selectOption('#whCity', '-'); await p.waitForTimeout(150);
     const t1 = await p.evaluate(() => document.getElementById('wysHome').innerText);
     ok(!/Mayor of /.test(t1), `${zip}: "Somewhere else" hides the mayor`);
