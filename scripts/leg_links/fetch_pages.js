@@ -21,6 +21,10 @@ const targets = JSON.parse(fs.readFileSync(listFile, 'utf8'));
       if (t.last) { const body = rec.text; const low = body.toLowerCase(); rec.hasLast = low.includes(t.last.toLowerCase());
         rec.distHit = t.dist ? new RegExp(t.dist, 'i').test(body) : null; const i = low.indexOf(t.last.toLowerCase()); rec.snip = i >= 0 ? body.slice(Math.max(0, i - 80), i + 120).replace(/\s+/g, ' ') : '';
         delete rec.text; delete rec.links; }
+      if (t.rowsel) { rec.clicks = []; const n = await p.locator(t.rowsel).count(); rec.nrows = n;
+        for (let i = 0; i < Math.min(n, t.maxrows || 3); i++) { const row = p.locator(t.rowsel).nth(i); const txt = (await row.innerText()).replace(/\s+/g, ' ').slice(0, 200);
+          try { await row.click({ timeout: 8000 }); await p.waitForTimeout(2500); rec.clicks.push([txt, p.url(), (await p.evaluate(() => document.body.innerText)).replace(/\s+/g, ' ').slice(0, 300)]); } catch (e) { rec.clicks.push([txt, 'ERR ' + String(e).slice(0, 120)]); }
+          if (p.url() !== t.url && !p.url().startsWith(t.url + '#/?')) { await p.goBack(); await p.waitForTimeout(2500); } await new Promise(r => setTimeout(r, 1500)); } }
       if (t.raw && r) { try { rec.raw = (await r.text()).slice(0, 3000000); } catch (e) { rec.raw = 'ERR ' + e; } }
       if (t.html) rec.html = (await p.content()).slice(0, 3000000);
       rec.botcheck = /captcha|are you a robot|verify you are human|access denied|attention required|just a moment/i.test(rec.title + ' ' + rec.text.slice(0, 2000));

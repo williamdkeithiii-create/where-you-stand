@@ -1,50 +1,21 @@
 [
 {
-"id": "IN_leg",
-"url": "https://iga.in.gov/legislative/2026/legislators",
-"wait": 15000
-},
-{
-"id": "AL_HL",
-"url": "https://alaleg.gov/house/leaders-and-members",
-"wait": 15000,
-"html": 1
-},
-{
-"id": "SD_arch",
-"url": "https://sdlegislature.gov/Session/Archived",
+"id": "SD_173",
+"url": "https://sdlegislature.gov/Legislators/Listing/173",
 "wait": 8000
 },
 {
-"id": "ND_H69p3",
-"url": "https://ndlegis.gov/assembly/69-2025/regular/members/house?page=3"
+"id": "AL_HM",
+"url": "https://alaleg.gov/house/leaders-and-members/members",
+"wait": 10000,
+"html": 1
 },
 {
-"id": "ND_H69p4",
-"url": "https://ndlegis.gov/assembly/69-2025/regular/members/house?page=4"
-},
-{
-"id": "ND_H69p5",
-"url": "https://ndlegis.gov/assembly/69-2025/regular/members/house?page=5"
-},
-{
-"id": "ND_H69p6",
-"url": "https://ndlegis.gov/assembly/69-2025/regular/members/house?page=6"
-},
-{
-"id": "ND_H70p3",
-"url": "https://ndlegis.gov/assembly/70-2027/regular/members/house?page=3"
-},
-{
-"id": "ND_H70p4",
-"url": "https://ndlegis.gov/assembly/70-2027/regular/members/house?page=4"
-},
-{
-"id": "ND_H70p5",
-"url": "https://ndlegis.gov/assembly/70-2027/regular/members/house?page=5"
-},
-{
-"id": "ND_H70p6",
-"url": "https://ndlegis.gov/assembly/70-2027/regular/members/house?page=6"
+"id": "MT_click",
+"url": "https://legislators.legmt.gov/",
+"wait": 8000,
+"rowsel": "table tbody tr",
+"maxrows": 2,
+"html": 1
 }
 ]

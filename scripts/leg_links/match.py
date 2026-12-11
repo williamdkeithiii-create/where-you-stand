@@ -118,7 +118,7 @@ def ex_WV():
 
 def ex_ND():
     out = []
-    for f in ['ND_H70', 'ND_H70p1', 'ND_H70p2', 'ND_S70', 'ND_S70p1', 'ND_S70p2', 'ND_H69', 'ND_H69p1', 'ND_H69p2', 'ND_S69', 'ND_S69p1', 'ND_S69p2']:
+    for f in ['ND_H70'] + ['ND_H70p%d' % i for i in range(1, 7)] + ['ND_S70', 'ND_S70p1', 'ND_S70p2', 'ND_H69'] + ['ND_H69p%d' % i for i in range(1, 7)] + ['ND_S69', 'ND_S69p1', 'ND_S69p2']:
         ch = 'L' if '_H' in f else 'U'
         for u, t, c in links(f, r'/biography/'):
             m = re.search(r'(Representative|Senator) (.+?) District (\d+)', c)
@@ -220,7 +220,7 @@ def ex_MD():
     for f, ch in (('MD_H', 'L'), ('MD_S', 'U')):
         for u, t, c in links(f, r'/Members/Details/'):
             m = re.search(r'District (\d+[A-C]?)', c)
-            if m and t:
+            if m and t and 'District' not in t:
                 out.append((ch, m.group(1), t, u, f))
     return out
 
@@ -272,9 +272,12 @@ def ex_GA():
 
 def ex_MT():
     r = raw('MT_arch'); out = []
-    for m in re.finditer(r'<a href="(roster/individual/\d+\.html)">(.*?)</a>.*?seatCell">\s*(HD|SD)\s*(\d+)', r.get('raw', ''), re.S):
-        nm = re.sub(r'\s+', ' ', m.group(2)).strip().title()
-        out.append(('L' if m.group(3) == 'HD' else 'U', m.group(4), nm, 'https://archive.legmt.gov/legislator-information/' + m.group(1), 'MT_arch'))
+    for row in re.split(r'<tr>', r.get('raw', '')):
+        a = re.search(r'<a href="(roster/individual/\d+\.html)">(.*?)</a>', row, re.S)
+        seat = re.search(r'seatCell">\s*(HD|SD)\s*(\d+)', row)
+        if a and seat:
+            nm = re.sub(r'\s+', ' ', a.group(2)).strip().title()
+            out.append(('L' if seat.group(1) == 'HD' else 'U', seat.group(2), nm, 'https://archive.legmt.gov/legislator-information/' + a.group(1), 'MT_arch'))
     return out
 
 def ex_DE():
@@ -326,7 +329,8 @@ def run(states=None):
                 cands, how = nodist, 'name only (official list shows no district)'
             named = [c for c in cands if c[0] and name_ok(nm, c[0])]
             urls = list(dict.fromkeys(c[1] for c in named))
-            if named and len(set(c[2] for c in named if c[1] == urls[0])) and len(set(c[0] and norm(c[0]) for c in named)) == 1:
+            persons = set(norm(c[0]) for c in named)
+            if named and (len(urls) == 1 or len(persons) == 1):
                 c = named[0]
                 found[k + '|' + nm] = {'u': c[1], 'off': c[0], 'src': c[2], 'how': how}
                 continue
