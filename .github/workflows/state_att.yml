@@ -29,6 +29,12 @@ jobs:
           - st: az
             cmd: python3 -I scripts/state_att/az.py /tmp/out.json
             min: 80
+          - st: wi
+            cmd: python3 -I scripts/state_att/wi.py /tmp/out.json
+            min: 120
+          - st: mi
+            cmd: python3 -I scripts/state_att/mi.py /tmp/out.json
+            min: 130
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

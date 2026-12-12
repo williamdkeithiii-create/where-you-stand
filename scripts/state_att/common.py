@@ -66,3 +66,50 @@ def write(state, source, session, method, members, unmatched, path):
     with open(path, 'w') as f:
         json.dump(out, f, indent=0, ensure_ascii=False)
     return out
+
+
+def norm(s):
+    import unicodedata
+    s = re.sub(r"['\u2019\u2018`]", '', s)
+    s = unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode().upper()
+    s = re.sub(r'\b(JR|SR|II|III|IV)\b\.?', ' ', s)
+    s = re.sub(r'["(].*?[")]', ' ', s)          # nicknames
+    return re.sub(r'[^A-Z ]', ' ', s.replace('-', ' ')).split()
+
+
+class Matcher:
+    """Match a journal-style name ("GREEN, P." / "HABUSH SINYKIN" / "DASSLER-ALFHEI")
+    to one roster member of that chamber. Returns None when unsure."""
+
+    def __init__(self, members):
+        self.m = members
+
+    def find(self, raw):
+        raw = raw.strip()
+        init = None
+        g = re.match(r'(.+?),\s*([A-Za-z])\.?(?:\s|$)', raw) or re.match(r'([A-Za-z])\.\s+(.+)', raw)
+        if g:
+            if len(g.group(1)) == 1:
+                init, raw = g.group(1).upper(), g.group(2)
+            else:
+                raw, init = g.group(1), g.group(2).upper()
+        v = norm(raw)
+        if not v:
+            return None
+        hits = self._hits(v, init)
+        if not hits and len(v) > 1:
+            hits = self._hits(v[-1:], init)      # "Myers-Phillips" vs roster "Phillips"
+        return hits[0] if len(hits) == 1 else None
+
+    def _hits(self, v, init):
+        out = []
+        L = len(v)
+        for m in self.m:
+            w = norm(m['n'])
+            if len(w) < L:
+                continue
+            tail = w[-L:]
+            if tail[:-1] == v[:-1] and tail[-1].startswith(v[-1]) and (len(v[-1]) >= 3 or tail[-1] == v[-1]):
+                if init is None or w[0].startswith(init):
+                    out.append(m)
+        return out

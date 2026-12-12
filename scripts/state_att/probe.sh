@@ -17,3 +17,8 @@ g pa_new_senate_rc.html "https://www.palegis.us/senate/roll-calls"
 g pa_old_rc_house.html "https://www.legis.state.pa.us/cfdocs/legis/RC/Public/rc_view_date.cfm?rc_body=H"
 g pa_old_rc_senate.html "https://www.legis.state.pa.us/cfdocs/legis/RC/Public/rc_view_date.cfm?rc_body=S"
 ls -la probe
+g pa_house_summary.html "https://www.palegis.us/house/roll-calls/summary?sessYr=2025&sessInd=0&rcNum=1617"
+g pa_house_summary_early.html "https://www.palegis.us/house/roll-calls/summary?sessYr=2025&sessInd=0&rcNum=100"
+S=$(grep -o 'href="[^"]*/senate/roll-calls/summary[^"]*"' probe/pa_new_senate_rc.html | head -1 | sed 's/href="//;s/"$//;s/&amp;/\&/g')
+[ -n "$S" ] && g pa_senate_summary.html "https://www.palegis.us${S}"
+g pa_house_members.html "https://www.palegis.us/house/members"
