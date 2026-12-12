@@ -1,6 +1,6 @@
 {
  "rule": "Mayor grade: Said vs. Done score, the share of testable promises kept from the first major address of the mayor's current term (partly kept counts half). A 90+, B 80+, C 70+, D 60+. Fewer than 5 testable promises: Not enough record.",
- "built": "2026-12-11",
+ "built": "2026-12-12",
  "cities": {
   "Austin|TX": {
    "city": "Austin",
@@ -14,6 +14,19 @@
    "checked": "2026-12-11",
    "status": "not_enough_record",
    "nr": "Not enough record. The State of the City remarks of Jan 6, 2026, Headliners Club had only 4 specific, checkable promises, and only 3 can be tested yet. The rules need at least 5 testable promises before a grade is given."
+  },
+  "Boston|MA": {
+   "city": "Boston",
+   "st": "MA",
+   "name": "Michelle Wu",
+   "party": "Not confirmed on a page opened in this run (city elections are nonpartisan in form)",
+   "speech": "Second inaugural address, January 5, 2026, Symphony Hall (city page on the inauguration). No 2026 State of the City address was found; an October 19, 2026 'State of the Schools' speech covers schools only.",
+   "ssrc": "https://www.boston.gov/node/16499946",
+   "n": 3,
+   "total": 4,
+   "checked": "2026-12-12",
+   "status": "not_enough_record",
+   "nr": "Not enough record. The Second inaugural address of January 5, 2026, Symphony Hall had only 4 specific, checkable promises, and only 3 can be tested yet. The rules need at least 5 testable promises before a grade is given."
   },
   "Charlotte|NC": {
    "city": "Charlotte",
@@ -189,6 +202,58 @@
     }
    ]
   },
+  "Las Vegas|NV": {
+   "city": "Las Vegas",
+   "st": "NV",
+   "name": "Shelley Berkley",
+   "party": "Not confirmed on a page opened in this run (city elections are nonpartisan in form)",
+   "speech": "First State of the City address, April 30, 2025 (city blog summary; Las Vegas Review-Journal coverage by Ricardo Torres-Cortez, May 1, 2025)",
+   "ssrc": "https://www.lasvegasnevada.gov/News/Blog/Detail/mayor-berkley-s-state-of-the-city-address",
+   "n": 5,
+   "total": 6,
+   "checked": "2026-12-12",
+   "status": "graded",
+   "pct": 90,
+   "grade": "A",
+   "p": [
+    {
+     "r": "kept",
+     "s": "Not cut public safety funding",
+     "why": "The city's FY2026 budget in brief says public safety had no cuts to operations or capital, its positions rose from 1,563 to 1,571, and the police contribution rose by $4.5 million.",
+     "src": "https://files.lasvegasnevada.gov/finance/2026_Fiscal_Year/CLV_Budget-in-Brief_FY-2025-2026.pdf"
+    },
+    {
+     "r": "partly",
+     "s": "Build the Las Vegas Museum of Art just east of The Smith Center, with LACMA",
+     "why": "News 3 (Matthew Seeman, Sept 28, 2026) reports crews are building the flagship museum, with fundraising past halfway to $200 million and a grand opening expected in 2029.",
+     "src": "https://news3lv.com/news/local/las-vegas-museum-of-art-lvma-new-downtown-exhibition-space-symphony-park-monet-exhibitions-artwork-nevada"
+    },
+    {
+     "r": "kept",
+     "s": "Open a new Civic Center gallery in fall 2025 with an LVMA and LACMA exhibition",
+     "why": "Nevada Public Radio's Desert Companion listing shows 'Family Album', presented by the Las Vegas Museum of Art and LACMA, as the first exhibition of the Las Vegas Civic Center Gallery, with an October 15, 2025 event.",
+     "src": "https://knpr.org/desert-companion/the-guide/event/las-vegas-civic-center-gallery-family-album-14-10-2025-17-47-51"
+    },
+    {
+     "r": "kept",
+     "s": "Offer free spay and neuter events with two rescues on May 9 and 10",
+     "why": "KTNV (Narée Asherian, May 7, 2025) reports the mayor-sponsored events on May 9 at Heaven Can Wait and May 10 at Hearts Alive Village, about 300 surgeries in all; the report does not state the cost.",
+     "src": "https://www.ktnv.com/news/mayor-shelleys-spay-days-an-effort-to-curb-the-climbing-cat-population-in-las-vegas"
+    },
+    {
+     "r": "kept",
+     "s": "Find and go after illegal backyard breeders",
+     "why": "A city bulletin dated October 23, 2025 reports 37 citations issued from July 1 to October 20, 2025 under Operation Pawsitive Change.",
+     "src": "https://content.govdelivery.com/accounts/NVLASVEGAS/bulletins/3f7f054"
+    },
+    {
+     "r": "not_testable",
+     "s": "Begin meeting with shelters and homeless-service groups in early June",
+     "why": "Private meetings may leave no public record, and none was found in a search for this run.",
+     "src": "https://www.lasvegasnevada.gov/News/Blog/Detail/mayor-berkley-s-state-of-the-city-address"
+    }
+   ]
+  },
   "Los Angeles|CA": {
    "city": "Los Angeles",
    "st": "CA",
@@ -278,6 +343,70 @@
    "checked": "2026-12-11",
    "status": "not_enough_record",
    "nr": "Not enough record. The inaugural address of Jan 1, 2026 had only 4 specific, checkable promises. The rules need at least 5 testable promises before a grade is given."
+  },
+  "Oklahoma City|OK": {
+   "city": "Oklahoma City",
+   "st": "OK",
+   "name": "David Holt",
+   "party": "Not confirmed on a page opened in this run (city elections are nonpartisan in form)",
+   "speech": "2026 State of the City address, July 15, 2026 (first of the third term that began in spring 2026; full transcript on the city site, which does not show the date; the date follows from the speech's 'a week from today' for the Clara Luper groundbreaking, which a city release dates July 22, 2026)",
+   "ssrc": "https://www.okc.gov/Government/Elected-Officials/Mayor/State-of-the-City",
+   "n": 8,
+   "total": 8,
+   "checked": "2026-12-12",
+   "status": "graded",
+   "pct": 75,
+   "grade": "C",
+   "p": [
+    {
+     "r": "partly",
+     "s": "Add hundreds of MAPS 4 bus shelters and bus rapid transit to the South and Northeast",
+     "why": "The city's MAPS 4 timeline lists bus stop improvements Phase 1 as under construction, Phase 2 for 2026 and bus rapid transit for 2028.",
+     "src": "https://www.okc.gov/Infrastructure-Development/Current-Infrastructure-Projects/MAPS-4/Timeline"
+    },
+    {
+     "r": "partly",
+     "s": "Bring the ONE Transit regional plan, with road funding and an Edmond-OKC-Norman commuter rail line, to voters within the next year",
+     "why": "On November 18, 2026 the One Transit board discussed funding the 39-mile commuter rail line, but no tax vote was taken and no election date was set; the one-year window runs to July 2027.",
+     "src": "https://okcfox.com/news/local/one-transit-considers-next-step-on-39-mile-commuter-rail-plan-for-central-oklahoma"
+    },
+    {
+     "r": "kept",
+     "s": "Begin the first concrete pour for the new downtown arena the following week",
+     "why": "A city release dated July 20, 2026 says crews began pouring concrete at the Continental Coliseum that week.",
+     "src": "https://www.okc.gov/News-articles/Continental-Coliseum-reaches-major-construction-milestone-as-concrete-pouring-begins"
+    },
+    {
+     "r": "kept",
+     "s": "Break ground on the Clara Luper Civil Rights Center a week after the speech",
+     "why": "The city broke ground on the $17 million MAPS 4 Clara Luper Civil Rights Center on July 22, 2026.",
+     "src": "https://www.okc.gov/News-articles/Construction-begins-on-new-MAPS-4-Clara-Luper-Civil-Rights-Center"
+    },
+    {
+     "r": "kept",
+     "s": "Break ground on a MAPS 4 mental health crisis center the next month",
+     "why": "The Free Press OKC (Brett Fieldcamp, Aug 15, 2026) reports the city broke ground on the MAPS 4 Mental Health Crisis Center on August 10, 2026.",
+     "src": "https://freepressokc.com/?p=52136"
+    },
+    {
+     "r": "kept",
+     "s": "Break ground on the first MAPS 4 youth center in September",
+     "why": "FOX 25 (Kimberly Querry-Thompson, Sept 24, 2026) reports city leaders broke ground on the first MAPS 4 youth center at Woodson Park; the exact day is not given.",
+     "src": "https://okcfox.com/news/local/first-maps-4-youth-center-breaks-ground-at-woodson-park-in-south-oklahoma-city"
+    },
+    {
+     "r": "partly",
+     "s": "Run a public process to design a new city flag, adopted by City Council, in place for the 2028 Olympics",
+     "why": "The community flag effort was launched in July 2026 with a goal of council adoption before the 2028 Olympics; no adoption was found on pages opened.",
+     "src": "https://www.velocityokc.com/blog/inside-okc/oklahoma-city-launches-community-effort-to-create-a-new-city-flag/"
+    },
+    {
+     "r": "partly",
+     "s": "Have the MAPS 4 multipurpose stadium ready for the 2028 USL season",
+     "why": "The city broke ground on the stadium on June 1, 2026, before the speech, and expects it to open in 2028.",
+     "src": "https://www.okc.gov/News-articles/Construction-begins-on-the-new-MAPS-4-Multipurpose-Stadium"
+    }
+   ]
   },
   "Philadelphia|PA": {
    "city": "Philadelphia",
@@ -426,6 +555,19 @@
    "checked": "2026-12-11",
    "status": "not_enough_record",
    "nr": "Not enough record. The 2025 State of the City address of May 17, 2025 had only 4 specific, checkable promises, and only 2 can be tested yet. The rules need at least 5 testable promises before a grade is given."
+  },
+  "Washington|DC": {
+   "city": "Washington",
+   "st": "DC",
+   "name": "Muriel Bowser",
+   "party": "Not confirmed on a page opened in this run",
+   "speech": "Third inaugural address, January 2, 2023 (first major address of the term; as-delivered text on mayor.dc.gov). No 2023 or 2024 State of the District address was found; she spoke to business leaders in September 2025 (WTOP) and gave a final State of the District on December 9, 2026 (FOX 5).",
+   "ssrc": "https://mayor.dc.gov/sites/default/files/dc/sites/mayormb/page_content/attachments/Mayor_Bowser_Third_Inaugural_Address_As_Delivered.pdf",
+   "n": 1,
+   "total": 5,
+   "checked": "2026-12-12",
+   "status": "not_enough_record",
+   "nr": "Not enough record. The Third inaugural address of January 2, 2023 had only 5 specific, checkable promises, and only 1 can be tested yet. The rules need at least 5 testable promises before a grade is given."
   }
  }
 }
