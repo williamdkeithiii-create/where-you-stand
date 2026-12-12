@@ -12,7 +12,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: state-att-${{ github.ref }}
+  group: state-att-${{ github.ref }}-${{ github.event_name == 'push' && github.sha || 'main' }}
   cancel-in-progress: false
 
 jobs:
