@@ -77,6 +77,7 @@ path = sys.argv[1]
 ros = roster('26')
 tally = collections.defaultdict(lambda: collections.Counter())
 unknown, bad, calls = collections.Counter(), 0, 0
+skipped_journals = []
 for body, code, ch in (('House', 'HJ', 'lower'), ('Senate', 'SJ', 'upper')):
     match = Matcher([m for m in ros if m['chamber'] == ch])
     q = SITE + '/Search/ExecuteSearch?docTypes=%s%%20Journal&sessions=2025-2026' % body
@@ -84,7 +85,11 @@ for body, code, ch in (('House', 'HJ', 'lower'), ('Senate', 'SJ', 'upper')):
     seen = []          # ordered roll calls in this chamber: list of sets of seat keys present
     first = {}
     for nm in names:
-        s = raw('%s/documents/2025-2026/journal/%s/htm/%s.htm' % (SITE, body, nm))
+        try:
+            s = raw('%s/documents/2025-2026/journal/%s/htm/%s.htm' % (SITE, body, nm))
+        except Exception:
+            skipped_journals.append(nm)
+            continue
         for num, res in rollcalls(s):
             if res.pop('_bad', False):
                 bad += 1
@@ -126,5 +131,6 @@ out = write('MI', SITE, '2025-2026',
             members, unmatched, path)
 out['unmatched_names'] = [{'chamber': k[0], 'name': k[1], 'calls': n} for k, n in unknown.most_common()]
 out['skipped_rollcalls'] = bad
+out['journals_not_loaded'] = skipped_journals
 json.dump(out, open(path, 'w'), indent=0, ensure_ascii=False)
-print(calls, 'roll calls;', bad, 'skipped (name count mismatch);', len(members), 'graded,', len(unmatched), 'not graded;', len(unknown), 'unmatched names')
+print(calls, 'roll calls;', len(skipped_journals), 'journals not loaded;', bad, 'skipped (name count mismatch);', len(members), 'graded,', len(unmatched), 'not graded;', len(unknown), 'unmatched names')
