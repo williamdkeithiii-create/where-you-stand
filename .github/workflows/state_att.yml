@@ -35,6 +35,9 @@ jobs:
           - st: mi
             cmd: python3 -I scripts/state_att/mi.py /tmp/out.json
             min: 130
+          - st: nv
+            cmd: python3 -I scripts/state_att/nv.py /tmp/out.json
+            min: 1
           - st: pa
             cmd: python3 -I scripts/state_att/pa.py /tmp/out.json
             min: 230
