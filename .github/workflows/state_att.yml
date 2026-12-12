@@ -1,0 +1,79 @@
+name: State legislature attendance (official vote records)
+
+on:
+  push:
+    branches: [state-graders]
+    paths: ['scripts/state_att/**', '.github/workflows/state_att.yml']
+  schedule:
+    - cron: '17 12 * * 1'   # Mondays
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: state-att-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  grade:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - st: nc
+            cmd: python3 -I scripts/state_att/nc.py 2025 /tmp/out.json
+            min: 160
+          - st: az
+            cmd: python3 -I scripts/state_att/az.py /tmp/out.json
+            min: 80
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Grade ${{ matrix.st }}
+        run: |
+          ${{ matrix.cmd }}
+          python3 -c "import json,sys;d=json.load(open('/tmp/out.json'));n=len(d['members']);print(n,'graded');sys.exit(0 if n>=${{ matrix.min }} and all(m['votes']>0 for m in d['members']) else 1)"
+          mkdir -p data/state_att && cp /tmp/out.json data/state_att/${{ matrix.st }}.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: att-${{ matrix.st }}
+          path: data/state_att/${{ matrix.st }}.json
+
+  probe:
+    if: github.ref == 'refs/heads/state-graders'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash scripts/state_att/probe.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: probe
+          path: probe/
+
+  save:
+    needs: grade
+    if: always() && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: att-*
+          path: /tmp/att
+          merge-multiple: true
+      - name: Save changes
+        run: |
+          mkdir -p data/state_att
+          cp /tmp/att/*.json data/state_att/ 2>/dev/null || true
+          git config user.name "where-you-stand-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/state_att
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -q -m "State legislature attendance $(date -u +%Y-%m-%d)"
+          for i in 1 2 3 4 5; do git pull -q --rebase --autostash && git push -q && exit 0; sleep $((i*7)); done
+          exit 1
