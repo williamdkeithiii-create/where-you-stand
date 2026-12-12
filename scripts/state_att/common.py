@@ -20,6 +20,14 @@ def get(url, tries=5, timeout=90, data=None):
             time.sleep(8 * (i + 1))
 
 
+def try_get(url, **kw):
+    """get() that returns None if the page is missing or keeps failing; callers count these."""
+    try:
+        return get(url, **kw)
+    except Exception:
+        return None
+
+
 def text(s):
     s = re.sub(r'<(script|style)[^>]*>.*?</\1>', ' ', s, flags=re.S | re.I)
     return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', s))).strip()

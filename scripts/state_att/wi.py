@@ -7,7 +7,7 @@ Usage (from repo root): python3 scripts/state_att/wi.py data/state_att/wi.json
 """
 import collections, re, sys, time
 sys.path.insert(0, 'scripts/state_att')
-from common import get, text, roster, member, write, Matcher
+from common import get, try_get, text, roster, member, write, Matcher
 
 BASE = 'https://docs.legis.wisconsin.gov'
 path = sys.argv[1]
@@ -15,11 +15,15 @@ ros = roster('55')
 tally = collections.defaultdict(collections.Counter)
 unknown = collections.Counter()
 calls = 0
+failed = []
 for body, ch in (('assembly', 'lower'), ('senate', 'upper')):
     match = Matcher([m for m in ros if m['chamber'] == ch])
     links = sorted(set(re.findall(r'href="(/2025/related/votes/%s/[as]v\d+)"' % body, get(BASE + '/2025/related/votes/' + body))))
     for ln in links:
-        s = get(BASE + ln)
+        s = try_get(BASE + ln)
+        if s is None:
+            failed.append(ln)
+            continue
         doc = s[s.find('id="document"'):]
         votes = []
         if body == 'assembly':
@@ -62,6 +66,7 @@ for m in ros:
 out = write('WI', BASE + '/2025/related/votes', '2025-2026',
             'Every numbered Assembly and Senate floor roll call; missed = Not Voting / Absent. '
             'Paired votes are not counted as missed.', members, unmatched, path)
+out['rollcalls_not_loaded'] = failed
 out['unmatched_names'] = [{'chamber': k[0], 'name': k[1], 'calls': n} for k, n in unknown.most_common()]
 import json; json.dump(out, open(path, 'w'), indent=0, ensure_ascii=False)
 print(calls, 'roll calls;', len(members), 'graded,', len(unmatched), 'not graded;', len(unknown), 'unmatched names')

@@ -1,6 +1,6 @@
 """Arizona: floor roll calls from the Legislature's Bill Status Inquiry data
 (apps.azleg.gov/api) for every bill in the 57th Legislature (2025 and 2026
-regular sessions). Vote codes: Y, N, NV (not voting), EX (excused), AB (absent).
+regular sessions). Vote codes: Y, N, NV (not voting), EX or E (excused), AB (absent).
 Usage (from repo root): python3 scripts/state_att/az.py data/state_att/az.json
 """
 import collections, json, re, sys, time, urllib.parse
@@ -38,11 +38,11 @@ for m in roster('04'):
     if not c:
         unmatched.append({'seat': m['seat'], 'n': m['n'], 'why': 'no azleg legislator id' if not g else 'no floor votes found'})
         continue
-    odd = {k: n for k, n in c.items() if k not in ('Y', 'N', 'NV', 'EX', 'AB')}
+    odd = {k: n for k, n in c.items() if k not in ('Y', 'N', 'NV', 'EX', 'E', 'AB')}
     if odd:
         unmatched.append({'seat': m['seat'], 'n': m['n'], 'why': 'unknown vote codes %s' % odd})
         continue
-    members.append(member(m['seat'], m, sum(c.values()), c['NV'], c['EX'], c['AB'],
+    members.append(member(m['seat'], m, sum(c.values()), c['NV'], c['EX'] + c['E'], c['AB'],
                           'https://apps.azleg.gov/BillStatus/BillOverview?Sessionid=130'))
 write('AZ', 'https://apps.azleg.gov/BillStatus', '57th Legislature (2025-2026)',
       'Every recorded floor roll call (third reading, final reading, concurrence) in the Legislature\'s '
