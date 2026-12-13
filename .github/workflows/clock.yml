@@ -1,8 +1,8 @@
-name: Clock (starts vote checks every 20 minutes and the hourly update)
+name: Clock (starts vote checks every 5 minutes and the hourly update)
 
 # GitHub skips most scheduled runs for this repo, and a run started by the repo's own token does not
 # trigger "workflow_run" chains. So one long job keeps time itself: it starts a vote check every
-# 20 minutes and the hourly update once an hour, then starts a fresh copy of itself before it ends.
+# 5 minutes and the hourly update once an hour, then starts a fresh copy of itself before it ends.
 # The schedule below and the vote check's watchdog both restart the clock if it ever stops.
 
 on:
@@ -33,14 +33,14 @@ jobs:
           last_hour=-1
           while [ $(date -u +%s) -lt $end ]; do
             m=$(date -u +%M); h=$(date -u +%H)
-            # vote check at about :04, :24, :44
+            # vote check every 5 minutes (:04, :09, :14 ...), so a new vote reaches the site within minutes of the official record
             if [ "$(busy votes.yml)" = "0" ]; then gh workflow run votes.yml --ref main && echo "$(date -u +%H:%M) vote check started"; fi
             # hourly update once per clock hour, in the first 20 minutes of the hour
             if [ "$h" != "$last_hour" ] && [ "$((10#$m))" -lt 20 ] && [ "$(busy update.yml)" = "0" ]; then
               gh workflow run update.yml --ref main && echo "$(date -u +%H:%M) hourly update started"; last_hour=$h
             fi
-            # sleep to the next :04/:24/:44
-            now=$(date -u +%s); mm=$(( (now / 60) % 20 )); wait=$(( ((24 - mm) % 20) * 60 - (now % 60) )); [ $wait -le 30 ] && wait=$(( wait + 1200 ))
+            # sleep to the next :04/:09/:14 ... (every 5 minutes)
+            now=$(date -u +%s); mm=$(( (now / 60) % 5 )); wait=$(( ((9 - mm) % 5) * 60 - (now % 60) )); [ $wait -le 30 ] && wait=$(( wait + 300 ))
             sleep $wait
           done
       - name: Start the next clock
