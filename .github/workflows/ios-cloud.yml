@@ -66,7 +66,8 @@ jobs:
         run: |
           rm -rf /tmp/testwww && cp -R ios/App/App/public /tmp/testwww
           cp ios-setup/ci/test-hook.js ios/App/App/public/test-hook.js
-          sed -i '' 's#<script src="app.js"></script>#<script src="test-hook.js"></script><script src="app.js"></script>#' ios/App/App/public/index.html
+          echo "window.WYS_START=0;" > ios/App/App/public/test-start.js
+          sed -i '' 's#<script src="app.js"></script>#<script src="test-start.js"></script><script src="test-hook.js"></script><script src="app.js"></script>#' ios/App/App/public/index.html
           grep -c test-hook ios/App/App/public/index.html
       - name: Build for the simulator
         working-directory: app/ios/App
@@ -84,18 +85,21 @@ jobs:
           xcrun simctl status_bar "$UDID" override --time "9:41" --dataNetwork wifi --wifiMode active --wifiBars 3 --cellularMode active --cellularBars 4 --batteryState charged --batteryLevel 100 || true
           xcrun simctl list devices | grep "$UDID" || true
           APP=$(find /tmp/dd/Build/Products -name 'App.app' -maxdepth 3 | head -1)
+          # Steps happen at fixed clock times (the cloud Mac can take a minute to launch the app or take the first picture)
+          S=$(( $(date +%s) + 240 ))
+          echo "window.WYS_START=$S;" > "$APP/public/test-start.js"
           xcrun simctl install "$UDID" "$APP"
           mkdir -p /tmp/shots
-          xcrun simctl launch --stdout=/tmp/shots/stdout.txt --stderr=/tmp/shots/stderr.txt "$UDID" com.currenthue.whereyoustand
-          T0=$(date +%s)
-          shot() { local w=$(( T0 + $1 - $(date +%s) )); [ "$w" -gt 0 ] && sleep "$w"; xcrun simctl io "$UDID" screenshot "/tmp/shots/$2.png"; }
-          # the test hook steps the screen at 10, 20, 30, 40 s after the page loads (about 1-3 s after launch)
-          shot 7 1-quiz-sheet; shot 16 2-your-reps; shot 26 3-your-state; shot 36 4-your-city; shot 46 5-latest-votes
-          shot 75 6-full-site-in-app; shot 90 7-full-site-in-app-later
+          xcrun simctl launch "$UDID" com.currenthue.whereyoustand
+          xcrun simctl io "$UDID" screenshot /tmp/shots/0-warm-up.png
+          shot() { local w=$(( S + $1 - $(date +%s) )); [ "$w" -gt 0 ] && sleep "$w"; echo "shot $2 at S+$(( $(date +%s) - S ))"; xcrun simctl io "$UDID" screenshot "/tmp/shots/$2.png"; }
+          # hook: S+0 close quiz and top, S+20 your state, S+40 your city, S+60 latest votes, S+80 top, S+85 open the full site
+          shot -25 1-quiz-sheet; shot 8 2-your-reps; shot 28 3-your-state; shot 48 4-your-city; shot 68 5-latest-votes
+          shot 110 6-full-site-in-app; shot 130 7-full-site-in-app-later
           xcrun simctl spawn "$UDID" log show --last 3m --predicate 'process == "App"' --style compact > /tmp/shots/app-log.txt 2>&1 || true
           grep -iE 'crash|fatal|error' /tmp/shots/app-log.txt | head -40 || true
           echo "App still running at the end?"; xcrun simctl spawn "$UDID" launchctl list | grep -i whereyoustand || echo "NOT RUNNING"
-          echo "=====APP STDERR"; tail -60 /tmp/shots/stderr.txt || true; echo "=====APP STDOUT"; tail -40 /tmp/shots/stdout.txt || true
+          true
           echo "=====CRASH REPORTS"; ls -t ~/Library/Logs/DiagnosticReports/ 2>/dev/null | head -10
           R=$(ls -t ~/Library/Logs/DiagnosticReports/*.ips 2>/dev/null | head -1); [ -n "$R" ] && head -c 6000 "$R" || echo "No crash report"
           echo "=====WHY IT STOPPED"; xcrun simctl spawn "$UDID" log show --last 6m --style compact --predicate 'eventMessage CONTAINS "whereyoustand" AND (eventMessage CONTAINS[c] "termin" OR eventMessage CONTAINS[c] "crash" OR eventMessage CONTAINS[c] "exit")' 2>&1 | tail -30 || true
