@@ -67,6 +67,10 @@ jobs:
           t help_links_hotlines python3 -I scripts/check_resources.py .
           t data_freshness python3 -I scripts/freshness_check.py .
           t funding_vs_fec python3 -u -I scripts/check_funding.py . /tmp/leg.json --report /tmp/funding.json
+          [ -f scripts/test_trending_refresh.py ] && t trending_refresh_rules python3 -I scripts/test_trending_refresh.py .
+          [ -f scripts/test_trending.js ] && t trending_page env PW=/tmp/pw/node_modules/playwright node scripts/test_trending.js
+          if [ -f scripts/test_quiz.js ]; then (python3 -m http.server 8000 >/dev/null 2>&1 &); sleep 2; t quiz env NODE_PATH=/tmp/pw/node_modules node scripts/test_quiz.js http://127.0.0.1:8000/; fi
+          for x in leg_links local_roster mayors; do [ -f scripts/test_$x.js ] && t $x env PW=/tmp/pw/node_modules/playwright node scripts/test_$x.js; done
           if [ -f scripts/test_gov_switch.js ]; then [ -f data/gov_next.json ] && python3 -I scripts/gov_next_apply.py . >/dev/null; t governor_switch env PW=/tmp/pw/node_modules/playwright node scripts/test_gov_switch.js .; fi
           } | tee /tmp/existing.txt
       - name: Summary

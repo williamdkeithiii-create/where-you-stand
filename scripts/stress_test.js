@@ -366,6 +366,33 @@ async function openPage(browser, base, opts = {}) {
   });
 
   // ---------------- 10. State lawmakers ----------------
+  // ---------------- 9b. Trending news ----------------
+  await sec('Trending news', async () => {  console.log('Trending news');
+  let TR = null; try { TR = JSON.parse(fs.readFileSync(path.join(SITE, 'data/trending.json'), 'utf8')); } catch (e) { }
+  if (!TR) { ok('TN1', 'Trending', false, 'Trending news file is on the site', 'data/trending.json missing'); return; }
+  const today = new Date().toISOString().slice(0, 10), live = (TR.stories || []).filter(x => !x.until || x.until >= today);
+  const age = (Date.now() - Date.parse((TR.updated || '').replace(/Z?$/, 'Z'))) / 36e5;
+  ok('TN1', 'Trending', age <= 2, 'Trending news refreshed within the last 2 hours (hourly cloud refresh)', 'last refresh ' + TR.updated + ' (' + (isFinite(age) ? age.toFixed(1) : '?') + ' h ago)');
+  const links = []; live.forEach(x => ['facts', 'votes', 'news'].forEach(f => (x[f] || []).forEach(y => { const u = y.u || y.url || ''; if (!/^https:/.test(u)) links.push(x.id + ' ' + f); })));
+  ok('TN2', 'Trending', links.length === 0, 'Every fact, vote and news link in trending stories is https', live.length + ' live stories; ' + links.length + ' bad: ' + links.slice(0, 5).join(', '));
+  const grab = async (opts) => { const T = await openPage(browser, base, opts); await T.p.waitForTimeout(2500);
+    const r = await T.p.evaluate(() => { const L = document.getElementById('trList');
+      let g = []; try { g = CONGO.map(o => { const x = HOME.gradeOf(o); return x && x.g ? x.g + (x.pct != null ? x.pct : '') : ''; }); } catch (e) { }
+      return { stories: L ? L.querySelectorAll('.tr-s').length : 0, visible: !!L && L.offsetParent !== null, grades: g.join(','), pct: [...document.querySelectorAll('.card:not(.tr-add) .pct, .gov-rc .grade, .rc-grade, .mrc .grade')].map(x => x.textContent.trim()).join(',') }; });
+    r.errs = T.errs.slice(); await T.ctx.close(); return r; };
+  const zip = (live[0] && live[0].zips && live[0].zips[0]) || '92626';
+  const a = await grab({ storage: RETURNING }), b = await grab({ storage: Object.assign({ wys_zip: zip }, RETURNING) });
+  ok('TN3', 'Trending', live.length > 0 && a.stories === live.length && b.stories === live.length, 'Every current trending story shows, for a visitor with no ZIP and one in the story\'s area', live.length + ' current; shown ' + a.stories + ' (no ZIP), ' + b.stories + ' (ZIP ' + zip + ')');
+  const T = await openPage(browser, base, { storage: Object.assign({ wys_zip: zip }, RETURNING), init: () => {} });
+  await T.p.route('**/data/trending.json', r => r.fulfill({ status: 404, body: '' })); await T.p.reload({ waitUntil: 'load' }); await T.p.waitForTimeout(2500);
+  const c = await T.p.evaluate(() => { let g = []; try { g = CONGO.map(o => { const x = HOME.gradeOf(o); return x && x.g ? x.g + (x.pct != null ? x.pct : '') : ''; }); } catch (e) { }
+    return { grades: g.join(','), pct: [...document.querySelectorAll('.card:not(.tr-add) .pct, .gov-rc .grade, .rc-grade, .mrc .grade')].map(x => x.textContent.trim()).join(',') }; });
+  const cErr = T.errs.slice(); await T.ctx.close();
+  ok('TN4', 'Trending', b.grades.length > 0 && b.grades === c.grades && b.pct === c.pct, 'Trending news never changes a grade (same grades with the news file on and off)', b.grades === c.grades && b.pct === c.pct ? 'same' : 'differ');
+  ok('TN5', 'Trending', !a.errs.length && !b.errs.length && !cErr.length, 'No script errors with trending news on, or with its file missing', [].concat(a.errs, b.errs, cErr).slice(0, 3).join(' | '));
+  console.log('  info phone app: trending news is not in app.json, so the app does not show it (app work on hold)');
+  });
+
   await sec('State lawmakers', async () => {  console.log('State lawmakers');
   const SL = await openPage(browser, base, { storage: RETURNING });
   const sl = await SL.p.evaluate(async () => { const X = await loadZip(); const pf = {}; ZPFX_S.split(',').forEach(e => pf[e.slice(0, 3)] = 1);
