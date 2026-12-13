@@ -34,6 +34,9 @@ ZCTA_COUNTY = 'https://www2.census.gov/geo/docs/maps-data/data/rel2020/zcta520/t
 RULES = json.load(open(P('scripts', 'news_rules.json')))
 BAD_SRC = re.compile(RULES['not_news_sources'], re.I)
 BAD_TITLE = re.compile(RULES['not_news_titles'], re.I)
+_TO = json.load(open(P('scripts', 'trending_outlets.json')))
+NEWSROOM = re.compile(_TO['outlets'], re.I)          # only straight-news outlets are added on their own
+OPINION = re.compile(_TO['opinion_titles'], re.I)
 # Our own wording (titles, facts, action) stays neutral. Outlets' headlines are shown as written, like everywhere else on the site.
 LOADED = re.compile(r'\b(slams?|blasts?|destroys?|radical|disgrace\w*|shameful|outrage\w*|heroic|evil|woke|extremist|corrupt|bombshell|caves?|meltdown|libs?|maga|socialist|fascist|racist)\b', re.I)
 VOTE_OK = {'Yes', 'No', 'Abstain', 'Absent', 'Recused'}
@@ -79,18 +82,19 @@ def refresh_news(s):
     else:
         must = re.compile(s['must'], re.I)
         try:
-            found = [n for n in gnews(s['q'] + ' when:7d') if must.search(n['t'])]
+            found = [n for n in gnews(s['q'] + ' when:7d')
+                     if must.search(n['t']) and NEWSROOM.search(n['s'].strip()) and not OPINION.search(n['t'])]
         except Exception as e:
             print('  coverage search failed, keeping last coverage:', e)
             found = [n for n in old if not n.get('k')]
     cut = (NOW - timedelta(days=7)).strftime('%Y-%m-%dT%H:%MZ')
-    seen, out = {n['s'].lower() for n in kept}, list(kept)
+    seen, auto = {n['s'].lower() for n in kept}, []
     for n in sorted(found, key=lambda x: x['d'], reverse=True):
         if n['d'] < cut or n['s'].lower() in seen:
             continue
-        seen.add(n['s'].lower()); out.append(n)
-    out.sort(key=lambda x: x['d'], reverse=True)
-    s['news'] = out[:6]
+        seen.add(n['s'].lower()); auto.append(n)
+    # Newest coverage first (up to 4, one per outlet, last 7 days), then the hand-checked reporting the facts rest on.
+    s['news'] = sorted(auto[:4], key=lambda x: x['d'], reverse=True) + sorted(kept, key=lambda x: x['d'], reverse=True)
 
 
 ZMAP = None

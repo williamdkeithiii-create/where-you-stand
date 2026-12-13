@@ -17,7 +17,8 @@ def ok(c, w):
 def run(mutate):
     d = tempfile.mkdtemp()
     os.makedirs(os.path.join(d, 'data')); os.makedirs(os.path.join(d, 'scripts'))
-    shutil.copy(os.path.join(ROOT, 'scripts', 'news_rules.json'), os.path.join(d, 'scripts'))
+    for f in ('news_rules.json', 'trending_outlets.json'):
+        shutil.copy(os.path.join(ROOT, 'scripts', f), os.path.join(d, 'scripts'))
     D = json.loads(json.dumps(base))
     for s in D['stories']:
         s['zips'] = s.get('zips') or ['92626']
@@ -59,7 +60,16 @@ def expired(D):
 code, same, out = run(expired)
 ok(code == 0 and 'archive' in out, 'a story past its end date moves to the archive')
 
+# Auto headlines: straight-news outlets only, no opinion columns, and the hand-checked sources always stay.
+O = json.load(open(os.path.join(ROOT, 'scripts', 'trending_outlets.json')))
+NR, OP = re.compile(O['outlets'], re.I), re.compile(O['opinion_titles'], re.I)
+ok(NR.search('Associated Press') and NR.search('Orange County Register') and not NR.search('National Review')
+   and not NR.search('AOL.com') and not NR.search('Daily Kos'), 'only straight-news outlets are added on their own')
+ok(OP.search('Reflections | John Wayne Airport renaming recalls') and OP.search('Renaming Exposes a Cultural Double Standard')
+   and not OP.search('Orange County supervisors vote 3-2 to rename airport'), 'opinion headlines are left out')
+sys.path.insert(0, os.path.join(ROOT, 'scripts'))
 src = open(SCRIPT).read()
+ok('auto[:4]' in src and '+ sorted(kept' in src, 'hand-checked headlines always stay (newest auto coverage capped at 4)')
 writes = re.findall(r"open\((P\([^)]*\)|path|archive_p)[^)]*'w'", src)
 targets = re.findall(r"P\('data', '([^']+)'\)", src)
 ok(all(t.startswith('trending') for t in targets), 'the refresh writes only data/trending*.json: ' + ', '.join(sorted(set(targets))))
