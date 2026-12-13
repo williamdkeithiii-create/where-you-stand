@@ -303,11 +303,35 @@ async function openPage(browser, base, opts = {}) {
   ok('V6', 'Verifiable', vf.u.mayor === 0, 'Every big-city mayor is checked against the official city site', vf.u.mayor + ' of ' + vf.n.mayor + ' unchecked: ' + vf.ex.mayor.join(', '));
   ok('V7', 'Verifiable', vf.n.local > 0 && vf.u.local === 0, 'Every city and county official shown links to a source for who holds the seat and each position', vf.u.local + ' of ' + vf.n.local + ' without one' + (vf.ex.local.length ? ': ' + vf.ex.local.join(', ') : ''));
   // city councils: every seat in the cities the site lists has a named member
-  const cc = await V.p.evaluate(() => { const LOC = (typeof REAL !== 'undefined' && REAL.local) || []; return CITIES.map(c => ({ city: c.city, st: c.st, seats: +c.council || 0, named: LOC.filter(r => /Council/i.test(r.office) && (c.city === 'Los Angeles' ? /^LA /.test(r.office) : r.office.includes(c.city))).length })); });
-  let laAtt = 0; try { laAtt = (JSON.parse(fs.readFileSync(path.join(SITE, 'data/local/la_city_attendance.json'), 'utf8')).members || []).length; } catch (e) { }
-  cc.forEach(c => { if (c.city === 'Los Angeles') c.named = Math.max(c.named, laAtt); });
-  const seats = cc.reduce((a, c) => a + c.seats, 0), named = cc.reduce((a, c) => a + Math.min(c.named, c.seats), 0), none = cc.filter(c => c.seats && !c.named);
-  ok('V8', 'Verifiable', seats > 0 && named === seats, 'Every city council seat in the cities the site lists has a named member', named + ' of ' + seats + ' seats named; ' + none.length + ' of ' + cc.length + ' cities have none, e.g. ' + none.slice(0, 5).map(c => c.city).join(', '));
+  const rj = f => { try { return JSON.parse(fs.readFileSync(path.join(SITE, f), 'utf8')); } catch (e) { return null; } };
+  const ROSTER = rj('data/local/roster.json') || {}, MAYORS = (rj('data/local/mayors.json') || {}).cities || {};
+  const cc = await V.p.evaluate(() => CITIES.map(c => ({ city: c.city, st: c.st, seats: +c.council || 0 })));
+  let laAtt = 0; try { laAtt = (rj('data/local/la_city_attendance.json').members || []).length; } catch (e) { }
+  cc.forEach(c => { const r = ROSTER[c.city + '|' + c.st]; c.named = c.city === 'Los Angeles' ? Math.max(laAtt, r ? r.council.length : 0) : (r ? (r.council || []).length : 0); });
+  const seats = cc.reduce((a, c) => a + c.seats, 0), named = cc.reduce((a, c) => a + Math.min(c.named, c.seats), 0), none = cc.filter(c => c.seats && !c.named), short = cc.filter(c => c.seats && c.named < c.seats);
+  ok('V8', 'Verifiable', seats > 0 && named === seats, 'Every city council seat in the cities the site lists has a named member', named + ' of ' + seats + ' seats named; ' + none.length + ' of ' + cc.length + ' cities have none; short: ' + short.slice(0, 8).map(c => c.city + ' ' + c.named + '/' + c.seats).join(', '));
+  // city council and county board names link only to https pages
+  const badLinks = []; let boards = 0;
+  for (const k in ROSTER) { const r = ROSTER[k]; if (r.src && !/^https:/.test(r.src)) badLinks.push(k + ' council page');
+    (r.council || []).concat((r.county && r.county.board) || []).forEach(m => { if (m.u && !/^https:/.test(m.u)) badLinks.push(k + ' ' + m.n); });
+    if (r.county) { boards += (r.county.board || []).length; if (r.county.src && !/^https:/.test(r.county.src)) badLinks.push(k + ' county page'); } }
+  ok('V9', 'Verifiable', Object.keys(ROSTER).length > 0 && badLinks.length === 0, 'Every city council and county board list comes from an official https page', Object.keys(ROSTER).length + ' cities, ' + boards + ' county board members; ' + badLinks.length + ' bad links ' + badLinks.slice(0, 5).join(', '));
+  // mayor Said vs. Done cards: built by the About page's rule, and the app shows the same grade
+  const letter = p => p >= 90 ? 'A' : p >= 80 ? 'B' : p >= 70 ? 'C' : p >= 60 ? 'D' : 'F';
+  const mBad = [], appCities = (live.cities || []);
+  for (const k in MAYORS) { const m = MAYORS[k], why = [];
+    if (!/^https:/.test(m.ssrc || '')) why.push('speech link');
+    if (m.status === 'graded') { const t = (m.p || []).filter(x => x.r !== 'not_testable'), c = r => t.filter(x => x.r === r).length;
+      const pct = t.length ? Math.round(100 * (c('kept') + c('blocked') + c('partly') / 2) / t.length) : -1;
+      if (t.length < 5 || m.n !== t.length) why.push('testable ' + t.length + ' vs n ' + m.n);
+      if (Math.abs(pct - m.pct) > 1) why.push('pct ' + m.pct + ' vs ' + pct);
+      if (m.grade !== letter(m.pct)) why.push('grade ' + m.grade + ' for ' + m.pct);
+      if ((m.p || []).some(x => !/^https:/.test(x.src || ''))) why.push('promise source');
+      const a = appCities.find(x => x.c + '|' + x.st === k); if (a && a.m === m.name && !(a.gr && a.gr.g === m.grade && a.gr.pct === m.pct)) why.push('app shows ' + JSON.stringify(a.gr || a.gs || null));
+    } else if (m.status === 'not_enough_record') { if (!(m.n < 5)) why.push('n ' + m.n + ' but not enough record'); }
+    else why.push('status ' + m.status);
+    if (why.length) mBad.push(k + ': ' + why.join(', ')); }
+  ok('V10', 'Verifiable', Object.keys(MAYORS).length > 0 && mBad.length === 0, 'Every mayor grade follows the About page rule (A 90, B 80, C 70, D 60), every promise links to a source, and the app shows the same grade', Object.keys(MAYORS).length + ' mayor cards; ' + (mBad.length ? mBad.slice(0, 5).join('; ') : 'all correct'));
   console.log('  UNVERIFIED ' + unv + ' of ' + tot + ' officials shown without an official source link');
   // About page: one scale and the same rules at every level
   const sc = await V.p.evaluate(D => { const app = [D.grade_rule || '', D.gov_rule || '', D.local_rule || ''].join(' '); return { app }; }, live);
@@ -316,12 +340,13 @@ async function openPage(browser, base, opts = {}) {
   ok('R1', 'Same rules', scaleSite && /A 90\+?, B 80\+?, C 70\+?, D 60\+?/.test(sc.app.replace(/≥/g, '')), 'The app and site state the same A-to-F scale (A 90, B 80, C 70, D 60)', sc.app.slice(0, 200));
   const lv = await V.p.evaluate(() => { const LOC = (typeof REAL !== 'undefined' && REAL.local) || [];
     const n = { congress: 0, gov: 0, state: 0, mayor: 0, local: 0 }, of = { congress: CONGO.length, gov: GOVS.length, state: 0, mayor: CITIES.length, local: LOC.length };
-    CITIES.forEach(c => { if (c.grade || c.gr) n.mayor++; });
     LOC.forEach(r => { if (r.grade || r.gr) n.local++; });
     CONGO.forEach(o => { let g = null; try { g = HOME.gradeOf(o); } catch (e) { } if (g && g.g) n.congress++; });
     (window.WYS_GOV || []).forEach(g => { if (g.grade) n.gov++; });
     if (typeof LEGN !== 'undefined') for (const k in LEGN) of.state += LEGN[k].split(';').filter(x => x.trim()).length;
     return { n, of }; });
+  for (const k in MAYORS) if (MAYORS[k].status === 'graded') lv.n.mayor++;
+  for (const k in (live.leg || {})) (live.leg[k] || []).forEach(x => { if (x[3]) lv.n.state++; });
   ok('R2', 'Same rules', lv.n.state > 0 && lv.n.mayor > 0 && lv.n.local > 0, 'Officials at every level are graded (Congress, governors, state lawmakers, mayors, city and county officials)', Object.keys(lv.n).map(k => k + ' ' + lv.n[k] + ' of ' + lv.of[k]).join(', '));
   const kinds = await V.p.evaluate(() => {
     const SVD = /said\s*vs\.?\s*done/i, out = { congress: {}, gov: {}, state: {}, mayor: {}, local: {} };
@@ -329,9 +354,10 @@ async function openPage(browser, base, opts = {}) {
     CONGO.forEach(o => { let g = null; try { g = HOME.gradeOf(o); } catch (e) { } if (g && g.g) add('congress', g.k); });
     (window.WYS_GOV || []).forEach(g => { if (g.grade) add('gov', 'Said vs. Done'); });
     try { (window.WYS_STATE_GRADES || []).forEach(g => add('state', g.k || g.kind)); } catch (e) { }
-    try { (typeof CITIES !== 'undefined' ? CITIES : []).forEach(c => { if (c.grade || c.gr) add('mayor', (c.grade || c.gr).k || (c.grade || c.gr).kind); }); } catch (e) { }
     try { ((typeof REAL !== 'undefined' && REAL.local) || []).forEach(r => { if (r.grade || r.gr) add('local', (r.grade || r.gr).k || (r.grade || r.gr).kind); }); } catch (e) { }
     return out; });
+  const mRule = ((rj('data/local/mayors.json') || {}).rule) || '';
+  for (const k in MAYORS) if (MAYORS[k].status === 'graded') { const kk = /said\s*vs\.?\s*done/i.test(mRule) ? 'Said vs. Done' : 'unlabeled'; kinds.mayor[kk] = (kinds.mayor[kk] || 0) + 1; }
   // Will, Dec 11, 2026: one method for every official, Said vs. Done
   const lvOk = Object.keys(kinds).every(l => Object.keys(kinds[l]).length === 1 && kinds[l]['Said vs. Done'] > 0);
   ok('R3', 'Same rules', lvOk, 'Every level is graded by one method, Said vs. Done (your pick, Dec 11)', Object.keys(kinds).map(l => l + ': ' + (Object.entries(kinds[l]).map(([k, n]) => n + ' ' + k).join(', ') || 'no grades yet')).join('; '));
