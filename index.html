@@ -843,7 +843,7 @@ html.wys-lock{overflow:hidden}
 /* v19 visual home (light + dark blend) */
 #wysHome{display:none}
 html.wh-on #wysHome{display:block}
-html.wh-on .wrap>:not(#wysHome):not(#topicNews):not(#wysReviews):not(#wysReentry):not(#wysSdoh):not(#wysResLbl):not(#wysFoot){display:none!important}
+html.wh-on .wrap>:not(#wysHome):not(#wysTrending):not(#topicNews):not(#wysReviews):not(#wysReentry):not(#wysSdoh):not(#wysResLbl):not(#wysFoot){display:none!important}
 html.wh-on header.bar .stat,html.wh-on .mr-nav{display:none!important}
 html.wh-on body{background:#f4f2ec}
 html.wh-on header.bar{background:#f4f2ec;border-color:#e3dfd5}
@@ -3788,14 +3788,23 @@ if(home&&home.nextSibling) wrap.insertBefore(s,home.nextSibling); else wrap.appe
 .wys-news{display:inline-flex;align-items:center;gap:4px;margin-top:6px;min-height:32px;padding:0 12px;border-radius:16px;border:1px solid currentColor;font-size:12px;text-decoration:none;opacity:.85;width:max-content}
 .wys-news:hover{opacity:1}
 #topicNews{box-sizing:border-box;width:100%;max-width:var(--wh-w,1100px);margin:0 auto 24px;padding:18px;border-radius:18px;border:1px solid #e3dfd5;background:#fff;color:#14181f}
+#wysTrending{box-sizing:border-box;width:100%;max-width:var(--wh-w,1100px);margin:0 auto 24px;padding:18px;border-radius:18px;border:1px solid #e3dfd5;background:#fff;color:#14181f}
 #topicNews h2{margin:0 0 2px;font-size:22px}#topicNews .tn-sub{margin:0 0 14px;font-size:13px;opacity:.75}
+#wysTrending h2{margin:0 0 2px;font-size:22px}#wysTrending .tn-sub{margin:0 0 14px;font-size:13px;opacity:.75}
 #topicNews .tn-i{margin:0 0 16px}
+#wysTrending .tn-i{margin:0 0 16px}
 #topicNews .tn-n{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#0f3d2a;font-weight:700;margin:0 0 6px}
+#wysTrending .tn-n{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#0f3d2a;font-weight:700;margin:0 0 6px}
 #topicNews ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+#wysTrending ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 #topicNews li{border:1px solid #e3dfd5;border-radius:12px;padding:10px 12px;font-size:14px;line-height:1.4}
+#wysTrending li{border:1px solid #e3dfd5;border-radius:12px;padding:10px 12px;font-size:14px;line-height:1.4}
 #topicNews li a{color:inherit;text-decoration:none;font-weight:600}#topicNews li a:hover{text-decoration:underline}
+#wysTrending li a{color:inherit;text-decoration:none;font-weight:600}#wysTrending li a:hover{text-decoration:underline}
 #topicNews .m{display:block;font-size:12px;opacity:.7;margin-top:3px}
+#wysTrending .m{display:block;font-size:12px;opacity:.7;margin-top:3px}
 #topicNews .tn-note{margin:0;font-size:12px;opacity:.7;line-height:1.45}
+#wysTrending .tn-note{margin:0;font-size:12px;opacity:.7;line-height:1.45}
 #topicNews .tn-go{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:22px;background:#0f3d2a;color:#eafff4;border:0;font-weight:600;font-size:14px;cursor:pointer}
 .wys-hl{margin:8px 0 0;padding:8px 10px;border-radius:8px;border:1px solid rgba(128,128,128,.35);font-size:12.5px;line-height:1.4}
 .wys-hl .k{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 8px;white-space:nowrap;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;opacity:.7;margin-bottom:4px}
@@ -4374,7 +4383,7 @@ html.wh-on .wh{padding-bottom:8px}
 #wysSdoh>summary h2,#wysReentry>summary h2,#wysReviews>h2,#wysReviews h2#rv-h{font-size:16px;font-weight:800;margin:0;line-height:1.3}
 #wysSdoh>summary p,#wysReentry>summary p{font-size:13px;font-weight:500;color:#5b6472;opacity:1;margin:2px 0 0}
 #wysSdoh>summary>div,#wysReentry>summary>div{flex:1}
-html.wh-sub #topicNews,html.wh-sub #wysResLbl,html.wh-sub #wysSdoh,html.wh-sub #wysReentry,html.wh-sub #wysReviews,html.wh-sub #wysFoot{display:none!important}
+html.wh-sub #topicNews,html.wh-sub #wysTrending,html.wh-sub #wysResLbl,html.wh-sub #wysSdoh,html.wh-sub #wysReentry,html.wh-sub #wysReviews,html.wh-sub #wysFoot{display:none!important}
 #wysFoot{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;margin:14px 0 26px;font-size:14px}#wysFoot a{color:#0b6b45;font-weight:700;text-decoration:none;padding:8px 2px}#wysFoot span{width:100%;text-align:center;color:#5b6472;font-size:13px}
 #wysResLbl{box-sizing:border-box;width:100%;max-width:var(--wh-w,980px);margin:18px auto 2px;padding:0 4px;display:flex;flex-direction:column;gap:2px}#wysResLbl .rl-k{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#0b6b45}#wysResLbl .rl-t{font-size:18px;font-weight:700;color:#14181f}#wysResLbl .rl-s{font-size:14px;color:#4b5563}#wysResLbl+#wysSdoh{margin-top:0}
 #wysSdoh .sd-card a{display:inline-block;padding:6px 0}
@@ -4420,7 +4429,7 @@ var RX=[[/^Help near (\d{5})$/,'Help · $1'],[/^Your officials · (.+)$/,'Offici
 function fixNode(n){ var t=n.nodeValue, k=t.trim(); if(!k) return; var v=M[k];
   if(v===undefined){ for(var i=0;i<RX.length;i++){ if(RX[i][0].test(k)){ v=k.replace(RX[i][0],RX[i][1]); break; } } }
   if(v!==undefined&&v!==k) n.nodeValue=t.replace(k,v); }
-function walk(root){ var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:function(n){ var p=n.parentNode; return p&&(/^(SCRIPT|STYLE|TEXTAREA|OPTION)$/.test(p.nodeName)||(p.closest&&p.closest('#topicNews,.wys-hl')))?2:1; }}), n; /* headlines and issue names keep their own words */ while((n=w.nextNode())) fixNode(n); }
+function walk(root){ var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:function(n){ var p=n.parentNode; return p&&(/^(SCRIPT|STYLE|TEXTAREA|OPTION)$/.test(p.nodeName)||(p.closest&&p.closest('#topicNews,#wysTrending,.wys-hl')))?2:1; }}), n; /* headlines and issue names keep their own words */ while((n=w.nextNode())) fixNode(n); }
 var busy=false; function soon(){ if(busy) return; busy=true; setTimeout(function(){ busy=false; walk(document.body); },120); }
 addEventListener('load',function(){ walk(document.body); new MutationObserver(soon).observe(document.body,{childList:true,subtree:true,characterData:false}); });
 })();
@@ -4489,9 +4498,10 @@ html.wh-on header.bar .brand,.wh,.wh-hello h1{color:var(--ink)!important}
 .wh-ii.ok,.cls-y{background:#10261D!important;color:#8FF2C6!important}
 .cls-y.cls-junior{background:#22183A!important;color:#CDB4FF!important}
 .wh-quiz,.wys-rev .rv-go,#topicNews .tn-go,.wys-re .re-btn{background:var(--accent)!important;color:var(--accent-ink)!important}
-html.wh-on .wys-rev,.wys-rev,#topicNews,.wys-re,html.wh-on .wys-re{background:var(--panel)!important;color:var(--ink)!important;border-color:var(--line)!important}
-html.wh-on .wys-rev li,#topicNews li,html.wh-on .wys-re .re-vote,html.wh-on .wys-re .re-p,html.wh-on .wys-re .re-need div,html.wh-on .sd-card,html.wh-on .sd-tbl th,html.wh-on .sd-tbl td,.sd-tbl th,.sd-tbl td{border-color:var(--line)!important}
-#topicNews .tn-n{color:var(--accent)!important}
+html.wh-on .wys-rev,.wys-rev,#topicNews,#wysTrending,.wys-re,html.wh-on .wys-re{background:var(--panel)!important;color:var(--ink)!important;border-color:var(--line)!important}
+html.wh-on .wys-rev li,#topicNews li,#wysTrending li,html.wh-on .wys-re .re-vote,html.wh-on .wys-re .re-p,html.wh-on .wys-re .re-need div,html.wh-on .sd-card,html.wh-on .sd-tbl th,html.wh-on .sd-tbl td,.sd-tbl th,.sd-tbl td{border-color:var(--line)!important}
+#topicNews .tn-n,#wysTrending .tn-n{color:var(--accent)!important}
+#wysTrending .tn-n{color:var(--accent)!important}
 .sd-bar{background:#1B232D!important}
 #wysSdoh,#wysReentry,#wysReviews{border-color:var(--line)!important;background:var(--panel)}
 #wysSdoh>summary p,#wysReentry>summary p,#wysFoot span{color:var(--muted)!important}
@@ -4567,6 +4577,72 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
   document.addEventListener('wys:ratings',render);
   try{ fetch('data/topics.json',{cache:'no-cache'}).then(function(r){ return r.ok?r.json():null; }).then(function(x){ if(x&&x.topics){ TN=x; render(); } },function(){}); }catch(_){}
   render();
+})();
+</script>
+<script>
+/* Trending (data/trending.json). Same stories for every visitor, in every ZIP. Each story shows what officials did and
+   how each voted, with the official record. Trending stories NEVER count toward any grade: this code reads no grade
+   and writes none. Stories that involve the visitor's own officials (their ZIP is in the story's area) are marked and
+   listed first, and the officials are added to "Your officials". A story stops showing after its end date ("until"),
+   even if the hourly refresh has stopped. */
+(function(){
+  var wrap=document.querySelector('.wrap'); if(!wrap) return; var TR=null;
+  var sec=document.createElement('section'); sec.id='wysTrending'; sec.setAttribute('aria-labelledby','tr-h');
+  sec.innerHTML='<h2 id="tr-h">Trending</h2><p class="tn-sub">What officials did and how they voted. Never part of a grade.</p><div id="trList"><p class="tn-note">Loading trending stories\u2026</p></div>';
+  var home=document.getElementById('wysHome'), tn=document.getElementById('topicNews'); if(home&&home.nextSibling) wrap.insertBefore(sec,home.nextSibling); else if(tn) wrap.insertBefore(sec,tn); else wrap.appendChild(sec);
+  var box=document.getElementById('trList');
+  function e(s){ return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
+  function zip(){ try{ var z=localStorage.getItem('wys_zip')||''; if(!/^\d{5}$/.test(z)){ var P=JSON.parse(localStorage.getItem('wysProfile')||'null'); z=(P&&P.zip)||''; } return /^\d{5}$/.test(z)?z:''; }catch(_){ return ''; } }
+  function mine(s){ var z=zip(); return !!(z&&s.zips&&s.zips.indexOf(z)>=0); }
+  function today(){ var d=new Date(); return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); }
+  function when(d){ var t=Date.parse(d.length===10?d+'T12:00:00Z':d.replace(/Z$/,':00Z').replace(/:00:00Z$/,':00Z')); if(isNaN(t)) t=Date.parse(d); return isNaN(t)?'':new Date(t).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}); }
+  function ok(u){ return /^https:\/\//.test(u||''); }
+  function list(){ if(!TR||!TR.stories) return []; var t=today();
+    return TR.stories.filter(function(s){ return s&&s.t&&s.votes&&s.action&&ok(s.action.u)&&(!s.until||s.until>=t); })
+      .sort(function(a,b){ return (mine(b)-mine(a))||String(b.last||b.d).localeCompare(String(a.last||a.d)); }); }
+  function story(s){
+    var you=mine(s);
+    var facts='<ul>'+(s.facts||[]).filter(function(x){return ok(x.u);}).map(function(x){ return '<li>'+e(x.x)+' <span class="m"><a href="'+e(x.u)+'" target="_blank" rel="noopener">'+e(x.s)+'</a></span></li>'; }).join('')+'</ul>';
+    var votes='<ul>'+s.votes.map(function(v){ return '<li>'+(ok(v.u)?'<a href="'+e(v.u)+'" target="_blank" rel="noopener">'+e(v.n)+'</a>':e(v.n))+', '+e(v.o)+': <strong>'+e(v.v)+'</strong></li>'; }).join('')+'</ul>';
+    var news=(s.news||[]).filter(function(n){return ok(n.u);});
+    news=news.length?'<p class="tn-n" style="margin-top:10px">Coverage</p><ul>'+news.map(function(n){ return '<li><a href="'+e(n.u)+'" target="_blank" rel="noopener">'+e(n.t)+'</a><span class="m">'+e(n.s)+(window.wysRating?window.wysRating(n.s):'')+(n.d?' · '+e(when(n.d)):'')+'</span></li>'; }).join('')+'</ul>':'';
+    return '<div class="tn-i tr-s" data-id="'+e(s.id)+'"><p class="tn-n">'+e(s.t)+'</p>'
+      +'<p class="tn-note" style="margin:0 0 6px">'+e(s.place)+' · '+e(s.level)+' · '+e(when(s.d))+(you?' <span class="tag tr-you">Your officials</span>':'')+'</p>'
+      +facts
+      +'<p class="tn-n" style="margin-top:10px">How they voted</p>'+votes
+      +'<p class="tn-note" style="margin:4px 0 0">Official record: <a href="'+e(s.action.u)+'" target="_blank" rel="noopener">'+e(s.action.s)+'</a></p>'
+      +news+'</div>';
+  }
+  function render(){
+    if(!TR){ return; }
+    var L=list();
+    box.innerHTML=(L.length?L.map(story).join(''):'<p class="tn-note">No trending stories right now.</p>')
+      +'<p class="tn-note">Everyone sees the same stories, wherever you are. Stories that involve your own officials are marked and come first. Each one shows what officials did and how they voted, with the official record. Trending stories never count toward any grade.'+(TR.updated?' Checked '+e(when(TR.updated))+'.':'')+'</p>';
+    addCards();
+  }
+  /* "Your officials": when the visitor's ZIP is in a story's area, show how their officials voted.
+     An official who already has a card gets one more line on it; one who doesn't gets a card with no grade. */
+  function addCards(){
+    var el=document.getElementById('officials'); if(!el||!TR) return;
+    el.querySelectorAll('.tr-add').forEach(function(x){ x.remove(); });
+    list().filter(mine).forEach(function(s){
+      s.votes.forEach(function(v){
+        var line='In trending news ('+when(s.action.date||s.d)+'): voted '+v.v+' on '+s.action.what.charAt(0).toLowerCase()+s.action.what.slice(1)+'. Not part of any grade.';
+        var hit=[].slice.call(el.querySelectorAll('.card .cname')).filter(function(c){ return (c.firstChild&&c.firstChild.textContent||'').trim()===v.n; })[0];
+        if(hit){ var m=document.createElement('div'); m.className='meta tr-add'; m.textContent=line; hit.closest('.card').appendChild(m); return; }
+        if(typeof comingCard!=='function') return;
+        var lv=s.level||'County', sec=[].slice.call(el.querySelectorAll('.level')).filter(function(x){ var h=x.querySelector('h3'); return h&&h.textContent.trim()===lv; })[0];
+        if(!sec){ sec=document.createElement('div'); sec.className='level tr-add'; sec.innerHTML='<h3>'+e(lv)+'</h3><div class="cards"></div>'; el.appendChild(sec); }
+        var c=comingCard(v.n,s.place.replace(/, [A-Z]{2}$/,'')+' '+v.o+' · '+s.st,e(line),s.st); c.classList.add('tr-add');
+        (sec.querySelector('.cards')||sec).appendChild(c);
+      });
+    });
+  }
+  window.wysTrendingCards=addCards;
+  if(typeof renderOfficials==='function'){ var ro=renderOfficials; renderOfficials=function(){ var r=ro.apply(this,arguments); try{ addCards(); }catch(_){ } return r; }; }
+  document.addEventListener('wys:profile',render);
+  document.addEventListener('wys:ratings',render);
+  try{ fetch('data/trending.json',{cache:'no-cache'}).then(function(r){ return r.ok?r.json():null; }).then(function(x){ if(x&&x.stories){ TR=x; render(); } else box.innerHTML='<p class="tn-note">Trending stories could not load. Try again in a minute.</p>'; },function(){ box.innerHTML='<p class="tn-note">Trending stories could not load. Try again in a minute.</p>'; }); }catch(_){}
 })();
 </script>
 </body></html>
