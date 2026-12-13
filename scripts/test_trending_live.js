@@ -24,6 +24,8 @@ const BASE = 'https://whereyoustand.app/';
   }
   const oc = await page('', '92626');
   const m = await oc.evaluate(() => ({ you: !!document.querySelector('#wysTrending .tr-you'), lines: [...document.querySelectorAll('.tr-add')].map(e => e.textContent) }));
+  console.log('LINES:\n' + m.lines.map(l => '   ' + l).join('\n'));
+  console.log('CARDS:\n' + (await oc.evaluate(() => [...document.querySelectorAll('.tr-add')].map(e => { const c = e.closest('.card,[class*=card]'); return '   ' + (c ? c.className + ' | ' + c.innerText.replace(/\s+/g,' ').slice(0,160) : 'no card'); }).join('\n'))));
   ok(m.you, 'ZIP 92626 (Costa Mesa): story marked as your officials');
   ok(m.lines.length === 5 && m.lines.every(l => /Not part of any grade/.test(l)), 'ZIP 92626: 5 supervisor card lines, each "Not part of any grade" (' + m.lines.length + ')');
   ok(oc.errs.length === 0, 'ZIP 92626: no script errors ' + oc.errs.join(' | '));
