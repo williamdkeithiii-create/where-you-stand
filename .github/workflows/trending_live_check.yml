@@ -1,0 +1,22 @@
+name: Trending live check (whereyoustand.app, changes nothing)
+on:
+  push:
+    branches: [trending-live]
+  workflow_dispatch: {}
+permissions:
+  contents: read
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install a browser
+        run: mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm i -s playwright@1.49.1 && npx playwright install --with-deps chromium
+      - name: Live site and app checks
+        run: PW=/tmp/pw/node_modules/playwright node scripts/test_trending_live.js
+      - name: Refresh step as it runs in the hourly update
+        run: python3 -I scripts/trending_refresh.py . && python3 -I scripts/test_trending_refresh.py . && python3 -I scripts/freshness_check.py | grep -i trending
