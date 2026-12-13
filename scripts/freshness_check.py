@@ -49,6 +49,7 @@ CHECKS = [
     ('State news', ts(j('data/state.json').get('exported')), 2),
     ('Members\' posts', ts(j('data/social.json').get('exported')), 3),
     ('State lawmaker headlines (every 8 hours per state)', newest_news('newsleg'), 10),
+    ('Trending stories (hourly refresh)', ts(j('data/trending.json').get('updated')), 3),
     ('Class year labels (weekly)', ts(j('data/classyear.json').get('checked')), 24 * 9),
     ('Community numbers by ZIP (monthly)', ts(j('data/sdoh.json').get('checked')), 24 * 40),
     ('Help resources (monthly check)', ts(j('data/resources_check.json').get('checked')), 24 * 40),

@@ -1,0 +1,46 @@
+name: Trending stories test (trending test branch)
+
+on:
+  push:
+    branches: [trending]
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: trending-test
+  cancel-in-progress: false
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Refresh, the same step the hourly update runs (coverage, ZIP list, end dates, checks)
+        run: python3 -I scripts/trending_refresh.py .
+      - name: Refresh refuses bad files and never touches grades
+        run: python3 -I scripts/test_trending_refresh.py .
+      - name: Save the refreshed file to this test branch
+        run: |
+          git config user.name "where-you-stand-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/trending*.json
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "Trending refresh on test branch $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done
+          exit 1
+      - name: Install a browser
+        run: |
+          mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm i -s playwright@1.49.1 && npx playwright install --with-deps chromium
+      - name: Page checks (everyone sees it, your officials marked, grades unchanged, end dates, broken file)
+        run: PW=/tmp/pw/node_modules/playwright node scripts/test_trending.js
+      - name: Freshness check still reads every kind of data
+        run: python3 -I scripts/freshness_check.py .
