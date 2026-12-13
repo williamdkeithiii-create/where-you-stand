@@ -1,0 +1,39 @@
+{
+  "_about": "Trending stories on Where You Stand. Same file for every visitor, in every ZIP. Each story shows what officials did and how each one voted, linked to the official record. Trending stories never count toward any grade. Hand-checked fields: t, d, place, facts, action, votes. scripts/trending_refresh.py adds the newest coverage, the ZIP list and the end date every hour, and refuses to save a file that fails its checks.",
+  "updated": "2026-12-13T09:45Z",
+  "keep_days": 14,
+  "stories": [
+    {
+      "id": "oc-airport-name-2026",
+      "t": "Orange County supervisors vote 3-2 to rename John Wayne Airport as Orange County Airport",
+      "d": "2026-12-01",
+      "level": "County",
+      "place": "Orange County, CA",
+      "st": "CA",
+      "fips": "06059",
+      "q": "\"John Wayne Airport\" name",
+      "must": "john wayne|orange county airport",
+      "facts": [
+        {"x": "On Dec 1, the Orange County Board of Supervisors voted 3-2 to change the airport's name back to Orange County Airport and told county staff to carry out the change.", "s": "Board of Supervisors minutes", "u": "https://ocagendaext.oc.gov/ExtDocViewer/3668c42b-ac39-49ff-b669-22072b928fb7"},
+        {"x": "The airport serves more than 11.3 million passengers a year.", "s": "LAist", "u": "https://laist.com/news/politics/john-wayne-airport-name-change-orange-county-board-of-supervisors"},
+        {"x": "Supervisor Doug Chaffee, who proposed the change, said it would raise the county's name recognition ahead of the 2028 Olympics. Supervisor Don Wagner, who voted no, said the change is political.", "s": "LAist", "u": "https://laist.com/news/politics/john-wayne-airport-name-change-orange-county-board-of-supervisors"},
+        {"x": "On Dec 4, the U.S. Transportation Department said it will keep the John Wayne name on federal aviation charts and maps.", "s": "ABC News", "u": "https://abcnews.com/US/faa-john-wayne-airport-aviation-charts-maps-after/story?id=138670078"},
+        {"x": "The county has begun removing some John Wayne signs at the airport.", "s": "ABC7 Los Angeles", "u": "https://abc7.com/story/orange-county-begins-removing-john-wayne-signage-federal-officials-reject-airport-name-change/20119482/"}
+      ],
+      "action": {"what": "Item S37K: change the airport's name back to Orange County Airport and carry out the change", "date": "2026-12-01", "s": "Orange County Board of Supervisors, Summary Action Minutes, Dec 1, 2026", "u": "https://ocagendaext.oc.gov/ExtDocViewer/3668c42b-ac39-49ff-b669-22072b928fb7"},
+      "votes": [
+        {"n": "Janet Nguyen", "o": "Supervisor, First District", "v": "No", "u": "https://bos1.oc.gov/"},
+        {"n": "Vicente Sarmiento", "o": "Supervisor, Second District", "v": "Yes", "u": "https://bos2.oc.gov/"},
+        {"n": "Donald P. Wagner", "o": "Supervisor, Third District", "v": "No", "u": "https://bos3.oc.gov/"},
+        {"n": "Doug Chaffee", "o": "Board Chair, Fourth District", "v": "Yes", "u": "https://bos4.oc.gov/"},
+        {"n": "Katrina Foley", "o": "Board Vice Chair, Fifth District", "v": "Yes", "u": "https://bos5.oc.gov/"}
+      ],
+      "news": [
+        {"t": "Orange County begins removing John Wayne signage as federal officials reject airport name change", "s": "ABC7 Los Angeles", "d": "2026-12-07T04:22Z", "u": "https://abc7.com/story/orange-county-begins-removing-john-wayne-signage-federal-officials-reject-airport-name-change/20119482/", "k": 1},
+        {"t": "FAA to keep John Wayne Airport on aviation charts and maps after controversial renaming", "s": "ABC News", "d": "2026-12-04T23:48Z", "u": "https://abcnews.com/US/faa-john-wayne-airport-aviation-charts-maps-after/story?id=138670078", "k": 1},
+        {"t": "Orange County's John Wayne Airport renamed in fight over actor's troubled legacy", "s": "LAist", "d": "2026-12-01T22:20Z", "u": "https://laist.com/news/politics/john-wayne-airport-name-change-orange-county-board-of-supervisors", "k": 1}
+      ],
+      "zips": []
+    }
+  ]
+}
