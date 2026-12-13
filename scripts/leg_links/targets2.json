@@ -1,3 +1,5 @@
 [
- {"id":"IN_leg","url":"https://iga.in.gov/legislative/2026/legislators","json":1,"peek":1,"wait":5000,"log":1000}
+ {"id":"IN_manifest","url":"https://iga.in.gov/asset-manifest.json","log":1500},
+ {"id":"IN_q","url":"https://iga.in.gov/legislative/2026/legislators?chamber=house","json":1,"peek":1,"wait":5000,"log":1000},
+ {"id":"IN_2025","url":"https://iga.in.gov/legislative/2025/legislators","json":1,"wait":5000,"log":1000}
 ]
