@@ -2,6 +2,19 @@
  "rule": "Mayor grade: Said vs. Done score, the share of testable promises kept from the first major address of the mayor's current term (partly kept counts half). A 90+, B 80+, C 70+, D 60+. Fewer than 5 testable promises: Not enough record.",
  "built": "2026-12-13",
  "cities": {
+  "Atlanta|GA": {
+   "city": "Atlanta",
+   "st": "GA",
+   "name": "Andre Dickens",
+   "party": "Not confirmed on a page opened in this run (city elections are nonpartisan in form)",
+   "speech": "2026 State of the City Address, Mar 18, 2026, Atlanta Symphony Hall, Woodruff Arts Center, Atlanta (first State of the City after Dickens was sworn in for a second term Jan 5, 2026; read from the remarks as prepared in the City's release)",
+   "ssrc": "https://www.atlantaga.gov/Home/Components/News/News/15680/672",
+   "n": 1,
+   "total": 1,
+   "checked": "2026-12-13",
+   "status": "not_enough_record",
+   "nr": "Not enough record. The 2026 State of the City Address of Mar 18, 2026, Atlanta Symphony Hall, Woodruff Arts Center, Atlanta had only 1 specific, checkable promise. The rules need at least 5 testable promises before a grade is given."
+  },
   "Austin|TX": {
    "city": "Austin",
    "st": "TX",
@@ -53,6 +66,82 @@
    "checked": "2026-12-11",
    "status": "not_enough_record",
    "nr": "Not enough record. The inaugural address of May 15, 2023 had only 4 specific, checkable promises. The rules need at least 5 testable promises before a grade is given."
+  },
+  "Colorado Springs|CO": {
+   "city": "Colorado Springs",
+   "st": "CO",
+   "name": "Yemi Mobolade",
+   "party": "Independent (unaffiliated; city's official mayor page calls him 'a political independent'; office is officially nonpartisan)",
+   "speech": "First State of the City address, Sep 14, 2023, The Broadmoor conference center, Colorado Springs (first State of the City after he was sworn in June 6, 2023; CPR calls it his first)",
+   "ssrc": "https://coloradosprings.gov/StateofCOS2023",
+   "n": 10,
+   "total": 10,
+   "checked": "2026-12-13",
+   "status": "graded",
+   "pct": 75,
+   "grade": "C",
+   "p": [
+    {
+     "r": "partly",
+     "s": "Add 2,600 housing units over three years under the Proposition 123 commitment",
+     "why": "KKTV (Kayla Henderson, Nov 19, 2026) reports the state housing department announced Colorado Springs met its Proposition 123 goal of 2,274 affordable housing units, fewer than the 2,600 units named in the speech, and the story gives no count of units built.",
+     "src": "https://www.kktv.com/news/2026/11/19/colorado-springs-meets-major-housing-goal-with-millions-state-funding-supporting-new-developments"
+    },
+    {
+     "r": "kept",
+     "s": "Push for state construction defect reform together with other Colorado mayors",
+     "why": "An undated city release from 2024 says Mobolade joined 28 Colorado mayors in a letter to the General Assembly supporting SB24-106, the Right to Remedy Construction Defects Act, which passed the Senate but did not pass the House.",
+     "src": "https://coloradosprings.gov/news/mayor-yemi-28-colorado-mayors-send-letter-colorado-general-assembly-supporting-right-remedy"
+    },
+    {
+     "r": "kept",
+     "s": "Finalize a new citywide strategic plan in June 2024",
+     "why": "FOX21 (Sarah Ferguson, Jun 28, 2024) reports Mobolade formally adopted the city's 2024-2028 Strategic Plan on June 28, 2024.",
+     "src": "https://www.yahoo.com/news/mayor-yemi-mobolade-adopts-strategic-155918566.html"
+    },
+    {
+     "r": "no_action_found",
+     "s": "Advance the plans for Coleman Community Park on the east side",
+     "why": "The city's Coleman Community Park project page (updated spring 2025) says no capital improvement projects are scheduled for the park and a timeline will be set as funding is identified.",
+     "src": "https://coloradosprings.gov/node/91186"
+    },
+    {
+     "r": "kept",
+     "s": "Complete the reclamation of the Pikeview Quarry",
+     "why": "The Gazette (Seth Boster, Jan 17, 2026) reports the state approved the Pikeview Quarry slope restoration done by operator Castle Aggregates under a 2020 city agreement and released the permit and bond, while the city's decision on taking over the land is still pending.",
+     "src": "https://gazette.com/2026/01/17/reclamation-of-historic-pikeview-quarry-complete-a-great-day-for-colorado-springs/"
+    },
+    {
+     "r": "partly",
+     "s": "Build a new police training academy",
+     "why": "The city's 2024 Strategic Doing Results report (released January 2025) says a needs assessment for the police training academy was completed and that work to secure funding is ongoing, delaying the choice of a location and designs; no later status was found on a page that would open.",
+     "src": "https://coloradosprings.gov/system/files/2025-01/2024StrategicDoingReport.pdf"
+    },
+    {
+     "r": "blocked",
+     "s": "Pass ballot item 2A to keep $4.75 million in excess revenue for public safety",
+     "why": "Colorado Politics (Mary Shinn, Nov 9, 2023) reports voters rejected ballot question 2A, which would have kept about $4.75 million for a police training academy, by about 52% to 47%, and Mobolade conceded.",
+     "src": "https://www.coloradopolitics.com/2023/11/09/colorado-springs-mayor-concedes-defeat-on-police-training-funding-839c718e-e43e-5a15-8429-7668f9951313"
+    },
+    {
+     "r": "kept",
+     "s": "Continue temporary property tax relief for residents",
+     "why": "An undated city release says the City Council unanimously approved a temporary 0.70-mill levy credit that the mayor's administration identified, setting the city rate at 3.579 mills for the 2023 tax collected in 2024, about $6.2 million in relief.",
+     "src": "https://coloradosprings.gov/news/colorado-springs-city-council-passes-property-tax-reduction-tuesday"
+    },
+    {
+     "r": "kept",
+     "s": "Launch a citywide mental health initiative with local experts and partners",
+     "why": "The city's 2024 Strategic Doing Results report says the city launched Pikes Peak Rising, a mental health initiative with 40 local partners, and worked with El Paso County Public Health to launch the Pikes Peak Rising 360 resource web portal.",
+     "src": "https://coloradosprings.gov/system/files/2025-01/2024StrategicDoingReport.pdf"
+    },
+    {
+     "r": "partly",
+     "s": "Hold 1,000 neighborhood parties across the city in 2024",
+     "why": "The city's 2024 Strategic Doing Results report says the 1000 Neighborhood Gatherings initiative led to more than 900 gatherings held in every Colorado Springs neighborhood.",
+     "src": "https://coloradosprings.gov/system/files/2025-01/2024StrategicDoingReport.pdf"
+    }
+   ]
   },
   "Columbus|OH": {
    "city": "Columbus",
@@ -202,6 +291,82 @@
     }
    ]
   },
+  "Kansas City|MO": {
+   "city": "Kansas City",
+   "st": "MO",
+   "name": "Quinton Lucas",
+   "party": "Not confirmed on a page opened in this run (city elections are nonpartisan in form)",
+   "speech": "Fifth State of the City address (first of his second term), Feb 7, 2024, Children's Mercy Research Institute, Kansas City (second term began with his Aug 1, 2023 swearing-in, so this is the first State of the City after it)",
+   "ssrc": "https://www.kctv5.com/2024/02/07/read-it-mayor-quinton-lucas-delivers-state-city-address/",
+   "n": 10,
+   "total": 10,
+   "checked": "2026-12-13",
+   "status": "graded",
+   "pct": 80,
+   "grade": "B",
+   "p": [
+    {
+     "r": "kept",
+     "s": "Purchase and deliver 170,000 trash carts to residents in every district in 2024",
+     "why": "KCTV5 (Sarah Motter, Mar 28, 2024) reports the adopted budget buys and delivers about 170,000 trash carts to every district, and the City's weekly trash collection page says curbside collection now requires the City-distributed cart and tells anyone without one by November 2024 to contact myKCMO.",
+     "src": "https://kcmo.gov/city-hall/trash/weekly-trash-collection"
+    },
+    {
+     "r": "partly",
+     "s": "Give every city employee a 2024 raise that outpaces 2024 inflation",
+     "why": "KCTV5 (Sarah Motter, Mar 28, 2024) reports the adopted budget gives salary increases across the board, including 3.5% for non-union employees, above the 2.9% CPI rise BLS reported for 2024, but no page opened gives the raise for union-represented city employees.",
+     "src": "https://www.kctv5.com/2024/03/29/new-23-billion-kcmo-budget-includes-pay-increase-police-city-employees/"
+    },
+    {
+     "r": "kept",
+     "s": "Fund more than 1,800 new housing units through the Housing Trust Fund by the end of 2024",
+     "why": "A City release dated Sep 27, 2024 says the Housing Trust Fund had funded the creation and preservation of 2,458 homes over three years after the council approved eight more projects.",
+     "src": "https://www.kcmo.gov/Home/Components/News/News/2233/16"
+    },
+    {
+     "r": "partly",
+     "s": "Dedicate $1 million, with federal partners, to mitigate lead in soil on vacant Ivanhoe lots for infill housing",
+     "why": "A City Clerk docket memo for Ordinance 240986, revised June 10, 2024, has the City accepting a $1,000,000 EPA environmental justice grant to screen and mitigate soil lead on vacant Ivanhoe lots for reuse, but no page opened shows the council vote or the lot cleanup under way.",
+     "src": "https://clerk.kcmo.gov/View.ashx?GUID=AE92F3E0-60D4-4F85-921F-74995846CFE5&ID=13590161&M=F"
+    },
+    {
+     "r": "kept",
+     "s": "Plant 10,000 trees by 2027",
+     "why": "KCTV5 (Sarah Motter, Apr 25, 2025) reports city leaders said 11,072 trees had been planted and distributed under the three-year initiative, passing the 10,000-tree goal.",
+     "src": "https://www.kctv5.com/2025/04/25/city-leaders-tout-success-3-year-initiative-with-11k-new-saplings-planted/"
+    },
+    {
+     "r": "kept",
+     "s": "Propose an additional $800,000 for the Tenants' Right to Counsel program",
+     "why": "KCUR reported the program got $1.6 million for fiscal 2023-24 (Celisa Calacal, Dec 27, 2023) and $2.6 million in the adopted 2026-27 budget (Savannah Hawley-Bates, Apr 2, 2026), a rise of $1 million, though no page opened shows the 2024-25 line itself.",
+     "src": "https://www.kcur.org/politics-elections-and-government/2026-04-02/kansas-city-budget-police-transit-housing-infrastructure"
+    },
+    {
+     "r": "kept",
+     "s": "Fully fund KCPD personnel, above the department's requested personnel budget",
+     "why": "KCPD's FY2024-25 adopted budget shows personal services appropriated at $264,045,432 against a $263,830,016 request, with the $9.55 million overall cut taken from contractual services and capital outlay.",
+     "src": "https://kcpolice.org/media/5685/kcpd-fy2024-25-adopted-budget.pdf"
+    },
+    {
+     "r": "kept",
+     "s": "Raise KCPD starting officer salaries from $50,000 to $65,000",
+     "why": "KSHB (Megan Abundis, Apr 12, 2024) reports starting officer pay is now $65,000, up from $50,000, under the budget the council approved.",
+     "src": "https://kshb.com/news/local-news/kansas-city-missouri-police-increase-starting-pay-by-30-to-help-officers"
+    },
+    {
+     "r": "partly",
+     "s": "Give 911 call takers and dispatchers a $2,500 hiring and retention incentive",
+     "why": "KCTV5 (Ryan Hennessy, Apr 23, 2024) reports the Board of Police Commissioners approved a $2,500 pay incentive for KCPD dispatchers with more than six months of service, and does not mention call takers.",
+     "src": "https://www.kctv5.com/2024/04/23/kcpd-implements-automatic-callbacks-well-boost-dispatcher-pay/"
+    },
+    {
+     "r": "partly",
+     "s": "Have the police board complete a salary review and raise 911 call taker and dispatcher pay to among the highest in the region",
+     "why": "A KCPD release dated May 1, 2025 says call takers and dispatchers got pay increases that day, with call takers starting at $52,068 and dispatchers at $56,316, but it mentions no salary review and no regional comparison.",
+     "src": "https://kcpolice.org/media/news-releases/call-takers-dispatchers-receive-pay-raises/"
+    }
+   ]
+  },
   "Las Vegas|NV": {
    "city": "Las Vegas",
    "st": "NV",
@@ -328,6 +493,82 @@
      "s": "Launch an LAPD recruitment campaign with incentives for new recruits",
      "why": "The adopted 2023-24 budget offered bonuses of up to $15,000 for new and lateral recruits, and the council approved a police contract in August 2023 with higher starting salaries.",
      "src": "https://abc7.com/post/city-council-karen-bass-mayor-homeless/13265135/"
+    }
+   ]
+  },
+  "Minneapolis|MN": {
+   "city": "Minneapolis",
+   "st": "MN",
+   "name": "Jacob Frey",
+   "party": "Democratic (CBS Minnesota/WCCO, Aki Nace, Nov 5, 2025, calls him 'the Democrat'; The National News Desk, Julia Varnier, Nov 5, 2025: 'a mainstream Democrat')",
+   "speech": "2026 State of the City address, May 5, 2026, American Swedish Institute, Minneapolis (first State of the City after his third term began with the Jan 5, 2026 inauguration; date and place per MPR News, May 5, 2026)",
+   "ssrc": "https://www.minneapolismn.gov/government/mayor/speeches/2026-state-of-the-city/",
+   "n": 9,
+   "total": 10,
+   "checked": "2026-12-13",
+   "status": "graded",
+   "pct": 67,
+   "grade": "D",
+   "p": [
+    {
+     "r": "partly",
+     "s": "Reach the charter minimum of 733 police officers next year (2027)",
+     "why": "MPR News (Cait Kelley, Dec 11, 2026) reports about 660 sworn officers, still below the city charter minimum, and a mayoral 2027 budget proposal adding about $21 million for police; the speech gave the count as 642, and the 2027 target year has not begun.",
+     "src": "https://www.mprnews.org/story/2026/12/11/police-cuts-at-heart-of-minneapolis-budget-standoff-as-frey-threatens-veto"
+    },
+    {
+     "r": "partly",
+     "s": "Put a dollar amount on the cost of police staffing so it can be budgeted",
+     "why": "MPR News (Estelle Timar-Wilcox, Aug 9, 2026) reports city administrators estimated that supporting about 888 officers would cost about as much as current police overtime spending and that the mayor planned to budget for actual overtime costs in 2027; the article gives no separate per-officer or staffing cost figure.",
+     "src": "https://www.mprnews.org/story/2026/08/09/mayor-jacob-frey-outlines-new-police-spending-approach-for-minneapolis-in-2027"
+    },
+    {
+     "r": "kept",
+     "s": "Bring Community Safety Ambassadors to Uptown",
+     "why": "The city's Community Safety Ambassador program timeline (updated Dec 7, 2026) lists the program's expansion into Uptown in November 2026.",
+     "src": "https://www.minneapolismn.gov/government/programs-initiatives/violence-prevention-approach/community-safety-ambassadors/program-timeline"
+    },
+    {
+     "r": "kept",
+     "s": "Tear down the vacant Burger King on West Broadway",
+     "why": "North News (David Pierini, Jul 26, 2026) reports the vacant Burger King at 818 West Broadway was torn down at the landowner's direction about two years after the city announced fines on idle properties; no new development had been named.",
+     "src": "https://mynorthnews.org/stories/2026/7/26/vacant-west-broadway-burger-king-torn-down"
+    },
+    {
+     "r": "not_testable",
+     "s": "Offer pre-approved designs for accessory dwelling units",
+     "why": "In his Aug 12, 2026 recommended budget address the mayor said pre-approved triplex and accessory dwelling unit designs would be in place by the end of 2026; that date has not passed and no published design set was found on pages opened.",
+     "src": "https://www.minneapolismn.gov/government/mayor/speeches/2027-recommended-budget-address/"
+    },
+    {
+     "r": "partly",
+     "s": "Move small residential permits through within one business day of application",
+     "why": "A city release (Oct 2, 2026) says some permits will be issued within one to two days of application and residential remodel approvals fell from about three weeks to under one week.",
+     "src": "https://www.minneapolismn.gov/news/2026/october/minneapolis-construction-permit-process-changes/"
+    },
+    {
+     "r": "partly",
+     "s": "Overhaul the city's permitting system",
+     "why": "Finance & Commerce (Brian Johnson, Oct 7, 2026) reports the city removed plan uploads for some roof, siding, window and door permits and is moving more permits into automated online processing; the article does not describe a replacement of the whole permitting system.",
+     "src": "https://dailyreporter.com/2026/10/07/minneapolis-speeds-up-home-improvement-permits/"
+    },
+    {
+     "r": "kept",
+     "s": "Break ground on the George Floyd Square street rebuild in about a month",
+     "why": "MPR News (Estelle Timar-Wilcox, Jun 8, 2026) reports city crews began street construction at George Floyd Square on Jun 8, 2026.",
+     "src": "https://www.mprnews.org/story/2026/06/08/street-construction-starts-at-george-floyd-square-in-minneapolis"
+    },
+    {
+     "r": "partly",
+     "s": "Build the Southside Safety Center with mental health, childcare and youth services under one roof",
+     "why": "The city's South Minneapolis Community Safety Center timeline (updated Aug 14, 2026) shows construction began in May 2026 with opening planned for April to June 2027; the page does not yet list mental health, childcare or youth services.",
+     "src": "https://www.minneapolismn.gov/government/programs-initiatives/community-safety-centers/south-mpls-community-safety-center/planning-timeline/"
+    },
+    {
+     "r": "partly",
+     "s": "Cut city programs that are not working in the next budget",
+     "why": "MPR News (Estelle Timar-Wilcox, Aug 12, 2026) reports the mayor's 2027 budget proposal would eliminate about 100 positions, cut the violence interrupter program by $2.6 million and merge some offices; the council had not adopted the budget as of MPR's Dec 11, 2026 report.",
+     "src": "https://www.mprnews.org/story/2026/08/12/minneapolis-mayor-proposes-staffing-cuts-property-tax-increase"
     }
    ]
   },
@@ -483,6 +724,19 @@
      "src": "https://www.inquirer.com/politics/philadelphia/mayor-parker-harrisburg-school-facilities-plan-funding-20260621.html"
     }
    ]
+  },
+  "Raleigh|NC": {
+   "city": "Raleigh",
+   "st": "NC",
+   "name": "Janet Cowell",
+   "party": "Not confirmed on a page opened in this check (office is officially nonpartisan in form)",
+   "speech": "No State of the City yet in the term that began Nov 30, 2026. Cowell was re-elected Nov 3, 2026 and sworn in to a new four-year term (through 2030) at a ceremony Nov 30, 2026 at the Martin Marietta Center for the Performing Arts, Raleigh; the city's pages link no text or video of mayoral remarks from that ceremony. Her Mar 18, 2026 State of the City belongs to the previous term.",
+   "ssrc": "https://raleighnc.gov/news/new-council-meets-dec-1-regular-session",
+   "n": 0,
+   "total": 0,
+   "checked": "2026-12-13",
+   "status": "not_enough_record",
+   "nr": "Not enough record. The No State of the City yet in the term that began Nov 30 of 2026. Cowell was re-elected Nov 3, 2026 and sworn in to a new four-year term had only 0 specific, checkable promises. The rules need at least 5 testable promises before a grade is given."
   },
   "San Antonio|TX": {
    "city": "San Antonio",
