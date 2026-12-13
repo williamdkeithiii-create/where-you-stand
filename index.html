@@ -4655,7 +4655,7 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
     el.querySelectorAll('.tr-add').forEach(function(x){ x.remove(); });
     list().filter(mine).forEach(function(s){
       if(s.rolls){ myCong(s).forEach(function(b){ var m=s.mem[b], i=-1; s.rolls.forEach(function(r,j){ if(r.ch===m[3]&&s.cv[b][j]) i=j; }); if(i<0) return; var r=s.rolls[i];
-          var v=s.cv[b][i], line='The vote behind the headline ('+when(r.date)+'): '+(v==='NV'?'did not vote':'voted '+VW[v])+' on the '+CHW[r.ch]+' vote "'+r.q+'"'+(r.bill?' on '+r.bill:'')+'. Story: '+s.t+'. Not part of any grade.';
+          var v=s.cv[b][i], line='The vote behind the headline ('+when(r.date)+'): '+(v==='NV'?'did not vote':'voted '+VW[v])+' on the '+CHW[r.ch]+' vote "'+r.q+'"'+((s.qx&&s.qx[r.id])?' ('+s.qx[r.id]+')':'')+(r.bill?' on '+r.bill:'')+'. Story: '+s.t+'. Not part of any grade.';
           var hit=[].slice.call(el.querySelectorAll('.card .cname')).filter(function(c){ return (c.firstChild&&c.firstChild.textContent||'').trim()===m[0]; })[0];
           if(hit){ var d=document.createElement('div'); d.className='meta tr-add'; d.textContent=line; hit.closest('.card').appendChild(d); } });
         return; }

@@ -185,7 +185,7 @@ def auto_story(items, docs, members, existing_bills):
     main = norm(d.get('bill')) or bills[0]
     kw = keywords(items)
     s = {'id': 'us-' + main.lower() + '-' + d['date'][:4], 'auto': 1,
-         't': '%s votes on %s: %s' % (CH[d['ch']], pretty(main), (d.get('title') or d.get('q'))[:160]),
+         't': '%s vote on %s. Official title on the record: "%s"' % (CH[d['ch']], pretty(main), (d.get('title') or d.get('q'))[:160]),
          'd': d['date'], 'level': 'Federal', 'place': 'U.S. Congress', 'st': 'US', 'bill': [pretty(b) for b in bills],
          'q': ' '.join(kw) or '"%s"' % pretty(main),
          'must': ''.join('(?=.*%s)' % re.escape(w) for w in kw[:2]) or re.escape(pretty(main)),
