@@ -1,27 +1,21 @@
 {
- "checked": "2026-12-13T10:06Z",
- "about": "Not shown on the site. News of government votes in the last day, covered by 3+ outlets. A story is added only after its official record is checked.",
+ "checked": "2026-12-13T10:41Z",
+ "about": "Not shown on the site. Government votes and political news in the last day, covered by 3+ outlets, each with the official roll call it matches. News that matches exactly one official roll call becomes a story on its own; news with no recorded roll call is never given one.",
  "candidates": [
   {
-   "outlets": 56,
+   "outlets": 43,
    "items": [
     {
-     "t": "The House passes a short-term government funding bill to avoid a looming shutdown",
-     "s": "Texas Metro News",
-     "d": "2026-12-12T11:10Z",
-     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUGQ1R1AzNThtVFNwZHFmN3hZeFF5UkpVWTRlLTJGRTZPYkFIakVSb2hXRnNtSEJOOFRjZ294U0J1azdIMWVDTXQwVFNOdUUwUU5qcFJGSC1wMWdnTVBhUXd2TWpTdzVob1MwWVBKVXgxZkNBaGc2dEgtR3BjUGJJQk4zbllCa2ZJVnUwSEVLTHhnOHFvblppSS1fdDJ5V3RraDJ0d2dtbWpocUdKb3c?oc=5"
+     "t": "US Senate passes bill to return land in Monroe County to Cherokee people",
+     "s": "WBIR",
+     "d": "2026-12-12T18:40Z",
+     "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMXlaVTdhdnl0TWhCc3Rxa0dRdUtIdVdORV9mNmhubDMwOWh3dGNjTkNsWFRhbUZHYU9sN3ZfR2F2OWVhZmdydEM4LW5FQjNLaG5JeEZ2eUg5c0NnUnlIOXRNSTY0aVRhaTJlUTcwcXRvNzBfVzBvd0twUXNHVDVyc01FUmNBaGpnV1RhUV82bHRWTHV0Zjk2bm5ocnBUR0lRQk1qMThyakJad05NWnNKX0JxOXJCU0FwU0ZtN2pCcGNjQWkySDNnNVpsVHA?oc=5"
     },
     {
-     "t": "Senate passes stopgap bill, narrowly averting government shutdown",
-     "s": "NPR",
-     "d": "2026-12-12T12:40Z",
-     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZHVyTE5DYWoydERhOGFZRVlwVEZjZm9LRy15bzRWTW11Y2h4a21OaTZoNHBBSXJPdW1XVV81UkJ2eU1LVi1jcXY3cWs3ckFKeTNPZjFIdVVCNVJabmZMYWZkaUg4b3hGaEtSY3o3R19BdmV6UU4xNVlzMmFpNTJyaEJEblp5UzFVMVNRclNzUEh0cmI0ZmVNZ3NwVWlMQlNjQWN0ekRmQURLMElrdlE?oc=5"
-    },
-    {
-     "t": "Senate passes funding bill to keep government open through March 19",
-     "s": "KOB 4",
-     "d": "2026-12-12T17:38Z",
-     "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVkp1TldQclB6UzU2M09KdXJBb0Zwem1zcWllNEl5WTdqQ0oycW9ub0swVkE3bkhHZk9oX3dPQlBsM0o4OWdxTEtYRGRWV3NnYU1URlVuSGZ1d2ZtT1RXRmY1RVlzNjhndWRXcDg0TjlBU3BNZFRMSlhUYXNEZEtoYm5LQVh6ME5DbUJVZGlxUjZBRW52c3pWbjVQOFdJUmRx?oc=5"
+     "t": "Senate passes stopgap bill to keep gov’t open",
+     "s": "Mon Valley Independent",
+     "d": "2026-12-13T01:22Z",
+     "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY1phd09NcC03a3FxX2ZRUHFCMjVHajhieENlWFFfQW5CUDI0TzBvUk5HekVSdERwLVBLM250Z3ctbVVXQldlNnZWOFgtcC11eW5xZkwzOE1rdDRuREw0MWt5NDVpckpMcjhlY0lYbkZNY29DQ05zNWZYS1hFRXlFUUs5TzhMajVDRW1GRGYtODRELUp2NmJ5dw?oc=5"
     },
     {
      "t": "Senate passes short-term funding bill",
@@ -34,11 +28,19 @@
      "s": "WAFB",
      "d": "2026-12-12T16:49Z",
      "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNanQya2dRTHR6MGk4dkpOM2pWVDZnUHh2Rk1lMG1DVEhtcWRESVotUTJBd1FMYWh1Tzg0NWx3Q0FlUzJaWHQzRHYtWHRjd0liS1JkaVpRVkpGR1prZ2JoLWVMV3ZQMmMzUmNWVDFVUEhJaDZPYUxQbHYxMkRlcHJNTW1B?oc=5"
+    },
+    {
+     "t": "Senate passes short-term funding bill",
+     "s": "KY3",
+     "d": "2026-12-12T19:38Z",
+     "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVjhkMy1JMjlZSElRR05WX3YtR1RnbTFrRVZCa1VjTXp4Q2NqNlozUzJWclFFdkllUTJ2dzFIblRTUUNnQmljTHdmRHJmU3poMHA3c2h2ZkJETEFaOFlWbVZSMENsTGFrRVJKWlc5bmRpUTJWSXF0WXlMdVd5Uk9UUA?oc=5"
     }
-   ]
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
   },
   {
-   "outlets": 18,
+   "outlets": 25,
    "items": [
     {
      "t": "Trump signs bill that keeps the government open and averts shutdown",
@@ -70,10 +72,50 @@
      "d": "2026-12-12T18:35Z",
      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RbWxKS3Y0cE84RzAyRm54RVV0cWNDRXBoekwwRlY1OEVZWWxxQ0d6WVQ0aEZST2VSU2ZWRGdOZDVLVEl3UERLSzdSaEh1MWhhMkw0TVM0MEtRNVk?oc=5"
     }
-   ]
+   ],
+   "roll": "S-2026-305",
+   "record": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00305.htm",
+   "note": "fewer than 3 straight-news outlets"
   },
   {
-   "outlets": 11,
+   "outlets": 24,
+   "items": [
+    {
+     "t": "The House passes a short-term government funding bill to avoid a looming shutdown",
+     "s": "Texas Metro News",
+     "d": "2026-12-12T11:10Z",
+     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUGQ1R1AzNThtVFNwZHFmN3hZeFF5UkpVWTRlLTJGRTZPYkFIakVSb2hXRnNtSEJOOFRjZ294U0J1azdIMWVDTXQwVFNOdUUwUU5qcFJGSC1wMWdnTVBhUXd2TWpTdzVob1MwWVBKVXgxZkNBaGc2dEgtR3BjUGJJQk4zbllCa2ZJVnUwSEVLTHhnOHFvblppSS1fdDJ5V3RraDJ0d2dtbWpocUdKb3c?oc=5"
+    },
+    {
+     "t": "Senate passes stopgap bill, narrowly averting government shutdown",
+     "s": "NPR",
+     "d": "2026-12-12T12:40Z",
+     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZHVyTE5DYWoydERhOGFZRVlwVEZjZm9LRy15bzRWTW11Y2h4a21OaTZoNHBBSXJPdW1XVV81UkJ2eU1LVi1jcXY3cWs3ckFKeTNPZjFIdVVCNVJabmZMYWZkaUg4b3hGaEtSY3o3R19BdmV6UU4xNVlzMmFpNTJyaEJEblp5UzFVMVNRclNzUEh0cmI0ZmVNZ3NwVWlMQlNjQWN0ekRmQURLMElrdlE?oc=5"
+    },
+    {
+     "t": "Senate passes funding bill to keep government open through March 19",
+     "s": "KOB 4",
+     "d": "2026-12-12T17:38Z",
+     "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVkp1TldQclB6UzU2M09KdXJBb0Zwem1zcWllNEl5WTdqQ0oycW9ub0swVkE3bkhHZk9oX3dPQlBsM0o4OWdxTEtYRGRWV3NnYU1URlVuSGZ1d2ZtT1RXRmY1RVlzNjhndWRXcDg0TjlBU3BNZFRMSlhUYXNEZEtoYm5LQVh6ME5DbUJVZGlxUjZBRW52c3pWbjVQOFdJUmRx?oc=5"
+    },
+    {
+     "t": "US Senate Passes Government Funding Bill, Sends It To Trump For Signature",
+     "s": "Bernama",
+     "d": "2026-12-13T07:19Z",
+     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lblRyOW5LYmVSemFBTllmbkZMLW9HdlBUODVOck8zTGdjTzBoUGc4NTQ1TkhVY1VDckJQRWMzSWdaN3I0VUQwSjM1MW1zOE5tTXRpaGJ3Zkpaak1U?oc=5"
+    },
+    {
+     "t": "Senate passes funding bill, avoiding shutdown | Morning in America",
+     "s": "NewsNation",
+     "d": "2026-12-12T15:48Z",
+     "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ0xUeDl5NVRRYVZZNGVYVFl0QUs1TG04dDhackxhb1Uyb2JnVl9Cd2tXWnFBdnZlWmhLblRfSi1VcW02Mmw3dl9FZlpiaVlIdjYyZzJ5X2VFLTYwZ05GTDd1SXljbUpfeXVTN1FhVTlRbmdYZVFweWpSbTF4bGxsaVd4NjBoZWp5RUxic0lfdzRDMzMyQkw3QXQwSWctT0ZScGU0Szh6VHVSeVRIS0VzVDYzQ00wRGFfSHkw0gHAAUFVX3lxTE41eEhLUG9OQVFhZzNxNDg0bVAzVWZEbmFPdE1hbXVvdVB3dU1CUFhWdXZVQ3BHV2NkWVJ1OVZIcVVrd1ZiYWw4SWlZek1QbmtQNlF0X3RYc01INXBpZ0pTa3lJMlZoUmYyNi11SWRfWVBmZEh3Zkk1eng2MHZYdjdwbWdwRGdlZ0pNSTFMaXVHbXB2MlJ4UHV0d0pVeU9rSDY2Mnhkb25Zd2xDeG9UU2pPMkdoTmtmbVNHdGNWdDMtTA?oc=5"
+    }
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
+  },
+  {
+   "outlets": 12,
    "items": [
     {
      "t": "US House passes farm bill, giving Colorado more time before sharing SNAP costs",
@@ -88,12 +130,6 @@
      "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMnNjd21pYVJVRnN3Nm5GT3d4cXhhZEFuZG5NanpaUmZjMU05ckJyVGo1cjVxVGZJWEpwaWFvQkZCanloX0NQUi1hVFo4bWhzR3VhS2t5Nk9jeXpzQU00Y1MxSU5jT2JCWGEyRGY5XzlRckJkdmRPMU9IWllBYnhCdEJvNUlxWmhuMkpkWE1B?oc=5"
     },
     {
-     "t": "House passes farm bill that includes two-year delay to SNAP cuts",
-     "s": "NBC News",
-     "d": "2026-12-12T10:29Z",
-     "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSzlTVXZJdkpkT1lBZnFJalZRbE1LdVNKOUhwUkZNcGV1OEdDTVJXbFlkY1NteTRWZ1l1eFlaU0F4OFd6QUFiYlRnNFRIQk1vNERnN0VzM1lYY3FTYllfWWdMbS1qT01ybFNzNU1xM3RFSUczWTZHU3RlaWxTUWNqajlYYWhVbzlOMnlUQnBPeXNZa0k4SFZQbEJlc2phaXZrUDFCSDAteVlDRGM?oc=5"
-    },
-    {
      "t": "House passes bipartisan farm bill to delay SNAP cuts",
      "s": "Yahoo",
      "d": "2026-12-13T04:06Z",
@@ -104,8 +140,17 @@
      "s": "kens5.com",
      "d": "2026-12-12T14:10Z",
      "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQekhlWkprUWFkZEtBRFBOQURMVWUtZHRQcFFxS09aUnRHcFFHREtZZDBUcTNnQXhWX1NmdV93V3gzczFNYjFFN19BUzlzd3VDMzY2TXVXY3FHUm14V1FzbkRmR0ZTUmEtUE5VR2xsdGMzRFFYUWlLUGs4N1k0NG9kbXluZG4xRDY3ZHJSblFyQmJUeXFfWFBZVVVBM21panBNeUlHMUdkRnJaOE5OUDFhWWZiMjIwOUZHVEQwN3pQY3hiQmFibzZYTFJ5eUdBbGlvam5vVUI2SQ?oc=5"
+    },
+    {
+     "t": "U.S. House passes new farm bill",
+     "s": "Willmar Radio",
+     "d": "2026-12-12T13:28Z",
+     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYVFYMHBRZ25MdjBCeGRJcUNkbTNZQjY3cU5LMzRRX2wwcXVVZXVneEZPUGxySDBmR0RFYjFudUt1Ul9wenJ2Q1NXSHBrY1ozdE1DMjBEQm1jRmxQUlZQRG5nLUs5Vk1YWjNmbWpOVzVqZmE0cENVU0s3S0dnZThUNXl1WVZsTmJ5WlNseTRCU2ZzQVZUdTFPWXlHdzlYd3luQzk0MXp0VVg2TnQ3aWVuRzhGMnE?oc=5"
     }
-   ]
+   ],
+   "roll": "H-2026-355",
+   "record": "https://clerk.house.gov/Votes/2026355",
+   "note": "fewer than 3 straight-news outlets"
   },
   {
    "outlets": 10,
@@ -129,18 +174,59 @@
      "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQY09iOXhZMVpENzlQSW96REp2aFpucnlFYlZ2S3VXdnNUdUhnTFktMlRSYmJMQUpxZjAyRXZGUThmZkRCQXo5SG9Va1d0djI0OFhDRUdvMjZqcV9pakJTcHMzdlcwQ05iR3dENWtNaUlVVXVZa2RrR3BJaHU0R1RMQzFWQ25FZXJiVFBuU3M5dE9LQVZWXzVjY1B4WTd2RjV2S1FsU3lrSnlpMDZkeTNOaG5WS2FlZ1VIZWRObndGcVJzRF9ZOXJwNVJkVjRzRzgwTTB2RzFtNjFoV1RxeGU4dm5maUpwdWFkRWJfUklDUVpMZw?oc=5"
     },
     {
-     "t": "Senate passes stopgap bill to keep government open, sends to Trump's desk for signature",
-     "s": "Herald-Banner",
-     "d": "2026-12-12T13:00Z",
-     "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPeW1QdzZNbHQ1d3BfY0hULWt4ZEZqQUFJZXZvSUpfVnVNSThkZFBMdF9aZzZsRGFnd3FFaUJPdUNwVzBmeDFhb1JKTlp3ZGxocERkYVA4LWJxSmx2Q3VTdjBHbVNFQng2MDc4dGM2cHVDa3JUZk41T3RHRlpOTGRWZy1XTXZ4cG5jcm5UOEdad21RdGxSaVZTNGNCaHdEcU5kZmVVTEc5SEpYem9TRXVqcG1tdUFTVVBmVnUyYk9xNmJLelFvdDNQYndRWGpWNzdXbVNBNG1aZlI4Y0hoU0ZVdGhnbjJJTnh0akFUYW5jOEdNTHZPNGVuOVJ6UQ?oc=5"
-    },
-    {
      "t": "Senate passes stopgap bill to keep government open, sends to Trump’s desk for signature",
      "s": "WBAP",
      "d": "2026-12-12T15:45Z",
      "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWjZ6eldtTk1XTmxrSTJFODR0NEhpR2QzYl9mUi14RkFrTTBSRllzVTBhX0d6cDg2VV9KeGh5T1FnX2R4bWlsMjlaaUQ3cmxrbVA4LWV3aUE3aGxlYzBWQ1paLWZ6WTdvRU1keC1FSUZ3c0Z0OFhDRUMwNGIwejJ2UF9IMDQ1dUs3blFuLXFfRkowWnpKUUY1eDlCbmY3eFhqdGJ1NHhjT1VGZWhHUlN6cTEydGZnRkJMVFE?oc=5"
+    },
+    {
+     "t": "Senate passes stopgap bill to keep government open, sends to Trump's desk for signature",
+     "s": "Herald-Banner",
+     "d": "2026-12-12T13:00Z",
+     "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPeW1QdzZNbHQ1d3BfY0hULWt4ZEZqQUFJZXZvSUpfVnVNSThkZFBMdF9aZzZsRGFnd3FFaUJPdUNwVzBmeDFhb1JKTlp3ZGxocERkYVA4LWJxSmx2Q3VTdjBHbVNFQng2MDc4dGM2cHVDa3JUZk41T3RHRlpOTGRWZy1XTXZ4cG5jcm5UOEdad21RdGxSaVZTNGNCaHdEcU5kZmVVTEc5SEpYem9TRXVqcG1tdUFTVVBmVnUyYk9xNmJLelFvdDNQYndRWGpWNzdXbVNBNG1aZlI4Y0hoU0ZVdGhnbjJJTnh0akFUYW5jOEdNTHZPNGVuOVJ6UQ?oc=5"
     }
-   ]
+   ],
+   "roll": "S-2026-305",
+   "record": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00305.htm",
+   "note": "fewer than 3 straight-news outlets"
+  },
+  {
+   "outlets": 10,
+   "items": [
+    {
+     "t": "Watch Senate passes stopgap funding bill to avert government shutdown - Fox Report with Jon Scott",
+     "s": "FOX One",
+     "d": "2026-12-12T22:05Z",
+     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPU2VsY2lydE8yQlJaRWRsNFpLUXNvUGM4cFdPZ2xwWXhWWXA3RU1Fc0VmOWlLaXhtLV9oRC1fU0lGRjNURW9KbDVncUpfQnRVVF9nZ1cyZDNDNEgxWktpbHBhUzhMaklDR19JNXkzemZzNFlKMjZXRE5fUjZ5Y0JzTk8tU0pDdHpFdGZOcUdiRDZyelVMUFlxbDE0bGs2d1hVdkY1UDVocXF3akhZUGo1T3BEamhwUQ?oc=5"
+    },
+    {
+     "t": "Senate passes bill to avert shutdown; Maryland under state of emergency after cyberattack",
+     "s": "FOX 5 DC",
+     "d": "2026-12-12T14:30Z",
+     "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tN0dYdmxtMkVuV0thV1JoREI2cFBhbGh0Z296YjZPWnhxbGFmQXJBZ3cxeGkzSVFmXzhEVEc3ZUNzTkt1YWhRR2ZwYVQ3RzNpVkhqb2FiaV9hbk83ZlHSAWNBVV95cUxPeUZJZTUxOVZoRUhvcHVwUUZiNVN1WEx3N2tVYjFpT3pXZmFyUFF1R19UQldNZFgyX01iZmIzSEdReGk2XzUyRkotbkt4LUZ1OEhvMk1CZG1LVUV3aFYxSml6SGc?oc=5"
+    },
+    {
+     "t": "Senate passes funding bill, sending it to Trump hours before shutdown deadline",
+     "s": "WCYB",
+     "d": "2026-12-12T11:42Z",
+     "u": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQc1VYaDRjSTh5T2RFQXNtUlFENzlzUUNFdF8zQkk5dm14aDEzM2lNR09wVmJlM0ZmVW9pM1VfSk9NZm5WX0YyaGFrUjlOV0dXdUVwRDl5UnlTdE1TOTQwLXdaaElZTDVPdzBiN2JBMmhSQllEdTlxRFl4TG15LTFzdEZ1UlZZc3BXWlNCd1FZdjFaeVpjY2lzeVFkU0JWbDVIS1Azc01MdS1wczFaT2VYeDNDejdQcWRFT2NRZjYtN2VrbkJ5aGVlR0thUjB0UDg0NGloVmNmbzdDVVUzVlU4MmllOXZ5dVJ2QzRwbXFJSjlERXkxSEw3ajB5QzVOd1NJLUZGOUhUQXFZRlNZX2hYaWhCeEN0QTJrUm9iOFowOEliOG1MejctbGVkcU5yZWRVY2hNTDlfR1QtUE1SM1Zvb01lU3BWbm9SZTM5UGJ5UXRYV3lIUTVjMURUekstZThhSUpCcy1JTHk0T2xzNDBUdkNURkFoTTBtSnU4UHhR?oc=5"
+    },
+    {
+     "t": "Senate votes 82-14 to avert a government shutdown, but funding fight returns in March",
+     "s": "Latin Times",
+     "d": "2026-12-12T14:57Z",
+     "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOHlNZDBFbTdaUDY2SERYc19MY240VDQ3aEhYQzZSWkotUy03bDFEaU43Nm95UUgtaTJHQndXQTVaSlQ4ZDliOU1pVm5iSE9IeXVwaXhjRGlaTkZRbWQ5S0hlbFZVMTFXbXlLSFhTZkFtVEpYLVRXNEFDekdrdm5JckRGSUlmOW00MzFjTg?oc=5"
+    },
+    {
+     "t": "Senate passes stopgap plan, averts shutdown | Los Angeles Times - newspaper",
+     "s": "Magzter",
+     "d": "2026-12-12T15:59Z",
+     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNLTNWM1diaVEyaFBvTjI5R1RfT3pJc2JxcDJSaHN3TEx6WkN2N1V4YXVTNm5uU2p1Q3p3X0N0NDBmM3k5NEVMcFU4V2dvS1FicDI4Y3pyZlViT3FaQWhleTFXOGFNSmFSeW1pY3JJTFM4dnhIeFF5QUJIX2c5dVdpSEsxajE3ZUFmMTkwTmFfbThfcFgwdnd3dUtObnp1Y3lPaVNnNQ?oc=5"
+    }
+   ],
+   "roll": "S-2026-305",
+   "record": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00305.htm",
+   "note": "fewer than 3 straight-news outlets"
   },
   {
    "outlets": 8,
@@ -175,10 +261,12 @@
      "d": "2026-12-12T20:49Z",
      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxUzE0RnRCMGNXOG40U0NNa2hwQ0NvS1FLZV82NEc5Skc3UVBJblRrUGNnRG5sWG5OdEVfemdScjkwZVFlY0ozVDl5VUhXRVdwNTdxZXJlRmlIZ25UZXlBM29lcTdjcXRPQTZwVw?oc=5"
     }
-   ]
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
   },
   {
-   "outlets": 6,
+   "outlets": 5,
    "items": [
     {
      "t": "Ramos, Velásquez, Alter clench victories in Austin City Council runoffs",
@@ -210,45 +298,12 @@
      "d": "2026-12-12T21:05Z",
      "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUnc1MG1mdmgybEU1cU92V0FwTXlsenZxMUJUa0lndGl4Ylk3QzYwZXlzYlViWEdsSlpDdk1IRGc4LS02b25haXlJOEtoeWdYVENVaG56N0tlc24xbExWdlFqVUZMOGs4VjJOamlwYlR1MW84V1JiTEloSXJ1M1dUU0JvenBWZmo5RHhoSjNMOXFHZw?oc=5"
     }
-   ]
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
   },
   {
-   "outlets": 6,
-   "items": [
-    {
-     "t": "Watch Senate passes stopgap funding bill to avert government shutdown - Fox Report with Jon Scott",
-     "s": "FOX One",
-     "d": "2026-12-12T22:05Z",
-     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPU2VsY2lydE8yQlJaRWRsNFpLUXNvUGM4cFdPZ2xwWXhWWXA3RU1Fc0VmOWlLaXhtLV9oRC1fU0lGRjNURW9KbDVncUpfQnRVVF9nZ1cyZDNDNEgxWktpbHBhUzhMaklDR19JNXkzemZzNFlKMjZXRE5fUjZ5Y0JzTk8tU0pDdHpFdGZOcUdiRDZyelVMUFlxbDE0bGs2d1hVdkY1UDVocXF3akhZUGo1T3BEamhwUQ?oc=5"
-    },
-    {
-     "t": "Senate passes funding bill, sending it to Trump hours before shutdown deadline",
-     "s": "WCYB",
-     "d": "2026-12-12T11:42Z",
-     "u": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQc1VYaDRjSTh5T2RFQXNtUlFENzlzUUNFdF8zQkk5dm14aDEzM2lNR09wVmJlM0ZmVW9pM1VfSk9NZm5WX0YyaGFrUjlOV0dXdUVwRDl5UnlTdE1TOTQwLXdaaElZTDVPdzBiN2JBMmhSQllEdTlxRFl4TG15LTFzdEZ1UlZZc3BXWlNCd1FZdjFaeVpjY2lzeVFkU0JWbDVIS1Azc01MdS1wczFaT2VYeDNDejdQcWRFT2NRZjYtN2VrbkJ5aGVlR0thUjB0UDg0NGloVmNmbzdDVVUzVlU4MmllOXZ5dVJ2QzRwbXFJSjlERXkxSEw3ajB5QzVOd1NJLUZGOUhUQXFZRlNZX2hYaWhCeEN0QTJrUm9iOFowOEliOG1MejctbGVkcU5yZWRVY2hNTDlfR1QtUE1SM1Zvb01lU3BWbm9SZTM5UGJ5UXRYV3lIUTVjMURUekstZThhSUpCcy1JTHk0T2xzNDBUdkNURkFoTTBtSnU4UHhR?oc=5"
-    },
-    {
-     "t": "Senate votes 82-14 to avert a government shutdown, but funding fight returns in March",
-     "s": "Latin Times",
-     "d": "2026-12-12T14:57Z",
-     "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOHlNZDBFbTdaUDY2SERYc19MY240VDQ3aEhYQzZSWkotUy03bDFEaU43Nm95UUgtaTJHQndXQTVaSlQ4ZDliOU1pVm5iSE9IeXVwaXhjRGlaTkZRbWQ5S0hlbFZVMTFXbXlLSFhTZkFtVEpYLVRXNEFDekdrdm5JckRGSUlmOW00MzFjTg?oc=5"
-    },
-    {
-     "t": "Senate passes stopgap plan, averts shutdown | Los Angeles Times - newspaper",
-     "s": "Magzter",
-     "d": "2026-12-12T15:59Z",
-     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNLTNWM1diaVEyaFBvTjI5R1RfT3pJc2JxcDJSaHN3TEx6WkN2N1V4YXVTNm5uU2p1Q3p3X0N0NDBmM3k5NEVMcFU4V2dvS1FicDI4Y3pyZlViT3FaQWhleTFXOGFNSmFSeW1pY3JJTFM4dnhIeFF5QUJIX2c5dVdpSEsxajE3ZUFmMTkwTmFfbThfcFgwdnd3dUtObnp1Y3lPaVNnNQ?oc=5"
-    },
-    {
-     "t": "US Senate approves temporary funding to avert a federal government shutdown",
-     "s": "صوت الإمارات",
-     "d": "2026-12-12T10:07Z",
-     "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOS09fZjZCakRaTU54SVYtY3hrT2pKSWhKMTByTXBvVE5yRV9MV2p4a0hnSDQ1eGcybm9vTHpIZmZkWHp0Y2Vlb0lSc1o0dEpHMm5wdHdxSUR0MjVBTE1xeGhSb013TjQyUTFmaWg4VHNreHE4blVuYkNOVUJxR3BHMHp5R3huMm5pM19GVEFuSnhJQS1ZNDBzbkNVTHpPZUN4RThKc2ZjMzZzUjRieUdabnNzS2U3UWh4OThLbmM5bFNuOXIzUHc?oc=5"
-    }
-   ]
-  },
-  {
-   "outlets": 4,
+   "outlets": 5,
    "items": [
     {
      "t": "Moreno defeats incumbent Fierro in El Paso City Council runoff; Chávez, Canales reelected",
@@ -269,12 +324,88 @@
      "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMXdCTXVYQld2aFZPZE1XZ3ZJcHo3TWdfcVA1U0FUWGJzRGlBLXFIUjhnSFNndlZlS1BabHJwNjhRVzhjQUJzdVF0aVp2dVNSdWNNR1B3V1pseXV4X3JLWE5RelpHWndISmtJamZUQ3FvYTMwa09UWldsbGxFRExVUk8wUVJacDc3RlVYRDBn?oc=5"
     },
     {
+     "t": "Election blog: Moreno defeats Fierro; Chavez, Canales win re-election",
+     "s": "KTSM 9 News",
+     "d": "2026-12-12T21:05Z",
+     "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWkNzYS0xekJFTzhjNXh1UlBaZTBwUUw2RnBFUnlmSjc1ZnRwZXdRWk9icm01dzJua3dOc2RITEZpRkV3Q3l5anRnUHpUQ0RnMGxKN2k1QzNwMlFaYk9BM2Y0UThhNVYzQTRWQXlhcXFZdG9qZjBZNV9BaEFfa1dLQWZRdG1jZTNwYW9tMFg0OU9TUdIBlwFBVV95cUxQZFdwUW9qS19xaUh0WTZ1eHpwMWdhNWxkekRnbFdTZ1NrbzBWdkpSZ0xLRzJzLTlLN3ZRTk9qaWpySnp1WFJsWTJPWWdBbWpBTWFVQ2NxLXlJUDdOWmdQT0Z0d2l3bGQ2Yl9EZUxzaHh0X2wzVVpaRUIzZHNDOHRta0pQZk4yZnJoenZSbmJwLVRFN2JQb1Rr?oc=5"
+    },
+    {
      "t": "El Paso runoff election updates: City Council results, latest news",
      "s": "Yahoo",
      "d": "2026-12-12T13:55Z",
      "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORlliWDJzeS1NcHVPMDdCcmdRWVNSbWI2aGVqSmF4SDIyVFdHTUVWYmhMTHpuVXRtaTVDVWhVbG9ObllHUjBzOUdTSWFBWURHSnQxZ1hBbXI3aEdNSFFpZ3BQSzh2UF8wVEFib2ZDVzVUV1drcU1CNFE4ZkRiLWMwSnVYVXhVT1pIckZXaEhXcTVJdw?oc=5"
     }
-   ]
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
+  },
+  {
+   "outlets": 5,
+   "items": [
+    {
+     "t": "Peruvian Senate votes to end informal mining scheme despite protests",
+     "s": "Centre Daily Times",
+     "d": "2026-12-12T22:02Z",
+     "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ScjIxN18xOXUtN1V1RFBEbkw3ODNJQmdwNmlfcU8xcjhoZEE3b2UyeXVEVFFYZEN4T0dNWHhNU2lIME5HWlFCUzdEOU1IdkZkR1EzWFNLUjJNVXY4ejUtX3UxeW51NEVqckJHY25qcXMyZ082emRFb0ZhT0hiZw?oc=5"
+    },
+    {
+     "t": "Peruvian Senate votes to end informal mining scheme despite protests By Reuters",
+     "s": "Investing.com",
+     "d": "2026-12-12T21:20Z",
+     "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSXFoZnpicDhiWTB2Yk9keUJOdnVLSXdzLTYyenJlMXZpQndrSzhwOERhY1Nhek1HcjhGa1ZxMTd4bkc5ODdEa0paWUNjNTZmUEtUenZOZ2k3bGhqOUs3dHJWRW1QYjZtdTZTZklZUEJMSG1qbEFXMTBqcmRMZGJyMjVhWXBfVmg3Z0RMZDh6dk1FSWdqeExlbmpINmhOeVdWQTFZN0VjekFUdU9TbVJaNkJCMkFLZWRJbWxDakZKUWZSdw?oc=5"
+    },
+    {
+     "t": "Peruvian Senate votes to end informal mining scheme despite protests",
+     "s": "TradingView",
+     "d": "2026-12-12T21:01Z",
+     "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZzFJOGpydUkwejRpZzBVMTJzSTVKNFRHLUhGdzhzdmlDeUNTNWZfMUVDb1ZnVWRQNGhkY3dqbkt6aEVnSHBIaTZHU2FNb0NLa3phbmd5Wkc0OExhWmtKVFI0a3hFcVFaN0ppdHlWYVJNcGs5bU5raEZQcXdHUWlNQmVvM045MVJ0QWdhajI4VENYNnM5Y3ppUzFqc2R0RWR1SFc4WTVTcDFmZ2ZNejdqMFBSWEtYaFF5OTJMQzZkVVpHREZjclU2RlFJRUI4ejROeDhQZQ?oc=5"
+    },
+    {
+     "t": "Peruvian Senate votes to end informal mining scheme despite protests",
+     "s": "Internazionale",
+     "d": "2026-12-12T21:14Z",
+     "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPV2xLbjJWcHdKZVBGWm1hUExpX0FoY2JMeXJSZ29BZjdqMHotNGNKNTRHbEZkcVpjU1FBSmZ0ZDJtZUowcXFOX3Y5ZDNuQzkycjhOYlVGeUFVRkUwT2F0Uy1FeW4xS01DSklDZHJLeGE3alR3elU5RExScE8zemNBWEZra0hnbVhtNVdoZXFXUmdRVW5rS1pzVGNGNkprdEhsVDhLU0F0NHBqSndDUzlpZUtBSldKRmRGSlhQbU45dHg1Q2RKcm00S3M4MWg?oc=5"
+    },
+    {
+     "t": "Peru’s Senate votes to end mining register despite road blockades",
+     "s": "Antigua News",
+     "d": "2026-12-13T09:25Z",
+     "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVFVaempoYWllWkxYc0RQWDRULUlBTFpEcHk5cmJPcDRBSThsMXIxa1UtWHpNSk51emMzNU1KdURqNVVBLXMzMG42UWZTbFVZdG4zWHpma0Q2eWRFRmRrZ3dFSzdnMWZ1eU04eVlvb21aNko2NldVTEVCdUdvV09uXw?oc=5"
+    }
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
+  },
+  {
+   "outlets": 4,
+   "items": [
+    {
+     "t": "MINNEAPOLIMEDIA NEWS | U.S. House Passes Bipartisan Five-Year Farm Bill With Major Implications for Minnesota Agriculture, Food Assistance and County Budgets",
+     "s": "MinneapoliMedia",
+     "d": "2026-12-12T13:01Z",
+     "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMER2eGtfdjBXQTNIbWctMlQtU0VJdmRRZDlCLXBMRjdTQlUycnVwWVR0dVRmYjM1U1AtNl9qRDVnV01qZFpLejBfWi1kTXd2WlBuRWJNY1BCcU9IZW5FMkVRYjV3NUxQT2dWTVhFdkxvVFV6dUpocEVEb3BqZV9aTFRlZDZlMTZoNVlkdjhkNWpIVVFrU2ljRWFlV1R0Rm4yZmM4WVJDeVBwRjZtYTRNUkpUcVpmN2wyV3VDUkVpVklYWm5TTFU4RGI3NGI3UQ?oc=5"
+    },
+    {
+     "t": "House passes five-year farm bill with rare buy-in from both parties",
+     "s": "The Norfolk Daily News",
+     "d": "2026-12-12T15:22Z",
+     "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPWS1ZUnB6OERnVnVpWjVsa1otdzRyZFdlMzlsaGtWSkJVcmVicjVFZmJTc3ZKamlkQWNTTWdlZGJ4WVJZVGpyZFIzdXE1UEZhZWtWOVN3bVBNM3FVVHhlSFhEQ3dfejBLemtySFpMT1lXZ0lJSnVtc2pWQk55TTV5QUY2WmVfb25GeXNhU3lvb3VCLVNLVmdfdENQdjNKZjllQ28wbU5fNHJKbjhFRUZSM3A4dXB5U1JKNEJ4WmVVTlh3ZFJTR2FqMG5fbnpmSWxTa3lpa1dndmRadVUwZU5faTFySG9Gdw?oc=5"
+    },
+    {
+     "t": "South Texas Food Bank backs Farm Bill as House passes measure",
+     "s": "Laredo Morning Times",
+     "d": "2026-12-12T18:22Z",
+     "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRUhTakdnblpUanU1ZE5vQjFmQ2Z1VmZpM3g2VUxDc0Q4TFd0UWxxejMwY0p6cWIxZllDTmVNSzBzZUMybDlPdUdNOHduNmdKbk85VnR6TmR4eXRVMnIxLVZvWXZFaThmSGpld0lDSzZfLUJWSk4wZTQ2QjBpRGpVUDVFYU1hZFZTZ2k1Z2FRMlF4cFFHWGRoUg?oc=5"
+    },
+    {
+     "t": "Overwhelming bipartisan support powers farm bill through House",
+     "s": "Jefferson City News Tribune",
+     "d": "2026-12-13T10:00Z",
+     "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdkd3eGdPRTYzbkRsa0FBX25jZ25zcm0yb3otTGg1alYzVTh4Umg0U05CR3RQNE9QQ1lkeXhwNnlxS21ma3dtVWFpaC1zQ1RRWTNXYkc4U2R0cGdZWkx0S0ZBZnpBVkxnV2xvOGIwN0c5Z2QxMHRfd2RKdl92bzJSMF9rY3dmd1o3UkJISExpTmI3anEtbmRLZkp3?oc=5"
+    }
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
   },
   {
    "outlets": 3,
@@ -297,7 +428,9 @@
      "d": "2026-12-13T05:03Z",
      "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWjNYYVNGZXZMSVZ3QWdlTlZrMlJLRDN6LXRoMjlzZjU3WWQ0Z1dfNDBfdE5sQzA4eVBWQkRaUTJKYjlNLW9TdnhkcHQzQjN4alFpMkZhOG9qdHJNV0JaYTlnVkNxY21vTVZ4SzdEOGZlQmpRQmlKdGlKSFNtMVlOLUZ6SkJ2bnlVV0Z6ZF9yRFRIVWhwb0JqbEdrcW82clh2cXBoTWd4a0FlSkdCWlJhcS1B?oc=5"
     }
-   ]
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
   },
   {
    "outlets": 3,
@@ -320,30 +453,34 @@
      "d": "2026-12-12T11:02Z",
      "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUm1MdXJIVndDT1F6U1ZoSk5zLUV1Zlh2aUxFTDc3SDVTVEVSN1NoaTVnZGMxMktuTjJQWExIUnVhNm9rTWxSekFDTERtSm9HZG1QaFlIUmpKbUJ5clBkZk40WE8yLWxSdmkzUWplYWlxazFfVEV4VU9ZT01Nb010Q0t5OTZZUk9hODVxSU1kNGNwenNZM2JRR1NRcWpESThLOC1PU1ZTa1VDMzJwdmduazdDRm5MQ3lCMGFudVppRmFqSGl4bThBUGpUbkE?oc=5"
     }
-   ]
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
   },
   {
    "outlets": 3,
    "items": [
     {
-     "t": "US Senate passes bill to return land in Monroe County to Cherokee people",
-     "s": "WBIR",
-     "d": "2026-12-12T18:40Z",
-     "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMXlaVTdhdnl0TWhCc3Rxa0dRdUtIdVdORV9mNmhubDMwOWh3dGNjTkNsWFRhbUZHYU9sN3ZfR2F2OWVhZmdydEM4LW5FQjNLaG5JeEZ2eUg5c0NnUnlIOXRNSTY0aVRhaTJlUTcwcXRvNzBfVzBvd0twUXNHVDVyc01FUmNBaGpnV1RhUV82bHRWTHV0Zjk2bm5ocnBUR0lRQk1qMThyakJad05NWnNKX0JxOXJCU0FwU0ZtN2pCcGNjQWkySDNnNVpsVHA?oc=5"
+     "t": "Senate votes to pass continuing resolution to avoid government shutdown hours before deadline",
+     "s": "WWLP",
+     "d": "2026-12-13T08:29Z",
+     "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNM2ZsTHlsRFFBRG5tVU1MbV9VVHc1QkFDNTdHcXhiRmIyX1Y3MjhPQXk1dzZUclc0UzRmSUpYdml3YmQxZ1pzdlFURk80VnVLbjdRaG5QMnZCVjc2NmVEVnppOEd1UVotVWk0VEdwRHFpRVZCeXNhbzRuUXRRc3I3NVc0ak1IQ05EZzNpSWZLX0QxQTNRalotNWc1ZVVkcHp3TXNnbHdjTVVGM01fX1NabFNzVjI1aTRQeHBsazEwWnNjdlRQNnpkQ1VR?oc=5"
     },
     {
-     "t": "Senate passes stopgap bill to keep gov’t open",
-     "s": "Mon Valley Independent",
-     "d": "2026-12-13T01:22Z",
-     "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY1phd09NcC03a3FxX2ZRUHFCMjVHajhieENlWFFfQW5CUDI0TzBvUk5HekVSdERwLVBLM250Z3ctbVVXQldlNnZWOFgtcC11eW5xZkwzOE1rdDRuREw0MWt5NDVpckpMcjhlY0lYbkZNY29DQ05zNWZYS1hFRXlFUUs5TzhMajVDRW1GRGYtODRELUp2NmJ5dw?oc=5"
+     "t": "Senate votes to pass continuing resolution to avoid government shutdown hours before deadline",
+     "s": "WKRG",
+     "d": "2026-12-12T22:20Z",
+     "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSDlxb1N1cnUxWjQySTJNVXQwRWN2QThoMmFuVk9WVkRyNzVNcTFOcUxUOGhLbThrSUJhVlFVWHR3S1BBQnozTnJDYmhGQTJpY2JJR25FOHZBMHQ2QnU4MlhnRllReVo1UWkyR0xpdENWQWdTeTNYS2p0bV9ncFNGS2M0X1NaRjVVa3BpRU90U3FyOUpRUnp3NXptQ1luQTE0eWs4V2I3R3pmcXVPa3VnWjh6dGt1NEluTEZ2OVlLb2VsVmpwOHQ3aHB3?oc=5"
     },
     {
-     "t": "Bill to Undo Supersonic Flight Ban Passes Senate",
-     "s": "FLYING Magazine",
-     "d": "2026-12-12T13:02Z",
-     "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vaV9panVFb3hscWo4UXBEU1l5cVVlam56MGtLZTgyRFZ2c0FWOWFMbjZZeXRsWUh5X01sbTctMkt0UkxWQ2dfVGFraFBkblpxOTlCN20yOXdzOThCSzZ2XzFONHpBd0Vvb1VzY3RhanJfZGtxME8yZ0tYR1lSUlk?oc=5"
+     "t": "Delaware Senators Vote to Pass Continuing Resolution to Avoid Government Shutdown",
+     "s": "WGMD - The Talk of Delmarva",
+     "d": "2026-12-12T13:25Z",
+     "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUlFLX3dubHJzbFh2SHdGc2xrVlYyRmpsQ3IzdlQ5azJEMkFHaTNNZVpUN3h4UTlpTGVpR2U4eThMRmlQR0NTcjFlbDdqNG9LN0NFU3JudFhUcGRON0VHMzdUQmJrRHZacTJ6eURKRGVLazkzUE1ON3VfSzhQZm1nT2J0Y1JIejZzWUh0a0w5VFRuUlhRbEYxUWRBeEk5aDVxcjMtemFB?oc=5"
     }
-   ]
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
   }
  ]
 }
