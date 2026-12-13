@@ -1,20 +1,263 @@
 [
- {"id":"AL_HM","url":"https://alaleg.gov/house/leaders-and-members/members","wait":4000,"log":30000,"linkre":"leaders-and-members/[a-z]"},
- {"id":"AL_HL","url":"https://alaleg.gov/house/leaders-and-members/members-list","wait":4000,"log":30000,"linkre":"leaders-and-members/[a-z]"},
- {"id":"AL_SM","url":"https://alaleg.gov/senate/leaders-and-members/members","wait":4000,"log":20000,"linkre":"leaders-and-members/[a-z]"},
- {"id":"WY_tal","url":"https://wyoleg.gov/Legislators/2026/S/2138","wait":6000,"log":3000,"linkre":"zzz"},
- {"id":"MS_carp","url":"https://billstatus.ls.state.ms.us/members/house/carpenter.xml","log":3000,"linkre":"zzz"},
- {"id":"MS_tubb","url":"https://billstatus.ls.state.ms.us/members/house/tubb.xml","log":3000,"linkre":"zzz"},
- {"id":"WV_dil","url":"https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Dillon","log":2500,"linkre":"zzz"},
- {"id":"WV_mar","url":"https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Martin","log":2500,"linkre":"zzz"},
- {"id":"IL_wil","url":"https://ilga.gov/House/Members/Details/3368","log":2500,"linkre":"zzz"},
- {"id":"IL_bri","url":"https://ilga.gov/House/Members/Details/3451","log":2500,"linkre":"zzz"},
- {"id":"IL_ave","url":"https://ilga.gov/House/Members/Details/3391","log":2500,"linkre":"zzz"},
- {"id":"MD_ros","url":"https://mgaleg.maryland.gov/mgawebsite/Members/Details/rosenberg","log":2500,"linkre":"zzz"},
- {"id":"NM_mae","url":"https://www.nmlegis.gov/Members/Legislator?SponCode=SMAEM","log":2500,"linkre":"zzz"},
- {"id":"PR_rep","url":"https://www.camara.pr.gov/representantes/","wait":4000,"log":12000,"linkre":"camara.pr.gov/team/"},
- {"id":"IN_HRm","url":"https://www.indianahouserepublicans.com/members/","wait":3000,"log":20000,"linkre":"indianahouserepublicans.com/members/."},
- {"id":"IN_HDm","url":"https://www.indianahousedemocrats.org/members","wait":3000,"log":12000,"linkre":"indianahousedemocrats.org/members/."},
- {"id":"IN_SRm","url":"https://www.indianasenaterepublicans.com/senators","wait":3000,"log":12000,"linkre":"indianasenaterepublicans.com/."},
- {"id":"IN_SDm","url":"https://indianasenatedemocrats.org/senators/","wait":3000,"log":6000,"linkre":"indianasenatedemocrats.org/."}
+{
+"id": "IN_HRlist",
+"url": "https://www.indianahouserepublicans.com/members/",
+"wait": 2000,
+"log": 200,
+"linkre": "members/\\?|page|start|pg="
+},
+{
+"id": "AL_ism",
+"url": "https://alaleg.gov/house/leaders-and-members/ivan-smith",
+"wait": 3000,
+"log": 3000,
+"linkre": "zzz"
+},
+{
+"id": "AL_pmc",
+"url": "https://alaleg.gov/house/leaders-and-members/patrice-mcclammy",
+"wait": 3000,
+"log": 3000,
+"linkre": "zzz"
+},
+{
+"id": "IN_HR00",
+"url": "https://www.indianahouserepublicans.com/members/general/david-abbott/?back=members",
+"gap": 1500,
+"wait": 500,
+"log": 700,
+"linkre": "zzz"
+},
+{
+"id": "IN_HR01",
+"url": "https://www.indianahouserepublicans.com/members/general/mike-aylesworth/?back=members",
+"gap": 1500,
+"wait": 500,
+"log": 700,
+"linkre": "zzz"
+},
+{
+"id": "IN_HR02",
+"url": "https://www.indianahouserepublicans.com/members/general/beau-baird/?back=members",
+"gap": 1500,
+"wait": 500,
+"log": 700,
+"linkre": "zzz"
+},
+{
+"id": "IN_HR03",
+"url": "https://www.indianahouserepublicans.com/members/leadership/stephen-bartels/?back=members",
+"gap": 1500,
+"wait": 500,
+"log": 700,
+"linkre": "zzz"
+},
+{
+"id": "IN_HR04",
+"url": "https://www.indianahouserepublicans.com/members/general/garrett-bascom/?back=members",
+"gap": 1500,
+"wait": 500,
+"log": 700,
+"linkre": "zzz"
+},
+{
+"id": "IN_HR05",
+"url": "https://www.indianahouserepublicans.com/members/general/wes-bennett/?back=members",
+"gap": 1500,
+"wait": 500,
+"log": 700,
+"linkre": "zzz"
+},
+{
+"id": "IN_HR06",
+"url": "https://www.indianahouserepublicans.com/members/general/martin-carbaugh/?back=members",
+"gap": 1500,
+"wait": 500,
+"log": 700,
+"linkre": "zzz"
+},
+{
+"id": "IN_HR07",
+"url": "https://www.indianahouserepublicans.com/members/general/matt-commons/?back=members",
+"gap": 1500,
+"wait": 500,
+"log": 700,
+"linkre": "zzz"
+},
+{
+"id": "IN_HR08",
+"url": "https://www.indianahouserepublicans.com/members/general/cory-criswell/?back=members",
+"gap": 1500,
+"wait": 500,
+"log": 700,
+"linkre": "zzz"
+},
+{
+"id": "IN_HR09",
+"url": "https://www.indianahouserepublicans.com/members/general/kendell-culp/?back=members",
+"gap": 1500,
+"wait": 500,
+"log": 700,
+"linkre": "zzz"
+},
+{
+"id": "IN_HR10",
+"url": "https://www.indianahouserepublicans.com/members/general/paula-davis/?back=members",
+"gap": 1500,
+"wait": 500,
+"log": 700,
+"linkre": "zzz"
+},
+{
+"id": "IN_HR11",
+"url": "https://www.indianahouserepublicans.com/members/general/scott-fluhr/?back=members",
+"gap": 1500,
+"wait": 500,
+"log": 700,
+"linkre": "zzz"
+},
+{
+"id": "IN_HR12",
+"url": "https://www.indianahouserepublicans.com/members/general/mark-genda/?back=members",
+"gap": 1500,
+"wait": 500,
+"log": 700,
+"linkre": "zzz"
+},
+{
+"id": "IN_HR13",
+"url": "https://www.indianahouserepublicans.com/members/general/lori-goss-reaves/?back=members",
+"gap": 1500,
+"wait": 500,
+"log": 700,
+"linkre": "zzz"
+},
+{
+"id": "IN_HR14",
+"url": "https://www.indianahouserepublicans.com/members/general/robb-greene/?back=members",
+"gap": 1500,
+"wait": 500,
+"log": 700,
+"linkre": "zzz"
+},
+{
+"id": "IN_HR15",
+"url": "https://www.indianahouserepublicans.com/members/general/bob-heaton/?back=members",
+"gap": 1500,
+"wait": 500,
+"log": 700,
+"linkre": "zzz"
+},
+{
+"id": "IN_HR16",
+"url": "https://www.indianahouserepublicans.com/members/general/dave-heine/?back=members",
+"gap": 1500,
+"wait": 500,
+"log": 700,
+"linkre": "zzz"
+},
+{
+"id": "IN_HR17",
+"url": "https://www.indianahouserepublicans.com/members/general/matt-hostettler/?back=members",
+"gap": 1500,
+"wait": 500,
+"log": 700,
+"linkre": "zzz"
+},
+{
+"id": "IN_HR18",
+"url": "https://www.indianahouserepublicans.com/members/general/tony-isa/?back=members",
+"gap": 1500,
+"wait": 500,
+"log": 700,
+"linkre": "zzz"
+},
+{
+"id": "IN_HR19",
+"url": "https://www.indianahouserepublicans.com/members/general/jack-jordan/?back=members",
+"gap": 1500,
+"wait": 500,
+"log": 700,
+"linkre": "zzz"
+},
+{
+"id": "IN_HR20",
+"url": "https://www.indianahouserepublicans.com/members/general/christopher-judy/?back=members",
+"gap": 1500,
+"wait": 500,
+"log": 700,
+"linkre": "zzz"
+},
+{
+"id": "IN_HR21",
+"url": "https://www.indianahouserepublicans.com/members/general/joanna-king/?back=members",
+"gap": 1500,
+"wait": 500,
+"log": 700,
+"linkre": "zzz"
+},
+{
+"id": "IN_HR22",
+"url": "https://www.indianahouserepublicans.com/members/general/amy-kippenbrock/?back=members",
+"gap": 1500,
+"wait": 500,
+"log": 700,
+"linkre": "zzz"
+},
+{
+"id": "IN_HR23",
+"url": "https://www.indianahouserepublicans.com/members/general/ryan-lauer/?back=members",
+"gap": 1500,
+"wait": 500,
+"log": 700,
+"linkre": "zzz"
+},
+{
+"id": "IN_HR24",
+"url": "https://www.indianahouserepublicans.com/members/general/ethan-lawson/?back=members",
+"gap": 1500,
+"wait": 500,
+"log": 700,
+"linkre": "zzz"
+},
+{
+"id": "IN_HR25",
+"url": "https://www.indianahouserepublicans.com/members/general/cindy-ledbetter/?back=members",
+"gap": 1500,
+"wait": 500,
+"log": 700,
+"linkre": "zzz"
+},
+{
+"id": "IN_HR26",
+"url": "https://www.indianahouserepublicans.com/members/leadership/matt-lehman/?back=members",
+"gap": 1500,
+"wait": 500,
+"log": 700,
+"linkre": "zzz"
+},
+{
+"id": "IN_HR27",
+"url": "https://www.indianahouserepublicans.com/members/general/jim-lucas/?back=members",
+"gap": 1500,
+"wait": 500,
+"log": 700,
+"linkre": "zzz"
+},
+{
+"id": "IN_HR28",
+"url": "https://www.indianahouserepublicans.com/members/general/ethan-manning/?back=members",
+"gap": 1500,
+"wait": 500,
+"log": 700,
+"linkre": "zzz"
+},
+{
+"id": "IN_HR29",
+"url": "https://www.indianahouserepublicans.com/members/general/chris-may/?back=members",
+"gap": 1500,
+"wait": 500,
+"log": 700,
+"linkre": "zzz"
+}
 ]
