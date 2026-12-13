@@ -4088,6 +4088,17 @@ window.addEventListener('resize',fit); setInterval(fit,1500); setTimeout(fit,300
 .wys-re input#sdZip{width:9em}
 .sd-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px}
 .sd-card{border:1px solid var(--line2,#cfcabd);border-radius:12px;padding:10px 12px;font-size:14px;line-height:1.45}
+.sd-speak{margin-top:14px;padding:14px;border-radius:14px;background:rgba(11,107,69,.06);border:1px solid rgba(11,107,69,.25)}
+.sp-chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 12px}
+.sp-chip{min-height:44px;padding:0 16px;border-radius:22px;border:1px solid #0b6b45;background:transparent;color:inherit;font:inherit;font-size:15px;font-weight:600;cursor:pointer}
+.sp-chip[aria-checked=true]{background:#0b6b45;color:#fff}
+.sp-lbl{display:block;font-size:13px;font-weight:700;margin:6px 0 2px}
+.sp-in{box-sizing:border-box;width:100%;min-height:44px;padding:10px 12px;border-radius:10px;border:1px solid #cfcabd;font:inherit;font-size:16px;background:#fff;color:#14181f}
+.sp-script{margin:12px 0;padding:12px 14px;border-radius:12px;background:#fff;border-left:4px solid #0b6b45;font-size:16px;line-height:1.55;color:#14181f}
+.sp-script b{font-size:13px;letter-spacing:.02em}.sp-script p{margin:6px 0 8px}
+.sp-copy,.sp-see{min-height:44px;padding:0 14px;border-radius:22px;border:1px solid #0b6b45;background:transparent;color:inherit;font:inherit;font-weight:600;cursor:pointer}
+.sp-reps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+#wysSdoh .sd-card a.sp-go{display:inline-flex;padding:0 18px;white-space:nowrap}textarea.sp-in{height:auto;min-height:84px;resize:vertical}.sp-row{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}.sp-go{min-height:44px}.sp-ph{font-size:13px;color:#5b6472}
 .sd-card b{display:block;font-size:15px;margin-bottom:2px}
 .sd-card i{display:block;font-style:normal;font-size:12.5px;opacity:.8;margin:2px 0 4px}
 .sd-tel{display:inline-block;font-weight:700;font-size:15px;margin-right:6px}
@@ -4206,7 +4217,7 @@ function dataBlock(z,stF){
     var src=E('p','re-src'); src.appendChild(document.createTextNode('Source: U.S. Census Bureau, American Community Survey 5-year estimates, '+d.span+' (ZIP = ZIP Code Tabulation Area). Checked '+d.checked+'. ')); src.appendChild(A('https://data.census.gov/','data.census.gov ↗')); box.appendChild(src);
   });
 }
-function votesBlock(h,ab){
+function votesBlock(h,ab,z){
   var ppl=[]; try{
     (h.CD||[]).forEach(function(gc){ var r=(typeof REP_BY_G!=='undefined')?REP_BY_G[gc]:null; if(r&&ppl.indexOf(r)<0) ppl.push(r); });
     CONGO.filter(function(o){return o.chamber==='S'&&o.st===ab}).forEach(function(o){ if(ppl.indexOf(o)<0) ppl.push(o); });
@@ -4224,6 +4235,62 @@ function votesBlock(h,ab){
   out.appendChild(g);
   var k=E('div','re-need'); VOTES.forEach(function(v){ var d=E('div'); d.appendChild(E('b',null,v[1])); d.appendChild(document.createTextNode(v[2])); k.appendChild(d); }); out.appendChild(k);
   var n=E('p','re-note','Votes from the official House Clerk and senate.gov roll calls. Your governor and state legislators run Medicaid and SNAP in your state and decide many of their options.'); out.appendChild(n);
+  speakBlock(ppl,z);
+}
+/* Speak up: one tap to call or email your members of Congress, with a script for each SDOH issue.
+   Phone and contact form come from the site's official House Clerk / Senate.gov contact list (CONTACT).
+   Name and story stay in this browser; nothing is sent by this site. */
+var ASK=[
+ ['Food','food','Too many families here are stretching every grocery dollar. I’m asking {T} to protect and strengthen SNAP, WIC and school meals so no one in our community goes hungry.'],
+ ['Housing','housing','Rent keeps rising, and too many people here are one bill away from losing their home. I’m asking {T} to support rental help, more affordable homes and protection from unfair evictions.'],
+ ['Health','health care','People here need care they can afford. I’m asking {T} to protect Medicaid and keep health coverage within reach, including help paying Marketplace premiums.'],
+ ['Bills','bills and utilities','Families here are falling behind on power, heat and phone bills. I’m asking {T} to protect help like LIHEAP and Lifeline that keeps the lights on and people connected.'],
+ ['Jobs','jobs','People here want steady work that pays the bills. I’m asking {T} to support job training, apprenticeships and American Job Centers in our area.'],
+ ['Transit','transportation','Getting to work, school and the doctor is hard without a car. I’m asking {T} to fund reliable, affordable public transit and safe streets.'],
+ ['Reentry','life after prison','People coming home from prison need a fair shot. I’m asking {T} to support reentry programs, health coverage at release and second-chance hiring.']
+];
+function speakBlock(ppl,z){
+  var C=window.__CONTACT||null; if(!ppl.length) return;
+  var box=E('div','sd-speak'); out.appendChild(box);
+  box.appendChild(E('h3',null,'Call or email your reps'));
+  box.appendChild(E('p','re-note','Pick an issue. Tap Call or Email. Your script is ready to read or paste.'));
+  var chips=E('div','sp-chips'); chips.setAttribute('role','radiogroup'); chips.setAttribute('aria-label','Issue'); var cur=0;
+  ASK.forEach(function(a,i){ var b=E('button','sp-chip',a[0]); b.type='button'; b.setAttribute('role','radio'); b.setAttribute('aria-checked',i===0?'true':'false'); b.onclick=function(){ cur=i; [].forEach.call(chips.children,function(c,j){ c.setAttribute('aria-checked',j===i?'true':'false'); }); show(); }; chips.appendChild(b); });
+  box.appendChild(chips);
+  var nm=E('input','sp-in'); nm.id='spName'; nm.placeholder='First name (optional)'; nm.autocomplete='given-name'; nm.maxLength=40;
+  var st=E('textarea','sp-in'); st.id='spStory'; st.rows=2; st.maxLength=280; st.placeholder='Your story in one line (optional). Example: I’m a mom of two and our rent went up $300 this year.';
+  var ln=E('label','sp-lbl','Your name'); ln.setAttribute('for','spName'); var ls=E('label','sp-lbl','Your story'); ls.setAttribute('for','spStory');
+  box.appendChild(ln); box.appendChild(nm); box.appendChild(ls); box.appendChild(st);
+  try{ nm.value=localStorage.getItem('wysSpName')||''; }catch(e){}
+  var pv=E('div','sp-script'); pv.setAttribute('aria-live','polite'); box.appendChild(pv);
+  var who=0;
+  function vac(o){ return !(C&&C.m&&C.m[o.key])&&window.__GONE&&window.__GONE[o.key]; }
+  function tl(o){ return vac(o)?('the '+String(o.office||'').replace(/^US Representative, /,'')+' office'):(o.chamber==='S'?'Senator ':'Representative ')+o.name; }
+  function txt(o,mail){ var a=ASK[cur], T=tl(o), n=nm.value.trim(), story=st.value.trim();
+    var body=a[2].replace('{T}',T); if(story&&!/[.!?]$/.test(story)) story+='.';
+    if(mail) return 'Dear '+(vac(o)?'House Clerk':T)+',\n\n'+(n?'My name is '+n+', and I':'I')+'’m a constituent in ZIP '+(z||'_____')+'. I’m writing about '+a[1]+'.\n\n'+body+(story?'\n\n'+story:'')+'\n\nPlease tell me where you stand on this. Thank you.\n\n'+(n||'A constituent')+'\nZIP '+(z||'_____');
+    return 'Hi, '+(n?'my name is '+n+', and I':'I')+'’m a constituent in ZIP '+(z||'_____')+'. I’m calling about '+a[1]+'. '+body+(story?' '+story:'')+(vac(o)?' Please share this with whoever fills the seat. Thank you.':' Can you tell me where the '+(o.chamber==='S'?'Senator':'Representative')+' stands on this? Thank you.'); }
+  function show(){ var o=ppl[who]; pv.textContent=''; pv.appendChild(E('b',null,'Script for '+tl(o)+' · '+ASK[cur][0]));
+    pv.appendChild(E('p',null,txt(o,false))); var cp=E('button','sp-copy','Copy script'); cp.type='button'; cp.onclick=function(){ copy(txt(o,false)); cp.textContent='Copied ✓'; setTimeout(function(){cp.textContent='Copy script';},1800); }; pv.appendChild(cp); }
+  function copy(t){ try{ navigator.clipboard.writeText(t); return; }catch(e){} try{ var ta=E('textarea'); ta.value=t; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove(); }catch(e){} }
+  nm.addEventListener('input',function(){ try{ localStorage.setItem('wysSpName',nm.value.trim()); }catch(e){} show(); });
+  st.addEventListener('input',show);
+  var g=E('div','sp-reps');
+  ppl.forEach(function(o,i){ var c=E('div','sd-card sp-rep'); c.appendChild(E('b',null,o.name)); c.appendChild(E('i',null,o.office));
+    var k=C&&C.m&&C.m[o.key], gone=!k&&window.__GONE&&window.__GONE[o.key]; if(gone) k={ph:gone.ph}; var row=E('div','sp-row');
+    var ok=function(u){return /^https:\/\//.test(u||'');};
+    if(k&&k.ph){ var call=E('a','re-btn sp-go','📞 Call'); call.href='tel:+1'+String(k.ph).replace(/\D/g,''); call.setAttribute('aria-label','Call '+tl(o)+' at '+k.ph);
+      call.addEventListener('click',function(){ who=i; show(); }); row.appendChild(call); }
+    var form=k&&(ok(k.cf)?k.cf:(ok(k.w)?k.w:''));
+    if(form){ var em=E('a','re-btn sp-go sp-em','✉️ Email'); em.href=form; em.target='_blank'; em.rel='noopener'; em.setAttribute('aria-label','Email '+tl(o)+': opens their contact form, script copied');
+      em.addEventListener('click',function(){ who=i; show(); copy(txt(o,true)); note.textContent='Email script copied. Paste it into '+o.name+'’s contact form.'; }); row.appendChild(em); }
+    if(!row.children.length) row.appendChild(E('span','re-note','No Washington contact listed.'));
+    var sc=E('button','sp-see','See script'); sc.type='button'; sc.onclick=function(){ who=i; show(); try{ pv.scrollIntoView({behavior:'smooth',block:'nearest'}); }catch(e){} }; row.appendChild(sc);
+    c.appendChild(row); if(k&&k.ph) c.appendChild(E('span','sp-ph',gone?(gone.t+'. The House Clerk runs the office until the seat is filled · '+k.ph):'Washington office · '+k.ph)); g.appendChild(c); });
+  box.appendChild(g);
+  var note=E('p','re-msg'); note.setAttribute('aria-live','polite'); box.appendChild(note);
+  box.appendChild(E('p','re-src','Phones and contact forms: official House Clerk and Senate.gov lists. Most offices only reply to people in their district or state. Your name and story stay in this browser.'));
+  show();
 }
 function linesBlock(){
   out.appendChild(E('h3',null,'National hotlines'));
@@ -4244,7 +4311,7 @@ function render(z,h){
   if(h&&h.CD){ stF=h.CD[0].slice(0,2); ab=abOfFips(stF); }
   helpBlock(z);
   if(z) dataBlock(z,stF);
-  if(h&&ab) votesBlock(h,ab);
+  if(h&&ab) votesBlock(h,ab,z);
   prisonBlock(z);
   linesBlock();
 }
