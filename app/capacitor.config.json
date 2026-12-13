@@ -2,11 +2,16 @@
   "appId": "com.currenthue.whereyoustand",
   "appName": "Where You Stand",
   "webDir": "www",
+  "backgroundColor": "#0e1117",
   "server": {
-    "url": "https://whereyoustand.app/?source=app",
     "allowNavigation": ["whereyoustand.app"]
   },
+  "ios": {
+    "backgroundColor": "#0e1117",
+    "contentInset": "never"
+  },
   "plugins": {
+    "CapacitorHttp": { "enabled": true },
     "FirebaseMessaging": { "presentationOptions": ["badge", "sound", "alert"] }
   }
 }
