@@ -33,7 +33,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 RATINGS = {'kept', 'partly', 'broken', 'blocked', 'no_action_found', 'not_testable'}
 SCORE = {'kept': 1, 'blocked': 1, 'partly': 0.5, 'broken': 0, 'no_action_found': 0}
 # a mayor leaving office: the card is labeled with the term it covers
-TERM = {'Los Angeles|CA': '2022–2026 term, ends Dec 14, 2026'}
+TERM = {'Los Angeles|CA': '2022–2026 term, ends Dec 14, 2026', 'Long Beach|CA': '2022–2026 term, ends Dec 14, 2026'}
 RULE = ('Mayor grade: Said vs. Done score, the share of testable promises kept from the first major address of the '
         "mayor's current term (partly kept counts half). A 90+, B 80+, C 70+, D 60+. Fewer than 5 testable promises: "
         'Not enough record.')
