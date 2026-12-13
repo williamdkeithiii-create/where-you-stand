@@ -3,6 +3,7 @@
 # and sets the version and build number. Uses the xcodeproj gem that ships with CocoaPods.
 # Run from the app folder:  ruby ios-setup/ci/project.rb <marketing version> <build number>
 require 'xcodeproj'
+require 'fileutils'
 ver, build = ARGV[0] || '1.0.0', ARGV[1] || '1'
 path = 'ios/App/App.xcodeproj'
 proj = Xcodeproj::Project.open(path)
@@ -16,6 +17,21 @@ group = proj.main_group.find_subpath('App', false) or abort('No App group')
     app.resources_build_phase.add_file_reference(ref)
     puts "added #{f} to the app bundle"
   end
+end
+
+# Main screen controller with the "My reps" button (ios-setup/MainViewController.swift)
+FileUtils.cp('ios-setup/MainViewController.swift', 'ios/App/App/MainViewController.swift')
+mref = group.files.find { |r| r.path == 'MainViewController.swift' } || group.new_reference('MainViewController.swift')
+unless app.source_build_phase.files_references.include?(mref)
+  app.source_build_phase.add_file_reference(mref)
+  puts 'added MainViewController.swift'
+end
+sb = 'ios/App/App/Base.lproj/Main.storyboard'
+xml = File.read(sb)
+unless xml.include?('customClass="MainViewController"')
+  new = xml.sub('customClass="CAPBridgeViewController" customModule="Capacitor"', 'customClass="MainViewController" customModule="App" customModuleProvider="target"')
+  abort("Main.storyboard: CAPBridgeViewController not found\n" + xml) if new == xml
+  File.write(sb, new); puts 'storyboard uses MainViewController'
 end
 
 File.write('ios/App/App/App.entitlements', <<~XML)

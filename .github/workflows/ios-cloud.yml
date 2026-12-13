@@ -87,9 +87,11 @@ jobs:
           xcrun simctl install "$UDID" "$APP"
           mkdir -p /tmp/shots
           xcrun simctl launch --stdout=/tmp/shots/stdout.txt --stderr=/tmp/shots/stderr.txt "$UDID" com.currenthue.whereyoustand
-          for s in 6 14 22 30 38 46; do sleep 8; xcrun simctl io "$UDID" screenshot "/tmp/shots/app-$s.png"; done
-          sleep 22; xcrun simctl io "$UDID" screenshot /tmp/shots/full-site-in-app.png
-          sleep 10; xcrun simctl io "$UDID" screenshot /tmp/shots/full-site-in-app-2.png
+          T0=$(date +%s)
+          shot() { local w=$(( T0 + $1 - $(date +%s) )); [ "$w" -gt 0 ] && sleep "$w"; xcrun simctl io "$UDID" screenshot "/tmp/shots/$2.png"; }
+          # the test hook steps the screen at 10, 20, 30, 40 s after the page loads (about 1-3 s after launch)
+          shot 7 1-quiz-sheet; shot 16 2-your-reps; shot 26 3-your-state; shot 36 4-your-city; shot 46 5-latest-votes
+          shot 75 6-full-site-in-app; shot 90 7-full-site-in-app-later
           xcrun simctl spawn "$UDID" log show --last 3m --predicate 'process == "App"' --style compact > /tmp/shots/app-log.txt 2>&1 || true
           grep -iE 'crash|fatal|error' /tmp/shots/app-log.txt | head -40 || true
           echo "App still running at the end?"; xcrun simctl spawn "$UDID" launchctl list | grep -i whereyoustand || echo "NOT RUNNING"
