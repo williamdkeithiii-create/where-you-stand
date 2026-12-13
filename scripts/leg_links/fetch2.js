@@ -14,6 +14,7 @@ const BOT = /captcha|are you a robot|verify you are human|access denied|attentio
     p.on('response', async x => {
       if (rec.net.length < 120) rec.net.push(x.status() + ' ' + x.request().resourceType() + ' ' + x.url().slice(0, 200));
       const ct = (x.headers()['content-type'] || '');
+      if (t.peek && x.request().resourceType() === 'script') { try { rec.net.push('PEEK ' + ct + ' ' + (await x.text()).slice(0, 600)); } catch (e) {} }
       if (t.json && /json/.test(ct) && rec.json.length < 40) { try { rec.json.push({ url: x.url(), body: (await x.text()).slice(0, 2000000) }); } catch (e) {} }
     });
     p.on('pageerror', e => rec.net.push('pageerror ' + String(e).slice(0, 200)));
