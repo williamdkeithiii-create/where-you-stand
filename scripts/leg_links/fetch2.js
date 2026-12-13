@@ -33,6 +33,10 @@ const BOT = /captcha|are you a robot|verify you are human|access denied|attentio
     await p.close(); fs.writeFileSync(path.join(outDir, t.id + '.json'), JSON.stringify(rec));
     const s = { id: t.id, url: t.url, status: rec.status, final: rec.final, title: rec.title, textlen: (rec.text || '').length, links: (rec.links || []).length, json: rec.json.length, botcheck: rec.botcheck, error: rec.error };
     summary.push(s); console.log(JSON.stringify(s));
+    if (t.log) { console.log('NET ' + t.id + ' ' + JSON.stringify(rec.net)); console.log('JSONURLS ' + t.id + ' ' + JSON.stringify(rec.json.map(j => j.url + ' ' + j.body.length)));
+      console.log('TEXT ' + t.id + ' ' + JSON.stringify((rec.text || '').slice(0, t.log)));
+      const re = t.linkre ? new RegExp(t.linkre, 'i') : null; console.log('LINKS ' + t.id + ' ' + JSON.stringify((rec.links || []).filter(l => !re || re.test(l[0])).slice(0, 400)));
+      if (t.jsonlog) for (const j of rec.json) console.log('JSON ' + t.id + ' ' + j.url + ' ' + j.body.slice(0, t.jsonlog)); if (t.html) console.log('HTML ' + t.id + ' ' + JSON.stringify(rec.html.slice(0, 3000))); }
     await new Promise(r => setTimeout(r, t.gap || 2000));
   }
   fs.writeFileSync(path.join(outDir, '_summary.json'), JSON.stringify(summary, null, 1)); await b.close();

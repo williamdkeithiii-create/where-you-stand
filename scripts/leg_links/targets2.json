@@ -1,4 +1,4 @@
 [
- {"id":"IN_leg","url":"https://iga.in.gov/legislative/2026/legislators","json":1,"html":1,"wait":8000,"idle":30000,"scroll":6},
- {"id":"IN_home","url":"https://iga.in.gov/","json":1,"wait":8000,"idle":30000}
+ {"id":"IN_leg","url":"https://iga.in.gov/legislative/2026/legislators","json":1,"html":1,"wait":10000,"idle":30000,"log":3000,"jsonlog":3000},
+ {"id":"IN_leg2","url":"https://iga.in.gov/legislative/2026/legislators","json":1,"waitfor":"a[href*='legislator']","wait":5000,"log":3000,"jsonlog":3000}
 ]
