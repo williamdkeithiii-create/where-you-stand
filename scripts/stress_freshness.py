@@ -90,7 +90,14 @@ try:
             if k not in base and k not in first:
                 first[k] = (t, r)
     lags = {'H': [], 'S': []}
+    ours = []   # minutes from the official file going up (its Last-Modified, kept since Dec 13) to the site
     for (ch, roll), (seen, r) in first.items():
+        if r.get('posted'):
+            try:
+                p = datetime.strptime(r['posted'], '%Y-%m-%dT%H:%MZ').replace(tzinfo=timezone.utc)
+                ours.append((ch, roll, hrs(seen - p)))
+            except Exception:
+                pass
         try:
             when = datetime.strptime(r['date'] + ' ' + r['time'], '%Y-%m-%d %I:%M %p').replace(tzinfo=ET).astimezone(timezone.utc)
         except Exception:
@@ -103,6 +110,13 @@ try:
         detail = (f"{len(allv)} new votes in 4 days; House typical {fmt(statistics.median(lags['H']) if lags['H'] else None)}, "
                   f"Senate typical {fmt(statistics.median(lags['S']) if lags['S'] else None)}; slowest {fmt(mx)}")
         log(med <= 0.75 and mx <= 3, 'LF1', 'Congress votes reach the site within 45 minutes (typical) and 3 hours (slowest)', detail)
+        if ours:
+            om = statistics.median(o[2] for o in ours); ox = max(o[2] for o in ours)
+            log(om <= 0.17 and ox <= 0.5, 'LF1b', 'Votes reach the site within 10 minutes of the official record going up (typical), 30 at most',
+                f"{len(ours)} votes; typical {fmt(om)}, slowest {fmt(ox)} after the House Clerk or Senate posted them")
+        else:
+            print('  info  LF1b: no vote yet carries the time its official record went up (kept from Dec 13 on the test branch)', flush=True)
+        summary['vote_lag_after_posting'] = [{'ch': c, 'roll': n, 'h': h} for c, n, h in ours]
         summary['vote_lag'] = {'n': len(allv), 'median_h': med, 'max_h': mx,
                                'house_median_h': statistics.median(lags['H']) if lags['H'] else None,
                                'senate_median_h': statistics.median(lags['S']) if lags['S'] else None}
@@ -129,6 +143,14 @@ try:
     menu = get(f'https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_{cong}_{sess}.xml')
     nums = [int(n) for n in re.findall(r'<vote_number>(\d+)</vote_number>', menu)]
     if nums and max(nums) > smax: behind.append(f'Senate roll {max(nums)} (we have {smax})')
+    try:
+        def posted(u):
+            with urllib.request.urlopen(urllib.request.Request(u, method='HEAD', headers={'User-Agent': 'where-you-stand-stress-test'}), timeout=20) as r:
+                return r.headers.get('Last-Modified') or 'no Last-Modified'
+        print('  info  official record posted: House roll %d %s; Senate roll %d %s' % (hmax, posted(f'https://clerk.house.gov/evs/{yr}/roll{hmax:03d}.xml'),
+              smax, posted(f'https://www.senate.gov/legislative/LIS/roll_call_votes/vote{cong}{sess}/vote_{cong}_{sess}_{smax:05d}.xml')), flush=True)
+    except Exception as e:
+        print('  info  official record times unreadable: ' + str(e)[:80], flush=True)
     log(not behind, 'LF2', 'Site has the newest official House and Senate votes right now',
         ('missing: ' + ', '.join(behind)) if behind else f'House {hmax}, Senate {smax} are the newest')
     summary['behind_now'] = behind
