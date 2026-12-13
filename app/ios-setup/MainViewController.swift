@@ -14,12 +14,14 @@ class MainViewController: CAPBridgeViewController {
         guard let web = webView else { return }
         web.allowsBackForwardNavigationGestures = true
 
-        var cfg = UIButton.Configuration.filled()
-        cfg.title = "\u{2039} My reps"
-        cfg.cornerStyle = .capsule
-        cfg.baseBackgroundColor = UIColor(red: 0.18, green: 0.90, blue: 0.62, alpha: 1)
-        cfg.baseForegroundColor = UIColor(red: 0.02, green: 0.07, blue: 0.05, alpha: 1)
-        homeButton.configuration = cfg
+        // Plain styling that works on iOS 14 (the app's lowest iOS version).
+        homeButton.setTitle("\u{2039} My reps", for: .normal)
+        homeButton.titleLabel?.font = UIFont.systemFont(ofSize: 16, weight: .semibold)
+        homeButton.setTitleColor(UIColor(red: 0.02, green: 0.07, blue: 0.05, alpha: 1), for: .normal)
+        homeButton.backgroundColor = UIColor(red: 0.18, green: 0.90, blue: 0.62, alpha: 1)
+        homeButton.contentEdgeInsets = UIEdgeInsets(top: 10, left: 16, bottom: 10, right: 18)
+        homeButton.layer.cornerRadius = 20
+        homeButton.clipsToBounds = true
         homeButton.accessibilityLabel = "Back to my reps"
         homeButton.translatesAutoresizingMaskIntoConstraints = false
         homeButton.isHidden = true
