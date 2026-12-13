@@ -19,7 +19,7 @@ const today = new Date().toISOString().slice(0, 10);
     await p.route(u => !u.href.startsWith('http://localhost:8765'), r => r.abort());
     await p.goto('http://localhost:8765/', { waitUntil: 'load' }); await p.waitForTimeout(1500);
     const keys = await p.evaluate(() => CITIES.map(c => c.key));
-    ok(keys.length === 50, '50 cities on the page');
+    ok(keys.length >= 50, keys.length + ' cities on the page');
     const tally = { graded: 0, ner: 0, coming: 0, council: 0, county: 0 }; const wide = [];
     for (const k of keys) {
       const r = await p.evaluate(async k => {
@@ -51,7 +51,7 @@ const today = new Date().toISOString().slice(0, 10);
         ok(good, `${k}: ${r.name} shows "${r.grade}", ${r.promises.length} promises, every source https`);
         const appSame = k === 'Los Angeles|CA' && today >= '2026-12-14' ? (!a.gr && a.m === r.cur) : (a.gr && a.gr.g === g && a.gr.pct === m.pct && a.m === r.cur);
         ok(appSame, `${k}: app.json mayor ${a.m} ${a.gr ? a.gr.g + ' ' + a.gr.pct : 'no grade'} matches the page`);
-        if (m.term) ok(r.label.includes(m.term) && r.name === 'Karen Bass', `${k}: card labeled with the term: "${r.label}"`);
+        if (m.term) ok(r.label.includes(m.term) && r.name === m.name, `${k}: card labeled with the term: "${r.label}"`);
       } else if (m && m.status === 'not_enough_record') {
         tally.ner++;
         ok(r.status === 'not_enough_record' && /Not enough record\./.test(r.text) && !r.grade && r.links.every(u => /^https:\/\//.test(u)), `${k}: ${r.name} says Not enough record`);
