@@ -1,5 +1,21 @@
 [
- {"id":"IN_manifest","url":"https://iga.in.gov/asset-manifest.json","log":1500},
- {"id":"IN_q","url":"https://iga.in.gov/legislative/2026/legislators?chamber=house","json":1,"peek":1,"wait":5000,"log":1000},
- {"id":"IN_2025","url":"https://iga.in.gov/legislative/2025/legislators","json":1,"wait":5000,"log":1000}
+ {"id":"AL_H","url":"https://alaleg.gov/house/leaders-and-members","log":40000,"linkre":"leaders-and-members/."},
+ {"id":"AL_S","url":"https://alaleg.gov/senate/leaders-and-members","log":20000,"linkre":"leaders-and-members/."},
+ {"id":"WY_S","url":"https://wyoleg.gov/Legislators/2026/S","wait":6000,"log":8000,"linkre":"Legislators/2026/S/"},
+ {"id":"MS_H","url":"https://www.legislature.ms.gov/legislators/representatives/","wait":5000,"log":20000,"linkre":"representatives|members"},
+ {"id":"DE_home","url":"https://legis.delaware.gov/","log":2000,"linkre":"delaware.gov"},
+ {"id":"DE_HD","url":"https://housedems.delaware.gov/members","log":6000,"linkre":"members/"},
+ {"id":"DE_HR","url":"https://housegop.delaware.gov/members","log":6000,"linkre":"members/"},
+ {"id":"DE_SD","url":"https://senatedems.delaware.gov/members","log":4000,"linkre":"members/"},
+ {"id":"DE_SR","url":"https://senategop.delaware.gov/members","log":4000,"linkre":"members/"},
+ {"id":"WV_H","url":"https://www.wvlegislature.gov/House/roster.cfm","log":20000,"linkre":"lawmaker.cfm"},
+ {"id":"IL_H","url":"https://ilga.gov/House/Members","log":20000,"linkre":"Members/Details"},
+ {"id":"MD_H","url":"https://mgaleg.maryland.gov/mgawebsite/Members/Index/house","log":3000,"linkre":"rosenberg"},
+ {"id":"NM_H","url":"https://www.nmlegis.gov/Members/Legislator_List?T=R","log":15000,"linkre":"SponCode=H"},
+ {"id":"NM_S","url":"https://www.nmlegis.gov/Members/Legislator_List?T=S","log":8000,"linkre":"SponCode=S"},
+ {"id":"PR_C","url":"https://www.camara.pr.gov/","log":2000,"linkre":"camara.pr.gov/(team|representantes)"},
+ {"id":"IN_HR","url":"https://www.indianahouserepublicans.com/","log":1500,"linkre":"member"},
+ {"id":"IN_HD","url":"https://indianahousedemocrats.org/","log":1500,"linkre":"member"},
+ {"id":"IN_SR","url":"https://www.indianasenaterepublicans.com/","log":1500,"linkre":"senator"},
+ {"id":"IN_SD","url":"https://www.indianasenatedemocrats.org/","log":1500,"linkre":"senator"}
 ]
