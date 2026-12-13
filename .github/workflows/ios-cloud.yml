@@ -93,9 +93,9 @@ jobs:
           xcrun simctl launch "$UDID" com.currenthue.whereyoustand
           xcrun simctl io "$UDID" screenshot /tmp/shots/0-warm-up.png
           shot() { local w=$(( S + $1 - $(date +%s) )); [ "$w" -gt 0 ] && sleep "$w"; echo "shot $2 at S+$(( $(date +%s) - S ))"; xcrun simctl io "$UDID" screenshot "/tmp/shots/$2.png"; }
-          # hook: S+0 close quiz and top, S+20 your state, S+40 your city, S+60 latest votes, S+80 top, S+85 open the full site
-          shot -25 1-quiz-sheet; shot 8 2-your-reps; shot 28 3-your-state; shot 48 4-your-city; shot 68 5-latest-votes
-          shot 110 6-full-site-in-app; shot 130 7-full-site-in-app-later
+          # hook: S+0 close quiz and top, S+20 your state, S+40 your city, S+60 latest votes, S+80 top, S+100 open the full site
+          shot -25 1-quiz-sheet; shot 8 2-your-reps; shot 28 3-your-state; shot 48 4-your-city; shot 68 5-latest-votes; shot 90 2b-your-reps-again
+          shot 125 6-full-site-in-app; shot 145 7-full-site-in-app-later
           xcrun simctl spawn "$UDID" log show --last 3m --predicate 'process == "App"' --style compact > /tmp/shots/app-log.txt 2>&1 || true
           grep -iE 'crash|fatal|error' /tmp/shots/app-log.txt | head -40 || true
           echo "App still running at the end?"; xcrun simctl spawn "$UDID" launchctl list | grep -i whereyoustand || echo "NOT RUNNING"

@@ -19,7 +19,7 @@
     [40, function () { to(h2('your city')); }],                                                                     // shot 4: mayor and latest votes
     [60, function () { to(document.getElementById('votes')); }],                                                    // shot 5: latest votes
     [80, function () { window.scrollTo(0, 0); }],
-    [85, function () { var a = document.getElementById('full'); if (a) a.click(); }]                                // full site inside the app
+    [100, function () { var a = document.getElementById('full'); if (a) a.click(); }]                                // full site inside the app
   ];
   // The workflow writes window.WYS_START (a clock time in seconds) into the installed app, so the steps happen at
   // known clock times however slow the cloud Mac is. Without it, steps run that many seconds after load.
