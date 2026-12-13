@@ -35,7 +35,7 @@ def get(url, tries=2):
     for i in range(tries):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
-                POSTED[url] = posted_at(r.headers.get('Last-Modified'))
+                POSTED[url] = posted_at(getattr(getattr(r, 'headers', None), 'get', lambda k: None)('Last-Modified'))
                 return r.status, r.read().decode('utf-8', 'replace')
         except urllib.error.HTTPError as e:
             if e.code == 404:
