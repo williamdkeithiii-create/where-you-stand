@@ -37,7 +37,7 @@ const BOT = /captcha|are you a robot|verify you are human|access denied|attentio
     if (t.log) { console.log('NET ' + t.id + ' ' + JSON.stringify(rec.net)); console.log('JSONURLS ' + t.id + ' ' + JSON.stringify(rec.json.map(j => j.url + ' ' + j.body.length)));
       console.log('TEXT ' + t.id + ' ' + JSON.stringify((rec.text || '').slice(0, t.log)));
       const re = t.linkre ? new RegExp(t.linkre, 'i') : null; console.log('LINKS ' + t.id + ' ' + JSON.stringify((rec.links || []).filter(l => !re || re.test(l[0])).slice(0, 400)));
-      if (t.jsonlog) for (const j of rec.json) console.log('JSON ' + t.id + ' ' + j.url + ' ' + j.body.slice(0, t.jsonlog)); if (t.html) console.log('HTML ' + t.id + ' ' + JSON.stringify(rec.html.slice(0, 3000))); }
+      if (t.jsonlog) for (const j of rec.json) console.log('JSON ' + t.id + ' ' + j.url + ' ' + j.body.slice(0, t.jsonlog)); if (t.html) { const h = rec.html; const i = t.htmlat ? Math.max(0, h.indexOf(t.htmlat) - 1500) : 0; console.log('HTML ' + t.id + ' ' + JSON.stringify(h.slice(i, i + 3000))); } }
     await new Promise(r => setTimeout(r, t.gap || 2000));
   }
   fs.writeFileSync(path.join(outDir, '_summary.json'), JSON.stringify(summary, null, 1)); await b.close();
