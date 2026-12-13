@@ -2,6 +2,19 @@
  "rule": "Mayor grade: Said vs. Done score, the share of testable promises kept from the first major address of the mayor's current term (partly kept counts half). A 90+, B 80+, C 70+, D 60+. Fewer than 5 testable promises: Not enough record.",
  "built": "2026-12-13",
  "cities": {
+  "Albuquerque|NM": {
+   "city": "Albuquerque",
+   "st": "NM",
+   "name": "Tim Keller",
+   "party": "Democratic (office is officially nonpartisan; Fox News, Deirdre Heavey, Dec 10, 2025: 'Keller aligns with the Democratic Party')",
+   "speech": "2026 State of the City address, 'Scarcity, Resilience and the Path to Abundance: A Theory of Change for the City at the Crossroads', Aug 15, 2026, Route 66 Visitor Center, Albuquerque (first State of the City of Keller's third term, which began with his swearing-in on Jan 4, 2026)",
+   "ssrc": "https://www.cabq.gov/mayor/documents/2026-8-15-theory-of-change-final-pdf.pdf",
+   "n": 2,
+   "total": 10,
+   "checked": "2026-12-13",
+   "status": "not_enough_record",
+   "nr": "Not enough record. The 2026 State of the City address of 'Scarcity, Resilience and the Path to Abundance: A Theory of Change for the City at the Crossroads', Aug 15, 2026, Route 66 Visitor Center, Albuquerque had only 10 specific, checkable promises, and only 2 can be tested yet. The rules need at least 5 testable promises before a grade is given."
+  },
   "Atlanta|GA": {
    "city": "Atlanta",
    "st": "GA",
@@ -419,6 +432,83 @@
     }
    ]
   },
+  "Long Beach|CA": {
+   "city": "Long Beach",
+   "st": "CA",
+   "name": "Rex Richardson",
+   "party": "Not confirmed on a page opened in this run (city elections are nonpartisan in form)",
+   "speech": "First State of the City address of the 2022-2026 term, Jan 10, 2023, Terrace Theater, Long Beach (first State of the City after his Dec 20, 2022 swearing-in; this card covers the 2022-2026 term, the current term on Dec 13, 2026; his second term begins Dec 15, 2026, and the first major address of that term would replace this card). Basis: the published speech excerpt (VerdeXchange) plus the Press-Telegram account (Kristy Hutchings, Jan 10, 2023) republished on the Mayor's news page, which quotes the opening homelessness section.",
+   "ssrc": "https://archive.verdexchange.org/news/long-beach-mayor-rex-richardson-state-city-address-opportunity-beach-agenda",
+   "n": 10,
+   "total": 10,
+   "checked": "2026-12-13",
+   "term": "2022–2026 term, ends Dec 14, 2026",
+   "status": "graded",
+   "pct": 70,
+   "grade": "C",
+   "p": [
+    {
+     "r": "kept",
+     "s": "In the days after the address, stand up a mobile command center, a public data dashboard and mobile access centers for the homelessness response",
+     "why": "City releases report a Mobile Access Center vehicle deployed Downtown on Jan 12, 2023 and a Field Command Center set up Downtown on Jan 30, 2023, and the Mayor's Office reported on Apr 24, 2023 that a data dashboard on the city's response had been launched.",
+     "src": "https://longbeach.gov/mayor/press-releases/mayor-rex-richardson-shares-progress-update-on-the-opportunity-beach-agenda-100-day-plan-publishes-detailed-report/"
+    },
+    {
+     "r": "partly",
+     "s": "Launch the Long Beach Housing Promise, a housing partnership of the city, large employers and educational institutions",
+     "why": "A Mayor's Office release of Nov 9, 2023 reports the Housing Promise was launched through an agreement with CSULB, Long Beach City College and LBUSD; it names no other employers and sets no housing unit targets.",
+     "src": "https://longbeach.gov/mayor/press-releases/mayor-richardson-and-educational-partners-kick-off-the-long-beach-housing-promise/"
+    },
+    {
+     "r": "kept",
+     "s": "Convene a business and academic roundtable to guide growth in priority industries",
+     "why": "The Mayor's Office reported on Apr 24, 2023 that it convened six roundtables with 115 industry leaders across five sectors.",
+     "src": "https://longbeach.gov/mayor/press-releases/mayor-rex-richardson-shares-progress-update-on-the-opportunity-beach-agenda-100-day-plan-publishes-detailed-report/"
+    },
+    {
+     "r": "partly",
+     "s": "Recruit and support 100 new startups within five years through a Strategic Growth Fund with local partners",
+     "why": "The Mayor's Office reported on Apr 24, 2023 that it initiated Launch Beach to support 100 startups over five years with a $25 million commitment to the Strategic Growth Fund; the five-year window runs to 2028 and no count of startups reached was found.",
+     "src": "https://longbeach.gov/mayor/press-releases/mayor-rex-richardson-shares-progress-update-on-the-opportunity-beach-agenda-100-day-plan-publishes-detailed-report/"
+    },
+    {
+     "r": "kept",
+     "s": "Meet with 100 small business leaders over the first 100 days",
+     "why": "The Mayor's Office reported on Apr 24, 2023 that ten '100 Businesses in 100 Days' tour visits engaged more than 270 local businesses.",
+     "src": "https://longbeach.gov/mayor/press-releases/mayor-rex-richardson-shares-progress-update-on-the-opportunity-beach-agenda-100-day-plan-publishes-detailed-report/"
+    },
+    {
+     "r": "partly",
+     "s": "Substantially increase city purchasing from local small businesses within two years",
+     "why": "A city release of Oct 7, 2024 reports an expanded local preference for proposals, a higher small-purchase threshold and a new outreach coordinator, but gives no figures showing how much the local share of city spending changed.",
+     "src": "https://www.longbeach.gov/press-releases/city-expands-local-preference-program-for-procurements-to-enhance-opportunities-for-long-beach-businesses/"
+    },
+    {
+     "r": "partly",
+     "s": "Ask the City Council in 2023 to support permanent sites for Latino, African American, Cambodian, American Indian and LGBTQ cultural centers",
+     "why": "A city release of May 20, 2026 reports the council voted 8-0 on May 12, 2026 to open a Latino Cultural Center under a three-year agreement with renewal options; no permanent sites for the other named centers, and no 2023 request to the council, were found.",
+     "src": "https://longbeach.gov/press-releases/city-partners-with-centro-c.h.a.-to-establish-latino-cultural-center-at-jenny-oropeza-community-center/"
+    },
+    {
+     "r": "kept",
+     "s": "Reopen the Queen Mary to hotel guests and the public in spring 2023",
+     "why": "NBC Los Angeles (Mekahlo Medina, Mar 30, 2023) reports the ship was reopening to visitors that Saturday, Apr 1, 2023, after three years closed, with hotel rooms opening in May 2023.",
+     "src": "https://nbclosangeles.com/news/local/the-queen-mary-set-to-reopen-saturday/3126161"
+    },
+    {
+     "r": "partly",
+     "s": "Begin planning the future of the Queen Mary and Pier H later in 2023",
+     "why": "A city release of Mar 13, 2024 reports demolition of unused structures planned for 2024 and a cross-department formal study, then starting, of the roughly 43 acres beside the ship (amphitheater, marina, cruise terminal); the Long Beach Post (Brandon Richardson, Apr 25, 2023) reports a staff report keeping the ship and Pier H under city control, and no adopted plan for Pier H was found.",
+     "src": "https://longbeach.gov/press-releases/city-of-long-beach-marks-one-year-return-of-the-rms-queen-mary-shares-updates-and-plans-for-a-positive-future/"
+    },
+    {
+     "r": "partly",
+     "s": "Appoint a 2028 Long Beach Olympics Planning Committee within the first 100 days",
+     "why": "No such committee appears in the Mayor's Apr 24, 2023 report on the first 100 days; a city release of Jan 23, 2025 reports four Community Advisory Groups for the 2028 Games, with 17 honorary co-chairs, set up to advise the City Manager and announced at the mayor's Jan 14, 2025 State of the City.",
+     "src": "https://longbeach.gov/press-releases/city-of-long-beach-announces-additional-preparations-for-2028-olympic-and-paralympic-games"
+    }
+   ]
+  },
   "Los Angeles|CA": {
    "city": "Los Angeles",
    "st": "CA",
@@ -495,6 +585,32 @@
      "src": "https://abc7.com/post/city-council-karen-bass-mayor-homeless/13265135/"
     }
    ]
+  },
+  "Mesa|AZ": {
+   "city": "Mesa",
+   "st": "AZ",
+   "name": "Mark Freeman",
+   "party": "Not confirmed on a page opened in this run (city elections are nonpartisan in form)",
+   "speech": "First State of the City address, 'Elevate Mesa', May 6, 2025, Mesa Convention Center (Freeman's first address as mayor after taking office Jan 7, 2025; video only, so the City's official release summarizing it is the basis)",
+   "ssrc": "https://mesanow.org/news/public/article/3480",
+   "n": 3,
+   "total": 3,
+   "checked": "2026-12-13",
+   "status": "not_enough_record",
+   "nr": "Not enough record. The first State of the City address of 'Elevate Mesa', May 6, 2025, Mesa Convention Center had only 3 specific, checkable promises. The rules need at least 5 testable promises before a grade is given."
+  },
+  "Miami|FL": {
+   "city": "Miami",
+   "st": "FL",
+   "name": "Eileen Higgins",
+   "party": "Democratic (office is officially nonpartisan; Associated Press, Freida Frisaro and Daniel Kozin, Dec 18, 2025)",
+   "speech": "First State of the City address, Jan 31, 2026, delivered as a video message (no venue; posted on YouTube, Miami TV and city social channels). It is the first State of the City since Higgins was sworn in on Dec 18, 2025.",
+   "ssrc": "https://www.miami.gov/Notices/News-Notices/Mayor-Eileen-Higgins-Delivers-First-State-of-the-City-Address",
+   "n": 1,
+   "total": 2,
+   "checked": "2026-12-13",
+   "status": "not_enough_record",
+   "nr": "Not enough record. The first State of the City address of Jan 31, 2026, delivered as a video message had only 2 specific, checkable promises, and only 1 can be tested yet. The rules need at least 5 testable promises before a grade is given."
   },
   "Minneapolis|MN": {
    "city": "Minneapolis",
@@ -809,6 +925,223 @@
    "checked": "2026-12-11",
    "status": "not_enough_record",
    "nr": "Not enough record. The 2025 State of the City address of May 17, 2025 had only 4 specific, checkable promises, and only 2 can be tested yet. The rules need at least 5 testable promises before a grade is given."
+  },
+  "Tampa|FL": {
+   "city": "Tampa",
+   "st": "FL",
+   "name": "Jane Castor",
+   "party": "Not confirmed on a page opened in this run (city elections are nonpartisan in form)",
+   "speech": "2025 State of the City address, Apr 28, 2025, Tampa River Center at Julian B. Lane Park, Tampa (first State of the City after the second term began May 1, 2023; the city's mayor-office newsroom, which carried the 2022 address, lists none between Feb 2023 and Mar 2025)",
+   "ssrc": "https://www.tampa.gov/news/2025-04/mayor-jane-castor-delivers-2025-state-city-address-167151",
+   "n": 6,
+   "total": 6,
+   "checked": "2026-12-13",
+   "status": "graded",
+   "pct": 58,
+   "grade": "F",
+   "p": [
+    {
+     "r": "partly",
+     "s": "Add backup generators to stormwater pumping stations before the 2025 hurricane season",
+     "why": "A City of Tampa release (Jul 8, 2025) says the Stormwater Department had secured eight temporary backup generators, kept at a rental yard and moved to pump stations when a storm approaches, while permanent generators in an $11 million project were expected within two years.",
+     "src": "https://www.tampa.gov/news/2025-07/city-tampa-highlights-stormwater-pump-station-back-generators-170421"
+    },
+    {
+     "r": "partly",
+     "s": "Extend the TECO Streetcar into Tampa Heights",
+     "why": "St Pete Catalyst (Michael Connor, May 5, 2026) reports the Tampa Heights streetcar extension was still in planning with the transit authority, with Castor saying the groundwork to fund and operate it was being developed so construction could begin soon.",
+     "src": "https://stpetecatalyst.com/castor-delivers-tampa-state-of-the-city-address/"
+    },
+    {
+     "r": "partly",
+     "s": "Update the city's land use code",
+     "why": "The city's Tampa Forward page, viewed Dec 13, 2026, shows the Land Development Code rewrite under way, with draft installments released Feb 17 and Oct 1, 2026 and completion expected in the second half of 2026, but lists no City Council adoption.",
+     "src": "https://www.tampa.gov/development-coordination/tampa-updates-its-land-development-code"
+    },
+    {
+     "r": "kept",
+     "s": "Complete a comprehensive housing needs assessment",
+     "why": "A City of Tampa release (Sep 17, 2025) refers to the city's completed Housing Needs Assessment and reports its finding of insufficient housing supply for households under 60% of area median income.",
+     "src": "https://www.tampa.gov/news/2025-09/marquee-square-apartments-open-former-fun-lan-property-citys-housing-action-plan"
+    },
+    {
+     "r": "partly",
+     "s": "Complete the Fair Oaks Recreation Complex in East Tampa",
+     "why": "A City of Tampa release (Dec 15, 2025) announces the $34.7 million Fair Oaks community center in East Tampa opened and says the full recreation complex was expected to be finished in spring 2026; completion of the rest was not confirmed on a page opened.",
+     "src": "https://www.tampa.gov/news/2025-12/fair-oaks-park-recreation-center-opens-178016"
+    },
+    {
+     "r": "partly",
+     "s": "Continue expanding the West Riverwalk",
+     "why": "A City of Tampa release (Dec 3, 2026) says the first 2,000-foot West Riverwalk segment opened, construction is under way on five of six segments, and completion is expected in spring or summer 2027.",
+     "src": "https://www.tampa.gov/news/2026-12/university-tampa-students-among-first-enjoy-new-west-riverwalk-198981"
+    }
+   ]
+  },
+  "Tucson|AZ": {
+   "city": "Tucson",
+   "st": "AZ",
+   "name": "Regina Romero",
+   "party": "Not confirmed on a page opened in this run (Tucson city elections are partisan)",
+   "speech": "2024 State of the City address (published by the city as the 2023 Report to Tucsonans), Dec 4, 2023, Tucson Convention Center; delivered at her second-term inauguration, so it is the first major address of the current term",
+   "ssrc": "https://www.tucsonaz.gov/files/sharedassets/public/v/1/government/documents/report-to-tucsonans-2023.pdf",
+   "n": 9,
+   "total": 10,
+   "checked": "2026-12-13",
+   "status": "graded",
+   "pct": 56,
+   "grade": "F",
+   "p": [
+    {
+     "r": "partly",
+     "s": "Invest $21 million in Western Hills/Las Vistas streets, water lines, parks and resident services",
+     "why": "The City of Tucson's Western Hills II/Las Vistas project page (November 2026 construction update) lists about $34.6 million in street, mobility, park and water work, with two water mains replaced and neighborhood construction running from Sep 8, 2026 to an estimated late September 2027.",
+     "src": "https://www.tucsonaz.gov/Departments/Transportation-Mobility/DTM-Projects-Programs/Western-Hills-II-Las-Vistas-Project"
+    },
+    {
+     "r": "broken",
+     "s": "Invest in the first city-supported child care center for first responders",
+     "why": "The Arizona Daily Star (Charles Borla, May 21, 2025) reports the city says its two-year effort to invest about $250,000 set aside for public safety child care with the Erik Hite Foundation in a city-owned property fell through, and the council moved that money to the Pima Early Education Program Scholarships.",
+     "src": "https://thisistucson.com/news/local/government-politics/article_7b3b3180-94aa-4d09-bf68-69c531e04625.html"
+    },
+    {
+     "r": "kept",
+     "s": "Hire professional staff investigators to support police detectives",
+     "why": "The Tucson Police Department's 2024 Annual Report says the department added 18 Professional Staff Investigators, a new job classification, assigned to patrol, central investigations, homicide and other units.",
+     "src": "https://www.tucsonaz.gov/files/sharedassets/public/v/5/police/documents/annual-reports/tucson-police-department-2024-annual-report.pdf"
+    },
+    {
+     "r": "partly",
+     "s": "Use the $50 million Choice Neighborhoods grant to create or rehabilitate more than 550 housing units",
+     "why": "A City of Tucson release (Oct 16, 2026) says the first 24 renovated Tucson House apartments opened, more than 25% of the 358-unit rehabilitation is complete and three more floors are due by the end of 2026, under the 8-year grant.",
+     "src": "https://content.govdelivery.com/accounts/AZTUCSON/bulletins/42f0385"
+    },
+    {
+     "r": "partly",
+     "s": "Develop a new Thrive Zone in the 29th Street Corridor",
+     "why": "The City of Tucson's Choice Neighborhoods page says the 29th Street Thrive Zone was selected in September 2024 for a $500,000 HUD Choice Neighborhoods Planning Grant, and a city release (Feb 25, 2025) says the council allocated $1.3 million for eight resident-chosen action activities there; the zone is at the planning stage.",
+     "src": "https://www.tucsonaz.gov/Departments/Housing-and-Community-Development/Choice-Neighborhoods"
+    },
+    {
+     "r": "not_testable",
+     "s": "Complete a 120-day Housing Central Command review of homeless encampment systems with HUD",
+     "why": "This was an internal HUD technical-assistance audit of city processes; no public report or city record of its findings was found on the city housing pages or in the HCD 2024 annual report release.",
+     "src": "https://www.tucsonaz.gov/Departments/Housing-and-Community-Development/HCD-News/City-of-Tucson-Housing-Community-Development-Releases-2024-Annual-Report"
+    },
+    {
+     "r": "kept",
+     "s": "Launch a Multi-Disciplinary Outreach team in 2024",
+     "why": "A City of Tucson release on the HCD 2024 annual report (Feb 25, 2025) says the Multidisciplinary Outreach Team assembled and distributed 7,200 care packages to people experiencing homelessness in 2024.",
+     "src": "https://content.govdelivery.com/accounts/AZTUCSON/bulletins/3d42602"
+    },
+    {
+     "r": "no_action_found",
+     "s": "Add two grant-funded Emergency Housing Navigators",
+     "why": "No city release, HCD 2024 annual report release or city homelessness page opened in this check names two grant-funded Emergency Housing Navigators; the city's Housing First page describes a housing navigation team with no headcount, funding or start date.",
+     "src": "https://www.tucsonaz.gov/Departments/Housing-and-Community-Development/Homelessness/Housing-First"
+    },
+    {
+     "r": "kept",
+     "s": "Open a congregate low-barrier shelter",
+     "why": "AZ Luminaria (Carolina Cuellar, Mar 19, 2025) reports the city opened a 70-bed low-barrier emergency shelter in a former fire station, the Amphi Housing Resource Center, in early 2025.",
+     "src": "https://azluminaria.org/?p=34147"
+    },
+    {
+     "r": "partly",
+     "s": "Replace the remaining diesel buses with 39 new compressed natural gas buses",
+     "why": "Sun Tran's fleet fact sheet (rev. June 2026) still lists 39 diesel buses among 185 and says diesel buses are being replaced with CNG; no record opened shows the 39 grant-funded CNG buses delivered, two and a half years after the address.",
+     "src": "https://www.suntran.com/wp-content/uploads/Fact-Sheet-About-the-Fleet-26-suntran.pdf"
+    }
+   ]
+  },
+  "Tulsa|OK": {
+   "city": "Tulsa",
+   "st": "OK",
+   "name": "Monroe Nichols",
+   "party": "Not confirmed on a page opened in this run (city elections are nonpartisan in form)",
+   "speech": "First State of the City address, Nov 12, 2025, Chapman Music Hall, Tulsa Performing Arts Center (city release of Nov 10, 2025 calls it his first State of the City since taking office Dec 2, 2024)",
+   "ssrc": "https://cityoftulsa.org/media/29425/state-of-the-city-2025-final.pdf",
+   "n": 10,
+   "total": 10,
+   "checked": "2026-12-13",
+   "status": "graded",
+   "pct": 85,
+   "grade": "B",
+   "p": [
+    {
+     "r": "blocked",
+     "s": "Ask that the 0.7-cent city sales tax increase, including nearly $30 million for homelessness, be put to a public vote",
+     "why": "Tulsa Flyer (Phillip Jackson, Feb 25, 2026) reports the council tabled the mayor's proposed sales tax package in November 2025, had not taken it up again or put it on an upcoming agenda, and turned instead to a hotel tax for the August ballot.",
+     "src": "https://tulsaflyer.org/2026/02/25/government/post/mayors-sales-tax-proposal-all-but-dead/"
+    },
+    {
+     "r": "kept",
+     "s": "Open the winter weather shelter the week after the speech and run it through March 2026",
+     "why": "A Tulsa City Council news post (Mar 27, 2026) reports the city's first winter weather shelter, run by CREOKS, served 632 people in the 2025-26 season and began winding down in early March because of warm weather; the post does not give the opening date.",
+     "src": "https://www.tulsacouncil.org/post/tulsa-first-winter-weather-shelter-served-632-people-in-2025-2026-winter-season"
+    },
+    {
+     "r": "kept",
+     "s": "Buy the former Juvenile Detention Center from Tulsa County and convert it into a low-barrier shelter",
+     "why": "Tulsa Flyer (Lucy Baptiste of The Oklahoma Eagle, Nov 30, 2026) reports the city bought the former juvenile detention center from Tulsa County for $500,000 and held a ribbon-cutting for The Harbor, a 180-bed low-barrier shelter expected to take guests in December 2026, with no exact opening date announced.",
+     "src": "https://tulsaflyer.org/2026/11/30/news/post/harbor-low-barrier-homeless-shelter-completion-celebrated/"
+    },
+    {
+     "r": "partly",
+     "s": "Bring 6,000 additional affordable housing units online by 2028",
+     "why": "Tulsa Flyer (Joe Tomlinson, Nov 10, 2026) reports the mayor said in his 2026 State of the City that 4,400 housing units had been completed or permitted since Dec 2, 2024, 2,500 of them affordable, toward the 2028 goal of 6,000 affordable units.",
+     "src": "https://tulsaflyer.org/2026/11/10/government/post/monroe-nichols-state-of-the-city-2026/"
+    },
+    {
+     "r": "partly",
+     "s": "Offer Community Builder Pilot Program developers incentives to help with permitting costs",
+     "why": "FOX23 (Michael Horton, Nov 11, 2026) reports the administration introduced incentives to reduce building permit fees for eligible property owners, but neither that report nor any city page opened ties them to Community Builder Pilot Program developers.",
+     "src": "https://fox23.com/news/local/nichols-says-tulsa-is-poised-for-next-renaissance-in-2026-state-of-the-city-address"
+    },
+    {
+     "r": "kept",
+     "s": "Launch the T-Town Home Catalog of pre-approved housing plans",
+     "why": "A City of Tulsa release (Jun 30, 2026) announces the T-Town HOME Catalog launched online with 18 sets of pre-approved plans, from accessory dwelling units to a tenplex.",
+     "src": "https://cityoftulsa.org/press-room/housing-month-city-launches-18-sets-of-pre-approved-housing-plans-for-easier-faster-more-affordable-development/"
+    },
+    {
+     "r": "partly",
+     "s": "Ask the council for new tools against non-owner-occupied blighted properties, aiming to cut blight 60% in three years",
+     "why": "News On 6 (Cal Day, Jun 11, 2026) reports a proposed Vacancy Improvement Project ordinance letting the city foreclose on vacant homes with more than $1,500 in abatement liens was headed to a council vote, about seven months after the speech; adoption was not confirmed on a page opened.",
+     "src": "https://www.newson6.com/tulsa-oklahoma-news/proposed-tulsa-ordinance-could-allow-city-to-foreclose-on-blighted-homes"
+    },
+    {
+     "r": "kept",
+     "s": "Start full-time credible messengers and outreach workers through community partners",
+     "why": "A City of Tulsa release (May 12, 2026) says the Secure Tulsa violence intervention initiative had hired seven people, including four credible messengers trained by Cure Violence Global, with outreach led by the Terence Crutcher Foundation and Youth Services of Tulsa now active in priority neighborhoods.",
+     "src": "https://www.cityoftulsa.org/press-room/tulsa-s-community-violence-intervention-secure-tulsa-initiative-begins-outreach-in-priority-neighborhoods/"
+    },
+    {
+     "r": "kept",
+     "s": "Screen and assess more than 450 children through the Children's Mental Health Initiative",
+     "why": "FOX23 (Michael Horton, Nov 11, 2026) reports the mayor said in his 2026 State of the City that the Children's Mental Health Initiative had served 713 children and families, above the speech's figure of more than 450 children.",
+     "src": "https://fox23.com/news/local/nichols-says-tulsa-is-poised-for-next-renaissance-in-2026-state-of-the-city-address"
+    },
+    {
+     "r": "kept",
+     "s": "Form a community task force on alternative response in the coming year",
+     "why": "Mayor Nichols' Executive Order 2026-01 (signed June 15, 2026) creates a 15-member Task Force on Community-Based Mental Health, Behavioral Health, and Alternative Response to advise the mayor and City Council.",
+     "src": "https://www.cityoftulsa.org/media/30978/executive-order-no-2026-01.pdf"
+    }
+   ]
+  },
+  "Virginia Beach|VA": {
+   "city": "Virginia Beach",
+   "st": "VA",
+   "name": "Robert M. \"Bobby\" Dyer",
+   "party": "Not confirmed on a page opened in this run (office is nonpartisan in form); WHRO (John-Henry Doucette, Sep 3, 2026) reports he will seek the Republican nomination for Virginia Senate District 22 in 2027",
+   "speech": "2025 State of the City address, 'Doors of Opportunity', Mar 12, 2025, Virginia Beach Convention Center (hosted by the Hampton Roads Chamber); the first State of the City on the city's list after Dyer's current term began Jan 1, 2025",
+   "ssrc": "https://www.whro.org/local-government/2025-03-13/state-of-the-city-address-says-business-and-tourism-growth-open-doors-in-virginia-beach",
+   "n": 1,
+   "total": 1,
+   "checked": "2026-12-13",
+   "status": "not_enough_record",
+   "nr": "Not enough record. The 2025 State of the City address of 'Doors of Opportunity', Mar 12, 2025, Virginia Beach Convention Center had only 1 specific, checkable promise. The rules need at least 5 testable promises before a grade is given."
   },
   "Washington|DC": {
    "city": "Washington",

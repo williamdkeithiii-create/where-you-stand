@@ -2,6 +2,9 @@ name: City population and location from the Census (test branch helper)
 
 on:
   workflow_dispatch: {}
+  push:
+    branches: [leg-links-2]
+    paths: ['scripts/local/census_cities.json', 'scripts/local/census_facts.py', '.github/workflows/city_facts.yml']
 
 permissions:
   contents: read
