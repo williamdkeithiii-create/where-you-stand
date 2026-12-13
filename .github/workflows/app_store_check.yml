@@ -1,0 +1,41 @@
+name: App Store check (phone app vs live site, in real browsers)
+# Runs the browser part of the stress test (scripts/stress_test.js from the stress-test branch, read only)
+# against the live site (main) and this branch's phone app with the newest grades copied in. Changes nothing.
+on:
+  push:
+    branches: [app-store]
+    paths: ['app/www/**', '.github/workflows/app_store_check.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: app-store-check
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: { path: app }
+      - uses: actions/checkout@v4
+        with: { ref: main, path: site }
+      - uses: actions/checkout@v4
+        with: { ref: stress-test, path: runner, sparse-checkout: scripts/stress_test.js, sparse-checkout-cone-mode: false }
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - name: Install browsers (Chrome engine and Safari engine)
+        run: mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm i -s playwright@1.49.1 && npx playwright install --with-deps chromium webkit
+      - name: Phone app files as they ship (newest grades copied in, like the cloud build)
+        run: cp site/data/app.json app/app/www/app-data.json
+      - name: Browser checks (site and phone app)
+        run: PW=/tmp/pw/node_modules/playwright node runner/scripts/stress_test.js site app/app/www /tmp/stress.json 2>&1 | tee /tmp/browser.txt
+      - name: Summary
+        if: always()
+        run: |
+          echo "PASS $(grep -c '^  ok ' /tmp/browser.txt) / FAIL $(grep -c '^  FAIL ' /tmp/browser.txt)"
+          grep '^  FAIL ' /tmp/browser.txt || true
+          echo "Phone app checks:"; grep -E '^  (ok|FAIL) +(A|B|V)[0-9]' /tmp/browser.txt || true
