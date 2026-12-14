@@ -43,13 +43,18 @@ const today = new Date().toISOString().slice(0, 10);
       const m = M[k]; const a = APP.cities.find(c => c.c + '|' + c.st === k) || {};
       if (r.n !== 1) { ok(false, k + ': expected one mayor card, found ' + r.n); continue; }
       if (r.over || !r.fits) wide.push(k);
-      if (m && m.status === 'graded') {
+      const past = m && m.name !== r.cur;  // that mayor's term is over: the card follows the mayor serving today
+      if (past) {
+        tally.coming++;
+        ok(r.status === 'coming' && r.name === r.cur && !r.grade, `${k}: term over, card shows today's mayor ${r.cur}: "${r.name}" ${r.status}`);
+        ok(!a.gr && a.m === r.cur, `${k}: app.json shows ${a.m} with no grade, same as the page`);
+      } else if (m && m.status === 'graded') {
         tally.graded++;
         const g = m.pct >= 90 ? 'A' : m.pct >= 80 ? 'B' : m.pct >= 70 ? 'C' : m.pct >= 60 ? 'D' : 'F';
         const good = r.status === 'graded' && r.grade === 'Grade ' + g + ' · ' + m.pct + '%' && r.name === m.name && r.promises.length === m.p.length &&
           r.promises.every(u => /^https:\/\//.test(u)) && r.links.every(u => /^https:\/\//.test(u)) && /independent review/.test(r.text);
         ok(good, `${k}: ${r.name} shows "${r.grade}", ${r.promises.length} promises, every source https`);
-        const appSame = k === 'Los Angeles|CA' && today >= '2026-12-14' ? (!a.gr && a.m === r.cur) : (a.gr && a.gr.g === g && a.gr.pct === m.pct && a.m === r.cur);
+        const appSame = a.gr && a.gr.g === g && a.gr.pct === m.pct && a.m === r.cur;
         ok(appSame, `${k}: app.json mayor ${a.m} ${a.gr ? a.gr.g + ' ' + a.gr.pct : 'no grade'} matches the page`);
         if (m.term) ok(r.label.includes(m.term) && r.name === m.name, `${k}: card labeled with the term: "${r.label}"`);
       } else if (m && m.status === 'not_enough_record') {

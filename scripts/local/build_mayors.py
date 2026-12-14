@@ -39,7 +39,7 @@ def shown_name(n):
     return f'{m.group(1)} {m.group(2)}' if m else n
 
 # a mayor leaving office: the card is labeled with the term it covers
-TERM = {'Los Angeles|CA': '2022–2026 term, ends Dec 14, 2026', 'Long Beach|CA': '2022–2026 term, ends Dec 14, 2026'}
+TERM = {'Los Angeles|CA': '2022–2026 term, ended Dec 13, 2026', 'Long Beach|CA': '2022–2026 term, ends Dec 14, 2026'}
 RULE = ('Mayor grade: Said vs. Done score, the share of testable promises kept from the first major address of the '
         "mayor's current term (partly kept counts half). A 90+, B 80+, C 70+, D 60+. Fewer than 5 testable promises: "
         'Not enough record.')
