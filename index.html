@@ -843,7 +843,7 @@ html.wys-lock{overflow:hidden}
 /* v19 visual home (light + dark blend) */
 #wysHome{display:none}
 html.wh-on #wysHome{display:block}
-html.wh-on .wrap>:not(#wysHome):not(#wysTrending):not(#topicNews):not(#wysReviews):not(#wysReentry):not(#wysSdoh):not(#wysResLbl):not(#wysFoot){display:none!important}
+html.wh-on .wrap>:not(#wysHome):not(#wysTrending):not(#wysAdmin):not(#topicNews):not(#wysReviews):not(#wysReentry):not(#wysSdoh):not(#wysResLbl):not(#wysFoot){display:none!important}
 html.wh-on header.bar .stat,html.wh-on .mr-nav{display:none!important}
 html.wh-on body{background:#f4f2ec}
 html.wh-on header.bar{background:#f4f2ec;border-color:#e3dfd5}
@@ -3789,22 +3789,31 @@ if(home&&home.nextSibling) wrap.insertBefore(s,home.nextSibling); else wrap.appe
 .wys-news:hover{opacity:1}
 #topicNews{box-sizing:border-box;width:100%;max-width:var(--wh-w,1100px);margin:0 auto 24px;padding:18px;border-radius:18px;border:1px solid #e3dfd5;background:#fff;color:#14181f}
 #wysTrending{box-sizing:border-box;width:100%;max-width:var(--wh-w,1100px);margin:0 auto 24px;padding:18px;border-radius:18px;border:1px solid #e3dfd5;background:#fff;color:#14181f}
+#wysAdmin{box-sizing:border-box;width:100%;max-width:var(--wh-w,1100px);margin:0 auto 24px;padding:18px;border-radius:18px;border:1px solid #e3dfd5;background:#fff;color:#14181f}
 #topicNews h2{margin:0 0 2px;font-size:22px}#topicNews .tn-sub{margin:0 0 14px;font-size:13px;opacity:.75}
 #wysTrending h2{margin:0 0 2px;font-size:22px}#wysTrending .tn-sub{margin:0 0 14px;font-size:13px;opacity:.75}
+#wysAdmin h2{margin:0 0 2px;font-size:22px}#wysAdmin .tn-sub{margin:0 0 14px;font-size:13px;opacity:.75}
 #topicNews .tn-i{margin:0 0 16px}
 #wysTrending .tn-i{margin:0 0 16px}
+#wysAdmin .tn-i{margin:0 0 16px}
 #topicNews .tn-n{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#0f3d2a;font-weight:700;margin:0 0 6px}
 #wysTrending .tn-n{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#0f3d2a;font-weight:700;margin:0 0 6px}
+#wysAdmin .tn-n{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#0f3d2a;font-weight:700;margin:0 0 6px}
 #topicNews ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 #wysTrending ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+#wysAdmin ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 #topicNews li{border:1px solid #e3dfd5;border-radius:12px;padding:10px 12px;font-size:14px;line-height:1.4}
 #wysTrending li{border:1px solid #e3dfd5;border-radius:12px;padding:10px 12px;font-size:14px;line-height:1.4}
+#wysAdmin li{border:1px solid #e3dfd5;border-radius:12px;padding:10px 12px;font-size:14px;line-height:1.4}
 #topicNews li a{color:inherit;text-decoration:none;font-weight:600}#topicNews li a:hover{text-decoration:underline}
 #wysTrending li a{color:inherit;text-decoration:none;font-weight:600}#wysTrending li a:hover{text-decoration:underline}
+#wysAdmin li a{color:inherit;text-decoration:none;font-weight:600}#wysAdmin li a:hover{text-decoration:underline}
 #topicNews .m{display:block;font-size:12px;opacity:.7;margin-top:3px}
 #wysTrending .m{display:block;font-size:12px;opacity:.7;margin-top:3px}
+#wysAdmin .m{display:block;font-size:12px;opacity:.7;margin-top:3px}
 #topicNews .tn-note{margin:0;font-size:12px;opacity:.7;line-height:1.45}
 #wysTrending .tn-note{margin:0;font-size:12px;opacity:.7;line-height:1.45}
+#wysAdmin .tn-note{margin:0;font-size:12px;opacity:.7;line-height:1.45}
 #topicNews .tn-go{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:22px;background:#0f3d2a;color:#eafff4;border:0;font-weight:600;font-size:14px;cursor:pointer}
 .wys-hl{margin:8px 0 0;padding:8px 10px;border-radius:8px;border:1px solid rgba(128,128,128,.35);font-size:12.5px;line-height:1.4}
 .wys-hl .k{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 8px;white-space:nowrap;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;opacity:.7;margin-bottom:4px}
@@ -4501,7 +4510,9 @@ html.wh-on header.bar .brand,.wh,.wh-hello h1{color:var(--ink)!important}
 html.wh-on .wys-rev,.wys-rev,#topicNews,#wysTrending,.wys-re,html.wh-on .wys-re{background:var(--panel)!important;color:var(--ink)!important;border-color:var(--line)!important}
 html.wh-on .wys-rev li,#topicNews li,#wysTrending li,html.wh-on .wys-re .re-vote,html.wh-on .wys-re .re-p,html.wh-on .wys-re .re-need div,html.wh-on .sd-card,html.wh-on .sd-tbl th,html.wh-on .sd-tbl td,.sd-tbl th,.sd-tbl td{border-color:var(--line)!important}
 #topicNews .tn-n,#wysTrending .tn-n{color:var(--accent)!important}
+#topicNews .tn-n,#wysAdmin .tn-n{color:var(--accent)!important}
 #wysTrending .tn-n{color:var(--accent)!important}
+#wysAdmin .tn-n{color:var(--accent)!important}
 .sd-bar{background:#1B232D!important}
 #wysSdoh,#wysReentry,#wysReviews{border-color:var(--line)!important;background:var(--panel)}
 #wysSdoh>summary p,#wysReentry>summary p,#wysFoot span{color:var(--muted)!important}
@@ -4660,7 +4671,7 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
    +'#wysAdmin .ad-tk .ad-run{display:inline-block;padding-left:100%;animation:adrun var(--ad-s,120s) linear infinite}#wysAdmin .ad-tk:hover .ad-run,#wysAdmin .ad-tk:focus-within .ad-run{animation-play-state:paused}'
    +'#wysAdmin .ad-tk a{margin-right:28px;color:inherit}#wysAdmin .ad-tk b{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;margin-right:6px}'
    +'@keyframes adrun{from{transform:translateX(0)}to{transform:translateX(-100%)}}@media (prefers-reduced-motion:reduce){#wysAdmin .ad-tk{white-space:normal}#wysAdmin .ad-tk .ad-run{animation:none;padding-left:0}}'
-   +'#wysAdmin .ad-g{display:inline-block;min-width:44px;text-align:center;font-size:26px;font-weight:800;margin-right:10px;vertical-align:middle}#wysAdmin details{margin:6px 0}#wysAdmin ul{margin:6px 0 0;padding-left:18px}#wysAdmin li{margin:0 0 6px}'
+   +'#wysAdmin .ad-g{display:inline-block;min-width:44px;text-align:center;font-size:26px;font-weight:800;margin-right:10px;vertical-align:middle}#wysAdmin details{margin:6px 0}#wysAdmin details ul{margin-top:8px}'
    +'#wysAdmin .ad-sh{min-height:44px;padding:0 14px;border-radius:22px;border:1px solid currentColor;background:transparent;color:inherit;cursor:pointer;font-size:13px}';
   document.head.appendChild(css);
   var sec=document.createElement('section'); sec.id='wysAdmin'; sec.setAttribute('aria-labelledby','ad-h');
