@@ -31,7 +31,7 @@ check('newest White House item is under 24 hours old', wh and min(age(i['d']) fo
 check('every feed answered or kept its last good items', all(v == 'ok' or v.startswith('kept') for v in T.get('feeds', {}).values()), json.dumps(T.get('feeds', {})))
 check('every feed answered this hour (none fell back)', all(v == 'ok' for v in T.get('feeds', {}).values()))
 check('every item is labeled Said or Done', all(i.get('side') in ('said', 'done') for i in items))
-check('no statement is linked to a promise as if it were done', not any(i['side'] == 'said' and (i.get('related') or i.get('head_related')) for i in items))
+check('no statement is linked to a promise as if it were done', not any(i.get('side') == 'said' and (i.get('related') or i.get('head_related')) for i in items))
 bad = [i['u'] for i in items if not OFFICIAL.match(i['u'])]
 check('every item links to an official source (.gov, .mil, official mission)', not bad, '; '.join(bad[:3]))
 check('no duplicate items', len({i['id'] for i in items}) == len(items))

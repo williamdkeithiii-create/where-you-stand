@@ -19,6 +19,9 @@ def run(repo, fx, *extra):
 def copy():
     d = tempfile.mkdtemp(); os.makedirs(os.path.join(d, 'data'))
     shutil.copy(os.path.join(ROOT, 'data', 'admin.json'), os.path.join(d, 'data'))
+    src = os.path.join(ROOT, 'data', 'admin_sources.json')
+    if os.path.exists(src):
+        shutil.copy(src, os.path.join(d, 'data'))
     return d
 h = lambda p: hashlib.sha256(open(p, 'rb').read()).hexdigest()
 
