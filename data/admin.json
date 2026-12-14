@@ -2000,6 +2000,283 @@
      "agree": true
     }
    ]
+  },
+  {
+   "id": "duckworth-cbs-2026-12-13",
+   "official": "Tammy Duckworth",
+   "role": "U.S. Senator, Illinois",
+   "outlet": "CBS News",
+   "show": "Face the Nation",
+   "date": "2026-12-13",
+   "transcript_url": "https://www.cbsnews.com/news/tammy-duckworth-illinois-democrat-face-the-nation-transcript-12-13-2026/",
+   "video_url": "https://www.cbsnews.com/video/sen-duckworth-says-a-deal-can-be-made-to-bar-pentagon-funding-for-offensive-operations-in-iran/",
+   "skipped_count": 36,
+   "skipped": [
+    "I would like it to be part of the defense bill, and I think a deal can be made: prediction",
+    "Our language is pretty benign: opinion",
+    "it's one that we've been negotiating with both Republicans and the White House on. I think we're very close to an agreement: private negotiations, not a public record",
+    "what's holding it up is the larger NDAA agreement: claim about a cause",
+    "when Democrats take charge in January, we can also pass this on its own: prediction",
+    "He's been- he's not been part of the negotiations. So, he doesn't know what he's talking about: private negotiations, not a public record; opinion",
+    "We actually have been going back and forth with language from the White House as late as- earlier this week: private negotiations, not a public record",
+    "The president can't just launch a war and not explain ...: legal opinion",
+    "we can force ... our side to the negotiating table as well as the Iranians with sanctions: general goal with no named action",
+    "My focus is on making sure that we don't start any more offensive operations: general goal",
+    "the blockade is already against international law of warfare ... a blockade is already an offensive operation: legal opinion",
+    "all I'm saying is don't launch more preemptive strikes without coming to Congress: general goal",
+    "The White House has not explained to the American people why they launched this war, what their plan is: opinion, not measurable",
+    "this has become a quagmire, a never-ending war: opinion",
+    "the American people don't want or need that: opinion",
+    "we are not a stronger nation ... a stronger, more American-hating ayatollah: opinion",
+    "we have now drawn down the readiness of our forces: not measurable from public records",
+    "We've spent over, you know, all of our munition stockpiles: describing words; stockpile levels are not public",
+    "We have to take care of our troops. They need a pay raise ...: general goals",
+    "I don't take him seriously at all because he often says one thing and then he does something completely different: opinion",
+    "my negotiations right now are with the Republican leadership and with the White House representatives ... practically a daily basis: private negotiations, not a public record",
+    "we've negotiated back and forth ... on the blockade language: private negotiations, not a public record",
+    "NDAA is number one priority right now: opinion",
+    "there is a significant block ... quite a large number of Democrats: not measurable",
+    "I don't think we're behind at all: opinion",
+    "we are starting control of Congress by seizing back the power of Congress: general goal",
+    "they've been confirming judges who are not qualified ... secretaries who are not qualified: opinion",
+    "We have the least qualified Secretary of Defense in our nation's history: opinion",
+    "who belittles his own- his own sailors: opinion",
+    "I don't think they're accurate. I think the numbers may be even higher: opinion",
+    "the White House has been hiding numbers ... trying to give us funny numbers: claim about motives",
+    "because of my insistence I was able to force the Navy to provide the American people with the numbers: claim about a cause",
+    "we're going to look into this further: general goal",
+    "I think there's both: claim about a cause",
+    "they are not taking care of their sailors the way that they should ... This is a failure: opinion",
+    "The most important resource we have ... is the men and women who wear the uniform: opinion"
+   ],
+   "status": "held",
+   "held_reason": "Reviewers disagree on statements 2, 3, 4 and 9 (first: Can't be checked yet; second: Partly matches against the published amendment texts SA 5898 and the Dec. 1 text). Statements 10-13 were not rated by the first reviewer (official Navy and casualty-database sites refused automated reading; Dec. 11 Congressional Record not located). Video check not yet done for any Partly rating.",
+   "checked": "2026-12-14",
+   "statements": [
+    {
+     "n": 1,
+     "kind": "claim",
+     "quote": "the power of the purse and the power to declare war is actually Congress's power.",
+     "rating": "Matches the record",
+     "why": "Article I, Section 8 gives Congress the power to declare war, and Article I, Section 9 bars spending except through appropriations made by law.",
+     "sources": [
+      {
+       "t": "The Constitution of the United States: A Transcription (National Archives)",
+       "u": "https://www.archives.gov/founding-docs/constitution-transcript",
+       "d": "1787-09-17"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 2,
+     "kind": "claim",
+     "quote": "My bill would simply say no more offensive operations. So, don't start another bombing campaign. We can still defend ourselves. We can defend our allies. We can conduct intelligence operations.",
+     "rating": "Can't be checked yet",
+     "why": "The language now being negotiated has not been published; the last published description (July 14, 2026) says the amendment halts funding for offensive operations against Iran while allowing self-defense, defense of allies and intelligence gathering.",
+     "sources": [
+      {
+       "t": "Duckworth to Vote No on NDAA Unless Her Amendment to End Trump's Illegal War is Included (Sen. Duckworth's office)",
+       "u": "https://www.duckworth.senate.gov/news/press-releases/duckworth-to-vote-no-on-ndaa-unless-her-amendment-to-end-trumps-illegal-war-is-included",
+       "d": "2026-07-14"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": false,
+     "second_why": "SA 5898 (June 22) and the Dec. 1 amendment text bar funds for all military operations against Iran with listed exceptions, not only offensive ones; help to allies is limited.",
+     "second_leads": [
+      "https://www.govinfo.gov/content/pkg/CREC-2026-06-22/pdf/CREC-2026-06-22-pt1-PgS2988-2.pdf",
+      "https://www.duckworth.senate.gov/download/iran-war-funding-amendment"
+     ]
+    },
+    {
+     "n": 3,
+     "kind": "claim",
+     "quote": "We can do convoy operations to help keep the Straits of Hormuz clear. ... That is allowed under the language of my bill because that is not offensive operations.",
+     "rating": "Can't be checked yet",
+     "why": "The current amendment text has not been published, and the July 14, 2026 description does not mention convoy operations.",
+     "sources": [
+      {
+       "t": "Duckworth to Vote No on NDAA Unless Her Amendment ... is Included (Sen. Duckworth's office)",
+       "u": "https://www.duckworth.senate.gov/news/press-releases/duckworth-to-vote-no-on-ndaa-unless-her-amendment-to-end-trumps-illegal-war-is-included",
+       "d": "2026-07-14"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": false,
+     "second_why": "Neither published text mentions convoys; the test is any use of force in or against Iran."
+    },
+    {
+     "n": 4,
+     "kind": "claim",
+     "quote": "my language actually allows for preemptive defensive strikes, they just have to come to Congress within three days and explain exactly what they're doing",
+     "rating": "Can't be checked yet",
+     "why": "The current amendment text has not been published, and the July 14, 2026 description does not mention a three-day report.",
+     "sources": [
+      {
+       "t": "Duckworth to Vote No on NDAA Unless Her Amendment ... is Included (Sen. Duckworth's office)",
+       "u": "https://www.duckworth.senate.gov/news/press-releases/duckworth-to-vote-no-on-ndaa-unless-her-amendment-to-end-trumps-illegal-war-is-included",
+       "d": "2026-07-14"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": false,
+     "second_why": "The Dec. 1 text requires notice to Congress within three days for excepted uses, but its self-defense exception covers defending against an attack, not preemptive strikes."
+    },
+    {
+     "n": 5,
+     "kind": "claim",
+     "quote": "For the first time in my own political career, I voted against NDAA coming out of committee this year. ... I've never voted against it coming out of committee, and I did this year over this very issue.",
+     "rating": "Matches the record",
+     "why": "The Armed Services Committee advanced the FY2027 bill 18-9 with Duckworth voting no, and her office's July 2025 release describes the FY2026 committee-passed bill she supported.",
+     "sources": [
+      {
+       "t": "SASC Completes Markup of National Defense Authorization Act for Fiscal Year 2027",
+       "u": "https://www.armed-services.senate.gov/press-releases/sasc-completes-markup-of-national-defense-authorization-act-for-fiscal-year-2027",
+       "d": "2026-06"
+      },
+      {
+       "t": "Duckworth Votes Against Committee Passage of Defense Authorization Bill (Sen. Duckworth's office)",
+       "u": "https://www.duckworth.senate.gov/news/press-releases/amid-trumps-illegal-iran-war-and-continued-misuse-of-our-military-duckworth-votes-against-committee-passage-of-defense-authorization-bill",
+       "d": "2026-06-11"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true,
+     "second_leads": [
+      "https://www.govinfo.gov/content/pkg/CRPT-119srpt39/html/CRPT-119srpt39.htm"
+     ]
+    },
+    {
+     "n": 6,
+     "kind": "claim",
+     "quote": "This administration, as of August numbers, has spent $47 billion.",
+     "rating": "No record found",
+     "why": "No published Defense Department cost figure for the Iran operations was found; the estimates reported to Congress were not found on an official site.",
+     "searched": [
+      "defense.gov",
+      "comptroller.defense.gov",
+      "media.defense.gov",
+      "armed-services.senate.gov"
+     ],
+     "sources": [
+      {
+       "t": "SASC press releases (searched)",
+       "u": "https://www.armed-services.senate.gov/press-releases/sasc-completes-markup-of-national-defense-authorization-act-for-fiscal-year-2027",
+       "d": "2026-06"
+      }
+     ],
+     "second": "No record found",
+     "agree": true
+    },
+    {
+     "n": 7,
+     "kind": "claim",
+     "quote": "Americans have spent an extra $165 billion on gas prices alone",
+     "rating": "No record found",
+     "why": "No government statistic or standard published measure of extra U.S. fuel spending from the conflict was found.",
+     "searched": [
+      "eia.gov",
+      "bls.gov",
+      "bea.gov",
+      "jec.senate.gov"
+     ],
+     "sources": [
+      {
+       "t": "U.S. Energy Information Administration (searched)",
+       "u": "https://www.eia.gov/",
+       "d": "2026-12-13"
+      }
+     ],
+     "second": "No record found",
+     "agree": true
+    },
+    {
+     "n": 8,
+     "kind": "promise",
+     "quote": "I would still vote no if this is not part of the package.",
+     "rating": "Not testable yet",
+     "why": "The final Senate vote on the FY2027 defense authorization had not taken place on the interview date.",
+     "sources": [
+      {
+       "t": "Duckworth to Vote No on NDAA Unless Her Amendment ... is Included (Sen. Duckworth's office)",
+       "u": "https://www.duckworth.senate.gov/news/press-releases/duckworth-to-vote-no-on-ndaa-unless-her-amendment-to-end-trumps-illegal-war-is-included",
+       "d": "2026-07-14"
+      }
+     ],
+     "second": "Not testable yet",
+     "agree": true
+    },
+    {
+     "n": 9,
+     "kind": "claim",
+     "quote": "If- if my language is in there, it only defunds offensive operations in Iran. It would actually allow everything else to happen with the NDAA.",
+     "rating": "Can't be checked yet",
+     "why": "The current text has not been published; the July 14, 2026 description also withheld travel funds for the Defense Secretary until a readiness report, so the version now in talks must be read when filed.",
+     "sources": [
+      {
+       "t": "Duckworth to Vote No on NDAA Unless Her Amendment ... is Included (Sen. Duckworth's office)",
+       "u": "https://www.duckworth.senate.gov/news/press-releases/duckworth-to-vote-no-on-ndaa-unless-her-amendment-to-end-trumps-illegal-war-is-included",
+       "d": "2026-07-14"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": false,
+     "second_why": "SA 5898 also withholds the Defense Secretary's travel funds until a readiness report."
+    },
+    {
+     "n": 10,
+     "kind": "claim",
+     "quote": "we just did a floor block just the other day",
+     "rating": "Not rated yet",
+     "why": "The Congressional Record for the week of Dec. 7, 2026 was not located in this run.",
+     "sources": [],
+     "second": "Matches the record",
+     "agree": false,
+     "second_why": "Her office's Dec. 11 releases describe the objection and the floor hold; Congressional Record pages not yet located.",
+     "second_leads": [
+      "https://www.duckworth.senate.gov/news/press-releases/duckworth-senate-democrats-hold-the-senate-floor-in-continued-push-to-protect-our-troops-and-cut-off-funding-for-trumps-illegal-war-of-choice",
+      "https://www.senate.gov/legislative/LIS/floor_activity/12_11_2026_Senate_Floor.htm"
+     ]
+    },
+    {
+     "n": 11,
+     "kind": "claim",
+     "quote": "We have an acting secretary of the Navy who wants to be secretary of the Navy",
+     "rating": "Not rated yet",
+     "why": "Only the acting title is graded; navy.mil refused automated reading in this run.",
+     "sources": [],
+     "second": "Matches the record",
+     "agree": false,
+     "second_why": "Hung Cao's Nov. 17, 2026 statement to the Armed Services Committee is signed as Acting Secretary of the Navy.",
+     "second_leads": [
+      "https://www.armed-services.senate.gov/download/testimony/11/17/2026/cao-opening-statement"
+     ]
+    },
+    {
+     "n": 12,
+     "kind": "claim",
+     "quote": "they even classified what was happening against Iran as non-operational time periods from April to August",
+     "rating": "Not rated yet",
+     "why": "The Defense Casualty Analysis System pages were not opened in this run.",
+     "sources": [],
+     "second": "No record found",
+     "agree": false,
+     "second_why": "No official record calling April-August non-operational was found; DCAS could not be reached."
+    },
+    {
+     "n": 13,
+     "kind": "claim",
+     "quote": "the USS Abraham Lincoln, that was supposed to be out at sea for three or four months, is now going to, you know, was out at sea for almost a full year.",
+     "rating": "Not rated yet",
+     "why": "Only the time at sea is graded; navy.mil refused automated reading in this run.",
+     "sources": [],
+     "second": "No record found",
+     "agree": false,
+     "second_why": "navy.mil refused automated reading."
+    }
+   ]
   }
  ],
  "roster": [
