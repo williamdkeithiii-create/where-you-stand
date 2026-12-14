@@ -1,13 +1,24 @@
 {
- "updated": "2026-12-14T22:07:33Z",
+ "updated": "2026-12-14T22:10:56Z",
  "president": "donald-trump",
  "feeds": {
   "Federal Register": "ok",
   "White House actions": "ok",
-  "Bills signed and vetoes": "ok",
+  "Bills, summits and agreements": "ok",
   "Senate confirmations": "ok"
  },
  "items": [
+  {
+   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-socialist-republic-of-viet-nam-on-reciprocal-fair-and-balanced-trade/",
+   "kind": "Joint statement",
+   "n": "",
+   "t": "Joint Statement on an Agreement Between the United States of America and the Socialist Republic of Viet Nam on Reciprocal, Fair, and Balanced Trade",
+   "u": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-socialist-republic-of-viet-nam-on-reciprocal-fair-and-balanced-trade/",
+   "d": "2026-12-14T20:56:23Z",
+   "src": "The White House",
+   "note": "",
+   "feed": "Bills, summits and agreements"
+  },
   {
    "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
    "kind": "Signed into law",
@@ -17,7 +28,7 @@
    "d": "2026-12-12T17:51:38Z",
    "src": "The White House",
    "note": "",
-   "feed": "Bills signed and vetoes"
+   "feed": "Bills, summits and agreements"
   },
   {
    "id": "wh:https://www.whitehouse.gov/presidential-actions/2026/12/presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry/",
@@ -72,7 +83,7 @@
    "d": "2026-12-10T20:26:23Z",
    "src": "The White House",
    "note": "",
-   "feed": "Bills signed and vetoes"
+   "feed": "Bills, summits and agreements"
   },
   {
    "id": "wh:https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime/",
@@ -94,7 +105,7 @@
    "d": "2026-12-09T20:15:56Z",
    "src": "The White House",
    "note": "",
-   "feed": "Bills signed and vetoes"
+   "feed": "Bills, summits and agreements"
   },
   {
    "id": "fr:2026-25444",
@@ -149,7 +160,7 @@
    "d": "2026-12-03T20:09:01Z",
    "src": "The White House",
    "note": "",
-   "feed": "Bills signed and vetoes"
+   "feed": "Bills, summits and agreements"
   },
   {
    "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-2302-h-r-2400-h-r-5254-h-r-7834-and-h-r-8454-signed-into-law/",
@@ -160,7 +171,7 @@
    "d": "2026-12-03T00:10:30Z",
    "src": "The White House",
    "note": "",
-   "feed": "Bills signed and vetoes"
+   "feed": "Bills, summits and agreements"
   },
   {
    "id": "fr:2026-24997",
@@ -226,7 +237,7 @@
    "d": "2026-11-23T23:39:52Z",
    "src": "The White House",
    "note": "",
-   "feed": "Bills signed and vetoes"
+   "feed": "Bills, summits and agreements"
   },
   {
    "id": "fr:2026-24236",
@@ -248,7 +259,7 @@
    "d": "2026-11-21T02:33:50Z",
    "src": "The White House",
    "note": "",
-   "feed": "Bills signed and vetoes"
+   "feed": "Bills, summits and agreements"
   },
   {
    "id": "fr:2026-24499",
@@ -293,6 +304,17 @@
    "src": "Federal Register",
    "note": "Published 2026-11-25",
    "feed": "Federal Register"
+  },
+  {
+   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/11/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-kingdom-of-thailand-on-reciprocal-trade/",
+   "kind": "Joint statement",
+   "n": "",
+   "t": "Joint Statement on an Agreement Between the United States of America and the Kingdom of Thailand on Reciprocal Trade",
+   "u": "https://www.whitehouse.gov/briefings-statements/2026/11/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-kingdom-of-thailand-on-reciprocal-trade/",
+   "d": "2026-11-17T12:43:27Z",
+   "src": "The White House",
+   "note": "",
+   "feed": "Bills, summits and agreements"
   },
   {
    "id": "wh:https://www.whitehouse.gov/presidential-actions/2026/11/nominations-and-withdrawals-sent-to-the-senate-b6a4/",
