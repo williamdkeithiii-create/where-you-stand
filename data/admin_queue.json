@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T21:11:03Z",
+ "updated": "2026-12-14T22:07:33Z",
  "people": 659,
  "feeds": {
   "https://www.cbsnews.com/latest/rss/face-the-nation": "ok",
@@ -10,6 +10,22 @@
   "https://www.whitehouse.gov/releases/feed/": "ok"
  },
  "items": [
+  {
+   "id": "iv:https://www.cbsnews.com/news/trump-would-waive-executive-privilege-howard-lutnick-testimony/",
+   "t": "Trump says he's willing to waive executive privilege for Lutnick",
+   "u": "https://www.cbsnews.com/news/trump-would-waive-executive-privilege-howard-lutnick-testimony/",
+   "d": "2026-12-14T21:59:35Z",
+   "outlet": "CBS News",
+   "who": [
+    "Donald J. Trump",
+    "Howard Lutnick"
+   ],
+   "office": [
+    "President",
+    "Secretary of Commerce"
+   ],
+   "status": "to be checked"
+  },
   {
    "id": "iv:https://www.cbsnews.com/news/lisa-cook-trump-created-committee-no-active-criminal-investigation-federal-reserve/",
    "t": "Trump-created panel says no active criminal probe of Lisa Cook",
