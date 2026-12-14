@@ -3725,9 +3725,9 @@ const HOME=(()=>{
       return `<button type="button" class="wh-rep${loc?'':' wh-folx'}" data-rep="${esc(o.key)}" data-local="${loc?1:0}">${gb.c}<span class="wh-avw"><span class="av">${avIn(o,80)}</span>${lawBadge(o)}</span><b>${esc(o.name)}</b><em>${o.chamber==='S'?'Senator · '+esc(o.st):'House · '+esc(distLabel(o.g))}${p?' · '+esc(PARTY[p]||p):''}${clsOf(o)?'<br>'+esc(clsTxt(o)):''}</em>${loc?'':'<span class="wh-folt">★ Following</span>'}${GONE[o.key]?`<span class="wh-gone">${esc(GONE[o.key].t)}</span>`:''}${gb.d}${s?`<span class="wh-chip ${s.cls}">${esc(s.t)}</span>`:''}${m!=null?`<span class="wh-miss">Missed ${m}% of votes</span>`:''}</button>`; }
   const GORD={A:0,B:1,C:2,D:3,F:4};
   function scopeBar(){ const b=(k,t)=>`<button type="button" data-scope="${k}" aria-pressed="${SCOPE===k}">${t}</button>`; return `<div class="wh-scope" role="group" aria-label="Show">${b('local','Local')}${b('state','State')}${b('national','National')}</div>`; }
-  function stateHTML(){ const P=ME.P; const ab=SCST||P.st||'CA'; const L=CONGO.filter(o=>o.st===ab).sort((a,b)=>(a.chamber==='S'?0:1)-(b.chamber==='S'?0:1)||String(a.g||'').localeCompare(String(b.g||'')));
-    const opts=Object.keys(STN).map(a=>`<option value="${a}"${a===ab?' selected':''}>${esc(STN[a])}</option>`).join('');
-    return {t:STN[ab]||ab, bar:`<label class="wh-pick"><select data-scst aria-label="State">${opts}</select></label>`, cards:govHTML(ab)+L.map(o=>card(o,true)).join(''), n:L.length}; }
+  function stateHTML(){ const P=ME.P; const SL={...STN,DC:'District of Columbia'}; const ab=SCST||P.st||'CA'; const L=CONGO.filter(o=>o.st===ab).sort((a,b)=>(a.chamber==='S'?0:1)-(b.chamber==='S'?0:1)||String(a.g||'').localeCompare(String(b.g||'')));
+    const opts=Object.keys(SL).sort((a,b)=>SL[a].localeCompare(SL[b])).map(a=>`<option value="${a}"${a===ab?' selected':''}>${esc(SL[a])}</option>`).join('');
+    return {t:SL[ab]||ab, bar:`<label class="wh-pick"><select data-scst aria-label="State">${opts}</select></label>`, cards:govHTML(ab)+L.map(o=>card(o,true)).join(''), n:L.length}; }
   function natHTML(){ const L=CONGO.filter(o=>o.chamber===NCH&&!(NCH==='H'&&DELEG.has(o.st))).map(o=>({o,R:recGrade(o)}));
     L.sort((a,b)=>((a.R?GORD[a.R.g]:9)-(b.R?GORD[b.R.g]:9))||((b.R?b.R.pct:0)-(a.R?a.R.pct:0))||a.o.name.localeCompare(b.o.name));
     const sh=L.slice(0,NMORE).map(x=>card(x.o,true)).join('');
@@ -4717,6 +4717,14 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
    +'#wysAdmin .ad-sh{min-height:44px;padding:0 14px;border-radius:22px;border:1px solid currentColor;background:transparent;color:inherit;cursor:pointer;font-size:13px}'
    +'#wysAdmin #adFb label{display:block;margin:0 0 10px;font-size:14px}#wysAdmin #adFb textarea{display:block;box-sizing:border-box;width:100%;min-height:64px;margin-top:6px;padding:8px;font:inherit;font-size:16px;color:inherit;background:transparent;border:1px solid currentColor;border-radius:8px}';
   css.textContent+='#wysAdmin[hidden]{display:none!important}#wysAdminBar{box-sizing:border-box;max-width:var(--wh-w,1100px);margin:8px auto 12px}'
+    +'#wysAdminBar{position:sticky;top:0;z-index:850;background:var(--bg,#f4f2ec);box-shadow:0 6px 14px rgba(20,24,31,.08);border-radius:0 0 14px 14px}'
+    +'#wysAdminBar .ab-ctl{display:flex;gap:6px;align-items:center;padding:6px 12px 0;flex-wrap:wrap}#wysAdminBar .ab-f,#wysAdminBar .ab-p{font:inherit;font-size:12.5px;font-weight:800;min-height:32px;padding:4px 12px;border-radius:999px;border:1px solid var(--line2,#d9d4c8);background:transparent;color:var(--ink);cursor:pointer}#wysAdminBar .ab-f[aria-pressed=true]{background:var(--accent,#2fe0a0);color:#0b0f17;border-color:var(--accent,#2fe0a0)}#wysAdminBar .ab-p{margin-left:auto;min-width:40px}'
+    +'#wysAdminBar .cg-tm:hover .cg-tr2,#wysAdminBar .cg-tm:focus-within .cg-tr2,#wysAdminBar .cg-tm.ab-held .cg-tr2{animation-play-state:paused}#wysAdminBar .cg-tm.ab-held{overflow-x:auto;-webkit-overflow-scrolling:touch}'
+    +'#wysAdminBar .ab-i.on{outline:2px solid var(--accent,#2fe0a0);outline-offset:1px}#wysAdminBar .ab-ig{font-style:normal;font-weight:900;font-size:11px;color:#fff;border-radius:999px;padding:1px 7px;align-self:center}'
+    +'#wysAdminBar .ab-card{margin:4px 12px 10px;padding:12px 14px;border-radius:14px;background:#fff;color:#14181f;border:1px solid #e6e2d8;box-shadow:0 10px 24px rgba(20,24,31,.12);max-height:50vh;overflow:auto}#wysAdminBar .ab-card[hidden]{display:none}'
+    +'#wysAdminBar .ab-ch{display:flex;align-items:baseline;gap:8px}#wysAdminBar .ab-ch b{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#2a6f55}#wysAdminBar .ab-ch em{font-style:normal;font-size:12px;color:#6b7280;flex:1}#wysAdminBar .ab-x{font:inherit;font-size:22px;line-height:1;border:0;background:none;cursor:pointer;color:#6b7280;min-width:36px;min-height:36px}'
+    +'#wysAdminBar .ab-card p{margin:6px 0 8px;font-size:15px;line-height:1.45}#wysAdminBar .ab-cg{display:flex;align-items:center;gap:8px;font-size:13px;color:#3a4250;margin-top:4px}#wysAdminBar .ab-cg span{color:#fff;font-weight:900;font-size:18px;border-radius:999px;width:34px;height:34px;display:inline-flex;align-items:center;justify-content:center}'
+    +'#wysAdminBar .ab-cl{display:flex;gap:10px;flex-wrap:wrap;align-items:center}#wysAdminBar .ab-cl a{font-weight:800;color:#2a6f55;font-size:14px}#wysAdminBar .ab-all{font:inherit;font-size:13px;font-weight:800;border:0;border-radius:999px;background:#14181f;color:#fff;padding:7px 14px;cursor:pointer;margin-left:auto}'
    +'#wysAdminBar .ab-top{display:flex;align-items:center;gap:10px;width:100%;min-height:44px;padding:6px 12px;background:none;border:0;border-bottom:1px solid var(--line);color:var(--ink);font:inherit;text-align:left;cursor:pointer}'
    +'#wysAdminBar .ab-t{flex:1;font-weight:800;font-size:14px}#wysAdminBar .ab-more{font-size:12px;color:var(--muted)}'
    +'#wysAdminBar .ab-g{font-weight:800;font-size:15px;line-height:1;padding:5px 10px;border-radius:999px;background:var(--panel2);border:1px solid var(--line2)}'
@@ -4725,7 +4733,8 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
   document.head.appendChild(css);
   var bar=document.createElement('div'); bar.id='wysAdminBar'; bar.className='cg-tick'; bar.setAttribute('role','region'); bar.setAttribute('aria-label','The administration, live');
   bar.innerHTML='<button type="button" class="ab-top" aria-expanded="false" aria-controls="wysAdmin"><span class="cg-live"><i></i>Live</span><span class="ab-t">The administration</span><span class="ab-g" id="abG">…</span><span class="ab-more">Details</span></button>'
-    +'<div class="cg-tm" id="abTm"><div class="cg-tr2" id="abRun"><span class="note" style="padding:8px">Loading…</span></div></div>';
+    +'<div class="ab-ctl" role="group" aria-label="Ticker controls"><button type="button" class="ab-f" data-abf="all" aria-pressed="true">All</button><button type="button" class="ab-f" data-abf="Graded" aria-pressed="false">Grades</button><button type="button" class="ab-f" data-abf="act" aria-pressed="false">Actions</button><button type="button" class="ab-p" id="abPause" aria-pressed="false" aria-label="Pause ticker">❚❚</button></div>'
+    +'<div class="cg-tm" id="abTm"><div class="cg-tr2" id="abRun"><span class="note" style="padding:8px">Loading…</span></div></div><div class="ab-card" id="abCard" hidden></div>';
   var sec=document.createElement('section'); sec.id='wysAdmin'; sec.hidden=true; sec.setAttribute('aria-labelledby','ad-h');
   sec.innerHTML='<h2 id="ad-h">The administration</h2><p class="tn-sub">What the sitting administration does, as it posts, and how its promises check out. Same rules for every party.</p><p class="tn-note"><strong>Test version.</strong> Only testers see this section. Tell us what is wrong, unclear or missing.</p><div id="adBox"><p class="tn-note">Loading…</p></div>';
   sec.insertAdjacentHTML('beforeend','<div class="tn-i" id="adFb"><p class="tn-n">Tester notes</p>'
@@ -4743,16 +4752,37 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
   var home=document.getElementById('wysHome'), first=home||wrap.firstChild;
   wrap.insertBefore(bar,first); wrap.insertBefore(sec,first);
   function toggle(){ var open=sec.hidden; sec.hidden=!open; bar.querySelector('.ab-top').setAttribute('aria-expanded',String(open)); bar.querySelector('.ab-more').textContent=open?'Close':'Details'; }
-  bar.addEventListener('click',function(ev){ if(ev.target.closest&&ev.target.closest('.ab-top,.ab-i')) toggle(); });
+  var ABF='all', ABP=false, ABL=[], ABSEL=-1;
+  function setPause(v){ ABP=v; var pb=document.getElementById('abPause'); pb.setAttribute('aria-pressed',String(v)); pb.textContent=v?'▶':'❚❚'; pb.setAttribute('aria-label',v?'Play ticker':'Pause ticker'); document.getElementById('abTm').classList.toggle('ab-held',v); }
+  function showCard(k){ var c=document.getElementById('abCard'); var i=ABL[k]; if(!i||ABSEL===k){ ABSEL=-1; c.hidden=true; [].forEach.call(bar.querySelectorAll('.ab-i.on'),function(x){x.classList.remove('on');}); return; }
+    ABSEL=k; setPause(true); [].forEach.call(bar.querySelectorAll('.ab-i'),function(x){ x.classList.toggle('on',+x.dataset.k===k); });
+    var links=(i.links||[]).filter(function(l){ return ok(l[1]); }).map(function(l){ return '<a href="'+e(l[1])+'" target="_blank" rel="noopener">'+e(l[0])+' ↗</a>'; }).join('');
+    c.innerHTML='<div class="ab-ch"><b>'+e(i.kind)+'</b><em>'+e(when(i.d))+(i.src?' · '+e(i.src):'')+'</em><button type="button" class="ab-x" aria-label="Close">×</button></div>'+(i.g?'<div class="ab-cg"><span style="background:'+gc(i.g)+'">'+e(i.g)+'</span>'+e(i.gt||'')+'</div>':'')+'<p>'+e(i.full||i.t)+'</p><div class="ab-cl">'+links+'<button type="button" class="ab-all">'+(i.kind==='Graded'?'See how it was graded':'See all actions')+'</button></div>';
+    c.hidden=false; }
+  bar.addEventListener('click',function(ev){ var t=ev.target.closest?ev.target:null; if(!t) return;
+    var f=t.closest('[data-abf]'); if(f){ ABF=f.dataset.abf; [].forEach.call(bar.querySelectorAll('[data-abf]'),function(x){ x.setAttribute('aria-pressed',String(x===f)); }); ABSEL=-1; document.getElementById('abCard').hidden=true; setPause(false); barRender(); return; }
+    if(t.closest('#abPause')){ setPause(!ABP); return; }
+    if(t.closest('.ab-x')){ showCard(ABSEL); return; }
+    if(t.closest('.ab-all')){ if(sec.hidden) toggle(); sec.scrollIntoView({behavior:'smooth'}); return; }
+    var it=t.closest('.ab-i'); if(it){ showCard(+it.dataset.k); return; }
+    if(t.closest('.ab-top')) toggle(); });
+  bar.addEventListener('keydown',function(ev){ if(ev.key==='Escape'&&ABSEL>=0) showCard(ABSEL); });
+  document.getElementById('abTm').addEventListener('touchstart',function(){ if(!ABP) setPause(true); },{passive:true});
+
   function barRender(){
     var g=document.getElementById('abG'), run=document.getElementById('abRun'), tm=document.getElementById('abTm');
     if(T&&T.new_administration){ g.textContent='Grade coming'; g.style.color=''; }
     else { try{ var s=score(A.president.promises); g.textContent=s?s.grade:'–'; g.style.color=s?gc(s.grade):''; g.title=s?'Said vs. Done: '+s.pct+' of 100':''; }catch(_){ g.textContent='–'; } }
     if(!T||!T.items||!T.items.length){ run.innerHTML='<span class="note" style="padding:8px">The ticker could not load. Try again in a minute.</span>'; tm.classList.add('still'); return; }
-    var G=[]; try{ people().forEach(function(p){ var i=p.list[0]; if(i.status==='published') G.push({kind:'Graded',t:p.name+' · '+(p.s?p.s.grade+' ('+p.s.pct+')':'Not enough record yet')+' · '+i.outlet+(i.show?' '+i.show:''),d:i.date}); }); }catch(_){}
-    var L=G.slice(0,15).concat(T.items.slice(0,40)), still=(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)||L.length<5;
-    function it(i,d){ return '<button type="button" class="ab-i'+(d?' ab-dup" aria-hidden="true" tabindex="-1"':'"')+'><b>'+e(i.kind)+'</b><span>'+e(i.t)+'</span><em>'+e(when(i.d))+'</em></button>'; }
-    run.innerHTML=L.map(function(i){ return it(i,0); }).join('')+(still?'':L.map(function(i){ return it(i,1); }).join(''));
+    var G=[]; try{ people().forEach(function(p){ var i=p.list[0]; if(i.status==='published') G.push({kind:'Graded',t:p.name+' · '+(p.s?p.s.grade+' ('+p.s.pct+')':'Not enough record yet')+' · '+i.outlet+(i.show?' '+i.show:''),d:i.date,src:i.outlet+(i.show?' · '+i.show:''),
+      g:p.s?p.s.grade:'', gt:p.s?' '+p.s.pct+' of 100 on '+p.s.n+' checked statements':'', full:p.name+(p.role?', '+p.role:'')+'. '+(p.s?'Said vs. Done interview grade: '+p.s.grade+'.':'Not enough record yet for a grade ('+p.n+' of 5 checked statements).')+' Graded from '+p.list.filter(function(x){return x.status==='published';}).length+' interview(s), latest on '+i.outlet+(i.show?' '+i.show:'')+'.',
+      links:[['Transcript',i.transcript_url],['Video',i.video_url]]}); }); }catch(_){}
+    var AC=T.items.slice(0,40).map(function(i){ return {kind:i.kind,t:i.t,d:i.d,src:i.src,full:i.t+(i.related?' Related to promise '+i.related.join(', ')+'; being checked, and the grade changes only after review.':''),links:[['Official source',i.u]]}; });
+    var L=ABF==='Graded'?G:ABF==='act'?AC:G.slice(0,15).concat(AC); ABL=L; ABSEL=-1;
+    var still=(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)||L.length<5;
+    if(!L.length){ run.innerHTML='<span class="note" style="padding:8px">'+(ABF==='Graded'?'No interview grades yet.':'Nothing yet.')+'</span>'; tm.classList.add('still'); return; }
+    function it(i,k,d){ return '<button type="button" class="ab-i'+(d?' ab-dup" aria-hidden="true" tabindex="-1"':'"')+' data-k="'+k+'"><b>'+e(i.kind)+'</b>'+(i.g?'<i class="ab-ig" style="background:'+gc(i.g)+'">'+e(i.g)+'</i>':'')+'<span>'+e(i.t)+'</span><em>'+e(when(i.d))+'</em></button>'; }
+    run.innerHTML=L.map(function(i,k){ return it(i,k,0); }).join('')+(still?'':L.map(function(i,k){ return it(i,k,1); }).join(''));
     run.style.animationDuration=Math.max(40,L.length*5)+'s'; tm.classList.toggle('still',still);
   }
   var box=document.getElementById('adBox');
@@ -4763,7 +4793,7 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
   var PTS={'Kept':1,'Blocked':1,'Partly kept':.5,'Broken':0,'No action found':0,'Matches the record':1,'Partly matches':.5,'Does not match the record':0,'No record found':0};
   function letter(p){ return p>=90?'A':p>=80?'B':p>=70?'C':p>=60?'D':'F'; }
   function score(list){ var t=list.filter(function(x){ return x.rating in PTS; }); if(t.length<5) return null; var s=0; t.forEach(function(x){ s+=PTS[x.rating]; }); var p=Math.round(100*s/t.length); return {pct:p,grade:letter(p),n:t.length}; }
-  function gc(g){ return (typeof GC!=='undefined'&&GC[g])||'inherit'; }
+  function gc(g){ return (typeof GC!=='undefined'&&GC[g])||({A:'#1f9d6b',B:'#5aa832',C:'#d9a400',D:'#e07b24',F:'#d64541'})[g]||'#6b7280'; }
   function ticker(){
     if(!T||!T.items||!T.items.length) return '<p class="tn-note">The ticker could not load. Try again in a minute.</p>';
     var L=T.items.slice(0,40);
