@@ -25,16 +25,33 @@ fs.mkdirSync('test-shots', { recursive: true });
     await p.goto('http://localhost:' + PORT + '/' + (opts.query || ''), { waitUntil: 'load' });
     await p.waitForTimeout(3000); p.errs = errs; return p;
   }
-  const info = p => p.evaluate(() => { const s = document.getElementById('wysAdmin'); const box = document.getElementById('adBox');
-    return { exists: !!s, visible: !!s && s.offsetParent !== null, text: box ? box.textContent.replace(/\s+/g, ' ') : '', grades: [...document.querySelectorAll('#adBox .ad-g')].map(x => x.textContent.trim()),
+  const info = p => p.evaluate(() => { const s = document.getElementById('wysAdmin'); const box = document.getElementById('adBox'); const bar = document.getElementById('wysAdminBar');
+    const probe = document.createElement('div'); probe.style.background = 'var(--panel)'; document.body.appendChild(probe); const panel = getComputedStyle(probe).backgroundColor; probe.remove();
+    const run = document.getElementById('abRun');
+    return { exists: !!s || !!bar, bar: !!bar && bar.offsetParent !== null, barTop: bar ? bar.getBoundingClientRect().top + scrollY : 9999, barH: bar ? bar.getBoundingClientRect().height : 0,
+      barTick: document.querySelectorAll('#abRun .ab-i:not(.ab-dup)').length, barGrade: (document.getElementById('abG') || {}).textContent || '', barText: bar ? bar.textContent.replace(/\s+/g, ' ') : '',
+      panel, barBg: bar ? getComputedStyle(bar).backgroundColor : '', secBg: s ? getComputedStyle(s).backgroundColor : '',
+      visible: !!s && s.offsetParent !== null, text: box ? box.textContent.replace(/\s+/g, ' ') : '', grades: [...document.querySelectorAll('#adBox .ad-g')].map(x => x.textContent.trim()),
       tick: document.querySelectorAll('#adBox .ad-tk a').length, links: box ? [...box.querySelectorAll('a')].map(a => a.href) : [], share: document.querySelectorAll('#adBox .ad-sh').length,
-      anim: (() => { const r = document.querySelector('#adBox .ad-run'); return r ? getComputedStyle(r).animationName : ''; })(),
+      anim: run ? getComputedStyle(run).animationName : '',
       other: [...document.querySelectorAll('#officials .pct, .rc-grade, .wh-my')].map(x => x.textContent.trim()).join('|') }; });
   for (const vp of [{ width: 1280, height: 900 }, { width: 390, height: 844 }]) {
     const w = ' at ' + vp.width;
     let p = await page(vp); let r = await info(p);
-    ok(r.exists && r.visible, 'The administration section shows' + w);
-    ok(r.tick === Math.min(40, T.items.length), `ticker crawl shows ${r.tick} official actions` + w);
+    ok(r.bar && r.barTop < 320, `live bar shows near the top of the front page (${Math.round(r.barTop)}px down)` + w);
+    ok(r.barH > 0 && r.barH < 140, `bar is slim (${Math.round(r.barH)}px tall)` + w);
+    ok(r.barTick === Math.min(40, T.items.length), `bar crawl shows ${r.barTick} official actions` + w);
+    ok(r.barGrade === letter, `bar grade is ${r.barGrade}, rule says ${letter}` + w);
+    ok(r.anim !== 'none' && r.anim !== '', 'bar crawls (' + r.anim + ')' + w);
+    ok(r.barBg === r.panel && r.secBg === r.panel, `bar and details use the app's own panel color (${r.panel}), no hard-coded white` + w);
+    ok(!r.visible, 'details stay closed until tapped' + w);
+    await p.screenshot({ path: `test-shots/admin-bar-${vp.width}.png` });
+    await p.click('#wysAdminBar .ab-top'); await p.waitForTimeout(300); r = await info(p);
+    ok(r.visible && await p.evaluate(() => document.querySelector('#wysAdminBar .ab-top').getAttribute('aria-expanded') === 'true'), 'tapping the bar opens the full list and grade' + w);
+    await p.click('#wysAdminBar .ab-top'); await p.waitForTimeout(200); r = await info(p);
+    ok(!r.visible, 'tapping again closes it' + w);
+    await p.click('#abRun .ab-i'); await p.waitForTimeout(300); r = await info(p);
+    ok(r.visible, 'tapping a headline in the crawl opens the list' + w);
     ok(r.grades[0] === letter, `Said vs. Done letter is ${r.grades[0]}, rule says ${letter} (${pct})` + w);
     ok(r.text.includes(pct + ' of 100'), 'score shows ' + pct + ' of 100' + w);
     const held = A.interviews.filter(i => i.status !== 'published').length;
@@ -45,7 +62,7 @@ fs.mkdirSync('test-shots', { recursive: true });
     ok(r.links.length > 20 && r.links.every(h => h.startsWith('https://')), `all ${r.links.length} links are https` + w);
     ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'no sideways scroll' + w);
     ok(p.errs.length === 0, 'no script errors (' + p.errs.join(' | ') + ')' + w);
-    await p.evaluate(() => document.getElementById('wysAdmin').scrollIntoView());
+    await p.evaluate(() => scrollTo(0, 0));
     await p.screenshot({ path: `test-shots/admin-${vp.width}.png` });
     await p.evaluate(() => document.querySelectorAll('#wysAdmin details').forEach(d => d.open = true));
     await p.screenshot({ path: `test-shots/admin-${vp.width}-open.png`, fullPage: false });
@@ -57,21 +74,21 @@ fs.mkdirSync('test-shots', { recursive: true });
     const otherWith = r.other; await p.close();
     // Only testers see it: no tester flag, no section, every other grade the same
     p = await page(vp, { tester: false }); r = await info(p);
-    ok(!r.exists && r.other === otherWith && p.errs.length === 0, 'visitors who are not testers see no change' + w); await p.close();
+    ok(!r.exists && !r.bar && r.other === otherWith && p.errs.length === 0, 'visitors who are not testers see no change' + w); await p.close();
     p = await page(vp, { tester: false, query: '?tester=wys-test-7k2' }); r = await info(p);
-    ok(r.exists && r.visible && await p.evaluate(() => localStorage.getItem('wysTester') === '1'), 'tester link turns the section on for that device' + w); await p.close();
+    ok(r.bar && await p.evaluate(() => localStorage.getItem('wysTester') === '1'), 'tester link turns the bar on for that device' + w); await p.close();
     p = await page(vp, { query: '?tester=off' }); r = await info(p);
     ok(!r.exists, 'tester=off turns it back off' + w); await p.close();
     // Other grades on the page are the same when this section's files are missing
     p = await page(vp, { files: { 'admin.json': null, 'admin_ticker.json': null, 'admin_moments.json': null } }); r = await info(p);
     ok(r.other === otherWith, 'every other grade on the page unchanged without this section' + w);
-    ok(/could not load/.test(r.text), 'missing files show a message, not a broken page' + w);
+    ok(/could not load/.test(r.text) && /could not load/.test(r.barText), 'missing files show a message in the bar and the list, not a broken page' + w);
     ok(await p.evaluate(() => !!document.getElementById('adFbGo')), 'tester notes still work when files are missing' + w);
     ok(p.errs.length === 0, 'no script errors when files are missing' + w); await p.close();
     p = await page(vp, { files: { 'admin_ticker.json': null } }); r = await info(p);
-    ok(/ticker could not load/.test(r.text) && r.grades[0] === letter, 'missing ticker keeps the grade showing' + w); await p.close();
+    ok(/ticker could not load/.test(r.barText) && r.barGrade === letter && r.grades[0] === letter, 'missing ticker keeps the grade showing' + w); await p.close();
     p = await page(vp, { files: { 'admin_ticker.json': Object.assign({}, T, { new_administration: true }) } }); r = await info(p);
-    ok(/Grade coming/.test(r.text) && !r.grades.length, 'new president shows Grade coming, no old letter' + w); await p.close();
+    ok(/Grade coming/.test(r.text) && /Grade coming/.test(r.barText) && !r.grades.length, 'new president shows Grade coming, no old letter' + w); await p.close();
     p = await page(vp, { reduce: true }); r = await info(p);
     ok(r.anim === 'none', 'reduced motion stops the crawl' + w); await p.close();
   }
