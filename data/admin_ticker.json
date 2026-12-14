@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T23:01:28Z",
+ "updated": "2026-12-14T23:01:08Z",
  "president": "donald-trump",
  "feeds": {
   "Federal Register": "ok",
   "White House actions": "ok",
   "Bills, summits and agreements": "ok",
-  "Senate confirmations": "kept last good items (HTTPError)",
+  "Senate confirmations": "ok",
   "Department actions": "ok",
   "Department statements": "ok"
  },
@@ -246,6 +246,111 @@
    "head_related": [
     "wright:2"
    ]
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/four-defendants-sentenced-total-143-months-prison-and-102m-restitution-roles-feeding-our",
+   "kind": "Statement",
+   "n": "",
+   "t": "Four Defendants Sentenced to Total of 143 Months in Prison and $10.2M in Restitution for Roles in Feeding Our Future Fraud Scheme",
+   "u": "https://www.justice.gov/opa/pr/four-defendants-sentenced-total-143-months-prison-and-102m-restitution-roles-feeding-our",
+   "d": "2026-12-14T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/5-cochran-crips-gang-members-indicted-racketeering-conspiracy-and-7-murders",
+   "kind": "Statement",
+   "n": "",
+   "t": "5 Cochran Crips Gang Members Indicted for Racketeering Conspiracy and 7 Murders",
+   "u": "https://www.justice.gov/opa/pr/5-cochran-crips-gang-members-indicted-racketeering-conspiracy-and-7-murders",
+   "d": "2026-12-14T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/dual-us-and-russian-citizen-indicted-conspiring-violate-sanctions",
+   "kind": "Statement",
+   "n": "",
+   "t": "Dual U.S. and Russian Citizen Indicted for Conspiring to Violate Sanctions",
+   "u": "https://www.justice.gov/opa/pr/dual-us-and-russian-citizen-indicted-conspiring-violate-sanctions",
+   "d": "2026-12-14T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/department-justice-files-case-us-alien-terrorist-removal-court-deport-iraqi-alien-who-led",
+   "kind": "Statement",
+   "n": "",
+   "t": "Department of Justice Files Case in U.S. Alien Terrorist Removal Court to Deport Iraqi Alien Who Led Terrorists to Attack U.S. Forces in Iraq",
+   "u": "https://www.justice.gov/opa/pr/department-justice-files-case-us-alien-terrorist-removal-court-deport-iraqi-alien-who-led",
+   "d": "2026-12-14T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/texas-promoter-and-texas-return-preparer-plead-guilty-operating-illegal-tax-shelter",
+   "kind": "Statement",
+   "n": "",
+   "t": "Texas Promoter and Texas Return Preparer Plead Guilty to Operating an Illegal Tax Shelter",
+   "u": "https://www.justice.gov/opa/pr/texas-promoter-and-texas-return-preparer-plead-guilty-operating-illegal-tax-shelter",
+   "d": "2026-12-14T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/fugitive-physician-extradited-spain-serve-sentence-medicare-fraud-scheme",
+   "kind": "Statement",
+   "n": "",
+   "t": "Fugitive Physician Extradited from Spain to Serve Sentence for Medicare Fraud Scheme",
+   "u": "https://www.justice.gov/opa/pr/fugitive-physician-extradited-spain-serve-sentence-medicare-fraud-scheme",
+   "d": "2026-12-14T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks",
+   "kind": "Statement",
+   "n": "",
+   "t": "U.S. and Foreign Partners Disrupt One of the World’s Largest Ransomware Networks",
+   "u": "https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks",
+   "d": "2026-12-14T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
   },
   {
    "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-390th-birthday-of-the-national-guard/",
@@ -669,6 +774,81 @@
     "rollins"
    ],
    "feed": "Department actions"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/federal-court-appeals-affirms-former-cuban-military-sergeants-fraud-and-money-laundering",
+   "kind": "Statement",
+   "n": "",
+   "t": "Federal Court of Appeals Affirms Former Cuban Military Sergeant’s Fraud and Money Laundering Convictions",
+   "u": "https://www.justice.gov/opa/pr/federal-court-appeals-affirms-former-cuban-military-sergeants-fraud-and-money-laundering",
+   "d": "2026-12-11T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/florida-resident-convicted-fundraising-scam-targeting-donors-2024-presidential-candidates-0",
+   "kind": "Statement",
+   "n": "",
+   "t": "Florida Resident Convicted in Fundraising Scam Targeting Donors to 2024 Presidential Candidates",
+   "u": "https://www.justice.gov/opa/pr/florida-resident-convicted-fundraising-scam-targeting-donors-2024-presidential-candidates-0",
+   "d": "2026-12-11T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/sex-traffickers-massachusetts-and-south-carolina-sentenced-over-decade-prison",
+   "kind": "Statement",
+   "n": "",
+   "t": "Sex Traffickers in Massachusetts and South Carolina Sentenced to Over a Decade in Prison",
+   "u": "https://www.justice.gov/opa/pr/sex-traffickers-massachusetts-and-south-carolina-sentenced-over-decade-prison",
+   "d": "2026-12-11T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/justice-department-supports-greek-orthodox-churchs-religious-discrimination-claims-against",
+   "kind": "Statement",
+   "n": "",
+   "t": "Justice Department Supports Greek Orthodox Church’s Religious Discrimination Claims Against City of Norwalk, Connecticut",
+   "u": "https://www.justice.gov/opa/pr/justice-department-supports-greek-orthodox-churchs-religious-discrimination-claims-against",
+   "d": "2026-12-11T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/florida-man-sentenced-strangling-spouse-two-occasions-and-lying-fbi",
+   "kind": "Statement",
+   "n": "",
+   "t": "Florida Man Sentenced for Strangling Spouse on Two Occasions and Lying to FBI",
+   "u": "https://www.justice.gov/opa/pr/florida-man-sentenced-strangling-spouse-two-occasions-and-lying-fbi",
+   "d": "2026-12-11T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
   },
   {
    "id": "st:https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/united-states-seeks-mexicos-review-alleged-denial-workers-rights-hansuh-automotive-mexico",
@@ -3009,126 +3189,6 @@
    "src": "The White House",
    "note": "",
    "feed": "Bills, summits and agreements"
-  },
-  {
-   "id": "wh:https://www.whitehouse.gov/presidential-actions/2026/11/nominations-and-withdrawals-sent-to-the-senate-b6a4/",
-   "kind": "Nominated",
-   "n": "",
-   "t": "Nominations and Withdrawals Sent to the Senate",
-   "u": "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-and-withdrawals-sent-to-the-senate-b6a4/",
-   "d": "2026-11-10T21:56:49Z",
-   "src": "The White House",
-   "note": "",
-   "feed": "White House actions",
-   "side": "done"
-  },
-  {
-   "id": "fr:2026-23349",
-   "kind": "Determination",
-   "n": "",
-   "t": "Presidential Determination Concerning Wildfire Suppression Activities in the United States",
-   "u": "https://www.federalregister.gov/documents/2026/11/16/2026-23349/presidential-determination-concerning-wildfire-suppression-activities-in-the-united-states",
-   "d": "2026-11-10T12:00:00Z",
-   "src": "Federal Register",
-   "note": "Published 2026-11-16",
-   "feed": "Federal Register",
-   "side": "done"
-  },
-  {
-   "id": "fr:2026-23348",
-   "kind": "Proclamation",
-   "n": "11081",
-   "t": "Veterans Day, 2026",
-   "u": "https://www.federalregister.gov/documents/2026/11/16/2026-23348/veterans-day-2026",
-   "d": "2026-11-10T12:00:00Z",
-   "src": "Federal Register",
-   "note": "Published 2026-11-16",
-   "feed": "Federal Register",
-   "side": "done"
-  },
-  {
-   "id": "fr:2026-23113",
-   "kind": "Proclamation",
-   "n": "11080",
-   "t": "Establishment of the Oval Office National Monument",
-   "u": "https://www.federalregister.gov/documents/2026/11/12/2026-23113/establishment-of-the-oval-office-national-monument",
-   "d": "2026-11-05T12:00:00Z",
-   "src": "Federal Register",
-   "note": "Published 2026-11-12",
-   "feed": "Federal Register",
-   "side": "done"
-  },
-  {
-   "id": "fr:2026-22789",
-   "kind": "Proclamation",
-   "n": "11079",
-   "t": "The American Declaration of Freedom in Space",
-   "u": "https://www.federalregister.gov/documents/2026/11/06/2026-22789/the-american-declaration-of-freedom-in-space",
-   "d": "2026-11-03T12:00:00Z",
-   "src": "Federal Register",
-   "note": "Published 2026-11-06",
-   "feed": "Federal Register",
-   "side": "done"
-  },
-  {
-   "id": "fr:2026-22787",
-   "kind": "Proclamation",
-   "n": "11078",
-   "t": "Anti-Communism Week, 2026",
-   "u": "https://www.federalregister.gov/documents/2026/11/06/2026-22787/anti-communism-week-2026",
-   "d": "2026-11-03T12:00:00Z",
-   "src": "Federal Register",
-   "note": "Published 2026-11-06",
-   "feed": "Federal Register",
-   "side": "done"
-  },
-  {
-   "id": "fr:2026-22688",
-   "kind": "Notice",
-   "n": "",
-   "t": "Continuation of the National Emergency With Respect to the Threat From Securities Investments That Finance Certain Companies of the People's Republic of China",
-   "u": "https://www.federalregister.gov/documents/2026/11/05/2026-22688/continuation-of-the-national-emergency-with-respect-to-the-threat-from-securities-investments-that",
-   "d": "2026-11-03T12:00:00Z",
-   "src": "Federal Register",
-   "note": "Published 2026-11-05",
-   "feed": "Federal Register",
-   "side": "done"
-  },
-  {
-   "id": "fr:2026-22687",
-   "kind": "Notice",
-   "n": "",
-   "t": "Continuation of the National Emergency With Respect to the Situation in Nicaragua",
-   "u": "https://www.federalregister.gov/documents/2026/11/05/2026-22687/continuation-of-the-national-emergency-with-respect-to-the-situation-in-nicaragua",
-   "d": "2026-11-03T12:00:00Z",
-   "src": "Federal Register",
-   "note": "Published 2026-11-05",
-   "feed": "Federal Register",
-   "side": "done"
-  },
-  {
-   "id": "fr:2026-22686",
-   "kind": "Notice",
-   "n": "",
-   "t": "Continuation of the National Emergency With Respect to the Proliferation of Weapons of Mass Destruction",
-   "u": "https://www.federalregister.gov/documents/2026/11/05/2026-22686/continuation-of-the-national-emergency-with-respect-to-the-proliferation-of-weapons-of-mass",
-   "d": "2026-11-03T12:00:00Z",
-   "src": "Federal Register",
-   "note": "Published 2026-11-05",
-   "feed": "Federal Register",
-   "side": "done"
-  },
-  {
-   "id": "fr:2026-22685",
-   "kind": "Notice",
-   "n": "",
-   "t": "Continuation of the National Emergency With Respect to Iran",
-   "u": "https://www.federalregister.gov/documents/2026/11/05/2026-22685/continuation-of-the-national-emergency-with-respect-to-iran",
-   "d": "2026-11-03T12:00:00Z",
-   "src": "Federal Register",
-   "note": "Published 2026-11-05",
-   "feed": "Federal Register",
-   "side": "done"
   }
  ],
  "events": [

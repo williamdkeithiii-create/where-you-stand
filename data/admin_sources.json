@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-14T23:01:26Z",
+ "checked": "2026-12-14T23:01:08Z",
  "counts": {
-  "working": 10,
-  "blocked": 6,
-  "not reachable": 11
+  "working": 11,
+  "blocked": 4,
+  "not reachable": 12
  },
  "sources": [
   {
@@ -44,8 +44,8 @@
    "name": "U.S. Senate confirmations",
    "kind": "done",
    "u": "https://www.senate.gov/legislative/LIS/nominations/NomCivilianConfirmed.xml",
-   "status": "blocked",
-   "why": "HTTP 403, bot check page",
+   "status": "not reachable",
+   "why": "HTTP 200, no feed items",
    "feed": "",
    "tried": [
     "https://www.senate.gov/legislative/LIS/nominations/NomCivilianConfirmed.xml"
@@ -89,9 +89,9 @@
    "kind": "said",
    "u": "https://www.justice.gov/",
    "who": "blanche",
-   "status": "blocked",
-   "why": "HTTP 401",
-   "feed": "",
+   "status": "working",
+   "why": "25 items",
+   "feed": "https://www.justice.gov/news/rss?type=press_release&m=1",
    "tried": [
     "https://www.justice.gov/news/rss?type=press_release&m=1"
    ]

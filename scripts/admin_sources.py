@@ -30,7 +30,7 @@ def fetch(u, timeout=20):
 
 
 def count_items(body):
-    return len(re.findall(r'<item[\s>]', body)) + len(re.findall(r'<entry[\s>]', body))
+    return len(re.findall(r'<item[\s>]', body)) + len(re.findall(r'<entry[\s>]', body)) + len(re.findall(r'<Nomination>', body))
 
 
 def judge(code, body):
