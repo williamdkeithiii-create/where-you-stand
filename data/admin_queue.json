@@ -353,7 +353,8 @@
    "office": [
     "Director, National Economic Council"
    ],
-   "status": "to be checked"
+   "status": "not a full interview",
+   "note": "CBS video of the full Hassett interview; used for the video check. Graded from CBS's own transcript as hassett-cbs-2026-11-29."
   },
   {
    "id": "iv:https://www.cbsnews.com/news/east-potomac-golf-course-trump-storm/",
@@ -396,6 +397,18 @@
    ],
    "status": "to be checked",
    "note": null
+  },
+  {
+   "id": "iv:https://www.cbsnews.com/news/kevin-hassett-national-economic-council-face-the-nation-transcript-11-29-2026/",
+   "t": "Transcript: Kevin Hassett on \"Face the Nation with Margaret Brennan,\" Nov. 29, 2026",
+   "u": "https://www.cbsnews.com/news/kevin-hassett-national-economic-council-face-the-nation-transcript-11-29-2026/",
+   "d": "2026-11-29",
+   "outlet": "CBS News",
+   "who": [
+    "Kevin Hassett"
+   ],
+   "status": "graded",
+   "note": "Published as hassett-cbs-2026-11-29: 13 claims graded, both reviewers agree, video checked."
   }
  ]
 }

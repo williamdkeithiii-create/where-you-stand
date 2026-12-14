@@ -1637,6 +1637,369 @@
     }
    ],
    "quote_check": "All 12 quotes independently confirmed word for word against NBC's transcript; statements 2, 3 and 8 confirmed on NBC's own full-interview captions."
+  },
+  {
+   "id": "hassett-cbs-2026-11-29",
+   "official": "Kevin Hassett",
+   "role": "Director, National Economic Council",
+   "outlet": "CBS News",
+   "show": "Face the Nation",
+   "date": "2026-11-29",
+   "transcript_url": "https://www.cbsnews.com/news/kevin-hassett-national-economic-council-face-the-nation-transcript-11-29-2026/",
+   "video_url": "https://www.cbsnews.com/video/kevin-hassett-says-ai-boom-is-a-much-much-different-situation-than-dotcom-bubble/",
+   "skipped_count": 29,
+   "skipped": [
+    "Justice Department investigations ... very often are sealed until there are indictments: general description",
+    "there were a lot of leaks and false news stories: opinion",
+    "President Trump gathered the entire team and made sure that the board had all the correct information: internal, not a public record",
+    "that was a private sector decision: opinion",
+    "a lot of the information that was given to the board ... the president didn't think was accurate: claim about another person's views, not measurable",
+    "there are a lot of reports that were, I think, incendiary: opinion",
+    "there was an attempt by the team over the weekend to just get all the facts on the table: internal, not a public record",
+    "President Trump wouldn't have urged them to do anything at all if he didn't know the facts: claim about motives",
+    "You don't want the government telling everybody who should be CEO: opinion",
+    "they're the leading company that makes chips that make super intelligence: unmeasurable",
+    "their chip advancements are happening really, really fast: unmeasurable",
+    "it's very, very crucial that we take the lead and keep the lead: opinion",
+    "we have a big lead in super intelligence: unmeasurable",
+    "if we lose that ... all of our systems could become vulnerable: prediction",
+    "Jensen Huang has built this incredible company that has by far the best chips on Earth: opinion",
+    "he's been selling them like crazy to all the top S.I. firms here in the U.S. The vast majority of his chips are going there: repeat of statement 3",
+    "he has a very special skill set that ... the board of Nvidia decided is crucial: opinion",
+    "that's something that's really for the board to comment on: declined question",
+    "the board has decided to reinstate him: repeat of statement 2",
+    "the internet was new: general description",
+    "these super intelligence companies are helping other companies be successful ... more profitable: unmeasurable",
+    "the profits for Anthropic and for OpenAI, they're through the roof: unmeasurable; private companies publish no official profit figures",
+    "it's a much much different situation than it was back when we had the dot-com problem: opinion",
+    "you should always do investigations when you're seeing things that look like they might be partisan patterns: opinion",
+    "It's a thing that's worthy of investigation: opinion",
+    "if you've got a president that you like, then you have a really low number, and then after the election, you revise it up: claim about motives",
+    "you need to go back and look at the revision histories ... a worthy investigation: opinion",
+    "Oh, of course it has / Yes: repeat of statement 9",
+    "whatever inflation is, when you have growth that high, it's a suggestion that president policies are making Americans' lives better off: claim about causes"
+   ],
+   "status": "published",
+   "checked": "2026-12-14",
+   "statements": [
+    {
+     "n": 1,
+     "kind": "claim",
+     "quote": "over a year and a half ago, Secretary Howard Lutnick discovered that there was something going on that required Justice Department investigation",
+     "rating": "Partly matches",
+     "why": "A Nov. 17, 2026 Commerce-Justice statement says Commerce opened its Megaspeed export case in 2024, before Lutnick took office on Feb. 21, 2025, and that under him Commerce sought Nvidia records in May 2025, about 18 months before the interview, with Justice now working the case.",
+     "sources": [
+      {
+       "t": "Joint Statement from Department of Commerce and Department of Justice on Megaspeed Investigation",
+       "u": "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
+       "d": "2026-11-17"
+      },
+      {
+       "t": "Remarks at a Swearing-in Ceremony for Howard W. Lutnick as Secretary of Commerce (DCPD-202500291)",
+       "u": "https://www.govinfo.gov/app/details/DCPD-202500291/",
+       "d": "2025-02-21"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true,
+     "video_note": "CBS's video captions read 'required a Justice Department investigation'; the transcript omits 'a'."
+    },
+    {
+     "n": 2,
+     "kind": "claim",
+     "quote": "the board decided after getting the correct intelligence that they were going to hire him back",
+     "rating": "Matches the record",
+     "why": "Nvidia's Nov. 23, 2026 filing says the board voted unanimously to reinstate Huang after receiving input from senior levels of the U.S. government.",
+     "sources": [
+      {
+       "t": "NVIDIA 8-K Ex. 99.1: NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
+       "u": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm",
+       "d": "2026-11-23"
+      },
+      {
+       "t": "NVIDIA Form 10-Q, quarter ended Oct. 25, 2026",
+       "u": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+       "d": "2026-12-09"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 3,
+     "kind": "claim",
+     "quote": "almost all the chips that they're selling are being sold to the big data centers in the U.S.",
+     "rating": "Partly matches",
+     "why": "Nvidia's 10-Q shows Data Center revenue was 93% of the quarter's $115.8 billion, but customers headquartered in the U.S. accounted for $72.9 billion (63%), and the filing says end customers and shipping locations may differ.",
+     "sources": [
+      {
+       "t": "NVIDIA Form 10-Q, quarter ended Oct. 25, 2026",
+       "u": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+       "d": "2026-12-09"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 4,
+     "kind": "claim",
+     "quote": "President Trump and I traveled to China to discuss this matter with President Xi just a little more than a week ago",
+     "rating": "Matches the record",
+     "why": "White House and Chinese government records show Trump met Xi in Shenzhen on Nov. 18-19, 2026, 10 to 11 days before the interview, and China's readout says the leaders discussed cooperation in super intelligence; no official record found shows who else attended.",
+     "sources": [
+      {
+       "t": "White House gallery: President Donald J. Trump Visits China, November 18-19, 2026",
+       "u": "https://www.whitehouse.gov/gallery/president-donald-j-trump-visits-china-november-18-19-2026/",
+       "d": "2026-11-19"
+      },
+      {
+       "t": "PRC Ministry of Foreign Affairs: President Xi Jinping Meets with U.S. President Donald J. Trump",
+       "u": "https://www.mfa.gov.cn/eng/wjb/zzjg_663340/bmdyzs_664814/xwlb_664816/202611/t20261119_12063139.html",
+       "d": "2026-11-19"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true,
+     "settled": "Reviewers first differed; settled on Dec. 14, 2026 after re-opening the sources together."
+    },
+    {
+     "n": 5,
+     "kind": "claim",
+     "quote": "he has said that he's in counseling",
+     "rating": "No record found",
+     "why": "No statement by Huang or Nvidia in its newsroom or SEC filings says he is in counseling.",
+     "sources": [
+      {
+       "t": "NVIDIA: A Message to Our Company",
+       "u": "https://nvidianews.nvidia.com/news/a-message-to-our-company",
+       "d": "2026-11"
+      },
+      {
+       "t": "NVIDIA: Statement From NVIDIA Board of Directors",
+       "u": "https://nvidianews.nvidia.com/news/statement-from-nvidia-board-of-directors",
+       "d": "2026-11"
+      },
+      {
+       "t": "NVIDIA 8-K Ex. 99.1: NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
+       "u": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm",
+       "d": "2026-11-23"
+      },
+      {
+       "t": "NVIDIA Form 10-Q, quarter ended Oct. 25, 2026",
+       "u": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+       "d": "2026-12-09"
+      }
+     ],
+     "second": "No record found",
+     "agree": true,
+     "searched": [
+      "nvidianews.nvidia.com newsroom: 'A Message to Our Company' and 'Statement From NVIDIA Board of Directors' (Nov. 2026)",
+      "Nvidia SEC filings Nov. 1-Dec. 14, 2026 on sec.gov (8-K of Nov. 23 and 10-Q for the quarter ended Oct. 25, 2026), including SEC full-text search for 'counseling' and 'therapy'"
+     ]
+    },
+    {
+     "n": 6,
+     "kind": "claim",
+     "quote": "there are all these companies like Pets.com that had insanely high valuations, but they weren't making any money",
+     "rating": "Matches the record",
+     "why": "Pets.com's filed annual report shows net losses of $61.8 million in 1999 and $94.5 million in 2000; the valuation wording is not graded.",
+     "sources": [
+      {
+       "t": "IPET Holdings (formerly Pets.com) Form 10-K/A, fiscal 2000",
+       "u": "https://www.sec.gov/Archives/edgar/data/1100683/000089161802003177/f82778ae10vkza.htm",
+       "d": "2002"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 7,
+     "kind": "claim",
+     "quote": "Even Amazon wasn't making money back then.",
+     "rating": "Matches the record",
+     "why": "Amazon's 10-K reports net losses of $720 million in 1999, $1.4 billion in 2000 and $567 million in 2001.",
+     "sources": [
+      {
+       "t": "Amazon.com Form 10-K405, fiscal 2001",
+       "u": "https://www.sec.gov/Archives/edgar/data/1018724/000103221002000059/d10k405.htm",
+       "d": "2002-01"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 8,
+     "kind": "claim",
+     "quote": "after President Trump took office, the jobs numbers for President Biden were revised down by a couple million",
+     "rating": "Partly matches",
+     "why": "BLS benchmark revisions released after Jan. 20, 2025 lowered payroll levels from the Biden years, cutting the December 2024 level by 610,000 (Feb. 2025) and the January 2025 level by a further 785,000 (Feb. 2026), about 1.2 to 1.4 million in all rather than about 2 million.",
+     "sources": [
+      {
+       "t": "BLS CES National Benchmark Article, March 2024 benchmarks",
+       "u": "https://www.bls.gov/ces/publications/benchmark/ces-benchmark-revision-2024.pdf",
+       "d": "2025-02-07"
+      },
+      {
+       "t": "BLS CES National Benchmark Article, March 2025 benchmarks",
+       "u": "https://www.bls.gov/ces/publications/benchmark/ces-benchmark-revision-2025.pdf",
+       "d": "2026-02-11"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 9,
+     "kind": "claim",
+     "quote": "first inflation has come way down",
+     "rating": "Does not match the record",
+     "why": "BEA's Nov. 25, 2026 release puts 12-month PCE inflation at 3.8% for October 2026, up from 2.5% for January 2025 as first published and up from 3.4% in August and 3.6% in September 2026.",
+     "sources": [
+      {
+       "t": "BEA Personal Income and Outlays, October 2026",
+       "u": "https://www.bea.gov/sites/default/files/2026-11/pi1026.pdf",
+       "d": "2026-11-25"
+      },
+      {
+       "t": "BEA Personal Income and Outlays, September 2026",
+       "u": "https://www.bea.gov/sites/default/files/2026-10/pi0926.pdf",
+       "d": "2026-10-29"
+      },
+      {
+       "t": "BEA Personal Income and Outlays, August 2026",
+       "u": "https://bea.gov/sites/default/files/2026-09/pi0826.pdf",
+       "d": "2026-09-30"
+      },
+      {
+       "t": "BEA Personal Income and Outlays, January 2025",
+       "u": "https://www.bea.gov/sites/default/files/2025-02/pi0125_0.pdf",
+       "d": "2025-02-28"
+      },
+      {
+       "t": "BEA NIPA monthly data file (as of Nov. 25, 2026)",
+       "u": "https://apps.bea.gov/national/Release/TXT/NipaDataM.txt",
+       "d": "2026-11-25"
+      }
+     ],
+     "second": "Does not match the record",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 10,
+     "kind": "claim",
+     "quote": "if you look at the core, it's been coming down",
+     "rating": "Partly matches",
+     "why": "Twelve-month core PCE inflation rose from 3.0% in August to 3.1% in September and 3.3% in October 2026, while the quarterly annual rate of core PCE inflation fell from 3.9% in the first quarter to 3.3% in the second and 2.5% in the third.",
+     "sources": [
+      {
+       "t": "BEA Personal Income and Outlays, October 2026",
+       "u": "https://www.bea.gov/sites/default/files/2026-11/pi1026.pdf",
+       "d": "2026-11-25"
+      },
+      {
+       "t": "BEA Personal Income and Outlays, September 2026",
+       "u": "https://www.bea.gov/sites/default/files/2026-10/pi0926.pdf",
+       "d": "2026-10-29"
+      },
+      {
+       "t": "BEA Personal Income and Outlays, August 2026",
+       "u": "https://bea.gov/sites/default/files/2026-09/pi0826.pdf",
+       "d": "2026-09-30"
+      },
+      {
+       "t": "BEA GDP (Second Estimate) and Corporate Profits, 3rd Quarter 2026",
+       "u": "https://www.bea.gov/sites/default/files/2026-11/gdp3q26-2nd.pdf",
+       "d": "2026-11-25"
+      },
+      {
+       "t": "BEA NIPA quarterly data file (as of Nov. 25, 2026)",
+       "u": "https://apps.bea.gov/national/Release/TXT/NipaDataQ.txt",
+       "d": "2026-11-25"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "settled": "Reviewers first differed; settled on Dec. 14, 2026 after re-opening the sources together.",
+     "video_checked": true
+    },
+    {
+     "n": 11,
+     "kind": "claim",
+     "quote": "there were three numbers before this that were a little bit higher, but then they've come down again",
+     "rating": "Partly matches",
+     "why": "The quarterly annual rate of PCE inflation fell to 2.1% in the third quarter of 2026 after three higher quarters (2.7%, 4.2% and 5.0%), but October's 12-month rate of 3.8% was above each of the three months before it (3.4%, 3.5% and 3.7%).",
+     "sources": [
+      {
+       "t": "BEA GDP (Second Estimate) and Corporate Profits, 3rd Quarter 2026",
+       "u": "https://www.bea.gov/sites/default/files/2026-11/gdp3q26-2nd.pdf",
+       "d": "2026-11-25"
+      },
+      {
+       "t": "BEA Personal Income and Outlays, October 2026",
+       "u": "https://www.bea.gov/sites/default/files/2026-11/pi1026.pdf",
+       "d": "2026-11-25"
+      },
+      {
+       "t": "BEA NIPA quarterly data file (as of Nov. 25, 2026)",
+       "u": "https://apps.bea.gov/national/Release/TXT/NipaDataQ.txt",
+       "d": "2026-11-25"
+      },
+      {
+       "t": "BEA NIPA monthly data file (as of Nov. 25, 2026)",
+       "u": "https://apps.bea.gov/national/Release/TXT/NipaDataM.txt",
+       "d": "2026-11-25"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "settled": "Reviewers first differed; settled on Dec. 14, 2026 after re-opening the sources together.",
+     "video_checked": true
+    },
+    {
+     "n": 12,
+     "kind": "claim",
+     "quote": "real incomes are higher. That's the most important thing. So, incomes are growing faster than inflation.",
+     "rating": "Matches the record",
+     "why": "BEA data released Nov. 25, 2026 show real disposable personal income up 1.6% from October 2025 to October 2026, meaning income grew faster than PCE prices.",
+     "sources": [
+      {
+       "t": "BEA Personal Income and Outlays, October 2026",
+       "u": "https://www.bea.gov/sites/default/files/2026-11/pi1026.pdf",
+       "d": "2026-11-25"
+      },
+      {
+       "t": "BEA NIPA monthly data file (as of Nov. 25, 2026)",
+       "u": "https://apps.bea.gov/national/Release/TXT/NipaDataM.txt",
+       "d": "2026-11-25"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 13,
+     "kind": "claim",
+     "quote": "we have 4.3% GDP growth, you just mentioned it. That's after adjusting for inflation.",
+     "rating": "Matches the record",
+     "why": "BEA's second estimate, released Nov. 25, 2026, puts real (inflation-adjusted) GDP growth at an annual rate of 4.3% in the third quarter of 2026.",
+     "sources": [
+      {
+       "t": "BEA GDP (Second Estimate) and Corporate Profits, 3rd Quarter 2026",
+       "u": "https://www.bea.gov/sites/default/files/2026-11/gdp3q26-2nd.pdf",
+       "d": "2026-11-25"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    }
+   ]
   }
  ],
  "roster": [
