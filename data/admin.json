@@ -350,10 +350,52 @@
    "show": "This Week",
    "date": "2026-12-13",
    "transcript_url": "https://abcnews.com/Politics/week-transcript-12-13-26-rep-jamie-raskin/story?id=138876731",
-   "video_url": "https://abcnews.com/video/138884240/",
+   "video_url": "https://www.youtube.com/watch?v=w0Kn0v8vZ2I",
    "statements": [
     {
      "n": 1,
+     "kind": "claim",
+     "quote": "They let Korean companies build up massive capacity production in China.",
+     "rating": "Matches the record",
+     "why": "Commerce says the Biden administration expanded the Validated End-User program in 2023 so foreign-owned chip plants in China could get U.S. equipment without a license, and a 2025 rule removed Samsung's and SK hynix's China plants from it; 'massive' is not graded.",
+     "sources": [
+      {
+       "t": "BIS press release: Department of Commerce Closes Export Controls Loophole for Foreign-Owned Semiconductor Fabs in China",
+       "u": "https://www.bis.gov/press-release/department-commerce-closes-export-controls-loophole-foreign-owned-semiconductor-fabs-china",
+       "d": "2025-08-29"
+      },
+      {
+       "t": "Federal Register 90 FR 42321, Revocation of Validated End-User Authorizations in the People's Republic of China (doc. 2025-16735)",
+       "u": "https://www.govinfo.gov/content/pkg/FR-2025-09-02/html/2025-16735.htm",
+       "d": "2025-09-02"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 2,
+     "kind": "claim",
+     "quote": "They've had massive fines.",
+     "rating": "Matches the record",
+     "why": "BIS announced a penalty of about $252 million against Applied Materials in February 2026 and a $36 million penalty against Bosch in June 2026; 'massive' is not graded.",
+     "sources": [
+      {
+       "t": "BIS press release: Applied Materials to Pay $252 Million Penalty to BIS",
+       "u": "https://www.bis.gov/press-release/applied-materials-pay-252-million-penalty-bis-illegally-exporting-semiconductor-manufacturing-equipment",
+       "d": "2026-02-12"
+      },
+      {
+       "t": "BIS press release: Robert Bosch GmbH (Bosch) To Pay $36 Million Penalty to BIS",
+       "u": "https://www.bis.gov/press-release/robert-bosch-gmbh-bosch-pay-36-million-penalty-bis-violations-pertaining-shipments-huawei",
+       "d": "2026-06-17"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 3,
      "quote": "The Biden people kept what they did and really in the in the last minute, in January 2025, put out a proposed rule",
      "kind": "claim",
      "rating": "Partly matches",
@@ -366,10 +408,12 @@
       }
      ],
      "second": "Partly matches",
-     "agree": true
+     "agree": true,
+     "video_checked": true,
+     "video_note": "Exact words confirmed in ABC News full broadcast on its own YouTube channel (w0Kn0v8vZ2I), Greer segment 26:30-33:59."
     },
     {
-     "n": 2,
+     "n": 4,
      "quote": "now the Commerce Department has replaced it",
      "kind": "claim",
      "rating": "Matches the record",
@@ -390,7 +434,23 @@
      "agree": true
     },
     {
-     "n": 3,
+     "n": 5,
+     "kind": "claim",
+     "quote": "we've gone ahead with these rules with respect to smuggling and remote access for the crown jewels of our A.I. stack.",
+     "rating": "Matches the record",
+     "why": "A Commerce rule published Nov. 19, 2026 sets license rules for remote access to advanced chips and adds license requirements for five countries it names as diversion risks.",
+     "sources": [
+      {
+       "t": "Federal Register 91 FR 74970, Addressing Remote Access to Advanced Semiconductors (doc. 2026-23529)",
+       "u": "https://www.federalregister.gov/api/v1/documents/2026-23529.json",
+       "d": "2026-11-19"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 6,
      "quote": "We're in a manufacturing expansion for the past 11 months.",
      "kind": "claim",
      "rating": "Matches the record",
@@ -403,10 +463,11 @@
       }
      ],
      "second": "Matches the record",
-     "agree": true
+     "agree": false,
+     "second_note": "Second reviewer could not open the publisher's own release this run (ISM login page / BLS refused download); rating to be confirmed."
     },
     {
-     "n": 4,
+     "n": 7,
      "quote": "We've gained 117,000 manufacturing jobs.",
      "kind": "claim",
      "rating": "Matches the record",
@@ -419,10 +480,11 @@
       }
      ],
      "second": "Matches the record",
-     "agree": true
+     "agree": false,
+     "second_note": "Second reviewer could not open the publisher's own release this run (ISM login page / BLS refused download); rating to be confirmed."
     },
     {
-     "n": 5,
+     "n": 8,
      "quote": "We've cut down our agricultural goods deficit.",
      "kind": "claim",
      "rating": "Matches the record",
@@ -438,28 +500,60 @@
      "agree": true
     },
     {
-     "n": 6,
+     "n": 9,
      "quote": "We're now in good surplus as of the month of October.",
      "kind": "claim",
-     "rating": "Can't be checked yet",
-     "why": "The official October 2026 farm trade figure (USDA ERS monthly data, due Dec. 10) could not be opened today, and the BEA October trade release gives no farm trade balance; not counted until a reviewer reads it.",
+     "rating": "Matches the record",
+     "why": "USDA ERS monthly data released Dec. 10, 2026 show an October 2026 farm trade surplus of about $277 million (exports $18.32 billion, imports $18.05 billion); 'good' is not graded.",
      "sources": [
       {
-       "t": "USDA ERS, U.S. Agricultural Trade Data Update (page showed last update 11/6/2026, next 12/10/2026)",
-       "u": "https://ers.usda.gov/data-products/foreign-agricultural-trade-of-the-united-states-fatus/us-agricultural-trade-data-update",
-       "d": "2026-11-06"
+       "t": "USDA ERS, Foreign Agricultural Trade of the United States, all data (CSV): monthly trade balance, October 2026",
+       "u": "https://www.ers.usda.gov/media/5029/csv-comma-separated-values-format-of-all-data.csv?v=52399",
+       "d": "2026-12-10"
       },
       {
-       "t": "BEA, U.S. International Trade in Goods and Services, October 2026",
-       "u": "https://bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
-       "d": "2026-12-08"
+       "t": "USDA ERS, U.S. Agricultural Trade Data Update (last updated 12/10/2026)",
+       "u": "https://www.ers.usda.gov/data-products/foreign-agricultural-trade-of-the-united-states-fatus/us-agricultural-trade-data-update",
+       "d": "2026-12-10"
       }
      ],
      "second": "Matches the record",
-     "agree": false
+     "agree": true
     },
     {
-     "n": 7,
+     "n": 10,
+     "kind": "claim",
+     "quote": "We have some sectoral tariffs that have helped reshore auto steel jobs.",
+     "rating": "Matches the record",
+     "why": "Proclamation 10908 put a 25 percent Section 232 tariff on imported autos in April 2025; whether the tariffs brought jobs back is a cause claim and is not graded.",
+     "sources": [
+      {
+       "t": "Federal Register: Proclamation 10908, Adjusting Imports of Automobiles and Automobile Parts Into the United States (doc. 2025-05930)",
+       "u": "https://www.govinfo.gov/content/pkg/FR-2025-04-03/html/2025-05930.htm",
+       "d": "2025-04-03"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 11,
+     "kind": "claim",
+     "quote": "And we have some tariffs on countries that again are targeted",
+     "rating": "Matches the record",
+     "why": "A July 2026 order put added duties on goods from Canada, and sector tariffs such as those on autos also remain; 'targeted' is not graded.",
+     "sources": [
+      {
+       "t": "Federal Register: Imposing Additional Duties To Offset Canadian Discrimination Against the Commerce of the United States With Respect to Motor Vehicles (doc. 2026-14997)",
+       "u": "https://www.federalregister.gov/api/v1/documents/2026-14997.json",
+       "d": "2026-07-23"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 12,
      "quote": "That's why we're seeing GDP at 4.3 percent.",
      "kind": "claim",
      "rating": "Matches the record",
@@ -475,7 +569,23 @@
      "agree": true
     },
     {
-     "n": 8,
+     "n": 13,
+     "kind": "claim",
+     "quote": "And we have made modifications already in the tariff program.",
+     "rating": "Matches the record",
+     "why": "Executive Order 14360 of Nov. 14, 2025 changed the reciprocal tariff so certain farm products are no longer covered.",
+     "sources": [
+      {
+       "t": "Executive Order 14360, Modifying the Scope of the Reciprocal Tariff With Respect to Certain Agricultural Products (GovInfo, Daily Compilation of Presidential Documents)",
+       "u": "https://www.govinfo.gov/content/pkg/DCPD-202501123/html/DCPD-202501123.htm",
+       "d": "2025-11-14"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 14,
      "quote": "So, for a few months we had tariffs, including on some of these items.",
      "kind": "claim",
      "rating": "Matches the record",
@@ -496,28 +606,66 @@
      "agree": true
     },
     {
-     "n": 9,
-     "quote": "So, we took the tariffs off of those countries in connection with those deals.",
+     "n": 15,
      "kind": "claim",
-     "rating": "Partly matches",
-     "why": "The order cites the trade deals, but it removed tariffs on certain farm products from every country, not on those countries, and their other goods kept reciprocal tariffs (for example 19 percent on Malaysia).",
+     "quote": "And now we have deals with those countries where we get coffee and bananas. Ecuador, Indonesia, Malaysia, places like that.",
+     "rating": "Matches the record",
+     "why": "USTR and the White House list a signed reciprocal trade agreement with Ecuador (March 2026), a finalized deal with Indonesia (February 2026) and an agreement with Malaysia (October 2025).",
      "sources": [
       {
-       "t": "Executive Order 14360 (American Presidency Project copy)",
-       "u": "https://www.presidency.ucsb.edu/documents/executive-order-14360-modifying-the-scope-the-reciprocal-tariff-with-respect-certain",
-       "d": "2025-11-14"
+       "t": "USTR: Ambassador Greer Signs the United States-Ecuador Agreement on Reciprocal Trade",
+       "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/march/ambassador-greer-signs-united-states-ecuador-agreement-reciprocal-trade",
+       "d": "2026-03-13"
       },
       {
-       "t": "USTR fact sheet: United States and Malaysia Reach an Agreement on Reciprocal Trade",
+       "t": "White House fact sheet: Trump Administration Finalizes Trade Deal with Indonesia",
+       "u": "https://www.whitehouse.gov/fact-sheets/2026/02/fact-sheet-trump-administration-finalizes-trade-deal-with-indonesia",
+       "d": "2026-02-19"
+      },
+      {
+       "t": "USTR fact sheet: The United States and Malaysia Reach an Agreement on Reciprocal Trade",
        "u": "https://ustr.gov/about/policy-offices/press-office/fact-sheets/2025/october/fact-sheet-united-states-and-malaysia-reach-agreement-reciprocal-trade",
        "d": "2025-10"
       }
      ],
      "second": "Matches the record",
-     "agree": false
+     "agree": true
     },
     {
-     "n": 10,
+     "n": 16,
+     "quote": "So, we took the tariffs off of those countries in connection with those deals.",
+     "kind": "claim",
+     "rating": "Partly matches",
+     "why": "The Nov. 2025 order lifted reciprocal tariffs on coffee, bananas and other listed farm products from every country, which the White House tied to its trade deals, but under those deals other goods from Malaysia and Indonesia kept a 19 percent reciprocal tariff.",
+     "sources": [
+      {
+       "t": "Executive Order 14360, Modifying the Scope of the Reciprocal Tariff With Respect to Certain Agricultural Products (GovInfo, Daily Compilation of Presidential Documents)",
+       "u": "https://www.govinfo.gov/content/pkg/DCPD-202501123/html/DCPD-202501123.htm",
+       "d": "2025-11-14"
+      },
+      {
+       "t": "White House fact sheet: Following Trade Deal Announcements, President Donald J. Trump Modifies the Scope of the Reciprocal Tariffs With Respect to Certain Agricultural Products",
+       "u": "https://www.whitehouse.gov/fact-sheets/2025/11/fact-sheet-following-trade-deal-announcements-president-donald-j-trump-modifies-the-scope-of-the-reciprocal-tariffs-with-respect-to-certain-agricultural-products/",
+       "d": "2025-11-14"
+      },
+      {
+       "t": "USTR fact sheet: The United States and Malaysia Reach an Agreement on Reciprocal Trade",
+       "u": "https://ustr.gov/about/policy-offices/press-office/fact-sheets/2025/october/fact-sheet-united-states-and-malaysia-reach-agreement-reciprocal-trade",
+       "d": "2025-10"
+      },
+      {
+       "t": "White House fact sheet: Trump Administration Finalizes Trade Deal with Indonesia",
+       "u": "https://www.whitehouse.gov/fact-sheets/2026/02/fact-sheet-trump-administration-finalizes-trade-deal-with-indonesia",
+       "d": "2026-02-19"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true,
+     "video_note": "Exact words confirmed in ABC News full broadcast on its own YouTube channel (w0Kn0v8vZ2I), Greer segment 26:30-33:59."
+    },
+    {
+     "n": 17,
      "quote": "They moved their tariffs on our goods to zero percent.",
      "kind": "claim",
      "rating": "Partly matches",
@@ -540,12 +688,80 @@
       }
      ],
      "second": "Partly matches",
+     "agree": true,
+     "video_checked": true,
+     "video_note": "Exact words confirmed in ABC News full broadcast on its own YouTube channel (w0Kn0v8vZ2I), Greer segment 26:30-33:59."
+    },
+    {
+     "n": 18,
+     "kind": "claim",
+     "quote": "They open their markets to our agricultural goods.",
+     "rating": "Matches the record",
+     "why": "The Indonesia, Malaysia and Ecuador agreements each include commitments to open their markets to U.S. farm goods, such as Indonesia exempting U.S. food and farm products from its import licensing rules.",
+     "sources": [
+      {
+       "t": "White House fact sheet: Trump Administration Finalizes Trade Deal with Indonesia",
+       "u": "https://www.whitehouse.gov/fact-sheets/2026/02/fact-sheet-trump-administration-finalizes-trade-deal-with-indonesia",
+       "d": "2026-02-19"
+      },
+      {
+       "t": "USTR fact sheet: The United States and Malaysia Reach an Agreement on Reciprocal Trade",
+       "u": "https://ustr.gov/about/policy-offices/press-office/fact-sheets/2025/october/fact-sheet-united-states-and-malaysia-reach-agreement-reciprocal-trade",
+       "d": "2025-10"
+      },
+      {
+       "t": "USTR: Ambassador Greer Signs the United States-Ecuador Agreement on Reciprocal Trade",
+       "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/march/ambassador-greer-signs-united-states-ecuador-agreement-reciprocal-trade",
+       "d": "2026-03-13"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 19,
+     "kind": "claim",
+     "quote": "Where we've seen Canada allowing a lot of that into their economy.",
+     "rating": "Matches the record",
+     "why": "Canada's Prime Minister announced on Jan. 16, 2026 that Canada will allow up to 49,000 Chinese electric vehicles into its market at a 6.1 percent tariff; 'a lot' is not graded.",
+     "sources": [
+      {
+       "t": "Prime Minister of Canada: Prime Minister Carney forges new strategic partnership with the People's Republic of China",
+       "u": "https://www.pm.gc.ca/en/news/news-releases/2026/01/16/prime-minister-carney-forges-new-strategic-partnership-peoples",
+       "d": "2026-01-16"
+      }
+     ],
+     "second": "Matches the record",
      "agree": true
     }
    ],
-   "skipped_count": 22,
+   "skipped_count": 21,
    "status": "held",
-   "held_reason": "The two reviewers disagree on statement 9, four statements still need grading, and the video check is not done. Held until both checks agree."
+   "held_reason": "Not yet published: (1) the line 'So we don't have tariffs on those products' (said between statements 16 and 17) still needs grading; (2) the second reviewer could not open ISM's own release for statement 6 or read the BLS sentence directly for statement 7; (3) the second reviewer proposed grading two skipped lines (investigations; 'pioneered'). Statements 9 and 16 are now settled and the video check is done for 3, 16 and 17.",
+   "skipped": [
+    "I'm not going to get ahead of Secretary Lutnick: declined question",
+    "they could have shut down indirect or remote access or smuggling: what others could have done, not a record fact",
+    "the idea that somehow there were these white knights is just crazy to me: opinion",
+    "The Commerce Department has been focused on enforcement: unmeasurable",
+    "They've had important investigations: 'important' is an opinion and no investigation is named (second reviewer suggested grading; open)",
+    "the first Trump administration actually pioneered these types of export controls: 'pioneered' is a judgment (second reviewer suggested grading against the 2020 rules; open)",
+    "The rule didn't make a lot of sense: opinion",
+    "rules that favor our allies ... strong controls ... closed that loophole: judgment and effect words; the rule itself is graded once in statements 4 and 5",
+    "China always likes to retaliate: opinion about another country",
+    "the President and President Xi have a good relationship: opinion",
+    "We're going to focus on trade and non-sensitive goods ... we're just going to control it: general goal with no named action",
+    "It's an interagency process. And the President makes these decisions: general description, no specific action",
+    "We're seeing really good results: opinion",
+    "the globalization thing that you see in Canada and Europe, where they have low growth and high unemployment: unmeasurable description",
+    "We're going to keep going with what we're doing ... We'll modify where we need to: general goal",
+    "That was a negotiation tool that the President used: motive",
+    "And that's why we've cut our agricultural trade deficit down, and we're now in surplus as of the month of October: cause claim plus a repeat of statements 8 and 9",
+    "We are in pretty frequent communication ...: unmeasurable",
+    "There still is an interest on both sides to have a deal ... could come together quickly: others' intent and a prediction",
+    "still some outstanding issues on how we treat North American trade in autos and steel and aluminum: negotiation status, not measurable",
+    "Chinese autos flooding the globe, shutting down factories in Germany: unmeasurable word and a cause claim"
+   ],
+   "checked": "2026-12-14"
   }
  ],
  "roster": [
