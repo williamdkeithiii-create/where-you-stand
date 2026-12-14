@@ -1,0 +1,25 @@
+name: Live site check (golive-local branch)
+on:
+  push:
+    branches: [golive-local]
+    paths: [.github/workflows/live_check.yml]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          curl -sf "https://whereyoustand.app/?v=$RANDOM" -o live.html
+          curl -sf "https://whereyoustand.app/data/app.json?v=$RANDOM" -o app.json
+          curl -sf "https://whereyoustand.app/data/local/mayors.json?v=$RANDOM" -o mayors.json
+          python3 - <<'PY'
+          import json
+          h=open('live.html',encoding='utf-8').read()
+          l=[x for x in h.split('\n') if x.startswith('const CITIES=')][0]
+          C=json.loads(l[len('const CITIES='):].rstrip().rstrip(';'))
+          k={c['city']+'|'+c['st'] for c in C}
+          print('LIVE cities on page:',len(C))
+          for t in ['Albuquerque|NM','Tampa|FL','Virginia Beach|VA','Anaheim|CA','Reno|NV','Santa Ana|CA','Gilbert|AZ','North Las Vegas|NV','Chula Vista|CA']: print('LIVE',t,t in k)
+          a=json.load(open('app.json')); print('LIVE app cities:',len(a['cities']))
+          m=json.load(open('mayors.json')); print('LIVE mayors.json keys:',list(m)[:5] if isinstance(m,dict) else type(m))
+          print('LIVE mayors.json text has Tampa:', 'Tampa' in open('mayors.json').read(), 'Bobby Dyer:', 'Bobby Dyer' in open('mayors.json').read())
+          PY
