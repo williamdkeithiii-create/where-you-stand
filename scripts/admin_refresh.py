@@ -3,7 +3,8 @@
 Writes only:
   data/admin_ticker.json   official actions of the sitting administration, newest first (last 45 days, up to 80)
   data/admin_moments.json  on-camera clips of administration officials, from the outlets' own YouTube channels
-  data/admin_queue.json    interviews waiting for a Said vs. Done check (never shown as graded)
+  data/admin_queue.json    interviews found for any elected official or administration official, waiting for the
+                           scheduled interview check (never shown as graded)
 
 Sources (all official, free; see data/admin.json and the agency notes):
   - Federal Register API, presidential documents (executive orders, proclamations, memoranda, notices ...). No key.
@@ -172,6 +173,101 @@ def youtube(key):
     return out
 
 
+# ---------------------------------------------------------------------------------------------------------------
+# Interview finder (Will, Dec 14, 2026: every elected official and every current administration official, White
+# House staff included, is checked the same way). This only FINDS interviews and puts them in the queue. It never
+# grades. Grading is done by the scheduled interview check, with an independent second check, from the outlet's
+# own transcript. Feeds are the outlets' own public RSS feeds; no site that disallows automated reads is touched.
+INTERVIEW_FEEDS = [
+    ('CBS News', 'https://www.cbsnews.com/latest/rss/face-the-nation'),   # a show feed: every item is from the show
+    ('CBS News', 'https://www.cbsnews.com/latest/rss/politics'),
+    ('ABC News', 'https://abcnews.com/abcnews/politicsheadlines'),
+    ('NBC News', 'https://feeds.nbcnews.com/nbcnews/public/politics'),
+    ('Fox News', 'https://moxie.foxnews.com/google-publisher/politics.xml'),
+    ('The White House', 'https://www.whitehouse.gov/releases/feed/'),
+]
+SHOW = re.compile(r'sunday show|meet the press|face the nation|this week|state of the union|fox news sunday|'
+                  r'sunday morning futures|full interview|interview|transcript|press briefing|says|said|tells|told', re.I)
+QUEUE_DAYS = 21
+
+
+def people():
+    """Every official the checks cover: the administration roster (incl. White House staff), Congress, governors,
+    mayors. Returns [(name, office, [match strings])]."""
+    out = []
+    for r in ADMIN['roster'] + ADMIN.get('staff', []):
+        out.append((r['name'], r['title'], [r['name']] + r.get('match', [])))
+    try:
+        for m in json.load(open(P('data', 'app.json')))['members'].values():
+            if m.get('n'):
+                t = ('Sen. ' if m.get('c') == 'S' else 'Rep. ') + m['n'].split()[-1]
+                out.append((m['n'], ('U.S. Senator, ' if m.get('c') == 'S' else 'U.S. Representative, ') + m.get('st', ''), [m['n'], t]))
+    except Exception as e:
+        print('people: Congress list failed:', e)
+    try:
+        s = open(P('index.html'), encoding='utf-8').read()
+        for st, n in re.findall(r'\{"st":"([^"]+)","name":"([^"]+)","party"', s[s.index('var G='):s.index('var G=') + 400000])[:60]:
+            out.append((n, 'Governor of ' + st, [n, 'Gov. ' + n.split()[-1]]))
+    except Exception as e:
+        print('people: governors failed:', e)
+    try:
+        for c in json.load(open(P('data', 'local', 'mayors.json')))['cities'].values():
+            if c.get('name'):
+                out.append((c['name'], 'Mayor of ' + c['city'] + ', ' + c['st'], [c['name'], 'Mayor ' + c['name'].split()[-1]]))
+    except Exception as e:
+        print('people: mayors failed:', e)
+    seen, uniq = set(), []
+    for n, o, ms in out:
+        if n not in seen:
+            seen.add(n); uniq.append((n, o, [m for m in ms if m and len(m) > 3]))
+    return uniq
+
+
+def interview_finder(old_queue):
+    who_all = people()
+    pats = [(n, o, re.compile(r'\b(' + '|'.join(re.escape(m) for m in ms) + r')\b', re.I)) for n, o, ms in who_all]
+    done = {}
+    for q in old_queue.get('items', []):
+        if q.get('status') and q['status'] != 'to be checked':
+            done[q['u']] = q
+    found, status = [], {}
+    for outlet, url in INTERVIEW_FEEDS:
+        try:
+            for it in rss_items(get(url).decode('utf-8', 'replace')):
+                t, u = it['title'], it['link']
+                show_feed = 'face-the-nation' in url
+                sunday = 'whitehouse.gov' in url and re.search(r'sunday show|meet the press|face the nation|this week|'
+                                                               r'state of the union|fox news sunday', t, re.I)
+                if not u.startswith('https://') or not (show_feed or sunday or SHOW.search(t)):
+                    continue
+                who = [(n, o) for n, o, rx in pats if rx.search(t)]
+                if not who and not sunday:     # a White House "Sunday shows" release is kept; it names who went on
+                    continue
+                try:
+                    d = z(parsedate_to_datetime(it['pub']))
+                except Exception:
+                    d = z(NOW)
+                if d < z(NOW - timedelta(days=QUEUE_DAYS)):
+                    continue
+                found.append({'id': 'iv:' + u, 't': t, 'u': u, 'd': d, 'outlet': outlet,
+                              'who': [n for n, _ in who], 'office': [o for _, o in who], 'status': 'to be checked'})
+            status[url] = 'ok'
+        except Exception as e:
+            status[url] = 'failed (%s)' % type(e).__name__
+            print('interview feed', url, 'failed:', e)
+    items, seen = [], set()
+    for q in found + [q for q in old_queue.get('items', []) if q.get('d', '') >= z(NOW - timedelta(days=QUEUE_DAYS))]:
+        if q['u'] in seen:
+            continue
+        seen.add(q['u'])
+        if q['u'] in done:
+            q = done[q['u']]      # keep the grader's status and note
+        q.setdefault('id', 'iv:' + q['u'])
+        items.append(q)
+    items.sort(key=lambda q: q['d'], reverse=True)
+    return items, status, len(who_all)
+
+
 def validate(items, what):
     ids = set()
     for i in items:
@@ -239,16 +335,18 @@ def main():
     moments = {'updated': z(NOW), 'source': 'youtube-api' if key else 'none', 'items': m[:60],
                'note': '' if key else 'Clips start when the YouTube key is added. Interviews below come from the outlets\' own pages.'}
 
-    queue = {'updated': z(NOW), 'items': []}
-    try:
-        for it in rss_items(get('https://www.whitehouse.gov/releases/feed/').decode('utf-8', 'replace')):
-            if re.search(r'sunday show|meet the press|face the nation|this week|state of the union|fox news sunday', it['title'], re.I):
-                queue['items'].append({'t': it['title'], 'u': it['link'], 'd': z(parsedate_to_datetime(it['pub'])), 'status': 'to be checked'})
-    except Exception as e:
-        print('interview queue failed:', e)
+    old_q = json.load(open(P('data', 'admin_queue.json'))) if os.path.exists(P('data', 'admin_queue.json')) else {'items': []}
+    for q in old_q.get('items', []):          # older queue rows had no id/outlet
+        q.setdefault('id', 'iv:' + q['u']); q.setdefault('outlet', 'The White House' if 'whitehouse.gov' in q['u'] else '')
+    qi, qs, npeople = interview_finder(old_q)
     for c in m:
-        if re.search(r'meet the press|face the nation|this week|state of the union|fox news sunday|interview', c['t'], re.I):
-            queue['items'].append({'t': c['t'], 'u': c['u'], 'd': c['d'], 'who': c['who'], 'status': 'to be checked'})
+        if re.search(r'meet the press|face the nation|this week|state of the union|fox news sunday|interview', c['t'], re.I) \
+                and c['u'] not in {q['u'] for q in qi}:
+            qi.append({'id': 'iv:' + c['u'], 't': c['t'], 'u': c['u'], 'd': c['d'], 'outlet': c['outlet'], 'who': c['who'], 'status': 'to be checked'})
+    for q in qi:
+        assert q['u'].startswith('https://'), 'queue link not https: ' + q['u']
+        assert not (GRADE_KEYS & set(q)), 'queue row carries a grade field'
+    queue = {'updated': z(NOW), 'people': npeople, 'feeds': qs, 'items': qi[:300]}
 
     for f, obj in [('admin_ticker.json', ticker), ('admin_moments.json', moments), ('admin_queue.json', queue)]:
         tmp = P('data', f + '.tmp')

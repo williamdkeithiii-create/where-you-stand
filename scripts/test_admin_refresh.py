@@ -36,6 +36,17 @@ check('newest first', [i['d'] for i in T['items']] == sorted([i['d'] for i in T[
 check('no clips without a YouTube key', json.load(open(os.path.join(d, 'data', 'admin_moments.json')))['items'] == [])
 Q = json.load(open(os.path.join(d, 'data', 'admin_queue.json')))
 check('Sunday-show release queued for a check', any('Sunday' in q['t'] for q in Q['items']))
+check('interview with a listed official queued from the outlet feed', any('Todd Blanche' in q.get('who', []) and q['outlet'] == 'CBS News' for q in Q['items']))
+check('item naming no official is not queued', not any('Hugging Face' in q['t'] for q in Q['items']))
+check('http link never queued', all(q['u'].startswith('https://') for q in Q['items']))
+check('queue rows carry no grade', not any({'grade', 'pct', 'score'} & set(q) for q in Q['items']))
+# a row the scheduled check already handled keeps its status on the next hourly run
+for q in Q['items']:
+    if 'Todd Blanche' in q.get('who', []): q['status'] = 'graded'; q['note'] = 'published'
+json.dump(Q, open(os.path.join(d, 'data', 'admin_queue.json'), 'w'))
+run(d, FX)
+Q2 = json.load(open(os.path.join(d, 'data', 'admin_queue.json')))
+check('checked interview keeps its status on the next run', any('Todd Blanche' in q.get('who', []) and q['status'] == 'graded' for q in Q2['items']))
 
 # 2. a feed fails -> its last good items stay
 fx2 = tempfile.mkdtemp(); [shutil.copy(os.path.join(FX, f), fx2) for f in os.listdir(FX) if 'senate' not in f]
