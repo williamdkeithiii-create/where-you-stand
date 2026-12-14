@@ -1,12 +1,132 @@
 {
- "updated": "2026-12-14T10:06:56Z",
+ "updated": "2026-12-14T11:27:38Z",
+ "people": 641,
+ "feeds": {
+  "https://www.cbsnews.com/latest/rss/face-the-nation": "ok",
+  "https://www.cbsnews.com/latest/rss/politics": "ok",
+  "https://abcnews.com/abcnews/politicsheadlines": "ok",
+  "https://feeds.nbcnews.com/nbcnews/public/politics": "ok",
+  "https://moxie.foxnews.com/google-publisher/politics.xml": "ok",
+  "https://www.whitehouse.gov/releases/feed/": "ok"
+ },
  "items": [
   {
-   "t": "Ambassador Waltz, Attorney General Blanche Take President Trump’s Winning Record to the Sunday Shows",
-   "u": "https://www.whitehouse.gov/releases/2026/12/ambassador-waltz-attorney-general-blanche-take-president-trumps-winning-record-to-the-sunday-shows/",
-   "d": "2026-12-06T23:41:50Z",
-   "status": "not a full interview",
-   "note": "White House release about Sunday-show appearances, not an interview; used to find the full ABC This Week transcript of Dec. 6 (Blanche), added as its own row."
+   "id": "iv:https://www.cbsnews.com/news/dan-crenshaw-texas-republican-face-the-nation-transcript-12-13-2026/",
+   "t": "Transcript: Rep. Dan Crenshaw on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
+   "u": "https://www.cbsnews.com/news/dan-crenshaw-texas-republican-face-the-nation-transcript-12-13-2026/",
+   "d": "2026-12-13T20:26:34Z",
+   "outlet": "CBS News",
+   "who": [
+    "Dan Crenshaw"
+   ],
+   "office": [
+    "U.S. Representative, TX"
+   ],
+   "status": "to be checked"
+  },
+  {
+   "id": "iv:https://www.cbsnews.com/news/tammy-duckworth-illinois-democrat-face-the-nation-transcript-12-13-2026/",
+   "t": "Transcript: Sen. Tammy Duckworth on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
+   "u": "https://www.cbsnews.com/news/tammy-duckworth-illinois-democrat-face-the-nation-transcript-12-13-2026/",
+   "d": "2026-12-13T20:26:13Z",
+   "outlet": "CBS News",
+   "who": [
+    "Tammy Duckworth"
+   ],
+   "office": [
+    "U.S. Senator, IL"
+   ],
+   "status": "to be checked"
+  },
+  {
+   "id": "iv:https://www.cbsnews.com/video/federal-judges-rule-in-sen-mark-kellys-favor-in-dispute-with-pentagon/",
+   "t": "Federal judges rule in Sen. Mark Kelly's favor in dispute with Pentagon",
+   "u": "https://www.cbsnews.com/video/federal-judges-rule-in-sen-mark-kellys-favor-in-dispute-with-pentagon/",
+   "d": "2026-12-13T19:12:15Z",
+   "outlet": "CBS News",
+   "who": [
+    "Mark Kelly"
+   ],
+   "office": [
+    "U.S. Senator, AZ"
+   ],
+   "status": "to be checked"
+  },
+  {
+   "id": "iv:https://www.cbsnews.com/news/jim-himes-marco-rubio-subpoena-jensen-huang-memo/",
+   "t": "Himes says Democrats will subpoena Rubio for memo on Jensen Huang",
+   "u": "https://www.cbsnews.com/news/jim-himes-marco-rubio-subpoena-jensen-huang-memo/",
+   "d": "2026-12-13T18:40:48Z",
+   "outlet": "CBS News",
+   "who": [
+    "Marco Rubio"
+   ],
+   "office": [
+    "Secretary of State (also serving as National Security Adviser)"
+   ],
+   "status": "to be checked"
+  },
+  {
+   "id": "iv:https://www.cbsnews.com/video/rep-dan-crenshaw-says-i-like-this-administrations-foreign-policy/",
+   "t": "Rep. Dan Crenshaw says \"I like this administration's foreign policy\"",
+   "u": "https://www.cbsnews.com/video/rep-dan-crenshaw-says-i-like-this-administrations-foreign-policy/",
+   "d": "2026-12-13T17:40:17Z",
+   "outlet": "CBS News",
+   "who": [
+    "Dan Crenshaw"
+   ],
+   "office": [
+    "U.S. Representative, TX"
+   ],
+   "status": "to be checked"
+  },
+  {
+   "id": "iv:https://www.cbsnews.com/video/sen-duckworth-says-a-deal-can-be-made-to-bar-pentagon-funding-for-offensive-operations-in-iran/",
+   "t": "Sen. Duckworth says \"a deal can be made\" to bar Pentagon funding for offensive operations in Iran",
+   "u": "https://www.cbsnews.com/video/sen-duckworth-says-a-deal-can-be-made-to-bar-pentagon-funding-for-offensive-operations-in-iran/",
+   "d": "2026-12-13T17:14:58Z",
+   "outlet": "CBS News",
+   "who": [
+    "Tammy Duckworth"
+   ],
+   "office": [
+    "U.S. Senator, IL"
+   ],
+   "status": "to be checked"
+  },
+  {
+   "id": "iv:https://www.cbsnews.com/video/rep-himes-says-democrats-will-subpoena-marco-rubio-if-necessary-for-memo-on-jensen-huang/",
+   "t": "Rep. Himes says Democrats will subpoena Marco Rubio if necessary for memo on Jensen Huang",
+   "u": "https://www.cbsnews.com/video/rep-himes-says-democrats-will-subpoena-marco-rubio-if-necessary-for-memo-on-jensen-huang/",
+   "d": "2026-12-13T17:11:02Z",
+   "outlet": "CBS News",
+   "who": [
+    "Marco Rubio",
+    "James A. Himes"
+   ],
+   "office": [
+    "Secretary of State (also serving as National Security Adviser)",
+    "U.S. Representative, CT"
+   ],
+   "status": "to be checked"
+  },
+  {
+   "id": "iv:https://www.nbcnews.com/politics/congress/john-kennedy-trump-administration-officials-testify-nvidia-chips-rcna614201",
+   "t": "Sen. John Kennedy says more Trump officials may be asked to testify about Nvidia",
+   "u": "https://www.nbcnews.com/politics/congress/john-kennedy-trump-administration-officials-testify-nvidia-chips-rcna614201",
+   "d": "2026-12-13T14:30:09Z",
+   "outlet": "NBC News",
+   "who": [
+    "Donald J. Trump",
+    "Robert F. Kennedy Jr.",
+    "John Kennedy"
+   ],
+   "office": [
+    "President",
+    "Secretary of Health and Human Services",
+    "U.S. Senator, LA"
+   ],
+   "status": "to be checked"
   },
   {
    "id": "iv:https://abcnews.com/Politics/week-transcript-12-13-26-rep-jamie-raskin/story?id=138876731",
@@ -19,61 +139,6 @@
    ],
    "status": "graded",
    "note": "Greer published: 22 statements, both checks agree. Raskin and Raimondo segments not yet checked (Raimondo holds no current office)."
-  },
-  {
-   "id": "iv:https://abcnews.com/Politics/week-transcript-12-6-26-attorney-general-todd/story?id=138693803",
-   "t": "'This Week' Transcript 12-6-26: Attorney General Todd Blanche, Rep. John Moolenaar, Rep. Gregory Meeks",
-   "u": "https://abcnews.com/Politics/week-transcript-12-6-26-attorney-general-todd/story?id=138693803",
-   "d": "2026-12-06",
-   "outlet": "ABC News",
-   "who": [
-    "Todd Blanche",
-    "John Moolenaar",
-    "Gregory Meeks"
-   ],
-   "status": "held",
-   "note": "Blanche graded (8 statements, both checks agree: 5 Matches, 3 Partly) but held: statement 6's words are not in ABC's video captions, so the video check is not done. Moolenaar and Meeks segments not yet checked."
-  },
-  {
-   "id": "iv:https://abcnews.com/Politics/week-transcript-11-29-26-rep-michael-mccaul/story?id=138503638",
-   "t": "'This Week' Transcript 11-29-26: Rep. Michael McCaul, Jeffrey Sonnenfeld",
-   "u": "https://abcnews.com/Politics/week-transcript-11-29-26-rep-michael-mccaul/story?id=138503638",
-   "d": "2026-11-29",
-   "outlet": "ABC News",
-   "who": [
-    "Michael McCaul"
-   ],
-   "status": "to be checked",
-   "note": null
-  },
-  {
-   "id": "iv:https://abcnews.com/Politics/week-transcript-11-22-26-director-national-intelligence/story?id=138345755",
-   "t": "'This Week' Transcript 11-22-26: Director of National Intelligence Jay Clayton, Rahm Emanuel",
-   "u": "https://abcnews.com/Politics/week-transcript-11-22-26-director-national-intelligence/story?id=138345755",
-   "d": "2026-11-22",
-   "outlet": "ABC News",
-   "who": [
-    "Jay Clayton"
-   ],
-   "status": "to be checked",
-   "note": null
-  },
-  {
-   "id": "iv:https://www.cbsnews.com/news/face-the-nation-full-transcript-12-06-2026/",
-   "t": "Full transcript of Face the Nation with Margaret Brennan, Dec. 6, 2026",
-   "u": "https://www.cbsnews.com/news/face-the-nation-full-transcript-12-06-2026/",
-   "d": "2026-12-06",
-   "outlet": "CBS News",
-   "who": [
-    "Todd Blanche",
-    "Mark Warner",
-    "Brian Fitzpatrick",
-    "Michael McCaul",
-    "Don Bacon",
-    "Mike Turner"
-   ],
-   "status": "to be checked",
-   "note": "Blanche segment found; DOJ-Commerce joint statement of Nov. 17, 2026 (17 defendants, six investigations) is the record for the 17-charged claim. Not yet graded."
   },
   {
    "id": "iv:https://abcnews.com/video/136797043/",
@@ -102,6 +167,118 @@
    "note": "Found on the CBS 2026 transcripts index. No administration official in this episode."
   },
   {
+   "id": "iv:https://www.cbsnews.com/news/trump-ukraine-russia-war-putin-escalations/",
+   "t": "Trump says Ukraine war needs to end, confident Putin will stop escalations",
+   "u": "https://www.cbsnews.com/news/trump-ukraine-russia-war-putin-escalations/",
+   "d": "2026-12-12T20:18:37Z",
+   "outlet": "CBS News",
+   "who": [
+    "Donald J. Trump"
+   ],
+   "office": [
+    "President"
+   ],
+   "status": "to be checked"
+  },
+  {
+   "id": "iv:https://www.nbcnews.com/politics/congress/appeals-court-hegseth-retaliate-mark-kelly-video-troops-illegal-orders-rcna614075",
+   "t": "Hegseth can’t punish Mark Kelly for urging troops to disobey illegal orders, court says",
+   "u": "https://www.nbcnews.com/politics/congress/appeals-court-hegseth-retaliate-mark-kelly-video-troops-illegal-orders-rcna614075",
+   "d": "2026-12-11T16:57:48Z",
+   "outlet": "NBC News",
+   "who": [
+    "Pete Hegseth",
+    "Mark Kelly"
+   ],
+   "office": [
+    "Secretary of Defense (secondary title: Secretary of War)",
+    "U.S. Senator, AZ"
+   ],
+   "status": "to be checked"
+  },
+  {
+   "t": "Ambassador Waltz, Attorney General Blanche Take President Trump’s Winning Record to the Sunday Shows",
+   "u": "https://www.whitehouse.gov/releases/2026/12/ambassador-waltz-attorney-general-blanche-take-president-trumps-winning-record-to-the-sunday-shows/",
+   "d": "2026-12-06T23:41:50Z",
+   "status": "not a full interview",
+   "note": "White House release about Sunday-show appearances, not an interview; used to find the full ABC This Week transcript of Dec. 6 (Blanche), added as its own row.",
+   "id": "iv:https://www.whitehouse.gov/releases/2026/12/ambassador-waltz-attorney-general-blanche-take-president-trumps-winning-record-to-the-sunday-shows/",
+   "outlet": "The White House"
+  },
+  {
+   "id": "iv:https://www.cbsnews.com/news/todd-blanche-jensen-huang-pardon-trump/",
+   "t": "Blanche:  \"No evidence\" Jensen Huang has been offered pardon",
+   "u": "https://www.cbsnews.com/news/todd-blanche-jensen-huang-pardon-trump/",
+   "d": "2026-12-06T18:55:13Z",
+   "outlet": "CBS News",
+   "who": [
+    "Todd Blanche"
+   ],
+   "office": [
+    "Attorney General"
+   ],
+   "status": "to be checked"
+  },
+  {
+   "id": "iv:https://www.cbsnews.com/video/ag-todd-blanche-says-hes-seen-no-evidence-nvidias-jensen-huang-has-been-offered-a-pardon/",
+   "t": "AG Todd Blanche says he's seen \"no evidence\" Nvidia's Jensen Huang has been offered a pardon",
+   "u": "https://www.cbsnews.com/video/ag-todd-blanche-says-hes-seen-no-evidence-nvidias-jensen-huang-has-been-offered-a-pardon/",
+   "d": "2026-12-06T18:14:53Z",
+   "outlet": "CBS News",
+   "who": [
+    "Todd Blanche"
+   ],
+   "office": [
+    "Attorney General"
+   ],
+   "status": "to be checked"
+  },
+  {
+   "id": "iv:https://www.cbsnews.com/video/full-interview-reps-brian-fitzpatrick-michael-mccaul-don-bacon-and-mike-turner/",
+   "t": "Full interview: Reps. Brian Fitzpatrick, Michael McCaul, Don Bacon and Mike Turner",
+   "u": "https://www.cbsnews.com/video/full-interview-reps-brian-fitzpatrick-michael-mccaul-don-bacon-and-mike-turner/",
+   "d": "2026-12-06T15:30:24Z",
+   "outlet": "CBS News",
+   "who": [
+    "Don Bacon"
+   ],
+   "office": [
+    "U.S. Representative, NE"
+   ],
+   "status": "to be checked"
+  },
+  {
+   "id": "iv:https://abcnews.com/Politics/week-transcript-12-6-26-attorney-general-todd/story?id=138693803",
+   "t": "'This Week' Transcript 12-6-26: Attorney General Todd Blanche, Rep. John Moolenaar, Rep. Gregory Meeks",
+   "u": "https://abcnews.com/Politics/week-transcript-12-6-26-attorney-general-todd/story?id=138693803",
+   "d": "2026-12-06",
+   "outlet": "ABC News",
+   "who": [
+    "Todd Blanche",
+    "John Moolenaar",
+    "Gregory Meeks"
+   ],
+   "status": "held",
+   "note": "Blanche graded (8 statements, both checks agree: 5 Matches, 3 Partly) but held: statement 6's words are not in ABC's video captions, so the video check is not done. Moolenaar and Meeks segments not yet checked."
+  },
+  {
+   "id": "iv:https://www.cbsnews.com/news/face-the-nation-full-transcript-12-06-2026/",
+   "t": "Full transcript of Face the Nation with Margaret Brennan, Dec. 6, 2026",
+   "u": "https://www.cbsnews.com/news/face-the-nation-full-transcript-12-06-2026/",
+   "d": "2026-12-06",
+   "outlet": "CBS News",
+   "who": [
+    "Todd Blanche",
+    "Mark Warner",
+    "Brian Fitzpatrick",
+    "Michael McCaul",
+    "Don Bacon",
+    "Mike Turner"
+   ],
+   "status": "to be checked",
+   "note": "Blanche segment found; DOJ-Commerce joint statement of Nov. 17, 2026 (17 defendants, six investigations) is the record for the 17-charged claim. Not yet graded."
+  },
+  {
    "id": "iv:https://www.foxnews.com/video/6409350230112",
    "t": "Fox News Sunday, Dec. 6, 2026: Ambassador Mike Waltz (lead)",
    "u": "https://www.foxnews.com/video/6409350230112",
@@ -112,6 +289,46 @@
    ],
    "status": "to be checked",
    "note": "Lead from the White House release of Dec. 6. Fox video page; not yet opened. Needs a full transcript or full unedited video before grading. The same release lists Blanche on Meet the Press Dec. 6; NBC transcript not yet found."
+  },
+  {
+   "id": "iv:https://www.cbsnews.com/news/east-potomac-golf-course-trump-storm/",
+   "t": "Golfers return to East Potomac after storm despite Trump comments",
+   "u": "https://www.cbsnews.com/news/east-potomac-golf-course-trump-storm/",
+   "d": "2026-11-29T18:17:00Z",
+   "outlet": "CBS News",
+   "who": [
+    "Donald J. Trump"
+   ],
+   "office": [
+    "President"
+   ],
+   "status": "to be checked"
+  },
+  {
+   "id": "iv:https://www.cbsnews.com/video/gop-rep-fitzpatrick-predicts-very-very-dangerous-place-without-international-ai-guardrails/",
+   "t": "GOP Rep. Fitzpatrick predicts \"very, very dangerous place\" without international AI guardrails",
+   "u": "https://www.cbsnews.com/video/gop-rep-fitzpatrick-predicts-very-very-dangerous-place-without-international-ai-guardrails/",
+   "d": "2026-11-29T18:01:29Z",
+   "outlet": "CBS News",
+   "who": [
+    "Brian K. Fitzpatrick"
+   ],
+   "office": [
+    "U.S. Representative, PA"
+   ],
+   "status": "to be checked"
+  },
+  {
+   "id": "iv:https://abcnews.com/Politics/week-transcript-11-29-26-rep-michael-mccaul/story?id=138503638",
+   "t": "'This Week' Transcript 11-29-26: Rep. Michael McCaul, Jeffrey Sonnenfeld",
+   "u": "https://abcnews.com/Politics/week-transcript-11-29-26-rep-michael-mccaul/story?id=138503638",
+   "d": "2026-11-29",
+   "outlet": "ABC News",
+   "who": [
+    "Michael McCaul"
+   ],
+   "status": "to be checked",
+   "note": null
   }
  ]
 }
