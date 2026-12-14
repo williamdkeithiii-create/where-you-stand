@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-14T23:01:08Z",
+ "checked": "2026-12-14T23:08:50Z",
  "counts": {
-  "working": 11,
+  "working": 12,
   "blocked": 4,
-  "not reachable": 12
+  "not reachable": 11
  },
  "sources": [
   {
@@ -130,12 +130,11 @@
    "kind": "said",
    "u": "https://news.va.gov/",
    "who": "collins",
-   "status": "not reachable",
-   "why": "HTTP 200, no feed items",
-   "feed": "",
+   "status": "working",
+   "why": "30 items",
+   "feed": "https://news.va.gov/feed/",
    "tried": [
-    "https://news.va.gov/feed/",
-    "https://www.va.gov/opa/pressrel/rss.xml"
+    "https://news.va.gov/feed/"
    ]
   },
   {
