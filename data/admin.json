@@ -2468,6 +2468,300 @@
      "agree": true
     }
    ]
+  },
+  {
+   "id": "himes-cbs-2026-12-13",
+   "official": "Jim Himes",
+   "role": "U.S. Representative, Connecticut 4th District",
+   "outlet": "CBS News",
+   "show": "Face the Nation",
+   "date": "2026-12-13",
+   "transcript_url": "https://www.cbsnews.com/news/face-the-nation-full-transcript-12-13-2026/",
+   "skipped_count": 24,
+   "skipped": [
+    "I don't know (whether the defense bill and FISA pass this week): prediction",
+    "I watched last week once again the Republicans fail to get their agenda advanced across the floor: opinion",
+    "this is our most important intelligence-gathering tool: opinion",
+    "it's used to gather intelligence against the Iranians, the Russians, the Chinese, terrorists, cartel leaders: general description with no specific figure or event",
+    "frankly, we'll probably do it better: prediction",
+    "The Republicans waited until the last minute. They didn't invite Democrats to negotiate: private negotiations are not a public record",
+    "this work should have started two years ago ... Not good: opinion",
+    "Jamie's not wrong: opinion",
+    "The authority ... splits both Democrats and Republicans: unmeasurable",
+    "Republicans ... sort of started this conversation two years ago. They did not: opinion",
+    "Jamie and I have talked about this for months and months and years: private conversation",
+    "I was sorry to see the FBI mischaracterize my conversation with Kash Patel: opinion",
+    "He called me to talk to me about compromise of FBI networks: private conversation, not a public record",
+    "his answer was: 'Well, we're doing some criminal work right now': private conversation, not a public record",
+    "the most important CEO on the planet, who holds in his hands this six-month lead: opinion and unmeasurable",
+    "there's some chance there's video being taken: prediction",
+    "And it never happened. Nine months go by, or eight months go by: non-public FBI action, not a public record",
+    "the FBI never warned them ... I don't think it ever happened: non-public FBI action and opinion",
+    "the FBI has not come to us and said, here's what we did: private briefings are not a public record",
+    "there's no way to know that: opinion",
+    "We know the Chinese are enormously capable: unmeasurable",
+    "if you're the MSS, nothing is more important to you than this possibility: claim about others' motives",
+    "we have a six-month lead, roughly ... That six-month lead is why we can do that: no official measure, and a cause",
+    "we're madly right now trying to raise the defenses ... you've got a huge problem: unmeasurable and opinion"
+   ],
+   "status": "held",
+   "held_reason": "Statement 7: reviewers disagree (first: Can't be checked yet, the memo is classified and has been requested; second: No record found). Statements 1, 8, 10 and 13 (Partly matches, both agree) are not yet checked against CBS's own full video; no full-interview video was found on CBS this run. Statements 1, 9 and 10 were settled after re-opening the sources together. All other ratings agree.",
+   "checked": "2026-12-14",
+   "statements": [
+    {
+     "n": 1,
+     "kind": "claim",
+     "quote": "We got a farm bill done.",
+     "rating": "Partly matches",
+     "why": "The House passed H.R. 11270 by 376-43 on Dec. 11, 2026, but the Senate had not yet passed it by the interview date.",
+     "sources": [
+      {
+       "t": "Roll Call 355, H.R. 11270, Farm, Food, and National Security Act",
+       "u": "https://clerk.house.gov/Votes/2026355",
+       "d": "2026-12-11"
+      },
+      {
+       "t": "Senate Floor Activity, Dec. 11, 2026",
+       "u": "https://www.senate.gov/legislative/LIS/floor_activity/12_11_2026_Senate_Floor.htm",
+       "d": "2026-12-11"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": false
+    },
+    {
+     "n": 2,
+     "kind": "claim",
+     "quote": "FISA is absolutely not warrantless surveillance of Americans, right? It is a – it targets our foreign adversaries. … and incidentally picks up some – some American information.",
+     "rating": "Matches the record",
+     "why": "Section 702 (50 U.S.C. 1881a) allows targeting of non-U.S. persons believed to be outside the United States and bars intentionally targeting U.S. persons, so Americans' communications are collected only incidentally.",
+     "sources": [
+      {
+       "t": "50 U.S.C. ch. 36 (including sec. 1881a), U.S. Code 2021 edition",
+       "u": "https://www.govinfo.gov/content/pkg/USCODE-2021-title50/pdf/USCODE-2021-title50-chap36.pdf",
+       "d": "2021"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 3,
+     "kind": "claim",
+     "quote": "And it is actually technically expired right now… because it ran out from a legal basis.",
+     "rating": "Matches the record",
+     "why": "Section 702's statutory authority lapsed on June 12, 2026, and no reauthorization had been enacted by Dec. 13.",
+     "sources": [
+      {
+       "t": "Rep. Adams Statement on the Expiration of FISA",
+       "u": "https://adams.house.gov/media-center/press-releases/rep-adams-statement-expiration-fisa",
+       "d": "2026-06-15"
+      },
+      {
+       "t": "CRS LSB11444, The Impact of FISA Section 702's Repeal",
+       "u": "https://www.everycrsreport.com/reports/LSB11444.html",
+       "d": "2026-06-22"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 4,
+     "kind": "claim",
+     "quote": "Now, it continues its collection because, until March, it has sort of what's known as a judicial certification.",
+     "rating": "Matches the record",
+     "why": "The FISA Court approved one-year Section 702 certifications on March 17, 2026, which remain in effect through March 2027.",
+     "sources": [
+      {
+       "t": "Rep. Adams Statement on the Expiration of FISA",
+       "u": "https://adams.house.gov/media-center/press-releases/rep-adams-statement-expiration-fisa",
+       "d": "2026-06-15"
+      },
+      {
+       "t": "CRS LSB11444, The Impact of FISA Section 702's Repeal",
+       "u": "https://www.everycrsreport.com/reports/LSB11444.html",
+       "d": "2026-06-22"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 5,
+     "kind": "promise",
+     "quote": "the Democrats when we take the majority – and it'll be Jamie Raskin and I – we will work together to reauthorize it.",
+     "rating": "Not testable yet",
+     "why": "Democrats take the House majority in January 2027, so no action was possible by the interview date.",
+     "sources": [
+      {
+       "t": "Roll Call 355, H.R. 11270, Farm, Food, and National Security Act",
+       "u": "https://clerk.house.gov/Votes/2026355",
+       "d": "2026-12-11"
+      }
+     ],
+     "second": "Not testable yet",
+     "agree": true
+    },
+    {
+     "n": 6,
+     "kind": "claim",
+     "quote": "In the past, this authority was used improperly, right?",
+     "rating": "Matches the record",
+     "why": "A Sept. 2, 2021 FISA Court order found repeated FBI queries of Section 702 data that did not comply with the querying standard.",
+     "sources": [
+      {
+       "t": "FISC order in response to querying violations (released by ODNI)",
+       "u": "https://www.intel.gov/assets/documents/702%20Documents/declassified/21/FISC_Sept2_2021_Order_In_Response_To_Querying_Violations.pdf",
+       "d": "2021-09-02"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 7,
+     "kind": "claim",
+     "quote": "at the beginning of this year, going to March, when Marco Rubio, the Secretary of State, sends a memo around saying we have reason to believe that Jensen Huang, the most important CEO on the planet, who holds in his hands this six-month lead that we have over China on AI, has an illicit romantic relationship with somebody with ties to Chinese intelligence.",
+     "rating": "Can't be checked yet",
+     "why": "The memo is not public; House members demanded a copy on Dec. 4, 2026, and it can be checked if it is released.",
+     "sources": [
+      {
+       "t": "Krishnamoorthi, Carson, Castro, Crow, Gottheimer, Houlahan, Quigley letter demanding Rubio memo",
+       "u": "https://krishnamoorthi.house.gov/media/press-releases/krishnamoorthi-carson-castro-crow-gottheimer-houlahan-quigley-demand-rubio",
+       "d": "2026-12-04"
+      }
+     ],
+     "second": "No record found",
+     "agree": false,
+     "second_searched": [
+      "state.gov",
+      "house.gov",
+      "senate.gov",
+      "whitehouse.gov",
+      "dni.gov",
+      "fbi.gov",
+      "House Foreign Affairs majority release",
+      "Huang transcribed interview",
+      "Krishnamoorthi et al. letter"
+     ]
+    },
+    {
+     "n": 8,
+     "kind": "claim",
+     "quote": "if she's with you and has access to your devices, which she – we know she did, she could compromise those devices.",
+     "rating": "Partly matches",
+     "why": "The committees' Dec. 4 release says Huang's sworn interview showed Alice Huang could have had access to his devices in China, which is less than a finding that she did.",
+     "sources": [
+      {
+       "t": "Chairmen Mast and Moolenaar Release Complete Transcript of Jensen Huang Transcribed Interview",
+       "u": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview",
+       "d": "2026-12-04"
+      },
+      {
+       "t": "Jensen Huang transcribed interview, Dec. 1, 2026 (redacted)",
+       "u": "https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/12/HFAC-SCC-HUANG-TI-TRANSCRIPT_Redacted.pdf_6029.pdf",
+       "d": "2026-12-04"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": false
+    },
+    {
+     "n": 9,
+     "kind": "claim",
+     "quote": "If you're having sex with her in a Shanghai or a Beijing hotel room, which he admitted to doing",
+     "rating": "Matches the record",
+     "why": "In the Dec. 1 transcribed interview Huang testified to sexual encounters with Alice Huang, and the chairman stated without correction that Huang had described occasions in hotels in Beijing and Shanghai.",
+     "sources": [
+      {
+       "t": "Jensen Huang transcribed interview, Dec. 1, 2026 (redacted)",
+       "u": "https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/12/HFAC-SCC-HUANG-TI-TRANSCRIPT_Redacted.pdf_6029.pdf",
+       "d": "2026-12-04"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 10,
+     "kind": "claim",
+     "quote": "And, in fact, there have been indictments of some of these organizations that have been conveying chips to China.",
+     "rating": "Partly matches",
+     "why": "Justice Department records show chip-diversion charges, including a company's guilty plea and a Dec. 8, 2026 indictment of three individuals tied to Megaspeed, but most charges are against individuals rather than organizations.",
+     "sources": [
+      {
+       "t": "U.S. Authorities Shut Down Major China-Linked AI Tech Smuggling Network",
+       "u": "https://www.justice.gov/opa/pr/us-authorities-shut-down-major-china-linked-ai-tech-smuggling-network",
+       "d": "2025-12-08"
+      },
+      {
+       "t": "Three Defendants Charged in Superseding Indictment for Conspiring to Divert U.S. Technology to China",
+       "u": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+       "d": "2026-12-08"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": false
+    },
+    {
+     "n": 11,
+     "kind": "promise",
+     "quote": "Look, we're going to ask for that memo.",
+     "rating": "Not testable yet",
+     "why": "Himes becomes committee chair in January 2027, and no request from him was found by the interview date.",
+     "sources": [
+      {
+       "t": "Krishnamoorthi, Carson, Castro, Crow, Gottheimer, Houlahan, Quigley letter demanding Rubio memo",
+       "u": "https://krishnamoorthi.house.gov/media/press-releases/krishnamoorthi-carson-castro-crow-gottheimer-houlahan-quigley-demand-rubio",
+       "d": "2026-12-04"
+      }
+     ],
+     "second": "Not testable yet",
+     "agree": true
+    },
+    {
+     "n": 12,
+     "kind": "promise",
+     "quote": "If it's not forthcoming, we will subpoena it.",
+     "rating": "Not testable yet",
+     "why": "The pledge depends on the memo request being refused and on Democratic control of the committee from January 2027.",
+     "sources": [
+      {
+       "t": "Krishnamoorthi, Carson, Castro, Crow, Gottheimer, Houlahan, Quigley letter demanding Rubio memo",
+       "u": "https://krishnamoorthi.house.gov/media/press-releases/krishnamoorthi-carson-castro-crow-gottheimer-houlahan-quigley-demand-rubio",
+       "d": "2026-12-04"
+      }
+     ],
+     "second": "Not testable yet",
+     "agree": true
+    },
+    {
+     "n": 13,
+     "kind": "claim",
+     "quote": "Right now, as we speak, Anthropic and OpenAI inside their labs have frontier models … that are capable of breaking encryption. And it's not – you know, we say the Internet. The encryption that they're capable of breaking is about bank records. It's about your medical records.",
+     "rating": "Partly matches",
+     "why": "The two companies say their models found weaknesses in some internet cryptography but not an immediate threat to the public, and Anthropic says its results have no practical impact on today's systems.",
+     "sources": [
+      {
+       "t": "OpenAI and Anthropic joint statement on recent advances in cryptography",
+       "u": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+       "d": "2026-12-05"
+      },
+      {
+       "t": "Anthropic, Discovering cryptographic weaknesses",
+       "u": "https://anthropic.com/research/discovering-cryptographic-weaknesses",
+       "d": "2026-07-28"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": false
+    }
+   ]
   }
  ],
  "roster": [
