@@ -1551,7 +1551,7 @@ function mayNameKey(n){ return String(n||'').toLowerCase().replace(/\([^)]*\)/g,
 function mayGradeOf(pct){ return pct>=90?'A':pct>=80?'B':pct>=70?'C':pct>=60?'D':'F'; }
 /* the card for this city's mayor: g = graded card, n = Not enough record, null = Grade coming */
 function mayorCardFor(c){ const m=MAYD&&MAYD.cities&&MAYD.cities[c.key]; if(!m) return null;
-  if(m.term||mayNameKey(m.name)===mayNameKey(curMayor(c))) return m; return null; }
+  if(mayNameKey(m.name)===mayNameKey(curMayor(c))) return m; return null; } /* a card shows only while its mayor is the one serving today */
 function mayorRC(c){
   const d=document.createElement('article'); d.className='card mrc'; d.dataset.city=c.key;
   const fill=()=>{
