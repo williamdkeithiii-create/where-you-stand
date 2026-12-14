@@ -843,7 +843,7 @@ html.wys-lock{overflow:hidden}
 /* v19 visual home (light + dark blend) */
 #wysHome{display:none}
 html.wh-on #wysHome{display:block}
-html.wh-on .wrap>:not(#wysHome):not(#wysTrending):not(#wysAdmin):not(#topicNews):not(#wysReviews):not(#wysReentry):not(#wysSdoh):not(#wysResLbl):not(#wysFoot){display:none!important}
+html.wh-on .wrap>:not(#wysHome):not(#wysTrending):not(#wysAdmin):not(#wysAdminBar):not(#topicNews):not(#wysReviews):not(#wysReentry):not(#wysSdoh):not(#wysResLbl):not(#wysFoot){display:none!important}
 html.wh-on header.bar .stat,html.wh-on .mr-nav{display:none!important}
 html.wh-on body{background:#f4f2ec}
 html.wh-on header.bar{background:#f4f2ec;border-color:#e3dfd5}
@@ -3789,7 +3789,7 @@ if(home&&home.nextSibling) wrap.insertBefore(s,home.nextSibling); else wrap.appe
 .wys-news:hover{opacity:1}
 #topicNews{box-sizing:border-box;width:100%;max-width:var(--wh-w,1100px);margin:0 auto 24px;padding:18px;border-radius:18px;border:1px solid #e3dfd5;background:#fff;color:#14181f}
 #wysTrending{box-sizing:border-box;width:100%;max-width:var(--wh-w,1100px);margin:0 auto 24px;padding:18px;border-radius:18px;border:1px solid #e3dfd5;background:#fff;color:#14181f}
-#wysAdmin{box-sizing:border-box;width:100%;max-width:var(--wh-w,1100px);margin:0 auto 24px;padding:18px;border-radius:18px;border:1px solid #e3dfd5;background:#fff;color:#14181f}
+#wysAdmin{box-sizing:border-box;width:100%;max-width:var(--wh-w,1100px);margin:0 auto 24px;padding:18px;border-radius:18px;border:1px solid var(--line);background:var(--panel);color:var(--ink)}
 #topicNews h2{margin:0 0 2px;font-size:22px}#topicNews .tn-sub{margin:0 0 14px;font-size:13px;opacity:.75}
 #wysTrending h2{margin:0 0 2px;font-size:22px}#wysTrending .tn-sub{margin:0 0 14px;font-size:13px;opacity:.75}
 #wysAdmin h2{margin:0 0 2px;font-size:22px}#wysAdmin .tn-sub{margin:0 0 14px;font-size:13px;opacity:.75}
@@ -3804,7 +3804,7 @@ if(home&&home.nextSibling) wrap.insertBefore(s,home.nextSibling); else wrap.appe
 #wysAdmin ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 #topicNews li{border:1px solid #e3dfd5;border-radius:12px;padding:10px 12px;font-size:14px;line-height:1.4}
 #wysTrending li{border:1px solid #e3dfd5;border-radius:12px;padding:10px 12px;font-size:14px;line-height:1.4}
-#wysAdmin li{border:1px solid #e3dfd5;border-radius:12px;padding:10px 12px;font-size:14px;line-height:1.4}
+#wysAdmin li{border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:14px;line-height:1.4}
 #topicNews li a{color:inherit;text-decoration:none;font-weight:600}#topicNews li a:hover{text-decoration:underline}
 #wysTrending li a{color:inherit;text-decoration:none;font-weight:600}#wysTrending li a:hover{text-decoration:underline}
 #wysAdmin li a{color:inherit;text-decoration:none;font-weight:600}#wysAdmin li a:hover{text-decoration:underline}
@@ -4679,8 +4679,17 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
    +'#wysAdmin .ad-g{display:inline-block;min-width:44px;text-align:center;font-size:26px;font-weight:800;margin-right:10px;vertical-align:middle}#wysAdmin details{margin:6px 0}#wysAdmin details ul{margin-top:8px}'
    +'#wysAdmin .ad-sh{min-height:44px;padding:0 14px;border-radius:22px;border:1px solid currentColor;background:transparent;color:inherit;cursor:pointer;font-size:13px}'
    +'#wysAdmin #adFb label{display:block;margin:0 0 10px;font-size:14px}#wysAdmin #adFb textarea{display:block;box-sizing:border-box;width:100%;min-height:64px;margin-top:6px;padding:8px;font:inherit;font-size:16px;color:inherit;background:transparent;border:1px solid currentColor;border-radius:8px}';
+  css.textContent+='#wysAdmin[hidden]{display:none!important}#wysAdminBar{box-sizing:border-box;max-width:var(--wh-w,1100px);margin:8px auto 12px}'
+   +'#wysAdminBar .ab-top{display:flex;align-items:center;gap:10px;width:100%;min-height:44px;padding:6px 12px;background:none;border:0;border-bottom:1px solid var(--line);color:var(--ink);font:inherit;text-align:left;cursor:pointer}'
+   +'#wysAdminBar .ab-t{flex:1;font-weight:800;font-size:14px}#wysAdminBar .ab-more{font-size:12px;color:var(--muted)}'
+   +'#wysAdminBar .ab-g{font-weight:800;font-size:15px;line-height:1;padding:5px 10px;border-radius:999px;background:var(--panel2);border:1px solid var(--line2)}'
+   +'#wysAdminBar .ab-i{display:inline-flex;align-items:baseline;gap:6px;flex:none;max-width:340px;padding:6px 12px;border:0;border-radius:999px;background:var(--panel2);color:var(--ink);font:inherit;font-size:12.5px;white-space:nowrap;cursor:pointer}'
+   +'#wysAdminBar .ab-i b{font-size:10.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}#wysAdminBar .ab-i span{overflow:hidden;text-overflow:ellipsis}#wysAdminBar .ab-i em{font-style:normal;font-size:11px;color:var(--muted)}';
   document.head.appendChild(css);
-  var sec=document.createElement('section'); sec.id='wysAdmin'; sec.setAttribute('aria-labelledby','ad-h');
+  var bar=document.createElement('div'); bar.id='wysAdminBar'; bar.className='cg-tick'; bar.setAttribute('role','region'); bar.setAttribute('aria-label','The administration, live');
+  bar.innerHTML='<button type="button" class="ab-top" aria-expanded="false" aria-controls="wysAdmin"><span class="cg-live"><i></i>Live</span><span class="ab-t">The administration</span><span class="ab-g" id="abG">…</span><span class="ab-more">Details</span></button>'
+    +'<div class="cg-tm" id="abTm"><div class="cg-tr2" id="abRun"><span class="note" style="padding:8px">Loading…</span></div></div>';
+  var sec=document.createElement('section'); sec.id='wysAdmin'; sec.hidden=true; sec.setAttribute('aria-labelledby','ad-h');
   sec.innerHTML='<h2 id="ad-h">The administration</h2><p class="tn-sub">What the sitting administration does, as it posts, and how its promises check out. Same rules for every party.</p><p class="tn-note"><strong>Test version.</strong> Only testers see this section. Tell us what is wrong, unclear or missing.</p><div id="adBox"><p class="tn-note">Loading…</p></div>';
   sec.insertAdjacentHTML('beforeend','<div class="tn-i" id="adFb"><p class="tn-n">Tester notes</p>'
     +'<label>1. Was anything wrong or out of date? Where?<textarea id="adQ1"></textarea></label>'
@@ -4694,8 +4703,20 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
     var href='mailto:current.hue83@gmail.com?subject='+encodeURIComponent('Where You Stand test notes: The administration')+'&body='+encodeURIComponent(body);
     this.setAttribute('data-href',href); location.href=href;
   });
-  var tr=document.getElementById('wysTrending'), home=document.getElementById('wysHome');
-  if(tr) wrap.insertBefore(sec,tr); else if(home&&home.nextSibling) wrap.insertBefore(sec,home.nextSibling); else wrap.appendChild(sec);
+  var home=document.getElementById('wysHome'), first=home||wrap.firstChild;
+  wrap.insertBefore(bar,first); wrap.insertBefore(sec,first);
+  function toggle(){ var open=sec.hidden; sec.hidden=!open; bar.querySelector('.ab-top').setAttribute('aria-expanded',String(open)); bar.querySelector('.ab-more').textContent=open?'Close':'Details'; }
+  bar.addEventListener('click',function(ev){ if(ev.target.closest&&ev.target.closest('.ab-top,.ab-i')) toggle(); });
+  function barRender(){
+    var g=document.getElementById('abG'), run=document.getElementById('abRun'), tm=document.getElementById('abTm');
+    if(T&&T.new_administration){ g.textContent='Grade coming'; g.style.color=''; }
+    else { try{ var s=score(A.president.promises); g.textContent=s?s.grade:'–'; g.style.color=s?gc(s.grade):''; g.title=s?'Said vs. Done: '+s.pct+' of 100':''; }catch(_){ g.textContent='–'; } }
+    if(!T||!T.items||!T.items.length){ run.innerHTML='<span class="note" style="padding:8px">The ticker could not load. Try again in a minute.</span>'; tm.classList.add('still'); return; }
+    var L=T.items.slice(0,40), still=(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)||L.length<5;
+    function it(i,d){ return '<button type="button" class="ab-i'+(d?' ab-dup" aria-hidden="true" tabindex="-1"':'"')+'><b>'+e(i.kind)+'</b><span>'+e(i.t)+'</span><em>'+e(when(i.d))+'</em></button>'; }
+    run.innerHTML=L.map(function(i){ return it(i,0); }).join('')+(still?'':L.map(function(i){ return it(i,1); }).join(''));
+    run.style.animationDuration=Math.max(40,L.length*5)+'s'; tm.classList.toggle('still',still);
+  }
   var box=document.getElementById('adBox');
   function e(s){ return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
   function ok(u){ return /^https:\/\//.test(u||''); }
@@ -4710,8 +4731,8 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
     var L=T.items.slice(0,40);
     var run=L.map(function(i){ return '<a href="'+e(i.u)+'" target="_blank" rel="noopener"><b>'+e(i.kind)+'</b>'+e(i.t)+' · '+e(when(i.d))+'</a>'; }).join('');
     var list=L.slice(0,12).map(function(i){ return '<li><strong>'+e(i.kind)+(i.n?' '+e(i.n):'')+':</strong> '+a(i.u,i.t)+' <span class="tn-note">'+e(i.src)+' · '+e(when(i.d))+(i.related?' · related to promise '+i.related.join(', ')+' (being checked; the grade changes only after review)':'')+'</span></li>'; }).join('');
-    return '<div class="tn-i"><p class="tn-n">Ticker</p><div class="ad-tk" style="--ad-s:'+Math.max(60,L.length*6)+'s" aria-label="Latest official actions"><span class="ad-run">'+run+'</span></div>'
-      +'<details><summary>All recent actions ('+T.items.length+')</summary><ul>'+list+'</ul></details>'
+    return '<div class="tn-i"><p class="tn-n">Latest official actions</p>'
+      +'<details open><summary>All recent actions ('+T.items.length+')</summary><ul>'+list+'</ul></details>'
       +'<p class="tn-note">Official actions from the Federal Register, the White House and the U.S. Senate, checked every hour'+(T.updated?' (last '+e(when(T.updated))+')':'')+'. Titles are shown as the issuing office wrote them.</p></div>';
   }
   function said(){
@@ -4753,6 +4774,7 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
     try{ h+=interviews(); }catch(_){}
     try{ h+=moments(); }catch(_){}
     box.innerHTML=h;
+    try{ barRender(); }catch(_){}
   }
   box.addEventListener('click',function(ev){
     var b=ev.target.closest&&ev.target.closest('.ad-sh'); if(!b) return;
@@ -4762,7 +4784,7 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
   });
   function load(u){ return fetch(u,{cache:'no-cache'}).then(function(r){ return r.ok?r.json():null; },function(){ return null; }); }
   try{ Promise.all([load('data/admin.json'),load('data/admin_ticker.json'),load('data/admin_moments.json')]).then(function(r){ A=r[0]; T=r[1]; M=r[2];
-    if(!A||!A.president){ box.innerHTML='<p class="tn-note">This section could not load. Try again in a minute.</p>'; return; } render(); }); }catch(_){}
+    if(!A||!A.president){ box.innerHTML='<p class="tn-note">This section could not load. Try again in a minute.</p>'; document.getElementById('abRun').innerHTML='<span class="note" style="padding:8px">The administration could not load. Try again in a minute.</span>'; document.getElementById('abTm').classList.add('still'); document.getElementById('abG').textContent='–'; return; } render(); }); }catch(_){}
 })();
 </script>
 </body></html>
