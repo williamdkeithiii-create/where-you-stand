@@ -1,6 +1,6 @@
 {
  "_about": "Trending stories on Where You Stand. Same file for every visitor, in every ZIP. Each story shows what officials did and how each one voted, linked to the official record. Trending stories never count toward any grade. Hand-checked fields: t, d, place, facts, action, votes. scripts/trending_refresh.py adds the newest coverage, the ZIP list and the end date every hour, and refuses to save a file that fails its checks.",
- "updated": "2026-12-13T10:06Z",
+ "updated": "2026-12-14T05:06Z",
  "keep_days": 14,
  "stories": [
   {
@@ -80,6 +80,12 @@
    ],
    "news": [
     {
+     "t": "John Wayne’s Family Say Final Vote Needed To Change Airport Name",
+     "s": "Newsweek",
+     "d": "2026-12-13T11:58Z",
+     "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTHNMNjN6QjFYeE83SkZVbmMySHRKVHRWSmpneHlYZ0tOdnVIRjZZZVlnOTBKbmw1YkJ1TlRlM2FGQU1ON1JPUndLNGU4d1ZCLUw0dUxaS0d2Ml8xaFFxOXZRblhBX05SdlRDal9FNk9aZnBxazRzNlk3eFRtd3N4LUNTa1U2eUJycWc?oc=5"
+    },
+    {
      "t": "John Wayne’s family breaks silence as airport renaming fight heats up",
      "s": "New York Post",
      "d": "2026-12-13T00:58Z",
@@ -90,12 +96,6 @@
      "s": "Orange County Register",
      "d": "2026-12-11T20:11Z",
      "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQY3JZRnhIVl9OWDQ0TTdiNFg2Q3cxMDNVWTN1OFVuNGlNb04yZFlwTFZNNE9xQjd4Q2g5VS1ZY1pDWjlSdXFvSHNEenM3UXpMVUFIS1VUR3lzbi0tODhkajRtblhtWVEyb3NqUGJfb1ZpZmpXb282QUpQNVpDcGNsVGl3T1BpNVhsQmNlQzZjUFVBMVI5R0tSNTRsUVRWcncybmQzT245MWJJM0xMdk54TmV6ZmdvS1hzVUVJbjJneEJyek41NV8zQmlERzNOMnpFVEh6emprSWRJOGo3eW5F?oc=5"
-    },
-    {
-     "t": "John Wayne’s Son Says Forest, Peak Renaming ‘Really Special’ for Family",
-     "s": "Newsweek",
-     "d": "2026-12-11T17:29Z",
-     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNLTl0SXRKcmwtNXRxa1owRlNXalJ6WmRLUEkzMDFMVk9UMHluWFIzSFNLejBwWVJ1Q3V3MnFXYU53VWlSdklJX3d1MlZVc2ExMHdHYllIVDY2NDl0aGdWSmJiNktIVXNQT1pHWS1QWXY5cXFPRklBN1F4VHVXbldVX2RzYUNUaDBuRnp2ZU8zdWpnS1pDMTROdEMyUm5OYThfdjkw?oc=5"
     },
     {
      "t": "John Wayne’s son wants airport statue to spend a few years in Texas, then come home to Newport Beach",
