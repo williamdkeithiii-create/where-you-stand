@@ -81,6 +81,15 @@ T4 = json.load(open(os.path.join(d4, 'data', 'admin_ticker.json')))
 check('new president detected (page shows Grade coming)', T4['new_administration'] is True)
 check('no promise matching for a new president', not any(i.get('related') for i in T4['items']))
 
+import importlib.util as _iu
+_sp = _iu.spec_from_file_location('ar', os.path.join(ROOT, 'scripts', 'admin_refresh.py')); _ar = _iu.module_from_spec(_sp); _sp.loader.exec_module(_ar)
+_x = [{'id': 'a', 'src': 'whitehouse.gov', 't': 'Joint Statement on the United States and Viet Nam Reciprocal Trade Agreement', 'd': '2026-12-14T20:00:00Z'},
+      {'id': 'b', 'src': 'ustr.gov', 't': 'United States and Viet Nam Sign Reciprocal Trade Agreement', 'd': '2026-12-14T22:00:00Z'},
+      {'id': 'c', 'src': 'whitehouse.gov', 't': 'Presidential Message on Hanukkah', 'd': '2026-12-14T21:00:00Z'}]
+_ar.cross_check(_x)
+check('cross-check matches the same story from two official sources', _x[0].get('matched') == ['b'] and _x[1].get('matched') == ['a'])
+check('cross-check leaves an unrelated item unmatched', not _x[2].get('matched'))
+
 if '--live' in sys.argv:
     d5 = copy()
     r = subprocess.run([sys.executable, '-I', os.path.join(ROOT, 'scripts', 'admin_refresh.py'), d5], capture_output=True, text=True)
