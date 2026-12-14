@@ -33,5 +33,5 @@ def slim(fn):
 ex = [slim(f) for f in sorted(glob.glob(os.path.join(osdir, 'data', '*', 'executive', '*.yml')))]
 mu = [slim(f) for f in sorted(glob.glob(os.path.join(osdir, 'data', '*', 'municipalities', '*.yml')))]
 print('SCAN_OS_EXEC_COUNT', len(ex)); print('SCAN_OS_MUNI_COUNT', len(mu))
-print('SCAN_OS_EXEC', json.dumps(ex, ensure_ascii=False))
-print('SCAN_OS_MUNI', json.dumps(mu, ensure_ascii=False))
+print('SCAN_OS_EXEC', json.dumps(ex, ensure_ascii=False, default=str))
+print('SCAN_OS_MUNI', json.dumps(mu, ensure_ascii=False, default=str))
