@@ -1,0 +1,92 @@
+{
+ "ran": "2026-12-14T22:49:27Z",
+ "event": "G20 Leaders' Summit, Miami",
+ "score": "15 of 17",
+ "checks": [
+  {
+   "check": "every source was checked and labeled working, blocked or not reachable",
+   "pass": true,
+   "detail": "working 12, blocked 4, not reachable 11"
+  },
+  {
+   "check": "ticker refreshed within the last 2 hours",
+   "pass": true,
+   "detail": "0.0 h ago"
+  },
+  {
+   "check": "newest White House item is under 24 hours old",
+   "pass": true,
+   "detail": "1.9 h"
+  },
+  {
+   "check": "every feed answered or kept its last good items",
+   "pass": true,
+   "detail": "{\"Federal Register\": \"ok\", \"White House actions\": \"ok\", \"Bills, summits and agreements\": \"ok\", \"Senate confirmations\": \"ok\", \"Department actions\": \"ok\", \"Department statements\": \"ok\"}"
+  },
+  {
+   "check": "every feed answered this hour (none fell back)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "every item is labeled Said or Done",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "no statement is linked to a promise as if it were done",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "every item links to an official source (.gov, .mil, official mission)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "no duplicate items",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "department statements are coming in",
+   "pass": true,
+   "detail": "42 from 5 departments"
+  },
+  {
+   "check": "department actions (Federal Register) are coming in",
+   "pass": true,
+   "detail": "140 from 12 departments"
+  },
+  {
+   "check": "items are tied to the right department head",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "cross-checking finds items in 2+ official sources",
+   "pass": false,
+   "detail": "0 matched"
+  },
+  {
+   "check": "G20 items found and tagged to the summit",
+   "pass": false,
+   "detail": "0 items: "
+  },
+  {
+   "check": "summit shows as a live event",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "department heads all have a grade or a reason",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "pledge window is 3 to 30 days",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}
