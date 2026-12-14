@@ -1,0 +1,261 @@
+"""Hourly refresh of the administration ticker and moments (runs on GitHub's servers).
+
+Writes only:
+  data/admin_ticker.json   official actions of the sitting administration, newest first (last 45 days, up to 80)
+  data/admin_moments.json  on-camera clips of administration officials, from the outlets' own YouTube channels
+  data/admin_queue.json    interviews waiting for a Said vs. Done check (never shown as graded)
+
+Sources (all official, free; see data/admin.json and the agency notes):
+  - Federal Register API, presidential documents (executive orders, proclamations, memoranda, notices ...). No key.
+  - White House presidential actions RSS (same-day orders, proclamations, memoranda, nominations).
+  - White House briefings and statements RSS, only "Signed into Law" and "Vetoed" items.
+  - Senate confirmed civilian nominations XML.
+  - YouTube Data API (only when the YOUTUBE_API_KEY secret is set). Without a key no clips are pulled:
+    YouTube's robots.txt does not allow automated reads of its public feeds.
+
+Rules:
+  - Nothing here touches a grade. A ticker item whose title shares words with one of the president's promises
+    is marked "related to promise N" so a reviewer can look; the grade changes only after a checked review.
+  - Every link must be https. Our own wording comes from fixed labels; official titles are shown as written.
+  - If a source fails, its items from the last good run are kept, so one bad hour never empties the ticker.
+  - If the checks fail, nothing is written and the step fails (the run shows red).
+  - The president is read from the newest Federal Register document. If it differs from data/admin.json,
+    the ticker shows the new administration's actions and the page shows "Grade coming" for the new president.
+
+Usage: python3 -I scripts/admin_refresh.py REPO_DIR [--offline FIXTURE_DIR]
+"""
+import html, json, os, re, sys, urllib.parse, urllib.request
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
+
+ROOT = sys.argv[1] if len(sys.argv) > 1 else '.'
+FIX = sys.argv[sys.argv.index('--offline') + 1] if '--offline' in sys.argv else None
+P = lambda *a: os.path.join(ROOT, *a)
+NOW = datetime.fromisoformat(os.environ['ADMIN_NOW']) if os.environ.get('ADMIN_NOW') else datetime.now(timezone.utc)
+UA = {'User-Agent': 'WhereYouStand-admin/1.0 (nonpartisan voter guide; whereyoustand.app)'}
+ADMIN = json.load(open(P('data', 'admin.json')))
+LABELS = ADMIN['labels']['ticker']
+LOADED = re.compile(r'\b(' + '|'.join(map(re.escape, ADMIN['labels'].get('avoid_words', []))) + r')\b', re.I)
+KEEP_DAYS, MAX_ITEMS = 45, 80
+GRADE_KEYS = {'grade', 'pct', 'score', 'score_pct', 'points'}
+
+
+def get(url, timeout=25):
+    if FIX:
+        name = re.sub(r'[^a-z0-9]+', '_', urllib.parse.urlparse(url).netloc + urllib.parse.urlparse(url).path.lower()).strip('_')
+        fp = os.path.join(FIX, name)
+        if not os.path.exists(fp):
+            raise IOError('no fixture ' + name)
+        return open(fp, 'rb').read()
+    req = urllib.request.Request(url, headers=UA)
+    return urllib.request.urlopen(req, timeout=timeout).read()
+
+
+def z(d):
+    return d.astimezone(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+
+
+def day(s):
+    return datetime.strptime(s[:10], '%Y-%m-%d').replace(tzinfo=timezone.utc, hour=12)
+
+
+def rss_items(raw):
+    out = []
+    for it in re.findall(r'<item>(.*?)</item>', raw, re.S):
+        def tag(t):
+            m = re.search(r'<%s[^>]*>(.*?)</%s>' % (t, t), it, re.S)
+            return html.unescape(re.sub(r'<!\[CDATA\[|\]\]>', '', m.group(1))).strip() if m else ''
+        cats = [html.unescape(re.sub(r'<!\[CDATA\[|\]\]>', '', c)).strip() for c in re.findall(r'<category[^>]*>(.*?)</category>', it, re.S)]
+        out.append({'title': tag('title'), 'link': tag('link'), 'pub': tag('pubDate'), 'cats': cats})
+    return out
+
+
+def promise_hits(title):
+    t = title.lower()
+    hits = []
+    for p in ADMIN['president']['promises']:
+        if any(k and re.search(r'\b' + re.escape(k.lower()) + r'\b', t) for k in p.get('keywords', [])):
+            hits.append(p['n'])
+    return hits
+
+
+def fed_register():
+    since = (NOW - timedelta(days=KEEP_DAYS)).strftime('%Y-%m-%d')
+    q = [('conditions[type][]', 'PRESDOCU'), ('conditions[publication_date][gte]', since), ('order', 'newest'), ('per_page', '100')]
+    for f in ['title', 'document_number', 'html_url', 'signing_date', 'publication_date', 'subtype', 'executive_order_number',
+              'proclamation_number', 'citation', 'president']:
+        q.append(('fields[]', f))
+    x = json.loads(get('https://www.federalregister.gov/api/v1/documents.json?' + urllib.parse.urlencode(q)))
+    out, pres = [], None
+    for r in x.get('results', []):
+        sub = (r.get('subtype') or 'other').lower().replace(' ', '_')
+        num = r.get('executive_order_number') or r.get('proclamation_number')
+        p = r.get('president') or {}
+        pres = pres or (p.get('identifier') if isinstance(p, dict) else None)
+        d = r.get('signing_date') or r.get('publication_date')
+        out.append({'id': 'fr:' + r['document_number'], 'kind': LABELS.get(sub, LABELS.get('other', 'Presidential document')),
+                    'n': str(num) if num else '', 't': r['title'], 'u': r['html_url'], 'd': z(day(d)),
+                    'src': 'Federal Register', 'note': ('Published ' + r['publication_date']) if r.get('publication_date') else ''})
+    return out, pres
+
+
+WH_CATS = {'Executive Orders': 'executive_order', 'Proclamations': 'proclamation', 'Presidential Memoranda': 'memorandum',
+           'Nominations & Appointments': 'nomination'}
+
+
+def white_house():
+    out = []
+    for it in rss_items(get('https://www.whitehouse.gov/presidential-actions/feed/').decode('utf-8', 'replace')):
+        k = next((WH_CATS[c] for c in it['cats'] if c in WH_CATS), 'other')
+        out.append({'id': 'wh:' + it['link'], 'kind': LABELS.get(k, 'Presidential document'), 'n': '', 't': it['title'],
+                    'u': it['link'], 'd': z(parsedate_to_datetime(it['pub'])), 'src': 'The White House', 'note': ''})
+    return out
+
+
+def bills():
+    out = []
+    for it in rss_items(get('https://www.whitehouse.gov/briefings-statements/feed/').decode('utf-8', 'replace')):
+        t = it['title']
+        if re.search(r'signed into law', t, re.I):
+            k = 'signed_into_law'
+        elif re.search(r'\bveto', t, re.I):
+            k = 'veto'
+        else:
+            continue
+        out.append({'id': 'wh:' + it['link'], 'kind': LABELS[k], 'n': '', 't': t, 'u': it['link'],
+                    'd': z(parsedate_to_datetime(it['pub'])), 'src': 'The White House', 'note': ''})
+    return out
+
+
+def senate():
+    raw = get('https://www.senate.gov/legislative/LIS/nominations/NomCivilianConfirmed.xml').decode('utf-8', 'replace')
+    out = []
+    for n in re.findall(r'<Nomination>(.*?)</Nomination>', raw, re.S)[:200]:
+        def tag(t):
+            m = re.search(r'<%s>(.*?)</%s>' % (t, t), n, re.S)
+            return html.unescape(m.group(1)).strip() if m else ''
+        num, desc, dt = tag('Number'), tag('Description'), tag('ReportingStageDate') or tag('LatestActionDate')
+        if not num or not dt:
+            continue
+        try:
+            d = datetime.strptime(dt, '%m/%d/%Y').replace(tzinfo=timezone.utc, hour=12)
+        except ValueError:
+            continue
+        cong = re.sub(r'\D', '', tag('Congress')) or '119'
+        out.append({'id': 'sen:' + num, 'kind': LABELS.get('confirmed', 'Confirmed'), 'n': num,
+                    't': re.sub(r'\s+', ' ', desc)[:220] or ('Nomination ' + num),
+                    'u': 'https://www.congress.gov/nomination/%sth-congress/%s' % (cong, re.sub(r'^PN', '', num)),
+                    'd': z(d), 'src': 'U.S. Senate', 'note': ''})
+    return out
+
+
+def youtube(key):
+    names = [(r['name'], [r['name']] + r.get('match', [])) for r in ADMIN['roster']]
+    out = []
+    for ch in ADMIN['clip_channels']:
+        pl = 'UU' + ch['id'][2:]
+        u = 'https://www.googleapis.com/youtube/v3/playlistItems?' + urllib.parse.urlencode(
+            {'part': 'snippet', 'playlistId': pl, 'maxResults': 25, 'key': key})
+        try:
+            x = json.loads(get(u))
+        except Exception as e:
+            print('clips', ch['outlet'], 'failed:', e)
+            continue
+        for it in x.get('items', []):
+            s = it['snippet']; t = s.get('title', '')
+            who = [n for n, ms in names if any(m and re.search(r'\b' + re.escape(m) + r'\b', t, re.I) for m in ms)]
+            if not who:
+                continue
+            vid = s['resourceId']['videoId']
+            out.append({'id': 'yt:' + vid, 'v': vid, 't': t, 'u': 'https://www.youtube.com/watch?v=' + vid,
+                        'outlet': ch['outlet'], 'lean': ch['lean'], 'who': who, 'd': s.get('publishedAt', '')})
+    return out
+
+
+def validate(items, what):
+    ids = set()
+    for i in items:
+        assert i['id'] not in ids, 'duplicate ' + i['id']; ids.add(i['id'])
+        assert i['u'].startswith('https://'), what + ' link not https: ' + i['u']
+        assert i['t'] and i['d'], what + ' missing title/date'
+        assert not (GRADE_KEYS & set(i)), what + ' item carries a grade field'
+        if what == 'ticker':
+            assert i['kind'] in LABELS.values(), 'unknown label ' + i['kind']
+            assert not LOADED.search(i['kind'] + ' ' + i.get('note', '')), 'loaded word in our wording'
+
+
+def main():
+    old_t = {'items': []}
+    if os.path.exists(P('data', 'admin_ticker.json')):
+        old_t = json.load(open(P('data', 'admin_ticker.json')))
+    cut = z(NOW - timedelta(days=KEEP_DAYS))
+    got, status, pres = {}, {}, None
+    for name, fn in [('Federal Register', fed_register), ('White House actions', white_house),
+                     ('Bills signed and vetoes', bills), ('Senate confirmations', senate)]:
+        try:
+            r = fn()
+            if name == 'Federal Register':
+                r, pres = r
+            got[name] = r; status[name] = 'ok'
+        except Exception as e:
+            status[name] = 'kept last good items (%s)' % type(e).__name__
+            got[name] = [i for i in old_t.get('items', []) if i.get('feed') == name]
+            print(name, 'failed:', e)
+    items, seen = [], set()
+    for name, L in got.items():
+        for i in L:
+            if i['d'] < cut or i['id'] in seen:
+                continue
+            # The same order shows in the White House feed (same day) and the Federal Register (days later): keep one.
+            key = re.sub(r'\W+', ' ', i['t'].lower()).strip()[:80]
+            if key in seen:
+                continue
+            seen.add(i['id']); seen.add(key)
+            i['feed'] = name
+            h = promise_hits(i['t'])
+            if h and pres in (None, ADMIN['president']['slug']):
+                i['related'] = h
+            items.append(i)
+    items.sort(key=lambda i: i['d'], reverse=True)
+    items = items[:MAX_ITEMS]
+    validate(items, 'ticker')
+    if not items:
+        raise SystemExit('ticker would be empty; keeping the old file')
+    ticker = {'updated': z(NOW), 'president': pres or ADMIN['president']['slug'], 'feeds': status, 'items': items}
+    switched = bool(pres and pres != ADMIN['president']['slug'])
+    ticker['new_administration'] = switched
+
+    key = os.environ.get('YOUTUBE_API_KEY', '')
+    old_m = json.load(open(P('data', 'admin_moments.json'))) if os.path.exists(P('data', 'admin_moments.json')) else {'items': []}
+    clips = youtube(key) if key else []
+    # Stored clip data is refreshed or dropped within 30 days (YouTube API rule).
+    keep = [c for c in old_m.get('items', []) if c.get('d', '') >= z(NOW - timedelta(days=30)) and key]
+    m, ids = [], set()
+    for c in clips + keep:
+        if c['id'] not in ids:
+            ids.add(c['id']); m.append(c)
+    m.sort(key=lambda c: c['d'], reverse=True)
+    validate(m, 'moments')
+    moments = {'updated': z(NOW), 'source': 'youtube-api' if key else 'none', 'items': m[:60],
+               'note': '' if key else 'Clips start when the YouTube key is added. Interviews below come from the outlets\' own pages.'}
+
+    queue = {'updated': z(NOW), 'items': []}
+    try:
+        for it in rss_items(get('https://www.whitehouse.gov/releases/feed/').decode('utf-8', 'replace')):
+            if re.search(r'sunday show|meet the press|face the nation|this week|state of the union|fox news sunday', it['title'], re.I):
+                queue['items'].append({'t': it['title'], 'u': it['link'], 'd': z(parsedate_to_datetime(it['pub'])), 'status': 'to be checked'})
+    except Exception as e:
+        print('interview queue failed:', e)
+    for c in m:
+        if re.search(r'meet the press|face the nation|this week|state of the union|fox news sunday|interview', c['t'], re.I):
+            queue['items'].append({'t': c['t'], 'u': c['u'], 'd': c['d'], 'who': c['who'], 'status': 'to be checked'})
+
+    for f, obj in [('admin_ticker.json', ticker), ('admin_moments.json', moments), ('admin_queue.json', queue)]:
+        tmp = P('data', f + '.tmp')
+        json.dump(obj, open(tmp, 'w'), indent=1, ensure_ascii=False)
+        os.replace(tmp, P('data', f))
+    print('ticker', len(items), status, '| moments', len(m), '| queue', len(queue['items']), '| president', pres, '| switched', switched)
+
+
+if __name__ == '__main__':
+    main()
