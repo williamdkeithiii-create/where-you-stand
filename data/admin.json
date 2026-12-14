@@ -2277,6 +2277,197 @@
      "second_why": "navy.mil refused automated reading."
     }
    ]
+  },
+  {
+   "id": "crenshaw-cbs-2026-12-13",
+   "official": "Dan Crenshaw",
+   "role": "U.S. Representative, Texas",
+   "outlet": "CBS News",
+   "show": "Face the Nation",
+   "date": "2026-12-13",
+   "transcript_url": "https://www.cbsnews.com/news/dan-crenshaw-texas-republican-face-the-nation-transcript-12-13-2026/",
+   "skipped_count": 30,
+   "skipped": [
+    "Democrats need to make the argument ... to prevent the president from stopping Iran from having a nuclear weapon: opinion",
+    "Iran was building so many missiles and drones that it would be impossible to overwhelm them: describing words that can't be measured",
+    "That's why it had to start. So it was a clear and imminent danger: claim about a cause; opinion",
+    "finally Iran knows that we're serious: claim about others' state of mind",
+    "Time is on our side, not their side: opinion",
+    "Don't destroy our military and national security by not pushing forward an NDAA: opinion",
+    "You're going to have a very close to a veto-proof majority in January: prediction",
+    "I can't say hypothetically what I'm going to vote for: declined to answer",
+    "She hasn't spoken with him because he's one of the busiest men on earth: claim about a cause",
+    "I hope that that progress looks like Democrats giving in on Iran and Republicans giving in on Ukraine: opinion",
+    "Yeah, maybe there should be more: opinion",
+    "I know he made the case to, at least, me and many of my colleagues: private meetings, not a public record",
+    "does he have time to hold hands with every single member of Congress: opinion",
+    "I don't know what they're planning: declined to answer",
+    "There's a lot of options on the table with Cuba: not measurable",
+    "The Cuban government is at its weakest it's ever been: describing words that can't be measured",
+    "taking Cuba off the map ... would not be the worst thing for America / I would support it: opinion",
+    "I like this administration's foreign policy because I think the president is thinking long term: opinion",
+    "They're thinking about how do we stabilize all of these problems ... focus our entirety on China: claim about motives",
+    "we don't know any criminal behavior / it wouldn't be criminal: legal opinion",
+    "there needs to be more debriefings of him: general goal",
+    "yes, she had access. Yes, she was there. They were in Chinese hotels: classified briefing, not a public record",
+    "there's a number of reasons why someone like him would not receive a briefing ... maybe I want to keep watching this: speculation about motives",
+    "he doesn't actually have state secrets ... not going to have all of the secrets to how to build an NVIDIA chip on his laptop: not a public record",
+    "The Senate needs to pass the bill: opinion",
+    "They know how bad this is hurting our national security: claim about motives",
+    "our clock is ticking very badly right now: describing words that can't be measured",
+    "it is the most important intelligence tool that we have: opinion",
+    "It is a complete lie that it is spying on the American people: opinion",
+    "requiring a warrant for just searching the database is absolutely insane: opinion"
+   ],
+   "status": "held",
+   "held_reason": "Statements 1, 2 and 6 are not yet rated by the first reviewer (second reviewer: 1 Does not match the record, 2 Partly matches, 6 Matches the record but unsettled); official transcripts for 2 and 6 and the NDAA precedent for 1 still need settling. Statement 8 (Partly matches, both agree) is not yet checked against CBS's own video. Statements 3, 4, 5, 7, 8 and 9 agree.",
+   "checked": "2026-12-14",
+   "statements": [
+    {
+     "n": 1,
+     "kind": "claim",
+     "quote": "for the first time ever, the NDAA should have a policy in there that is- is specific to the actions against a specific country. That would be the first time.",
+     "rating": "Not rated yet",
+     "why": "First reviewer has not yet found an enacted defense authorization provision that settles whether this would be the first.",
+     "sources": [],
+     "second": "Does not match the record",
+     "agree": false,
+     "second_why": "Cites FY2012 NDAA Sec. 1245 (Iran financial-sector sanctions) and FY2021 NDAA Sec. 1215 (Afghanistan troop limit); whether these are 'actions against a specific country' is not yet settled."
+    },
+    {
+     "n": 2,
+     "kind": "claim",
+     "quote": "And he's made his case publicly, not just now, but for decades. Him and Marco Rubio have been saying Iran can't have a nuclear bomb.",
+     "rating": "Not rated yet",
+     "why": "First reviewer has not yet opened official records of the two men's earliest statements on this.",
+     "sources": [],
+     "second": "Partly matches",
+     "agree": false,
+     "second_why": "Official records (2015 Congressional Record, 2018 NSPM-11) go back about 11 to 15 years rather than decades."
+    },
+    {
+     "n": 3,
+     "kind": "claim",
+     "quote": "We have a blockade that's working.",
+     "rating": "Matches the record",
+     "why": "CENTCOM resumed the naval blockade of Iranian ports on July 14, 2026 and reported on Dec. 6, 2026 that it was still enforcing it; 'working' is a judgment and is not graded.",
+     "sources": [
+      {
+       "t": "U.S. Disables Commercial Tanker Attempting to Violate Blockade Against Iran (CENTCOM via DVIDS)",
+       "u": "https://www.dvidshub.net/news/580826/us-disables-commercial-tanker-attempting-violate-blockade-against-iran",
+       "d": "2026-12-06"
+      },
+      {
+       "t": "CENTCOM: U.S. Forces to Resume Naval Blockade Against Iran",
+       "u": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4542098/us-forces-to-resume-naval-blockade-against-iran/",
+       "d": "2026-07-13"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 4,
+     "kind": "claim",
+     "quote": "you know they have indictments right now and for multiple people in Cuba.",
+     "rating": "Matches the record",
+     "why": "The Justice Department unsealed a superseding indictment on May 20, 2026 charging Raul Castro and five co-defendants.",
+     "sources": [
+      {
+       "t": "United States Unseals Superseding Indictment Charging Raul Castro and Five Castro Regime Co-Defendants",
+       "u": "https://www.justice.gov/opa/pr/united-states-unseals-superseding-indictment-charging-raul-castro-and-five-castro-regime-co",
+       "d": "2026-05-20"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 5,
+     "kind": "claim",
+     "quote": "The administration has been talking to Cuba, trying to come to some kind of deal.",
+     "rating": "Matches the record",
+     "why": "In remarks published in the Daily Compilation of Presidential Documents, the President said in February 2026 that Secretary Rubio was talking to Cuba and that Cuba should make a deal.",
+     "sources": [
+      {
+       "t": "Remarks and an Exchange With Reporters Aboard Air Force One (DCPD-202600112)",
+       "u": "https://www.govinfo.gov/content/pkg/DCPD-202600112/pdf/DCPD-202600112.pdf",
+       "d": "2026-02-16"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 6,
+     "kind": "claim",
+     "quote": "the president says, 'Look, this was still the right thing to do, even if it costs us midterms.'",
+     "rating": "Not rated yet",
+     "why": "No official transcript of the President's post-election remarks on this was found in this run.",
+     "sources": [],
+     "second": "Matches the record",
+     "agree": false,
+     "second_why": "May 27, 2026 Cabinet meeting remarks ('I don't care about the midterms') support the substance; the post-election wording was found only in news reports, so the second reviewer marked it unsettled."
+    },
+    {
+     "n": 7,
+     "kind": "claim",
+     "quote": "We passed it out of the House.",
+     "rating": "Matches the record",
+     "why": "The House passed a Section 702 reauthorization as its amendment to S. 1318 on April 29, 2026.",
+     "sources": [
+      {
+       "t": "S. 1318 Engrossed Amendment House (Foreign Intelligence Accountability Act)",
+       "u": "https://www.govinfo.gov/content/pkg/BILLS-119s1318eah/html/BILLS-119s1318eah.htm",
+       "d": "2026-04-29"
+      },
+      {
+       "t": "Chairman Crawford Statement on House Passage of FISA 702 Reform & Reauthorization Bill (House Intelligence Committee)",
+       "u": "https://intelligence.house.gov/2026/04/29/chairman-crawford-statement-on-house-passage-of-fisa-702-reform-reauthorization-bill/",
+       "d": "2026-04-29"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 8,
+     "kind": "claim",
+     "quote": "I don't understand this, how Senate Democrats like, like Tammy Duckworth voted for this exact bill two years ago.",
+     "rating": "Partly matches",
+     "why": "Sen. Duckworth voted yes on H.R. 7888 on April 19, 2024, but the bill the House passed in April 2026 has different query rules and an added title on central bank digital currency, so it is not the same bill.",
+     "sources": [
+      {
+       "t": "Senate Roll Call Vote 118th Congress, 2nd Session, No. 150 (passage of H.R. 7888)",
+       "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00150.htm",
+       "d": "2024-04-19"
+      },
+      {
+       "t": "S. 1318 Engrossed Amendment House (Foreign Intelligence Accountability Act)",
+       "u": "https://www.govinfo.gov/content/pkg/BILLS-119s1318eah/html/BILLS-119s1318eah.htm",
+       "d": "2026-04-29"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true
+    },
+    {
+     "n": 9,
+     "kind": "claim",
+     "quote": "It had 50 plus reforms in it",
+     "rating": "Matches the record",
+     "why": "The House Speaker's April 2024 fact sheet counts 56 changes in the 2024 bill; the count is the sponsors' own tally.",
+     "sources": [
+      {
+       "t": "Speaker Johnson Releases Fact Sheet on Reforming Intelligence and Securing America Act",
+       "u": "https://mikejohnson.house.gov/news/documentsingle.aspx?DocumentID=1377",
+       "d": "2024-04-12"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    }
+   ]
   }
  ],
  "roster": [
