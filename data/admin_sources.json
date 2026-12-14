@@ -1,0 +1,354 @@
+{
+ "checked": "2026-12-14T22:54:13Z",
+ "counts": {
+  "working": 12,
+  "blocked": 4,
+  "not reachable": 11
+ },
+ "sources": [
+  {
+   "id": "fr-agencies",
+   "name": "Federal Register, every department (rules and proposed rules)",
+   "kind": "done",
+   "u": "https://www.federalregister.gov/api/v1/documents.json",
+   "status": "working",
+   "why": "HTTP 200",
+   "feed": "https://www.federalregister.gov/api/v1/documents.json"
+  },
+  {
+   "id": "wh-actions",
+   "name": "White House presidential actions",
+   "kind": "done",
+   "u": "https://www.whitehouse.gov/presidential-actions/feed/",
+   "status": "working",
+   "why": "30 items",
+   "feed": "https://www.whitehouse.gov/presidential-actions/feed/",
+   "tried": [
+    "https://www.whitehouse.gov/presidential-actions/feed/"
+   ]
+  },
+  {
+   "id": "wh-briefings",
+   "name": "White House statements, remarks, briefings and readouts",
+   "kind": "said",
+   "u": "https://www.whitehouse.gov/briefings-statements/feed/",
+   "status": "working",
+   "why": "30 items",
+   "feed": "https://www.whitehouse.gov/briefings-statements/feed/",
+   "tried": [
+    "https://www.whitehouse.gov/briefings-statements/feed/"
+   ]
+  },
+  {
+   "id": "senate",
+   "name": "U.S. Senate confirmations",
+   "kind": "done",
+   "u": "https://www.senate.gov/legislative/LIS/nominations/NomCivilianConfirmed.xml",
+   "status": "not reachable",
+   "why": "HTTP 200, no feed items",
+   "feed": "",
+   "tried": [
+    "https://www.senate.gov/legislative/LIS/nominations/NomCivilianConfirmed.xml"
+   ]
+  },
+  {
+   "id": "yt-wh",
+   "name": "White House official video (YouTube)",
+   "kind": "said",
+   "u": "https://www.youtube.com/@WhiteHouse",
+   "status": "not reachable",
+   "why": "Waiting on the free YouTube key (Will adds it himself).",
+   "feed": ""
+  },
+  {
+   "id": "x-official",
+   "name": "Official X accounts of the president and department heads",
+   "kind": "said",
+   "u": "https://x.com/",
+   "status": "not reachable",
+   "why": "X only allows reading posts through its paid API. We do not read X any other way.",
+   "feed": ""
+  },
+  {
+   "id": "dept:bessent",
+   "name": "Secretary of the Treasury (official site)",
+   "kind": "said",
+   "u": "https://home.treasury.gov/",
+   "who": "bessent",
+   "status": "not reachable",
+   "why": "HTTP 404, no feed items",
+   "feed": "",
+   "tried": [
+    "https://home.treasury.gov/news/press-releases/feed",
+    "https://home.treasury.gov/rss.xml"
+   ]
+  },
+  {
+   "id": "dept:blanche",
+   "name": "Attorney General (official site)",
+   "kind": "said",
+   "u": "https://www.justice.gov/",
+   "who": "blanche",
+   "status": "working",
+   "why": "25 items",
+   "feed": "https://www.justice.gov/news/rss?type=press_release&m=1",
+   "tried": [
+    "https://www.justice.gov/news/rss?type=press_release&m=1"
+   ]
+  },
+  {
+   "id": "dept:burgum",
+   "name": "Secretary of the Interior (official site)",
+   "kind": "said",
+   "u": "https://www.doi.gov/",
+   "who": "burgum",
+   "status": "not reachable",
+   "why": "HTTP 404, no feed items",
+   "feed": "",
+   "tried": [
+    "https://www.doi.gov/feeds/list/22038/rss",
+    "https://www.doi.gov/news/rss.xml"
+   ]
+  },
+  {
+   "id": "dept:clayton",
+   "name": "Director of National Intelligence (official site)",
+   "kind": "said",
+   "u": "https://www.dni.gov/",
+   "who": "clayton",
+   "status": "working",
+   "why": "441 items (feed the homepage lists)",
+   "feed": "https://www.odni.gov/feed/",
+   "tried": [
+    "https://www.dni.gov/index.php/newsroom/press-releases?format=feed&type=rss",
+    "https://www.odni.gov/feed/"
+   ]
+  },
+  {
+   "id": "dept:collins",
+   "name": "Secretary of Veterans Affairs (official site)",
+   "kind": "said",
+   "u": "https://news.va.gov/",
+   "who": "collins",
+   "status": "working",
+   "why": "30 items",
+   "feed": "https://news.va.gov/feed/",
+   "tried": [
+    "https://news.va.gov/feed/"
+   ]
+  },
+  {
+   "id": "dept:duffy",
+   "name": "Secretary of Transportation (official site)",
+   "kind": "said",
+   "u": "https://www.transportation.gov/",
+   "who": "duffy",
+   "status": "not reachable",
+   "why": "HTTP 404, no feed items",
+   "feed": "",
+   "tried": [
+    "https://www.transportation.gov/rss/briefing-room.xml",
+    "https://www.transportation.gov/briefing-room/rss"
+   ]
+  },
+  {
+   "id": "dept:greer",
+   "name": "U.S. Trade Representative (official site)",
+   "kind": "said",
+   "u": "https://ustr.gov/",
+   "who": "greer",
+   "status": "working",
+   "why": "10 items",
+   "feed": "https://ustr.gov/rss.xml",
+   "tried": [
+    "https://ustr.gov/rss.xml"
+   ]
+  },
+  {
+   "id": "dept:hegseth",
+   "name": "Secretary of Defense (official site)",
+   "kind": "said",
+   "u": "https://www.war.gov/",
+   "who": "hegseth",
+   "status": "working",
+   "why": "10 items",
+   "feed": "https://www.war.gov/DesktopModules/ArticleCS/RSS.ashx?ContentType=9&Site=945&max=10",
+   "tried": [
+    "https://www.war.gov/DesktopModules/ArticleCS/RSS.ashx?ContentType=9&Site=945&max=10"
+   ]
+  },
+  {
+   "id": "dept:kennedy",
+   "name": "Secretary of Health and Human Services (official site)",
+   "kind": "said",
+   "u": "https://www.hhs.gov/",
+   "who": "kennedy",
+   "status": "working",
+   "why": "10 items",
+   "feed": "https://www.hhs.gov/rss/news.xml",
+   "tried": [
+    "https://www.hhs.gov/rss/news.xml"
+   ]
+  },
+  {
+   "id": "dept:loeffler",
+   "name": "Administrator, Small Business Administration (official site)",
+   "kind": "said",
+   "u": "https://www.sba.gov/",
+   "who": "loeffler",
+   "status": "working",
+   "why": "10 items",
+   "feed": "https://www.sba.gov/rss",
+   "tried": [
+    "https://www.sba.gov/rss/news",
+    "https://www.sba.gov/rss"
+   ]
+  },
+  {
+   "id": "dept:lutnick",
+   "name": "Secretary of Commerce (official site)",
+   "kind": "said",
+   "u": "https://www.commerce.gov/",
+   "who": "lutnick",
+   "status": "blocked",
+   "why": "HTTP 403",
+   "feed": "",
+   "tried": [
+    "https://www.commerce.gov/feeds/news"
+   ]
+  },
+  {
+   "id": "dept:mcmahon",
+   "name": "Secretary of Education (official site)",
+   "kind": "said",
+   "u": "https://www.ed.gov/",
+   "who": "mcmahon",
+   "status": "blocked",
+   "why": "HTTP 403",
+   "feed": "",
+   "tried": [
+    "https://www.ed.gov/feed"
+   ]
+  },
+  {
+   "id": "dept:mullin",
+   "name": "Secretary of Homeland Security (official site)",
+   "kind": "said",
+   "u": "https://www.dhs.gov/",
+   "who": "mullin",
+   "status": "not reachable",
+   "why": "HTTP 404, no feed items",
+   "feed": "",
+   "tried": [
+    "https://www.dhs.gov/news-releases/rss.xml",
+    "https://www.dhs.gov/rss.xml"
+   ]
+  },
+  {
+   "id": "dept:ratcliffe",
+   "name": "Director, Central Intelligence Agency (official site)",
+   "kind": "said",
+   "u": "https://www.cia.gov/",
+   "who": "ratcliffe",
+   "status": "not reachable",
+   "why": "HTTP 404, no feed items",
+   "feed": "",
+   "tried": [
+    "https://www.cia.gov/stories/feed/",
+    "https://www.cia.gov/rss.xml"
+   ]
+  },
+  {
+   "id": "dept:rollins",
+   "name": "Secretary of Agriculture (official site)",
+   "kind": "said",
+   "u": "https://www.usda.gov/",
+   "who": "rollins",
+   "status": "working",
+   "why": "10 items",
+   "feed": "https://www.usda.gov/rss/latest-releases.xml",
+   "tried": [
+    "https://www.usda.gov/rss/latest-releases.xml"
+   ]
+  },
+  {
+   "id": "dept:rubio",
+   "name": "Secretary of State (official site)",
+   "kind": "said",
+   "u": "https://www.state.gov/",
+   "who": "rubio",
+   "status": "blocked",
+   "why": "HTTP 403",
+   "feed": "",
+   "tried": [
+    "https://www.state.gov/rss-feed/press-releases/feed/"
+   ]
+  },
+  {
+   "id": "dept:turner",
+   "name": "Secretary of Housing and Urban Development (official site)",
+   "kind": "said",
+   "u": "https://www.hud.gov/",
+   "who": "turner",
+   "status": "not reachable",
+   "why": "HTTP 404, no feed items",
+   "feed": "",
+   "tried": [
+    "https://www.hud.gov/rss/news.xml",
+    "https://www.hud.gov/news/rss"
+   ]
+  },
+  {
+   "id": "dept:vought",
+   "name": "Director, Office of Management and Budget (official site)",
+   "kind": "said",
+   "u": "https://www.whitehouse.gov/omb/",
+   "who": "vought",
+   "status": "not reachable",
+   "why": "HTTP 404, no feed items",
+   "feed": "",
+   "tried": [
+    "https://www.whitehouse.gov/omb/feed/"
+   ]
+  },
+  {
+   "id": "dept:waltz",
+   "name": "U.S. Ambassador to the United Nations (official site)",
+   "kind": "said",
+   "u": "https://usun.usmission.gov/",
+   "who": "waltz",
+   "status": "blocked",
+   "why": "HTTP 403",
+   "feed": "",
+   "tried": [
+    "https://usun.usmission.gov/feed/"
+   ]
+  },
+  {
+   "id": "dept:wright",
+   "name": "Secretary of Energy (official site)",
+   "kind": "said",
+   "u": "https://www.energy.gov/",
+   "who": "wright",
+   "status": "working",
+   "why": "10 items",
+   "feed": "https://www.energy.gov/rss/newsroom.xml",
+   "tried": [
+    "https://www.energy.gov/rss/newsroom.xml"
+   ]
+  },
+  {
+   "id": "dept:zeldin",
+   "name": "Administrator, Environmental Protection Agency (official site)",
+   "kind": "said",
+   "u": "https://www.epa.gov/",
+   "who": "zeldin",
+   "status": "not reachable",
+   "why": "HTTP 202, no feed items",
+   "feed": "",
+   "tried": [
+    "https://www.epa.gov/newsreleases/search/rss"
+   ]
+  }
+ ]
+}

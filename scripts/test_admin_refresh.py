@@ -19,6 +19,9 @@ def run(repo, fx, *extra):
 def copy():
     d = tempfile.mkdtemp(); os.makedirs(os.path.join(d, 'data'))
     shutil.copy(os.path.join(ROOT, 'data', 'admin.json'), os.path.join(d, 'data'))
+    src = os.path.join(ROOT, 'data', 'admin_sources.json')
+    if os.path.exists(src):
+        shutil.copy(src, os.path.join(d, 'data'))
     return d
 h = lambda p: hashlib.sha256(open(p, 'rb').read()).hexdigest()
 
@@ -34,7 +37,10 @@ check('White House copy of a Federal Register order shown once', sum('Critical M
 check('related promise marked on a matching title', any(i.get('related') for i in T['items']))
 check('summit joint statement on the ticker', any(i['kind'] == 'Joint statement' and 'G20' in i['t'] for i in T['items']))
 check('meeting readout on the ticker', any(i['kind'] == 'Meeting readout' for i in T['items']))
-check('fact sheets and plain statements left out', not any('Fact Sheet' in i['t'] or 'Weather' in i['t'] for i in T['items']))
+check('fact sheets and plain statements show as Statement (said), never as actions', all(i['side'] == 'said' and i['kind'] == 'Statement' for i in T['items'] if 'Fact Sheet' in i['t']))
+check('every ticker item is marked said or done', all(i.get('side') in ('said', 'done') for i in T['items']))
+check('no statement is linked to a promise as an action', not any(i['side'] == 'said' and (i.get('related') or i.get('head_related')) for i in T['items']))
+check('summit found as an event', any('g20' in e for i in T['items'] for e in i.get('event', [])))
 check('newest first', [i['d'] for i in T['items']] == sorted([i['d'] for i in T['items']], reverse=True))
 check('no clips without a YouTube key', json.load(open(os.path.join(d, 'data', 'admin_moments.json')))['items'] == [])
 Q = json.load(open(os.path.join(d, 'data', 'admin_queue.json')))
@@ -74,6 +80,15 @@ d4 = copy(); r = run(d4, fx4); print(r.stdout.strip(), r.stderr.strip()[-300:])
 T4 = json.load(open(os.path.join(d4, 'data', 'admin_ticker.json')))
 check('new president detected (page shows Grade coming)', T4['new_administration'] is True)
 check('no promise matching for a new president', not any(i.get('related') for i in T4['items']))
+
+import importlib.util as _iu
+_sp = _iu.spec_from_file_location('ar', os.path.join(ROOT, 'scripts', 'admin_refresh.py')); _ar = _iu.module_from_spec(_sp); _sp.loader.exec_module(_ar)
+_x = [{'id': 'a', 'src': 'whitehouse.gov', 't': 'Joint Statement on the United States and Viet Nam Reciprocal Trade Agreement', 'd': '2026-12-14T20:00:00Z'},
+      {'id': 'b', 'src': 'ustr.gov', 't': 'United States and Viet Nam Sign Reciprocal Trade Agreement', 'd': '2026-12-14T22:00:00Z'},
+      {'id': 'c', 'src': 'whitehouse.gov', 't': 'Presidential Message on Hanukkah', 'd': '2026-12-14T21:00:00Z'}]
+_ar.cross_check(_x)
+check('cross-check matches the same story from two official sources', _x[0].get('matched') == ['b'] and _x[1].get('matched') == ['a'])
+check('cross-check leaves an unrelated item unmatched', not _x[2].get('matched'))
 
 if '--live' in sys.argv:
     d5 = copy()

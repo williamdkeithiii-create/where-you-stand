@@ -1,23 +1,557 @@
 {
- "updated": "2026-12-14T22:07:33Z",
+ "updated": "2026-12-14T22:54:17Z",
  "president": "donald-trump",
  "feeds": {
   "Federal Register": "ok",
   "White House actions": "ok",
-  "Bills signed and vetoes": "ok",
-  "Senate confirmations": "ok"
+  "Bills, summits and agreements": "ok",
+  "Senate confirmations": "ok",
+  "Department actions": "ok",
+  "Department statements": "ok"
  },
  "items": [
+  {
+   "id": "st:https://news.va.gov/151810/live-whole-health-347-lighten-the-load-holiday/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Live Whole Health #347: Lighten the load this holiday season",
+   "u": "https://news.va.gov/151810/live-whole-health-347-lighten-the-load-holiday/",
+   "d": "2026-12-14T21:30:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-socialist-republic-of-viet-nam-on-reciprocal-fair-and-balanced-trade/",
+   "kind": "Joint statement",
+   "n": "",
+   "t": "Joint Statement on an Agreement Between the United States of America and the Socialist Republic of Viet Nam on Reciprocal, Fair, and Balanced Trade",
+   "u": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-socialist-republic-of-viet-nam-on-reciprocal-fair-and-balanced-trade/",
+   "side": "said",
+   "d": "2026-12-14T20:56:23Z",
+   "src": "The White House",
+   "note": "",
+   "feed": "Bills, summits and agreements"
+  },
+  {
+   "id": "st:https://news.va.gov/151789/veteran-returns-work-after-27-years-va-support/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Veteran returns to work after 27 years with VA support",
+   "u": "https://news.va.gov/151789/veteran-returns-work-after-27-years-va-support/",
+   "d": "2026-12-14T19:30:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/",
+   "kind": "Statement",
+   "n": "",
+   "t": "First Lady Melania Trump and IAEA Partner to Advance Nuclear Technology Education for Peaceful Purposes",
+   "u": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/",
+   "side": "said",
+   "d": "2026-12-14T18:07:04Z",
+   "src": "The White House",
+   "note": "",
+   "feed": "Bills, summits and agreements"
+  },
+  {
+   "id": "st:https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/united-states-leads-group-trading-partners-calling-greater-transparency-world-trade-organization",
+   "kind": "Statement",
+   "n": "",
+   "t": "The United States Leads Group of Trading Partners in Calling for Greater Transparency at the World Trade Organization",
+   "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/united-states-leads-group-trading-partners-calling-greater-transparency-world-trade-organization",
+   "d": "2026-12-14T16:47:23Z",
+   "src": "U.S. Trade Representative (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "greer"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://news.va.gov/151774/va-reentry-support-helps-veteran-rebuild-life/",
+   "kind": "Statement",
+   "n": "",
+   "t": "VA reentry support helps Veteran rebuild his life",
+   "u": "https://news.va.gov/151774/va-reentry-support-helps-veteran-rebuild-life/",
+   "d": "2026-12-14T15:30:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://news.va.gov/151785/hiring-veterans-jobs-week-dec-14-2026/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Hiring Veterans: Jobs of the week for Dec. 14, 2026",
+   "u": "https://news.va.gov/151785/hiring-veterans-jobs-week-dec-14-2026/",
+   "d": "2026-12-14T14:30:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://news.va.gov/151813/va-benefits-increase-3-6-with-2027-cost-of-living-adjustment/",
+   "kind": "Statement",
+   "n": "",
+   "t": "VA benefits increase 3.6% with 2027 cost-of-living adjustment",
+   "u": "https://news.va.gov/151813/va-benefits-increase-3-6-with-2027-cost-of-living-adjustment/",
+   "d": "2026-12-14T13:30:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "fra:2026-25355",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Drawbridge Operation Regulation; Canaveral Barge Canal, Port Canaveral, FL",
+   "u": "https://www.federalregister.gov/documents/2026/12/14/2026-25355/drawbridge-operation-regulation-canaveral-barge-canal-port-canaveral-fl",
+   "d": "2026-12-14T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "mullin"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-25352",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Temporary Modification of Enforcement; Security Zone; West Zone, Palm Beach, FL",
+   "u": "https://www.federalregister.gov/documents/2026/12/14/2026-25352/temporary-modification-of-enforcement-security-zone-west-zone-palm-beach-fl",
+   "d": "2026-12-14T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "mullin"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-25351",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Security Zone; VIP Visit to Vizcaya Museum, Miami, FL",
+   "u": "https://www.federalregister.gov/documents/2026/12/14/2026-25351/security-zone-vip-visit-to-vizcaya-museum-miami-fl",
+   "d": "2026-12-14T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "mullin"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-25349",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Incentive Awards Program",
+   "u": "https://www.federalregister.gov/documents/2026/12/14/2026-25349/incentive-awards-program",
+   "d": "2026-12-14T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-25338",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Air Plan Approval; Texas; Updates to Public Participation for Air Quality Permit Applications",
+   "u": "https://www.federalregister.gov/documents/2026/12/14/2026-25338/air-plan-approval-texas-updates-to-public-participation-for-air-quality-permit-applications",
+   "d": "2026-12-14T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "zeldin"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-25337",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Air Plan Approval; Arkansas; Crittenden County Second 10-Year Maintenance Plan for the 2008 Ozone Standard",
+   "u": "https://www.federalregister.gov/documents/2026/12/14/2026-25337/air-plan-approval-arkansas-crittenden-county-second-10-year-maintenance-plan-for-the-2008-ozone",
+   "d": "2026-12-14T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "zeldin"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-25328",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Air Plan Partial Approval and Partial Conditional Approval; South Carolina; Minor Source Permit Program Revisions and Control of Oxides of Nitrogen and Source Testing Requirements; Correction",
+   "u": "https://www.federalregister.gov/documents/2026/12/14/2026-25328/air-plan-partial-approval-and-partial-conditional-approval-south-carolina-minor-source-permit",
+   "d": "2026-12-14T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "zeldin"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-25327",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Air Plan Approval; Colorado; Carbon Monoxide Maintenance Plan Repeals and Approval of SIP Revisions",
+   "u": "https://www.federalregister.gov/documents/2026/12/14/2026-25327/air-plan-approval-colorado-carbon-monoxide-maintenance-plan-repeals-and-approval-of-sip-revisions",
+   "d": "2026-12-14T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "zeldin"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-25326",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Amendment of Class C Airspace; President Donald J. Trump International Airport, FL",
+   "u": "https://www.federalregister.gov/documents/2026/12/14/2026-25326/amendment-of-class-c-airspace-president-donald-j-trump-international-airport-fl",
+   "d": "2026-12-14T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "duffy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-25324",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Pipeline Safety: Amendments to Liquefied Natural Gas Facilities; Extension of Comment Period",
+   "u": "https://www.federalregister.gov/documents/2026/12/14/2026-25324/pipeline-safety-amendments-to-liquefied-natural-gas-facilities-extension-of-comment-period",
+   "d": "2026-12-14T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "duffy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-25320",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Airworthiness Directives; Airbus SAS Airplanes",
+   "u": "https://www.federalregister.gov/documents/2026/12/14/2026-25320/airworthiness-directives-airbus-sas-airplanes",
+   "d": "2026-12-14T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "duffy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-25249",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Energy Conservation Program: Energy Conservation Standards for Consumer Conventional Cooking Products",
+   "u": "https://www.federalregister.gov/documents/2026/12/14/2026-25249/energy-conservation-program-energy-conservation-standards-for-consumer-conventional-cooking-products",
+   "d": "2026-12-14T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "wright"
+   ],
+   "feed": "Department actions",
+   "head_related": [
+    "wright:2"
+   ]
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/four-defendants-sentenced-total-143-months-prison-and-102m-restitution-roles-feeding-our",
+   "kind": "Statement",
+   "n": "",
+   "t": "Four Defendants Sentenced to Total of 143 Months in Prison and $10.2M in Restitution for Roles in Feeding Our Future Fraud Scheme",
+   "u": "https://www.justice.gov/opa/pr/four-defendants-sentenced-total-143-months-prison-and-102m-restitution-roles-feeding-our",
+   "d": "2026-12-14T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/5-cochran-crips-gang-members-indicted-racketeering-conspiracy-and-7-murders",
+   "kind": "Statement",
+   "n": "",
+   "t": "5 Cochran Crips Gang Members Indicted for Racketeering Conspiracy and 7 Murders",
+   "u": "https://www.justice.gov/opa/pr/5-cochran-crips-gang-members-indicted-racketeering-conspiracy-and-7-murders",
+   "d": "2026-12-14T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/dual-us-and-russian-citizen-indicted-conspiring-violate-sanctions",
+   "kind": "Statement",
+   "n": "",
+   "t": "Dual U.S. and Russian Citizen Indicted for Conspiring to Violate Sanctions",
+   "u": "https://www.justice.gov/opa/pr/dual-us-and-russian-citizen-indicted-conspiring-violate-sanctions",
+   "d": "2026-12-14T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/department-justice-files-case-us-alien-terrorist-removal-court-deport-iraqi-alien-who-led",
+   "kind": "Statement",
+   "n": "",
+   "t": "Department of Justice Files Case in U.S. Alien Terrorist Removal Court to Deport Iraqi Alien Who Led Terrorists to Attack U.S. Forces in Iraq",
+   "u": "https://www.justice.gov/opa/pr/department-justice-files-case-us-alien-terrorist-removal-court-deport-iraqi-alien-who-led",
+   "d": "2026-12-14T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/texas-promoter-and-texas-return-preparer-plead-guilty-operating-illegal-tax-shelter",
+   "kind": "Statement",
+   "n": "",
+   "t": "Texas Promoter and Texas Return Preparer Plead Guilty to Operating an Illegal Tax Shelter",
+   "u": "https://www.justice.gov/opa/pr/texas-promoter-and-texas-return-preparer-plead-guilty-operating-illegal-tax-shelter",
+   "d": "2026-12-14T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/fugitive-physician-extradited-spain-serve-sentence-medicare-fraud-scheme",
+   "kind": "Statement",
+   "n": "",
+   "t": "Fugitive Physician Extradited from Spain to Serve Sentence for Medicare Fraud Scheme",
+   "u": "https://www.justice.gov/opa/pr/fugitive-physician-extradited-spain-serve-sentence-medicare-fraud-scheme",
+   "d": "2026-12-14T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks",
+   "kind": "Statement",
+   "n": "",
+   "t": "U.S. and Foreign Partners Disrupt One of the World’s Largest Ransomware Networks",
+   "u": "https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks",
+   "d": "2026-12-14T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-390th-birthday-of-the-national-guard/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Presidential Message on the 390th Birthday of the National Guard",
+   "u": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-390th-birthday-of-the-national-guard/",
+   "side": "said",
+   "d": "2026-12-13T21:43:23Z",
+   "src": "The White House",
+   "note": "",
+   "feed": "Bills, summits and agreements"
+  },
+  {
+   "id": "st:https://news.va.gov/151722/va-health-connect-nurse-virtual-visit-call/",
+   "kind": "Statement",
+   "n": "",
+   "t": "VA Health Connect puts nurse and a virtual visit a phone call away, 24/7",
+   "u": "https://news.va.gov/151722/va-health-connect-nurse-virtual-visit-call/",
+   "d": "2026-12-13T21:30:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://news.va.gov/151720/va-helps-veterans-access-medical-records/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Oklahoma City VA helps Veterans access medical records",
+   "u": "https://news.va.gov/151720/va-helps-veterans-access-medical-records/",
+   "d": "2026-12-13T19:30:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://news.va.gov/151714/veterans-meet-employers-va-houston-hiring-fair/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Veterans meet employers and VA under one roof at Houston hiring fair",
+   "u": "https://news.va.gov/151714/veterans-meet-employers-va-houston-hiring-fair/",
+   "d": "2026-12-12T21:30:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://news.va.gov/151704/veteran-finds-stable-housing-and-purpose/",
+   "kind": "Statement",
+   "n": "",
+   "t": "After losing his wife, Veteran finds stable housing and purpose",
+   "u": "https://news.va.gov/151704/veteran-finds-stable-housing-and-purpose/",
+   "d": "2026-12-12T19:30:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
+   ],
+   "feed": "Department statements"
+  },
   {
    "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
    "kind": "Signed into law",
    "n": "",
    "t": "Congressional Bill H.R. 1520 Signed into Law",
    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
+   "side": "done",
    "d": "2026-12-12T17:51:38Z",
    "src": "The White House",
    "note": "",
-   "feed": "Bills signed and vetoes"
+   "feed": "Bills, summits and agreements"
+  },
+  {
+   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-feast-of-our-lady-of-guadalupe/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Presidential Message on the Feast of Our Lady of Guadalupe",
+   "u": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-feast-of-our-lady-of-guadalupe/",
+   "side": "said",
+   "d": "2026-12-12T17:09:00Z",
+   "src": "The White House",
+   "note": "",
+   "feed": "Bills, summits and agreements"
+  },
+  {
+   "id": "st:https://www.energy.gov/articles/energy-secretary-keeps-northwest-coal-electric-generating-unit-online",
+   "kind": "Statement",
+   "n": "",
+   "t": "Energy Secretary Keeps Northwest Coal Electric Generating Unit Online",
+   "u": "https://www.energy.gov/articles/energy-secretary-keeps-northwest-coal-electric-generating-unit-online",
+   "d": "2026-12-12T14:05:09Z",
+   "src": "Secretary of Energy (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "wright"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and",
+   "kind": "Statement",
+   "n": "",
+   "t": "USTR Makes Determinations in Section 301 Investigation of Mexico Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+   "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and",
+   "d": "2026-12-12T04:56:30Z",
+   "src": "U.S. Trade Representative (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "greer"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.war.gov/News/Releases/Release/Article/4674361/readout-of-december-2026-us-china-defense-policy-coordination-talks/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Readout of December 2026 U.S.-China Defense Policy Coordination Talks",
+   "u": "https://www.war.gov/News/Releases/Release/Article/4674361/readout-of-december-2026-us-china-defense-policy-coordination-talks/",
+   "d": "2026-12-11T23:29:00Z",
+   "src": "Secretary of Defense (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "hegseth"
+   ],
+   "feed": "Department statements"
   },
   {
    "id": "wh:https://www.whitehouse.gov/presidential-actions/2026/12/presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry/",
@@ -28,7 +562,8 @@
    "d": "2026-12-11T21:37:30Z",
    "src": "The White House",
    "note": "",
-   "feed": "White House actions"
+   "feed": "White House actions",
+   "side": "done"
   },
   {
    "id": "wh:https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
@@ -39,7 +574,23 @@
    "d": "2026-12-11T21:36:10Z",
    "src": "The White House",
    "note": "",
-   "feed": "White House actions"
+   "feed": "White House actions",
+   "side": "done"
+  },
+  {
+   "id": "st:https://news.va.gov/151550/learn-the-abcs-of-social-work-at-va/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Learn the ABCs of social work at VA",
+   "u": "https://news.va.gov/151550/learn-the-abcs-of-social-work-at-va/",
+   "d": "2026-12-11T21:30:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
+   ],
+   "feed": "Department statements"
   },
   {
    "id": "wh:https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/",
@@ -50,7 +601,434 @@
    "d": "2026-12-11T21:27:29Z",
    "src": "The White House",
    "note": "",
-   "feed": "White House actions"
+   "feed": "White House actions",
+   "side": "done"
+  },
+  {
+   "id": "st:https://www.war.gov/News/Releases/Release/Article/4674249/department-of-war-announces-autonomous-vehicle-orchestrator-challenge-results/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Department of War Announces Autonomous Vehicle Orchestrator Challenge Results",
+   "u": "https://www.war.gov/News/Releases/Release/Article/4674249/department-of-war-announces-autonomous-vehicle-orchestrator-challenge-results/",
+   "d": "2026-12-11T21:00:36Z",
+   "src": "Secretary of Defense (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "hegseth"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://news.va.gov/151652/eps-improving-veteran-community-care-scheduling/",
+   "kind": "Statement",
+   "n": "",
+   "t": "How EPS is improving Veteran community care scheduling",
+   "u": "https://news.va.gov/151652/eps-improving-veteran-community-care-scheduling/",
+   "d": "2026-12-11T19:30:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.energy.gov/articles/doe-and-nsf-mark-inauguration-vera-c-rubin-observatory-chile",
+   "kind": "Statement",
+   "n": "",
+   "t": "DOE and NSF Mark Inauguration of Vera C. Rubin Observatory in Chile",
+   "u": "https://www.energy.gov/articles/doe-and-nsf-mark-inauguration-vera-c-rubin-observatory-chile",
+   "d": "2026-12-11T19:05:51Z",
+   "src": "Secretary of Energy (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "wright"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://news.va.gov/151786/remembering-navajo-code-talker-thomas-begay/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Remembering Navajo Code Talker Thomas Begay",
+   "u": "https://news.va.gov/151786/remembering-navajo-code-talker-thomas-begay/",
+   "d": "2026-12-11T17:00:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/op-ed-ambassador-jamieson-greer-why-trumps-targeted-tariffs-are-needed",
+   "kind": "Statement",
+   "n": "",
+   "t": "Op-Ed by Ambassador Jamieson Greer: Why Trump’s targeted tariffs are needed",
+   "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/op-ed-ambassador-jamieson-greer-why-trumps-targeted-tariffs-are-needed",
+   "d": "2026-12-11T13:41:02Z",
+   "src": "U.S. Trade Representative (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "greer"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.war.gov/News/Releases/Release/Article/4673706/department-of-war-publishes-ninth-release-of-unidentified-anomalous-phenomena-f/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Department of War Publishes Ninth Release of Unidentified Anomalous Phenomena Files on WAR.GOV/UFO",
+   "u": "https://www.war.gov/News/Releases/Release/Article/4673706/department-of-war-publishes-ninth-release-of-unidentified-anomalous-phenomena-f/",
+   "d": "2026-12-11T13:16:53Z",
+   "src": "Secretary of Defense (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "hegseth"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "fra:2026-25282",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Health Data, Technology, and Interoperability: ONC Deregulatory Actions To Unleash Prosperity; Correction",
+   "u": "https://www.federalregister.gov/documents/2026/12/11/2026-25282/health-data-technology-and-interoperability-onc-deregulatory-actions-to-unleash-prosperity",
+   "d": "2026-12-11T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "kennedy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-25273",
+   "kind": "Final rule",
+   "n": "",
+   "t": "TRICARE; Removal of Temporary Regulation Change Resulting From Coronavirus Disease 2019 (COVID-19); Permanently Establishing Freestanding End-Stage Renal Disease (ESRD) Facilities as TRICARE-Authorized Institutional Providers With Reimbursement Methodology",
+   "u": "https://www.federalregister.gov/documents/2026/12/11/2026-25273/tricare-removal-of-temporary-regulation-change-resulting-from-coronavirus-disease-2019-covid-19",
+   "d": "2026-12-11T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "hegseth"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-25257",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program",
+   "u": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the",
+   "d": "2026-12-11T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "mullin"
+   ],
+   "feed": "Department actions",
+   "related": [
+    4
+   ]
+  },
+  {
+   "id": "fra:2026-25251",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Special Local Regulation; Protestant Cay, St. Croix, USVI",
+   "u": "https://www.federalregister.gov/documents/2026/12/11/2026-25251/special-local-regulation-protestant-cay-st-croix-usvi",
+   "d": "2026-12-11T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "mullin"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-25229",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Use of Salt Substitutes To Reduce the Sodium Content in Standardized Foods; Confirmation of Effective Date",
+   "u": "https://www.federalregister.gov/documents/2026/12/11/2026-25229/use-of-salt-substitutes-to-reduce-the-sodium-content-in-standardized-foods-confirmation-of-effective",
+   "d": "2026-12-11T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "kennedy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-25228",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Litigation Protections for System Safety Program (SSP) and Risk Reduction Program (RRP) Information",
+   "u": "https://www.federalregister.gov/documents/2026/12/11/2026-25228/litigation-protections-for-system-safety-program-ssp-and-risk-reduction-program-rrp-information",
+   "d": "2026-12-11T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "duffy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-25227",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Amendments to Brake System Safety Standards Governing Operations Using an Electronic Air Brake Slip System",
+   "u": "https://www.federalregister.gov/documents/2026/12/11/2026-25227/amendments-to-brake-system-safety-standards-governing-operations-using-an-electronic-air-brake-slip",
+   "d": "2026-12-11T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "duffy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-25218",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Atlantic Highly Migratory Species; Atlantic Bluefin Tuna Fisheries; General Category January Through March Quota Transfer",
+   "u": "https://www.federalregister.gov/documents/2026/12/11/2026-25218/atlantic-highly-migratory-species-atlantic-bluefin-tuna-fisheries-general-category-january-through",
+   "d": "2026-12-11T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "lutnick"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-25215",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to the Port Everglades Harbor Navigation Improvement Project in Broward County, Florida",
+   "u": "https://www.federalregister.gov/documents/2026/12/11/2026-25215/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to-the",
+   "d": "2026-12-11T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "lutnick"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-25211",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Ensuring Program Integrity for Head Start Programs",
+   "u": "https://www.federalregister.gov/documents/2026/12/11/2026-25211/ensuring-program-integrity-for-head-start-programs",
+   "d": "2026-12-11T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "kennedy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-25193",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Special Conditions: Teledyne Controls, LLC., Boeing Model 757-200, -200CB, -200PF, -300. Airplanes; Electronic System Security Protection From Unauthorized External Access",
+   "u": "https://www.federalregister.gov/documents/2026/12/11/2026-25193/special-conditions-teledyne-controls-llc-boeing-model-757-200--200cb--200pf--300-airplanes",
+   "d": "2026-12-11T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "duffy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-25192",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Fisheries of the Northeastern United States; Omnibus Management Flexibility Amendment to New England Fishery Management Council Fishery Management Plans",
+   "u": "https://www.federalregister.gov/documents/2026/12/11/2026-25192/fisheries-of-the-northeastern-united-states-omnibus-management-flexibility-amendment-to-new-england",
+   "d": "2026-12-11T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "lutnick"
+   ],
+   "feed": "Department actions",
+   "head_related": [
+    "lutnick:4"
+   ]
+  },
+  {
+   "id": "fra:2026-25189",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Air Plan Approval; OR; Klamath Falls PM2.5 Redesignation to Attainment and Maintenance Plan",
+   "u": "https://www.federalregister.gov/documents/2026/12/11/2026-25189/air-plan-approval-or-klamath-falls-pm25-redesignation-to-attainment-and-maintenance-plan",
+   "d": "2026-12-11T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "zeldin"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-25174",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Safety Zone; Sandusky Bay, Sandusky, OH",
+   "u": "https://www.federalregister.gov/documents/2026/12/11/2026-25174/safety-zone-sandusky-bay-sandusky-oh",
+   "d": "2026-12-11T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "mullin"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-25172",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Reducing Federal Burden for Head Start Programs",
+   "u": "https://www.federalregister.gov/documents/2026/12/11/2026-25172/reducing-federal-burden-for-head-start-programs",
+   "d": "2026-12-11T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "kennedy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-25153",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Olives Grown in California; Decreased Assessment Rate",
+   "u": "https://www.federalregister.gov/documents/2026/12/11/2026-25153/olives-grown-in-california-decreased-assessment-rate",
+   "d": "2026-12-11T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "rollins"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/federal-court-appeals-affirms-former-cuban-military-sergeants-fraud-and-money-laundering",
+   "kind": "Statement",
+   "n": "",
+   "t": "Federal Court of Appeals Affirms Former Cuban Military Sergeant’s Fraud and Money Laundering Convictions",
+   "u": "https://www.justice.gov/opa/pr/federal-court-appeals-affirms-former-cuban-military-sergeants-fraud-and-money-laundering",
+   "d": "2026-12-11T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/florida-resident-convicted-fundraising-scam-targeting-donors-2024-presidential-candidates-0",
+   "kind": "Statement",
+   "n": "",
+   "t": "Florida Resident Convicted in Fundraising Scam Targeting Donors to 2024 Presidential Candidates",
+   "u": "https://www.justice.gov/opa/pr/florida-resident-convicted-fundraising-scam-targeting-donors-2024-presidential-candidates-0",
+   "d": "2026-12-11T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/sex-traffickers-massachusetts-and-south-carolina-sentenced-over-decade-prison",
+   "kind": "Statement",
+   "n": "",
+   "t": "Sex Traffickers in Massachusetts and South Carolina Sentenced to Over a Decade in Prison",
+   "u": "https://www.justice.gov/opa/pr/sex-traffickers-massachusetts-and-south-carolina-sentenced-over-decade-prison",
+   "d": "2026-12-11T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/justice-department-supports-greek-orthodox-churchs-religious-discrimination-claims-against",
+   "kind": "Statement",
+   "n": "",
+   "t": "Justice Department Supports Greek Orthodox Church’s Religious Discrimination Claims Against City of Norwalk, Connecticut",
+   "u": "https://www.justice.gov/opa/pr/justice-department-supports-greek-orthodox-churchs-religious-discrimination-claims-against",
+   "d": "2026-12-11T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/florida-man-sentenced-strangling-spouse-two-occasions-and-lying-fbi",
+   "kind": "Statement",
+   "n": "",
+   "t": "Florida Man Sentenced for Strangling Spouse on Two Occasions and Lying to FBI",
+   "u": "https://www.justice.gov/opa/pr/florida-man-sentenced-strangling-spouse-two-occasions-and-lying-fbi",
+   "d": "2026-12-11T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/united-states-seeks-mexicos-review-alleged-denial-workers-rights-hansuh-automotive-mexico",
+   "kind": "Statement",
+   "n": "",
+   "t": "United States Seeks Mexico’s Review of Alleged Denial of Workers’ Rights at Hansuh Automotive México",
+   "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/united-states-seeks-mexicos-review-alleged-denial-workers-rights-hansuh-automotive-mexico",
+   "d": "2026-12-10T21:32:18Z",
+   "src": "U.S. Trade Representative (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "greer"
+   ],
+   "feed": "Department statements"
   },
   {
    "id": "wh:https://www.whitehouse.gov/presidential-actions/2026/12/protecting-americans-from-foreign-extremism/",
@@ -61,7 +1039,8 @@
    "d": "2026-12-10T21:28:29Z",
    "src": "The White House",
    "note": "",
-   "feed": "White House actions"
+   "feed": "White House actions",
+   "side": "done"
   },
   {
    "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-4624-signed-into-law/",
@@ -69,10 +1048,41 @@
    "n": "",
    "t": "Congressional Bill H.R. 4624 Signed into Law",
    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-4624-signed-into-law/",
+   "side": "done",
    "d": "2026-12-10T20:26:23Z",
    "src": "The White House",
    "note": "",
-   "feed": "Bills signed and vetoes"
+   "feed": "Bills, summits and agreements"
+  },
+  {
+   "id": "st:https://www.war.gov/News/Releases/Release/Article/4673057/secretary-of-war-general-officer-announcements-for-december-10-2026/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Secretary of War General Officer Announcements for December 10, 2026",
+   "u": "https://www.war.gov/News/Releases/Release/Article/4673057/secretary-of-war-general-officer-announcements-for-december-10-2026/",
+   "d": "2026-12-10T17:42:55Z",
+   "src": "Secretary of Defense (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "hegseth"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.war.gov/News/Releases/Release/Article/4673062/dow-releases-2027-basic-allowance-for-housing-rates/",
+   "kind": "Statement",
+   "n": "",
+   "t": "DOW Releases 2027 Basic Allowance for Housing Rates",
+   "u": "https://www.war.gov/News/Releases/Release/Article/4673062/dow-releases-2027-basic-allowance-for-housing-rates/",
+   "d": "2026-12-10T17:35:00Z",
+   "src": "Secretary of Defense (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "hegseth"
+   ],
+   "feed": "Department statements"
   },
   {
    "id": "wh:https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime/",
@@ -83,7 +1093,311 @@
    "d": "2026-12-10T16:14:28Z",
    "src": "The White House",
    "note": "",
-   "feed": "White House actions"
+   "feed": "White House actions",
+   "side": "done"
+  },
+  {
+   "id": "fra:2026-25158",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Airworthiness Directives; Airbus Helicopters",
+   "u": "https://www.federalregister.gov/documents/2026/12/10/2026-25158/airworthiness-directives-airbus-helicopters",
+   "d": "2026-12-10T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "duffy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-25157",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Airworthiness Directives; Bell Textron Canada Limited Helicopters",
+   "u": "https://www.federalregister.gov/documents/2026/12/10/2026-25157/airworthiness-directives-bell-textron-canada-limited-helicopters",
+   "d": "2026-12-10T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "duffy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-25146",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Automatic Enrollment Requirements Under Section 414A; Correction",
+   "u": "https://www.federalregister.gov/documents/2026/12/10/2026-25146/automatic-enrollment-requirements-under-section-414a-correction",
+   "d": "2026-12-10T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "bessent"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-25135",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Medicare and Medicaid Programs; Hospital Condition of Participation: Prohibiting Sex-Rejecting Procedures for Children; Extension of Timeline for Publication of Final Rule",
+   "u": "https://www.federalregister.gov/documents/2026/12/10/2026-25135/medicare-and-medicaid-programs-hospital-condition-of-participation-prohibiting-sex-rejecting",
+   "d": "2026-12-10T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "kennedy"
+   ],
+   "feed": "Department actions",
+   "head_related": [
+    "kennedy:6"
+   ]
+  },
+  {
+   "id": "fra:2026-25134",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Airworthiness Directives; The Boeing Company Airplanes",
+   "u": "https://www.federalregister.gov/documents/2026/12/10/2026-25134/airworthiness-directives-the-boeing-company-airplanes",
+   "d": "2026-12-10T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "duffy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-25133",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Airworthiness Directives; Airbus Canada Limited Partnership (Type Certificate Previously Held by C Series Aircraft Limited Partnership (CSALP); Bombardier, Inc.) Airplanes",
+   "u": "https://www.federalregister.gov/documents/2026/12/10/2026-25133/airworthiness-directives-airbus-canada-limited-partnership-type-certificate-previously-held-by-c",
+   "d": "2026-12-10T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "duffy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-25098",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Fisheries of the Exclusive Economic Zone Off Alaska; Reallocation of Pacific Cod in the Western Regulatory Area of the Gulf of Alaska",
+   "u": "https://www.federalregister.gov/documents/2026/12/10/2026-25098/fisheries-of-the-exclusive-economic-zone-off-alaska-reallocation-of-pacific-cod-in-the-western",
+   "d": "2026-12-10T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "lutnick"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-25097",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Proposed Modification of the Sonoma Coast and Dry Creek Valley Viticultural Area Boundaries",
+   "u": "https://www.federalregister.gov/documents/2026/12/10/2026-25097/proposed-modification-of-the-sonoma-coast-and-dry-creek-valley-viticultural-area-boundaries",
+   "d": "2026-12-10T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "bessent"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-25096",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Proposed Establishment of the Highland Valley Viticultural Area",
+   "u": "https://www.federalregister.gov/documents/2026/12/10/2026-25096/proposed-establishment-of-the-highland-valley-viticultural-area",
+   "d": "2026-12-10T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "bessent"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-25095",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Proposed Expansion of the Arroyo Seco Viticultural Area",
+   "u": "https://www.federalregister.gov/documents/2026/12/10/2026-25095/proposed-expansion-of-the-arroyo-seco-viticultural-area",
+   "d": "2026-12-10T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "bessent"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-25094",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Proposed Expansion of the Rockpile Viticultural Area",
+   "u": "https://www.federalregister.gov/documents/2026/12/10/2026-25094/proposed-expansion-of-the-rockpile-viticultural-area",
+   "d": "2026-12-10T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "bessent"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-25093",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Proposed Establishment of the Carmel Coast Viticultural Area",
+   "u": "https://www.federalregister.gov/documents/2026/12/10/2026-25093/proposed-establishment-of-the-carmel-coast-viticultural-area",
+   "d": "2026-12-10T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "bessent"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-25055",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Work Participation Rate Calculation Changes: Recalibration of the Caseload Reduction Credit and Prohibition of Small Checks in Work Participation Rate Calculation",
+   "u": "https://www.federalregister.gov/documents/2026/12/10/2026-25055/work-participation-rate-calculation-changes-recalibration-of-the-caseload-reduction-credit-and",
+   "d": "2026-12-10T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "kennedy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-25048",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Transparency in Property Broker Transactions",
+   "u": "https://www.federalregister.gov/documents/2026/12/10/2026-25048/transparency-in-property-broker-transactions",
+   "d": "2026-12-10T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "duffy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-25040",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Fisheries of the Caribbean, Gulf of America, and South Atlantic; Snapper-Grouper Fishery of the South Atlantic Region; Abbreviated Framework Amendment 5",
+   "u": "https://www.federalregister.gov/documents/2026/12/10/2026-25040/fisheries-of-the-caribbean-gulf-of-america-and-south-atlantic-snapper-grouper-fishery-of-the-south",
+   "d": "2026-12-10T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "lutnick"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-25034",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Special Local Regulations; Marine Events Within the Southeast Coast Guard District",
+   "u": "https://www.federalregister.gov/documents/2026/12/10/2026-25034/special-local-regulations-marine-events-within-the-southeast-coast-guard-district",
+   "d": "2026-12-10T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "mullin"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-25033",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Nebraska: Approval of State Coal Combustion Residuals Permit Program",
+   "u": "https://www.federalregister.gov/documents/2026/12/10/2026-25033/nebraska-approval-of-state-coal-combustion-residuals-permit-program",
+   "d": "2026-12-10T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "zeldin"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-25027",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Revisions to Syria's Country Group Status Under the Export Administration Regulations",
+   "u": "https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations",
+   "d": "2026-12-10T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "lutnick"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-25025",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Amendment of Class E Airspace Over Pittsfield, ME",
+   "u": "https://www.federalregister.gov/documents/2026/12/10/2026-25025/amendment-of-class-e-airspace-over-pittsfield-me",
+   "d": "2026-12-10T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "duffy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "st:https://www.war.gov/News/Releases/Release/Article/4672468/joint-press-statement-on-the-seventh-us-rok-nuclear-consultative-group-meeting/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Joint Press Statement on the Seventh U.S.-ROK Nuclear Consultative Group Meeting",
+   "u": "https://www.war.gov/News/Releases/Release/Article/4672468/joint-press-statement-on-the-seventh-us-rok-nuclear-consultative-group-meeting/",
+   "d": "2026-12-09T23:00:08Z",
+   "src": "Secretary of Defense (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "hegseth"
+   ],
+   "feed": "Department statements"
   },
   {
    "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-973-h-r-1190-h-r-2478-h-r-5235-h-r-9496-and-h-r-1155-signed-into-law/",
@@ -91,10 +1405,26 @@
    "n": "",
    "t": "Congressional Bills H.R. 973, H.R. 1190, H.R. 2478, H.R. 5235, H.R. 9496, and H.R. 1155 Signed into Law",
    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-973-h-r-1190-h-r-2478-h-r-5235-h-r-9496-and-h-r-1155-signed-into-law/",
+   "side": "done",
    "d": "2026-12-09T20:15:56Z",
    "src": "The White House",
    "note": "",
-   "feed": "Bills signed and vetoes"
+   "feed": "Bills, summits and agreements"
+  },
+  {
+   "id": "st:https://www.energy.gov/articles/energy-department-announces-3-billion-loan-strengthen-grid-reliability-and-energy-security",
+   "kind": "Statement",
+   "n": "",
+   "t": "Energy Department Announces $3 Billion Loan to Strengthen Grid Reliability and Energy Security in Hawaii",
+   "u": "https://www.energy.gov/articles/energy-department-announces-3-billion-loan-strengthen-grid-reliability-and-energy-security",
+   "d": "2026-12-09T19:07:58Z",
+   "src": "Secretary of Energy (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "wright"
+   ],
+   "feed": "Department statements"
   },
   {
    "id": "fr:2026-25444",
@@ -105,7 +1435,800 @@
    "d": "2026-12-09T12:00:00Z",
    "src": "Federal Register",
    "note": "Published 2026-12-14",
-   "feed": "Federal Register"
+   "feed": "Federal Register",
+   "side": "done"
+  },
+  {
+   "id": "fra:2026-24998",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Zinpro Corporation, Filing of Food Additive Petition (Animal Use)",
+   "u": "https://www.federalregister.gov/documents/2026/12/09/2026-24998/zinpro-corporation-filing-of-food-additive-petition-animal-use",
+   "d": "2026-12-09T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "kennedy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24984",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Medical Devices; General Hospital and Personal Use Devices; Classification of the Body Temperature Sensing Software",
+   "u": "https://www.federalregister.gov/documents/2026/12/09/2026-24984/medical-devices-general-hospital-and-personal-use-devices-classification-of-the-body-temperature",
+   "d": "2026-12-09T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "kennedy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24983",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Medical Devices; General and Plastic Surgery Devices; Classification of the Electromechanical System for Open Microsurgery",
+   "u": "https://www.federalregister.gov/documents/2026/12/09/2026-24983/medical-devices-general-and-plastic-surgery-devices-classification-of-the-electromechanical-system",
+   "d": "2026-12-09T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "kennedy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24982",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Medical Devices; Orthopedic Devices; Classification of the Limb and Joint Salvage Device With Quaternary Ammonium Compound Coating",
+   "u": "https://www.federalregister.gov/documents/2026/12/09/2026-24982/medical-devices-orthopedic-devices-classification-of-the-limb-and-joint-salvage-device-with",
+   "d": "2026-12-09T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "kennedy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24981",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Medical Devices; Ophthalmic Devices; Classification of the Home Monitoring Ophthalmic Imaging Device",
+   "u": "https://www.federalregister.gov/documents/2026/12/09/2026-24981/medical-devices-ophthalmic-devices-classification-of-the-home-monitoring-ophthalmic-imaging-device",
+   "d": "2026-12-09T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "kennedy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24968",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Airworthiness Directives; Bombardier, Inc., Airplanes",
+   "u": "https://www.federalregister.gov/documents/2026/12/09/2026-24968/airworthiness-directives-bombardier-inc-airplanes",
+   "d": "2026-12-09T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "duffy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24966",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments",
+   "u": "https://www.federalregister.gov/documents/2026/12/09/2026-24966/standard-instrument-approach-procedures-and-takeoff-minimums-and-obstacle-departure-procedures",
+   "d": "2026-12-09T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "duffy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24950",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Airworthiness Directives; Engine Alliance Engines",
+   "u": "https://www.federalregister.gov/documents/2026/12/09/2026-24950/airworthiness-directives-engine-alliance-engines",
+   "d": "2026-12-09T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "duffy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24948",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Airworthiness Directives; Pratt & Whitney Engines",
+   "u": "https://www.federalregister.gov/documents/2026/12/09/2026-24948/airworthiness-directives-pratt-and-whitney-engines",
+   "d": "2026-12-09T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "duffy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24946",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Process for Establishing Commodity Inspection Service Rates (Other Than Rice and Grain) and Removal of Specific Fee References",
+   "u": "https://www.federalregister.gov/documents/2026/12/09/2026-24946/process-for-establishing-commodity-inspection-service-rates-other-than-rice-and-grain-and-removal-of",
+   "d": "2026-12-09T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "rollins"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24939",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Phasedown of Hydrofluorocarbons: Excluding Road and Intermodal Container Transport Refrigeration Units From the Hydrofluorocarbon Leak Repair Requirements",
+   "u": "https://www.federalregister.gov/documents/2026/12/09/2026-24939/phasedown-of-hydrofluorocarbons-excluding-road-and-intermodal-container-transport-refrigeration",
+   "d": "2026-12-09T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "zeldin"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24918",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Amendment of Class D Airspace and Class E Airspace Over New Haven, CT",
+   "u": "https://www.federalregister.gov/documents/2026/12/09/2026-24918/amendment-of-class-d-airspace-and-class-e-airspace-over-new-haven-ct",
+   "d": "2026-12-09T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "duffy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24916",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Withdrawal of Temporary Placement of Mitragynine Pseudoindoxyl in Schedule I",
+   "u": "https://www.federalregister.gov/documents/2026/12/09/2026-24916/withdrawal-of-temporary-placement-of-mitragynine-pseudoindoxyl-in-schedule-i",
+   "d": "2026-12-09T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24915",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Schedules of Controlled Substances: Temporary Placement of MGM-15 and MGM-16 in Schedule I",
+   "u": "https://www.federalregister.gov/documents/2026/12/09/2026-24915/schedules-of-controlled-substances-temporary-placement-of-mgm-15-and-mgm-16-in-schedule-i",
+   "d": "2026-12-09T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24914",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Schedules of Controlled Substances: Temporary Placement of 7-Hydroxymitragynine and Mitragynine Pseudoindoxyl Above a Specified Threshold in Schedule I",
+   "u": "https://www.federalregister.gov/documents/2026/12/09/2026-24914/schedules-of-controlled-substances-temporary-placement-of-7-hydroxymitragynine-and-mitragynine",
+   "d": "2026-12-09T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24913",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Withdrawal of Notice of Intent to Temporarily Place 7-Hydroxymitragynine Above a Specified Threshold in Schedule I",
+   "u": "https://www.federalregister.gov/documents/2026/12/09/2026-24913/withdrawal-of-notice-of-intent-to-temporarily-place-7-hydroxymitragynine-above-a-specified-threshold",
+   "d": "2026-12-09T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24900",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Substances Generally Recognized as Safe; Extension of Comment Period",
+   "u": "https://www.federalregister.gov/documents/2026/12/09/2026-24900/substances-generally-recognized-as-safe-extension-of-comment-period",
+   "d": "2026-12-09T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "kennedy"
+   ],
+   "feed": "Department actions",
+   "head_related": [
+    "kennedy:1"
+   ]
+  },
+  {
+   "id": "fra:2026-24899",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Amendment of Class D Airspace and Class E Airspace Over Augusta, GA",
+   "u": "https://www.federalregister.gov/documents/2026/12/09/2026-24899/amendment-of-class-d-airspace-and-class-e-airspace-over-augusta-ga",
+   "d": "2026-12-09T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "duffy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "st:https://www.war.gov/News/Releases/Release/Article/4671741/deputy-secretary-of-war-stephen-a-feinberg-releases-economic-analysis-report-on/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Deputy Secretary of War Stephen A. Feinberg Releases Economic Analysis Report on President Trump's FY27 Budget Request",
+   "u": "https://www.war.gov/News/Releases/Release/Article/4671741/deputy-secretary-of-war-stephen-a-feinberg-releases-economic-analysis-report-on/",
+   "d": "2026-12-08T21:49:00Z",
+   "src": "Secretary of Defense (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "hegseth"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.war.gov/News/Releases/Release/Article/4671621/dow-concludes-states-self-nomination-phase-of-the-next-great-american-base-ngab/",
+   "kind": "Statement",
+   "n": "",
+   "t": "DOW Concludes States' Self-Nomination Phase of the Next Great American Base (NGAB) Competition",
+   "u": "https://www.war.gov/News/Releases/Release/Article/4671621/dow-concludes-states-self-nomination-phase-of-the-next-great-american-base-ngab/",
+   "d": "2026-12-08T21:39:00Z",
+   "src": "Secretary of Defense (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "hegseth"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-brings-hope-and-comfort-to-children-and-their-families-at-childrens-national-hospital/",
+   "kind": "Statement",
+   "n": "",
+   "t": "First Lady Melania Trump Brings Hope and Comfort to Children and their Families at Children’s National Hospital",
+   "u": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-brings-hope-and-comfort-to-children-and-their-families-at-childrens-national-hospital/",
+   "side": "said",
+   "d": "2026-12-08T21:31:59Z",
+   "src": "The White House",
+   "note": "",
+   "feed": "Bills, summits and agreements"
+  },
+  {
+   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-continues-holiday-tradition-with-visit-to-childrens-national-hospital/",
+   "kind": "Statement",
+   "n": "",
+   "t": "First Lady Melania Trump Continues Holiday Tradition with Visit to Children’s National Hospital",
+   "u": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-continues-holiday-tradition-with-visit-to-childrens-national-hospital/",
+   "side": "said",
+   "d": "2026-12-08T19:27:48Z",
+   "src": "The White House",
+   "note": "",
+   "feed": "Bills, summits and agreements"
+  },
+  {
+   "id": "fra:C1-2026-23530",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Automatic Enrollment Requirements Under Section 414A",
+   "u": "https://www.federalregister.gov/documents/2026/12/08/C1-2026-23530/automatic-enrollment-requirements-under-section-414a",
+   "d": "2026-12-08T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "bessent"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24895",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Special Conditions: Embraer S.A. Model ERJ 190-400 Airplane; Embraer Enhanced Takeoff System",
+   "u": "https://www.federalregister.gov/documents/2026/12/08/2026-24895/special-conditions-embraer-sa-model-erj-190-400-airplane-embraer-enhanced-takeoff-system",
+   "d": "2026-12-08T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "duffy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24891",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Impact Aid Programs; Corrections",
+   "u": "https://www.federalregister.gov/documents/2026/12/08/2026-24891/impact-aid-programs-corrections",
+   "d": "2026-12-08T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "mcmahon"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24887",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Imposition of Special Measure Prohibiting Certain Transmittal of Funds Involving MEXC Global; Extension of Effective Date",
+   "u": "https://www.federalregister.gov/documents/2026/12/08/2026-24887/imposition-of-special-measure-prohibiting-certain-transmittal-of-funds-involving-mexc-global",
+   "d": "2026-12-08T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "bessent"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24884",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Population Exposure Analysis Burden Reducing Clarification",
+   "u": "https://www.federalregister.gov/documents/2026/12/08/2026-24884/population-exposure-analysis-burden-reducing-clarification",
+   "d": "2026-12-08T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "duffy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24883",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Ground Safety Requirements Exception for Commercial Sites Located on Federal Launch or Reentry Sites",
+   "u": "https://www.federalregister.gov/documents/2026/12/08/2026-24883/ground-safety-requirements-exception-for-commercial-sites-located-on-federal-launch-or-reentry-sites",
+   "d": "2026-12-08T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "duffy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24872",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Atlantic Highly Migratory Species; Atlantic Bluefin Tuna Fisheries; Closure of the General Category December Fishery for 2026",
+   "u": "https://www.federalregister.gov/documents/2026/12/08/2026-24872/atlantic-highly-migratory-species-atlantic-bluefin-tuna-fisheries-closure-of-the-general-category",
+   "d": "2026-12-08T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "lutnick"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24858",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Fisheries of the Exclusive Economic Zone off Alaska; Amendment 128 to the FMP for Groundfish of the Bering Sea and Aleutian Islands Management Area and Amendment 116 to the FMP for the Groundfish Fisheries of the Gulf of Alaska; Small sablefish release",
+   "u": "https://www.federalregister.gov/documents/2026/12/08/2026-24858/fisheries-of-the-exclusive-economic-zone-off-alaska-amendment-128-to-the-fmp-for-groundfish-of-the",
+   "d": "2026-12-08T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "lutnick"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24839",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Federal Scholarship Tax Credit; Hearing",
+   "u": "https://www.federalregister.gov/documents/2026/12/08/2026-24839/federal-scholarship-tax-credit-hearing",
+   "d": "2026-12-08T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "bessent"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24834",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Sunlamp Products; Amendment to Performance Standard",
+   "u": "https://www.federalregister.gov/documents/2026/12/08/2026-24834/sunlamp-products-amendment-to-performance-standard",
+   "d": "2026-12-08T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "kennedy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24833",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Rescission of the Western Order Regulation",
+   "u": "https://www.federalregister.gov/documents/2026/12/08/2026-24833/rescission-of-the-western-order-regulation",
+   "d": "2026-12-08T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "rollins"
+   ],
+   "feed": "Department actions",
+   "related": [
+    4
+   ]
+  },
+  {
+   "id": "fra:2026-24827",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Oranges and Grapefruit Grown in Lower Rio Grande Valley in Texas; Increased Assessment Rate",
+   "u": "https://www.federalregister.gov/documents/2026/12/08/2026-24827/oranges-and-grapefruit-grown-in-lower-rio-grande-valley-in-texas-increased-assessment-rate",
+   "d": "2026-12-08T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "rollins"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24825",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Endangered and Threatened Wildlife and Plants; 90-Day Findings for 14 Species",
+   "u": "https://www.federalregister.gov/documents/2026/12/08/2026-24825/endangered-and-threatened-wildlife-and-plants-90-day-findings-for-14-species",
+   "d": "2026-12-08T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "burgum"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24824",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Special Local Regulations Northern California and Lake Tahoe Area Annual Fireworks Events; Sausalito Lighted Boat Parade Fireworks, Sausalito, CA",
+   "u": "https://www.federalregister.gov/documents/2026/12/08/2026-24824/special-local-regulations-northern-california-and-lake-tahoe-area-annual-fireworks-events-sausalito",
+   "d": "2026-12-08T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "mullin"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "st:https://www.war.gov/News/Releases/Release/Article/4672553/permanent-committee-of-united-states-denmark-and-greenland-meets-in-washington/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Permanent Committee of United States, Denmark, and Greenland Meets in Washington, D.C.",
+   "u": "https://www.war.gov/News/Releases/Release/Article/4672553/permanent-committee-of-united-states-denmark-and-greenland-meets-in-washington/",
+   "d": "2026-12-07T21:32:00Z",
+   "src": "Secretary of Defense (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "hegseth"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.energy.gov/articles/energy-department-releases-national-petroleum-council-recommendations-improve-natural-gas",
+   "kind": "Statement",
+   "n": "",
+   "t": "Energy Department Releases National Petroleum Council Recommendations to Improve Natural Gas Storage and Produced Water Management",
+   "u": "https://www.energy.gov/articles/energy-department-releases-national-petroleum-council-recommendations-improve-natural-gas",
+   "d": "2026-12-07T21:08:43Z",
+   "src": "Secretary of Energy (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "wright"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/road-massachusetts-ambassador-greer-tours-robotic-innovation-and-manufacturing-hubs-and-speaks",
+   "kind": "Statement",
+   "n": "",
+   "t": "On the Road in Massachusetts: Ambassador Greer Tours Robotic Innovation and Manufacturing Hubs and Speaks with Students and Faculty in Cambridge",
+   "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/road-massachusetts-ambassador-greer-tours-robotic-innovation-and-manufacturing-hubs-and-speaks",
+   "d": "2026-12-07T15:30:20Z",
+   "src": "U.S. Trade Representative (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "greer"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "fra:2026-24804",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Technical Amendment to List of User Fee Airports: Adding Waterbury-Oxford Airport and Removing Two Airports",
+   "u": "https://www.federalregister.gov/documents/2026/12/07/2026-24804/technical-amendment-to-list-of-user-fee-airports-adding-waterbury-oxford-airport-and-removing-two",
+   "d": "2026-12-07T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "mullin"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24780",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Restricted Area: Fort McNair",
+   "u": "https://www.federalregister.gov/documents/2026/12/07/2026-24780/restricted-area-fort-mcnair",
+   "d": "2026-12-07T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "hegseth"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24778",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Additional Reconsideration Standards of Performance for New, Reconstructed, and Modified Sources and Emissions Guidelines for Existing Sources: Oil and Natural Gas Sector Climate Review; Extension of Comment Period",
+   "u": "https://www.federalregister.gov/documents/2026/12/07/2026-24778/additional-reconsideration-standards-of-performance-for-new-reconstructed-and-modified-sources-and",
+   "d": "2026-12-07T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "zeldin"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24772",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Coastal Migratory Pelagic Resources in the Gulf of America and Atlantic Region; Framework Amendment 14",
+   "u": "https://www.federalregister.gov/documents/2026/12/07/2026-24772/coastal-migratory-pelagic-resources-in-the-gulf-of-america-and-atlantic-region-framework-amendment",
+   "d": "2026-12-07T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "lutnick"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24771",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Horse Protection",
+   "u": "https://www.federalregister.gov/documents/2026/12/07/2026-24771/horse-protection",
+   "d": "2026-12-07T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "rollins"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24768",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Update to Notification of Travel Authorization Validity Period Changes Under the Visa Waiver Program",
+   "u": "https://www.federalregister.gov/documents/2026/12/07/2026-24768/update-to-notification-of-travel-authorization-validity-period-changes-under-the-visa-waiver-program",
+   "d": "2026-12-07T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "mullin"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24738",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Establishment of the Conneaut Creek Viticultural Area",
+   "u": "https://www.federalregister.gov/documents/2026/12/07/2026-24738/establishment-of-the-conneaut-creek-viticultural-area",
+   "d": "2026-12-07T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "bessent"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24737",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Renaming of the Mendocino Ridge Viticultural Area",
+   "u": "https://www.federalregister.gov/documents/2026/12/07/2026-24737/renaming-of-the-mendocino-ridge-viticultural-area",
+   "d": "2026-12-07T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "bessent"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24735",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Safety Zone; Downed Aircraft, San Juan Harbor; San Juan, PR",
+   "u": "https://www.federalregister.gov/documents/2026/12/07/2026-24735/safety-zone-downed-aircraft-san-juan-harbor-san-juan-pr",
+   "d": "2026-12-07T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "mullin"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24733",
+   "kind": "Final rule",
+   "n": "",
+   "t": "2026 Quarterly Listings; Third Quarter; Safety Zones, Security Zones, and Special Local Regulations",
+   "u": "https://www.federalregister.gov/documents/2026/12/07/2026-24733/2026-quarterly-listings-third-quarter-safety-zones-security-zones-and-special-local-regulations",
+   "d": "2026-12-07T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "mullin"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24732",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Establishment of Class E Airspace Over Lexington, VA",
+   "u": "https://www.federalregister.gov/documents/2026/12/07/2026-24732/establishment-of-class-e-airspace-over-lexington-va",
+   "d": "2026-12-07T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "duffy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24731",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Kentucky; Approval of State Plans for Designated Facilities and Pollutants; Control of Emissions From Existing Municipal Solid Waste Landfills",
+   "u": "https://www.federalregister.gov/documents/2026/12/07/2026-24731/kentucky-approval-of-state-plans-for-designated-facilities-and-pollutants-control-of-emissions-from",
+   "d": "2026-12-07T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "zeldin"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24726",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Certain Existing Chemicals; Request To Submit Unpublished Health and Safety Data Under the Toxic Substances Control ACT (TSCA); Revision to Regulation",
+   "u": "https://www.federalregister.gov/documents/2026/12/07/2026-24726/certain-existing-chemicals-request-to-submit-unpublished-health-and-safety-data-under-the-toxic",
+   "d": "2026-12-07T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "zeldin"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-hanukkah-4304/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Presidential Message on Hanukkah",
+   "u": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-hanukkah-4304/",
+   "side": "said",
+   "d": "2026-12-04T20:00:00Z",
+   "src": "The White House",
+   "note": "",
+   "feed": "Bills, summits and agreements"
   },
   {
    "id": "fr:2026-25042",
@@ -116,7 +2239,8 @@
    "d": "2026-12-04T12:00:00Z",
    "src": "Federal Register",
    "note": "Published 2026-12-09",
-   "feed": "Federal Register"
+   "feed": "Federal Register",
+   "side": "done"
   },
   {
    "id": "fr:2026-25041",
@@ -127,7 +2251,353 @@
    "d": "2026-12-04T12:00:00Z",
    "src": "Federal Register",
    "note": "Published 2026-12-09",
-   "feed": "Federal Register"
+   "feed": "Federal Register",
+   "side": "done"
+  },
+  {
+   "id": "fra:2026-24693",
+   "kind": "Final rule",
+   "n": "",
+   "t": "New Source Performance Standards Review for Stationary Combustion Turbines and Stationary Gas Turbines: Final Action",
+   "u": "https://www.federalregister.gov/documents/2026/12/04/2026-24693/new-source-performance-standards-review-for-stationary-combustion-turbines-and-stationary-gas",
+   "d": "2026-12-04T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "zeldin"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24692",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Air Plan Approval; District of Columbia; Enhanced Vehicle Emission Inspection and Maintenance (I/M) Program Revision and Basic I/M Program Certification for Moderate Nonattainment Areas Under the 2015 Ozone NAAQS; Extension of Comment Period; Correction",
+   "u": "https://www.federalregister.gov/documents/2026/12/04/2026-24692/air-plan-approval-district-of-columbia-enhanced-vehicle-emission-inspection-and-maintenance-im",
+   "d": "2026-12-04T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "zeldin"
+   ],
+   "feed": "Department actions",
+   "related": [
+    8
+   ]
+  },
+  {
+   "id": "fra:2026-24691",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Air Quality Plan; California; Mojave Desert Air Quality Management District; Graphic Arts and Paper, Film, Foil, and Fabric Coatings",
+   "u": "https://www.federalregister.gov/documents/2026/12/04/2026-24691/air-quality-plan-california-mojave-desert-air-quality-management-district-graphic-arts-and-paper",
+   "d": "2026-12-04T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "zeldin"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24690",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Air Plan Approval; Illinois; Redesignation of the Illinois Portion of the St. Louis, MO-IL Area to Attainment of the 2015 Ozone Standards",
+   "u": "https://www.federalregister.gov/documents/2026/12/04/2026-24690/air-plan-approval-illinois-redesignation-of-the-illinois-portion-of-the-st-louis-mo-il-area-to",
+   "d": "2026-12-04T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "zeldin"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24689",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Air Plan Approval; Missouri; Redesignation of the Missouri portion of the St. Louis, MO-IL Area to Attainment of the 2015 Ozone Standards",
+   "u": "https://www.federalregister.gov/documents/2026/12/04/2026-24689/air-plan-approval-missouri-redesignation-of-the-missouri-portion-of-the-st-louis-mo-il-area-to",
+   "d": "2026-12-04T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "zeldin"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24659",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Administrative Detention of Tobacco Products",
+   "u": "https://www.federalregister.gov/documents/2026/12/04/2026-24659/administrative-detention-of-tobacco-products",
+   "d": "2026-12-04T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "kennedy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24643",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Proposed Rule: Child Nutrition Programs: Aligning Program Requirements With the 2025-2030 Dietary Guidelines for Americans",
+   "u": "https://www.federalregister.gov/documents/2026/12/04/2026-24643/proposed-rule-child-nutrition-programs-aligning-program-requirements-with-the-2025-2030-dietary",
+   "d": "2026-12-04T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "rollins"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24642",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Interior Priorities and Allocation System",
+   "u": "https://www.federalregister.gov/documents/2026/12/04/2026-24642/interior-priorities-and-allocation-system",
+   "d": "2026-12-04T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "burgum"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24636",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Safety Zones; Annual Events in the Captain of the Port Detroit Zone-Sandusky New Year's Eve Fireworks",
+   "u": "https://www.federalregister.gov/documents/2026/12/04/2026-24636/safety-zones-annual-events-in-the-captain-of-the-port-detroit-zone-sandusky-new-years-eve-fireworks",
+   "d": "2026-12-04T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "mullin"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24635",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Onions Grown in South Texas; Revised Reporting Requirements and New Information Collection",
+   "u": "https://www.federalregister.gov/documents/2026/12/04/2026-24635/onions-grown-in-south-texas-revised-reporting-requirements-and-new-information-collection",
+   "d": "2026-12-04T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "rollins"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24633",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Proposal of Special Measure Regarding United Bank Limited UAE as a Financial Institution Operating Outside of the United States of Primary Money Laundering Concern",
+   "u": "https://www.federalregister.gov/documents/2026/12/04/2026-24633/proposal-of-special-measure-regarding-united-bank-limited-uae-as-a-financial-institution-operating",
+   "d": "2026-12-04T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "bessent"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24627",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Airworthiness Directives; Rolls-Royce Deutschland Ltd & Co KG Engines",
+   "u": "https://www.federalregister.gov/documents/2026/12/04/2026-24627/airworthiness-directives-rolls-royce-deutschland-ltd-and-co-kg-engines",
+   "d": "2026-12-04T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "duffy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24611",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Publication of a Cuba-Related Determination",
+   "u": "https://www.federalregister.gov/documents/2026/12/04/2026-24611/publication-of-a-cuba-related-determination",
+   "d": "2026-12-04T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "bessent"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24610",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Updating the Water Quality Certification Regulations",
+   "u": "https://www.federalregister.gov/documents/2026/12/04/2026-24610/updating-the-water-quality-certification-regulations",
+   "d": "2026-12-04T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "zeldin"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24609",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Water Quality Standards To Protect Human Health in Florida",
+   "u": "https://www.federalregister.gov/documents/2026/12/04/2026-24609/water-quality-standards-to-protect-human-health-in-florida",
+   "d": "2026-12-04T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "zeldin"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24608",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Onions Grown in Certain Designated Counties in Idaho and Malheur County, Oregon; Decreased Assessment Rate",
+   "u": "https://www.federalregister.gov/documents/2026/12/04/2026-24608/onions-grown-in-certain-designated-counties-in-idaho-and-malheur-county-oregon-decreased-assessment",
+   "d": "2026-12-04T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "rollins"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24607",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Domestic Dates Produced or Packed in Riverside County, California; Increased Assessment Rate",
+   "u": "https://www.federalregister.gov/documents/2026/12/04/2026-24607/domestic-dates-produced-or-packed-in-riverside-county-california-increased-assessment-rate",
+   "d": "2026-12-04T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "rollins"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24606",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Onions Grown in South Texas; Temporary Suspension of Continuance Referendum",
+   "u": "https://www.federalregister.gov/documents/2026/12/04/2026-24606/onions-grown-in-south-texas-temporary-suspension-of-continuance-referendum",
+   "d": "2026-12-04T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "rollins"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24604",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Medical Devices; Hematology and Pathology Devices; Classification of the Automated Cell-Locating Device for Bone Marrow Aspirate",
+   "u": "https://www.federalregister.gov/documents/2026/12/04/2026-24604/medical-devices-hematology-and-pathology-devices-classification-of-the-automated-cell-locating",
+   "d": "2026-12-04T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "kennedy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24602",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Medical Devices; General and Plastic Surgery Devices; Classification of the Table Mounted Miniaturized Electromechanical Surgical System",
+   "u": "https://www.federalregister.gov/documents/2026/12/04/2026-24602/medical-devices-general-and-plastic-surgery-devices-classification-of-the-table-mounted-miniaturized",
+   "d": "2026-12-04T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "kennedy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24601",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Amendment of Class C Airspace; Indianapolis International Airport, Indianapolis, IN",
+   "u": "https://www.federalregister.gov/documents/2026/12/04/2026-24601/amendment-of-class-c-airspace-indianapolis-international-airport-indianapolis-in",
+   "d": "2026-12-04T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "duffy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24596",
+   "kind": "Final rule",
+   "n": "",
+   "t": "World Trade Center Health Program; Petitions 027, 028, 030, 037, 038, 040, 043, 044, 049, 054, 064, 065, 072, and 074-Autoimmune Diseases; Finding of Insufficient Evidence",
+   "u": "https://www.federalregister.gov/documents/2026/12/04/2026-24596/world-trade-center-health-program-petitions-027-028-030-037-038-040-043-044-049-054-064-065-072-and",
+   "d": "2026-12-04T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "kennedy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-national-impaired-driving-prevention-month-dd44/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Presidential Message on National Impaired Driving Prevention Month",
+   "u": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-national-impaired-driving-prevention-month-dd44/",
+   "side": "said",
+   "d": "2026-12-03T22:45:13Z",
+   "src": "The White House",
+   "note": "",
+   "feed": "Bills, summits and agreements"
   },
   {
    "id": "wh:https://www.whitehouse.gov/presidential-actions/2026/12/nominations-sent-to-the-senate-d0e6/",
@@ -138,7 +2608,8 @@
    "d": "2026-12-03T20:24:00Z",
    "src": "The White House",
    "note": "",
-   "feed": "White House actions"
+   "feed": "White House actions",
+   "side": "done"
   },
   {
    "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
@@ -146,10 +2617,158 @@
    "n": "",
    "t": "Congressional Bill H.R. 2347 Signed into Law",
    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
+   "side": "done",
    "d": "2026-12-03T20:09:01Z",
    "src": "The White House",
    "note": "",
-   "feed": "Bills signed and vetoes"
+   "feed": "Bills, summits and agreements"
+  },
+  {
+   "id": "fra:2026-24581",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Removing Gender Ideology From National Standards To Prevent, Detect, and Respond to Prison Rape",
+   "u": "https://www.federalregister.gov/documents/2026/12/03/2026-24581/removing-gender-ideology-from-national-standards-to-prevent-detect-and-respond-to-prison-rape",
+   "d": "2026-12-03T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24560",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Amendment of Class D and Class E Airspace; Minneapolis, MN and St. Paul, MN",
+   "u": "https://www.federalregister.gov/documents/2026/12/03/2026-24560/amendment-of-class-d-and-class-e-airspace-minneapolis-mn-and-st-paul-mn",
+   "d": "2026-12-03T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "duffy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24537",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Fraud Civil Remedies",
+   "u": "https://www.federalregister.gov/documents/2026/12/03/2026-24537/fraud-civil-remedies",
+   "d": "2026-12-03T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "lutnick"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24517",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Uniform Compliance Date for Food Labeling Regulations",
+   "u": "https://www.federalregister.gov/documents/2026/12/03/2026-24517/uniform-compliance-date-for-food-labeling-regulations",
+   "d": "2026-12-03T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "kennedy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24496",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Airworthiness Directives; MHI RJ Aviation ULC (Type Certificate Previously Held by Bombardier, Inc.) Airplanes",
+   "u": "https://www.federalregister.gov/documents/2026/12/03/2026-24496/airworthiness-directives-mhi-rj-aviation-ulc-type-certificate-previously-held-by-bombardier-inc",
+   "d": "2026-12-03T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "duffy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24493",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Increasing the Limit for Nonrecurring Adoption Expenses",
+   "u": "https://www.federalregister.gov/documents/2026/12/03/2026-24493/increasing-the-limit-for-nonrecurring-adoption-expenses",
+   "d": "2026-12-03T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "kennedy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24490",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Reef Fish Fishery of the Gulf of America; 2027 Red Grouper Commercial Quota Retention",
+   "u": "https://www.federalregister.gov/documents/2026/12/03/2026-24490/reef-fish-fishery-of-the-gulf-of-america-2027-red-grouper-commercial-quota-retention",
+   "d": "2026-12-03T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "lutnick"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24487",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Extension of Import Restrictions Imposed on Archaeological and Ethnological Material of Bolivia",
+   "u": "https://www.federalregister.gov/documents/2026/12/03/2026-24487/extension-of-import-restrictions-imposed-on-archaeological-and-ethnological-material-of-bolivia",
+   "d": "2026-12-03T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "mullin"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24486",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Safety Zone; Missouri River, Mile Marker 377.5-378, Parkville, MO",
+   "u": "https://www.federalregister.gov/documents/2026/12/03/2026-24486/safety-zone-missouri-river-mile-marker-3775-378-parkville-mo",
+   "d": "2026-12-03T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "mullin"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-203rd-anniversary-of-the-monroe-doctrine/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Presidential Message on the 203rd Anniversary of the Monroe Doctrine",
+   "u": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-203rd-anniversary-of-the-monroe-doctrine/",
+   "side": "said",
+   "d": "2026-12-03T00:13:52Z",
+   "src": "The White House",
+   "note": "",
+   "feed": "Bills, summits and agreements"
   },
   {
    "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-2302-h-r-2400-h-r-5254-h-r-7834-and-h-r-8454-signed-into-law/",
@@ -157,10 +2776,35 @@
    "n": "",
    "t": "Congressional Bills H.R. 2302, H.R. 2400, H.R. 5254, H.R. 7834, and H.R. 8454 Signed into Law",
    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-2302-h-r-2400-h-r-5254-h-r-7834-and-h-r-8454-signed-into-law/",
+   "side": "done",
    "d": "2026-12-03T00:10:30Z",
    "src": "The White House",
    "note": "",
-   "feed": "Bills signed and vetoes"
+   "feed": "Bills, summits and agreements"
+  },
+  {
+   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-honors-the-spirit-of-blair-house-and-the-enduring-pursuit-of-world-peace/",
+   "kind": "Statement",
+   "n": "",
+   "t": "First Lady Melania Trump Honors the Spirit of Blair House and the Enduring Pursuit of World Peace",
+   "u": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-honors-the-spirit-of-blair-house-and-the-enduring-pursuit-of-world-peace/",
+   "side": "said",
+   "d": "2026-12-03T00:08:18Z",
+   "src": "The White House",
+   "note": "",
+   "feed": "Bills, summits and agreements"
+  },
+  {
+   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-todays-acts-of-generosity-can-inspire-tomorrows-innovators/",
+   "kind": "Statement",
+   "n": "",
+   "t": "First Lady Melania Trump: Today’s Acts of Generosity Can Inspire Tomorrow’s Innovators",
+   "u": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-todays-acts-of-generosity-can-inspire-tomorrows-innovators/",
+   "side": "said",
+   "d": "2026-12-02T17:15:43Z",
+   "src": "The White House",
+   "note": "",
+   "feed": "Bills, summits and agreements"
   },
   {
    "id": "fr:2026-24997",
@@ -171,7 +2815,188 @@
    "d": "2026-12-02T12:00:00Z",
    "src": "Federal Register",
    "note": "Published 2026-12-08",
-   "feed": "Federal Register"
+   "feed": "Federal Register",
+   "side": "done"
+  },
+  {
+   "id": "fra:2026-24436",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Amendment of Class D and Class E Airspace; Naples, FL",
+   "u": "https://www.federalregister.gov/documents/2026/12/02/2026-24436/amendment-of-class-d-and-class-e-airspace-naples-fl",
+   "d": "2026-12-02T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "duffy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24427",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Fisheries of the Northeastern United States; Atlantic Surfclam and Ocean Quahog Fisheries; Proposed 2027-2028 Fishing Quotas",
+   "u": "https://www.federalregister.gov/documents/2026/12/02/2026-24427/fisheries-of-the-northeastern-united-states-atlantic-surfclam-and-ocean-quahog-fisheries-proposed",
+   "d": "2026-12-02T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "lutnick"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24426",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Air Plan Approval; Oklahoma; Regional Haze Plan for the First Implementation Revision; Revision to State Implementation Plan and Requirements",
+   "u": "https://www.federalregister.gov/documents/2026/12/02/2026-24426/air-plan-approval-oklahoma-regional-haze-plan-for-the-first-implementation-revision-revision-to",
+   "d": "2026-12-02T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "zeldin"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24423",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Financial Data Transparency Act Joint Data Standards; Redesignation of Regulations",
+   "u": "https://www.federalregister.gov/documents/2026/12/02/2026-24423/financial-data-transparency-act-joint-data-standards-redesignation-of-regulations",
+   "d": "2026-12-02T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "bessent"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24421",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Special Registrations for Telemedicine and Limited State Telemedicine Registrations",
+   "u": "https://www.federalregister.gov/documents/2026/12/02/2026-24421/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations",
+   "d": "2026-12-02T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24409",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Fisheries of the Exclusive Economic Zone Off Alaska; Atka Mackerel in the Central Aleutian District of the Bering Sea and Aleutian Islands Management Area",
+   "u": "https://www.federalregister.gov/documents/2026/12/02/2026-24409/fisheries-of-the-exclusive-economic-zone-off-alaska-atka-mackerel-in-the-central-aleutian-district",
+   "d": "2026-12-02T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "lutnick"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24405",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Fisheries of the Exclusive Economic Zone Off Alaska; Pacific Cod by Catcher Vessels Less Than 50 Feet Length Overall Using Hook-and-Line Gear in the Central Regulatory Area of the Gulf of Alaska",
+   "u": "https://www.federalregister.gov/documents/2026/12/02/2026-24405/fisheries-of-the-exclusive-economic-zone-off-alaska-pacific-cod-by-catcher-vessels-less-than-50-feet",
+   "d": "2026-12-02T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "lutnick"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24403",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Fisheries of the Northeastern United States; Mid-Atlantic Blueline Tilefish Fisheries; 2027-2029 Specifications",
+   "u": "https://www.federalregister.gov/documents/2026/12/02/2026-24403/fisheries-of-the-northeastern-united-states-mid-atlantic-blueline-tilefish-fisheries-2027-2029",
+   "d": "2026-12-02T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "lutnick"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24399",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Fisheries of the Exclusive Economic Zone Off Alaska; Bering Sea and Aleutian Islands; 2027 and 2028 Harvest Specifications for Groundfish",
+   "u": "https://www.federalregister.gov/documents/2026/12/02/2026-24399/fisheries-of-the-exclusive-economic-zone-off-alaska-bering-sea-and-aleutian-islands-2027-and-2028",
+   "d": "2026-12-02T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "lutnick"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24395",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Medical Devices; Cardiovascular Devices; Classification of the Temporary Coil Embolization Assist Device for Peripheral Vascular Use",
+   "u": "https://www.federalregister.gov/documents/2026/12/02/2026-24395/medical-devices-cardiovascular-devices-classification-of-the-temporary-coil-embolization-assist",
+   "d": "2026-12-02T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "kennedy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24391",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Medical Devices; Radiology Devices; Classification of the Radiology Software for Opportunistic Evaluation of Low Bone Mineral Density",
+   "u": "https://www.federalregister.gov/documents/2026/12/02/2026-24391/medical-devices-radiology-devices-classification-of-the-radiology-software-for-opportunistic",
+   "d": "2026-12-02T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "kennedy"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24390",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Air Plan Approval; Michigan; Redesignation of the Detroit, MI Area to Attainment of the 2015 Ozone Standards",
+   "u": "https://www.federalregister.gov/documents/2026/12/02/2026-24390/air-plan-approval-michigan-redesignation-of-the-detroit-mi-area-to-attainment-of-the-2015-ozone",
+   "d": "2026-12-02T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "zeldin"
+   ],
+   "feed": "Department actions"
   },
   {
    "id": "fr:2026-24970",
@@ -182,7 +3007,77 @@
    "d": "2026-12-01T12:00:00Z",
    "src": "Federal Register",
    "note": "Published 2026-12-08",
-   "feed": "Federal Register"
+   "feed": "Federal Register",
+   "side": "done"
+  },
+  {
+   "id": "fra:2026-24354",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Safety Zone; Charleston Captain of the Port Zone, Charleston, SC",
+   "u": "https://www.federalregister.gov/documents/2026/12/01/2026-24354/safety-zone-charleston-captain-of-the-port-zone-charleston-sc",
+   "d": "2026-12-01T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "mullin"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24349",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Firearms License Processes When Changing Control",
+   "u": "https://www.federalregister.gov/documents/2026/12/01/2026-24349/firearms-license-processes-when-changing-control",
+   "d": "2026-12-01T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24348",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Coastal Zone Management Act Regulations Governing the Review of State Coastal Zone Management Programs and National Estuarine Research Reserves and Governing the Federal Consistency Requirement",
+   "u": "https://www.federalregister.gov/documents/2026/12/01/2026-24348/coastal-zone-management-act-regulations-governing-the-review-of-state-coastal-zone-management",
+   "d": "2026-12-01T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "lutnick"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-welcomes-children-adopted-from-foster-care-and-military-children-to-the-white-house/",
+   "kind": "Statement",
+   "n": "",
+   "t": "First Lady Melania Trump Welcomes Children Adopted from Foster Care and Military Children to the White House",
+   "u": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-welcomes-children-adopted-from-foster-care-and-military-children-to-the-white-house/",
+   "side": "said",
+   "d": "2026-11-30T17:34:19Z",
+   "src": "The White House",
+   "note": "",
+   "feed": "Bills, summits and agreements"
+  },
+  {
+   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-unveils-america-in-bloom-a-white-house-christmas-of-american-independence/",
+   "kind": "Statement",
+   "n": "",
+   "t": "First Lady Melania Trump Unveils “America in Bloom,” a White House Christmas of American Independence",
+   "u": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-unveils-america-in-bloom-a-white-house-christmas-of-american-independence/",
+   "side": "said",
+   "d": "2026-11-30T14:00:00Z",
+   "src": "The White House",
+   "note": "",
+   "feed": "Bills, summits and agreements"
   },
   {
    "id": "fr:2026-24615",
@@ -193,7 +3088,8 @@
    "d": "2026-11-30T12:00:00Z",
    "src": "Federal Register",
    "note": "Published 2026-12-03",
-   "feed": "Federal Register"
+   "feed": "Federal Register",
+   "side": "done"
   },
   {
    "id": "fr:2026-24614",
@@ -204,7 +3100,53 @@
    "d": "2026-11-30T12:00:00Z",
    "src": "Federal Register",
    "note": "Published 2026-12-03",
-   "feed": "Federal Register"
+   "feed": "Federal Register",
+   "side": "done"
+  },
+  {
+   "id": "fra:2026-24344",
+   "kind": "Final rule",
+   "n": "",
+   "t": "Appraisals for Higher-Priced Mortgage Loans Exemption Threshold",
+   "u": "https://www.federalregister.gov/documents/2026/11/30/2026-24344/appraisals-for-higher-priced-mortgage-loans-exemption-threshold",
+   "d": "2026-11-30T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "bessent"
+   ],
+   "feed": "Department actions"
+  },
+  {
+   "id": "fra:2026-24304",
+   "kind": "Proposed rule",
+   "n": "",
+   "t": "Endangered and Threatened Wildlife and Plants; Threatened Species Status for Streaked Horned Lark With a Section 4(d) Rule",
+   "u": "https://www.federalregister.gov/documents/2026/11/30/2026-24304/endangered-and-threatened-wildlife-and-plants-threatened-species-status-for-streaked-horned-lark",
+   "d": "2026-11-30T12:00:00Z",
+   "src": "Federal Register",
+   "note": "",
+   "side": "done",
+   "who": [
+    "burgum"
+   ],
+   "feed": "Department actions",
+   "head_related": [
+    "burgum:1"
+   ]
+  },
+  {
+   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-secures-reunification-of-nine-additional-children-with-their-families/",
+   "kind": "Statement",
+   "n": "",
+   "t": "First Lady Melania Trump Secures Reunification of Nine Additional Children with their Families",
+   "u": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-secures-reunification-of-nine-additional-children-with-their-families/",
+   "side": "said",
+   "d": "2026-11-25T12:01:00Z",
+   "src": "The White House",
+   "note": "",
+   "feed": "Bills, summits and agreements"
   },
   {
    "id": "fr:2026-24500",
@@ -215,7 +3157,8 @@
    "d": "2026-11-24T12:00:00Z",
    "src": "Federal Register",
    "note": "Published 2026-12-02",
-   "feed": "Federal Register"
+   "feed": "Federal Register",
+   "side": "done"
   },
   {
    "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/11/congressional-bills-h-r-1550-h-r-4930-and-h-r-8552-signed-into-law/",
@@ -223,10 +3166,23 @@
    "n": "",
    "t": "Congressional Bills H.R. 1550, H.R. 4930, and H.R. 8552 Signed into Law",
    "u": "https://www.whitehouse.gov/briefings-statements/2026/11/congressional-bills-h-r-1550-h-r-4930-and-h-r-8552-signed-into-law/",
+   "side": "done",
    "d": "2026-11-23T23:39:52Z",
    "src": "The White House",
    "note": "",
-   "feed": "Bills signed and vetoes"
+   "feed": "Bills, summits and agreements"
+  },
+  {
+   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-hails-americas-armed-forces/",
+   "kind": "Statement",
+   "n": "",
+   "t": "First Lady Melania Trump Hails America’s Armed Forces",
+   "u": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-hails-americas-armed-forces/",
+   "side": "said",
+   "d": "2026-11-23T19:20:12Z",
+   "src": "The White House",
+   "note": "",
+   "feed": "Bills, summits and agreements"
   },
   {
    "id": "fr:2026-24236",
@@ -237,7 +3193,8 @@
    "d": "2026-11-23T12:00:00Z",
    "src": "Federal Register",
    "note": "Published 2026-11-27",
-   "feed": "Federal Register"
+   "feed": "Federal Register",
+   "side": "done"
   },
   {
    "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/11/congressional-bills-h-r-5284-h-r-8352-and-h-r-10159-signed-into-law/",
@@ -245,164 +3202,32 @@
    "n": "",
    "t": "Congressional Bills H.R. 5284, H.R. 8352, and H.R. 10159 Signed into Law",
    "u": "https://www.whitehouse.gov/briefings-statements/2026/11/congressional-bills-h-r-5284-h-r-8352-and-h-r-10159-signed-into-law/",
+   "side": "done",
    "d": "2026-11-21T02:33:50Z",
    "src": "The White House",
    "note": "",
-   "feed": "Bills signed and vetoes"
+   "feed": "Bills, summits and agreements"
   },
   {
-   "id": "fr:2026-24499",
-   "kind": "Determination",
+   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/11/h-r-10167-common-cents-act/",
+   "kind": "Statement",
    "n": "",
-   "t": "Presidential Determination on Eligibility of the Syrian Arab Republic To Receive Defense Articles and Defense Services Under the Foreign Assistance Act of 1961 and the Arms Export Control Act",
-   "u": "https://www.federalregister.gov/documents/2026/12/02/2026-24499/presidential-determination-on-eligibility-of-the-syrian-arab-republic-to-receive-defense-articles",
-   "d": "2026-11-20T12:00:00Z",
-   "src": "Federal Register",
-   "note": "Published 2026-12-02",
-   "feed": "Federal Register"
-  },
-  {
-   "id": "fr:2026-24498",
-   "kind": "Determination",
-   "n": "",
-   "t": "Presidential Determination With Respect to the Efforts of Foreign Governments Regarding Trafficking in Persons",
-   "u": "https://www.federalregister.gov/documents/2026/12/02/2026-24498/presidential-determination-with-respect-to-the-efforts-of-foreign-governments-regarding-trafficking",
-   "d": "2026-11-20T12:00:00Z",
-   "src": "Federal Register",
-   "note": "Published 2026-12-02",
-   "feed": "Federal Register"
-  },
-  {
-   "id": "fr:2026-24114",
-   "kind": "Executive order",
-   "n": "14439",
-   "t": "Protecting the Executive's Privileges and Enhancing Efficiencies in Federal Contracting",
-   "u": "https://www.federalregister.gov/documents/2026/11/25/2026-24114/protecting-the-executives-privileges-and-enhancing-efficiencies-in-federal-contracting",
-   "d": "2026-11-20T12:00:00Z",
-   "src": "Federal Register",
-   "note": "Published 2026-11-25",
-   "feed": "Federal Register"
-  },
-  {
-   "id": "fr:2026-24113",
-   "kind": "Proclamation",
-   "n": "11082",
-   "t": "National Adoption Month, 2026",
-   "u": "https://www.federalregister.gov/documents/2026/11/25/2026-24113/national-adoption-month-2026",
-   "d": "2026-11-20T12:00:00Z",
-   "src": "Federal Register",
-   "note": "Published 2026-11-25",
-   "feed": "Federal Register"
-  },
-  {
-   "id": "wh:https://www.whitehouse.gov/presidential-actions/2026/11/nominations-and-withdrawals-sent-to-the-senate-b6a4/",
-   "kind": "Nominated",
-   "n": "",
-   "t": "Nominations and Withdrawals Sent to the Senate",
-   "u": "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-and-withdrawals-sent-to-the-senate-b6a4/",
-   "d": "2026-11-10T21:56:49Z",
+   "t": "H.R. 10167 – Common Cents Act",
+   "u": "https://www.whitehouse.gov/briefings-statements/2026/11/h-r-10167-common-cents-act/",
+   "side": "said",
+   "d": "2026-11-20T19:41:38Z",
    "src": "The White House",
    "note": "",
-   "feed": "White House actions"
-  },
+   "feed": "Bills, summits and agreements"
+  }
+ ],
+ "events": [
   {
-   "id": "fr:2026-23349",
-   "kind": "Determination",
-   "n": "",
-   "t": "Presidential Determination Concerning Wildfire Suppression Activities in the United States",
-   "u": "https://www.federalregister.gov/documents/2026/11/16/2026-23349/presidential-determination-concerning-wildfire-suppression-activities-in-the-united-states",
-   "d": "2026-11-10T12:00:00Z",
-   "src": "Federal Register",
-   "note": "Published 2026-11-16",
-   "feed": "Federal Register"
-  },
-  {
-   "id": "fr:2026-23348",
-   "kind": "Proclamation",
-   "n": "11081",
-   "t": "Veterans Day, 2026",
-   "u": "https://www.federalregister.gov/documents/2026/11/16/2026-23348/veterans-day-2026",
-   "d": "2026-11-10T12:00:00Z",
-   "src": "Federal Register",
-   "note": "Published 2026-11-16",
-   "feed": "Federal Register"
-  },
-  {
-   "id": "fr:2026-23113",
-   "kind": "Proclamation",
-   "n": "11080",
-   "t": "Establishment of the Oval Office National Monument",
-   "u": "https://www.federalregister.gov/documents/2026/11/12/2026-23113/establishment-of-the-oval-office-national-monument",
-   "d": "2026-11-05T12:00:00Z",
-   "src": "Federal Register",
-   "note": "Published 2026-11-12",
-   "feed": "Federal Register"
-  },
-  {
-   "id": "fr:2026-22789",
-   "kind": "Proclamation",
-   "n": "11079",
-   "t": "The American Declaration of Freedom in Space",
-   "u": "https://www.federalregister.gov/documents/2026/11/06/2026-22789/the-american-declaration-of-freedom-in-space",
-   "d": "2026-11-03T12:00:00Z",
-   "src": "Federal Register",
-   "note": "Published 2026-11-06",
-   "feed": "Federal Register"
-  },
-  {
-   "id": "fr:2026-22787",
-   "kind": "Proclamation",
-   "n": "11078",
-   "t": "Anti-Communism Week, 2026",
-   "u": "https://www.federalregister.gov/documents/2026/11/06/2026-22787/anti-communism-week-2026",
-   "d": "2026-11-03T12:00:00Z",
-   "src": "Federal Register",
-   "note": "Published 2026-11-06",
-   "feed": "Federal Register"
-  },
-  {
-   "id": "fr:2026-22688",
-   "kind": "Notice",
-   "n": "",
-   "t": "Continuation of the National Emergency With Respect to the Threat From Securities Investments That Finance Certain Companies of the People's Republic of China",
-   "u": "https://www.federalregister.gov/documents/2026/11/05/2026-22688/continuation-of-the-national-emergency-with-respect-to-the-threat-from-securities-investments-that",
-   "d": "2026-11-03T12:00:00Z",
-   "src": "Federal Register",
-   "note": "Published 2026-11-05",
-   "feed": "Federal Register"
-  },
-  {
-   "id": "fr:2026-22687",
-   "kind": "Notice",
-   "n": "",
-   "t": "Continuation of the National Emergency With Respect to the Situation in Nicaragua",
-   "u": "https://www.federalregister.gov/documents/2026/11/05/2026-22687/continuation-of-the-national-emergency-with-respect-to-the-situation-in-nicaragua",
-   "d": "2026-11-03T12:00:00Z",
-   "src": "Federal Register",
-   "note": "Published 2026-11-05",
-   "feed": "Federal Register"
-  },
-  {
-   "id": "fr:2026-22686",
-   "kind": "Notice",
-   "n": "",
-   "t": "Continuation of the National Emergency With Respect to the Proliferation of Weapons of Mass Destruction",
-   "u": "https://www.federalregister.gov/documents/2026/11/05/2026-22686/continuation-of-the-national-emergency-with-respect-to-the-proliferation-of-weapons-of-mass",
-   "d": "2026-11-03T12:00:00Z",
-   "src": "Federal Register",
-   "note": "Published 2026-11-05",
-   "feed": "Federal Register"
-  },
-  {
-   "id": "fr:2026-22685",
-   "kind": "Notice",
-   "n": "",
-   "t": "Continuation of the National Emergency With Respect to Iran",
-   "u": "https://www.federalregister.gov/documents/2026/11/05/2026-22685/continuation-of-the-national-emergency-with-respect-to-iran",
-   "d": "2026-11-03T12:00:00Z",
-   "src": "Federal Register",
-   "note": "Published 2026-11-05",
-   "feed": "Federal Register"
+   "id": "g20-2026",
+   "name": "G20 Leaders' Summit",
+   "where": "Miami",
+   "start": "2026-12-14",
+   "end": "2026-12-15"
   }
  ],
  "new_administration": false

@@ -4718,8 +4718,12 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
    +'#wysAdmin #adFb label{display:block;margin:0 0 10px;font-size:14px}#wysAdmin #adFb textarea{display:block;box-sizing:border-box;width:100%;min-height:64px;margin-top:6px;padding:8px;font:inherit;font-size:16px;color:inherit;background:transparent;border:1px solid currentColor;border-radius:8px}';
   css.textContent+='#wysAdmin[hidden]{display:none!important}#wysAdminBar{box-sizing:border-box;max-width:var(--wh-w,1100px);margin:8px auto 12px}'
     +'#wysAdminBar{position:sticky;top:0;z-index:850;background:var(--bg,#f4f2ec);box-shadow:0 6px 14px rgba(20,24,31,.08);border-radius:0 0 14px 14px}'
-    +'#wysAdminBar .ab-ctl{display:flex;gap:6px;align-items:center;padding:6px 12px 0;flex-wrap:wrap}#wysAdminBar .ab-f,#wysAdminBar .ab-p{font:inherit;font-size:12.5px;font-weight:800;min-height:32px;padding:4px 12px;border-radius:999px;border:1px solid var(--line2,#d9d4c8);background:transparent;color:var(--ink);cursor:pointer}#wysAdminBar .ab-f[aria-pressed=true]{background:var(--accent,#2fe0a0);color:#0b0f17;border-color:var(--accent,#2fe0a0)}#wysAdminBar .ab-p{margin-left:auto;min-width:40px}'
+    +'#wysAdminBar .ab-ctl{display:flex;gap:6px;align-items:center;padding:6px 12px 0;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}.ab-ctl::-webkit-scrollbar{display:none}.ab-ctl>*,#abEv>*{flex:none;white-space:nowrap}#abEv{display:flex;gap:6px;flex:none}#wysAdminBar .ab-f,#wysAdminBar .ab-p{font:inherit;font-size:12.5px;font-weight:800;min-height:32px;padding:4px 12px;border-radius:999px;border:1px solid var(--line2,#d9d4c8);background:transparent;color:var(--ink);cursor:pointer}#wysAdminBar .ab-f[aria-pressed=true]{background:var(--accent,#2fe0a0);color:#0b0f17;border-color:var(--accent,#2fe0a0)}#wysAdminBar .ab-p{margin-left:auto;min-width:40px}'
     +'#wysAdminBar .cg-tm:hover .cg-tr2,#wysAdminBar .cg-tm:focus-within .cg-tr2,#wysAdminBar .cg-tm.ab-held .cg-tr2{animation-play-state:paused}#wysAdminBar .cg-tm.ab-held{overflow-x:auto;-webkit-overflow-scrolling:touch}'
+    +'#wysAdminBar .ab-s{font-style:normal;font-size:10.5px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;border-radius:4px;padding:1px 5px;align-self:center;background:var(--line2);color:var(--ink)}#wysAdminBar .ab-s.said{background:transparent;border:1px dashed var(--muted);color:var(--muted)}'
+   +'#wysAdminBar .ab-v.mt{background:transparent;color:var(--accent);border:1px solid var(--accent)}#wysAdminBar .ab-fo,#wysAdminBar .ab-al button{font:inherit;font-size:12.5px;font-weight:700;border-radius:999px;padding:4px 10px;border:1px solid var(--accent);background:transparent;color:var(--accent);cursor:pointer}#wysAdminBar .ab-fo[aria-pressed=true]{background:var(--accent);color:var(--accent-ink,#06231A)}'
+   +'#wysAdminBar .ab-bell b{display:inline-block;min-width:16px;margin-left:4px;border-radius:999px;background:var(--you,#F5C542);color:#1b1400;font-size:11px;padding:0 4px}#wysAdminBar .ab-ev{border-color:var(--you,#F5C542)!important;color:var(--you,#F5C542)!important}#wysAdminBar .ab-al ul{margin:6px 0;padding-left:18px}#wysAdminBar .ab-al li{margin:3px 0}'
+   +'#wysAdminBar .ab-v{font-style:normal;font-size:10.5px;font-weight:800;border-radius:999px;padding:1px 7px;align-self:center;white-space:nowrap}#wysAdminBar .ab-v.ok{background:var(--accent);color:var(--accent-ink,#06231A)}#wysAdminBar .ab-v.chk{background:transparent;color:var(--you,#b7791f);border:1px solid var(--you,#b7791f)}#wysAdminBar .ab-v.no{background:transparent;color:var(--muted);border:1px solid var(--line2)}'
     +'#wysAdminBar .ab-i.on{outline:2px solid var(--accent,#2fe0a0);outline-offset:1px}#wysAdminBar .ab-ig{font-style:normal;font-weight:900;font-size:11px;color:#fff;border-radius:999px;padding:1px 7px;align-self:center}'
     +'#wysAdminBar .ab-card{margin:4px 12px 10px;padding:12px 14px;border-radius:14px;background:#fff;color:#14181f;border:1px solid #e6e2d8;box-shadow:0 10px 24px rgba(20,24,31,.12);max-height:50vh;overflow:auto}#wysAdminBar .ab-card[hidden]{display:none}'
     +'#wysAdminBar .ab-ch{display:flex;align-items:baseline;gap:8px}#wysAdminBar .ab-ch b{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#2a6f55}#wysAdminBar .ab-ch em{font-style:normal;font-size:12px;color:#6b7280;flex:1}#wysAdminBar .ab-x{font:inherit;font-size:22px;line-height:1;border:0;background:none;cursor:pointer;color:#6b7280;min-width:36px;min-height:36px}'
@@ -4733,7 +4737,7 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
   document.head.appendChild(css);
   var bar=document.createElement('div'); bar.id='wysAdminBar'; bar.className='cg-tick'; bar.setAttribute('role','region'); bar.setAttribute('aria-label','The administration, live');
   bar.innerHTML='<button type="button" class="ab-top" aria-expanded="false" aria-controls="wysAdmin"><span class="cg-live"><i></i>Live</span><span class="ab-t">The administration</span><span class="ab-g" id="abG">…</span><span class="ab-more">Details</span></button>'
-    +'<div class="ab-ctl" role="group" aria-label="Ticker controls"><button type="button" class="ab-f" data-abf="all" aria-pressed="true">All</button><button type="button" class="ab-f" data-abf="Graded" aria-pressed="false">Grades</button><button type="button" class="ab-f" data-abf="act" aria-pressed="false">Actions</button><button type="button" class="ab-p" id="abPause" aria-pressed="false" aria-label="Pause ticker">❚❚</button></div>'
+    +'<div class="ab-ctl" role="group" aria-label="Ticker controls"><button type="button" class="ab-f" data-abf="all" aria-pressed="true">All</button><button type="button" class="ab-f" data-abf="Graded" aria-pressed="false">Grades</button><button type="button" class="ab-f" data-abf="cab" aria-pressed="false">Cabinet</button><button type="button" class="ab-f" data-abf="said" aria-pressed="false">Said</button><button type="button" class="ab-f" data-abf="act" aria-pressed="false">Done</button><span id="abEv"></span><button type="button" class="ab-f ab-bell" id="abBell" aria-pressed="false">Alerts<b id="abBn" hidden></b></button><button type="button" class="ab-p" id="abPause" aria-pressed="false" aria-label="Pause ticker">❚❚</button></div>'
     +'<div class="cg-tm" id="abTm"><div class="cg-tr2" id="abRun"><span class="note" style="padding:8px">Loading…</span></div></div><div class="ab-card" id="abCard" hidden></div>';
   var sec=document.createElement('section'); sec.id='wysAdmin'; sec.hidden=true; sec.setAttribute('aria-labelledby','ad-h');
   sec.innerHTML='<h2 id="ad-h">The administration</h2><p class="tn-sub">What the sitting administration does, as it posts, and how its promises check out. Same rules for every party.</p><p class="tn-note"><strong>Test version.</strong> Only testers see this section. Tell us what is wrong, unclear or missing.</p><div id="adBox"><p class="tn-note">Loading…</p></div>';
@@ -4754,34 +4758,91 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
   function toggle(){ var open=sec.hidden; sec.hidden=!open; bar.querySelector('.ab-top').setAttribute('aria-expanded',String(open)); bar.querySelector('.ab-more').textContent=open?'Close':'Details'; }
   var ABF='all', ABP=false, ABL=[], ABSEL=-1;
   function setPause(v){ ABP=v; var pb=document.getElementById('abPause'); pb.setAttribute('aria-pressed',String(v)); pb.textContent=v?'▶':'❚❚'; pb.setAttribute('aria-label',v?'Play ticker':'Pause ticker'); document.getElementById('abTm').classList.toggle('ab-held',v); }
+  var ABVX=null;
   function showCard(k){ var c=document.getElementById('abCard'); var i=ABL[k]; if(!i||ABSEL===k){ ABSEL=-1; c.hidden=true; [].forEach.call(bar.querySelectorAll('.ab-i.on'),function(x){x.classList.remove('on');}); return; }
     ABSEL=k; setPause(true); [].forEach.call(bar.querySelectorAll('.ab-i'),function(x){ x.classList.toggle('on',+x.dataset.k===k); });
     var links=(i.links||[]).filter(function(l){ return ok(l[1]); }).map(function(l){ return '<a href="'+e(l[1])+'" target="_blank" rel="noopener">'+e(l[0])+' ↗</a>'; }).join('');
-    c.innerHTML='<div class="ab-ch"><b>'+e(i.kind)+'</b><em>'+e(when(i.d))+(i.src?' · '+e(i.src):'')+'</em><button type="button" class="ab-x" aria-label="Close">×</button></div>'+(i.g?'<div class="ab-cg"><span style="background:'+gc(i.g)+'">'+e(i.g)+'</span>'+e(i.gt||'')+'</div>':'')+'<p>'+e(i.full||i.t)+'</p><div class="ab-cl">'+links+'<button type="button" class="ab-all">'+(i.kind==='Graded'?'See how it was graded':'See all actions')+'</button></div>';
+    c.innerHTML='<div class="ab-ch"><b>'+e(i.kind)+'</b><em>'+e(when(i.d))+(i.src?' · '+e(i.src):'')+'</em><button type="button" class="ab-x" aria-label="Close">×</button></div>'+(i.g?'<div class="ab-cg"><span style="background:'+gc(i.g)+'">'+e(i.g)+'</span>'+e(i.gt||'')+'</div>':'')+'<p>'+e(i.full||i.t)+'</p>'+(i.v&&ABVX?'<p class="tn-note" style="margin:4px 0 0"><strong>'+e(ABVX[i.v].split(':')[0])+':</strong>'+e(ABVX[i.v].slice(ABVX[i.v].indexOf(':')+1))+'</p>':'')+'<div class="ab-cl">'+links+(i.fo?'<button type="button" class="ab-fo" data-fo="'+e(i.fo)+'" aria-pressed="'+(follows()[i.fo]?'true':'false')+'">'+(follows()[i.fo]?'Following ':'Follow ')+e(i.fon)+'</button>':'')+'<button type="button" class="ab-all">'+(i.kind==='Graded'?'See how it was graded':'See all actions')+'</button></div>';
     c.hidden=false; }
   bar.addEventListener('click',function(ev){ var t=ev.target.closest?ev.target:null; if(!t) return;
     var f=t.closest('[data-abf]'); if(f){ ABF=f.dataset.abf; [].forEach.call(bar.querySelectorAll('[data-abf]'),function(x){ x.setAttribute('aria-pressed',String(x===f)); }); ABSEL=-1; document.getElementById('abCard').hidden=true; setPause(false); barRender(); return; }
     if(t.closest('#abPause')){ setPause(!ABP); return; }
-    if(t.closest('.ab-x')){ showCard(ABSEL); return; }
+    var fo=t.closest('.ab-fo'); if(fo){ var F=follows(), k=fo.dataset.fo; if(F[k]) delete F[k]; else F[k]=Date.now(); saveFollows(F); fo.setAttribute('aria-pressed',String(!!F[k])); fo.textContent=(F[k]?'Following ':'Follow ')+fo.textContent.replace(/^(Following|Follow) /,''); alerts(); return; }
+    if(t.closest('#abBell')){ if(ABSEL===-2){ ABSEL=-1; document.getElementById('abCard').hidden=true; return; } showAlerts(); return; }
+    if(t.closest('#abPush')){ var pb2=t.closest('#abPush'); if(window.Notification) Notification.requestPermission().then(function(p){ pb2.textContent=p==='granted'?'Phone alerts on':'Phone alerts are blocked in this browser'; }); return; }
+    if(t.closest('.ab-x')){ if(ABSEL===-2){ ABSEL=-1; document.getElementById('abCard').hidden=true; return; } showCard(ABSEL); return; }
     if(t.closest('.ab-all')){ if(sec.hidden) toggle(); sec.scrollIntoView({behavior:'smooth'}); return; }
     var it=t.closest('.ab-i'); if(it){ showCard(+it.dataset.k); return; }
     if(t.closest('.ab-top')) toggle(); });
   bar.addEventListener('keydown',function(ev){ if(ev.key==='Escape'&&ABSEL>=0) showCard(ABSEL); });
   document.getElementById('abTm').addEventListener('touchstart',function(){ if(!ABP) setPause(true); },{passive:true});
 
+  /* Follows and alerts (Will, Dec 14, 2026): free for everyone, any district, no account. Kept on this device only.
+     Alerts come from official records: new actions or statements from someone you follow, and "Said, not done yet". */
+  function follows(){ try{ return JSON.parse(localStorage.getItem('wysFollow')||'{}')||{}; }catch(_){ return {}; } }
+  function saveFollows(F){ try{ localStorage.setItem('wysFollow',JSON.stringify(F)); }catch(_){} }
+  var ABAL=[];
+  function cabinet(){
+    var out=(A.heads||[]).map(function(h){ var s=score(h.promises||[]); var n=(h.promises||[]).filter(function(x){ return x.rating in PTS; }).length;
+      var gaps=(h.promises||[]).filter(function(x){ return x.rating==='Broken'||x.rating==='No action found'; }).length;
+      return {slug:h.slug,name:h.name,title:h.title,s:s,n:n,gaps:gaps,review:h.review,checked:h.checked,said_source:h.said_source,promises:h.promises}; });
+    (A.heads_missing||[]).forEach(function(m){ out.push({name:m.name,title:m.title,missing:true,why:m.name+', '+m.title+'. '+m.why,n:0}); });
+    return out; }
+  function evChips(){ var box=document.getElementById('abEv'); if(!box) return; var now=Date.now();
+    var L=((T&&T.events)||[]).filter(function(v){ var end=Date.parse((v.end||v.start||'')+'T23:59:59Z'), last=Date.parse(v.last||''); return (end&&end>=now-86400000)||(last&&last>=now-2*86400000); }).slice(0,2);
+    box.innerHTML=L.map(function(v){ return '<button type="button" class="ab-f ab-ev" data-abf="ev:'+e(v.id)+'" aria-pressed="'+(ABF==='ev:'+v.id)+'">Live: '+e(v.name)+(v.where?' · '+e(v.where):'')+'</button>'; }).join(''); }
+  function seenAl(){ try{ return JSON.parse(localStorage.getItem('wysAlertSeen')||'{}')||{}; }catch(_){ return {}; } }
+  function alerts(){
+    var F=follows(), out=[], seen=seenAl();
+    var HN={}; (A.heads||[]).forEach(function(h){ HN[h.slug]=h; });
+    ((T&&T.items)||[]).forEach(function(i){ var hit=(i.who||[]).filter(function(w){ return F['who:'+w]; })[0], ev=(i.event||[]).filter(function(x){ return F['ev:'+x]; })[0]; if(!hit&&!ev) return;
+      var since=F[hit?'who:'+hit:'ev:'+ev]; if(Date.parse(i.d)<since-3*86400000) return;
+      out.push({id:i.id,k:(i.side==='said'?'Said':'Done'),t:(hit&&HN[hit]?HN[hit].name+': ':'')+i.t,u:i.u,d:i.d}); });
+    (A.heads||[]).forEach(function(h){ if(!F['who:'+h.slug]) return; (h.promises||[]).forEach(function(p){ if(p.rating==='Broken'||p.rating==='No action found') out.push({id:'gap:'+h.slug+':'+p.n,k:'Said, not done yet',t:h.name+': '+p.said,u:(h.said_source||{}).u,d:h.checked}); }); });
+    var day=86400000, now=Date.now(), W=(A.pledge_rule&&A.pledge_rule.window)||{first_check_days:3};
+    (A.pledges||[]).forEach(function(p){ if(p.who&&!F['who:'+p.who]) return; if(p.rating&&p.rating!=='Too soon to grade') return;
+      if(!p.d||now-Date.parse(p.d)<W.first_check_days*day||p.done_found) return; out.push({id:'pl:'+(p.id||p.said),k:'Said, not done yet',t:(p.name?p.name+': ':'')+p.said,u:p.u,d:p.d}); });
+    out.sort(function(x,y){ return String(y.d).localeCompare(String(x.d)); }); ABAL=out;
+    var fresh=out.filter(function(x){ return !seen[x.id]; });
+    var bn=document.getElementById('abBn'); if(bn){ bn.hidden=!fresh.length; bn.textContent=fresh.length; }
+    try{ if(fresh.length&&window.Notification&&Notification.permission==='granted'&&!sessionStorage.getItem('wysNotified')){ sessionStorage.setItem('wysNotified','1'); new Notification('Where You Stand',{body:fresh.length+' new: '+fresh[0].k+' · '+fresh[0].t.slice(0,90)}); } }catch(_){}
+    return out; }
+  function showAlerts(){ var c=document.getElementById('abCard'); var F=follows(), keys=Object.keys(F), seen=seenAl();
+    var HN={}; (A.heads||[]).forEach(function(h){ HN[h.slug]=h; }); var EN={}; ((T&&T.events)||[]).forEach(function(v){ EN[v.id]=v.name; });
+    var W=(A.pledge_rule||{}).window||{};
+    c.innerHTML='<div class="ab-ch"><b>Alerts</b><em>Free for everyone · official records only</em><button type="button" class="ab-x" aria-label="Close">×</button></div><div class="ab-al">'
+      +(keys.length?'<p class="tn-note" style="margin:4px 0">Following: '+keys.map(function(k){ var n=k.indexOf('who:')===0?(HN[k.slice(4)]||{}).name:EN[k.slice(3)]||k.slice(3); return '<button type="button" class="ab-fo" aria-pressed="true" data-fo="'+e(k)+'">Following '+e(n||k)+'</button>'; }).join(' ')+'</p>':'<p class="tn-note">Tap any department head, official or live summit on the ticker, then Follow. Anyone can follow anyone, in any district.</p>')
+      +(ABAL.length?'<ul>'+ABAL.slice(0,25).map(function(x){ return '<li><strong>'+e(x.k)+':</strong> '+a(x.u,x.t)+' <span class="tn-note">'+e(when(x.d))+(seen[x.id]?'':' · new')+'</span></li>'; }).join('')+'</ul>':(keys.length?'<p class="tn-note">Nothing new yet.</p>':''))
+      +'<p class="tn-note">"Said, not done yet" means an official said they would do something and no official record shows it done yet. New pledges get a first check after '+(W.first_check_days||3)+' days and are graded at '+(W.grade_days||30)+' days.</p>'
+      +(window.Notification?'<button type="button" id="abPush">'+(Notification.permission==='granted'?'Phone alerts on':'Turn on phone alerts')+'</button> <span class="tn-note">Sends a phone alert when you open Where You Stand and something new came in.</span>':'')+'</div>';
+    c.hidden=false; ABSEL=-2; setPause(true);
+    ABAL.forEach(function(x){ seen[x.id]=1; }); try{ localStorage.setItem('wysAlertSeen',JSON.stringify(seen)); }catch(_){} var bn=document.getElementById('abBn'); if(bn) bn.hidden=true; }
   function barRender(){
     var g=document.getElementById('abG'), run=document.getElementById('abRun'), tm=document.getElementById('abTm');
     if(T&&T.new_administration){ g.textContent='Grade coming'; g.style.color=''; }
     else { try{ var s=score(A.president.promises); g.textContent=s?s.grade:'–'; g.style.color=s?gc(s.grade):''; g.title=s?'Said vs. Done: '+s.pct+' of 100':''; }catch(_){ g.textContent='–'; } }
     if(!T||!T.items||!T.items.length){ run.innerHTML='<span class="note" style="padding:8px">The ticker could not load. Try again in a minute.</span>'; tm.classList.add('still'); return; }
-    var G=[]; try{ people().forEach(function(p){ var i=p.list[0]; if(i.status==='published') G.push({kind:'Graded',t:p.name+' · '+(p.s?p.s.grade+' ('+p.s.pct+')':'Not enough record yet')+' · '+i.outlet+(i.show?' '+i.show:''),d:i.date,src:i.outlet+(i.show?' · '+i.show:''),
+var VT={ok:'✓ Verified',mt:'Matched: 2 sources',chk:'Being checked',no:'Not checked yet'}, VX={ok:'Verified: checked against the official record and counted in the grade.',mt:'Matched: the same thing shows in at least two separate official sources (for example the department site and the White House). That shows it was said or done; it is not yet counted in a grade.',chk:'Being checked: it may bear on one of the promises. It does not count until a reviewer checks it.',no:'Not checked yet: shown as the official source posted it. It does not touch any grade.'};
+    var DONE={}; try{ A.president.promises.forEach(function(p){ (p.done||[]).forEach(function(d){ if(d&&d.u) DONE[d.u]=1; }); }); }catch(_){}
+    var G=[]; try{ people().forEach(function(p){ var i=p.list[0]; if(i.status==='published') G.push({kind:'Graded',v:'ok',t:p.name+' · '+(p.s?p.s.grade+' ('+p.s.pct+')':'Not enough record yet')+' · '+i.outlet+(i.show?' '+i.show:''),d:i.date,src:i.outlet+(i.show?' · '+i.show:''),
       g:p.s?p.s.grade:'', gt:p.s?' '+p.s.pct+' of 100 on '+p.s.n+' checked statements':'', full:p.name+(p.role?', '+p.role:'')+'. '+(p.s?'Said vs. Done interview grade: '+p.s.grade+'.':'Not enough record yet for a grade ('+p.n+' of 5 checked statements).')+' Graded from '+p.list.filter(function(x){return x.status==='published';}).length+' interview(s), latest on '+i.outlet+(i.show?' '+i.show:'')+'.',
       links:[['Transcript',i.transcript_url],['Video',i.video_url]]}); }); }catch(_){}
-    var AC=T.items.slice(0,40).map(function(i){ return {kind:i.kind,t:i.t,d:i.d,src:i.src,full:i.t+(i.related?' Related to promise '+i.related.join(', ')+'; being checked, and the grade changes only after review.':''),links:[['Official source',i.u]]}; });
-    var L=ABF==='Graded'?G:ABF==='act'?AC:G.slice(0,15).concat(AC); ABL=L; ABSEL=-1;
+    var HN={}; (A.heads||[]).forEach(function(h){ HN[h.slug]=h; });
+    var ALL=T.items.map(function(i){ var sd=i.side==='said', hr=(i.head_related||[]).length, who=(i.who||[]).filter(function(w){return HN[w];});
+      return {kind:i.kind,side:sd?'said':'done',u:i.u,v:sd?(i.matched?'mt':'no'):(DONE[i.u]?'ok':((i.related&&i.related.length)||hr?'chk':(i.matched?'mt':'no'))),t:(who.length?HN[who[0]].name.split(' ').slice(-1)[0]+': ':'')+i.t,d:i.d,src:i.src,ev:i.event||[],who:who,
+        fo:who.length?'who:'+who[0]:((i.event||[])[0]?'ev:'+i.event[0]:''),fon:who.length?HN[who[0]].name:'this event',
+        full:(sd?'Said (a statement, not an action). ':'Done (an official action). ')+i.t+(i.related?' Related to promise '+i.related.join(', ')+'; being checked, and the grade changes only after review.':'')+(hr?' May bear on '+(i.head_related||[]).map(function(x){ var p=x.split(':'); return (HN[p[0]]?HN[p[0]].name:p[0])+'\'s promise '+p[1]; }).join(', ')+'; being checked.':'')+(i.matched?' Also shows in '+i.matched.length+' other official source'+(i.matched.length>1?'s':'')+'.':''),links:[['Official source',i.u]]}; });
+    var AC=ALL.filter(function(x){return x.side==='done';}).slice(0,40), SD=ALL.filter(function(x){return x.side==='said';}).slice(0,40);
+    var CB=cabinet().map(function(h){ var s=h.s; return {kind:'Cabinet',v:h.missing?'chk':(h.review==='hold'?'chk':'ok'),g:s?s.grade:'',t:h.name+' · '+h.title.split(' (')[0]+' · '+(h.missing?'Grade coming':s?s.grade+' ('+s.pct+')':'Not enough record ('+h.n+' of 5)'),d:h.checked||'',src:'Said vs. Done',fo:h.slug?'who:'+h.slug:'',fon:h.name,
+      gt:s?' '+s.pct+' of 100 on '+s.n+' checked promises':'',full:h.missing?h.why:(h.name+', '+h.title+'. '+(s?'Said vs. Done grade '+s.grade+' ('+s.pct+' of 100) on '+s.n+' promises from '+(h.said_source.t||'their hearing')+'.':'Not enough record yet: '+h.n+' of 5 graded promises.')+(h.gaps?' Said but not done: '+h.gaps+'.':'')+(h.review==='hold'?' One rating is held for a second check.':' Quotes and links checked by our editor.')),
+      links:h.said_source?[['What they said (official record)',h.said_source.u]]:[]}; });
+    var EV=ABF.indexOf('ev:')===0?ALL.filter(function(x){ return x.ev.indexOf(ABF.slice(3))>=0; }):null;
+    var L=EV?EV:ABF==='Graded'?G.concat(CB):ABF==='cab'?CB.concat(ALL.filter(function(x){return x.who.length;}).slice(0,30)):ABF==='said'?SD:ABF==='act'?AC:G.slice(0,15).concat(CB.slice(0,8),ALL.slice(0,40)); ABL=L; ABSEL=-1;
+    evChips(); alerts();
     var still=(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)||L.length<5;
     if(!L.length){ run.innerHTML='<span class="note" style="padding:8px">'+(ABF==='Graded'?'No interview grades yet.':'Nothing yet.')+'</span>'; tm.classList.add('still'); return; }
-    function it(i,k,d){ return '<button type="button" class="ab-i'+(d?' ab-dup" aria-hidden="true" tabindex="-1"':'"')+' data-k="'+k+'"><b>'+e(i.kind)+'</b>'+(i.g?'<i class="ab-ig" style="background:'+gc(i.g)+'">'+e(i.g)+'</i>':'')+'<span>'+e(i.t)+'</span><em>'+e(when(i.d))+'</em></button>'; }
+    function it(i,k,d){ return '<button type="button" class="ab-i'+(d?' ab-dup" aria-hidden="true" tabindex="-1"':'"')+' data-k="'+k+'">'+(i.side?'<i class="ab-s '+i.side+'">'+(i.side==='said'?'Said':'Done')+'</i>':'')+'<b>'+e(i.kind)+'</b>'+(i.g?'<i class="ab-ig" style="background:'+gc(i.g)+'">'+e(i.g)+'</i>':'')+(i.v?'<i class="ab-v '+i.v+'">'+e(VT[i.v])+'</i>':'')+'<span>'+e(i.t)+'</span><em>'+e(when(i.d))+'</em></button>'; }
+    ABVX=VX;
     run.innerHTML=L.map(function(i,k){ return it(i,k,0); }).join('')+(still?'':L.map(function(i,k){ return it(i,k,1); }).join(''));
     run.style.animationDuration=Math.max(40,L.length*5)+'s'; tm.classList.toggle('still',still);
   }
@@ -4849,6 +4910,16 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
       +(none?'<details><summary>Administration officials with no interview checked yet</summary><ul>'+none+'</ul></details>':'')
       +'<details><summary>How interview checks work</summary>'+rule+'</details></div>';
   }
+  function cabinetSec(){
+    var C=cabinet(); if(!C.length) return '';
+    var rows=C.map(function(h){ var g=h.s?'<span class="ad-g" style="color:'+gc(h.s.grade)+'">'+e(h.s.grade)+'</span>':'<span class="ad-g">?</span>';
+      if(h.missing) return '<li>'+g+' <strong>'+e(h.name)+'</strong>, '+e(h.title)+' <span class="tn-note">'+e(h.why.replace(h.name+', '+h.title+'. ',''))+'</span></li>';
+      var pr=(h.promises||[]).map(function(x){ return '<li><strong>'+e(x.rating)+':</strong> '+e(x.said)+'<br><span class="tn-note">“'+e(x.quote)+'” '+e(x.why||'')+' '+(x.done||[]).map(function(d){ return a(d.u,d.t)+(d.d?' ('+e(when(d.d))+')':''); }).join(' · ')+'</span></li>'; }).join('');
+      return '<li>'+g+' <strong>'+e(h.name)+'</strong>, '+e(h.title)+' <span class="tn-note">'+(h.s?h.s.pct+' of 100 on '+h.s.n+' promises':'Not enough record yet ('+h.n+' of 5)')+(h.review==='hold'?' · one rating held for a second check':'')+'</span><details><summary>What they said and what was done</summary><p class="tn-note">Said at: '+a((h.said_source||{}).u,(h.said_source||{}).t||'official record')+'</p><ul>'+pr+'</ul></details></li>'; }).join('');
+    var graded=C.filter(function(h){ return h.s; }).length;
+    return '<div class="tn-i"><p class="tn-n">Department heads</p><p class="tn-note">'+graded+' of '+C.length+' graded one by one, Said vs. Done, the same way as senators. New official actions from each department are matched to their promises every hour and marked "Being checked" until a reviewer counts them.</p><ul class="ad-cab">'+rows+'</ul>'
+      +'<details><summary>How department heads are graded</summary>'+((A.heads_rule||{}).paragraphs||[]).map(function(p){ return '<p class="tn-note">'+e(p)+'</p>'; }).join('')+'</details></div>';
+  }
   function moments(){
     var L=(M&&M.items)||[];
     var rows=L.slice(0,12).map(function(c){ return '<li>'+a(c.u,c.t)+' <span class="tn-note">'+e(c.outlet)+' ('+e(c.lean)+') · '+e(when(c.d))+' · Not graded</span> <button type="button" class="ad-sh" data-u="'+e(c.u)+'" data-t="'+e(c.t)+'" data-o="'+e(c.outlet)+'">Share</button></li>'; }).join('');
@@ -4861,6 +4932,7 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
     var h='';
     try{ h+=ticker(); }catch(_){ h+='<p class="tn-note">The ticker could not load.</p>'; }
     try{ h+=said(); }catch(_){ h+='<p class="tn-note">The grade could not load.</p>'; }
+    try{ h+=cabinetSec(); }catch(_){ h+='<p class="tn-note">Department heads could not load.</p>'; }
     try{ h+=interviews(); }catch(_){}
     try{ h+=moments(); }catch(_){}
     box.innerHTML=h;

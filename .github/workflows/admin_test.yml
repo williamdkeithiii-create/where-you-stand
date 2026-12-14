@@ -24,16 +24,26 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Source check (every official source the ticker reads, labeled working, blocked or not reachable)
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: python3 -I scripts/admin_sources.py .
       - name: Refresh checks (offline fixtures, then the real feeds)
         run: python3 -I scripts/test_admin_refresh.py . --live
       - name: Refresh, the same step the hourly update will run
+        if: always()
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: python3 -I scripts/admin_refresh.py .
+      - name: Live-event stress test (G20)
+        if: always()
+        run: python3 -I scripts/stress_live.py .
       - name: Install a browser
+        if: always()
         run: |
           mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm i -s playwright@1.49.1 && npx playwright install --with-deps chromium
       - name: Page checks (grade matches the rule, held interviews show no letter, clips not graded, other grades unchanged)
+        if: always()
         run: PW=/tmp/pw/node_modules/playwright node scripts/test_admin.js
       - name: Live site check (public sees no section; tester link turns it on)
         if: always()
@@ -43,7 +53,7 @@ jobs:
         run: |
           git config user.name "where-you-stand-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/admin_ticker.json data/admin_moments.json data/admin_queue.json test-shots || true
+          git add data/admin_ticker.json data/admin_moments.json data/admin_queue.json data/admin_sources.json data/admin_stress.json test-shots || true
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
           git commit -m "Administration refresh on test branch $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done
