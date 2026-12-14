@@ -2712,7 +2712,13 @@
    "returned": "Returned",
    "joint_statement": "Joint statement",
    "readout": "Meeting readout",
-   "agreement": "Agreement"
+   "agreement": "Agreement",
+   "statement": "Statement",
+   "remarks": "Remarks (transcript)",
+   "briefing": "Press briefing (transcript)",
+   "rule": "Final rule",
+   "proposed_rule": "Proposed rule",
+   "video": "Official video"
   },
   "status": {
    "white_house": "Posted by the White House",
@@ -3009,10 +3015,3301 @@
    "New pledges a president makes after the address (summits like the G20, signed agreements) can become graded promises under the same Said vs. Done scale.",
    "Only pledges in the president's own words from an official transcript, or commitments in a joint statement the United States signed, that name a specific, checkable action.",
    "Goals, praise and opinions are never graded. News stories never count.",
-   "A pledge is not graded until its own deadline passes, or 90 days after it was made if it names none; until then it shows as \"Too soon to grade\".",
+   "First check 3 days after a pledge: if no official action matches it, people who follow that official get a \"Said, not done yet\" alert. Graded at 30 days, or at the pledge's own deadline if that comes first. Until then it shows as \"Too soon to grade\".",
    "The 10 promises from the address stay the core of the grade; a pledge joins the grade only once it is due and checked.",
    "The same rule applies to every administration."
+  ],
+  "window": {
+   "first_check_days": 3,
+   "grade_days": 30,
+   "changed": "2026-12-14",
+   "why": "Will asked for a window of 3 to 30 days instead of 90 (2:11 PM PT); the agency picked a 3-day first check and a 30-day grade."
+  }
+ },
+ "pledges": [],
+ "heads": [
+  {
+   "slug": "bessent",
+   "name": "Scott Bessent",
+   "title": "Secretary of the Treasury",
+   "match": [
+    "Scott Bessent",
+    "Bessent",
+    "Treasury Secretary Bessent"
+   ],
+   "said_source": {
+    "t": "Written opening statement of Scott Bessent, Senate Finance Committee confirmation hearing (committee site)",
+    "u": "https://finance.senate.gov/imo/media/doc/1162025_bessent.pdf",
+    "d": "2025-01-16",
+    "why": "His own written testimony for his confirmation hearing for this job, posted by the Senate Finance Committee. The committee page (https://www.finance.senate.gov/hearings/hearing-to-consider-the-anticipated-nomination-of-scott-bessent-of-south-carolina-to-be-secretary-of-the-treasury) posts no transcript, and no GPO hearing record was found, so oral answers were not used."
+   },
+   "agency_fr_slug": "treasury-department",
+   "promises": [
+    {
+     "n": 1,
+     "said": "Treasury will use sanctions, as part of a whole-of-government approach, for national security.",
+     "quote": "we must carefully deploy sanctions as part of a whole-of-government approach to address our national security requirements.",
+     "rating": "Kept",
+     "why": "Treasury has continued to use sanctions for national security; for example, on 22 Oct 2025 OFAC designated Rosneft and Lukoil, Russia's two largest oil companies.",
+     "done": [
+      {
+       "t": "Treasury: Treasury Sanctions Major Russian Oil Companies, Calls on Moscow to Immediately Agree to Ceasefire",
+       "u": "https://home.treasury.gov/news/press-releases/sb0290",
+       "d": "2025-10-22",
+       "k": "agency announcement"
+      },
+      {
+       "t": "OFAC Recent Actions: Russia-related Designations",
+       "u": "https://ofac.treasury.gov/recent-actions/20251022",
+       "d": "2025-10-22",
+       "k": "sanctions designation"
+      }
+     ],
+     "keywords": [
+      "sanctions",
+      "OFAC designations",
+      "Russia-related designations",
+      "national security"
+     ]
+    },
+    {
+     "n": 2,
+     "said": "Get the federal budget in order, including cutting back domestic discretionary spending.",
+     "quote": "We must work to get our fiscal house in order and adjust federal domestic discretionary spending",
+     "rating": "Broken",
+     "why": "Treasury's own Final Monthly Treasury Statement for September 2026 shows the deficit rose from $1,775,369 million in FY2025 to $1,992,473 million in FY2026. Domestic discretionary spending was not separately checked.",
+     "done": [
+      {
+       "t": "Final Monthly Treasury Statement, September 2026 (Bureau of the Fiscal Service)",
+       "u": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+       "d": "2026-12-14",
+       "k": "official data"
+      }
+     ],
+     "keywords": [
+      "Monthly Treasury Statement",
+      "budget deficit",
+      "discretionary spending",
+      "rescission"
+     ]
+    },
+    {
+     "n": 3,
+     "said": "Make the 2017 Tax Cuts and Jobs Act permanent.",
+     "quote": "We must make permanent the 2017 Tax Cuts and Jobs Act",
+     "rating": "Kept",
+     "why": "The One Big Beautiful Bill Act (July 2025) made the TCJA's reduced rates and increased deductions permanent, per the White House Council of Economic Advisers; Treasury's statement on passage says it 'locks in permanent, pro-growth tax cuts'.",
+     "done": [
+      {
+       "t": "Economic Report of the President 2026, Ch. 1: The Economic and Fiscal Benefits of the One Big Beautiful Bill Act",
+       "u": "https://www.whitehouse.gov/wp-content/uploads/2026/04/ERP-2026-1.-The-Economic-and-Fiscal-Benefits-of-the-One-Big-Beautiful-Bill-Act.pdf",
+       "d": "2026-12-14",
+       "k": "official report"
+      },
+      {
+       "t": "Treasury: Statement by Secretary Bessent on Passage of the One, Big, Beautiful Bill",
+       "u": "https://home.treasury.gov/news/press-releases/sb0187",
+       "d": "2025-07-03",
+       "k": "agency announcement"
+      }
+     ],
+     "keywords": [
+      "Tax Cuts and Jobs Act",
+      "One Big Beautiful Bill",
+      "permanent tax cuts",
+      "Working Families Tax Cuts"
+     ]
+    },
+    {
+     "n": 4,
+     "said": "Put in place new pro-growth tax policies that cut taxes for manufacturers, service workers and seniors.",
+     "quote": "implement new pro-growth policies to reduce the tax burden on American manufacturers service workers and seniors.",
+     "rating": "Kept",
+     "why": "The 2025 law added deductions for qualified tips and overtime and an extra $6,000 deduction for people 65 and older (2025-2028), which the IRS is administering. Manufacturer-specific provisions were not separately checked.",
+     "done": [
+      {
+       "t": "IRS: Working Families Tax Cuts provisions for individuals and workers",
+       "u": "https://www.irs.gov/newsroom/one-big-beautiful-bill-provisions-individuals-and-workers",
+       "d": "2026-12-14",
+       "k": "agency guidance"
+      },
+      {
+       "t": "Treasury: Statement by Secretary Bessent on Passage of the One, Big, Beautiful Bill",
+       "u": "https://home.treasury.gov/news/press-releases/sb0187",
+       "d": "2025-07-03",
+       "k": "agency announcement"
+      }
+     ],
+     "keywords": [
+      "no tax on tips",
+      "no tax on overtime",
+      "senior deduction",
+      "qualified tips"
+     ]
+    },
+    {
+     "n": 5,
+     "said": "Pursue pro-growth deregulation.",
+     "quote": "we will unleash the American economy by implementing pro-growth regulatory policies",
+     "rating": "Kept",
+     "why": "Example of a completed deregulatory action by Treasury: FinCEN's interim final rule (90 FR 13688) exempted U.S. companies from beneficial ownership reporting.",
+     "done": [
+      {
+       "t": "FinCEN interim final rule: Beneficial Ownership Information Reporting Requirement Revision and Deadline Extension (90 FR 13688)",
+       "u": "https://www.federalregister.gov/documents/2025/03/26/2025-05199/beneficial-ownership-information-reporting-requirement-revision-and-deadline-extension",
+       "d": "2025-03-26",
+       "k": "agency rule"
+      }
+     ],
+     "keywords": [
+      "deregulation",
+      "beneficial ownership information",
+      "regulatory relief",
+      "interim final rule"
+     ]
+    }
+   ],
+   "checked": "2026-12-14",
+   "review": "pass",
+   "review_note": "Quotes: all 5 checked word for word against the Finance Committee PDF of his written statement; all match. Links: all official (.gov); ratings supported as filed. Only 5 promises, so one change would drop him to Not enough record.",
+   "site": "https://home.treasury.gov/",
+   "feed_try": [
+    "https://home.treasury.gov/news/press-releases/feed",
+    "https://home.treasury.gov/rss.xml"
+   ]
+  },
+  {
+   "slug": "blanche",
+   "name": "Todd Blanche",
+   "title": "Attorney General",
+   "match": [
+    "Todd Blanche",
+    "Blanche",
+    "Attorney General Blanche"
+   ],
+   "said_source": {
+    "t": "Senate Judiciary Committee transcript (excerpt, pp. 28-88), The Nomination of the Honorable Todd Blanche to be Attorney General of the United States, as posted by the Department of Justice",
+    "u": "https://www.justice.gov/ag/media/1455261/dl",
+    "d": "2026-07-15",
+    "why": "His confirmation hearing for Attorney General (15 July 2026). The committee's hearing page (https://www.judiciary.senate.gov/committee-activity/hearings/the-nomination-of-the-honorable-todd-blanche-to-be-attorney-general-of-the-UNITED-STATES) posts no transcript or opening statement, and no GPO record was found; DOJ published this transcript excerpt (his opening statement and Q&A) in a file with its 2 Aug 2026 order. It is an excerpt, so later commitments in the hearing may be missing."
+   },
+   "agency_fr_slug": "justice-department",
+   "promises": [
+    {
+     "n": 1,
+     "said": "Expand DOJ's joint crime-fighting model from a few towns to more communities in every state.",
+     "quote": "bring that model that we've done in a few towns to more communities in every State.",
+     "rating": "Partly kept",
+     "why": "DOJ ran a FY2026 Model Cities Initiative competition and on 30 Oct 2026 announced nearly $300 million for four new sites (Jacksonville, East Baton Rouge Parish, Jackson, St. Louis). That is more communities, but not in every state.",
+     "done": [
+      {
+       "t": "DOJ: Justice Department Announces Nearly $300 Million in Awards to Four Model Cities to Combat Violent Crime",
+       "u": "https://www.justice.gov/opa/pr/justice-department-announces-nearly-300-million-awards-four-model-cities-combat-violent",
+       "d": "2026-10-30",
+       "k": "agency announcement"
+      }
+     ],
+     "keywords": [
+      "Model Cities Initiative",
+      "violent crime",
+      "public safety partnership",
+      "Model City"
+     ]
+    },
+    {
+     "n": 2,
+     "said": "Asked to commit that DOJ will make antitrust enforcement a priority, he said yes.",
+     "quote": "So, yes, Chairman, I commit to that.",
+     "rating": "Kept",
+     "why": "The Antitrust Division kept up major enforcement after the hearing; e.g., on 16 Sep 2026 DOJ announced it won substantial remedies in its ad-tech monopolization case against Google.",
+     "done": [
+      {
+       "t": "DOJ: Department of Justice Again Wins Substantial Relief Against Google",
+       "u": "https://www.justice.gov/opa/pr/department-justice-again-wins-substantial-relief-against-google",
+       "d": "2026-09-16",
+       "k": "agency announcement / court remedy"
+      }
+     ],
+     "keywords": [
+      "antitrust",
+      "Antitrust Division",
+      "monopolization",
+      "anticompetitive"
+     ]
+    },
+    {
+     "n": 3,
+     "said": "The 'Anti-Weaponization Fund' will not go forward.",
+     "quote": "The weaponization fund is dead. It's not moving forward.",
+     "rating": "Kept",
+     "why": "On 2 Aug 2026, as Acting Attorney General, he signed an order rescinding the 18 May 2026 order that set up the fund; DOJ said the order establishes 'that there is no Fund.' News reports of a later appeal in the related Trump v. IRS case were not checked against court records.",
+     "done": [
+      {
+       "t": "Attorney General Order of August 2, 2026 rescinding the May 18, 2026 Anti-Weaponization Fund order, with DOJ press release",
+       "u": "https://www.justice.gov/ag/media/1455261/dl",
+       "d": "2026-08-02",
+       "k": "signed order"
+      }
+     ],
+     "keywords": [
+      "Anti-Weaponization Fund",
+      "weaponization",
+      "rescinds order",
+      "Trump v. IRS"
+     ]
+    },
+    {
+     "n": 4,
+     "said": "Keep giving resources to the federal fraud investigations in Minnesota.",
+     "quote": "Yes, absolutely. Yes.",
+     "rating": "Kept",
+     "why": "Answering Sen. Klobuchar's request for his 'commitment to continue giving resources for that investigation.' DOJ continued Minnesota fraud prosecutions, with guilty pleas (1 Oct 2026) and a jury conviction (8 Oct 2026) in Medicaid housing-program fraud cases.",
+     "done": [
+      {
+       "t": "DOJ: Two Minnesota Men Plead Guilty to Defrauding Medicaid Housing Services Program",
+       "u": "https://www.justice.gov/opa/pr/two-minnesota-men-plead-guilty-defrauding-medicaid-housing-services-program",
+       "d": "2026-10-01",
+       "k": "agency announcement"
+      },
+      {
+       "t": "DOJ: Minnesota Woman Convicted in $3.6M Scheme to Defraud Medicaid Housing Services Program",
+       "u": "https://www.justice.gov/opa/pr/minnesota-woman-convicted-36m-scheme-defraud-medicaid-housing-services-program",
+       "d": "2026-10-08",
+       "k": "agency announcement"
+      }
+     ],
+     "keywords": [
+      "Minnesota fraud",
+      "Housing Stabilization Services",
+      "Medicaid fraud",
+      "District of Minnesota"
+     ]
+    },
+    {
+     "n": 5,
+     "said": "Work with Sen. Klobuchar to get federal funds to Annunciation Catholic School after the 2025 shooting.",
+     "quote": "Yes, absolutely.",
+     "rating": "Kept",
+     "why": "Answering 'Could you commit to work with me on getting those funds to the school?' On 1 Sep 2026 Sen. Klobuchar's office announced about $2.6 million from DOJ's Office for Victims of Crime for the Annunciation community, crediting his hearing commitment. No DOJ/OVC award page was found.",
+     "done": [
+      {
+       "t": "Sen. Klobuchar: Federal Funding Will Be Provided For Annunciation Community",
+       "u": "https://www.klobuchar.senate.gov/public/index.cfm/2026/9/klobuchar-federal-funding-will-be-provided-for-annunciation-community",
+       "d": "2026-09-01",
+       "k": "official announcement (senator's office)"
+      }
+     ],
+     "keywords": [
+      "Annunciation",
+      "Office for Victims of Crime",
+      "Minneapolis",
+      "victim assistance"
+     ]
+    }
+   ],
+   "checked": "2026-12-14",
+   "review": "pass",
+   "review_note": "Quotes: 3 checked word for word against DOJ's posted transcript excerpt (promises 1, 2, 3); all match. The same file holds the 2 Aug 2026 order rescinding the May 18 Anti-Weaponization Fund order, confirmed. Links: DOJ releases read for promises 1, 2, 4. Promise 5 rests on Sen. Klobuchar's .gov release, which says DOJ's Office for Victims of Crime approved about $2.6M and names Blanche's hearing c",
+   "site": "https://www.justice.gov/",
+   "feed_try": [
+    "https://www.justice.gov/news/rss?type=press_release&m=1",
+    "https://www.justice.gov/feeds/opa/justice-news.xml"
+   ]
+  },
+  {
+   "slug": "burgum",
+   "name": "Doug Burgum",
+   "title": "Secretary of the Interior",
+   "match": [
+    "Doug Burgum",
+    "Burgum",
+    "Interior Secretary Burgum"
+   ],
+   "said_source": {
+    "t": "Senate Hearing 119-44: Hearing to Consider the Nomination of the Honorable Doug Burgum to be Secretary of the Interior, Senate Energy and Natural Resources Committee (official hearing record)",
+    "u": "https://www.govinfo.gov/content/pkg/CHRG-119shrg60020/html/CHRG-119shrg60020.htm",
+    "d": "2025-01-16",
+    "why": "Official GPO record of his confirmation hearing for this job, with his statements and answers. His prepared statement contains no specific, checkable commitments, so the promises come from his answers."
+   },
+   "agency_fr_slug": "interior-department",
+   "promises": [
+    {
+     "n": 1,
+     "said": "Asked to commit to working toward delisting the Greater Yellowstone and Northern Continental Divide grizzly bear populations, he pledged to work on it.",
+     "quote": "So yes, I pledge to work with you on this issue.",
+     "rating": "Partly kept",
+     "why": "Answering Sen. Daines: 'commit to working with me to delist them?' The Fish and Wildlife Service has acted on grizzly rules (a July 2026 supplemental proposal revising the 4(d) protective regulations) but has not proposed delisting; the bears remain listed.",
+     "done": [
+      {
+       "t": "FWS supplemental proposed rule: Grizzly Bear Listing ... Proposed Revision of the Protective Regulations Under Section 4(d) (91 FR 44780)",
+       "u": "https://www.federalregister.gov/documents/2026/07/17/2026-14450/endangered-and-threatened-wildlife-and-plants-grizzly-bear-listing-on-the-list-of-endangered-and",
+       "d": "2026-07-17",
+       "k": "proposed rule"
+      }
+     ],
+     "keywords": [
+      "grizzly bear",
+      "delisting",
+      "Greater Yellowstone Ecosystem",
+      "Northern Continental Divide Ecosystem",
+      "4(d) rule"
+     ]
+    },
+    {
+     "n": 2,
+     "said": "Offshore wind projects Interior already has underway will continue if they make sense and are already in law.",
+     "quote": "and if they make sense and they are already in law, then they will continue.",
+     "rating": "Broken",
+     "why": "Answering Sen. King, who hoped Interior would 'continue with the projects that were already underway.' On 22 Dec 2025 Interior paused the leases of all five large offshore wind projects under construction (Vineyard Wind 1, Revolution Wind, CVOW-Commercial, Sunrise Wind, Empire Wind 1), citing national security. He had made continuation conditional ('if they make sense'), and he also said he would be 'taking a look at all of those.'",
+     "done": [
+      {
+       "t": "Interior: The Trump Administration Protects U.S. National Security by Pausing Offshore Wind Leases",
+       "u": "https://www.doi.gov/pressreleases/trump-administration-protects-us-national-security-pausing-offshore-wind-leases",
+       "d": "2025-12-22",
+       "k": "agency announcement"
+      }
+     ],
+     "keywords": [
+      "offshore wind",
+      "Vineyard Wind",
+      "Revolution Wind",
+      "Empire Wind",
+      "Sunrise Wind",
+      "Coastal Virginia Offshore Wind"
+     ]
+    },
+    {
+     "n": 3,
+     "said": "Support keeping a federal program to plug and clean up orphaned oil and gas wells.",
+     "quote": "you can count on my support to make sure that we have got a program to take care of this.",
+     "rating": "Kept",
+     "why": "Interior's Orphaned Wells Program Office is still operating; in Dec 2026 it moved to revise and extend the grant application and reporting requirements for states, tribes and the Interstate Oil and Gas Compact Commission. Sen. McCormick had asked him to streamline access; the notice adds requirements rather than reducing them.",
+     "done": [
+      {
+       "t": "Interior notice: Information Collection; Application Requirements for States, Tribes and the IOGCC To Apply for Orphaned Well Site Plugging, Remediation, and Restoration Funding (91 FR 81002)",
+       "u": "https://www.federalregister.gov/documents/2026/12/10/2026-25036/agency-information-collection-activities-application-requirements-for-states-tribes-and-the",
+       "d": "2026-12-10",
+       "k": "agency notice"
+      }
+     ],
+     "keywords": [
+      "orphaned wells",
+      "Orphaned Wells Program",
+      "well plugging",
+      "remediation"
+     ]
+    }
+   ],
+   "checked": "2026-12-14",
+   "review": "pass",
+   "review_note": "Quotes: all 3 checked word for word against the GovInfo record (grizzly answer was to Sen. Daines, offshore wind to Sen. King, orphaned wells to Sen. McCormick); all match. Links official. Only 3 graded, so the site will show Not enough record until the items listed in notes are graded.",
+   "site": "https://www.doi.gov/",
+   "feed_try": [
+    "https://www.doi.gov/feeds/list/22038/rss",
+    "https://www.doi.gov/news/rss.xml"
+   ]
+  },
+  {
+   "slug": "clayton",
+   "name": "Jay Clayton",
+   "title": "Director of National Intelligence",
+   "match": [
+    "Jay Clayton",
+    "Clayton",
+    "DNI Clayton"
+   ],
+   "said_source": {
+    "t": "Senate Select Committee on Intelligence nomination hearing, July 15, 2026: Clayton's opening statement and his written answers to questions for the record",
+    "u": "https://www.intelligence.senate.gov/wp-content/uploads/2026/06/qfr-clayton-071526.pdf",
+    "d": "2026-07-15",
+    "why": "His own words in the record of his confirmation hearing for this job. His opening statement (https://www.intelligence.senate.gov/wp-content/uploads/2026/06/os-clayton-071526.pdf) has only general pledges (open-door policy, building trust, engaging the committee), so the checkable promises come from his written answers to questions for the record. No official transcript of the spoken Q&A was found."
+   },
+   "agency_fr_slug": "national-intelligence-office-of-the-national-director",
+   "promises": [
+    {
+     "n": 1,
+     "said": "Make sure the intelligence community does its part in election security (answer to Sen. King).",
+     "quote": "If confirmed, I will work tirelessly to ensure that the IC plays its role in election security",
+     "rating": "No action found",
+     "why": "Searched odni.gov press releases: the most recent is Clayton's Aug. 3, 2026 swearing-in, and no ODNI election-security update, notice or product for the Nov. 2026 midterms was found. The Sept. 2026 election-defense memo found was issued by the Defense Secretary, not ODNI; ODNI's election-threat coordinators were named in May 2026, before Clayton took office. Classified work cannot be checked.",
+     "done": [
+      {
+       "t": "ODNI press releases page (checked; no election-security release after Aug. 3, 2026)",
+       "u": "https://www.odni.gov/newsroom/press-releases/",
+       "d": "2026-12-14",
+       "k": "agency page checked"
+      }
+     ],
+     "keywords": [
+      "election security",
+      "foreign malign influence",
+      "election threats",
+      "midterm elections"
+     ]
+    },
+    {
+     "n": 2,
+     "said": "Review the National Intelligence Council's makeup and effectiveness and take steps to meet its legal duties.",
+     "quote": "If confirmed, I commit to reviewing the NIC’s composition and effectiveness and taking appropriate steps",
+     "rating": "No action found",
+     "why": "Searched odni.gov press releases and leadership pages; no announced review or change to the National Intelligence Council since Clayton was sworn in on Aug. 3, 2026 was found.",
+     "done": [
+      {
+       "t": "ODNI press releases page (checked)",
+       "u": "https://www.odni.gov/newsroom/press-releases/",
+       "d": "2026-12-14",
+       "k": "agency page checked"
+      },
+      {
+       "t": "Jay Clayton Sworn In As Director Of National Intelligence",
+       "u": "https://www.odni.gov/14064/pr-12-26/",
+       "d": "2026-08-03",
+       "k": "agency announcement"
+      }
+     ],
+     "keywords": [
+      "National Intelligence Council",
+      "NIC",
+      "National Intelligence Officer",
+      "analytic review"
+     ]
+    }
+   ],
+   "checked": "2026-12-14",
+   "review": "pass",
+   "review_note": "Quotes: both checked word for word against the SSCI QFR PDF; both match (curly apostrophe in NIC’s is correct as in the source). Links official. Only 2 graded: will show Not enough record.",
+   "site": "https://www.dni.gov/",
+   "feed_try": [
+    "https://www.dni.gov/index.php/newsroom/press-releases?format=feed&type=rss"
+   ]
+  },
+  {
+   "slug": "collins",
+   "name": "Doug Collins",
+   "title": "Secretary of Veterans Affairs",
+   "match": [
+    "Doug Collins",
+    "VA Secretary Collins",
+    "Secretary Collins"
+   ],
+   "said_source": {
+    "t": "Nomination of the Honorable Douglas A. Collins to be Secretary of Veterans Affairs, S. Hrg. 119-6, Senate Committee on Veterans' Affairs (official hearing record, GovInfo)",
+    "u": "https://www.govinfo.gov/content/pkg/CHRG-119shrg58631/html/CHRG-119shrg58631.htm",
+    "d": "2025-01-21",
+    "why": "Official printed record of his Senate confirmation hearing for this office; quotes are his own spoken words in that record."
+   },
+   "agency_fr_slug": "veterans-affairs-department",
+   "promises": [
+    {
+     "n": 1,
+     "said": "Follow the MISSION Act and its intent on veterans' access to community care.",
+     "quote": "We're going to be following the MISSION Act, we're going to have the intent.",
+     "rating": "Kept",
+     "why": "In answer to Chairman Moran. VA removed the requirement for a second VA review before community care decisions became final, effective immediately on May 19, 2025.",
+     "done": [
+      {
+       "t": "VA makes it easier for Veterans to use community care",
+       "u": "https://news.va.gov/press-room/va-makes-it-easier-for-veterans-to-use-community-care/",
+       "d": "2025-05-19",
+       "k": "agency announcement"
+      }
+     ],
+     "keywords": [
+      "community care",
+      "MISSION Act",
+      "access standards",
+      "non-VA care"
+     ]
+    },
+    {
+     "n": 2,
+     "said": "Not cut veterans' benefits to balance the budget (said twice, to Sen. Blumenthal and Sen. Slotkin).",
+     "quote": "we're not going to balance budgets on the back of veterans' benefits.",
+     "rating": "Kept",
+     "why": "In answer to Sen. Blumenthal on means testing, and repeated to Sen. Slotkin ('we're not going to sacrifice the veteran's benefits to do a budget.'). The FY2026 VA budget request raises Compensation and Pensions from $212.6B to $227.2B and proposes no benefit cuts or means testing.",
+     "done": [
+      {
+       "t": "VA FY2026 Budget Highlights",
+       "u": "https://department.va.gov/wp-content/uploads/2025/06/2026-Budget-Highlights.pdf",
+       "d": "2025-06",
+       "k": "official budget document"
+      }
+     ],
+     "keywords": [
+      "compensation and pension",
+      "veterans benefits",
+      "means testing",
+      "VA budget",
+      "mandatory benefits"
+     ]
+    },
+    {
+     "n": 3,
+     "said": "Make fixing the electronic health record rollout one of his first priorities.",
+     "quote": "my commitment is one of the very first priorities of this, if confirmed, is to get in and figure out why",
+     "rating": "Kept",
+     "why": "In answer to Sen. Sheehy on the health record system. VA announced in March 2025 it would deploy the Federal EHR at more sites in 2026, and on Oct. 26, 2026 said it had deployed it at all 13 planned hospitals.",
+     "done": [
+      {
+       "t": "VA to complete Federal EHR deployment at nine additional sites in 2026",
+       "u": "https://news.va.gov/press-room/va-to-complete-federal-ehr-deployment-at-nine-additional-sites-in-2026/",
+       "d": "2025-03-06",
+       "k": "agency announcement"
+      },
+      {
+       "t": "VA deploys electronic health record system to hospitals in Cleveland, Anchorage",
+       "u": "https://news.va.gov/press-room/va-deploys-electronic-health-record-system-to-hospitals-in-cleveland-anchorage/",
+       "d": "2026-10-26",
+       "k": "agency announcement"
+      }
+     ],
+     "keywords": [
+      "electronic health record",
+      "Federal EHR",
+      "EHR deployment",
+      "Oracle Health"
+     ]
+    },
+    {
+     "n": 4,
+     "said": "Review the VA abortion-services rule for compliance with the law.",
+     "quote": "we will look at this rule and see if it complies with the law.",
+     "rating": "Kept",
+     "why": "In answer to Sen. Hirono on the 2024 Reproductive Health Services rule. VA proposed rescinding it on Aug. 4, 2025 and published a final rule on Dec. 31, 2025. A petition for court review was filed in 2026; no ruling found.",
+     "done": [
+      {
+       "t": "Reproductive Health Services, proposed rule, 90 FR (Aug. 4, 2025)",
+       "u": "https://www.govinfo.gov/content/pkg/FR-2025-08-04/html/2025-14687.htm",
+       "d": "2025-08-04",
+       "k": "Federal Register proposed rule"
+      },
+      {
+       "t": "Reproductive Health Services, final rule, 90 FR (Dec. 31, 2025)",
+       "u": "https://www.govinfo.gov/content/pkg/FR-2025-12-31/html/2025-24061.htm",
+       "d": "2025-12-31",
+       "k": "Federal Register final rule"
+      }
+     ],
+     "keywords": [
+      "reproductive health services",
+      "abortion",
+      "medical benefits package",
+      "VA rule"
+     ]
+    },
+    {
+     "n": 5,
+     "said": "Look into VA processing of health care claims for illegal aliens and stop it.",
+     "quote": "And we will not be doing that.",
+     "rating": "No action found",
+     "why": "In answer to Sen. Tuberville ('Would you please look into that once you take this office?'). No VA press release, notice or rule ending this work was found on news.va.gov or the Federal Register. An Oct. 3, 2025 House members' letter says VA ended its agreement to process ICE medical claims, but the VA claims portal for ICE Health Service Corps was still online in 2026.",
+     "done": [
+      {
+       "t": "Ramirez, Takano letter on lapse in ICE medical reimbursement claims at VA (congressional record, not an agency record)",
+       "u": "https://ramirez.house.gov/media/press-releases/ramirez-takano-investigate-lapse-ices-medical-reimbursement-claims-va",
+       "d": "2025-10-03",
+       "k": "congressional letter"
+      },
+      {
+       "t": "ICE Health Service Corps Medical Claims Provider Portal (VA Financial Services Center)",
+       "u": "https://www.ihscepp.fsc.va.gov/",
+       "d": "2026-05-26",
+       "k": "official agency site"
+      }
+     ],
+     "keywords": [
+      "ICE Health Service Corps",
+      "illegal aliens",
+      "Financial Services Center",
+      "detainee medical claims"
+     ]
+    }
+   ],
+   "checked": "2026-12-14",
+   "review": "pass with fixes",
+   "review_note": "Merged promise 6 into promise 2 (near-duplicate pledge on veterans' benefits); now 5 graded, at the site minimum. Quotes: 4 checked word for word against the GovInfo record (promises 1, 2, 4 and the Slotkin line); all match. Links official (VA, GovInfo). Promise 5 stays No action found (its links are a congressional letter and a portal, which is consistent with that rating).",
+   "site": "https://news.va.gov/",
+   "feed_try": [
+    "https://news.va.gov/feed/",
+    "https://www.va.gov/opa/pressrel/rss.xml"
+   ]
+  },
+  {
+   "slug": "duffy",
+   "name": "Sean Duffy",
+   "title": "Secretary of Transportation",
+   "match": [
+    "Sean Duffy",
+    "Duffy",
+    "Transportation Secretary Duffy"
+   ],
+   "said_source": {
+    "t": "Nomination of Hon. Sean Duffy to be Secretary of Transportation, Senate Commerce Committee, S. Hrg. 119-206",
+    "u": "https://www.govinfo.gov/content/pkg/CHRG-119shrg61928/html/CHRG-119shrg61928.htm",
+    "d": "2025-01-15",
+    "why": "Official printed record of Duffy's confirmation hearing for this job (govinfo): his opening statement and written questionnaire answers. The readable govinfo text cuts off at about 120,000 characters, before the oral Q&A, so promise 5 is from his written answers to Democratic questions for the record, posted by the committee (https://www.commerce.senate.gov/services/files/768060E4-3FB1-4122-8390-5E836CD00D2F)."
+   },
+   "agency_fr_slug": "transportation-department",
+   "promises": [
+    {
+     "n": 1,
+     "said": "Cut the red tape that slows critical infrastructure projects (opening statement).",
+     "quote": "If confirmed, I will work to reduce the red tape that slows critical infrastructure projects,",
+     "rating": "Kept",
+     "why": "DOT replaced its 1985 NEPA implementing order with revised environmental review procedures aimed at faster, more predictable reviews (published July 3, 2025).",
+     "done": [
+      {
+       "t": "Procedures for Considering Environmental Impacts (DOT, Office of the Secretary)",
+       "u": "https://www.govinfo.gov/content/pkg/FR-2025-07-03/html/2025-12365.htm",
+       "d": "2025-07-03",
+       "k": "Federal Register notice"
+      }
+     ],
+     "keywords": [
+      "NEPA",
+      "environmental review",
+      "procedures for considering environmental impacts",
+      "permitting",
+      "deregulatory"
+     ]
+    },
+    {
+     "n": 2,
+     "said": "Craft clear regulations for new technologies (drones, autonomous vehicles, eVTOLs) that balance safety and innovation (opening statement).",
+     "quote": "If confirmed, we will craft clear regulations, which balance safety, innovation, and cutting edge technology",
+     "rating": "Kept",
+     "why": "DOT/NHTSA issued an Automated Vehicle Framework in April 2025 (streamlined crash reporting, expanded exemption program) and in September 2025 proposed three rulemakings to update safety standards for vehicles without manual controls.",
+     "done": [
+      {
+       "t": "Trump's Transportation Secretary Sean P. Duffy Unveils New Automated Vehicle Framework",
+       "u": "https://www.transportation.gov/briefing-room/trumps-transportation-secretary-sean-p-duffy-unveils-new-automated-vehicle-framework",
+       "d": "2025-04-24",
+       "k": "Agency announcement"
+      },
+      {
+       "t": "Duffy Advances AV Framework with Plans to Modernize Safety Standards (NHTSA)",
+       "u": "https://www.nhtsa.gov/press-releases/av-framework-plan-modernize-safety-standards",
+       "d": "2025-09-04",
+       "k": "Proposed rules announcement"
+      }
+     ],
+     "keywords": [
+      "automated vehicle",
+      "automated driving systems",
+      "Federal Motor Vehicle Safety Standards",
+      "beyond visual line of sight",
+      "unmanned aircraft"
+     ]
+    },
+    {
+     "n": 3,
+     "said": "Make sure the FAA has the staff and expertise it needs (written questionnaire).",
+     "quote": "I will ensure the Federal Aviation Administration (FAA) has the necessary personnel and expertise",
+     "rating": "Kept",
+     "why": "FAA reported hiring 2,026 air traffic controllers in FY2025, above its 2,000 goal.",
+     "done": [
+      {
+       "t": "Trump's Transportation Secretary Sean P. Duffy Hits Air Traffic Controller Hiring Goal for FY25",
+       "u": "https://www.faa.gov/newsroom/trumps-transportation-secretary-sean-p-duffy-hits-air-traffic-controller-hiring-goal-fy25",
+       "d": "2025-09-23",
+       "k": "Official data / agency announcement"
+      }
+     ],
+     "keywords": [
+      "air traffic controller hiring",
+      "FAA workforce",
+      "controller staffing"
+     ]
+    },
+    {
+     "n": 4,
+     "said": "Improve aviation safety by modernizing air traffic control systems (written questionnaire).",
+     "quote": "I would improve aviation safety by modernizing our air traffic control systems.",
+     "rating": "Partly kept",
+     "why": "DOT announced a plan for a new ATC system (May 2025) and named Peraton as prime integrator with an initial $12.5 billion (Dec. 2025); the agency's own target for the new system is the end of 2028, so the work is underway, not done.",
+     "done": [
+      {
+       "t": "U.S. Transportation Secretary Sean P. Duffy Unveils Plan to Build Brand New, State-of-the-Art Air Traffic Control System",
+       "u": "https://www.faa.gov/newsroom/us-transportation-secretary-sean-p-duffy-unveils-plan-build-brand-new-state-art-air",
+       "d": "2025-05-08",
+       "k": "Agency announcement"
+      },
+      {
+       "t": "Duffy, FAA Administrator Bedford Announce Prime Integrator",
+       "u": "https://www.faa.gov/newsroom/trumps-transportation-secretary-duffy-faa-administrator-bedford-announce-prime-integrator",
+       "d": "2025-12-04",
+       "k": "Contract award announcement"
+      }
+     ],
+     "keywords": [
+      "air traffic control system",
+      "prime integrator",
+      "NextGen",
+      "radar replacement",
+      "telecommunications modernization"
+     ]
+    },
+    {
+     "n": 5,
+     "said": "Prioritize congressional mandates such as PHMSA's gas pipeline Leak Detection and Repair rule (written answer to Sen. Cantwell).",
+     "quote": "If I am confirmed, I will prioritize congressional mandates, such as the Leak Detection and Repair Rule.",
+     "rating": "Broken",
+     "why": "PHMSA's own PIPES Act status chart (updated Sept. 15, 2026) lists the final rule as withdrawn from the Federal Register for review under the regulatory freeze, with publication dates 'TBD'.",
+     "done": [
+      {
+       "t": "PHMSA PIPES Act mandates status chart (Sept. 2026)",
+       "u": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2026-09/2026%20Sep%20PIPES%20Act%20Chart.pdf",
+       "d": "2026-09-15",
+       "k": "Official agency status report"
+      }
+     ],
+     "keywords": [
+      "leak detection and repair",
+      "gas pipeline leak detection",
+      "PIPES Act",
+      "methane emissions pipeline"
+     ]
+    }
+   ],
+   "checked": "2026-12-14",
+   "review": "pass",
+   "review_note": "Quotes: 4 checked word for word (promises 1-4) against the GovInfo record; all match. Promise 2 matches his spoken opening; his written statement words it slightly differently ('clear regulations that balance ...'), so the quote is correct as attributed to the oral statement. Links official (govinfo, DOT, NHTSA, FAA, PHMSA).",
+   "site": "https://www.transportation.gov/",
+   "feed_try": [
+    "https://www.transportation.gov/rss/briefing-room.xml",
+    "https://www.transportation.gov/briefing-room/rss"
+   ]
+  },
+  {
+   "slug": "greer",
+   "name": "Jamieson Greer",
+   "title": "U.S. Trade Representative",
+   "match": [
+    "Jamieson Greer",
+    "Greer",
+    "USTR Greer"
+   ],
+   "said_source": {
+    "t": "Senate Finance Committee nomination hearing, Feb. 6, 2025: written opening testimony and Greer's written responses to questions for the record (hearing record on finance.senate.gov)",
+    "u": "https://www.finance.senate.gov/download/responses-to-questions-for-the-record-to-jamieson-greer2&download=1",
+    "d": "2025-02-06",
+    "why": "Greer's own words in the official record of his confirmation hearing for this job. His opening testimony (https://www.finance.senate.gov/imo/media/doc/02062025_greer_testimony.pdf) contains only general goals, so the checkable promises come from his written answers to senators' questions for the record, taken in the order they appear. A full official transcript of the spoken Q&A was not found on govinfo.gov or finance.senate.gov."
+   },
+   "agency_fr_slug": "trade-representative-office-of-united-states",
+   "promises": [
+    {
+     "n": 1,
+     "said": "Use the 2026 USMCA joint review to make sure the agreement stays in the interest of American farmers.",
+     "quote": "I intend to use the upcoming USMCA review to ensure the agreement remains in the interest of American farmers",
+     "rating": "Partly kept",
+     "why": "USTR ran the joint review: on July 1, 2026 the U.S. declined to renew USMCA in its current form, which triggers annual reviews, and in Oct. 2026 opened comments for the 2027 review. The July 1 statement does not mention agriculture and no concluded change to the agreement for farmers was found.",
+     "done": [
+      {
+       "t": "Ambassador Greer Issues Statement on the USMCA Joint Review",
+       "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ambassador-greer-issues-statement-usmca-joint-review",
+       "d": "2026-07-01",
+       "k": "agency announcement"
+      },
+      {
+       "t": "USTR Seeks Public Comment on the 2027 Joint Review of USMCA",
+       "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/october/ustr-seeks-public-comment-2027-joint-review-usmca",
+       "d": "2026-10-02",
+       "k": "agency announcement"
+      }
+     ],
+     "keywords": [
+      "USMCA joint review",
+      "United States-Mexico-Canada Agreement",
+      "agricultural market access",
+      "USMCA annual review"
+     ]
+    },
+    {
+     "n": 2,
+     "said": "Focus on duty evasion by Chinese companies and other unfair trade practices.",
+     "quote": "I also intend to focus on duty evasion by Chinese companies and other unfair trade practices that harm U.S. workers.",
+     "rating": "Partly kept",
+     "why": "USTR's reciprocal trade agreements, such as the October 2025 U.S.-Malaysia agreement, include commitments on 'addressing duty evasion'. These provisions are general; no USTR action aimed specifically at duty evasion by Chinese companies was found on ustr.gov.",
+     "done": [
+      {
+       "t": "Fact Sheet: The United States and Malaysia Reach an Agreement on Reciprocal Trade",
+       "u": "https://ustr.gov/about/policy-offices/press-office/fact-sheets/2025/october/fact-sheet-united-states-and-malaysia-reach-agreement-reciprocal-trade",
+       "d": "2025-10-26",
+       "k": "agency announcement"
+      }
+     ],
+     "keywords": [
+      "duty evasion",
+      "transshipment",
+      "Agreement on Reciprocal Trade",
+      "customs fraud"
+     ]
+    },
+    {
+     "n": 3,
+     "said": "Name a Deputy USTR-level appointee as Chief Transparency Officer.",
+     "quote": "I intend to name a Deputy USTR level appointee as Chief Transparency Officer",
+     "rating": "No action found",
+     "why": "Searched ustr.gov press releases and its key officials page, and the March 2026 CRS report on USTR (R48884): none names a Chief Transparency Officer under Greer. The last designation found is an acting officer in 2024.",
+     "done": [
+      {
+       "t": "USTR key officials page (no Chief Transparency Officer listed)",
+       "u": "https://www.ustr.gov/about-us/biographies-key-officials",
+       "d": "2026-12-14",
+       "k": "agency page checked"
+      }
+     ],
+     "keywords": [
+      "Chief Transparency Officer",
+      "USTR transparency",
+      "Deputy United States Trade Representative"
+     ]
+    },
+    {
+     "n": 4,
+     "said": "Hold trading partners accountable to their labor commitments.",
+     "quote": "I will hold our trading partners accountable to their commitments regarding labor",
+     "rating": "Kept",
+     "why": "USTR filed multiple USMCA Rapid Response Labor Mechanism requests asking Mexico to review alleged denials of workers' rights during 2025, including Liber Gennesys (July) and ThyssenKrupp (November).",
+     "done": [
+      {
+       "t": "United States Seeks Mexico's Review of Alleged Denial of Workers' Rights at Liber Gennesys Group",
+       "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2025/july/united-states-seeks-mexicos-review-alleged-denial-workers-rights-liber-gennesys-group",
+       "d": "2025-07-14",
+       "k": "agency announcement"
+      },
+      {
+       "t": "United States Seeks Mexico's Review of Alleged Denial of Workers' Rights at ThyssenKrupp Facility",
+       "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2025/november/united-states-seeks-mexicos-review-alleged-denial-workers-rights-thyssenkrupp-facility",
+       "d": "2025-11-13",
+       "k": "agency announcement"
+      }
+     ],
+     "keywords": [
+      "Rapid Response Labor Mechanism",
+      "denial of workers' rights",
+      "labor obligations",
+      "USMCA labor"
+     ]
+    },
+    {
+     "n": 5,
+     "said": "Consult closely with Congress and affected stakeholders before the USMCA joint review.",
+     "quote": "I will consult closely with Congress and affected stakeholders, including in advance of the USMCA Joint Review",
+     "rating": "Kept",
+     "why": "USTR published a Federal Register request for public comments with a public hearing on the USMCA's operation in Sept. 2025, and Greer reported to the House Ways and Means and Senate Finance Committees on Dec. 16-17, 2025, ahead of the July 2026 review.",
+     "done": [
+      {
+       "t": "Request for Public Comments and Notice of Public Hearing Relating to the Operation of the Agreement (USMCA)",
+       "u": "https://www.federalregister.gov/documents/2025/09/17/2025-18010/request-for-public-comments-and-notice-of-public-hearing-relating-to-the-operation-of-the-agreement",
+       "d": "2025-09-17",
+       "k": "Federal Register notice"
+      },
+      {
+       "t": "Ambassador Greer Reported to Congress on the Operation of the USMCA",
+       "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2025/december/ambassador-greer-reported-congress-operation-united-states-mexico-canada-agreement",
+       "d": "2025-12-17",
+       "k": "agency announcement"
+      }
+     ],
+     "keywords": [
+      "USMCA public comments",
+      "public hearing USMCA",
+      "report to Congress USMCA",
+      "joint review consultation"
+     ]
+    },
+    {
+     "n": 6,
+     "said": "Continue the Section 301 investigation into China's targeting of the semiconductor industry.",
+     "quote": "If confirmed, I expect to continue this investigation.",
+     "rating": "Kept",
+     "why": "USTR held the public hearing on March 11, 2025 and issued a Notice of Action in the Federal Register on Dec. 29, 2025 concluding the investigation.",
+     "done": [
+      {
+       "t": "Notice of Action: Section 301 Investigation of China's Acts, Policies, and Practices Related to Targeting of the Semiconductor Industry for Dominance",
+       "u": "https://www.govinfo.gov/content/pkg/FR-2025-12-29/pdf/2025-23912.pdf",
+       "d": "2025-12-29",
+       "k": "Federal Register notice"
+      },
+      {
+       "t": "USTR investigation page: Section 301 - China's Targeting of the Semiconductor Industry for Dominance",
+       "u": "https://ustr.gov/trade-topics/enforcement/section-301-investigations/section-301-chinas-targeting-semiconductor-industry-dominance",
+       "d": "2025-12-29",
+       "k": "agency page"
+      }
+     ],
+     "keywords": [
+      "Section 301 semiconductors",
+      "legacy chips China",
+      "semiconductor industry for dominance",
+      "Notice of Action"
+     ]
+    }
+   ],
+   "checked": "2026-12-14",
+   "review": "pass",
+   "review_note": "Quotes: 4 checked word for word against the Finance Committee QFR document (promises 1-4); all match. Links official (USTR, Federal Register, govinfo). Read checks: the Malaysia fact sheet commits to 'addressing duty evasion' but does not name Chinese companies, which fits Partly kept for promise 2. Promise 1: the July 2026 USMCA statement and the Oct 2026 comment notice do not mention farmers; Pa",
+   "site": "https://ustr.gov/",
+   "feed_try": [
+    "https://ustr.gov/rss.xml",
+    "https://ustr.gov/about-us/policy-offices/press-office/press-releases/feed"
+   ]
+  },
+  {
+   "slug": "hegseth",
+   "name": "Pete Hegseth",
+   "title": "Secretary of Defense",
+   "match": [
+    "Pete Hegseth",
+    "Hegseth",
+    "War Secretary Hegseth"
+   ],
+   "said_source": {
+    "t": "Opening statement of Pete Hegseth, Senate Armed Services Committee confirmation hearing (committee site)",
+    "u": "https://www.armed-services.senate.gov/download/hegseth-opening-statement-011425",
+    "d": "2025-01-14",
+    "why": "His own written opening testimony for his confirmation hearing for this job, posted by the Senate Armed Services Committee. No official hearing transcript was found on govinfo or the committee site, so oral answers were not used."
+   },
+   "agency_fr_slug": "defense-department",
+   "promises": [
+    {
+     "n": 1,
+     "said": "Fix the military's recruiting, retention and readiness crisis.",
+     "quote": "address the recruiting, retention and readiness crisis in our ranks.",
+     "rating": "Partly kept",
+     "why": "The Department reported that all active-duty services met their FY2025 recruiting goals; the Army Reserve reached 75% of its goal. The cited record covers recruiting only and says nothing on retention or readiness, so the promise is rated Partly kept (editor downgrade from Kept).",
+     "done": [
+      {
+       "t": "Department of War News: FY25 Sees Best Recruiting Numbers in 15 Years",
+       "u": "https://www.war.gov/News/News-Stories/Article/Article/4365687/fy25-sees-best-recruiting-numbers-in-15-years/",
+       "d": "2026-12-14",
+       "k": "official data / agency announcement"
+      }
+     ],
+     "keywords": [
+      "recruiting goals",
+      "recruiting",
+      "retention",
+      "Recruitment Task Force",
+      "accessions"
+     ]
+    },
+    {
+     "n": 2,
+     "said": "Reform how the Pentagon buys weapons and systems.",
+     "quote": "reforming the acquisition process",
+     "rating": "Kept",
+     "why": "He signed a memo mandating the software acquisition pathway (Mar 2025), the President ordered a defense acquisition reform plan (EO 14265, Apr 2025), and in Nov 2025 the Department issued a memo and strategy transforming the 'Defense Acquisition System into the Warfighting Acquisition System'.",
+     "done": [
+      {
+       "t": "DoD News: Modern Software Acquisition to Speed Delivery, Boost Warfighter Lethality",
+       "u": "https://www.defense.gov/News/News-Stories/Article/Article/4114775/modern-software-acquisition-to-speed-delivery-boost-warfighter-lethality/",
+       "d": "2025-03-06",
+       "k": "agency directive (memo)"
+      },
+      {
+       "t": "Executive Order 14265, Modernizing Defense Acquisitions and Spurring Innovation in the Defense Industrial Base (90 FR 15621)",
+       "u": "https://www.federalregister.gov/documents/2025/04/15/2025-06461/modernizing-defense-acquisitions-and-spurring-innovation-in-the-defense-industrial-base",
+       "d": "2025-04-15",
+       "k": "executive order"
+      },
+      {
+       "t": "Memo: Transforming the Defense Acquisition System into the Warfighting Acquisition System",
+       "u": "https://media.defense.gov/2025/Nov/10/2003819439/-1/-1/1/TRANSFORMING-THE-DEFENSE-ACQUISITION-SYSTEM-INTO-THE-WARFIGHTING-ACQUISITION-SYSTEM-TO-ACCELERATE-FIELDING-OF-URGENTLY-NEEDED-CAPABILITIES-TO-OUR-WARRIORS.PDF",
+       "d": "2025-11-10",
+       "k": "agency directive (memo)"
+      }
+     ],
+     "keywords": [
+      "acquisition reform",
+      "Warfighting Acquisition System",
+      "software acquisition pathway",
+      "defense industrial base"
+     ]
+    },
+    {
+     "n": 3,
+     "said": "Get the Pentagon to pass a financial audit.",
+     "quote": "ensuring the Pentagon can pass an audit",
+     "rating": "Partly kept",
+     "why": "The DoD Inspector General issued a disclaimer of opinion on the Department's FY2025 financial statements (18 Dec 2025). The FY2026 auditor's report (Nov 2026) is described by the Department as progress toward a 2028 clean audit goal; no department-wide clean opinion has been reported.",
+     "done": [
+      {
+       "t": "DoD OIG: Independent Auditor's Reports on the DoD FY 2025 Financial Statements (disclaimer of opinion)",
+       "u": "https://www.dodig.mil/reports.html/Article/4365178/independent-auditors-reports-on-the-dod-fy-2025-financial-statements/",
+       "d": "2025-12-18",
+       "k": "audit report"
+      },
+      {
+       "t": "DoW OIG Report No. DOWIG-2027-032: Independent Auditor's Reports on the DoW FY 2026 and FY 2025 Financial Statements",
+       "u": "https://media.defense.gov/2026/Nov/17/2004027998/-1/-1/1/INDEPENDENT%20AUDITOR%E2%80%99S%20REPORTS%20ON%20THE%20DOW%20FY%202026%20AND%20FY%202025%20FINANCIAL%20STATEMENTS%20(REPORT%20NO.%20DOWIG-2027-032).PDF",
+       "d": "2026-11-17",
+       "k": "audit report"
+      }
+     ],
+     "keywords": [
+      "financial statements audit",
+      "clean audit",
+      "disclaimer of opinion",
+      "Independent Auditor's Reports"
+     ]
+    },
+    {
+     "n": 4,
+     "said": "Field new technologies quickly.",
+     "quote": "rapidly fielding emerging technologies",
+     "rating": "Kept",
+     "why": "His 10 July 2025 memo 'Unleashing U.S. Military Drone Dominance' rescinded restrictions on drone production and set a goal of arming combat units with low-cost drones.",
+     "done": [
+      {
+       "t": "Memo: Unleashing U.S. Military Drone Dominance",
+       "u": "https://media.defense.gov/2025/Jul/10/2003752117/-1/-1/1/UNLEASHING-U.S.-MILITARY-DRONE-DOMINANCE.PDF",
+       "d": "2025-07-10",
+       "k": "agency directive (memo)"
+      },
+      {
+       "t": "DoD News: Pentagon to Increase Low-Cost Drone Production in U.S.",
+       "u": "https://www.defense.gov/News/News-Stories/Article/Article/4246987/pentagon-to-increase-low-cost-drone-production-in-us/",
+       "d": "2025-07-10",
+       "k": "agency announcement"
+      }
+     ],
+     "keywords": [
+      "drone dominance",
+      "emerging technologies",
+      "unmanned systems",
+      "low-cost drones"
+     ]
+    },
+    {
+     "n": 5,
+     "said": "Use the military to defend U.S. borders and airspace.",
+     "quote": "we will defend our homeland—our borders and our skies.",
+     "rating": "Kept",
+     "why": "Troops under Joint Task Force Southern Border were ordered to patrol (Mar 2025), and border land was transferred to the Army for a military border security mission (Public Land Order 7963 and later orders). The 'skies' part (air and missile defense) was not separately checked.",
+     "done": [
+      {
+       "t": "DoD News: Hegseth Gives Order to Enhance Military Mission at Southern Border",
+       "u": "https://www.defense.gov/News/News-Stories/Article/Article/4134243/hegseth-gives-order-to-enhance-military-mission-at-southern-border/",
+       "d": "2025-03-20",
+       "k": "agency announcement"
+      },
+      {
+       "t": "Public Land Order No. 7963; National Defense Operating Area Withdrawal, Dona Ana, Luna, and Hidalgo Counties, NM",
+       "u": "https://www.federalregister.gov/documents/2025/04/21/2025-06827/public-land-order-no-7963-national-defense-operating-area-withdrawal-dona-ana-luna-and-hidalgo",
+       "d": "2025-04-21",
+       "k": "agency order"
+      }
+     ],
+     "keywords": [
+      "southern border",
+      "National Defense Area",
+      "Joint Task Force Southern Border",
+      "Golden Dome",
+      "homeland defense"
+     ]
+    },
+    {
+     "n": 6,
+     "said": "Hold every service member to high standards that are the same for men and women.",
+     "quote": "Our standards will be high, and they will be equal",
+     "rating": "Kept",
+     "why": "He signed a memo (Mar. 2025) directing the services to set sex-neutral, mission-based physical standards for combat arms roles; the Marine Corps then announced sex-neutral fitness test scoring for combat arms Marines effective Jan. 1, 2026. Noncombat roles keep sex- and age-normed standards, so the record covers combat roles only.",
+     "done": [
+      {
+       "t": "DoD News: This Week in DOD: Common Sense Combat Arms Standards",
+       "u": "https://www.defense.gov/News/News-Stories/Article/Article/4146717/this-week-in-dod-common-sense-combat-arms-standards-no-halt-on-hammering-houthi/",
+       "d": "2026-12-14",
+       "k": "agency announcement"
+      },
+      {
+       "t": "Department of War News: Marine Corps Announces Updated Physical Fitness Standards (sex-neutral scoring for combat arms, effective Jan. 1, 2026)",
+       "u": "https://www.war.gov/News/News-Stories/Article/Article/4364849/marine-corps-announces-updated-physical-fitness-standards/",
+       "d": "2026-12-14",
+       "k": "agency announcement"
+      }
+     ],
+     "keywords": [
+      "combat arms standards",
+      "sex-neutral standards",
+      "physical fitness standards",
+      "standards"
+     ]
+    }
+   ],
+   "checked": "2026-12-14",
+   "review": "hold",
+   "review_note": "Quotes: all 5 checked (promises 1-3, 5, 6) word for word against the SASC PDF; all match, including the em dash in promise 5. Fixes: promise 1 Kept -> Partly kept (the recruiting story says nothing on retention or readiness); promise 6 Kept stays, now with the Marine Corps sex-neutral standards record added. HOLD reason: promise 3 (pass an audit) is Partly kept, but the only record read is the FY2",
+   "site": "https://www.war.gov/",
+   "feed_try": [
+    "https://www.war.gov/DesktopModules/ArticleCS/RSS.ashx?ContentType=9&Site=945&max=10",
+    "https://www.defense.gov/DesktopModules/ArticleCS/RSS.ashx?ContentType=9&Site=945&max=10"
+   ]
+  },
+  {
+   "slug": "kennedy",
+   "name": "Robert F. Kennedy Jr.",
+   "title": "Secretary of Health and Human Services",
+   "match": [
+    "Robert F. Kennedy Jr.",
+    "Secretary Kennedy",
+    "RFK Jr.",
+    "Kennedy"
+   ],
+   "said_source": {
+    "t": "Nomination of Robert F. Kennedy, Jr. to Serve as Secretary of Health and Human Services, Senate HELP Committee, S. Hrg. 119-21",
+    "u": "https://www.govinfo.gov/content/pkg/CHRG-119shrg59490/html/CHRG-119shrg59490.htm",
+    "d": "2025-01-30",
+    "why": "Official printed transcript (govinfo) of Kennedy's Senate hearing on this nomination. He also testified to the Finance Committee on Jan. 29, 2025 (the committee that voted on the nomination); its written opening statement (https://finance.senate.gov/imo/media/doc/01292025_kennedy_statement.pdf) contains the same food-additive and conflict-of-interest pledges, but no official Finance transcript was found, so the HELP record is used for all quotes."
+   },
+   "agency_fr_slug": "health-and-human-services-department",
+   "promises": [
+    {
+     "n": 1,
+     "said": "Scrutinize chemical additives in the food supply (opening statement).",
+     "quote": "We will scrutinize the chemical additives to our food supply.",
+     "rating": "Kept",
+     "why": "HHS and FDA announced a plan to phase out petroleum-based synthetic food dyes, including revoking two dyes and an earlier removal date for Red No. 3 (Apr. 22, 2025).",
+     "done": [
+      {
+       "t": "HHS, FDA to Phase Out Petroleum-Based Synthetic Dyes in Nation's Food Supply",
+       "u": "https://www.fda.gov/news-events/press-announcements/hhs-fda-phase-out-petroleum-based-synthetic-dyes-nations-food-supply",
+       "d": "2025-04-22",
+       "k": "Agency announcement"
+      }
+     ],
+     "keywords": [
+      "color additive",
+      "synthetic dyes",
+      "food additives",
+      "generally recognized as safe",
+      "GRAS"
+     ]
+    },
+    {
+     "n": 2,
+     "said": "Remove financial conflicts of interest from HHS agencies (opening statement).",
+     "quote": "We will remove the financial conflicts of interest from our agencies.",
+     "rating": "Kept",
+     "why": "FDA issued a policy directive barring employees of FDA-regulated companies from serving as official members of FDA advisory committees where the law allows (Apr. 17, 2025).",
+     "done": [
+      {
+       "t": "FDA Commissioner Makary Announces New Policy for Individuals Serving on FDA Advisory Committees",
+       "u": "https://www.fda.gov/news-events/press-announcements/fda-commissioner-makary-announces-new-policy-individuals-serving-fda-advisory-committees",
+       "d": "2025-04-17",
+       "k": "Agency policy directive"
+      }
+     ],
+     "keywords": [
+      "conflicts of interest",
+      "advisory committee",
+      "financial disclosure",
+      "ethics"
+     ]
+    },
+    {
+     "n": 3,
+     "said": "Support the CDC's childhood vaccine schedule once in office (answer to Sen. Murray, on HPV).",
+     "quote": "I recommend that children follow the CDC schedule, and I will support the CDC's schedule when I get in there,",
+     "rating": "Partly kept",
+     "why": "HPV remains recommended for all children (now one dose instead of two), but in January 2026 HHS/CDC revised the schedule he pledged to support, moving several vaccines (e.g., rotavirus, influenza, COVID-19, hepatitis A and B, meningococcal) out of the recommended-for-all-children group.",
+     "done": [
+      {
+       "t": "CDC Acts on Presidential Memorandum to Update Childhood Immunization Schedule",
+       "u": "https://www.cdc.gov/media/releases/2026/2026-cdc-acts-on-presidential-memorandum-to-update-childhood-immunization-schedule.html",
+       "d": "2026-01-05",
+       "k": "Agency announcement"
+      },
+      {
+       "t": "Fact Sheet: CDC Childhood Immunization Recommendations (HHS)",
+       "u": "https://www.hhs.gov/press-room/fact-sheet-cdc-childhood-immunization-recommendations.html",
+       "d": "2026-01-05",
+       "k": "Official schedule fact sheet"
+      }
+     ],
+     "keywords": [
+      "childhood immunization schedule",
+      "Advisory Committee on Immunization Practices",
+      "ACIP",
+      "HPV vaccine",
+      "vaccine recommendations"
+     ]
+    },
+    {
+     "n": 4,
+     "said": "Recommend vaccination against measles (answer to Sen. Murray).",
+     "quote": "Against measles? Yes.",
+     "rating": "Kept",
+     "why": "In a March 2025 op-ed posted by HHS, Kennedy urged parents to talk to providers about getting the MMR vaccine, and the January 2026 schedule keeps measles-mumps-rubella vaccine recommended for all children.",
+     "done": [
+      {
+       "t": "Measles Outbreak Is a Call to Action for All of Us (Kennedy op-ed, HHS)",
+       "u": "https://hhs.gov/press-room/measles-outbreak-call-to-action-for-all-of-us.html",
+       "d": "2025-03-03",
+       "k": "Official statement"
+      },
+      {
+       "t": "Fact Sheet: CDC Childhood Immunization Recommendations (HHS)",
+       "u": "https://www.hhs.gov/press-room/fact-sheet-cdc-childhood-immunization-recommendations.html",
+       "d": "2026-01-05",
+       "k": "Official schedule fact sheet"
+      }
+     ],
+     "keywords": [
+      "measles",
+      "MMR vaccine",
+      "measles outbreak"
+     ]
+    },
+    {
+     "n": 5,
+     "said": "Support developing and distributing vaccines for avian flu (answer to Sen. Murray).",
+     "quote": "For the avian flu, yes.",
+     "rating": "Partly kept",
+     "why": "HHS/NIH launched the 'Generation Gold Standard' universal vaccine platform naming H5N1 avian flu as a target (May 2025), but HHS also wound down 22 BARDA-funded mRNA vaccine projects worth nearly $500 million (Aug. 2025); no avian-flu vaccine distribution program was found.",
+     "done": [
+      {
+       "t": "HHS, NIH Announce Generation Gold Standard",
+       "u": "https://www.hhs.gov/press-room/hhs-nih-announces-generation-gold-standard.html",
+       "d": "2025-05-01",
+       "k": "Agency announcement"
+      },
+      {
+       "t": "HHS Winds Down mRNA Development Under BARDA",
+       "u": "https://hhs.gov/press-room/hhs-winds-down-mrna-development-under-barda.html",
+       "d": "2025-08-05",
+       "k": "Agency announcement"
+      }
+     ],
+     "keywords": [
+      "H5N1",
+      "avian influenza vaccine",
+      "pandemic influenza",
+      "BARDA",
+      "universal vaccine"
+     ]
+    },
+    {
+     "n": 6,
+     "said": "Rescind the Biden-era HHS rule (2024 Section 1557 rule) that Sen. Hawley said would require federally funded doctors to provide gender-transition procedures to minors.",
+     "quote": "Yes, I will.",
+     "rating": "Partly kept",
+     "why": "HHS has not been found to have rescinded the rule through rulemaking; a federal court vacated its gender-identity provisions (Tennessee v. Kennedy, Oct. 2025) and HHS published notice that it will not enforce them (June 2, 2026).",
+     "done": [
+      {
+       "t": "Notice of Vacatur Regarding Certain Provisions of the 2024 Nondiscrimination in Health Programs and Activities Final Rule",
+       "u": "https://www.federalregister.gov/documents/2026/06/02/2026-11015/notice-of-vacatur-regarding-certain-provisions-of-the-2024-nondiscrimination-in-health-programs-and",
+       "d": "2026-06-02",
+       "k": "Federal Register notice of court decision"
+      }
+     ],
+     "keywords": [
+      "Section 1557",
+      "nondiscrimination in health programs",
+      "gender identity",
+      "sex-rejecting procedures"
+     ]
+    },
+    {
+     "n": 7,
+     "said": "Reinstate the ban on federal funding for research using fetal tissue from elective abortions (answer to Sen. Hawley).",
+     "quote": "Yes.",
+     "rating": "Kept",
+     "why": "HHS barred the use of fetal tissue from elective abortions in federally funded research, applied by NIH to intramural and grant-funded work (Jan. 23, 2026). NIH notice NOT-OD-26-028 was read in the editor check (released Jan. 22, 2026).",
+     "done": [
+      {
+       "t": "HHS Bars Research Using Human Fetal Tissue from Elective Abortions",
+       "u": "https://www.hhs.gov/press-room/hhs-bars-research-using-human-fetal-tissue-from-elective-abortions.html",
+       "d": "2026-01-23",
+       "k": "Agency announcement"
+      },
+      {
+       "t": "NIH Policy on Research Involving Human Fetal Tissue (NOT-OD-26-028)",
+       "u": "https://www.grants.nih.gov/grants/guide/notice-files/NOT-OD-26-028.html",
+       "d": "2026-01-22",
+       "k": "Agency policy notice"
+      }
+     ],
+     "keywords": [
+      "human fetal tissue",
+      "fetal tissue research",
+      "elective abortion"
+     ]
+    },
+    {
+     "n": 8,
+     "said": "Support the first-term Trump Title X rule barring Title X funding for those who perform or refer for abortions (answer to Sen. Hawley).",
+     "quote": "Yes.",
+     "rating": "No action found",
+     "why": "Searched the Federal Register and HHS records for a 2025-2026 Title X rule reinstating the 2019 'Compliance with Statutory Program Integrity Requirements' rule; none was found as of this check.",
+     "done": [],
+     "keywords": [
+      "Title X",
+      "family planning",
+      "program integrity requirements",
+      "Protect Life Rule"
+     ]
+    }
+   ],
+   "checked": "2026-12-14",
+   "review": "pass with fixes",
+   "review_note": "Quotes: all 5 opening/Murray quotes and the 3 Hawley answers checked word for word against the GovInfo record; all match. Fixes: promise 7 NIH notice date corrected to 2026-01-22 (was 01-23) and confirmed it bars funding for research on fetal tissue from elective abortions; promise 8 summary reworded, because Sen. Hawley asked whether he would 'support President Trump's rule', not 'reinstate' it. ",
+   "site": "https://www.hhs.gov/",
+   "feed_try": [
+    "https://www.hhs.gov/rss/news.xml"
+   ]
+  },
+  {
+   "slug": "loeffler",
+   "name": "Kelly Loeffler",
+   "title": "Administrator, Small Business Administration",
+   "match": [
+    "Kelly Loeffler",
+    "Loeffler",
+    "SBA Administrator Loeffler"
+   ],
+   "said_source": {
+    "t": "Nomination of the Honorable Kelly Loeffler to be Administrator of the Small Business Administration, S. Hrg. 119-18, Senate Committee on Small Business and Entrepreneurship (official hearing record, GovInfo)",
+    "u": "https://www.govinfo.gov/content/pkg/CHRG-119shrg59472/html/CHRG-119shrg59472.htm",
+    "d": "2025-01-29",
+    "why": "Official printed record of her Senate confirmation hearing for this office; quotes are her own spoken words in that record."
+   },
+   "agency_fr_slug": "small-business-administration",
+   "promises": [
+    {
+     "n": 1,
+     "said": "Crack down on fraud at SBA with zero tolerance.",
+     "quote": "I will crack down on fraud with a zero-tolerance policy",
+     "rating": "Kept",
+     "why": "From her opening statement. SBA suspended 111,620 California borrowers tied to suspected pandemic-era fraud (Feb. 2026) and referred 562,000 suspected fraudulent loans to Treasury for collection (April 2026).",
+     "done": [
+      {
+       "t": "SBA suspends 111,620 California borrowers suspected of committing $8.6 billion in pandemic-era fraud",
+       "u": "https://www.sba.gov/article/2026/02/06/sba-suspends-111620-california-borrowers-suspected-committing-86-billion-pandemic-era-fraud",
+       "d": "2026-02-06",
+       "k": "agency announcement"
+      },
+      {
+       "t": "SBA sends 562,000 suspected fraudulent loans to Treasury for collections totaling $22 billion",
+       "u": "https://www.sba.gov/article/2026/04/24/sba-sends-562000-suspected-fraudulent-loans-treasury-collections-totaling-22-billion",
+       "d": "2026-04-24",
+       "k": "agency announcement"
+      }
+     ],
+     "keywords": [
+      "fraud",
+      "pandemic-era loans",
+      "suspends borrowers",
+      "Treasury collections"
+     ]
+    },
+    {
+     "n": 2,
+     "said": "Not let SBA's disaster loan funding run out again.",
+     "quote": "This should never happen again under my watch, it will not",
+     "rating": "Kept",
+     "why": "In answer to Chair Ernst, after the October 2024 exhaustion of disaster loan funds. SBA reported it did not run out of disaster relief funds in FY2025. FY2026 status was not separately verified.",
+     "done": [
+      {
+       "t": "SBA exhausts funds for new disaster loans (prior-administration baseline)",
+       "u": "https://www.sba.gov/article/2024/10/15/sba-exhausts-funds-new-disaster-loans",
+       "d": "2024-10-15",
+       "k": "agency announcement (baseline)"
+      },
+      {
+       "t": "SBA delivers over $6 billion in assistance to disaster survivors in FY25",
+       "u": "https://www.sba.gov/article/2025/11/04/sba-delivers-over-6-billion-assistance-disaster-survivors-fy25",
+       "d": "2025-11-04",
+       "k": "agency announcement"
+      }
+     ],
+     "keywords": [
+      "disaster loans",
+      "disaster relief funds",
+      "Office of Disaster Recovery"
+     ]
+    },
+    {
+     "n": 3,
+     "said": "Get SBA's finances in order quickly.",
+     "quote": "we're going to get our financial house in order and do it quickly",
+     "rating": "Partly kept",
+     "why": "In answer to Chair Ernst on first-100-day goals including the audit. The FY2025 independent audit still gave a disclaimer of opinion with four material weaknesses, though SBA remediated two prior material weaknesses and downgraded a third.",
+     "done": [
+      {
+       "t": "Report 26-03: Independent Auditors' Report on SBA's FY2025 Financial Statements",
+       "u": "https://legacy.sba.gov/document/report-26-03-independent-auditors-report-sbas-fiscal-year-2025-financial-statements",
+       "d": "2026-01-21",
+       "k": "Inspector General audit report"
+      }
+     ],
+     "keywords": [
+      "financial statements audit",
+      "disclaimer of opinion",
+      "material weakness",
+      "Agency Financial Report"
+     ]
+    },
+    {
+     "n": 4,
+     "said": "End preferences that pick winners and losers in SBA programs.",
+     "quote": "we will root that out and make sure that it is broadly available to all who qualify",
+     "rating": "Kept",
+     "why": "In answer to Sen. Hawley on refocusing SBA; 'that' referred to 'picking winners and losers' through DEI preferences. SBA ordered a full audit of the 8(a) program (June 2025) and announced 8(a) reforms to end racial preferences (June 2026).",
+     "done": [
+      {
+       "t": "Administrator Loeffler orders full-scale audit of 8(a) contracting program",
+       "u": "https://www.sba.gov/article/2025/06/27/administrator-loeffler-orders-full-scale-audit-8a-contracting-program",
+       "d": "2025-06-27",
+       "k": "agency announcement"
+      },
+      {
+       "t": "SBA reforms 8(a) Business Development program to end racial discrimination in federal contracting",
+       "u": "https://www.sba.gov/article/2026/06/11/sba-reforms-8a-business-development-program-end-racial-discrimination-federal-contracting",
+       "d": "2026-06-11",
+       "k": "agency announcement"
+      }
+     ],
+     "keywords": [
+      "8(a) program",
+      "social disadvantage",
+      "racial preferences",
+      "debanking"
+     ]
+    },
+    {
+     "n": 5,
+     "said": "Support SBA district and field offices.",
+     "quote": "we will put an emphasis on the field",
+     "rating": "Kept",
+     "why": "In answer to Sen. Shaheen on district office support. SBA's March 2025 reorganization cut 43% of the workforce but said field and veteran operations would not be impacted and that 30% of the agency would be located in the field.",
+     "done": [
+      {
+       "t": "Small Business Administration announces agency-wide reorganization",
+       "u": "https://legacy.sba.gov/article/2025/03/21/small-business-administration-announces-agency-wide-reorganization",
+       "d": "2025-03-21",
+       "k": "agency announcement"
+      }
+     ],
+     "keywords": [
+      "district offices",
+      "field offices",
+      "reorganization",
+      "SBA workforce"
+     ]
+    }
+   ],
+   "checked": "2026-12-14",
+   "review": "pass",
+   "review_note": "Quotes: all 5 checked word for word against the GovInfo record; all match. Links official (sba.gov). Promise 3 Partly kept confirmed: FY2025 audit was a disclaimer of opinion, with two prior material weaknesses remediated and one downgraded.",
+   "site": "https://www.sba.gov/",
+   "feed_try": [
+    "https://www.sba.gov/rss/news",
+    "https://www.sba.gov/rss"
+   ]
+  },
+  {
+   "slug": "lutnick",
+   "name": "Howard Lutnick",
+   "title": "Secretary of Commerce",
+   "match": [
+    "Howard Lutnick",
+    "Lutnick",
+    "Commerce Secretary Lutnick"
+   ],
+   "said_source": {
+    "t": "Republican Questions for the Record and written answers, Senate Commerce Committee nomination hearing for Howard Lutnick (Jan. 29, 2025), part of S. Hrg. 119-207",
+    "u": "https://www.commerce.senate.gov/services/files/716AD67A-D991-4888-8542-299E69ECB48D",
+    "d": "2025-01-29",
+    "why": "Lutnick's own written answers to committee questions for his confirmation hearing, posted by the Senate Commerce Committee. The govinfo/congress.gov hearing record (https://www.govinfo.gov/content/pkg/CHRG-119shrg61929/html/CHRG-119shrg61929.htm) could only be read through its opening statement and questionnaire (the readable text cuts off at 120,000 characters, before the oral Q&A), and the opening statement has no specific checkable promises, so the committee-posted written answers were used."
+   },
+   "agency_fr_slug": "commerce-department",
+   "promises": [
+    {
+     "n": 1,
+     "said": "Enforce strong trade laws to protect American industries and workers (answer to Sen. Wicker).",
+     "quote": "I commit to enforcing strong trade laws and ensuring American industries and American workers are fully protected",
+     "rating": "Kept",
+     "why": "Commerce opened new Section 232 national security investigations (e.g., semiconductors and pharmaceuticals, April 2025), and the steel and aluminum Section 232 tariffs were raised to 50% by proclamation in June 2025.",
+     "done": [
+      {
+       "t": "Notice of Request for Public Comments on Section 232 National Security Investigation of Imports (BIS)",
+       "u": "https://www.federalregister.gov/documents/2025/04/16/2025-06591/notice-of-request-for-public-comments-on-section-232-national-security-investigation-of-imports-of",
+       "d": "2025-04-16",
+       "k": "Federal Register notice"
+      },
+      {
+       "t": "Adjusting Imports of Aluminum and Steel Into the United States (Proclamation)",
+       "u": "https://www.federalregister.gov/documents/2025/06/09/2025-10524/adjusting-imports-of-aluminum-and-steel-into-the-united-states",
+       "d": "2025-06-09",
+       "k": "Proclamation"
+      }
+     ],
+     "keywords": [
+      "Section 232",
+      "national security investigation of imports",
+      "antidumping",
+      "countervailing duty",
+      "adjusting imports"
+     ]
+    },
+    {
+     "n": 2,
+     "said": "Make strong enforcement of export controls a hallmark of his tenure (answer to Sen. Moran).",
+     "quote": "I intend for strong enforcement of export controls to be a hallmark of my tenure.",
+     "rating": "Partly kept",
+     "why": "BIS issued the 'Affiliates Rule' extending Entity List controls to companies 50%+ owned by listed parties in September 2025, but suspended it for one year in November 2025 as part of the U.S.-China trade arrangement (later extended per BIS, through Jan. 10, 2027).",
+     "done": [
+      {
+       "t": "Expansion of End-User Controls To Cover Affiliates of Certain Listed Entities",
+       "u": "https://www.federalregister.gov/documents/2025/09/30/2025-19001/expansion-of-end-user-controls-to-cover-affiliates-of-certain-listed-entities",
+       "d": "2025-09-30",
+       "k": "Final rule"
+      },
+      {
+       "t": "One-Year Suspension of Expansion of End-User Controls for Affiliates of Certain Listed Entities",
+       "u": "https://www.federalregister.gov/documents/2025/11/12/2025-19846/one-year-suspension-of-expansion-of-end-user-controls-for-affiliates-of-certain-listed-entities",
+       "d": "2025-11-12",
+       "k": "Final rule"
+      }
+     ],
+     "keywords": [
+      "export controls",
+      "Entity List",
+      "end-user controls",
+      "Bureau of Industry and Security",
+      "affiliates"
+     ]
+    },
+    {
+     "n": 3,
+     "said": "Closely review BEAD broadband funding and give thoughtful consideration to all states (answer to Sen. Sheehy).",
+     "quote": "I plan to closely review BEAD funding and ensure thoughtful consideration is provided to all states.",
+     "rating": "Kept",
+     "why": "NTIA issued the BEAD Restructuring Policy Notice on June 6, 2025, revising the program's rules for all states' final proposals after the review.",
+     "done": [
+      {
+       "t": "BEAD Restructuring Policy Notice (NTIA)",
+       "u": "https://www.ntia.gov/other-publication/2025/bead-restructuring-policy-notice",
+       "d": "2025-06-06",
+       "k": "Agency policy notice"
+      }
+     ],
+     "keywords": [
+      "BEAD",
+      "Broadband Equity, Access, and Deployment",
+      "broadband final proposal",
+      "NTIA broadband"
+     ]
+    },
+    {
+     "n": 4,
+     "said": "Work with the White House on administrative actions to reduce burdens on fishermen (answer to Sen. Sullivan).",
+     "quote": "I will work with the White House on the administrative actions needed to reduce burdens on fishermen",
+     "rating": "Partly kept",
+     "why": "The President's April 2025 seafood order directed Commerce/NOAA to cut fishing burdens, and NOAA released an America First Seafood Strategy (Oct. 2026); NOAA's own July 2026 message describes burden-reduction rules as planned or under evaluation, and no finalized burden-reducing rule was found in that material.",
+     "done": [
+      {
+       "t": "Executive Order 14276, Restoring American Seafood Competitiveness",
+       "u": "https://www.govinfo.gov/content/pkg/FR-2025-04-22/html/2025-07062.htm",
+       "d": "2025-04-22",
+       "k": "Executive order"
+      },
+      {
+       "t": "Reducing Burdens on Domestic Fishing and Increasing Production (NOAA Fisheries leadership message)",
+       "u": "https://www.fisheries.noaa.gov/leadership-message/reducing-burdens-domestic-fishing-and-increasing-production",
+       "d": "2026-07-02",
+       "k": "Agency announcement"
+      },
+      {
+       "t": "Trump Administration releases America First Seafood Strategy (NOAA)",
+       "u": "https://www.noaa.gov/node/16803",
+       "d": "2026-10-23",
+       "k": "Agency announcement"
+      }
+     ],
+     "keywords": [
+      "seafood competitiveness",
+      "fishery management",
+      "commercial fishing",
+      "America First Seafood"
+     ]
+    },
+    {
+     "n": 5,
+     "said": "Have Commerce review the Biden-era firearms export rule and take appropriate action (answer to Sen. Schmitt).",
+     "quote": "I will ensure the Department reviews this policy and takes appropriate action.",
+     "rating": "Kept",
+     "why": "BIS rescinded the April 2024 firearms export interim final rule and restored the prior licensing policy in September 2025.",
+     "done": [
+      {
+       "t": "Department of Commerce Rescinds Biden-Era Firearms Rule (BIS press release)",
+       "u": "https://www.bis.gov/press-release/department-commerce-rescinds-biden-era-firearms-rule-restoring-common-sense-export-controls-civilian",
+       "d": "2025-09-29",
+       "k": "Agency announcement"
+      },
+      {
+       "t": "Federal Register rule document 2025-18992 (BIS firearms rule)",
+       "u": "https://www.govinfo.gov/content/pkg/FR-2025-09-30/pdf/2025-18992.pdf",
+       "d": "2025-09-30",
+       "k": "Final rule"
+      }
+     ],
+     "keywords": [
+      "firearms export",
+      "Export Administration Regulations firearms",
+      "ammunition export controls"
+     ]
+    }
+   ],
+   "checked": "2026-12-14",
+   "review": "pass",
+   "review_note": "Quotes: 4 checked word for word against the committee QFR PDF (promises 2-5 exact; promise 1 confirmed as the opening of Sen. Wicker's Q11 answer). Links official. Promise 5 FR rule read: it rescinds most of the 2024 firearms export rule, supporting Kept.",
+   "site": "https://www.commerce.gov/",
+   "feed_try": [
+    "https://www.commerce.gov/feeds/news",
+    "https://www.commerce.gov/news/press-releases/feed"
+   ]
+  },
+  {
+   "slug": "mcmahon",
+   "name": "Linda McMahon",
+   "title": "Secretary of Education",
+   "match": [
+    "Linda McMahon",
+    "McMahon",
+    "Education Secretary McMahon"
+   ],
+   "said_source": {
+    "t": "Nomination of Linda McMahon to Serve as Secretary of Education, S. Hrg. 119-22, Senate HELP Committee (official hearing record, GovInfo)",
+    "u": "https://www.govinfo.gov/content/pkg/CHRG-119shrg59491/html/CHRG-119shrg59491.htm",
+    "d": "2025-02-13",
+    "why": "Official printed record of her Senate confirmation hearing for this office; quotes are her own spoken words in that record."
+   },
+   "agency_fr_slug": "education-department",
+   "promises": [
+    {
+     "n": 1,
+     "said": "Work with Congress to reorient the Education Department toward helping educators.",
+     "quote": "I will work with Congress to reorient the Department toward helping educators, not controlling them.",
+     "rating": "Partly kept",
+     "why": "The Department was reorganized by executive action (staff reduction and six interagency agreements moving program offices to Labor, HHS, Interior and State). No law passed by Congress restructuring the Department was found, so the 'with Congress' part is not shown in the record.",
+     "done": [
+      {
+       "t": "U.S. Department of Education announces six new agency partnerships",
+       "u": "https://www.ed.gov/about/news/press-release/us-department-of-education-announces-six-new-agency-partnerships-break-federal-bureaucracy",
+       "d": "2025-11-18",
+       "k": "agency announcement"
+      },
+      {
+       "t": "ED and DOL interagency agreement, elementary and secondary education partnership",
+       "u": "https://www.ed.gov/media/document/ed-and-dol-interagency-agreement-elementary-and-secondary-education-partnership-september-30-2025-113000.pdf",
+       "d": "2025-09-30",
+       "k": "signed agreement"
+      }
+     ],
+     "keywords": [
+      "interagency agreement",
+      "Department of Education partnership",
+      "reduction in force",
+      "return education to the states"
+     ]
+    },
+    {
+     "n": 2,
+     "said": "Act against antisemitic discrimination against Jewish students on campus.",
+     "quote": "the Department will not stand idly by while Jewish students are attacked and discriminated against.",
+     "rating": "Kept",
+     "why": "The Office for Civil Rights notified 60 universities under investigation for antisemitic discrimination and harassment, and the Department joined the cancellation of Columbia University grants and contracts.",
+     "done": [
+      {
+       "t": "OCR sends letters to 60 universities under investigation for antisemitic discrimination and harassment",
+       "u": "https://www.ed.gov/about/news/press-release/us-department-of-educations-office-civil-rights-sends-letters-60-universities-under-investigation-antisemitic-discrimination-and-harassment",
+       "d": "2025-03-10",
+       "k": "agency announcement"
+      },
+      {
+       "t": "DOJ, HHS, ED and GSA announce initial cancelation of grants and contracts to Columbia University worth $400 million",
+       "u": "https://www.ed.gov/about/news/press-release/doj-hhs-ed-and-gsa-announce-initial-cancelation-of-grants-and-contracts-columbia-university-worth-400-million",
+       "d": "2025-03-07",
+       "k": "agency announcement"
+      }
+     ],
+     "keywords": [
+      "antisemitism",
+      "Title VI",
+      "Jewish students",
+      "Office for Civil Rights investigation"
+     ]
+    },
+    {
+     "n": 3,
+     "said": "Stop requiring schools to let male athletes into female sports and spaces.",
+     "quote": "It will stop forcing schools to let boys and men into female sports and spaces.",
+     "rating": "Kept",
+     "why": "OCR found the University of Pennsylvania violated Title IX and Penn signed a resolution agreement restricting women's sports to female athletes.",
+     "done": [
+      {
+       "t": "U.S. Department of Education announces University of Pennsylvania has entered resolution agreement to resolve its Title IX violations",
+       "u": "https://www.ed.gov/about/news/press-release/us-department-of-education-announces-university-of-pennsylvania-has-entered-resolution-agreement-resolve-its-title-ix-violations",
+       "d": "2025-07-01",
+       "k": "resolution agreement"
+      }
+     ],
+     "keywords": [
+      "Title IX",
+      "women's sports",
+      "female athletes",
+      "resolution agreement"
+     ]
+    },
+    {
+     "n": 4,
+     "said": "Protect parents' rights over their children's education.",
+     "quote": "It will protect the rights of parents to direct the moral education of their children.",
+     "rating": "Kept",
+     "why": "The Department issued a letter directing schools to comply with FERPA and PPRA parental rights laws, and later found the California Department of Education violated federal law.",
+     "done": [
+      {
+       "t": "U.S. Department of Education directs schools to comply with parental rights laws",
+       "u": "https://www.ed.gov/about/news/press-release/us-department-of-education-directs-schools-comply-parental-rights-laws",
+       "d": "2025-03-28",
+       "k": "agency guidance"
+      },
+      {
+       "t": "U.S. Department of Education finds California Department of Education violated federal law (page shows no publication date; date is date read)",
+       "u": "https://www.ed.gov/about/news/press-release/us-department-of-education-finds-california-department-of-education-violated-federal-law-hiding-students-gender-transitions-parents",
+       "d": "2026-12-14",
+       "k": "enforcement finding"
+      }
+     ],
+     "keywords": [
+      "FERPA",
+      "PPRA",
+      "parental rights",
+      "parents"
+     ]
+    },
+    {
+     "n": 5,
+     "said": "States and localities would keep receiving federal education funding if the Department is downsized.",
+     "quote": "Yes.",
+     "rating": "Partly kept",
+     "why": "In answer to Sen. Cassidy ('If the Department is downsized, would these states and localities still receive the Federal funding...'). Several FY2025 formula programs (Titles I-C, II-A, III-A, IV-A, 21st CCLC, adult education) were held past July 1, 2025 and released only after notice on July 25, 2025, per California's official notice.",
+     "done": [
+      {
+       "t": "California Department of Education letter on release of previously impounded federal funds",
+       "u": "https://www.cde.ca.gov/NR/fa/yr25cosoltr0731.asp",
+       "d": "2025-07-31",
+       "k": "official state record"
+      }
+     ],
+     "keywords": [
+      "formula grants",
+      "state allocations",
+      "withheld funds",
+      "grant award notification"
+     ]
+    },
+    {
+     "n": 6,
+     "said": "Not cut Title I or IDEA special education funding.",
+     "quote": "Not looking to defund or reduce any of those amounts.",
+     "rating": "Kept",
+     "why": "Her FY2026 budget testimony says the request maintains full funding for Title I and maintains IDEA special education funding. Final amounts are set by Congress.",
+     "done": [
+      {
+       "t": "Statement of Secretary Linda McMahon, House Appropriations Labor-HHS-Education Subcommittee, FY2026 budget",
+       "u": "https://docs.house.gov/meetings/ap/ap07/20250521/118275/hhrg-119-ap07-wstate-mcmahonl-20250521.pdf",
+       "d": "2025-05-21",
+       "k": "official budget testimony"
+      }
+     ],
+     "keywords": [
+      "Title I",
+      "IDEA",
+      "special education funding",
+      "budget request"
+     ]
+    },
+    {
+     "n": 7,
+     "said": "Spend the education money Congress appropriates.",
+     "quote": "We will certainly spend those dollars that Congress has passed.",
+     "rating": "Partly kept",
+     "why": "Appropriated FY2025 formula funds were held back past their July 1 release and then released starting the week of July 28, 2025, per California's official notice.",
+     "done": [
+      {
+       "t": "California Department of Education letter on release of previously impounded federal funds",
+       "u": "https://www.cde.ca.gov/NR/fa/yr25cosoltr0731.asp",
+       "d": "2025-07-31",
+       "k": "official state record"
+      }
+     ],
+     "keywords": [
+      "impoundment",
+      "withheld funds",
+      "appropriated funds",
+      "release of funds"
+     ]
+    },
+    {
+     "n": 8,
+     "said": "Enforce Title VI against universities, including by cutting funding.",
+     "quote": "Absolutely, or face defunding of their moneys.",
+     "rating": "Kept",
+     "why": "In answer to Sen. Hawley on enforcing Title VI against universities. The Department joined cancellation of $400 million in Columbia grants and contracts. Note: a federal court later ruled against the separate Harvard grant terminations; reviewer may wish to add that case.",
+     "done": [
+      {
+       "t": "DOJ, HHS, ED and GSA announce initial cancelation of grants and contracts to Columbia University worth $400 million",
+       "u": "https://www.ed.gov/about/news/press-release/doj-hhs-ed-and-gsa-announce-initial-cancelation-of-grants-and-contracts-columbia-university-worth-400-million",
+       "d": "2025-03-07",
+       "k": "agency announcement"
+      }
+     ],
+     "keywords": [
+      "Title VI",
+      "grant termination",
+      "university funding",
+      "antisemitism task force"
+     ]
+    },
+    {
+     "n": 9,
+     "said": "Fully implement Public Service Loan Forgiveness as Congress wrote it.",
+     "quote": "Yes, because that is the law.",
+     "rating": "Partly kept",
+     "why": "In answer to Sen. Kaine on fully implementing PSLF. The program continued, but the Department's Oct. 31, 2025 rule narrowing eligible employers was vacated by the U.S. District Court for D.C. on June 30, 2026 as contrary to the Higher Education Act.",
+     "done": [
+      {
+       "t": "William D. Ford Federal Direct Loan Program final rule (PSLF), 90 FR 48966",
+       "u": "https://www.federalregister.gov/documents/2025/10/31/2025-19729/william-d-ford-federal-direct-loan-direct-loan-program",
+       "d": "2025-10-31",
+       "k": "Federal Register rule"
+      },
+      {
+       "t": "Memorandum opinion, Robert F. Kennedy Center for Justice and Human Rights v. McMahon, No. 25-03860 (D.D.C.), vacating the PSLF rule",
+       "u": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.286525/gov.uscourts.dcd.286525.47.0.pdf",
+       "d": "2026-06-30",
+       "k": "court order"
+      }
+     ],
+     "keywords": [
+      "Public Service Loan Forgiveness",
+      "PSLF",
+      "qualifying employer",
+      "Direct Loan program"
+     ]
+    }
+   ],
+   "checked": "2026-12-14",
+   "review": "pass with fixes",
+   "review_note": "Quotes: 9 checked word for word against the GovInfo record (opening lines for promises 1-4, and answers to Cassidy, Hawley, Kaine for 5, 8, 9; promises 6 and 7 too); all match. Fix: promise 4 second link had a year-only date ('2025'); set to date read with a note. Promises 5 and 7 rest on a California Department of Education (state .gov) letter; official, but a federal ED record would be stronger.",
+   "site": "https://www.ed.gov/",
+   "feed_try": [
+    "https://www.ed.gov/feed",
+    "https://www.ed.gov/about/news/rss.xml"
+   ]
+  },
+  {
+   "slug": "mullin",
+   "name": "Markwayne Mullin",
+   "title": "Secretary of Homeland Security",
+   "match": [
+    "Markwayne Mullin",
+    "Mullin",
+    "DHS Secretary Mullin"
+   ],
+   "said_source": {
+    "t": "Nomination of Hon. Markwayne Mullin to be Secretary, U.S. Department of Homeland Security, S. Hrg. 119-353, Senate Homeland Security and Governmental Affairs Committee (official hearing record, GovInfo)",
+    "u": "https://www.govinfo.gov/content/pkg/CHRG-119shrg63380/html/CHRG-119shrg63380.htm",
+    "d": "2026-03-18",
+    "why": "Official printed record of his Senate confirmation hearing for this office; quotes are his own spoken words in that record. His prepared statement is also posted at hsgac.senate.gov."
+   },
+   "agency_fr_slug": "homeland-security-department",
+   "promises": [
+    {
+     "n": 1,
+     "said": "Appear and testify when a congressional committee requests or summons him.",
+     "quote": "I do.",
+     "rating": "Kept",
+     "why": "In answer to Chairman Paul on honoring any request or summons to testify. He testified on the FY2027 DHS budget before the House Homeland Security Committee on June 3, 2026 and submitted testimony to Senate Appropriations dated June 2, 2026. No refused summons was found.",
+     "done": [
+      {
+       "t": "Testimony of Secretary Mullin and Deputy Secretary Edgar, House Homeland Security Committee, 'A Review of the Fiscal Year 2027 Budget Request for DHS'",
+       "u": "https://homeland.house.gov/wp-content/uploads/2026/06/2026-06-03-HRG-Testimony-Mullin-Edgar.pdf",
+       "d": "2026-06-03",
+       "k": "congressional testimony"
+      },
+      {
+       "t": "Testimony of Secretary Mullin, Senate Appropriations, FY2027 DHS budget",
+       "u": "https://www.appropriations.senate.gov/download/mullin-testimony-fy27&download=1",
+       "d": "2026-06-02",
+       "k": "congressional testimony"
+      }
+     ],
+     "keywords": [
+      "Secretary Mullin testifies",
+      "DHS budget hearing",
+      "oversight hearing"
+     ]
+    },
+    {
+     "n": 2,
+     "said": "ICE will not enter homes or businesses without a judicial warrant (barring pursuit).",
+     "quote": "we will not enter a home or a place of business without a judicial warrant",
+     "rating": "Partly kept",
+     "why": "In answer to Sen. Blumenthal on forced home entries. In a signed May 8, 2026 letter, Mullin said he had paused entering residences on administrative (I-205) removal orders 'while I assess the policy,' but that ICE 'has not rescinded the memorandum.' No final policy change was found.",
+     "done": [
+      {
+       "t": "Letter from Secretary Mullin to Sen. Blumenthal responding to March 31, 2026 letter on ICE home entry",
+       "u": "https://www.hsgac.senate.gov/wp-content/uploads/26-45805-Blumenthal-S1-SIGNED-Response-5.8.26.pdf",
+       "d": "2026-05-08",
+       "k": "signed agency letter"
+      }
+     ],
+     "keywords": [
+      "judicial warrant",
+      "administrative warrant",
+      "home entry",
+      "I-205",
+      "ICE enforcement"
+     ]
+    },
+    {
+     "n": 3,
+     "said": "Revoke the policy requiring the Secretary's sign-off on DHS spending over $100,000.",
+     "quote": "Sir, we talked in your office about that. Absolutely.",
+     "rating": "No action found",
+     "why": "In answer to Sen. Kim ('can you commit to revoking this $100,000 policy by Secretary Noem?'). Multiple news outlets reported on April 1, 2026 that DHS rescinded the policy, but no DHS or FEMA memo, release or Federal Register notice could be found, and his June 2026 budget testimony does not mention it. Searched dhs.gov, fema.gov, Federal Register and committee sites. Likely Kept once the official memo is located.",
+     "done": [
+      {
+       "t": "Testimony of Secretary Mullin, Senate Appropriations, FY2027 DHS budget (no mention found)",
+       "u": "https://www.appropriations.senate.gov/download/mullin-testimony-fy27&download=1",
+       "d": "2026-06-02",
+       "k": "congressional testimony"
+      }
+     ],
+     "keywords": [
+      "$100,000 approval",
+      "contract review policy",
+      "Secretary approval",
+      "FEMA grants"
+     ]
+    },
+    {
+     "n": 4,
+     "said": "Prioritize getting a full, Senate-confirmed FEMA Administrator.",
+     "quote": "We are making that a priority in each one of our agencies.",
+     "rating": "Kept",
+     "why": "In answer to Sen. Kim on nominating a full FEMA Administrator. Cameron Hamilton was nominated, had his HSGAC hearing on June 17, 2026, and was confirmed by the Senate in August 2026 (confirmation reported by PBS; congress.gov nomination record not pulled in this pass). The nomination is the President's act.",
+     "done": [
+      {
+       "t": "Prepared statement of Cameron Hamilton, nominee for FEMA Administrator, HSGAC nomination hearing",
+       "u": "https://www.hsgac.senate.gov/library/files/prepared-statement-cavanaugh-2026-06-17/prepared-statement-hamilton-2026-06-17/",
+       "d": "2026-06-17",
+       "k": "committee hearing record"
+      }
+     ],
+     "keywords": [
+      "FEMA Administrator",
+      "nomination",
+      "Federal Emergency Management Agency"
+     ]
+    },
+    {
+     "n": 5,
+     "said": "Focus on securing the border and deporting criminals.",
+     "quote": "Yes, sir.",
+     "rating": "No action found",
+     "why": "In answer to Sen. Fetterman on whether his commitment is to focus on the border and deporting criminals. This pass did not locate an official DHS or ICE data release covering his tenure (from late March 2026) that separates criminal removals; reviewer should check ICE removal statistics before publishing.",
+     "done": [
+      {
+       "t": "House Homeland Security Committee testimony (FY2027 budget) — states border and removal priorities, not results",
+       "u": "https://homeland.house.gov/wp-content/uploads/2026/06/2026-06-03-HRG-Testimony-Mullin-Edgar.pdf",
+       "d": "2026-06-03",
+       "k": "congressional testimony"
+      }
+     ],
+     "keywords": [
+      "removals",
+      "criminal aliens",
+      "border security",
+      "deportations"
+     ]
+    }
+   ],
+   "checked": "2026-12-14",
+   "review": "pass",
+   "review_note": "Quotes: all 5 checked word for word against the GovInfo record (promise 1 'I do.' to Chairman Paul; 2 and 4 and 3 to Sens. Blumenthal and Kim; 5 'Yes, sir.' to Sen. Fetterman in the final part of the transcript); all match. Ratings unchanged: no readable official DHS/FEMA/ICE record changes the two No action found items (see notes for the ICE FY2026 release that would not load). Links are official",
+   "site": "https://www.dhs.gov/",
+   "feed_try": [
+    "https://www.dhs.gov/news-releases/rss.xml",
+    "https://www.dhs.gov/rss.xml"
+   ]
+  },
+  {
+   "slug": "ratcliffe",
+   "name": "John Ratcliffe",
+   "title": "Director, Central Intelligence Agency",
+   "match": [
+    "John Ratcliffe",
+    "Ratcliffe",
+    "CIA Director Ratcliffe"
+   ],
+   "said_source": {
+    "t": "Senate Select Committee on Intelligence nomination hearing, Jan. 15, 2025: Ratcliffe's written opening statement and the official hearing record (S. Hrg. 119-8)",
+    "u": "https://www.intelligence.senate.gov/wp-content/uploads/2025/01/os-jratcliffe-011525.pdf",
+    "d": "2025-01-15",
+    "why": "His own words at his confirmation hearing for this job, from the committee's posted opening statement; the Q&A promise (n 6) is from the official transcript on govinfo.gov: https://www.govinfo.gov/content/pkg/CHRG-119shrg58615/html/CHRG-119shrg58615.htm"
+   },
+   "agency_fr_slug": "central-intelligence-agency",
+   "promises": [
+    {
+     "n": 1,
+     "said": "Build hiring pathways for mid-career professionals.",
+     "quote": "I will also work to develop pathways for mid-career professionals",
+     "rating": "No action found",
+     "why": "Searched cia.gov stories and the CIA careers page; no announced mid-career hiring pathway was found. The careers page lists only student internships and co-ops as a special track.",
+     "done": [
+      {
+       "t": "CIA careers page (checked; no mid-career pathway listed)",
+       "u": "https://www.cia.gov/careers/",
+       "d": "2026-12-14",
+       "k": "agency page checked"
+      }
+     ],
+     "keywords": [
+      "mid-career",
+      "experienced professionals",
+      "CIA hiring pathway",
+      "workforce recruitment"
+     ]
+    },
+    {
+     "n": 2,
+     "said": "Let CIA officers do rotations in the private sector.",
+     "quote": "for CIA officers to do rotations in the private sector that broaden their perspective",
+     "rating": "No action found",
+     "why": "Searched cia.gov stories, the CIA careers page and news coverage of CIA workforce plans (2025-2026); no officer rotation program into the private sector was announced. CIA's Feb. 2026 industry initiatives concern acquisition, not personnel rotations.",
+     "done": [
+      {
+       "t": "CIA careers page (checked; no private-sector rotation program listed)",
+       "u": "https://www.cia.gov/careers/",
+       "d": "2026-12-14",
+       "k": "agency page checked"
+      }
+     ],
+     "keywords": [
+      "private sector rotation",
+      "officer exchange",
+      "industry rotation",
+      "CIA workforce"
+     ]
+    },
+    {
+     "n": 3,
+     "said": "Fully investigate workforce health issues, including Anomalous Health Incidents (Havana Syndrome).",
+     "quote": "We will fully investigate workforce health and wellness issues, including Anomalous Health Incidents.",
+     "rating": "No action found",
+     "why": "No CIA announcement of a new AHI investigation or its results was found on cia.gov. News reports say the DNI (not the CIA) rescinded two earlier AHI assessments in June 2026; no ODNI document for that action was found, and none credits a CIA investigation. Searched cia.gov, dni.gov and the House Intelligence Committee AHI report.",
+     "done": [
+      {
+       "t": "CIA announcement of Feb. 2026 retractions (names no AHI product)",
+       "u": "https://www.cia.gov/stories/story/dcia-retracts-biased-intelligence-products-to-reinforce-cia-analytic-objectivity",
+       "d": "2026-02-20",
+       "k": "agency page checked"
+      }
+     ],
+     "keywords": [
+      "Anomalous Health Incidents",
+      "Havana Syndrome",
+      "AHI",
+      "workforce health"
+     ]
+    },
+    {
+     "n": 4,
+     "said": "Increase the CIA's focus on threats from China.",
+     "quote": "the need for the CIA to continue – and increase in intensity – its focus on the threats posed by China",
+     "rating": "Kept",
+     "why": "On May 1, 2025 the CIA's official account released two Mandarin-language videos aimed at recruiting Chinese officials, quoting Ratcliffe. This is a public, China-specific collection effort; classified activity cannot be checked.",
+     "done": [
+      {
+       "t": "CIA official account: 'Today we released two videos in Mandarin aimed at recruiting Chinese officials'",
+       "u": "https://x.com/CIA/status/1918001666034368951",
+       "d": "2025-05-01",
+       "k": "official agency announcement (social media)"
+      }
+     ],
+     "keywords": [
+      "China",
+      "Mandarin",
+      "Chinese Communist Party",
+      "recruiting Chinese officials"
+     ]
+    },
+    {
+     "n": 5,
+     "said": "Keep political and personal bias out of CIA analysis.",
+     "quote": "never allowing political or personal biases to cloud our judgement or infect our products.",
+     "rating": "Kept",
+     "why": "On Feb. 20, 2026 Ratcliffe ordered 19 CIA analytic products retracted or substantively revised for failing tradecraft standards and independence from political considerations, and released three. Whether current analysis is free of bias cannot be measured from public records.",
+     "done": [
+      {
+       "t": "DCIA Retracts Biased Intelligence Products to Reinforce CIA Analytic Objectivity",
+       "u": "https://www.cia.gov/stories/story/dcia-retracts-biased-intelligence-products-to-reinforce-cia-analytic-objectivity",
+       "d": "2026-02-20",
+       "k": "agency announcement"
+      }
+     ],
+     "keywords": [
+      "analytic objectivity",
+      "retraction",
+      "tradecraft standards",
+      "politicization"
+     ]
+    },
+    {
+     "n": 6,
+     "said": "Expand CIA collaboration with the private sector on emerging technology (answer to Sen. Young).",
+     "quote": "I am committed as CIA Director if allowed, to expanding upon that.",
+     "rating": "Kept",
+     "why": "On Feb. 9, 2026 the CIA launched a new Acquisition Framework with centralized vendor vetting and faster IT authorization to speed work with commercial technology partners.",
+     "done": [
+      {
+       "t": "CIA Launches New Acquisition Framework to Turbocharge Collaboration with Private Sector",
+       "u": "https://www.cia.gov/stories/story/cia-launches-new-acquisition-framework-to-turbocharge-collaboration-with-private-sector",
+       "d": "2026-02-09",
+       "k": "agency announcement"
+      }
+     ],
+     "keywords": [
+      "acquisition framework",
+      "private sector",
+      "emerging technology",
+      "industry partnership"
+     ]
+    }
+   ],
+   "checked": "2026-12-14",
+   "review": "pass",
+   "review_note": "Quotes: all 5 opening-statement quotes checked word for word against the SSCI PDF; all match, including the en dashes in promise 4. Links official (cia.gov; promise 4 uses the CIA's official X account, which the method allows).",
+   "site": "https://www.cia.gov/",
+   "feed_try": [
+    "https://www.cia.gov/stories/feed/",
+    "https://www.cia.gov/rss.xml"
+   ]
+  },
+  {
+   "slug": "rollins",
+   "name": "Brooke Rollins",
+   "title": "Secretary of Agriculture",
+   "match": [
+    "Brooke Rollins",
+    "Rollins",
+    "Agriculture Secretary Rollins"
+   ],
+   "said_source": {
+    "t": "Senate Hearing 119-5: Nomination of Brooke L. Rollins to be Secretary of Agriculture, Senate Committee on Agriculture, Nutrition, and Forestry (official hearing record)",
+    "u": "https://www.govinfo.gov/content/pkg/CHRG-119shrg58427/html/CHRG-119shrg58427.htm",
+    "d": "2025-01-23",
+    "why": "Official GPO record of her confirmation hearing for this job, including her opening statement and answers. The committee also posts her written testimony (https://www.agriculture.senate.gov/download/testimony_rollins_01232025pdf)."
+   },
+   "agency_fr_slug": "agriculture-department",
+   "promises": [
+    {
+     "n": 1,
+     "said": "Get the disaster and economic aid Congress approved out to farmers quickly and efficiently.",
+     "quote": "First, we must ensure that the disaster and economic assistance authorized by Congress is deployed as quickly and as efficiently as possible.",
+     "rating": "Kept",
+     "why": "Within two months of her taking office, FSA published the notice for the $10 billion Emergency Commodity Assistance Program under the American Relief Act, 2025, taking applications from 19 Mar 2025 and mailing pre-filled applications from late March. The separate disaster-aid programs were not checked.",
+     "done": [
+      {
+       "t": "FSA: Notice of Funds Availability; Emergency Commodity Assistance Program (ECAP) (90 FR 12696)",
+       "u": "https://www.federalregister.gov/documents/2025/03/19/2025-04604/notice-of-funds-availability-nofa-emergency-commodity-assistance-program-ecap",
+       "d": "2025-03-19",
+       "k": "agency notice"
+      }
+     ],
+     "keywords": [
+      "Emergency Commodity Assistance Program",
+      "economic assistance",
+      "disaster assistance",
+      "American Relief Act"
+     ]
+    },
+    {
+     "n": 2,
+     "said": "Review nutrition programs such as SNAP to make sure they encourage steady employment.",
+     "quote": "That is certainly my commitment to you, Chairman.",
+     "rating": "Kept",
+     "why": "Answering Chairman Boozman: 'Will you commit to reviewing these programs to ensure they help incentivize Americans to secure steady employment'. USDA proposed a rule (10 Nov 2026) to carry out the 2025 law's changes to SNAP work requirements for able-bodied adults, including narrower waivers.",
+     "done": [
+      {
+       "t": "USDA proposed rule: Modification to Work Requirements for Able-Bodied Adults (91 FR 72439)",
+       "u": "https://www.federalregister.gov/documents/2026/11/10/2026-22944/modification-to-work-requirements-for-able-bodied-adults",
+       "d": "2026-11-10",
+       "k": "proposed rule"
+      }
+     ],
+     "keywords": [
+      "SNAP work requirements",
+      "able-bodied adults without dependents",
+      "ABAWD",
+      "time limit waivers"
+     ]
+    },
+    {
+     "n": 3,
+     "said": "Make USDA food purchases from American farmers a priority.",
+     "quote": "Yes, sir, of course.",
+     "rating": "Kept",
+     "why": "Answering Sen. Booker: 'will you make food purchases from our farmers a priority?' USDA announced plans to buy up to $472.5 million of domestically grown and raised products (milk, cheese, rice, nuts and more) for food banks and nutrition programs (29 Oct 2026).",
+     "done": [
+      {
+       "t": "USDA Announces $472.5 Million Food Purchase to Support U.S. Producers and Strengthen America's Food Supply",
+       "u": "https://www.usda.gov/about-usda/news/press-releases/2026/10/29/usda-announces-4725-million-food-purchase-support-us-producers-and-strengthen-americas-food-supply",
+       "d": "2026-10-29",
+       "k": "agency announcement"
+      }
+     ],
+     "keywords": [
+      "food purchase",
+      "Section 32",
+      "commodity purchase",
+      "support U.S. producers"
+     ]
+    }
+   ],
+   "checked": "2026-12-14",
+   "review": "pass with fixes",
+   "review_note": "Quotes: all 3 checked against the GovInfo record (opening statement line; 'That is certainly my commitment to you, Chairman.' to Chairman Boozman; 'Yes, sir, of course.' to Sen. Booker); all match. Fix: promise 3 link replaced the changing press-release list page with the release's own URL, which was read. Only 3 graded: will show Not enough record.",
+   "site": "https://www.usda.gov/",
+   "feed_try": [
+    "https://www.usda.gov/rss/latest-releases.xml"
+   ]
+  },
+  {
+   "slug": "rubio",
+   "name": "Marco Rubio",
+   "title": "Secretary of State",
+   "match": [
+    "Marco Rubio",
+    "Rubio",
+    "Secretary Rubio"
+   ],
+   "said_source": {
+    "t": "Senate Hearing 119-12: Nomination of Marco Rubio to be Secretary of State, Senate Foreign Relations Committee (official hearing record)",
+    "u": "https://www.govinfo.gov/content/pkg/CHRG-119shrg58955/html/CHRG-119shrg58955.htm",
+    "d": "2025-01-15",
+    "why": "Official GPO record of his Senate confirmation hearing for this job, including his prepared and oral statements and his answers. The committee's own copy of his written testimony is at https://www.foreign.senate.gov/download/011525_rubio_testimonypdf."
+   },
+   "agency_fr_slug": "state-department",
+   "promises": [
+    {
+     "n": 1,
+     "said": "Every dollar, program and policy will have to be justified by whether it makes America safer, stronger or more prosperous.",
+     "quote": "Every dollar we spend, every program we fund, and every policy we pursue must be justified",
+     "rating": "Kept",
+     "why": "Five days after he took office the State Department paused foreign assistance and began a review of all foreign assistance programs, stating the same three-question test, under Executive Order 14169.",
+     "done": [
+      {
+       "t": "State Department: Implementing the President's Executive Order on Reevaluating and Realigning United States Foreign Aid",
+       "u": "https://www.state.gov/implementing-the-presidents-executive-order-on-reevaluating-and-realigning-united-states-foreign-aid/",
+       "d": "2025-01-26",
+       "k": "agency announcement"
+      },
+      {
+       "t": "Executive Order 14169, Reevaluating and Realigning United States Foreign Aid (Federal Register)",
+       "u": "https://www.federalregister.gov/documents/2025/01/30/2025-02091/reevaluating-and-realigning-united-states-foreign-aid",
+       "d": "2025-01-30",
+       "k": "executive order"
+      }
+     ],
+     "keywords": [
+      "foreign assistance review",
+      "foreign aid",
+      "Reevaluating and Realigning United States Foreign Aid",
+      "America First foreign assistance"
+     ]
+    },
+    {
+     "n": 2,
+     "said": "It should be official U.S. policy that the Russia-Ukraine war be brought to an end.",
+     "quote": "I think it should be the official position of the United States that this war should be brought to an end.",
+     "rating": "Partly kept",
+     "why": "Ending the war became stated U.S. policy and State took part in negotiations (State readout of 10 Nov 2026 describes 'negotiations to end the Russia-Ukraine war'), but no official record shows the war has ended as of the check date.",
+     "done": [
+      {
+       "t": "State Department readout: Secretary Rubio's Meeting with Ukrainian Foreign Minister Sybiha",
+       "u": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/secretary-rubios-meeting-with-ukrainian-foreign-minister-sybiha/",
+       "d": "2026-11-10",
+       "k": "agency readout"
+      }
+     ],
+     "keywords": [
+      "Ukraine",
+      "Russia-Ukraine war",
+      "ceasefire",
+      "peace agreement",
+      "Sybiha"
+     ]
+    },
+    {
+     "n": 3,
+     "said": "Asked whether he would lobby Thailand not to send detained Uyghurs back to China, he said yes.",
+     "quote": "Yes, and the good news is that Thailand is actually a very strong U.S. partner",
+     "rating": "Partly kept",
+     "why": "Thailand forcibly returned 40 Uyghurs on 27 Feb 2025; State then imposed visa restrictions on the Thai officials responsible (14 Mar 2025). No official record of lobbying before the return was found on state.gov.",
+     "done": [
+      {
+       "t": "State Department: Announcement of a Visa Restriction Policy to Address the Forced Return of Uyghurs and Members of Other Ethnic or Religious Groups with Protection Concerns to China",
+       "u": "https://www.state.gov/announcement-of-a-visa-restriction-policy-to-address-the-forced-return-of-uyghurs-and-members-of-other-ethnic-or-religious-groups-with-protection-concerns-to-china",
+       "d": "2025-03-14",
+       "k": "agency announcement"
+      }
+     ],
+     "keywords": [
+      "Uyghurs",
+      "Thailand",
+      "forced return",
+      "visa restriction policy"
+     ]
+    },
+    {
+     "n": 4,
+     "said": "He committed to make bringing home Marc Fogel, an American held in Russia, a high priority.",
+     "quote": "Absolutely, and in fact I have been involved already.",
+     "rating": "Kept",
+     "why": "Answering Sen. McCormick's request to make Fogel's return 'a high priority'. The White House announced on 12 Feb 2025 that Fogel was home.",
+     "done": [
+      {
+       "t": "White House: President Donald J. Trump Brings Marc Fogel Home",
+       "u": "https://www.whitehouse.gov/releases/2025/02/president-donald-j-trump-brings-marc-fogel-home",
+       "d": "2025-02-12",
+       "k": "official announcement"
+      }
+     ],
+     "keywords": [
+      "Marc Fogel",
+      "wrongfully detained",
+      "hostage",
+      "Russia"
+     ]
+    },
+    {
+     "n": 5,
+     "said": "Any decision to stop funding or participating in an international organization would come with a justification to Congress.",
+     "quote": "a justification to Congress about why we are no longer funding it",
+     "rating": "No action found",
+     "why": "The U.S. withdrew from 66 international organizations by presidential memorandum of 7 Jan 2026, which cites the Secretary's report to the President under EO 14199 but no justification sent to Congress. Searched the Federal Register text and state.gov; no justification to Congress found.",
+     "done": [
+      {
+       "t": "Presidential Memorandum: Withdrawing the United States From International Organizations, Conventions, and Treaties That Are Contrary to the Interests of the United States (91 FR 2281)",
+       "u": "https://www.federalregister.gov/documents/2026/01/16/2026-00976/withdrawing-the-united-states-from-international-organizations-conventions-and-treaties-that-are",
+       "d": "2026-01-16",
+       "k": "presidential memorandum"
+      }
+     ],
+     "keywords": [
+      "international organizations",
+      "withdrawal",
+      "Executive Order 14199",
+      "report to Congress"
+     ]
+    }
+   ],
+   "checked": "2026-12-14",
+   "review": "pass",
+   "review_note": "Quotes: all 5 checked word for word against the GovInfo record; all match (promise 5 is in his answer to Sen. Coons on multilateral organizations). Links official. Read checks: the Nov. 2026 Sybiha readout mentions 'negotiations to end the Russia-Ukraine war' (fits Partly kept); the Jan. 2026 withdrawal memorandum never mentions Congress (fits No action found for promise 5).",
+   "site": "https://www.state.gov/",
+   "feed_try": [
+    "https://www.state.gov/rss-feed/press-releases/feed/",
+    "https://www.state.gov/feed/"
+   ]
+  },
+  {
+   "slug": "turner",
+   "name": "Scott Turner",
+   "title": "Secretary of Housing and Urban Development",
+   "match": [
+    "Scott Turner",
+    "HUD Secretary Turner",
+    "Secretary Turner"
+   ],
+   "said_source": {
+    "t": "Nomination of Eric Scott Turner to be Secretary, Department of Housing and Urban Development, Senate Banking Committee, S. Hrg. 119-11",
+    "u": "https://www.govinfo.gov/content/pkg/CHRG-119shrg58913/html/CHRG-119shrg58913.htm",
+    "d": "2025-01-16",
+    "why": "Official printed transcript (govinfo) of Turner's confirmation hearing for this job; all quotes are his spoken answers."
+   },
+   "agency_fr_slug": "housing-and-urban-development-department",
+   "promises": [
+    {
+     "n": 1,
+     "said": "Review the manufactured housing (HUD Code) rules and all HUD codes to reduce the burden (answer to Chairman Scott on updating the manufactured home definition).",
+     "quote": "to look at those codes and all the codes at HUD and take inventory in how we can reduce the burden",
+     "rating": "Kept",
+     "why": "HUD postponed the 2024 manufactured home construction standards (Feb. 2025) and proposed a rule revising the manufactured home definition to allow multi-story homes without a permanent chassis (June 2026).",
+     "done": [
+      {
+       "t": "Manufactured Home Construction and Safety Standards; Postponing Effective Date",
+       "u": "https://www.federalregister.gov/documents/2025/02/25/2025-03038/manufactured-home-construction-and-safety-standards-postponing-effective-date",
+       "d": "2025-02-25",
+       "k": "Final rule (delay)"
+      },
+      {
+       "t": "HUD Proposal Would Spark Manufactured Home Innovation & Increase Supply",
+       "u": "https://hud.gov/news/hud-no-26-049",
+       "d": "2026-06-12",
+       "k": "Proposed rule announcement"
+      }
+     ],
+     "keywords": [
+      "manufactured home",
+      "Manufactured Home Construction and Safety Standards",
+      "HUD Code",
+      "permanent chassis"
+     ]
+    },
+    {
+     "n": 3,
+     "said": "Make reviewing federal regulatory burdens on housing a top priority (answer to Sen. Hagerty).",
+     "quote": "one thing that I want to do which is top priority is look at all the regulatory burdens from the Federal side",
+     "rating": "Kept",
+     "why": "HUD replaced the 2021 Affirmatively Furthering Fair Housing rule's planning requirements with a simpler certification (interim final rule, Mar. 2025) and, with USDA, rescinded the 2024 energy-code mandate for HUD-financed new construction (May 2026), among other actions.",
+     "done": [
+      {
+       "t": "Affirmatively Furthering Fair Housing Revisions (interim final rule)",
+       "u": "https://www.federalregister.gov/documents/2025/03/03/2025-03360/affirmatively-furthering-fair-housing-revisions",
+       "d": "2025-03-03",
+       "k": "Interim final rule"
+      },
+      {
+       "t": "Rescission of Final Determination: Adoption of Energy Efficiency Standards for New Construction of HUD- and USDA-Financed Housing",
+       "u": "https://www.govinfo.gov/content/pkg/FR-2026-05-01/html/2026-08531.htm",
+       "d": "2026-05-01",
+       "k": "Federal Register notice of rescission"
+      }
+     ],
+     "keywords": [
+      "deregulatory",
+      "regulatory relief",
+      "affirmatively furthering fair housing",
+      "rescission",
+      "regulatory burden"
+     ]
+    },
+    {
+     "n": 4,
+     "said": "Remove burdensome climate/energy standards on HUD-financed housing through regulatory reform (answer to Sen. Banks on the Biden energy-standards rule).",
+     "quote": "remove be it climate, whatever it is--regulatory reform",
+     "rating": "Kept",
+     "why": "HUD and USDA rescinded the April 2024 determination requiring newer energy codes for HUD- and USDA-financed new construction, effective May 1, 2026.",
+     "done": [
+      {
+       "t": "Rescission of Final Determination: Adoption of Energy Efficiency Standards for New Construction of HUD- and USDA-Financed Housing",
+       "u": "https://www.govinfo.gov/content/pkg/FR-2026-05-01/html/2026-08531.htm",
+       "d": "2026-05-01",
+       "k": "Federal Register notice of rescission"
+      }
+     ],
+     "keywords": [
+      "energy efficiency standards",
+      "IECC",
+      "energy code",
+      "new construction HUD-financed"
+     ]
+    }
+   ],
+   "checked": "2026-12-14",
+   "review": "pass with fixes",
+   "review_note": "Dropped promises 2 and 5 (visit-only pledges), per method call; now 3 graded, so the site will show Not enough record. Quotes: all 5 original quotes checked word for word against the GovInfo record; all match. Links for remaining promises are official (Federal Register, govinfo, hud.gov). The dropped Henrico item had rested on a congressman's release, which also removes the file's only non-agency ",
+   "site": "https://www.hud.gov/",
+   "feed_try": [
+    "https://www.hud.gov/rss/news.xml",
+    "https://www.hud.gov/news/rss"
+   ]
+  },
+  {
+   "slug": "vought",
+   "name": "Russell Vought",
+   "title": "Director, Office of Management and Budget",
+   "match": [
+    "Russ Vought",
+    "Russell Vought",
+    "Vought"
+   ],
+   "said_source": {
+    "t": "Nomination of Hon. Russell Vought to be Director, Office of Management and Budget, S. Hrg. 119-1, Senate Homeland Security and Governmental Affairs Committee (official hearing record, GovInfo)",
+    "u": "https://www.govinfo.gov/content/pkg/CHRG-119shrg58382/html/CHRG-119shrg58382.htm",
+    "d": "2025-01-15",
+    "why": "Official printed record of his first Senate confirmation hearing for this office (he also appeared before the Senate Budget Committee on Jan. 22, 2025, S. Hrg. 119-4, not used here); quotes are his own spoken words."
+   },
+   "agency_fr_slug": "management-and-budget-office",
+   "promises": [
+    {
+     "n": 1,
+     "said": "Appear and testify before Congress when requested.",
+     "quote": "Yes, I will be up here always with the advice and counsel of our team.",
+     "rating": "Kept",
+     "why": "In answer to Chairman Paul on complying with requests to appear and testify. He testified before the Senate Appropriations Committee on the rescissions request on June 25, 2025, and before the House Budget Committee. No record of a refused committee summons was found.",
+     "done": [
+      {
+       "t": "Testimony of OMB Director Russell Vought, Senate Appropriations Committee, hearing on the President's rescissions request",
+       "u": "https://www.appropriations.senate.gov/download/director-vought-testimony&download=1",
+       "d": "2025-06-25",
+       "k": "congressional testimony"
+      },
+      {
+       "t": "Senator Collins opening statement at hearing on President's rescissions package request",
+       "u": "https://www.appropriations.senate.gov/news/majority/senator-collins-opening-statement-at-hearing-on-presidents-rescissions-package-request",
+       "d": "2025-06-25",
+       "k": "committee record"
+      }
+     ],
+     "keywords": [
+      "OMB Director testimony",
+      "rescissions",
+      "hearing",
+      "Vought testifies"
+     ]
+    },
+    {
+     "n": 2,
+     "said": "Follow the law and not withhold funds Congress appropriated.",
+     "quote": "we followed the law consistently and we will continue to do so,",
+     "rating": "Broken",
+     "why": "In answer to Ranking Member Peters ('do you commit to follow the law and not allow OMB to withhold funding from programs that Congress has appropriated?'). GAO found Impoundment Control Act violations in several 2025 withholdings (e.g., IMLS June 16, 2025; FEMA prior-year assistance Sept. 29, 2025; also Head Start and NIH per GAO's list), while finding no violation in others. GAO's findings name the agencies, which apportion funds under OMB.",
+     "done": [
+      {
+       "t": "GAO B-337375, Institute of Museum and Library Services, Reduction of Agency Functions (ICA violation)",
+       "u": "https://www.gao.gov/products/b-337375",
+       "d": "2025-06-16",
+       "k": "GAO legal decision"
+      },
+      {
+       "t": "GAO B-337204.2, DHS FEMA, Prior Year Federal Assistance Appropriations (ICA violation)",
+       "u": "https://www.gao.gov/products/b-337204.2",
+       "d": "2025-09-29",
+       "k": "GAO legal decision"
+      },
+      {
+       "t": "GAO Impoundment Control Act decisions list",
+       "u": "https://www.gao.gov/legal/appropriations-law/impoundment-control-act",
+       "d": "2026-10-07",
+       "k": "GAO decisions index"
+      }
+     ],
+     "keywords": [
+      "Impoundment Control Act",
+      "withholding of funds",
+      "apportionment",
+      "pocket rescission"
+     ]
+    },
+    {
+     "n": 3,
+     "said": "Send budgets to Congress on time, meeting statutory deadlines.",
+     "quote": "I want to be a part of a process that sends budgets as soon as they can, meeting all the statutory deadlines",
+     "rating": "Broken",
+     "why": "In answer to Sen. Hassan. The President's budget is due by the first Monday in February (31 U.S.C. 1105). The FY2026 request was sent May 2, 2025 and the FY2027 budget was released in April 2026.",
+     "done": [
+      {
+       "t": "Fiscal Year 2026 Discretionary Budget Request (letter from Director Vought to Chair Collins)",
+       "u": "https://www.whitehouse.gov/wp-content/uploads/2025/05/Fiscal-year-2026-discretionary-budget-request.pdf",
+       "d": "2025-05-02",
+       "k": "official budget submission"
+      },
+      {
+       "t": "Budget of the U.S. Government, Fiscal Year 2027",
+       "u": "https://www.whitehouse.gov/wp-content/uploads/2026/04/budget_fy2027.pdf",
+       "d": "2026-04",
+       "k": "official budget submission"
+      }
+     ],
+     "keywords": [
+      "President's budget",
+      "budget request",
+      "fiscal year budget",
+      "statutory deadline"
+     ]
+    },
+    {
+     "n": 4,
+     "said": "Make completing the federal program inventory a high priority.",
+     "quote": "It will be a high priority.",
+     "rating": "No action found",
+     "why": "In answer to Sen. Lankford on the Federal program inventory. GAO reported on March 5, 2026 that the last refresh was January 2025 (before he took office), that OMB had not fully addressed 13 of 20 requirements, and that OMB did not comment on GAO's 17 recommendations. Searched GAO and fpi.omb.gov; no later OMB update found.",
+     "done": [
+      {
+       "t": "GAO-26-107551, Federal Programs: OMB Needs to Continue Developing a Complete and Useful Inventory",
+       "u": "https://www.gao.gov/products/gao-26-107551",
+       "d": "2026-03-05",
+       "k": "GAO report"
+      }
+     ],
+     "keywords": [
+      "Federal Program Inventory",
+      "program inventory",
+      "Taxpayers Right-To-Know"
+     ]
+    },
+    {
+     "n": 5,
+     "said": "Keep fully funding VA needs.",
+     "quote": "We were always fully funding the needs of the VA and we will continue to do so, if confirmed.",
+     "rating": "Kept",
+     "why": "In answer to Sen. Gallego on VA disability ratings. The FY2026 discretionary request said it protects veterans' funding, and VA's FY2026 request raised compensation and pension funding about 6.9%.",
+     "done": [
+      {
+       "t": "Fiscal Year 2026 Discretionary Budget Request",
+       "u": "https://www.whitehouse.gov/wp-content/uploads/2025/05/Fiscal-year-2026-discretionary-budget-request.pdf",
+       "d": "2025-05-02",
+       "k": "official budget submission"
+      },
+      {
+       "t": "VA FY2026 Budget Highlights",
+       "u": "https://department.va.gov/wp-content/uploads/2025/06/2026-Budget-Highlights.pdf",
+       "d": "2025-06",
+       "k": "official budget document"
+      }
+     ],
+     "keywords": [
+      "Veterans Affairs budget",
+      "VA funding",
+      "disability compensation"
+     ]
+    },
+    {
+     "n": 6,
+     "said": "Target non-defense agency spending first for cuts.",
+     "quote": "I think that will be one of those areas that we can target first.",
+     "rating": "Kept",
+     "why": "In answer to Sen. Scott on reducing spending; 'that' referred to non-defense agencies. The FY2026 request proposed non-defense discretionary spending $163 billion (22.6%) below the current year.",
+     "done": [
+      {
+       "t": "Fiscal Year 2026 Discretionary Budget Request",
+       "u": "https://www.whitehouse.gov/wp-content/uploads/2025/05/Fiscal-year-2026-discretionary-budget-request.pdf",
+       "d": "2025-05-02",
+       "k": "official budget submission"
+      }
+     ],
+     "keywords": [
+      "non-defense discretionary",
+      "spending cuts",
+      "budget request",
+      "rescissions"
+     ]
+    }
+   ],
+   "checked": "2026-12-14",
+   "review": "pass",
+   "review_note": "Quotes: all 6 checked word for word against the GovInfo record; all match. Links official (GAO, whitehouse.gov, Senate Appropriations, VA). GAO decisions are legislative-branch legal findings, correctly described as such in notes.",
+   "site": "https://www.whitehouse.gov/omb/",
+   "feed_try": [
+    "https://www.whitehouse.gov/omb/feed/"
+   ]
+  },
+  {
+   "slug": "waltz",
+   "name": "Mike Waltz",
+   "title": "U.S. Ambassador to the United Nations",
+   "match": [
+    "Mike Waltz",
+    "Waltz",
+    "Ambassador Waltz"
+   ],
+   "said_source": {
+    "t": "Opening Statement for Michael Waltz, Nominee for U.S. Representative to the United Nations, Senate Foreign Relations Committee",
+    "u": "https://www.foreign.senate.gov/download/071525_waltz_testimonypdf",
+    "d": "2025-07-15",
+    "why": "His written opening testimony at his confirmation hearing for this job, posted by the committee. No official transcript of the spoken Q&A was found on foreign.senate.gov, govinfo.gov or congress.gov, so only the opening statement is used."
+   },
+   "agency_fr_slug": "state-department",
+   "promises": [
+    {
+     "n": 1,
+     "said": "Press the Security Council on the length, cost and end states of peacekeeping missions.",
+     "quote": "We must press the Security Council on length, cost, and clear end states, focusing on peacekeeping, not nation-building.",
+     "rating": "Kept",
+     "why": "On Aug. 28, 2025 the Security Council unanimously adopted Resolution 2790, extending UNIFIL (Lebanon) for a final time to Dec. 31, 2026 followed by withdrawal; the U.S. delegate said it was the last extension the U.S. would support. The 2026 UN budget meeting record also notes U.S. support for a leaner budget.",
+     "done": [
+      {
+       "t": "UN Security Council 9989th meeting: Resolution 2790 (2025) extends UNIFIL a final time, to 31 December 2026",
+       "u": "https://press.un.org/en/2025/sc16159.doc.htm",
+       "d": "2025-08-28",
+       "k": "official UN meeting record"
+      },
+      {
+       "t": "Resolution 2790 (2025)",
+       "u": "https://digitallibrary.un.org/record/4087501",
+       "d": "2025-08-28",
+       "k": "Security Council resolution"
+      }
+     ],
+     "keywords": [
+      "peacekeeping mandate",
+      "UNIFIL",
+      "drawdown and withdrawal",
+      "mandate renewal",
+      "peacekeeping budget"
+     ]
+    },
+    {
+     "n": 2,
+     "said": "Dismantle UNRWA in Gaza.",
+     "quote": "UNRWA in Gaza, with staff involved in the October 7th attack and schools teaching antisemitic hate, must be dismantled.",
+     "rating": "Partly kept",
+     "why": "The U.S. voted against and argued against UNRWA at the General Assembly, but on Dec. 5, 2025 the Assembly extended UNRWA's mandate to June 30, 2029 by 151-10-14. UNRWA has not been dismantled.",
+     "done": [
+      {
+       "t": "UN General Assembly meeting coverage, 5 December 2025: Assistance to Palestine refugees (UNRWA mandate extended to 30 June 2029; U.S. voted against)",
+       "u": "https://www.un.org/unispal/?p=313536",
+       "d": "2025-12-05",
+       "k": "official UN meeting record"
+      },
+      {
+       "t": "General Assembly 61st plenary, 80th session: U.S. statement opposing resolution and UNRWA",
+       "u": "https://press.un.org/en/2025/ga12743.doc.htm",
+       "d": "2025-12-12",
+       "k": "official UN meeting record"
+      }
+     ],
+     "keywords": [
+      "UNRWA",
+      "Palestine refugees",
+      "UNRWA mandate",
+      "Gaza humanitarian"
+     ]
+    },
+    {
+     "n": 3,
+     "said": "Support creating an Abraham Accords Caucus (at the UN).",
+     "quote": "I fully support Rep. Elise Stefanik’s proposal for an Abraham Accords Caucus",
+     "rating": "No action found",
+     "why": "Searched for a U.S.-led Abraham Accords caucus or group at the UN; none was found in official records. Waltz's July 22, 2026 House testimony on UN reform does not mention one.",
+     "done": [
+      {
+       "t": "Statement of Ambassador Michael Waltz before the House Foreign Affairs Committee: UN Reform (checked; no caucus mentioned)",
+       "u": "https://docs.house.gov/meetings/FA/FA00/20260722/119463/HHRG-119-FA00-Wstate-WaltzM-20260722.pdf",
+       "d": "2026-07-22",
+       "k": "official record checked"
+      }
+     ],
+     "keywords": [
+      "Abraham Accords Caucus",
+      "Abraham Accords",
+      "normalization",
+      "United Nations caucus"
+     ]
+    },
+    {
+     "n": 4,
+     "said": "Push for budget and mandate transparency like the Secretary-General's UN80 reform plan.",
+     "quote": "If confirmed, I’ll push for transparency like what we see in the Secretary General’s UN80 reform plan",
+     "rating": "Kept",
+     "why": "The U.S. Mission's UN80 mandate-review statement (Oct. 30, 2025) asked the Secretariat for accurate information on overlapping functions, meetings and reports, and called for ending mandates. The Fifth Committee then approved a 2026 budget of $3.45 billion with about 15% fewer resources and about 19% fewer staff posts, which the U.S. welcomed.",
+     "done": [
+      {
+       "t": "United States statement, UN80 Initiative Workstream 2 (mandate review)",
+       "u": "https://www.un.org/un80-initiative/sites/default/files/2025-11/20251030_united_states_statement.pdf",
+       "d": "2025-10-30",
+       "k": "official statement to UN"
+      },
+      {
+       "t": "Fifth Committee approves 2026 programme budget",
+       "u": "https://press.un.org/en/2025/gaab4507.doc.htm",
+       "d": "2025-12-30",
+       "k": "official UN meeting record"
+      }
+     ],
+     "keywords": [
+      "UN80",
+      "mandate review",
+      "regular budget",
+      "Fifth Committee",
+      "UN reform"
+     ]
+    }
+   ],
+   "checked": "2026-12-14",
+   "review": "pass with fixes",
+   "review_note": "Quotes: all 4 checked word for word against the SFRC PDF. Fix: promises 3 and 4 used straight apostrophes; changed to the curly apostrophes the source uses (Stefanik’s, I’ll, General’s). Links are official UN records and a House hearing document; two approximate dates flagged in notes still need confirming.",
+   "site": "https://usun.usmission.gov/",
+   "feed_try": [
+    "https://usun.usmission.gov/feed/"
+   ]
+  },
+  {
+   "slug": "wright",
+   "name": "Chris Wright",
+   "title": "Secretary of Energy",
+   "match": [
+    "Chris Wright",
+    "Energy Secretary Wright",
+    "Secretary Wright"
+   ],
+   "said_source": {
+    "t": "Hearing to Consider the Nomination of Chris Wright to be Secretary of Energy, Senate Energy and Natural Resources Committee, S. Hrg. 119-54",
+    "u": "https://www.govinfo.gov/content/pkg/CHRG-119shrg60065/html/CHRG-119shrg60065.htm",
+    "d": "2025-01-15",
+    "why": "Official printed record of Wright's confirmation hearing for this job (govinfo). Promises 1-2 are from his prepared written testimony posted by the committee (https://www.energy.senate.gov/services/files/2099895A-A14F-4550-8254-9561F15C1B04); the rest are his spoken answers in the transcript."
+   },
+   "agency_fr_slug": "energy-department",
+   "promises": [
+    {
+     "n": 1,
+     "said": "Expand U.S. energy production, including commercial nuclear and LNG, and cut the cost of energy.",
+     "quote": "we must expand energy production, including commercial nuclear and liquified natural gas, and cut the cost of energy.",
+     "rating": "Partly kept",
+     "why": "DOE resumed approving LNG exports to non-free-trade countries (Commonwealth LNG, Feb. 2025). EIA's own data and outlook show U.S. retail electricity prices still rising through 2026, so the cost part is not met.",
+     "done": [
+      {
+       "t": "Secretary Wright Issues First LNG Export Approval for Commonwealth LNG",
+       "u": "https://www.energy.gov/articles/secretary-wright-issues-first-lng-export-approval-commonwealth-lng",
+       "d": "2025-02-14",
+       "k": "Agency order announcement"
+      },
+      {
+       "t": "U.S. electricity prices continue steady increase (EIA Today in Energy)",
+       "u": "https://www.eia.gov/todayinenergy/detail.php?id=65284",
+       "d": "2025-05-14",
+       "k": "Official data"
+      }
+     ],
+     "keywords": [
+      "LNG export authorization",
+      "liquefied natural gas export",
+      "non-FTA export",
+      "electricity prices"
+     ]
+    },
+    {
+     "n": 2,
+     "said": "Cut red tape to enable private investment and infrastructure building.",
+     "quote": "we must prioritize cutting red tape, enabling private sector investments, and building the infrastructure",
+     "rating": "Partly kept",
+     "why": "DOE proposed rescinding or scaling back 47 regulations in May 2025; these were announced as proposals, and this check did not confirm how many were finalized.",
+     "done": [
+      {
+       "t": "Energy Department Slashes 47 Burdensome and Costly Regulations, Delivering First Milestone in America's Biggest Deregulatory Effort",
+       "u": "https://www.energy.gov/node/4851212",
+       "d": "2025-05-12",
+       "k": "Agency announcement (proposed rules)"
+      }
+     ],
+     "keywords": [
+      "rescission",
+      "deregulatory",
+      "energy conservation standards",
+      "Department of Energy regulations"
+     ]
+    },
+    {
+     "n": 3,
+     "said": "Visit Los Alamos and Sandia national laboratories (answer to Sen. Heinrich).",
+     "quote": "I will absolutely commit to visit those two prestigious and hallowed institutions",
+     "rating": "Kept",
+     "why": "DOE reported Wright visited Los Alamos on Feb. 24, 2025 and Sandia on Feb. 25, 2025.",
+     "done": [
+      {
+       "t": "Secretary Wright Emphasizes Importance of AI Leadership, Nuclear Modernization in Visit to Los Alamos and Sandia",
+       "u": "https://www.energy.gov/articles/secretary-wright-emphasizes-importance-ai-leadership-nuclear-modernization-visit-los",
+       "d": "2025-02-25",
+       "k": "Agency announcement"
+      }
+     ],
+     "keywords": [
+      "Los Alamos",
+      "Sandia",
+      "national laboratory visit"
+     ]
+    },
+    {
+     "n": 4,
+     "said": "Find the best ways to improve the transmission grid, including expansion and new lines (answer to Sen. Heinrich).",
+     "quote": "we will seek to find the best ways to improve our transmission grid, including expansion and new lines.",
+     "rating": "Partly kept",
+     "why": "DOE launched the Speed to Power initiative (Sept. 2025) and offered about $1.9B for transmission upgrades such as reconductoring (Mar. 2026), but it also ended the conditional $4.9B loan guarantee for the Grain Belt Express new transmission line (July 2025).",
+     "done": [
+      {
+       "t": "Energy Department Launches Speed to Power Initiative, Accelerating Large-Scale Grid Infrastructure Projects",
+       "u": "https://www.energy.gov/node/4852879",
+       "d": "2025-09-18",
+       "k": "Agency announcement"
+      },
+      {
+       "t": "Energy Department Announces $1.9B Investment in Critical Grid Infrastructure to Reduce Electricity Costs",
+       "u": "https://www.energy.gov/node/4856569",
+       "d": "2026-03-12",
+       "k": "Funding announcement"
+      },
+      {
+       "t": "Department of Energy Terminates Taxpayer-Funded Financial Assistance for Grain Belt Express",
+       "u": "https://www.energy.gov/articles/department-energy-terminates-taxpayer-funded-financial-assistance-grain-belt-express",
+       "d": "2025-07-23",
+       "k": "Agency announcement"
+      }
+     ],
+     "keywords": [
+      "transmission",
+      "Speed to Power",
+      "reconductoring",
+      "grid infrastructure",
+      "transmission line loan"
+     ]
+    },
+    {
+     "n": 5,
+     "said": "Rebuild the American nuclear fuel supply chain, including mining and enrichment (answer to Sen. Barrasso).",
+     "quote": "Yes, we need to build American nuclear infrastructure on mining, on enrichment",
+     "rating": "Kept",
+     "why": "DOE awarded $2.7 billion ($900 million each to three companies) for domestic uranium enrichment on Jan. 5, 2026.",
+     "done": [
+      {
+       "t": "U.S. Department of Energy Awards $2.7 Billion to Restore American Uranium Enrichment",
+       "u": "https://www.energy.gov/articles/us-department-energy-awards-27-billion-restore-american-uranium-enrichment",
+       "d": "2026-01-05",
+       "k": "Funding award announcement"
+      }
+     ],
+     "keywords": [
+      "uranium enrichment",
+      "HALEU",
+      "low-enriched uranium",
+      "nuclear fuel supply chain"
+     ]
+    },
+    {
+     "n": 6,
+     "said": "Keep DOE's Hanford cleanup obligations under the Tri-Party Agreement (answer to Sen. Cantwell).",
+     "quote": "I am firmly committed to continuing our obligations",
+     "rating": "Kept",
+     "why": "DOE reported that Hanford's Low-Activity Waste Facility began vitrifying tank waste on schedule, meeting a legal deadline set with Washington state (Oct. 2025).",
+     "done": [
+      {
+       "t": "The Hanford Site Begins Solidifying Tank Waste in Glass",
+       "u": "https://www.energy.gov/node/4853428",
+       "d": "2025-10-15",
+       "k": "Agency announcement"
+      }
+     ],
+     "keywords": [
+      "Hanford",
+      "Tri-Party Agreement",
+      "tank waste vitrification",
+      "Waste Treatment Plant"
+     ]
+    },
+    {
+     "n": 7,
+     "said": "Keep supporting grid resiliency projects (answer to Sen. Cantwell).",
+     "quote": "Grid resiliency, yes,",
+     "rating": "Kept",
+     "why": "DOE's March 2026 SPARK funding (about $1.9B) continues the Grid Resilience and Innovation Partnerships program. Note: DOE also terminated 223 previously awarded energy projects in October 2025; this check did not confirm how many were grid-resilience awards.",
+     "done": [
+      {
+       "t": "Energy Department Announces $1.9B Investment in Critical Grid Infrastructure to Reduce Electricity Costs",
+       "u": "https://www.energy.gov/node/4856569",
+       "d": "2026-03-12",
+       "k": "Funding announcement"
+      },
+      {
+       "t": "Energy Department Announces Termination of 223 Projects, Saving Over $7.5 Billion",
+       "u": "https://www.energy.gov/articles/energy-department-announces-termination-223-projects-saving-over-75-billion",
+       "d": "2025-10-02",
+       "k": "Agency announcement"
+      }
+     ],
+     "keywords": [
+      "grid resilience",
+      "Grid Resilience and Innovation Partnerships",
+      "GRIP",
+      "SPARK"
+     ]
+    }
+   ],
+   "checked": "2026-12-14",
+   "review": "pass",
+   "review_note": "Quotes: all 7 checked. Promises 3-7 match the GovInfo transcript word for word (6 and 7 are in the final part, answers to Sen. Cantwell). Promises 1 and 2 match the committee's written testimony PDF; note the 'liquified' spelling there vs 'liquefied' in the govinfo printing. Links official (energy.gov, eia.gov). Promise 7 Kept stays, but the open question in notes (whether grid-resilience awards w",
+   "site": "https://www.energy.gov/",
+   "feed_try": [
+    "https://www.energy.gov/rss/newsroom.xml",
+    "https://www.energy.gov/newsroom/rss.xml"
+   ]
+  },
+  {
+   "slug": "zeldin",
+   "name": "Lee Zeldin",
+   "title": "Administrator, Environmental Protection Agency",
+   "match": [
+    "Lee Zeldin",
+    "Zeldin",
+    "EPA Administrator Zeldin"
+   ],
+   "said_source": {
+    "t": "Hearing on the Nomination of the Honorable Lee M. Zeldin to be Administrator of the Environmental Protection Agency, S. Hrg. 119-265, Senate Environment and Public Works Committee (official hearing record, GovInfo)",
+    "u": "https://www.govinfo.gov/content/pkg/CHRG-119shrg62643/html/CHRG-119shrg62643.htm",
+    "d": "2025-01-16",
+    "why": "Official printed record of his Senate confirmation hearing for this office; quotes are his own spoken words in that record. His written testimony is also posted by EPW and EPA."
+   },
+   "agency_fr_slug": "environmental-protection-agency",
+   "promises": [
+    {
+     "n": 1,
+     "said": "Make sure EPA weighs electric reliability and energy affordability in its actions.",
+     "quote": "Yes, absolutely.",
+     "rating": "Kept",
+     "why": "In answer to Sen. Capito ('will you also ensure that the agency takes into account the electric reliability and energy affordability...'). EPA's June 2025 proposal to repeal power plant greenhouse gas standards was framed around reliable, affordable power.",
+     "done": [
+      {
+       "t": "Fact sheet: Proposed repeal of greenhouse gas standards for fossil fuel-fired power plants",
+       "u": "https://www.epa.gov/system/files/documents/2025-06/6.11.25-fact-sheet-ghg-standards-proposed-repeal-final.pdf",
+       "d": "2025-06-11",
+       "k": "agency proposed rule fact sheet"
+      }
+     ],
+     "keywords": [
+      "electric reliability",
+      "power plants",
+      "greenhouse gas standards",
+      "affordability"
+     ]
+    },
+    {
+     "n": 2,
+     "said": "Make PFAS contamination a top priority.",
+     "quote": "working with all of you to deal with these issues in your home State is something that will be top priority of mine.",
+     "rating": "Kept",
+     "why": "In answer to Sen. Capito on PFAS. EPA announced a slate of PFAS actions in April 2025, including an agency lead, effluent limits and a liability framework.",
+     "done": [
+      {
+       "t": "Administrator Zeldin Announces Major EPA Actions to Combat PFAS Contamination",
+       "u": "https://www.epa.gov/newsreleases/administrator-zeldin-announces-major-epa-actions-combat-pfas-contamination",
+       "d": "2025-04-28",
+       "k": "agency announcement"
+      }
+     ],
+     "keywords": [
+      "PFAS",
+      "forever chemicals",
+      "PFOA",
+      "PFOS",
+      "drinking water standard"
+     ]
+    },
+    {
+     "n": 3,
+     "said": "Bring EPA's waters of the United States rule in line with the Sackett decision.",
+     "quote": "I will make sure that I am doing my part, that the EPA is honoring the decision of Sackett",
+     "rating": "Partly kept",
+     "why": "In answer to Sen. Cramer. EPA and the Army proposed a new WOTUS definition and in September 2026 sought more comment; no final rule was found as of the check date.",
+     "done": [
+      {
+       "t": "Updated definition of waters of the United States (EPA rulemaking page)",
+       "u": "https://www.epa.gov/wotus/updated-definition-waters-united-states",
+       "d": "2025-11",
+       "k": "proposed rule"
+      },
+      {
+       "t": "EPA and Army seek additional input on proposed waters of the U.S. definition (supplemental proposal)",
+       "u": "https://www.epa.gov/system/files/documents/2026-09/wotus_snprm_9-2026_0.pdf",
+       "d": "2026-09",
+       "k": "supplemental proposed rule"
+      }
+     ],
+     "keywords": [
+      "waters of the United States",
+      "WOTUS",
+      "Sackett",
+      "Clean Water Act definition"
+     ]
+    },
+    {
+     "n": 4,
+     "said": "Follow the law on Solar for All grants Congress enacted.",
+     "quote": "it is my obligation on this and every other law enacted by Congress that I will follow my obligations under the law.",
+     "rating": "Broken",
+     "why": "In answer to Sen. Sanders on Solar for All. EPA terminated the program on Aug. 7, 2025; on Sept. 18, 2026 the U.S. District Court for Rhode Island declared the termination unlawful under the APA and vacated it. (A Washington federal court separately dismissed a states' suit for lack of jurisdiction; appeals may be pending.)",
+     "done": [
+      {
+       "t": "Order, Rhode Island AFL-CIO v. EPA, No. 1:25-cv-00510 (D.R.I.)",
+       "u": "https://docs.justia.com/cases/federal/district-courts/rhode-island/ridce/1:2025cv00510/60578/48",
+       "d": "2026-09-18",
+       "k": "court order"
+      }
+     ],
+     "keywords": [
+      "Solar for All",
+      "Greenhouse Gas Reduction Fund",
+      "grant termination"
+     ]
+    },
+    {
+     "n": 5,
+     "said": "Issue timely, lawful Renewable Fuel Standard volume rules.",
+     "quote": "Yes, Senator.",
+     "rating": "Partly kept",
+     "why": "In answer to Sen. Ricketts ('Will you give them the certainty by following the law as it relates to the timely and appropriate RVO rulemakings?'). EPA finalized 2026 and 2027 volumes on March 26, 2026, after the 2026 compliance year had already begun.",
+     "done": [
+      {
+       "t": "EPA Finalizes Historic New Renewable Fuel Standards",
+       "u": "https://www.epa.gov/newsreleases/epa-finalizes-historic-new-renewable-fuel-standards-strengthen-american-energy",
+       "d": "2026-03-26",
+       "k": "final rule announcement"
+      }
+     ],
+     "keywords": [
+      "Renewable Fuel Standard",
+      "renewable volume obligations",
+      "RFS",
+      "Set 2"
+     ]
+    },
+    {
+     "n": 6,
+     "said": "Work out a quick timeline to decide pending small refinery exemption petitions.",
+     "quote": "Yes, Senator.",
+     "rating": "Kept",
+     "why": "In answer to Sen. Lummis ('If confirmed, can we work together to outline an expedient timeline for reaching decisions?'). EPA decided 175 pending petitions on Aug. 22, 2025 and 16 more on Nov. 6, 2025.",
+     "done": [
+      {
+       "t": "Notice of small refinery exemption decisions, Federal Register 2025-16390",
+       "u": "https://www.govinfo.gov/content/pkg/FR-2025-08-27/pdf/2025-16390.pdf",
+       "d": "2025-08-27",
+       "k": "Federal Register notice"
+      },
+      {
+       "t": "EPA issues additional decisions on small refinery exemptions",
+       "u": "https://www.epa.gov/newsreleases/epa-issues-additional-decisions-small-refinery-exemptions",
+       "d": "2025-11-06",
+       "k": "agency announcement"
+      }
+     ],
+     "keywords": [
+      "small refinery exemption",
+      "SRE petitions",
+      "hardship petitions"
+     ]
+    },
+    {
+     "n": 7,
+     "said": "Not cut funding for lead service line replacement.",
+     "quote": "Senator, I, if confirmed as Administrator of the EPA, will not be cutting any funding.",
+     "rating": "Kept",
+     "why": "In answer to Sen. Alsobrooks ('Would you be able to commit to not cutting funding that would aid in replacement of these lines?'). EPA issued FY2025 lead service line allotments in November 2025 and about $2.9 billion in FY2026 allotments in May 2026. Note: EPA did cancel other grants (e.g. 400+ grants, $1.7B, March 2025), which this answer, read in context, did not cover. Editor note: graded on the narrow question asked. Sen. Alsobrooks asked, 'Would you be able to commit to not cutting funding that would aid in replacement of these lines?' (lead service lines); his answer is broader on its face ('will not be cutting any funding').",
+     "done": [
+      {
+       "t": "Fiscal Year 2025 Lead Service Line Replacement Allotments, Drinking Water State Revolving Fund",
+       "u": "https://www.epa.gov/dwsrf/fiscal-year-2025-lead-service-line-replacement-allotments-drinking-water-state-revolving-fund",
+       "d": "2025-11-25",
+       "k": "agency allotment notice"
+      },
+      {
+       "t": "EPA Announces $2.9 Billion for States to Reduce Lead in Drinking Water",
+       "u": "https://www.epa.gov/newsreleases/epa-announces-29-billion-states-reduce-lead-drinking-water-and-protect-americans",
+       "d": "2026-05-19",
+       "k": "agency announcement"
+      }
+     ],
+     "keywords": [
+      "lead service line replacement",
+      "Drinking Water State Revolving Fund",
+      "lead pipes"
+     ]
+    }
+   ],
+   "checked": "2026-12-14",
+   "review": "pass",
+   "review_note": "Quotes: 7 checked word for word against the GovInfo record (Capito x2, Cramer, Sanders, Ricketts on RVO rulemakings, Lummis on small refinery timelines, Alsobrooks on lead lines); all match. Promise 7 stays as graded on the narrow lead-line question, with the senator's question now quoted in 'why'. Links official; the Solar for All court order is a Justia copy of the D.R.I. order (court record).",
+   "site": "https://www.epa.gov/",
+   "feed_try": [
+    "https://www.epa.gov/newsreleases/search/rss"
+   ]
+  }
+ ],
+ "heads_missing": [
+  {
+   "name": "Keith Sonderling",
+   "title": "Secretary of Labor",
+   "why": "His July 16, 2026 hearing record online holds one general pledge and no transcript yet, so there is nothing specific to check. Grade coming."
+  },
+  {
+   "name": "Stephen Miller",
+   "title": "White House Chief of Staff",
+   "why": "No Senate hearing for this job, and no official transcript of his first remarks in the role is posted yet. Grade coming."
+  }
+ ],
+ "heads_rule": {
+  "decided": "2026-12-14",
+  "by": "Current Hue agency (Strategist, Editor), under Will's standing rule on method questions",
+  "paragraphs": [
+   "Every department and agency head is graded alone, on the same Said vs. Done scale as senators.",
+   "Said: their first specific, checkable promises in their own words at their Senate confirmation hearing (official transcript or written testimony). With no hearing, their first major official speech in the job.",
+   "Done: official records only (the Federal Register, the department's own site, court records, GAO). News and opinion never count.",
+   "Fewer than 5 graded promises shows \"Not enough record\". The Editor checks every quote and link before a grade shows.",
+   "In real time, new official actions from each department are matched to that head's promises and marked \"Being checked\" until a reviewer counts them."
   ]
  },
- "pledges": []
+ "events": [
+  {
+   "id": "g20-2026",
+   "name": "G20 Leaders' Summit",
+   "where": "Miami",
+   "start": "2026-12-14",
+   "end": "2026-12-15",
+   "match": [
+    "G20",
+    "G-20",
+    "Group of Twenty",
+    "Leaders’ Declaration",
+    "Leaders' Declaration"
+   ]
+  }
+ ],
+ "event_rule": "Any summit an official attends is found automatically from official titles (G7, G20, NATO, APEC, ASEAN, COP, BRICS, Quad, UN General Assembly, or any title with \"summit\"). Anyone can follow it, free.",
+ "alerts_rule": "Following an official or an event is free for everyone, in any district, with no account. Alerts come from official records only: new official actions or statements, and \"Said, not done yet\" when a pledge has no matching action after 3 days.",
+ "source_list": [
+  {
+   "id": "fr-agencies",
+   "name": "Federal Register, every department (rules and proposed rules)",
+   "kind": "done",
+   "u": "https://www.federalregister.gov/api/v1/documents.json"
+  },
+  {
+   "id": "wh-actions",
+   "name": "White House presidential actions",
+   "kind": "done",
+   "u": "https://www.whitehouse.gov/presidential-actions/feed/"
+  },
+  {
+   "id": "wh-briefings",
+   "name": "White House statements, remarks, briefings and readouts",
+   "kind": "said",
+   "u": "https://www.whitehouse.gov/briefings-statements/feed/"
+  },
+  {
+   "id": "senate",
+   "name": "U.S. Senate confirmations",
+   "kind": "done",
+   "u": "https://www.senate.gov/legislative/LIS/nominations/NomCivilianConfirmed.xml"
+  },
+  {
+   "id": "yt-wh",
+   "name": "White House official video (YouTube)",
+   "kind": "said",
+   "u": "https://www.youtube.com/@WhiteHouse",
+   "needs": "YOUTUBE_API_KEY"
+  },
+  {
+   "id": "x-official",
+   "name": "Official X accounts of the president and department heads",
+   "kind": "said",
+   "u": "https://x.com/",
+   "needs": "paid X API"
+  }
+ ]
 }

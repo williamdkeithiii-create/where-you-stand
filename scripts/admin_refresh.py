@@ -39,7 +39,7 @@ UA = {'User-Agent': 'WhereYouStand-admin/1.0 (nonpartisan voter guide; whereyous
 ADMIN = json.load(open(P('data', 'admin.json')))
 LABELS = ADMIN['labels']['ticker']
 LOADED = re.compile(r'\b(' + '|'.join(map(re.escape, ADMIN['labels'].get('avoid_words', []))) + r')\b', re.I)
-KEEP_DAYS, MAX_ITEMS = 45, 80
+KEEP_DAYS, MAX_ITEMS = 45, 220
 GRADE_KEYS = {'grade', 'pct', 'score', 'score_pct', 'points'}
 
 
@@ -129,10 +129,154 @@ def bills():
             k = 'agreement'
         elif re.search(r'^readout\b|\breadout of\b', t, re.I):
             k = 'readout'
+        elif re.search(r'press briefing|press gaggle', t, re.I):
+            k = 'briefing'
+        elif re.search(r'^remarks\b|\bremarks (by|of)\b', t, re.I):
+            k = 'remarks'
         else:
-            continue
-        out.append({'id': 'wh:' + it['link'], 'kind': LABELS[k], 'n': '', 't': t, 'u': it['link'],
+            k = 'statement'   # statements and fact sheets: what the White House SAYS, never counted as an action
+        side = 'done' if k in ('signed_into_law', 'veto', 'agreement') else 'said'
+        out.append({'id': 'wh:' + it['link'], 'kind': LABELS[k], 'n': '', 't': t, 'u': it['link'], 'side': side,
                     'd': z(parsedate_to_datetime(it['pub'])), 'src': 'The White House', 'note': ''})
+    return out
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Department heads in real time (Will, Dec 14, 2026: "each individual head of department ... graded individually,
+# just like the senators ... in real time"). Two inputs per department:
+#   done: the department's own rules and proposed rules in the Federal Register (official record of what it did)
+#   said: the department's own official news feed (statements), only where data/admin_sources.json found it working
+HEADS = ADMIN.get('heads', [])
+
+
+def head_hits(text):
+    t = text or ''
+    return [h['slug'] for h in HEADS if any(m and re.search(r'\b' + re.escape(m) + r'\b', t, re.I) for m in h.get('match', []))]
+
+
+def agencies():
+    slugs = sorted({h['agency_fr_slug'] for h in HEADS if h.get('agency_fr_slug')})
+    if not slugs:
+        return []
+    since = (NOW - timedelta(days=14)).strftime('%Y-%m-%d')
+    q = [('conditions[type][]', 'RULE'), ('conditions[type][]', 'PRORULE'), ('conditions[publication_date][gte]', since),
+         ('order', 'newest'), ('per_page', '150')] + [('conditions[agencies][]', a) for a in slugs]
+    for f in ['title', 'document_number', 'html_url', 'publication_date', 'type', 'agencies']:
+        q.append(('fields[]', f))
+    x = json.loads(get('https://www.federalregister.gov/api/v1/documents.json?' + urllib.parse.urlencode(q)))
+    out = []
+    for r in x.get('results', []):
+        ag = [a.get('slug') for a in (r.get('agencies') or []) if isinstance(a, dict)]
+        who = []
+        for h in HEADS:
+            if h.get('agency_fr_slug') in ag and h['agency_fr_slug'] not in [HH.get('agency_fr_slug') for HH in HEADS if HH['slug'] in who]:
+                who.append(h['slug'])
+        if not who:
+            continue
+        k = 'rule' if r.get('type') == 'Rule' else 'proposed_rule'
+        out.append({'id': 'fra:' + r['document_number'], 'kind': LABELS[k], 'n': '', 't': r['title'], 'u': r['html_url'],
+                    'd': z(day(r['publication_date'])), 'src': 'Federal Register', 'note': '', 'side': 'done', 'who': who[:1]})
+    return out
+
+
+def atom_or_rss(raw):
+    items = rss_items(raw)
+    for en in re.findall(r'<entry[\s>](.*?)</entry>', raw, re.S):
+        tt = re.search(r'<title[^>]*>(.*?)</title>', en, re.S)
+        ln = re.search(r'<link[^>]*href=["\']([^"\']+)', en)
+        dt = re.search(r'<(?:updated|published)>(.*?)</', en)
+        items.append({'title': html.unescape(re.sub(r'<!\[CDATA\[|\]\]>|<[^>]+>', '', tt.group(1))).strip() if tt else '',
+                      'link': ln.group(1) if ln else '', 'pub': dt.group(1) if dt else '', 'cats': []})
+    return items
+
+
+def pdate(s):
+    try:
+        return parsedate_to_datetime(s)
+    except Exception:
+        try:
+            return datetime.fromisoformat(s.replace('Z', '+00:00'))
+        except Exception:
+            return None
+
+
+def statements():
+    if not os.path.exists(P('data', 'admin_sources.json')):
+        raise IOError('no source check yet')
+    src = json.load(open(P('data', 'admin_sources.json')))
+    by = {h['slug']: h for h in HEADS}
+    out = []
+    for r in src.get('sources', []):
+        h = by.get(r.get('who'))
+        if not h or r.get('status') != 'working' or not r.get('feed', '').startswith('https://'):
+            continue
+        try:
+            raw = get(r['feed']).decode('utf-8', 'replace')
+        except Exception as e:
+            print('statements', h['slug'], 'failed:', e)
+            continue
+        n = 0
+        for it in atom_or_rss(raw):
+            d = pdate(it['pub'])
+            if d and d.tzinfo is None:
+                d = d.replace(tzinfo=timezone.utc)
+            if not d or not it['link'].startswith('https://') or not it['title'] or d < NOW - timedelta(days=10):
+                continue
+            out.append({'id': 'st:' + it['link'], 'kind': LABELS['statement'], 'n': '', 't': re.sub(r'\s+', ' ', it['title'])[:240],
+                        'u': it['link'], 'd': z(d), 'src': h['title'].split(',')[0] + ' (official site)', 'note': '',
+                        'side': 'said', 'who': [h['slug']]})
+            n += 1
+            if n >= 12:
+                break
+    return out
+
+
+EVENT_RX = re.compile(r'\b(G-?7|G-?20|NATO|APEC|ASEAN|COP ?\d{2}|BRICS|Quad|United Nations General Assembly|UNGA|[A-Z][\w\-]+(?: [A-Z][\w\-]+){0,3} Summit|Summit of the [A-Z]\w+)\b')
+
+
+def events_for(title):
+    found = []
+    for ev in ADMIN.get('events', []):
+        if any(m and m.lower() in title.lower() for m in ev.get('match', [])):
+            found.append(ev['id'])
+    if not found:
+        m = EVENT_RX.search(title)
+        if m:
+            found.append('auto:' + re.sub(r'[^a-z0-9]+', '-', m.group(1).lower()).strip('-'))
+    return found
+
+
+STOP = set('the of and for to in on a an with by from at is are be as its this that united states u.s. secretary statement president trump release press new'.split())
+
+
+def words(t):
+    return {w for w in re.findall(r'[a-z][a-z\-]{3,}', t.lower()) if w not in STOP}
+
+
+def cross_check(items):
+    """Mark items whose subject shows up in at least one OTHER official source within 3 days (title words overlap).
+    This is 'Matched in 2 official sources'. It is not a grade and not a fact check of what was said."""
+    W = [(i, words(i['t']), datetime.fromisoformat(i['d'].replace('Z', '+00:00'))) for i in items]
+    for a, wa, da in W:
+        best = []
+        for b, wb, db in W:
+            if b is a or b['src'] == a['src'] or abs((da - db).total_seconds()) > 3 * 86400:
+                continue
+            if len(wa & wb) >= 3 and len(wa & wb) >= 0.4 * min(len(wa), len(wb)):
+                best.append(b['id'])
+        if best:
+            a['matched'] = best[:3]
+
+
+def head_promise_hits(i):
+    out = []
+    for h in HEADS:
+        if h['slug'] not in (i.get('who') or []):
+            continue
+        tl = i['t'].lower()
+        for p in h.get('promises', []):
+            if any(k and re.search(r'\b' + re.escape(k.lower()) + r'\b', tl) for k in p.get('keywords', [])):
+                out.append('%s:%s' % (h['slug'], p['n']))
     return out
 
 
@@ -285,6 +429,8 @@ def validate(items, what):
         assert not (GRADE_KEYS & set(i)), what + ' item carries a grade field'
         if what == 'ticker':
             assert i['kind'] in LABELS.values(), 'unknown label ' + i['kind']
+            assert i.get('side') in ('said', 'done'), 'item not marked said or done: ' + i['id']
+            assert not (i['side'] == 'said' and (i.get('related') or i.get('head_related'))), 'a statement can never count as an action'
             assert not LOADED.search(i['kind'] + ' ' + i.get('note', '')), 'loaded word in our wording'
 
 
@@ -295,7 +441,8 @@ def main():
     cut = z(NOW - timedelta(days=KEEP_DAYS))
     got, status, pres = {}, {}, None
     for name, fn in [('Federal Register', fed_register), ('White House actions', white_house),
-                     ('Bills, summits and agreements', bills), ('Senate confirmations', senate)]:
+                     ('Bills, summits and agreements', bills), ('Senate confirmations', senate),
+                     ('Department actions', agencies), ('Department statements', statements)]:
         try:
             r = fn()
             if name == 'Federal Register':
@@ -316,16 +463,38 @@ def main():
                 continue
             seen.add(i['id']); seen.add(key)
             i['feed'] = name
+            i.setdefault('side', 'done')
             h = promise_hits(i['t'])
-            if h and pres in (None, ADMIN['president']['slug']):
+            if h and pres in (None, ADMIN['president']['slug']) and i['side'] == 'done':
                 i['related'] = h
+            if not i.get('who'):
+                w = head_hits(i['t'])
+                if w:
+                    i['who'] = w
+            hp = head_promise_hits(i) if i['side'] == 'done' else []
+            if hp:
+                i['head_related'] = hp
+            ev = events_for(i['t'])
+            if ev:
+                i['event'] = ev
             items.append(i)
     items.sort(key=lambda i: i['d'], reverse=True)
     items = items[:MAX_ITEMS]
+    cross_check(items)
     validate(items, 'ticker')
     if not items:
         raise SystemExit('ticker would be empty; keeping the old file')
-    ticker = {'updated': z(NOW), 'president': pres or ADMIN['president']['slug'], 'feeds': status, 'items': items}
+    evs = {}
+    for ev in ADMIN.get('events', []):
+        evs[ev['id']] = {'id': ev['id'], 'name': ev['name'], 'where': ev.get('where', ''), 'start': ev.get('start', ''), 'end': ev.get('end', '')}
+    for i in items:
+        for e in i.get('event', []):
+            if e not in evs:
+                evs[e] = {'id': e, 'name': e[5:].replace('-', ' ').upper() if len(e) < 14 else e[5:].replace('-', ' ').title(), 'where': '', 'start': i['d'][:10], 'end': ''}
+            evs[e]['n'] = evs[e].get('n', 0) + 1
+            evs[e]['last'] = max(evs[e].get('last', ''), i['d'])
+    ticker = {'updated': z(NOW), 'president': pres or ADMIN['president']['slug'], 'feeds': status, 'items': items,
+              'events': sorted(evs.values(), key=lambda e: e.get('last', ''), reverse=True)}
     switched = bool(pres and pres != ADMIN['president']['slug'])
     ticker['new_administration'] = switched
 

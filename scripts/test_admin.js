@@ -26,11 +26,11 @@ fs.mkdirSync('test-shots', { recursive: true });
     await p.waitForTimeout(3000); p.errs = errs; return p;
   }
   const info = p => p.evaluate(() => { const s = document.getElementById('wysAdmin'); const box = document.getElementById('adBox'); const bar = document.getElementById('wysAdminBar');
-    const probe = document.createElement('div'); probe.style.background = 'var(--panel)'; document.body.appendChild(probe); const panel = getComputedStyle(probe).backgroundColor; probe.remove();
+    const probe = document.createElement('div'); probe.style.background = 'var(--panel)'; document.body.appendChild(probe); const panel = getComputedStyle(probe).backgroundColor; probe.style.background = 'var(--bg)'; const bgc = getComputedStyle(probe).backgroundColor; probe.remove();
     const run = document.getElementById('abRun');
     return { exists: !!s || !!bar, bar: !!bar && bar.offsetParent !== null, barTop: bar ? bar.getBoundingClientRect().top + scrollY : 9999, barH: bar ? bar.getBoundingClientRect().height : 0,
       barTick: document.querySelectorAll('#abRun .ab-i:not(.ab-dup)').length, barGrade: (document.getElementById('abG') || {}).textContent || '', barText: bar ? bar.textContent.replace(/\s+/g, ' ') : '',
-      panel, barBg: bar ? getComputedStyle(bar).backgroundColor : '', secBg: s ? getComputedStyle(s).backgroundColor : '',
+      panel, bgc, barBg: bar ? getComputedStyle(bar).backgroundColor : '', secBg: s ? getComputedStyle(s).backgroundColor : '',
       visible: !!s && s.offsetParent !== null, text: box ? box.textContent.replace(/\s+/g, ' ') : '', grades: [...document.querySelectorAll('#adBox .ad-g')].map(x => x.textContent.trim()), saidG: document.querySelectorAll('#adBox .ad-said .ad-g').length,
       tick: document.querySelectorAll('#adBox .ad-tk a').length, links: box ? [...box.querySelectorAll('a')].map(a => a.href) : [], share: document.querySelectorAll('#adBox .ad-sh').length,
       anim: run ? getComputedStyle(run).animationName : '',
@@ -42,13 +42,39 @@ fs.mkdirSync('test-shots', { recursive: true });
     ok(r.barH > 0 && r.barH < 140, `bar is slim (${Math.round(r.barH)}px tall)` + w);
     ok(r.barTick >= Math.min(40, T.items.length), `bar crawl shows ${r.barTick} items (grades first, then official actions)` + w);
     const vm = await p.evaluate(() => [...document.querySelectorAll('#abRun .ab-i:not(.ab-dup)')].map(x => { const v = x.querySelectorAll('.ab-v'); return v.length === 1 ? v[0].textContent : 'x' + v.length; }));
-    ok(vm.length > 0 && vm.every(v => ['✓ Verified', 'Being checked', 'Not graded'].includes(v)), `every ticker item shows Verified, Being checked or Not graded (${['✓ Verified', 'Being checked', 'Not graded'].map(k => k + ' ' + vm.filter(v => v === k).length).join(', ')})` + w);
+    const MK = ['✓ Verified', 'Matched: 2 sources', 'Being checked', 'Not checked yet'];
+    ok(vm.length > 0 && vm.every(v => MK.includes(v)), `every ticker item shows one check mark (${MK.map(k => k + ' ' + vm.filter(v => v === k).length).join(', ')})` + w);
     const doneU = new Set(A.president.promises.flatMap(x => (x.done || []).map(d => d.u)));
-    const actOk = await p.evaluate(() => [...document.querySelectorAll('#abRun .ab-i:not(.ab-dup)')].filter(x => x.querySelector('b').textContent.trim() !== 'Graded' && x.querySelector('.ab-v.ok')).length);
+    const chips = await p.evaluate(() => [...document.querySelectorAll('#abRun .ab-i:not(.ab-dup)')].map(x => ({ k: x.querySelector('b').textContent.trim(), s: (x.querySelector('.ab-s') || {}).textContent || '', v: (x.querySelector('.ab-v') || {}).className || '' })));
+    const feed = chips.filter(c => c.k !== 'Graded' && c.k !== 'Cabinet');
+    ok(feed.length > 0 && feed.every(c => c.s === 'Said' || c.s === 'Done'), `every action and statement says Said or Done (${feed.filter(c => c.s === 'Said').length} said, ${feed.filter(c => c.s === 'Done').length} done)` + w);
+    ok(!feed.some(c => c.s === 'Said' && /\bok\b|\bchk\b/.test(c.v)), 'no statement is ever marked Verified or Being checked (said is never counted as done)' + w);
+    const actOk = feed.filter(c => /\bok\b/.test(c.v)).length;
     ok(actOk === T.items.slice(0, 40).filter(i => doneU.has(i.u)).length, `only actions counted in the grade say Verified (${actOk})` + w);
+    // Department heads, one by one
+    await p.click('#wysAdminBar [data-abf="cab"]'); await p.waitForTimeout(300);
+    const cab = await p.evaluate(() => [...document.querySelectorAll('#abRun .ab-i:not(.ab-dup)')].filter(x => x.querySelector('b').textContent.trim() === 'Cabinet').map(x => ({ t: x.querySelector('span').textContent, g: (x.querySelector('.ab-ig') || {}).textContent || '' })));
+    const exp = A.heads.map(h => { const q = h.promises.filter(x => x.rating in PTS); const c = q.length >= 5 ? Math.round(100 * q.reduce((s, x) => s + PTS[x.rating], 0) / q.length) : null; return { name: h.name, g: c === null ? '' : c >= 90 ? 'A' : c >= 80 ? 'B' : c >= 70 ? 'C' : c >= 60 ? 'D' : 'F' }; });
+    ok(cab.length === A.heads.length + (A.heads_missing || []).length, `Cabinet shows every department head (${cab.length})` + w);
+    ok(exp.every(x => { const c = cab.find(y => y.t.startsWith(x.name + ' ·')); return c && c.g === x.g; }), `each head's letter matches the rule (${exp.filter(x => x.g).length} graded, ${exp.filter(x => !x.g).length} not enough record)` + w);
+    // Follow a head (free, no account): alerts show "Said, not done yet" for their open gaps
+    const gapHead = A.heads.find(h => h.promises.some(x => x.rating === 'Broken' || x.rating === 'No action found'));
+    await p.evaluate(n => { const it = [...document.querySelectorAll('#abRun .ab-i:not(.ab-dup)')].find(x => x.querySelector('span').textContent.startsWith(n + ' ·')); it.click(); }, gapHead.name); await p.waitForTimeout(200);
+    await p.click('#abCard .ab-fo'); await p.waitForTimeout(200);
+    const bell = await p.evaluate(() => { const b = document.getElementById('abBn'); return b && !b.hidden ? +b.textContent : 0; });
+    ok(bell > 0, `following ${gapHead.name} turns on alerts (${bell} new)` + w);
+    await p.click('#abBell'); await p.waitForTimeout(200);
+    const al = await p.evaluate(() => document.getElementById('abCard').textContent);
+    ok(/Said, not done yet/.test(al) && /Free for everyone/.test(al), 'alerts list "Said, not done yet" and say free for everyone' + w);
+    ok(await p.evaluate(() => !document.querySelector('#wysAdminBar [class*=paywall], #wysAdminBar [data-paid]')), 'nothing in the ticker or alerts is behind the paywall' + w);
+    await p.screenshot({ path: `test-shots/admin-alerts-${vp.width}.png` });
+    const liveEv = (T.events || []).filter(v => { const end = Date.parse((v.end || v.start || '') + 'T23:59:59Z'), last = Date.parse(v.last || ''); return (end && end >= Date.now() - 864e5) || (last && last >= Date.now() - 2 * 864e5); });
+    ok(await p.evaluate(n => document.querySelectorAll('#abEv .ab-ev').length === Math.min(2, n), liveEv.length), `live summits show as a chip in the bar (${liveEv.map(v => v.name).join(', ') || 'none live'})` + w);
+    await p.evaluate(() => { localStorage.removeItem('wysFollow'); localStorage.removeItem('wysAlertSeen'); });
+    await p.click('#wysAdminBar [data-abf="all"]'); await p.waitForTimeout(200);
     ok(r.barGrade === letter, `bar grade is ${r.barGrade}, rule says ${letter}` + w);
     ok(r.anim !== 'none' && r.anim !== '', 'bar crawls (' + r.anim + ')' + w);
-    ok(r.barBg === r.panel && r.secBg === r.panel, `bar and details use the app's own panel color (${r.panel}), no hard-coded white` + w);
+    ok((r.barBg === r.panel || r.barBg === r.bgc) && r.barBg !== 'rgb(255, 255, 255)' && r.secBg === r.panel, `bar and details use the app's own colors (${r.barBg}), no hard-coded white` + w);
     ok(!r.visible, 'details stay closed until tapped' + w);
     await p.screenshot({ path: `test-shots/admin-bar-${vp.width}.png` });
     await p.click('#wysAdminBar .ab-top'); await p.waitForTimeout(300); r = await info(p);
@@ -56,7 +82,7 @@ fs.mkdirSync('test-shots', { recursive: true });
     await p.click('#wysAdminBar .ab-top'); await p.waitForTimeout(200); r = await info(p);
     ok(!r.visible, 'tapping again closes it' + w);
     await p.evaluate(() => document.querySelector('#abRun .ab-i').click()); await p.waitForTimeout(300); r = await info(p);
-    ok(r.visible, 'tapping a headline in the crawl opens the list' + w);
+    ok(r.visible || await p.evaluate(() => { const c = document.getElementById('abCard'); return !!c && !c.hidden && c.textContent.trim().length > 20; }), 'tapping a headline in the crawl opens its detail card' + w);
     ok(r.grades[0] === letter, `Said vs. Done letter is ${r.grades[0]}, rule says ${letter} (${pct})` + w);
     ok(r.text.includes(pct + ' of 100'), 'score shows ' + pct + ' of 100' + w);
     const held = A.interviews.filter(i => i.status !== 'published').length;
@@ -71,7 +97,7 @@ fs.mkdirSync('test-shots', { recursive: true });
     ok(p.errs.length === 0, 'no script errors (' + p.errs.join(' | ') + ')' + w);
     await p.evaluate(() => scrollTo(0, 0));
     await p.screenshot({ path: `test-shots/admin-${vp.width}.png` });
-    await p.evaluate(() => document.querySelectorAll('#wysAdmin details').forEach(d => d.open = true));
+    await p.evaluate(() => { const s = document.getElementById('wysAdmin'); if (s && s.offsetParent === null) { const t = document.querySelector('#wysAdminBar .ab-top'); if (t) t.click(); } document.querySelectorAll('#wysAdmin details').forEach(d => d.open = true); });
     await p.screenshot({ path: `test-shots/admin-${vp.width}-open.png`, fullPage: false });
     // Tester notes: three questions, Send opens an email to the team with the answers filled in
     ok(await p.evaluate(() => document.querySelectorAll('#adFb textarea').length === 3 && /Test version/.test(document.getElementById('wysAdmin').textContent)), 'test version label and 3 tester questions show' + w);
