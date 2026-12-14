@@ -31,8 +31,8 @@
     "John Moolenaar",
     "Gregory Meeks"
    ],
-   "status": "to be checked",
-   "note": "Lead for Blanche on ABC: his ABC This Week appearance is Dec. 6 (the Dec. 13 episode had Raskin, Raimondo and Greer). Key claim 'charged 17 defendants in the last year and a half' needs a count from DOJ releases."
+   "status": "held",
+   "note": "Blanche graded (8 statements, both checks agree: 5 Matches, 3 Partly) but held: statement 6's words are not in ABC's video captions, so the video check is not done. Moolenaar and Meeks segments not yet checked."
   },
   {
    "id": "iv:https://abcnews.com/Politics/week-transcript-11-29-26-rep-michael-mccaul/story?id=138503638",
@@ -73,7 +73,7 @@
     "Mike Turner"
    ],
    "status": "to be checked",
-   "note": "Blanche segment found; same 17-charged claim as ABC Dec. 6."
+   "note": "Blanche segment found; DOJ-Commerce joint statement of Nov. 17, 2026 (17 defendants, six investigations) is the record for the 17-charged claim. Not yet graded."
   },
   {
    "id": "iv:https://abcnews.com/video/136797043/",
@@ -86,6 +86,32 @@
    ],
    "status": "not a full interview",
    "note": "Single video page, not a transcript; could not be opened this run. The Dec. 13 This Week transcript does not include Blanche."
+  },
+  {
+   "id": "iv:https://www.cbsnews.com/news/face-the-nation-full-transcript-12-13-2026/",
+   "t": "Full transcript of Face the Nation with Margaret Brennan, Dec. 13, 2026",
+   "u": "https://www.cbsnews.com/news/face-the-nation-full-transcript-12-13-2026/",
+   "d": "2026-12-13",
+   "outlet": "CBS News",
+   "who": [
+    "Dan Crenshaw",
+    "Tammy Duckworth",
+    "Jim Himes"
+   ],
+   "status": "to be checked",
+   "note": "Found on the CBS 2026 transcripts index. No administration official in this episode."
+  },
+  {
+   "id": "iv:https://www.foxnews.com/video/6409350230112",
+   "t": "Fox News Sunday, Dec. 6, 2026: Ambassador Mike Waltz (lead)",
+   "u": "https://www.foxnews.com/video/6409350230112",
+   "d": "2026-12-06",
+   "outlet": "Fox News",
+   "who": [
+    "Mike Waltz"
+   ],
+   "status": "to be checked",
+   "note": "Lead from the White House release of Dec. 6. Fox video page; not yet opened. Needs a full transcript or full unedited video before grading. The same release lists Blanche on Meet the Press Dec. 6; NBC transcript not yet found."
   }
  ]
 }

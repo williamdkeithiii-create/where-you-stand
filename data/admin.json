@@ -830,6 +830,191 @@
     "Chinese autos flooding the globe, shutting down factories in Germany: unmeasurable word and a cause claim"
    ],
    "checked": "2026-12-14"
+  },
+  {
+   "id": "blanche-abc-2026-12-06",
+   "official": "Todd Blanche",
+   "role": "Attorney General",
+   "outlet": "ABC News",
+   "show": "This Week",
+   "date": "2026-12-06",
+   "transcript_url": "https://abcnews.com/Politics/week-transcript-12-6-26-attorney-general-todd/story?id=138693803",
+   "video_url": "https://www.youtube.com/watch?v=HwNOKkwNGk0",
+   "skipped_count": 31,
+   "skipped": [
+    "I don't agree that ... our national security was compromised: opinion",
+    "companies like Nvidia have to work with us ... we expect them to cooperate: general expectation, no named action",
+    "that company has to be honest with Nvidia: general description",
+    "the important thing ... is to have a robust, compliant system in place: opinion",
+    "they're not a victim ... The victims are the people of the United States: opinion",
+    "our laws are potentially being violated by third parties: unmeasurable",
+    "this happens in every industry ... there's an expectation ... U.S. companies are going to know their customers: general description",
+    "these investigations into these Megaspeed ... they're not the targets: who is a target in a non-public investigation is not a public record; the Megaspeed investigation itself is graded in statement 8",
+    "Nvidia has been a good, corporate citizen up to this point: opinion",
+    "These are investigations that have been ongoing for a very long time: unmeasurable",
+    "does the Department of Justice have evidence that a crime was committed by Mr. Huang ... We don't: internal evidence is not a public record",
+    "I don't go around interviewing witnesses ... we don't go around interviewing CEOs in cases like this: general description of practice",
+    "I'm not going to talk about what the investigation consisted of: declined question",
+    "I can't talk about what happens during these investigations: declined question",
+    "these investigations are numerous and always have been at U.S. Attorney's offices: unmeasurable",
+    "I can't sit here and say there's willful violations of the criminal code: declined question",
+    "if there was evidence of criminal conduct ... you wouldn't have heard President Trump say what he said: hypothetical and cause",
+    "There's a lot of ways you learn whether something's willful ... We do investigations: general description",
+    "I'm not going to get into what the investigators and what the prosecutors have learned: declined question",
+    "whether he's committed a crime. And the answer to that is no: internal evidence is not a public record (repeat)",
+    "you just put into your question four or five assumptions ... handpicking a few news articles: opinion",
+    "That's right. (Alice Huang was a national security concern): repeat of statement 7's subject",
+    "of course there's a concern: opinion",
+    "we view them as a cooperative partner. They're a good, corporate citizen: opinion",
+    "I'm not -- I'm not denying or saying it: declined question",
+    "I don't have the luxury of confirming or denying conversations: declined question",
+    "The president said what he said based upon communications that he had with me: cause",
+    "the investigations into these companies are ongoing, they're not over: repeat of statement 1",
+    "We issued a joint statement saying what we could: repeat of statement 8",
+    "Nvidia is a good corporate citizen. They cooperate with us in all kinds of cases: opinion",
+    "brokers, many of whom we've charged, to lie and falsify records: repeat of statements 2 and 3"
+   ],
+   "status": "held",
+   "held_reason": "Statement 6: both reviewers rate it Partly matches, but Blanche's words 'Yes, that was -- that he admitted to' (spoken over crosstalk) do not appear in either of ABC's own YouTube caption tracks (full interview HwNOKkwNGk0, full broadcast DBI4F3XP03A near 15:03), so the video check is not done. Statements 2 and 3 (Partly matches) were confirmed on ABC's video. All 8 ratings agree.",
+   "checked": "2026-12-14",
+   "statements": [
+    {
+     "n": 1,
+     "kind": "claim",
+     "quote": "we have multiple, multiple investigations going, as I've been saying for several weeks now, into all kinds of companies that might be violating our export laws.",
+     "rating": "Matches the record",
+     "why": "The Justice and Commerce joint statement of Nov. 17, 2026 describes six separate semiconductor smuggling investigations with charges, plus the open Megaspeed investigation.",
+     "sources": [
+      {
+       "t": "Joint Statement from Department of Commerce and Department of Justice on Megaspeed Investigation",
+       "u": "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
+       "d": "2026-11-17"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 2,
+     "kind": "claim",
+     "quote": "we’ve charged 17 defendants in the last year and a half for violating our laws",
+     "rating": "Partly matches",
+     "why": "The Nov. 17, 2026 joint statement counts 17 defendants charged under the current administration, which began about 22 months before the interview, not in the last year and a half.",
+     "sources": [
+      {
+       "t": "Joint Statement from Department of Commerce and Department of Justice on Megaspeed Investigation",
+       "u": "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
+       "d": "2026-11-17"
+      }
+     ],
+     "video_checked": true,
+     "second": "Partly matches",
+     "agree": true
+    },
+    {
+     "n": 3,
+     "kind": "claim",
+     "quote": "they lied, they falsified records, they falsified photographs, claiming that they’re not, for example, sending these servers to China when, in fact, they are.",
+     "rating": "Partly matches",
+     "why": "Charging releases allege false documents and records and staged dummy servers shown to inspectors; no Justice Department record found alleging falsified photographs, and the charges are allegations not yet proven.",
+     "sources": [
+      {
+       "t": "Three Charged with Conspiring to Unlawfully Divert Cutting Edge U.S. Artificial Intelligence Technology to China",
+       "u": "https://www.justice.gov/opa/pr/three-charged-conspiring-unlawfully-divert-cutting-edge-us-artificial-intelligence",
+       "d": "2026-03-19"
+      },
+      {
+       "t": "California Man Arrested for Smuggling More Than $300 Million in Export-Controlled Computer Servers to China",
+       "u": "https://www.justice.gov/opa/pr/california-man-arrested-smuggling-more-300-million-export-controlled-computer-servers-china",
+       "d": "2026-10-01"
+      }
+     ],
+     "video_checked": true,
+     "second": "Partly matches",
+     "agree": true
+    },
+    {
+     "n": 4,
+     "kind": "claim",
+     "quote": "there are certain times when you have to report contacts with foreign entities, foreign individuals, when you’re filling out paperwork, when you’re filling out an SF-86 or something like this.",
+     "rating": "Matches the record",
+     "why": "Section 19 of the SF-86 form asks applicants to report close and/or continuing contact with foreign nationals within the last seven years.",
+     "sources": [
+      {
+       "t": "Standard Form 86, Questionnaire for National Security Positions (OPM)",
+       "u": "https://www.opm.gov/forms/pdf_fill/sf86",
+       "d": "2016-11"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 5,
+     "kind": "claim",
+     "quote": "if we had evidence of willful conduct by anybody, him or anybody else, we would move forward, which we do thousands of times a year in all kinds of cases.",
+     "rating": "Matches the record",
+     "why": "U.S. Attorneys' offices filed 63,954 criminal cases in fiscal year 2025, per the annual statistical report.",
+     "sources": [
+      {
+       "t": "United States Attorneys' Annual Statistical Report, Fiscal Year 2025",
+       "u": "https://justice.gov/usao/media/1443941/dl?inline=",
+       "d": "2025-09-30"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 6,
+     "kind": "claim",
+     "quote": "Yes, that was -- that he admitted to.",
+     "rating": "Partly matches",
+     "why": "The House committees' Dec. 4, 2026 release says Huang's sworn interview showed Alice Huang could have had access to his devices while in China, which is less than an admission that he left her alone with them.",
+     "sources": [
+      {
+       "t": "Chairmen Mast and Moolenaar Release Complete Transcript of Jensen Huang Transcribed Interview",
+       "u": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview",
+       "d": "2026-12-04"
+      }
+     ],
+     "video_checked": false,
+     "second": "Partly matches",
+     "agree": true
+    },
+    {
+     "n": 7,
+     "kind": "claim",
+     "quote": "the CIA director did not say that, oh, yes, she’s a spy.",
+     "rating": "Matches the record",
+     "why": "In his Dec. 5, 2026 remarks at the Reagan National Defense Forum, the CIA director called the matter a national security concern and did not call Alice Huang a spy.",
+     "sources": [
+      {
+       "t": "There is NO OFF SWITCH: John Ratcliffe on leading the CIA (Fox News video of his Reagan National Defense Forum remarks)",
+       "u": "https://www.youtube.com/watch?v=trOQXYYkxK8",
+       "d": "2026-12-05"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 8,
+     "kind": "claim",
+     "quote": "We issued a statement about the company that she worked with and the fact that they’ve been -- they’ve been blacklisted by Nvidia and that we have an investigation into them.",
+     "rating": "Matches the record",
+     "why": "The Nov. 17, 2026 joint statement says Nvidia put Megaspeed on its no-sell list in June 2025 and that the Justice Department leads the criminal investigation of Megaspeed.",
+     "sources": [
+      {
+       "t": "Joint Statement from Department of Commerce and Department of Justice on Megaspeed Investigation",
+       "u": "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
+       "d": "2026-11-17"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    }
+   ]
   }
  ],
  "roster": [
