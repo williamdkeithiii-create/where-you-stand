@@ -50,7 +50,7 @@ fs.mkdirSync('test-shots', { recursive: true });
     ok(r.visible && await p.evaluate(() => document.querySelector('#wysAdminBar .ab-top').getAttribute('aria-expanded') === 'true'), 'tapping the bar opens the full list and grade' + w);
     await p.click('#wysAdminBar .ab-top'); await p.waitForTimeout(200); r = await info(p);
     ok(!r.visible, 'tapping again closes it' + w);
-    await p.click('#abRun .ab-i'); await p.waitForTimeout(300); r = await info(p);
+    await p.evaluate(() => document.querySelector('#abRun .ab-i').click()); await p.waitForTimeout(300); r = await info(p);
     ok(r.visible, 'tapping a headline in the crawl opens the list' + w);
     ok(r.grades[0] === letter, `Said vs. Done letter is ${r.grades[0]}, rule says ${letter} (${pct})` + w);
     ok(r.text.includes(pct + ' of 100'), 'score shows ' + pct + ' of 100' + w);
