@@ -9,7 +9,9 @@ Writes only:
 Sources (all official, free; see data/admin.json and the agency notes):
   - Federal Register API, presidential documents (executive orders, proclamations, memoranda, notices ...). No key.
   - White House presidential actions RSS (same-day orders, proclamations, memoranda, nominations).
-  - White House briefings and statements RSS, only "Signed into Law" and "Vetoed" items.
+  - White House briefings and statements RSS: "Signed into Law" and "Vetoed" items, joint statements and declarations
+    with other countries, signed agreements, and readouts of the president's meetings (summits like the G20). Plain
+    statements, remarks and fact sheets are left out: they are what the White House says, not what it did.
   - Senate confirmed civilian nominations XML.
   - YouTube Data API (only when the YOUTUBE_API_KEY secret is set). Without a key no clips are pulled:
     YouTube's robots.txt does not allow automated reads of its public feeds.
@@ -121,6 +123,12 @@ def bills():
             k = 'signed_into_law'
         elif re.search(r'\bveto', t, re.I):
             k = 'veto'
+        elif re.search(r'\bjoint (statement|declaration|communiqu)|leaders.{0,3} declaration|\bdeclaration (of|on)\b', t, re.I):
+            k = 'joint_statement'
+        elif re.search(r'\b(agreement|memorandum of understanding|accord)\b', t, re.I) and not re.search(r'\bstatement (on|from)\b', t, re.I):
+            k = 'agreement'
+        elif re.search(r'^readout\b|\breadout of\b', t, re.I):
+            k = 'readout'
         else:
             continue
         out.append({'id': 'wh:' + it['link'], 'kind': LABELS[k], 'n': '', 't': t, 'u': it['link'],
@@ -287,7 +295,7 @@ def main():
     cut = z(NOW - timedelta(days=KEEP_DAYS))
     got, status, pres = {}, {}, None
     for name, fn in [('Federal Register', fed_register), ('White House actions', white_house),
-                     ('Bills signed and vetoes', bills), ('Senate confirmations', senate)]:
+                     ('Bills, summits and agreements', bills), ('Senate confirmations', senate)]:
         try:
             r = fn()
             if name == 'Federal Register':
