@@ -395,7 +395,44 @@
      "agree": true
     },
     {
+     "kind": "claim",
+     "quote": "They've had important investigations.",
+     "rating": "Matches the record",
+     "why": "BIS penalty releases from February and June 2026 say the cases were investigated by its Office of Export Enforcement; 'important' is not graded.",
+     "sources": [
+      {
+       "t": "BIS press release: Applied Materials to Pay $252 Million Penalty to BIS",
+       "u": "https://www.bis.gov/press-release/applied-materials-pay-252-million-penalty-bis-illegally-exporting-semiconductor-manufacturing-equipment",
+       "d": "2026-02-12"
+      },
+      {
+       "t": "BIS press release: Robert Bosch GmbH (Bosch) To Pay $36 Million Penalty to BIS",
+       "u": "https://www.bis.gov/press-release/robert-bosch-gmbh-bosch-pay-36-million-penalty-bis-violations-pertaining-shipments-huawei",
+       "d": "2026-06-17"
+      }
+     ],
      "n": 3,
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "kind": "claim",
+     "quote": "Remember the first Trump administration actually pioneered these types of export controls to make sure that if there were products that were controlled in third countries, that they couldn't go to China wouldn't go into the wrong hands.",
+     "rating": "Matches the record",
+     "why": "In May and August 2020 Commerce used the foreign-produced direct product rule to control foreign-made items bound for listed entities such as Huawei; the rule itself was older, so 'pioneered' is a judgment and is not graded.",
+     "sources": [
+      {
+       "t": "Federal Register search: 2020 BIS rules on the foreign-produced direct product rule and Huawei (docs. 2020-10856, 2020-18213)",
+       "u": "https://www.federalregister.gov/api/v1/documents.json?conditions[agencies][]=industry-and-security-bureau&conditions[term]=%22foreign-produced%20direct%20product%22%20Huawei&conditions[publication_date][gte]=2020-01-01&conditions[publication_date][lte]=2020-12-31&order=oldest",
+       "d": "2020-08-20"
+      }
+     ],
+     "n": 4,
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 5,
      "quote": "The Biden people kept what they did and really in the in the last minute, in January 2025, put out a proposed rule",
      "kind": "claim",
      "rating": "Partly matches",
@@ -413,7 +450,7 @@
      "video_note": "Exact words confirmed in ABC News full broadcast on its own YouTube channel (w0Kn0v8vZ2I), Greer segment 26:30-33:59."
     },
     {
-     "n": 4,
+     "n": 6,
      "quote": "now the Commerce Department has replaced it",
      "kind": "claim",
      "rating": "Matches the record",
@@ -434,7 +471,7 @@
      "agree": true
     },
     {
-     "n": 5,
+     "n": 7,
      "kind": "claim",
      "quote": "we've gone ahead with these rules with respect to smuggling and remote access for the crown jewels of our A.I. stack.",
      "rating": "Matches the record",
@@ -450,41 +487,39 @@
      "agree": true
     },
     {
-     "n": 6,
+     "n": 8,
      "quote": "We're in a manufacturing expansion for the past 11 months.",
      "kind": "claim",
      "rating": "Matches the record",
-     "why": "The ISM Manufacturing PMI for November 2026 was 55.4 percent, its 11th straight month of growth (ISM publishes this index; no government agency does).",
+     "why": "ISM's November 2026 report puts the Manufacturing PMI at 55.4 percent, the 11th straight month of expansion (ISM publishes this index; no government agency does).",
      "sources": [
       {
-       "t": "ISM PMI Reports Roundup: November 2026 Manufacturing",
-       "u": "https://www.ismworld.org/supply-management-news-and-reports/news-publications/inside-supply-management-magazine/blog/2026/2026-12/ism-pmi-reports-roundup-november-2026-manufacturing/",
+       "t": "ISM, Manufacturing PMI Report, November 2026 (PDF)",
+       "u": "https://www.ismworld.org/globalassets/pub/research-and-surveys/rob/pmi/turk202611pmi.pdf",
        "d": "2026-12-01"
       }
      ],
      "second": "Matches the record",
-     "agree": false,
-     "second_note": "Second reviewer could not open the publisher's own release this run (ISM login page / BLS refused download); rating to be confirmed."
+     "agree": true
     },
     {
-     "n": 7,
+     "n": 9,
      "quote": "We've gained 117,000 manufacturing jobs.",
      "kind": "claim",
      "rating": "Matches the record",
      "why": "BLS reports manufacturing employment has increased by 117,000 since a recent low in December 2025.",
      "sources": [
       {
-       "t": "BLS, The Employment Situation, November 2026",
-       "u": "https://www.bls.gov/news.release/archives/empsit_12042026.htm?dec4=1",
+       "t": "BLS, The Employment Situation, November 2026 (USDL-26-1747, as posted by the Labor Department)",
+       "u": "https://www.dol.gov/newsroom/economicdata/empsit_12042026.pdf",
        "d": "2026-12-04"
       }
      ],
      "second": "Matches the record",
-     "agree": false,
-     "second_note": "Second reviewer could not open the publisher's own release this run (ISM login page / BLS refused download); rating to be confirmed."
+     "agree": true
     },
     {
-     "n": 8,
+     "n": 10,
      "quote": "We've cut down our agricultural goods deficit.",
      "kind": "claim",
      "rating": "Matches the record",
@@ -500,7 +535,7 @@
      "agree": true
     },
     {
-     "n": 9,
+     "n": 11,
      "quote": "We're now in good surplus as of the month of October.",
      "kind": "claim",
      "rating": "Matches the record",
@@ -521,7 +556,7 @@
      "agree": true
     },
     {
-     "n": 10,
+     "n": 12,
      "kind": "claim",
      "quote": "We have some sectoral tariffs that have helped reshore auto steel jobs.",
      "rating": "Matches the record",
@@ -537,7 +572,7 @@
      "agree": true
     },
     {
-     "n": 11,
+     "n": 13,
      "kind": "claim",
      "quote": "And we have some tariffs on countries that again are targeted",
      "rating": "Matches the record",
@@ -553,7 +588,7 @@
      "agree": true
     },
     {
-     "n": 12,
+     "n": 14,
      "quote": "That's why we're seeing GDP at 4.3 percent.",
      "kind": "claim",
      "rating": "Matches the record",
@@ -569,7 +604,7 @@
      "agree": true
     },
     {
-     "n": 13,
+     "n": 15,
      "kind": "claim",
      "quote": "And we have made modifications already in the tariff program.",
      "rating": "Matches the record",
@@ -585,7 +620,7 @@
      "agree": true
     },
     {
-     "n": 14,
+     "n": 16,
      "quote": "So, for a few months we had tariffs, including on some of these items.",
      "kind": "claim",
      "rating": "Matches the record",
@@ -606,7 +641,7 @@
      "agree": true
     },
     {
-     "n": 15,
+     "n": 17,
      "kind": "claim",
      "quote": "And now we have deals with those countries where we get coffee and bananas. Ecuador, Indonesia, Malaysia, places like that.",
      "rating": "Matches the record",
@@ -632,7 +667,7 @@
      "agree": true
     },
     {
-     "n": 16,
+     "n": 18,
      "quote": "So, we took the tariffs off of those countries in connection with those deals.",
      "kind": "claim",
      "rating": "Partly matches",
@@ -665,7 +700,43 @@
      "video_note": "Exact words confirmed in ABC News full broadcast on its own YouTube channel (w0Kn0v8vZ2I), Greer segment 26:30-33:59."
     },
     {
-     "n": 17,
+     "kind": "claim",
+     "quote": "So, we don't have tariffs on those products.",
+     "rating": "Matches the record",
+     "why": "On the interview date the normal U.S. rate on green coffee and bananas is free, the July 2026 Section 301 tariffs exempt both, and the February 2026 surcharge ended July 24, 2026.",
+     "sources": [
+      {
+       "t": "USITC Harmonized Tariff Schedule: 0901.11.00 (coffee, not roasted, not decaffeinated)",
+       "u": "https://hts.usitc.gov/reststop/search?keyword=0901.11.00",
+       "d": "2026-12-14"
+      },
+      {
+       "t": "USITC Harmonized Tariff Schedule: 0803.90.00 (bananas)",
+       "u": "https://hts.usitc.gov/reststop/search?keyword=0803.90.00",
+       "d": "2026-12-14"
+      },
+      {
+       "t": "CBP: Section 301 Forced Labor HTS List (exemptions under heading 9903.05.86)",
+       "u": "https://content.govdelivery.com/attachments/USDHSCBP/2026/07/23/file_attachments/3723786/Forced%20Labor%20HTS%20LIST.pdf",
+       "d": "2026-07-23"
+      },
+      {
+       "t": "Federal Register 2026-15181: Notice of Actions in Section 301 Investigations ... Forced Labor",
+       "u": "https://www.federalregister.gov/api/v1/documents/2026-15181.json",
+       "d": "2026-07-28"
+      },
+      {
+       "t": "Federal Register 2026-03824: Imposing a Temporary Import Surcharge (150 days from Feb. 24, 2026)",
+       "u": "https://www.govinfo.gov/content/pkg/FR-2026-02-25/pdf/2026-03824.pdf",
+       "d": "2026-02-25"
+      }
+     ],
+     "n": 19,
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 20,
      "quote": "They moved their tariffs on our goods to zero percent.",
      "kind": "claim",
      "rating": "Partly matches",
@@ -693,7 +764,7 @@
      "video_note": "Exact words confirmed in ABC News full broadcast on its own YouTube channel (w0Kn0v8vZ2I), Greer segment 26:30-33:59."
     },
     {
-     "n": 18,
+     "n": 21,
      "kind": "claim",
      "quote": "They open their markets to our agricultural goods.",
      "rating": "Matches the record",
@@ -719,7 +790,7 @@
      "agree": true
     },
     {
-     "n": 19,
+     "n": 22,
      "kind": "claim",
      "quote": "Where we've seen Canada allowing a lot of that into their economy.",
      "rating": "Matches the record",
@@ -735,16 +806,13 @@
      "agree": true
     }
    ],
-   "skipped_count": 21,
-   "status": "held",
-   "held_reason": "Not yet published: (1) the line 'So we don't have tariffs on those products' (said between statements 16 and 17) still needs grading; (2) the second reviewer could not open ISM's own release for statement 6 or read the BLS sentence directly for statement 7; (3) the second reviewer proposed grading two skipped lines (investigations; 'pioneered'). Statements 9 and 16 are now settled and the video check is done for 3, 16 and 17.",
+   "skipped_count": 19,
+   "status": "published",
    "skipped": [
     "I'm not going to get ahead of Secretary Lutnick: declined question",
     "they could have shut down indirect or remote access or smuggling: what others could have done, not a record fact",
     "the idea that somehow there were these white knights is just crazy to me: opinion",
     "The Commerce Department has been focused on enforcement: unmeasurable",
-    "They've had important investigations: 'important' is an opinion and no investigation is named (second reviewer suggested grading; open)",
-    "the first Trump administration actually pioneered these types of export controls: 'pioneered' is a judgment (second reviewer suggested grading against the 2020 rules; open)",
     "The rule didn't make a lot of sense: opinion",
     "rules that favor our allies ... strong controls ... closed that loophole: judgment and effect words; the rule itself is graded once in statements 4 and 5",
     "China always likes to retaliate: opinion about another country",

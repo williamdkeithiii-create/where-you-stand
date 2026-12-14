@@ -17,8 +17,8 @@
    "who": [
     "Jamieson Greer"
    ],
-   "status": "held",
-   "note": "Greer graded (19 statements); held: one line still to grade and two sources the second reviewer could not open."
+   "status": "graded",
+   "note": "Greer published: 22 statements, both checks agree. Raskin and Raimondo segments not yet checked (Raimondo holds no current office)."
   },
   {
    "id": "iv:https://abcnews.com/Politics/week-transcript-12-6-26-attorney-general-todd/story?id=138693803",
@@ -31,7 +31,8 @@
     "John Moolenaar",
     "Gregory Meeks"
    ],
-   "status": "to be checked"
+   "status": "to be checked",
+   "note": "Lead for Blanche on ABC: his ABC This Week appearance is Dec. 6 (the Dec. 13 episode had Raskin, Raimondo and Greer). Key claim 'charged 17 defendants in the last year and a half' needs a count from DOJ releases."
   },
   {
    "id": "iv:https://abcnews.com/Politics/week-transcript-11-29-26-rep-michael-mccaul/story?id=138503638",
@@ -42,7 +43,8 @@
    "who": [
     "Michael McCaul"
    ],
-   "status": "to be checked"
+   "status": "to be checked",
+   "note": null
   },
   {
    "id": "iv:https://abcnews.com/Politics/week-transcript-11-22-26-director-national-intelligence/story?id=138345755",
@@ -53,7 +55,37 @@
    "who": [
     "Jay Clayton"
    ],
-   "status": "to be checked"
+   "status": "to be checked",
+   "note": null
+  },
+  {
+   "id": "iv:https://www.cbsnews.com/news/face-the-nation-full-transcript-12-06-2026/",
+   "t": "Full transcript of Face the Nation with Margaret Brennan, Dec. 6, 2026",
+   "u": "https://www.cbsnews.com/news/face-the-nation-full-transcript-12-06-2026/",
+   "d": "2026-12-06",
+   "outlet": "CBS News",
+   "who": [
+    "Todd Blanche",
+    "Mark Warner",
+    "Brian Fitzpatrick",
+    "Michael McCaul",
+    "Don Bacon",
+    "Mike Turner"
+   ],
+   "status": "to be checked",
+   "note": "Blanche segment found; same 17-charged claim as ABC Dec. 6."
+  },
+  {
+   "id": "iv:https://abcnews.com/video/136797043/",
+   "t": "ABC News video 136797043 (lead)",
+   "u": "https://abcnews.com/video/136797043/",
+   "d": "2026-12-13",
+   "outlet": "ABC News",
+   "who": [
+    "Todd Blanche"
+   ],
+   "status": "not a full interview",
+   "note": "Single video page, not a transcript; could not be opened this run. The Dec. 13 This Week transcript does not include Blanche."
   }
  ]
 }
