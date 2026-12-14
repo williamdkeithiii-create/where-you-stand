@@ -4722,7 +4722,7 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
     +'#wysAdminBar .cg-tm:hover .cg-tr2,#wysAdminBar .cg-tm:focus-within .cg-tr2,#wysAdminBar .cg-tm.ab-held .cg-tr2{animation-play-state:paused}#wysAdminBar .cg-tm.ab-held{overflow-x:auto;-webkit-overflow-scrolling:touch}'
     +'#wysAdminBar .ab-s{font-style:normal;font-size:10.5px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;border-radius:4px;padding:1px 5px;align-self:center;background:var(--line2);color:var(--ink)}#wysAdminBar .ab-s.said{background:transparent;border:1px dashed var(--muted);color:var(--muted)}'
    +'#wysAdminBar .ab-v.mt{background:transparent;color:var(--accent);border:1px solid var(--accent)}#wysAdminBar .ab-fo,#wysAdminBar .ab-al button{font:inherit;font-size:12.5px;font-weight:700;border-radius:999px;padding:4px 10px;border:1px solid var(--accent);background:transparent;color:var(--accent);cursor:pointer}#wysAdminBar .ab-fo[aria-pressed=true]{background:var(--accent);color:var(--accent-ink,#06231A)}'
-   +'#wysAdminBar .ab-bell b{display:inline-block;min-width:16px;margin-left:4px;border-radius:999px;background:var(--you,#F5C542);color:#1b1400;font-size:11px;padding:0 4px}#wysAdminBar .ab-ev{border-color:var(--you,#F5C542)!important;color:var(--you,#F5C542)!important}#wysAdminBar .ab-al ul{margin:6px 0;padding-left:18px}#wysAdminBar .ab-al li{margin:3px 0}'
+   +'#wysAdminBar .ab-bell b{display:inline-block;min-width:16px;margin-left:4px;border-radius:999px;background:var(--you,#F5C542);color:#1b1400;font-size:11px;padding:0 4px}#wysAdminBar .ab-ev{border-color:var(--you,#F5C542)!important;color:var(--you,#F5C542)!important}.ab-lock{border:1px dashed var(--line2,#2a3340);border-radius:12px;padding:12px}.ab-try{font:inherit;font-size:13px;font-weight:800;border:0;border-radius:999px;background:var(--accent);color:var(--accent-ink,#06140e);padding:8px 16px;cursor:pointer}.ab-leave{font:inherit;font-size:12px;border:0;background:transparent;color:var(--muted);text-decoration:underline;cursor:pointer;padding:0}.ab-hs{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}.ab-hs input,.ab-hs select{font:inherit;font-size:14px;min-height:36px;border-radius:10px;border:1px solid var(--line2,#2a3340);background:var(--bg);color:var(--ink);padding:4px 10px}.ab-hs input{flex:1 1 180px}.ab-hl{list-style:none;padding:0;margin:6px 0}.ab-hl li{padding:8px 0;border-top:1px solid var(--line,#1c232d);overflow-wrap:anywhere}.ab-hr{font-size:12px;font-weight:800}.ab-iss{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}#wysAdminBar .ab-al ul{margin:6px 0;padding-left:18px}#wysAdminBar .ab-al li{margin:3px 0}'
    +'#wysAdminBar .ab-v{font-style:normal;font-size:10.5px;font-weight:800;border-radius:999px;padding:1px 7px;align-self:center;white-space:nowrap}#wysAdminBar .ab-v.ok{background:var(--accent);color:var(--accent-ink,#06231A)}#wysAdminBar .ab-v.chk{background:transparent;color:var(--you,#b7791f);border:1px solid var(--you,#b7791f)}#wysAdminBar .ab-v.no{background:transparent;color:var(--muted);border:1px solid var(--line2)}'
     +'#wysAdminBar .ab-i.on{outline:2px solid var(--accent,#2fe0a0);outline-offset:1px}#wysAdminBar .ab-ig{font-style:normal;font-weight:900;font-size:11px;color:#fff;border-radius:999px;padding:1px 7px;align-self:center}'
     +'#wysAdminBar .ab-card{margin:4px 12px 10px;padding:12px 14px;border-radius:14px;background:#fff;color:#14181f;border:1px solid #e6e2d8;box-shadow:0 10px 24px rgba(20,24,31,.12);max-height:50vh;overflow:auto}#wysAdminBar .ab-card[hidden]{display:none}'
@@ -4802,6 +4802,7 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
     var day=86400000, now=Date.now(), W=(A.pledge_rule&&A.pledge_rule.window)||{first_check_days:3};
     (A.pledges||[]).forEach(function(p){ if(p.who&&!F['who:'+p.who]) return; if(p.rating&&p.rating!=='Too soon to grade') return;
       if(!p.d||now-Date.parse(p.d)<W.first_check_days*day||p.done_found) return; out.push({id:'pl:'+(p.id||p.said),k:'Said, not done yet',t:(p.name?p.name+': ':'')+p.said,u:p.u,d:p.d}); });
+    try{ issueHits().forEach(function(x){ out.push(x); }); }catch(_){}
     out.sort(function(x,y){ return String(y.d).localeCompare(String(x.d)); }); ABAL=out;
     var fresh=out.filter(function(x){ return !seen[x.id]; });
     var bn=document.getElementById('abBn'); if(bn){ bn.hidden=!fresh.length; bn.textContent=fresh.length; }
@@ -4935,7 +4936,9 @@ var VT={ok:'✓ Verified',mt:'Matched: 2 sources',chk:'Being checked',no:'Not ch
     try{ h+=cabinetSec(); }catch(_){ h+='<p class="tn-note">Department heads could not load.</p>'; }
     try{ h+=interviews(); }catch(_){}
     try{ h+=moments(); }catch(_){}
+    try{ h+='<div id="abPaid">'+paidSec()+'</div>'; }catch(_){}
     box.innerHTML=h;
+    try{ loadHist(); }catch(_){}
     try{ barRender(); }catch(_){}
   }
   box.addEventListener('click',function(ev){
@@ -4944,6 +4947,48 @@ var VT={ok:'✓ Verified',mt:'Matched: 2 sources',chk:'Being checked',no:'Not ch
     if(navigator.share){ navigator.share({title:b.getAttribute('data-t'),text:text,url:page}).catch(function(){}); }
     else if(navigator.clipboard){ navigator.clipboard.writeText(text+' '+page).then(function(){ b.textContent='Link copied'; }); }
   });
+  /* Paid side, TEST VERSION ONLY (Will, Dec 14, 2026): statement history and issue alerts behind a test gate.
+     No account, no payment: "Try the test version" sets a flag on this device. Grades, the ticker and basic alerts stay free. */
+  var PC={LOCK_TITLE:'Statement history and issue alerts',LOCK_BODY:'Search every past statement with its Said vs. Done result, and get alerts on the issues you pick. Grades, the ticker and basic follow alerts stay free for everyone.',PRICE_LINE:'$4.99 a month at launch. This test version charges nothing.',TRY_BUTTON:'Try the test version',HISTORY_TITLE:'Statement history',HISTORY_HINT:'Search past statements',HISTORY_EMPTY:'No statements match that search. Try another word.',HISTORY_NOTE:'Statements not tied to a promise are not graded. Each is matched against official sources only. News and opinion never count.',ISSUES_TITLE:'Issue alerts',ISSUES_HINT:'Pick your issues. Get an alert when an official you follow, or the administration, says or does something on them.',TEST_NOTE:'This is the test version. Nothing is charged.'};
+  var ISSUES=[['Housing','housing|rent|rental|mortgage|homeless\\w*|HUD|home ?buyers?|homeowners?'],['Health care','health|medicare|medicaid|drugs?|hospitals?|vaccines?|FDA|patients?|insurance'],['Jobs and prices','jobs?|wages?|inflation|prices?|tariffs?|employment|workers?|labor|economy|economic|cost of living|trade'],['Immigration','immigration|immigrants?|border|asylum|deport\\w*|visas?|aliens?|migrants?|citizenship'],['Energy and environment','energy|oil|natural gas|coal|electric\\w*|grid|climate|EPA|emissions|nuclear|water|environment\\w*'],['Veterans','[Vv]eterans?|VA'],['Education','education|schools?|students?|colleges?|teachers?|universit\\w+'],['Public safety','crimes?|criminal|police|fentanyl|gangs?|sentenced|indicted|terror\\w*|ransomware|trafficking'],['Taxes and spending','tax\\w*|budget|spending|deficit|debt|appropriations?|IRS'],['Elections and voting','elections?|voting|voters?|ballots?']];
+  var IRX=ISSUES.map(function(x){ return new RegExp('\\b('+x[1]+')\\b',x[0]==='Veterans'?'':'i'); });
+  function member(){ try{ return localStorage.getItem('wysMember')==='test'; }catch(_){ return false; } }
+  function myIssues(){ try{ return JSON.parse(localStorage.getItem('wysIssues')||'[]')||[]; }catch(_){ return []; } }
+  var H=null, HQ='', HW='';
+  function histRows(){ var out=[], HN={}; (A.heads||[]).forEach(function(h){ HN[h.slug]=h; });
+    function pr(who,name,src,p){ out.push({k:'promise',who:who,name:name,t:p.said,q:p.quote,r:p.rating||'Not checked yet',d:p.d||src.d||'',u:src.u||'',done:p.done||[]}); }
+    try{ (A.president.promises||[]).forEach(function(p){ pr('president',A.president.name,{u:p.u||(p.source||{}).u,d:p.d},p); }); }catch(_){}
+    (A.heads||[]).forEach(function(h){ (h.promises||[]).forEach(function(p){ pr(h.slug,h.name,h.said_source||{},p); }); });
+    ((H&&H.items)||[]).forEach(function(i){ var w=(i.who||[]).filter(function(x){ return HN[x]; }); out.push({k:i.side==='said'?'said':'done',who:w[0]||'admin',name:w.length?HN[w[0]].name:(i.src||'The administration'),t:i.t,r:i.side==='said'?(i.matched?'Matched in 2 official sources':'Not checked yet'):((i.related||i.head_related)?'Being checked':'Official action'),d:i.d,u:i.u,kind:i.kind}); });
+    return out; }
+  function rCol(r){ return r==='Kept'||r==='Blocked'?'var(--accent)':r==='Partly kept'||r==='Being checked'?'var(--you,#F5C542)':r==='Broken'||r==='No action found'?'#ff6b6b':'var(--muted)'; }
+  function histList(){ var q=HQ.trim().toLowerCase(), L=histRows().filter(function(x){ return (!HW||x.who===HW)&&(!q||(x.t+' '+(x.q||'')+' '+x.name+' '+(x.kind||'')).toLowerCase().indexOf(q)>=0); });
+    L.sort(function(a2,b2){ return String(b2.d).localeCompare(String(a2.d)); });
+    if(!L.length) return '<p class="tn-note">'+e(PC.HISTORY_EMPTY)+'</p>';
+    return '<p class="tn-note">'+L.length+' found'+(L.length>60?', showing the newest 60':'')+'</p><ul class="ab-hl">'+L.slice(0,60).map(function(x){ return '<li><span class="ab-hr" style="color:'+rCol(x.r)+'">'+e(x.r)+'</span> <strong>'+e(x.name)+'</strong> · '+(x.k==='promise'?'Promised':x.k==='said'?'Said':'Done')+(x.d?' · '+e(when(x.d)):'')+'<br>'+(x.u?a(x.u,x.t):e(x.t))+(x.q?'<br><span class="tn-note">“'+e(x.q)+'”</span>':'')+((x.done||[]).length?'<br><span class="tn-note">Done: '+x.done.map(function(d){ return a(d.u,d.t); }).join(' · ')+'</span>':'')+'</li>'; }).join('')+'</ul>'; }
+  function issueHits(){ var mine=myIssues(); if(!mine.length||!member()) return []; var F=follows(), fol=Object.keys(F).filter(function(k){ return k.indexOf('who:')===0; }).map(function(k){ return k.slice(4); });
+    var since=Date.now()-14*86400000, out=[], ids={};
+    (((T&&T.items)||[]).concat((H&&H.items)||[])).forEach(function(i){ if(ids[i.id]||Date.parse(i.d)<since) return; var w=i.who||[];
+      if(w.length&&fol.length&&!w.some(function(x){ return fol.indexOf(x)>=0; })&&i.src!=='The White House') return;
+      ISSUES.forEach(function(s,n){ if(mine.indexOf(s[0])<0||ids[i.id]) return; if(IRX[n].test(i.t)){ ids[i.id]=1; out.push({id:'is:'+i.id,k:s[0]+' · '+(i.side==='said'?'Said':'Done'),t:i.t,u:i.u,d:i.d}); } }); });
+    return out; }
+  function paidSec(){
+    if(!member()) return '<div class="tn-i ab-lock" data-paid="lock"><p class="tn-n">'+e(PC.LOCK_TITLE)+'</p><p class="tn-note">'+e(PC.LOCK_BODY)+'</p><p><strong>'+e(PC.PRICE_LINE)+'</strong></p><button type="button" class="ab-try" id="abTry">'+e(PC.TRY_BUTTON)+'</button></div>';
+    var opts='<option value="">Everyone</option>'+(A.president?'<option value="president">'+e(A.president.name)+'</option>':'')+(A.heads||[]).map(function(h){ return '<option value="'+e(h.slug)+'"'+(HW===h.slug?' selected':'')+'>'+e(h.name)+'</option>'; }).join('');
+    var mine=myIssues(), hits=issueHits();
+    return '<div class="tn-i" data-paid="history"><p class="tn-n">'+e(PC.HISTORY_TITLE)+'</p><p class="tn-note">'+e(PC.TEST_NOTE)+' <button type="button" class="ab-leave" id="abLeave">Leave the test version</button></p>'
+      +'<div class="ab-hs"><input type="search" id="abHq" placeholder="'+e(PC.HISTORY_HINT)+'" aria-label="'+e(PC.HISTORY_HINT)+'" value="'+e(HQ)+'"><select id="abHw" aria-label="Official">'+opts+'</select></div>'
+      +'<div id="abHres">'+(H?histList():'<p class="tn-note">Loading the history…</p>')+'</div><p class="tn-note">'+e(PC.HISTORY_NOTE)+(H&&H.since?' The history goes back to '+e(when(H.since))+' and grows every hour.':'')+'</p></div>'
+      +'<div class="tn-i" data-paid="issues"><p class="tn-n">'+e(PC.ISSUES_TITLE)+'</p><p class="tn-note">'+e(PC.ISSUES_HINT)+'</p><div class="ab-iss">'+ISSUES.map(function(s){ var on=mine.indexOf(s[0])>=0; return '<button type="button" class="ab-f ab-is" data-is="'+e(s[0])+'" aria-pressed="'+on+'">'+e(s[0])+'</button>'; }).join('')+'</div>'
+      +(mine.length?(hits.length?'<ul class="ab-hl">'+hits.slice(0,20).map(function(x){ return '<li><strong>'+e(x.k)+':</strong> '+a(x.u,x.t)+' <span class="tn-note">'+e(when(x.d))+'</span></li>'; }).join('')+'</ul>':'<p class="tn-note">Nothing on these issues in the last 14 days.</p>'):'')+'</div>'; }
+  function paidRender(){ var el=document.getElementById('abPaid'); if(el) el.innerHTML=paidSec(); }
+  function loadHist(){ if(H||!member()) return; load('data/admin_history.json').then(function(h){ H=h||{items:[]}; paidRender(); alerts(); }); }
+  box.addEventListener('click',function(ev){ var t=ev.target.closest?ev.target:null; if(!t) return;
+    if(t.closest('#abTry')){ try{ localStorage.setItem('wysMember','test'); }catch(_){} paidRender(); loadHist(); return; }
+    if(t.closest('#abLeave')){ try{ localStorage.removeItem('wysMember'); }catch(_){} paidRender(); alerts(); return; }
+    var is=t.closest('.ab-is'); if(is){ var m=myIssues(), k=is.dataset.is, n=m.indexOf(k); if(n>=0) m.splice(n,1); else m.push(k); try{ localStorage.setItem('wysIssues',JSON.stringify(m)); }catch(_){} paidRender(); alerts(); return; } });
+  box.addEventListener('input',function(ev){ if(ev.target.id==='abHq'){ HQ=ev.target.value; document.getElementById('abHres').innerHTML=histList(); } });
+  box.addEventListener('change',function(ev){ if(ev.target.id==='abHw'){ HW=ev.target.value; document.getElementById('abHres').innerHTML=histList(); } });
   function load(u){ return fetch(u,{cache:'no-cache'}).then(function(r){ return r.ok?r.json():null; },function(){ return null; }); }
   try{ Promise.all([load('data/admin.json'),load('data/admin_ticker.json'),load('data/admin_moments.json')]).then(function(r){ A=r[0]; T=r[1]; M=r[2];
     if(!A||!A.president){ box.innerHTML='<p class="tn-note">This section could not load. Try again in a minute.</p>'; document.getElementById('abRun').innerHTML='<span class="note" style="padding:8px">The administration could not load. Try again in a minute.</span>'; document.getElementById('abTm').classList.add('still'); document.getElementById('abG').textContent='–'; return; } render(); }); }catch(_){}

@@ -525,7 +525,21 @@ def main():
         assert not (GRADE_KEYS & set(q)), 'queue row carries a grade field'
     queue = {'updated': z(NOW), 'people': npeople, 'feeds': qs, 'items': qi[:300]}
 
-    for f, obj in [('admin_ticker.json', ticker), ('admin_moments.json', moments), ('admin_queue.json', queue)]:
+    # Statement history (paid side, test version): everything the ticker ever showed, kept past the 45-day window.
+    # Same fields as the ticker; never a grade field. Said items stay Said; only promises carry a Said vs. Done result.
+    hist_p = P('data', 'admin_history.json')
+    old_h = json.load(open(hist_p)) if os.path.exists(hist_p) else {'items': []}
+    hk = ('id', 't', 'u', 'd', 'kind', 'side', 'src', 'feed', 'who', 'event', 'matched', 'related', 'head_related')
+    seen_h, hist = set(), []
+    for i in items + old_h.get('items', []):
+        if i['id'] in seen_h or not i.get('u', '').startswith('https://'):
+            continue
+        seen_h.add(i['id']); hist.append({k: i[k] for k in hk if i.get(k)})
+    hist.sort(key=lambda i: i['d'], reverse=True)
+    assert not any(GRADE_KEYS & set(i) for i in hist), 'history row carries a grade field'
+    history = {'updated': z(NOW), 'since': (hist[-1]['d'] if hist else z(NOW)), 'items': hist[:8000]}
+
+    for f, obj in [('admin_ticker.json', ticker), ('admin_moments.json', moments), ('admin_queue.json', queue), ('admin_history.json', history)]:
         tmp = P('data', f + '.tmp')
         json.dump(obj, open(tmp, 'w'), indent=1, ensure_ascii=False)
         os.replace(tmp, P('data', f))

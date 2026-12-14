@@ -1,5 +1,5 @@
 {
- "ran": "2026-12-14T22:54:20Z",
+ "ran": "2026-12-14T23:08:59Z",
  "event": "G20 Leaders' Summit, Miami",
  "score": "15 of 17",
  "checks": [
@@ -16,7 +16,7 @@
   {
    "check": "newest White House item is under 24 hours old",
    "pass": true,
-   "detail": "2.0 h"
+   "detail": "2.2 h"
   },
   {
    "check": "every feed answered or kept its last good items",
@@ -51,7 +51,7 @@
   {
    "check": "department statements are coming in",
    "pass": true,
-   "detail": "42 from 5 departments"
+   "detail": "43 from 5 departments"
   },
   {
    "check": "department actions (Federal Register) are coming in",
