@@ -57,6 +57,12 @@ jobs:
         timeout-minutes: 3
         continue-on-error: true
         run: python3 -I scripts/build_app_home.py . || echo "app file step failed"
+      - name: The administration (official actions from the Federal Register, White House and Senate; clips when YOUTUBE_API_KEY is set; refuses to save a file that fails its checks)
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        timeout-minutes: 4
+        continue-on-error: true
+        run: python3 -I scripts/admin_refresh.py .
       - name: Save changes
         if: always()
         run: |
