@@ -50,7 +50,8 @@
    "office": [
     "U.S. Senator, AZ"
    ],
-   "status": "to be checked"
+   "status": "not a full interview",
+   "note": "News video about a court ruling, not an interview."
   },
   {
    "id": "iv:https://www.cbsnews.com/news/jim-himes-marco-rubio-subpoena-jensen-huang-memo/",
@@ -64,7 +65,8 @@
    "office": [
     "Secretary of State (also serving as National Security Adviser)"
    ],
-   "status": "to be checked"
+   "status": "not a full interview",
+   "note": "News story about Himes's Face the Nation interview; the full Dec. 13 transcript is in the queue."
   },
   {
    "id": "iv:https://www.cbsnews.com/video/rep-dan-crenshaw-says-i-like-this-administrations-foreign-policy/",
@@ -78,7 +80,8 @@
    "office": [
     "U.S. Representative, TX"
    ],
-   "status": "to be checked"
+   "status": "not a full interview",
+   "note": "Clip; the full transcript is in the queue."
   },
   {
    "id": "iv:https://www.cbsnews.com/video/sen-duckworth-says-a-deal-can-be-made-to-bar-pentagon-funding-for-offensive-operations-in-iran/",
@@ -92,7 +95,8 @@
    "office": [
     "U.S. Senator, IL"
    ],
-   "status": "to be checked"
+   "status": "not a full interview",
+   "note": "Clip; the full transcript is in the queue."
   },
   {
    "id": "iv:https://www.cbsnews.com/video/rep-himes-says-democrats-will-subpoena-marco-rubio-if-necessary-for-memo-on-jensen-huang/",
@@ -108,7 +112,8 @@
     "Secretary of State (also serving as National Security Adviser)",
     "U.S. Representative, CT"
    ],
-   "status": "to be checked"
+   "status": "not a full interview",
+   "note": "Clip; the full Dec. 13 transcript is in the queue."
   },
   {
    "id": "iv:https://www.nbcnews.com/politics/congress/john-kennedy-trump-administration-officials-testify-nvidia-chips-rcna614201",
@@ -126,7 +131,8 @@
     "Secretary of Health and Human Services",
     "U.S. Senator, LA"
    ],
-   "status": "to be checked"
+   "status": "not a full interview",
+   "note": "News story about an interview; use the full Meet the Press transcript."
   },
   {
    "id": "iv:https://abcnews.com/Politics/week-transcript-12-13-26-rep-jamie-raskin/story?id=138876731",
@@ -178,7 +184,8 @@
    "office": [
     "President"
    ],
-   "status": "to be checked"
+   "status": "not a full interview",
+   "note": "News story, not a full interview."
   },
   {
    "id": "iv:https://www.nbcnews.com/politics/congress/appeals-court-hegseth-retaliate-mark-kelly-video-troops-illegal-orders-rcna614075",
@@ -194,7 +201,8 @@
     "Secretary of Defense (secondary title: Secretary of War)",
     "U.S. Senator, AZ"
    ],
-   "status": "to be checked"
+   "status": "not a full interview",
+   "note": "News story about a court ruling, not an interview."
   },
   {
    "t": "Ambassador Waltz, Attorney General Blanche Take President Trump’s Winning Record to the Sunday Shows",
@@ -217,7 +225,8 @@
    "office": [
     "Attorney General"
    ],
-   "status": "to be checked"
+   "status": "not a full interview",
+   "note": "News story about Blanche's Dec. 6 Face the Nation interview, which was checked from the full transcript."
   },
   {
    "id": "iv:https://www.cbsnews.com/video/ag-todd-blanche-says-hes-seen-no-evidence-nvidias-jensen-huang-has-been-offered-a-pardon/",
@@ -231,7 +240,8 @@
    "office": [
     "Attorney General"
    ],
-   "status": "to be checked"
+   "status": "not a full interview",
+   "note": "Clip of Blanche's Dec. 6 Face the Nation interview, which was checked from the full transcript."
   },
   {
    "id": "iv:https://www.cbsnews.com/video/full-interview-reps-brian-fitzpatrick-michael-mccaul-don-bacon-and-mike-turner/",
@@ -275,8 +285,8 @@
     "Don Bacon",
     "Mike Turner"
    ],
-   "status": "to be checked",
-   "note": "Blanche segment found; DOJ-Commerce joint statement of Nov. 17, 2026 (17 defendants, six investigations) is the record for the 17-charged claim. Not yet graded."
+   "status": "held",
+   "note": "Blanche graded (blanche-cbs-2026-12-06), held for the video check. Warner and the four House members still to be checked."
   },
   {
    "id": "iv:https://www.foxnews.com/video/6409350230112",
@@ -288,7 +298,7 @@
     "Mike Waltz"
    ],
    "status": "to be checked",
-   "note": "Lead from the White House release of Dec. 6. Fox video page; not yet opened. Needs a full transcript or full unedited video before grading. The same release lists Blanche on Meet the Press Dec. 6; NBC transcript not yet found."
+   "note": "Opened leads Dec. 14: no Fox News Sunday transcript found on foxnews.com; this video page may be an edited segment. Needs a full transcript or full unedited video."
   },
   {
    "id": "iv:https://www.cbsnews.com/news/east-potomac-golf-course-trump-storm/",
@@ -302,7 +312,8 @@
    "office": [
     "President"
    ],
-   "status": "to be checked"
+   "status": "not a full interview",
+   "note": "News story, not an interview."
   },
   {
    "id": "iv:https://www.cbsnews.com/video/gop-rep-fitzpatrick-predicts-very-very-dangerous-place-without-international-ai-guardrails/",
@@ -316,7 +327,8 @@
    "office": [
     "U.S. Representative, PA"
    ],
-   "status": "to be checked"
+   "status": "not a full interview",
+   "note": "Clip; find the full Nov. 29 Face the Nation transcript."
   },
   {
    "id": "iv:https://abcnews.com/Politics/week-transcript-11-29-26-rep-michael-mccaul/story?id=138503638",
@@ -329,6 +341,33 @@
    ],
    "status": "to be checked",
    "note": null
+  },
+  {
+   "id": "iv:https://www.nbcnews.com/meet-the-press/transcripts/meet-press-december-6-2026-rcna613090",
+   "t": "Meet the Press, Dec. 6, 2026 (transcript): AG Todd Blanche, Sen. Elizabeth Warren, Sen. Chris Van Hollen",
+   "u": "https://www.nbcnews.com/meet-the-press/transcripts/meet-press-december-6-2026-rcna613090",
+   "d": "2026-12-06",
+   "outlet": "NBC News",
+   "who": [
+    "Todd Blanche",
+    "Elizabeth Warren",
+    "Chris Van Hollen"
+   ],
+   "status": "held",
+   "note": "Blanche graded (blanche-nbc-2026-12-06), held: statement 5 unsettled and video check not done. Warner/Van Hollen still to be checked."
+  },
+  {
+   "id": "iv:https://www.nbcnews.com/meet-the-press/video/dec-13-zohran-mamdani-rahm-emanuel-and-thom-tillis-275197509743",
+   "t": "Meet the Press, Dec. 13, 2026: Zohran Mamdani, Rahm Emanuel, Thom Tillis",
+   "u": "https://www.nbcnews.com/meet-the-press/video/dec-13-zohran-mamdani-rahm-emanuel-and-thom-tillis-275197509743",
+   "d": "2026-12-13",
+   "outlet": "NBC News",
+   "who": [
+    "Zohran Mamdani",
+    "Thom Tillis"
+   ],
+   "status": "to be checked",
+   "note": "Full episode video page; find NBC's own transcript."
   }
  ]
 }

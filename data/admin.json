@@ -1015,6 +1015,613 @@
      "agree": true
     }
    ]
+  },
+  {
+   "id": "blanche-cbs-2026-12-06",
+   "official": "Todd Blanche",
+   "role": "Attorney General",
+   "outlet": "CBS News",
+   "show": "Face the Nation",
+   "date": "2026-12-06",
+   "transcript_url": "https://www.cbsnews.com/news/face-the-nation-full-transcript-12-06-2026/",
+   "skipped_count": 36,
+   "skipped": [
+    "I cannot say whether he was a victim or not ... I don't have any information to share: declined question",
+    "that's something that many governments do, including the Chinese: general description, not measurable",
+    "I don't even know that she is a spy ... That's an assumption that should not be made: opinion",
+    "there's briefings that happen to Congress ... to the right people within the government: general description",
+    "I can't comment on what we've done, if anything: declined question",
+    "he wasn't making conclusions or even confirming anything: characterization of another official's remarks, not measurable",
+    "that's why we've charged 17 individuals for violating our export laws: repeat; graded once with its time frame in statement 6",
+    "I'm not going to talk about investigations: declined question",
+    "And, yes, we are investigating. We have been investigating. We will continue to investigate: repeat of statement 2",
+    "I assure you that ... what the FBI should do in these cases, we're doing: opinion",
+    "There's ongoing cases right now: repeat of statement 2",
+    "an American company that's complying with the laws: opinion",
+    "it's not investigations into Nvidia ... That's done by second or third downstream: who is a target in a non-public investigation is not a public record",
+    "there's charged individuals ... the investigations had led to charges against 17 individuals: repeat of statement 6",
+    "That's not what they said: covered by statement 7",
+    "Sure. But that's what the company should do: opinion",
+    "No, absolutely, positively not, and neither has Nvidia: internal conclusions are not a public record; Nvidia's open investigation is graded in statement 7",
+    "they have a compliance structure in place that is robust: opinion",
+    "every company does in this country when you lose a…: unfinished sentence",
+    "And we now know that they weren't: repeat of statements 9 and 10",
+    "the question is whether Nvidia's controls ... are sufficient ... a question that Commerce looks at: general description",
+    "there's prosecutors, there's federal agents working on this case: internal, not a public record",
+    "these investigations are complicated. They involve evidence outside the country: unmeasurable",
+    "if there's evidence of a crime, of course we're going to bring charges: general goal with no named action",
+    "Against individuals ... and sometimes against the company. It depends: general description",
+    "I'm not aware of any – anything of the sort ... I have no evidence: personal knowledge, not a public record",
+    "it's happened for weeks and weeks, months and months: unmeasurable",
+    "the investigation into the companies that Nvidia sells its servers to is ongoing for years and years, even before this administration: repeat of statement 5",
+    "what we have now ... exonerates him: opinion",
+    "That doesn't mean that we won't learn information tomorrow ... we'll reassess: prediction",
+    "it is incredibly inappropriate ... to prejudge somebody like that without evidence: opinion",
+    "I don't think that that's the case at all ... that's nothing what President Trump has said: opinion",
+    "Nvidia ... is a good corporate citizen ... a phenomenal American company that is complying with our laws: opinion",
+    "If we learn that anybody at Nvidia has committed a crime ... they will be charged: conditional, no named action",
+    "I don't have that information right now, and neither do the prosecutors: internal, not a public record",
+    "the answer to this point is yes to that ... it might change: opinion and prediction"
+   ],
+   "status": "held",
+   "held_reason": "All 12 ratings agree between the two reviewers, but statements 6, 8, 9 and 10 (Partly matches) still need the video check: CBS's own full video could not be read from the checking environment this run (YouTube returned errors). CBS's interview-only transcript also differs from the full-show transcript in small wording (for example statement 10 lacks 'They said'), which the video check should settle.",
+   "checked": "2026-12-14",
+   "statements": [
+    {
+     "n": 1,
+     "kind": "claim",
+     "quote": "there are potentially servers that Nvidia is making that are not allowed to go to China that end up in China.",
+     "rating": "Matches the record",
+     "why": "A Dec. 8, 2025 Justice Department release says defendants exported at least $160 million in Nvidia H100 and H200 GPUs to China, which need a license for China.",
+     "sources": [
+      {
+       "t": "U.S. Authorities Shut Down Major China-Linked AI Tech Smuggling Network (Justice Department)",
+       "u": "https://www.justice.gov/opa/pr/us-authorities-shut-down-major-china-linked-ai-tech-smuggling-network",
+       "d": "2025-12-08"
+      },
+      {
+       "t": "Federal Register 2026-00789, Revision to License Review Policy for Advanced Computing Commodities",
+       "u": "https://www.federalregister.gov/documents/2026/01/15/2026-00789/revision-to-license-review-policy-for-advanced-computing-commodities",
+       "d": "2026-01-15"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 2,
+     "kind": "claim",
+     "quote": "We are continuing to investigate other companies and individuals.",
+     "rating": "Matches the record",
+     "why": "The Nov. 17, 2026 Justice and Commerce joint statement says the Justice Department leads an open criminal investigation of Megaspeed.",
+     "sources": [
+      {
+       "t": "Joint Statement from Department of Commerce and Department of Justice on Megaspeed Investigation",
+       "u": "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
+       "d": "2026-11-17"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 3,
+     "kind": "claim",
+     "quote": "as he testified twice this week in front of Congress",
+     "rating": "Matches the record",
+     "why": "Huang gave a sworn transcribed interview to two House committees on Dec. 1, 2026 and was the witness at a Senate Banking Committee hearing on Dec. 3, 2026.",
+     "sources": [
+      {
+       "t": "Chairmen Mast and Moolenaar Release Complete Transcript of Jensen Huang Transcribed Interview",
+       "u": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview",
+       "d": "2026-12-04"
+      },
+      {
+       "t": "Senate Banking Committee hearing: Protecting America's AI Advantage: Oversight of U.S. Export Controls (witness Jensen Huang)",
+       "u": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+       "d": "2026-12-03"
+      },
+      {
+       "t": "Senate Banking Committee: written testimony of Jensen Huang",
+       "u": "https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf",
+       "d": "2026-12-03"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 4,
+     "kind": "claim",
+     "quote": "Nvidia has extreme – all kinds of different servers, some of which cannot be sold to China, some of which can.",
+     "rating": "Matches the record",
+     "why": "A Jan. 15, 2026 Commerce rule allows case-by-case licenses for China for chips below set performance limits, naming the Nvidia H200, while chips above those limits stay under a presumption of denial.",
+     "sources": [
+      {
+       "t": "Federal Register 2026-00789, Revision to License Review Policy for Advanced Computing Commodities",
+       "u": "https://www.federalregister.gov/documents/2026/01/15/2026-00789/revision-to-license-review-policy-for-advanced-computing-commodities",
+       "d": "2026-01-15"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 5,
+     "kind": "claim",
+     "quote": "That's something that's happened for years and years… even before this administration.",
+     "rating": "Matches the record",
+     "why": "Justice Department releases describe China server and GPU smuggling schemes running from 2023 to 2024 and from October 2024, and the joint statement says Commerce began investigating Megaspeed in 2024.",
+     "sources": [
+      {
+       "t": "California Man Arrested for Smuggling More Than $300 Million in Export-Controlled Computer Servers to China (Justice Department)",
+       "u": "https://www.justice.gov/opa/pr/california-man-arrested-smuggling-more-300-million-export-controlled-computer-servers-china",
+       "d": "2026-10-01"
+      },
+      {
+       "t": "U.S. Authorities Shut Down Major China-Linked AI Tech Smuggling Network (Justice Department)",
+       "u": "https://www.justice.gov/opa/pr/us-authorities-shut-down-major-china-linked-ai-tech-smuggling-network",
+       "d": "2025-12-08"
+      },
+      {
+       "t": "Joint Statement from Department of Commerce and Department of Justice on Megaspeed Investigation",
+       "u": "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
+       "d": "2026-11-17"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 6,
+     "kind": "claim",
+     "quote": "we've charged 17 individuals over the past year-and-a-half.",
+     "rating": "Partly matches",
+     "why": "The Nov. 17, 2026 joint statement counts 17 defendants charged under the current administration, which began about 22 months before the interview, not over the past year and a half.",
+     "sources": [
+      {
+       "t": "Joint Statement from Department of Commerce and Department of Justice on Megaspeed Investigation",
+       "u": "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
+       "d": "2026-11-17"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true
+    },
+    {
+     "n": 7,
+     "kind": "claim",
+     "quote": "They're saying that they're investigating that.",
+     "rating": "Matches the record",
+     "why": "Nvidia's Dec. 4, 2026 late-filing notice says its board began an independent investigation into whether the relationship violated U.S. law and whether there were export control violations.",
+     "sources": [
+      {
+       "t": "NVIDIA Form 12b-25 (notification of late filing), SEC EDGAR",
+       "u": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+       "d": "2026-12-04"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 8,
+     "kind": "claim",
+     "quote": "they had 30- some individuals, according to – to public testimony and public statements from the company that did this kind of work.",
+     "rating": "Partly matches",
+     "why": "In his released Dec. 1, 2026 transcribed interview, Huang said the export compliance team was more than three dozen people and that his understanding was about 50, more than 30-some.",
+     "sources": [
+      {
+       "t": "House Foreign Affairs and China Select Committee transcribed interview of Jensen Huang (released transcript)",
+       "u": "https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/12/HFAC-SCC-HUANG-TI-TRANSCRIPT_Redacted.pdf_6029.pdf",
+       "d": "2026-12-01"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true
+    },
+    {
+     "n": 9,
+     "kind": "claim",
+     "quote": "these other companies commit fraud. So they – they have false statements. They'd lie to Nvidia about where the servers are going.",
+     "rating": "Partly matches",
+     "why": "Justice Department charging releases allege false documents given to U.S. manufacturers about end users and destinations, but they do not name Nvidia as the party given the false documents, and most of the charges are allegations not yet proven.",
+     "sources": [
+      {
+       "t": "Three Charged with Conspiring to Unlawfully Divert Cutting Edge U.S. Artificial Intelligence Technology to China (Justice Department)",
+       "u": "https://www.justice.gov/opa/pr/three-charged-conspiring-unlawfully-divert-cutting-edge-us-artificial-intelligence",
+       "d": "2026-03-19"
+      },
+      {
+       "t": "California Man Arrested for Smuggling More Than $300 Million in Export-Controlled Computer Servers to China (Justice Department)",
+       "u": "https://www.justice.gov/opa/pr/california-man-arrested-smuggling-more-300-million-export-controlled-computer-servers-china",
+       "d": "2026-10-01"
+      },
+      {
+       "t": "U.S. Authorities Shut Down Major China-Linked AI Tech Smuggling Network (Justice Department)",
+       "u": "https://www.justice.gov/opa/pr/us-authorities-shut-down-major-china-linked-ai-tech-smuggling-network",
+       "d": "2025-12-08"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true
+    },
+    {
+     "n": 10,
+     "kind": "claim",
+     "quote": "They said there's evidence that they submit made-up photographs around the servers to Nvidia",
+     "rating": "Partly matches",
+     "why": "A March 2026 Justice Department release alleges staged dummy servers and false records used to deceive a U.S. server maker's compliance team, but no official record found describes photographs submitted to Nvidia.",
+     "sources": [
+      {
+       "t": "Three Charged with Conspiring to Unlawfully Divert Cutting Edge U.S. Artificial Intelligence Technology to China (Justice Department)",
+       "u": "https://www.justice.gov/opa/pr/three-charged-conspiring-unlawfully-divert-cutting-edge-us-artificial-intelligence",
+       "d": "2026-03-19"
+      },
+      {
+       "t": "Joint Statement from Department of Commerce and Department of Justice on Megaspeed Investigation",
+       "u": "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
+       "d": "2026-11-17"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true
+    },
+    {
+     "n": 11,
+     "kind": "claim",
+     "quote": "By the way, he hasn't been charged with a crime.",
+     "rating": "Matches the record",
+     "why": "No charge against Jensen Huang appears in the Justice Department's releases on these cases, and Nvidia's Dec. 4, 2026 filing describes only the board's own investigation.",
+     "sources": [
+      {
+       "t": "Joint Statement from Department of Commerce and Department of Justice on Megaspeed Investigation",
+       "u": "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
+       "d": "2026-11-17"
+      },
+      {
+       "t": "NVIDIA Form 12b-25 (notification of late filing), SEC EDGAR",
+       "u": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+       "d": "2026-12-04"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 12,
+     "kind": "claim",
+     "quote": "So that's a decision that that board made.",
+     "rating": "Matches the record",
+     "why": "Nvidia's Nov. 23, 2026 release says its Board of Directors voted unanimously to reinstate Huang as CEO.",
+     "sources": [
+      {
+       "t": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director (SEC EDGAR exhibit)",
+       "u": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm",
+       "d": "2026-11-23"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "blanche-nbc-2026-12-06",
+   "official": "Todd Blanche",
+   "role": "Attorney General",
+   "outlet": "NBC News",
+   "show": "Meet the Press",
+   "date": "2026-12-06",
+   "transcript_url": "https://www.nbcnews.com/meet-the-press/transcripts/meet-press-december-6-2026-rcna613090",
+   "video_url": "https://www.nbcnews.com/meet-the-press/video/todd-blanche-says-he-doesn-t-believe-jensen-huang-nvidia-broke-laws-full-interview-274736709978",
+   "skipped_count": 43,
+   "skipped": [
+    "I mean, no, not based on watching the hearing: opinion",
+    "not Nvidia, because remember Nvidia sells its products to other companies: who is a target in a non-public investigation is not a public record",
+    "those companies then have obligations to not violate our laws: general description",
+    "Nvidia is a key part of these cases ... they have to have a robust compliance program: opinion",
+    "We’re going to continue to make sure Nvidia is doing the right thing with respect to their compliance program: general goal with no named action",
+    "We don’t have evidence that Nvidia is violating our criminal laws: internal evidence is not a public record",
+    "we do view them as a good corporate citizen ... Nvidia has to this point done that: opinion",
+    "Oh, absolutely not but that’s not what he said ... you’re taking what he said out of context: opinion",
+    "I didn’t view his testimony as any sort of admission: opinion",
+    "these are investigations and there are ongoing investigations: repeat of statement 1",
+    "that type of case will continue, and those cases will continue: repeat of statement 4",
+    "I’m not going to anticipate: declined question",
+    "that’s up to an individual team of prosecutors ... we talk to company employees, interview them all the time: general description",
+    "it would be inappropriate for me to talk about any witnesses who have been interviewed: declined question",
+    "I don’t hamstring. I don’t handcuff my prosecutors: general description",
+    "I’m not going to say exactly what I said to President Trump: declined question",
+    "whether the Department of Justice has evidence that he’s committed a crime ... We don’t: internal evidence is not a public record",
+    "if that changes tomorrow ... we will have a different view and we’ll act accordingly: conditional, no named action",
+    "he talked extensively over the past couple weeks about ... Babe Ruth: description of another person's remarks, not measurable",
+    "what he asked me ... the answer to that was absolutely — was no: private conversation, not a public record",
+    "No (evidence Huang poses a national security risk): internal evidence is not a public record",
+    "if the Department of Justice had evidence ... we obviously move forward: hypothetical",
+    "No, not that I know of (Alice Huang an intelligence asset): personal knowledge, not a public record",
+    "a newspaper has said they spoke with somebody who heard something: description of news reporting, not an official record",
+    "I cannot operate based upon a news story: opinion",
+    "I’m not ruling in or out anything ... it’s unfair to the process: declined question and opinion",
+    "you saw other news articles walking back that assumption: description of news reporting, not an official record",
+    "I’m not even going to confirm the existence of a memo: declined question",
+    "the reporting that has come out is all over the map: opinion",
+    "I don’t expect anybody in the administration will: prediction about others",
+    "I have not seen that letter. I have no idea: personal knowledge",
+    "I will never talk about communications that I have [with] the president or the vice president: declined question",
+    "now that’s double hearsay ... I’m not going to talk about that: declined question",
+    "if everything is true ... then of course there has been some shortcomings there ... we don’t know: opinion and hypothetical",
+    "Congress is doing their work as President Trump said this week ... We’re doing our work: general description",
+    "that’s the way government works ... Commerce took days, weeks, months to agree or disagree ... That’s not a crime: opinion",
+    "That’s not something that I would ever investigate: general statement with no named action",
+    "there was a barbaric political spectacle in what that man did: opinion",
+    "we do not execute everybody who commits a murder. There is a robust system ... aggravating factors, mitigating factors: general description",
+    "including not the government, right, a jury: repeat of statement 10",
+    "it is after careful consideration. It is reserved for the worst among us: opinion",
+    "I very much reject that statement ... extremely careful: opinion",
+    "it was done here after a thorough process and a jury convicted him and ordered him to die: repeat of statements 10 and 11"
+   ],
+   "status": "held",
+   "held_reason": "Statement 5: reviewer 1 rates it Can't be checked yet (no official hearing transcript shows the order of Huang's spoken remarks) and reviewer 2 rates it Partly matches; not settled. The second reviewer could not open NBC's transcript, so the quotes are not yet independently confirmed. Statements 2, 3 and 8 (Partly matches) still need the check against NBC's own video, which could not be read this run.",
+   "checked": "2026-12-14",
+   "statements": [
+    {
+     "n": 1,
+     "kind": "claim",
+     "quote": "The Department of Justice investigates and has multiple investigations going",
+     "rating": "Matches the record",
+     "why": "The Nov. 17, 2026 joint statement describes six investigations with charges and an open Justice Department criminal investigation of Megaspeed.",
+     "sources": [
+      {
+       "t": "Joint Statement from Department of Commerce and Department of Justice on Megaspeed Investigation",
+       "u": "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
+       "d": "2026-11-17"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 2,
+     "kind": "claim",
+     "quote": "to do that they have to lie to Nvidia. So they have this false paperwork",
+     "rating": "Partly matches",
+     "why": "Justice Department charging releases allege false documents given to U.S. manufacturers about end users and destinations, but they do not name Nvidia as the party given the false documents, and most of the charges are allegations not yet proven.",
+     "sources": [
+      {
+       "t": "Three Charged with Conspiring to Unlawfully Divert Cutting Edge U.S. Artificial Intelligence Technology to China (Justice Department)",
+       "u": "https://www.justice.gov/opa/pr/three-charged-conspiring-unlawfully-divert-cutting-edge-us-artificial-intelligence",
+       "d": "2026-03-19"
+      },
+      {
+       "t": "California Man Arrested for Smuggling More Than $300 Million in Export-Controlled Computer Servers to China (Justice Department)",
+       "u": "https://www.justice.gov/opa/pr/california-man-arrested-smuggling-more-300-million-export-controlled-computer-servers-china",
+       "d": "2026-10-01"
+      },
+      {
+       "t": "U.S. Authorities Shut Down Major China-Linked AI Tech Smuggling Network (Justice Department)",
+       "u": "https://www.justice.gov/opa/pr/us-authorities-shut-down-major-china-linked-ai-tech-smuggling-network",
+       "d": "2025-12-08"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true
+    },
+    {
+     "n": 3,
+     "kind": "claim",
+     "quote": "you’ve seen there’s photographs they create that are completely fictitious claiming to Nvidia, “We’re complying with U.S. laws as you’re telling us we have to.”",
+     "rating": "Partly matches",
+     "why": "A March 2026 Justice Department release alleges staged dummy servers and false records used to deceive a U.S. server maker's compliance team, but no official record found describes photographs submitted to Nvidia.",
+     "sources": [
+      {
+       "t": "Three Charged with Conspiring to Unlawfully Divert Cutting Edge U.S. Artificial Intelligence Technology to China (Justice Department)",
+       "u": "https://www.justice.gov/opa/pr/three-charged-conspiring-unlawfully-divert-cutting-edge-us-artificial-intelligence",
+       "d": "2026-03-19"
+      },
+      {
+       "t": "Joint Statement from Department of Commerce and Department of Justice on Megaspeed Investigation",
+       "u": "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
+       "d": "2026-11-17"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true
+    },
+    {
+     "n": 4,
+     "kind": "promise",
+     "quote": "we’re going to continue to investigate these cases.",
+     "rating": "Kept",
+     "why": "The Justice Department announced a superseding indictment in one of these server diversion cases on Dec. 8, 2026, two days after the interview.",
+     "sources": [
+      {
+       "t": "Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China (Justice Department)",
+       "u": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+       "d": "2026-12-08"
+      }
+     ],
+     "second": "Kept",
+     "agree": true
+    },
+    {
+     "n": 5,
+     "kind": "claim",
+     "quote": "he also made a statement right after that to talk about all the work that they’re doing, that Nvidia’s doing, to make sure that laws are complied with",
+     "rating": "Can't be checked yet",
+     "why": "The Senate Banking Committee has posted the Dec. 3, 2026 hearing page and Huang's written testimony but no official hearing transcript, so the order of his spoken remarks can't yet be checked against an official record.",
+     "sources": [
+      {
+       "t": "Senate Banking Committee hearing page: Protecting America's AI Advantage (Dec. 3, 2026)",
+       "u": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls/",
+       "d": "2026-12-03"
+      },
+      {
+       "t": "Senate Banking Committee: written testimony of Jensen Huang",
+       "u": "https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf",
+       "d": "2026-12-03"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": false
+    },
+    {
+     "n": 6,
+     "kind": "claim",
+     "quote": "things that they want to do that other — that our laws don’t let them do. So for example, to put trackers in every single server so that we can know exactly where every server that they manufacture goes. There’s regulations in place that we have to work with that they can’t do that.",
+     "rating": "No record found",
+     "why": "No regulation found that bars Nvidia from putting location tracking in its servers; Nvidia's Nov. 30, 2026 release says it will require its location-verification software for non-U.S. cloud providers and names no legal barrier.",
+     "sources": [
+      {
+       "t": "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs",
+       "u": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+       "d": "2026-11-30"
+      },
+      {
+       "t": "Federal Register 2026-00789, Revision to License Review Policy for Advanced Computing Commodities",
+       "u": "https://www.federalregister.gov/documents/2026/01/15/2026-00789/revision-to-license-review-policy-for-advanced-computing-commodities",
+       "d": "2026-01-15"
+      }
+     ],
+     "searched": [
+      "Nvidia compliance release of Nov. 30, 2026",
+      "Federal Register 2026-00789 (Jan. 15, 2026 BIS rule)",
+      "Released House transcript of Jensen Huang's Dec. 1, 2026 transcribed interview"
+     ],
+     "second": "No record found",
+     "agree": true
+    },
+    {
+     "n": 7,
+     "kind": "claim",
+     "quote": "there’s a trial in May next year now involving one of these third-party companies",
+     "rating": "No record found",
+     "why": "None of the Justice Department releases on the server diversion cases gives a May 2027 trial date; the Dec. 8, 2026 release says one defendant is awaiting trial without a date.",
+     "sources": [
+      {
+       "t": "Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China (Justice Department)",
+       "u": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+       "d": "2026-12-08"
+      },
+      {
+       "t": "California Man Arrested for Smuggling More Than $300 Million in Export-Controlled Computer Servers to China (Justice Department)",
+       "u": "https://www.justice.gov/opa/pr/california-man-arrested-smuggling-more-300-million-export-controlled-computer-servers-china",
+       "d": "2026-10-01"
+      },
+      {
+       "t": "Three Charged with Conspiring to Unlawfully Divert Cutting Edge U.S. Artificial Intelligence Technology to China (Justice Department)",
+       "u": "https://www.justice.gov/opa/pr/three-charged-conspiring-unlawfully-divert-cutting-edge-us-artificial-intelligence",
+       "d": "2026-03-19"
+      },
+      {
+       "t": "U.S. Authorities Shut Down Major China-Linked AI Tech Smuggling Network (Justice Department)",
+       "u": "https://www.justice.gov/opa/pr/us-authorities-shut-down-major-china-linked-ai-tech-smuggling-network",
+       "d": "2025-12-08"
+      }
+     ],
+     "searched": [
+      "justice.gov releases on the server and GPU diversion cases (Dec. 2025, Mar. 2026, Oct. 2026, Dec. 8, 2026)",
+      "Justice and Commerce joint statement of Nov. 17, 2026"
+     ],
+     "second": "No record found",
+     "agree": true
+    },
+    {
+     "n": 8,
+     "kind": "claim",
+     "quote": "we charged 17 individuals in the past year and a half for this type of conduct",
+     "rating": "Partly matches",
+     "why": "The Nov. 17, 2026 joint statement counts 17 defendants charged under the current administration, which began about 22 months before the interview, not in the past year and a half.",
+     "sources": [
+      {
+       "t": "Joint Statement from Department of Commerce and Department of Justice on Megaspeed Investigation",
+       "u": "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
+       "d": "2026-11-17"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true
+    },
+    {
+     "n": 9,
+     "kind": "claim",
+     "quote": "he testified behind closed doors. The transcript’s now public. He testified in open — in front of all the American people earlier this week",
+     "rating": "Matches the record",
+     "why": "Huang gave a closed transcribed interview to two House committees on Dec. 1, 2026, whose transcript was released Dec. 4, and testified at a public Senate Banking Committee hearing on Dec. 3, 2026.",
+     "sources": [
+      {
+       "t": "Chairmen Mast and Moolenaar Release Complete Transcript of Jensen Huang Transcribed Interview",
+       "u": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview",
+       "d": "2026-12-04"
+      },
+      {
+       "t": "Senate Banking Committee hearing page: Protecting America's AI Advantage (Dec. 3, 2026)",
+       "u": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls/",
+       "d": "2026-12-03"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 10,
+     "kind": "claim",
+     "quote": "a jury of American citizens, of people in the military who reached that conclusion.",
+     "rating": "Matches the record",
+     "why": "The Army says a court-martial panel returned the guilty verdict and the death sentence in August 2013.",
+     "sources": [
+      {
+       "t": "U.S. Army: Fort Hood shooter Hasan sentenced to death",
+       "u": "https://www.army.mil/article/110393/fort_hood_shooter_hasan_sentenced_to_death",
+       "d": "2013-08-28"
+      },
+      {
+       "t": "U.S. Army: Army Carries Out Lawful Sentence of Condemned Prisoner Nidal Hasan",
+       "u": "https://www.army.mil/article/297291/army_carries_out_lawful_sentence_of_condemned_prisoner_nidal_hasan",
+       "d": "2026-12-05"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 11,
+     "kind": "claim",
+     "quote": "And then there is a full robust appellate process that you saw play out over the past week.",
+     "rating": "Matches the record",
+     "why": "The Supreme Court docket shows a Tenth Circuit decision and the Supreme Court's denial of a stay and of review on Dec. 5, 2026, after a stay application filed Dec. 2.",
+     "sources": [
+      {
+       "t": "Supreme Court of the United States, Docket No. 26-6325 (Hasan)",
+       "u": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-6325.html",
+       "d": "2026-12-05"
+      },
+      {
+       "t": "U.S. Army: Army Carries Out Lawful Sentence of Condemned Prisoner Nidal Hasan",
+       "u": "https://www.army.mil/article/297291/army_carries_out_lawful_sentence_of_condemned_prisoner_nidal_hasan",
+       "d": "2026-12-05"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 12,
+     "kind": "claim",
+     "quote": "justice was absolutely served yesterday afternoon.",
+     "rating": "Matches the record",
+     "why": "The Army says Hasan was executed at Fort Hood on Dec. 5, 2026 and pronounced dead at 1:17 p.m. CST, the afternoon before the interview; whether justice was served is not graded.",
+     "sources": [
+      {
+       "t": "U.S. Army: Army Carries Out Lawful Sentence of Condemned Prisoner Nidal Hasan",
+       "u": "https://www.army.mil/article/297291/army_carries_out_lawful_sentence_of_condemned_prisoner_nidal_hasan",
+       "d": "2026-12-05"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    }
+   ]
   }
  ],
  "roster": [
