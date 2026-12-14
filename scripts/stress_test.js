@@ -278,7 +278,7 @@ async function openPage(browser, base, opts = {}) {
       const SG = {}; (window.WYS_GOV || []).forEach(g => SG[g.st] = g);
       GOVS.forEach(g => { const a = (D.gov || {})[g.st] || {}; cmp(g.governor, 'governor name', a.n || '', g.governor); const sg = SG[NAME_BY_ABBR[g.st]]; cmp(g.governor, 'governor grade', a.gr ? a.gr.g : '', sg && sg.grade ? sg.grade : ''); });
       for (const k in (D.leg || {})) { const an = D.leg[k].map(x => x[0]).join('; '), sn = (typeof LEGN !== 'undefined' && LEGN[k]) || ''; const nz = x => String(x).split(';').map(y => y.trim()).filter(Boolean).sort().join('; '); cmp(k, 'state lawmaker name', nz(an), nz(sn)); }
-      (D.cities || []).forEach(c => { const sc = CITIES.find(x => x.city === c.c && x.st === c.st); cmp(c.c, 'mayor name', c.m || '', sc ? sc.mayor : ''); });
+      (D.cities || []).forEach(c => { const sc = CITIES.find(x => x.city === c.c && x.st === c.st); cmp(c.c, 'mayor name', c.m || '', sc ? (typeof curMayor === 'function' ? curMayor(sc) : sc.mayor) : ''); });
       return out; }, D);
     const per = Object.entries(r.per).map(([f, [n, b]]) => f + ' ' + (n - b) + '/' + n).join(', ');
     ok(label === 'app data phones download now' ? 'V1' : 'V2', 'App and site match', r.mism.length === 0, 'Every official shows the same facts in the app and on the site (' + label + ')', (r.fields - r.mism.length) + ' of ' + r.fields + ' facts match (' + (100 * (r.fields - r.mism.length) / r.fields).toFixed(1) + '%). ' + per + '. Differences: ' + r.mism.slice(0, 8).join(' | '));
