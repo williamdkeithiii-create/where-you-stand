@@ -4644,5 +4644,96 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
   document.addEventListener('wys:ratings',render);
   try{ fetch('data/trending.json',{cache:'no-cache'}).then(function(r){ return r.ok?r.json():null; }).then(function(x){ if(x&&x.stories){ TR=x; render(); } else box.innerHTML='<p class="tn-note">Trending stories could not load. Try again in a minute.</p>'; },function(){ box.innerHTML='<p class="tn-note">Trending stories could not load. Try again in a minute.</p>'; }); }catch(_){}
 })();
+/* The administration (data/admin.json, data/admin_ticker.json, data/admin_moments.json).
+   1. Ticker: official actions of the sitting administration, from the Federal Register, the White House and the
+      Senate, refreshed every hour. Titles are shown as the issuing office wrote them.
+   2. Said vs. Done: the president's grade, same rules as every official. Interview checks are a separate score on
+      the same scale and are never blended into it. Held interviews show no letter.
+   3. Moments: clips from the outlets' own channels. Never part of any grade.
+   This code reads no other grade and writes none. */
+(function(){
+  var wrap=document.querySelector('.wrap'); if(!wrap) return;
+  var A=null,T=null,M=null;
+  var css=document.createElement('style');
+  css.textContent='#wysAdmin h2{margin:0 0 2px;font-size:22px}#wysAdmin .tn-sub{margin:0 0 14px;font-size:13px;opacity:.75}#wysAdmin .tn-i{margin:0 0 16px}#wysAdmin .tn-n{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent,#0f3d2a);font-weight:700;margin:0 0 6px}#wysAdmin .tn-note{margin:0;font-size:12px;opacity:.7;line-height:1.45}'
+   +'#wysAdmin .ad-tk{overflow:hidden;white-space:nowrap;border-top:1px solid currentColor;border-bottom:1px solid currentColor;padding:8px 0;margin:0 0 10px;font-size:14px}'
+   +'#wysAdmin .ad-tk .ad-run{display:inline-block;padding-left:100%;animation:adrun var(--ad-s,120s) linear infinite}#wysAdmin .ad-tk:hover .ad-run,#wysAdmin .ad-tk:focus-within .ad-run{animation-play-state:paused}'
+   +'#wysAdmin .ad-tk a{margin-right:28px;color:inherit}#wysAdmin .ad-tk b{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;margin-right:6px}'
+   +'@keyframes adrun{from{transform:translateX(0)}to{transform:translateX(-100%)}}@media (prefers-reduced-motion:reduce){#wysAdmin .ad-tk{white-space:normal}#wysAdmin .ad-tk .ad-run{animation:none;padding-left:0}}'
+   +'#wysAdmin .ad-g{display:inline-block;min-width:44px;text-align:center;font-size:26px;font-weight:800;margin-right:10px;vertical-align:middle}#wysAdmin details{margin:6px 0}#wysAdmin ul{margin:6px 0 0;padding-left:18px}#wysAdmin li{margin:0 0 6px}'
+   +'#wysAdmin .ad-sh{min-height:44px;padding:0 14px;border-radius:22px;border:1px solid currentColor;background:transparent;color:inherit;cursor:pointer;font-size:13px}';
+  document.head.appendChild(css);
+  var sec=document.createElement('section'); sec.id='wysAdmin'; sec.setAttribute('aria-labelledby','ad-h');
+  sec.innerHTML='<h2 id="ad-h">The administration</h2><p class="tn-sub">What the sitting administration does, as it posts, and how its promises check out. Same rules for every party.</p><div id="adBox"><p class="tn-note">Loading…</p></div>';
+  var tr=document.getElementById('wysTrending'), home=document.getElementById('wysHome');
+  if(tr) wrap.insertBefore(sec,tr); else if(home&&home.nextSibling) wrap.insertBefore(sec,home.nextSibling); else wrap.appendChild(sec);
+  var box=document.getElementById('adBox');
+  function e(s){ return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
+  function ok(u){ return /^https:\/\//.test(u||''); }
+  function a(u,t){ return ok(u)?'<a href="'+e(u)+'" target="_blank" rel="noopener">'+e(t)+'</a>':e(t); }
+  function when(d){ var t=Date.parse(String(d||'').length===10?d+'T12:00:00Z':d); return isNaN(t)?'':new Date(t).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}); }
+  var PTS={'Kept':1,'Blocked':1,'Partly kept':.5,'Broken':0,'No action found':0,'Matches the record':1,'Partly matches':.5,'Does not match the record':0,'No record found':0};
+  function letter(p){ return p>=90?'A':p>=80?'B':p>=70?'C':p>=60?'D':'F'; }
+  function score(list){ var t=list.filter(function(x){ return x.rating in PTS; }); if(t.length<5) return null; var s=0; t.forEach(function(x){ s+=PTS[x.rating]; }); var p=Math.round(100*s/t.length); return {pct:p,grade:letter(p),n:t.length}; }
+  function gc(g){ return (typeof GC!=='undefined'&&GC[g])||'inherit'; }
+  function ticker(){
+    if(!T||!T.items||!T.items.length) return '<p class="tn-note">The ticker could not load. Try again in a minute.</p>';
+    var L=T.items.slice(0,40);
+    var run=L.map(function(i){ return '<a href="'+e(i.u)+'" target="_blank" rel="noopener"><b>'+e(i.kind)+'</b>'+e(i.t)+' · '+e(when(i.d))+'</a>'; }).join('');
+    var list=L.slice(0,12).map(function(i){ return '<li><strong>'+e(i.kind)+(i.n?' '+e(i.n):'')+':</strong> '+a(i.u,i.t)+' <span class="tn-note">'+e(i.src)+' · '+e(when(i.d))+(i.related?' · related to promise '+i.related.join(', ')+' (being checked; the grade changes only after review)':'')+'</span></li>'; }).join('');
+    return '<div class="tn-i"><p class="tn-n">Ticker</p><div class="ad-tk" style="--ad-s:'+Math.max(60,L.length*6)+'s" aria-label="Latest official actions"><span class="ad-run">'+run+'</span></div>'
+      +'<details><summary>All recent actions ('+T.items.length+')</summary><ul>'+list+'</ul></details>'
+      +'<p class="tn-note">Official actions from the Federal Register, the White House and the U.S. Senate, checked every hour'+(T.updated?' (last '+e(when(T.updated))+')':'')+'. Titles are shown as the issuing office wrote them.</p></div>';
+  }
+  function said(){
+    var p=A.president;
+    if(T&&T.new_administration) return '<div class="tn-i"><p class="tn-n">Said vs. Done</p><p>Grade coming. A new administration took office; its first major address is being checked.</p></div>';
+    var s=score(p.promises);
+    var rows=p.promises.map(function(x){ return '<li><strong>'+e(x.rating)+':</strong> '+e(x.said)+'<br><span class="tn-note">“'+e(x.quote)+'” '+e(x.why)+' '+x.done.map(function(d){ return a(d.u,d.t)+(d.d?' ('+e(when(d.d))+')':''); }).join(' · ')+'</span></li>'; }).join('');
+    return '<div class="tn-i"><p class="tn-n">Said vs. Done</p><p><span class="ad-g" style="color:'+gc(s.grade)+'">'+e(s.grade)+'</span><strong>'+e(p.name)+'</strong>, '+e(p.office)+' · '+s.pct+' of 100 on '+s.n+' promises</p>'
+      +'<p class="tn-note">Said: the first 10 checkable promises in '+a(p.address.u,p.address.t+', '+when(p.address.d))+'. Done: official records. Checked '+e(when(p.checked))+'.</p>'
+      +'<details><summary>See all '+p.promises.length+' promises and sources</summary><ul>'+rows+'</ul></details></div>';
+  }
+  function interviews(){
+    var L=(A.interviews||[]).slice().sort(function(x,y){ return String(y.date).localeCompare(String(x.date)); });
+    var pub=[]; L.forEach(function(i){ if(i.status==='published') pub=pub.concat(i.statements); });
+    var s=score(pub);
+    var head=s?'<p><span class="ad-g" style="color:'+gc(s.grade)+'">'+e(s.grade)+'</span>In interviews · '+s.pct+' of 100 on '+s.n+' checked statements</p>':'<p>In interviews: not enough checked record yet.</p>';
+    var rows=L.map(function(i){
+      var held=i.status!=='published', sc=held?null:score(i.statements);
+      var st=i.statements.map(function(x){ return '<li><strong>'+e(held?'Being checked':x.rating)+':</strong> “'+e(x.quote)+'”'+(held?'':'<br><span class="tn-note">'+e(x.why)+' '+x.sources.map(function(d){ return a(d.u,d.t); }).join(' · ')+'</span>')+'</li>'; }).join('');
+      return '<li><strong>'+e(i.official)+'</strong>, '+e(i.role)+' · '+e(i.outlet)+' '+e(i.show)+' · '+e(when(i.date))+' · '+(held?'Held for a second check':(sc?sc.grade+' ('+sc.pct+')':'Not enough record'))
+        +'<br><span class="tn-note">'+a(i.transcript_url,'Transcript')+' · '+a(i.video_url,'Video on '+i.outlet)+(held?' · '+e(i.held_reason):'')+'</span><details><summary>Statements ('+i.statements.length+')</summary><ul>'+st+'</ul></details></li>';
+    }).join('');
+    var rule=(A.interview_rule&&A.interview_rule.paragraphs||[]).map(function(x){ return '<p class="tn-note" style="margin:0 0 6px">'+e(x)+'</p>'; }).join('');
+    return '<div class="tn-i"><p class="tn-n">Interview checks</p>'+head+'<p class="tn-note">A separate score on the same scale. It never changes the Said vs. Done grade above. Opinions are never graded.</p>'
+      +(rows?'<ul>'+rows+'</ul>':'')+'<details><summary>How interview checks work</summary>'+rule+'</details></div>';
+  }
+  function moments(){
+    var L=(M&&M.items)||[];
+    var rows=L.slice(0,12).map(function(c){ return '<li>'+a(c.u,c.t)+' <span class="tn-note">'+e(c.outlet)+' ('+e(c.lean)+') · '+e(when(c.d))+' · Not graded</span> <button type="button" class="ad-sh" data-u="'+e(c.u)+'" data-t="'+e(c.t)+'" data-o="'+e(c.outlet)+'">Share</button></li>'; }).join('');
+    (A.interviews||[]).forEach(function(i){ if(ok(i.video_url)) rows+='<li>'+a(i.video_url,i.official+' on '+i.show)+' <span class="tn-note">'+e(i.outlet)+' · '+e(when(i.date))+' · Not graded</span> <button type="button" class="ad-sh" data-u="'+e(i.video_url)+'" data-t="'+e(i.official+' on '+i.show)+'" data-o="'+e(i.outlet)+'">Share</button></li>'; });
+    return '<div class="tn-i"><p class="tn-n">Moments</p>'+(rows?'<ul>'+rows+'</ul>':'<p class="tn-note">No clips yet.</p>')
+      +'<p class="tn-note">Administration officials on camera, in their own words, from the outlets that aired them, of every lean. Clips are here to watch. They never count toward any grade.'+(M&&M.note?' '+e(M.note):'')+'</p></div>';
+  }
+  function render(){
+    if(!A){ return; }
+    var h='';
+    try{ h+=ticker(); }catch(_){ h+='<p class="tn-note">The ticker could not load.</p>'; }
+    try{ h+=said(); }catch(_){ h+='<p class="tn-note">The grade could not load.</p>'; }
+    try{ h+=interviews(); }catch(_){}
+    try{ h+=moments(); }catch(_){}
+    box.innerHTML=h;
+  }
+  box.addEventListener('click',function(ev){
+    var b=ev.target.closest&&ev.target.closest('.ad-sh'); if(!b) return;
+    var page=location.origin+location.pathname+'#wysAdmin', text=b.getAttribute('data-t')+' ('+b.getAttribute('data-o')+'). Watch, then see the record on Where You Stand.';
+    if(navigator.share){ navigator.share({title:b.getAttribute('data-t'),text:text,url:page}).catch(function(){}); }
+    else if(navigator.clipboard){ navigator.clipboard.writeText(text+' '+page).then(function(){ b.textContent='Link copied'; }); }
+  });
+  function load(u){ return fetch(u,{cache:'no-cache'}).then(function(r){ return r.ok?r.json():null; },function(){ return null; }); }
+  try{ Promise.all([load('data/admin.json'),load('data/admin_ticker.json'),load('data/admin_moments.json')]).then(function(r){ A=r[0]; T=r[1]; M=r[2];
+    if(!A||!A.president){ box.innerHTML='<p class="tn-note">This section could not load. Try again in a minute.</p>'; return; } render(); }); }catch(_){}
+})();
 </script>
 </body></html>

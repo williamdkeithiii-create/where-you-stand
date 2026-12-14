@@ -1,0 +1,903 @@
+{
+ "version": 1,
+ "checked": "2026-12-14",
+ "president": {
+  "name": "Donald J. Trump",
+  "slug": "donald-trump",
+  "office": "President of the United States",
+  "term_start": "2025-01-20",
+  "address": {
+   "t": "Address Before a Joint Session of the Congress",
+   "d": "2025-03-04",
+   "u": "https://www.presidency.ucsb.edu/documents/address-before-joint-session-the-congress-4",
+   "why": "The rule names the State of the State for governors even though governors also give inaugural addresses, so the rule's chosen address is the annual policy message to the legislature, not the swearing-in speech. The presidential equivalent is the address to a joint session of Congress (the State of the Union, or in a first year the joint-session address that serves as one), so the March 4, 2025 address counts. The same rule picks Biden's April 28, 2021 joint address and Trump's February 28, 2017 joint address. Official text: Daily Compilation of Presidential Documents DCPD-202500325 (govinfo.gov); quotes were read from the American Presidency Project copy at the URL above."
+  },
+  "promises": [
+   {
+    "n": 1,
+    "said": "Federal workers will work in person or be removed from their jobs.",
+    "quote": "They will either show up for work in person or be removed from their job.",
+    "rating": "Partly kept",
+    "why": "OPM guidance requires agencies to end remote work and verify full-time in-person work, with exceptions for disability and other certified reasons; no official record was found of removals for refusing to return.",
+    "done": [
+     {
+      "t": "OPM Memo CPM 2025-24, Guide to Telework and Remote Work in the Federal Government",
+      "u": "https://www.dcpas.osd.mil/sites/default/files/2026-01/OPM%20Memo%20Guide%20to%20Telework%20and%20Remote%20Work%20in%20the%20Federal%20Government%2012-31-2025.pdf",
+      "d": "2025-12-31",
+      "k": "release"
+     },
+     {
+      "t": "Trump's return-to-office mandate exempted feds with disabilities. Many are being ordered to work in person anyway (Sean Michael Newhouse, Government Executive)",
+      "u": "https://www.govexec.com/workforce/2026/01/trumps-return-office-mandate-exempted-feds-disabilities-many-are-being-ordered-work-person-anyway/410524/",
+      "d": "2026-01-08",
+      "k": "news"
+     }
+    ],
+    "keywords": [
+     "telework",
+     "remote work",
+     "in-person work",
+     "federal workforce",
+     "return to office"
+    ]
+   },
+   {
+    "n": 2,
+    "said": "Schools that let male athletes play on girls' teams will lose all federal funding.",
+    "quote": "from now on, schools will kick the men off the girls' team or they will lose all Federal funding.",
+    "rating": "Partly kept",
+    "why": "The administration paused $175 million to the University of Pennsylvania in March 2025 and USDA froze funds to Maine on April 2, 2025, but a federal court ordered the Maine funds released and no record was found of a school losing all federal funding.",
+    "done": [
+     {
+      "t": "Federal judge orders USDA to unfreeze funding to Maine (Ethan Andrews, Bangor Daily News); TRO by Judge John Woodcock Jr., U.S. District Court for the District of Maine",
+      "u": "https://www.bangordailynews.com/2025/04/11/politics/state-politics/federal-judge-orders-usda-unfreeze-funding-maine",
+      "d": "2025-04-11",
+      "k": "court"
+     },
+     {
+      "t": "Penn agreement on transgender athletes; White House said $175 million was paused in March (Susan Snyder, Philadelphia Inquirer)",
+      "u": "https://www.inquirer.com/education/penn-trump-trans-athletes-lia-thomas-agreement-20250701.html",
+      "d": "2025-07-01",
+      "k": "news"
+     },
+     {
+      "t": "U.S. Department of Education announces University of Pennsylvania has entered resolution agreement to resolve its Title IX violations",
+      "u": "https://www.ed.gov/about/news/press-release/us-department-of-education-announces-university-of-pennsylvania-has-entered-resolution-agreement-resolve-its-title-ix-violations",
+      "d": "2025-07-01",
+      "k": "release"
+     }
+    ],
+    "keywords": [
+     "title ix",
+     "women's sports",
+     "girls' sports",
+     "athletics",
+     "sex-based",
+     "federal funding"
+    ]
+   },
+   {
+    "n": 3,
+    "said": "Take action to expand U.S. production of critical minerals and rare earths.",
+    "quote": "And later this week, I will also take historic action to dramatically expand production of critical minerals and rare earths here in the U.S.A.",
+    "rating": "Kept",
+    "why": "Executive Order 14241, signed March 20, 2025, directs agencies to speed permitting, prioritize mining on federal land and use financing and Defense Production Act authority to expand domestic mineral production.",
+    "done": [
+     {
+      "t": "Executive Order 14241, Immediate Measures To Increase American Mineral Production (90 FR 13673, FR Doc. 2025-05212)",
+      "u": "https://www.federalregister.gov/documents/2025/03/25/2025-05212/immediate-measures-to-increase-american-mineral-production",
+      "d": "2025-03-20",
+      "k": "executive order"
+     }
+    ],
+    "keywords": [
+     "critical minerals",
+     "rare earth",
+     "mineral production",
+     "mining",
+     "defense production act"
+    ]
+   },
+   {
+    "n": 4,
+    "said": "Balance the federal budget in the near future.",
+    "quote": "And, in the near future, I want to do what has not been done in 24 years: balance the Federal budget.",
+    "rating": "Broken",
+    "why": "He signed P.L. 119-21, which CBO estimates adds $3.4 trillion to deficits over 2025-2034; the FY2026 deficit was $2.0 trillion, and CBO notes the FY2027 budget request contained no deficit calculations.",
+    "done": [
+     {
+      "t": "CBO, Estimated Budgetary Effects of Public Law 119-21, Relative to CBO's January 2025 Baseline",
+      "u": "https://www.cbo.gov/publication/61570",
+      "d": "2025-07-21",
+      "k": "release"
+     },
+     {
+      "t": "CBO, Monthly Budget Review: Summary for Fiscal Year 2026",
+      "u": "https://www.cbo.gov/publication/61986",
+      "d": "2026-11-09",
+      "k": "release"
+     },
+     {
+      "t": "CBO, An Analysis of Spending Proposals in the President's 2027 Budget",
+      "u": "https://www.cbo.gov/publication/62546",
+      "d": "2026-04-24",
+      "k": "release"
+     }
+    ],
+    "keywords": [
+     "budget",
+     "deficit",
+     "balanced budget",
+     "fiscal year",
+     "appropriations",
+     "rescission"
+    ]
+   },
+   {
+    "n": 5,
+    "said": "Sell a $5 million \"gold card\" letting wealthy job creators buy a path to U.S. citizenship, very soon.",
+    "quote": "For $5 million, we will allow the most successful, job-creating people from all over the world to buy a path to U.S. citizenship.",
+    "rating": "Partly kept",
+    "why": "Executive Order 14351 created the Gold Card and applications opened December 10, 2025, but at $1 million for individuals ($2 million corporate), not $5 million, granting EB-1 or EB-2 green cards.",
+    "done": [
+     {
+      "t": "Executive Order 14351, The Gold Card (90 FR 46031, FR Doc. 2025-18602)",
+      "u": "https://www.federalregister.gov/documents/2025/09/24/2025-18602/the-gold-card",
+      "d": "2025-09-19",
+      "k": "executive order"
+     },
+     {
+      "t": "Trump administration launches 'Gold Card' visa website (Chris Johnson, Roll Call)",
+      "u": "https://rollcall.com/2025/12/10/trump-administration-launches-gold-card-visa-website/",
+      "d": "2025-12-10",
+      "k": "news"
+     }
+    ],
+    "keywords": [
+     "gold card",
+     "immigrant visa",
+     "employment-based",
+     "green card",
+     "investor visa"
+    ]
+   },
+   {
+    "n": 6,
+    "said": "Congress should pass permanent income tax cuts for everybody.",
+    "quote": "for this Congress to pass tax cuts for everybody. ... We're seeking permanent income tax cuts all across the board.",
+    "rating": "Kept",
+    "why": "P.L. 119-21, signed July 4, 2025, makes permanent the individual income tax rates set by the 2017 tax law.",
+    "done": [
+     {
+      "t": "Public Law 119-21, An act to provide for reconciliation pursuant to title II of H. Con. Res. 14 (139 Stat. 72)",
+      "u": "https://www.govinfo.gov/app/details/PLAW-119publ21",
+      "d": "2025-07-04",
+      "k": "law"
+     },
+     {
+      "t": "CRS Report R48611, Tax Provisions in P.L. 119-21, the FY2025 Reconciliation Law",
+      "u": "https://www.everycrsreport.com/reports/R48611.html",
+      "d": "2025-07-29",
+      "k": "release"
+     }
+    ],
+    "keywords": [
+     "income tax",
+     "tax cuts",
+     "reconciliation",
+     "tax rates",
+     "internal revenue"
+    ]
+   },
+   {
+    "n": 7,
+    "said": "No tax on tips, no tax on overtime, and no tax on Social Security benefits.",
+    "quote": "I'm calling for no tax on tips, no tax on overtime, and no tax on Social Security benefits for our great seniors.",
+    "rating": "Partly kept",
+    "why": "P.L. 119-21 created deductions for tips (up to $25,000) and overtime (up to $12,500) for 2025-2028 with income limits, and a $6,000 senior deduction instead of exempting Social Security benefits from tax.",
+    "done": [
+     {
+      "t": "Public Law 119-21 (139 Stat. 72)",
+      "u": "https://www.govinfo.gov/app/details/PLAW-119publ21",
+      "d": "2025-07-04",
+      "k": "law"
+     },
+     {
+      "t": "IRS FS-2025-03, One, Big, Beautiful Bill Act: Tax deductions for working Americans and seniors",
+      "u": "https://www.irs.gov/newsroom/one-big-beautiful-bill-act-tax-deductions-for-working-americans-and-seniors",
+      "d": "2025-07-14",
+      "k": "release"
+     }
+    ],
+    "keywords": [
+     "tips",
+     "overtime",
+     "qualified tips",
+     "social security",
+     "senior deduction"
+    ]
+   },
+   {
+    "n": 8,
+    "said": "Make car loan interest tax deductible, only for American-made cars.",
+    "quote": "And I also want to make interest payments on car loans tax deductible, but only if the car is made in America.",
+    "rating": "Kept",
+    "why": "P.L. 119-21 allows a deduction of up to $10,000 a year in car loan interest for 2025-2028 for vehicles with final assembly in the United States.",
+    "done": [
+     {
+      "t": "Public Law 119-21 (139 Stat. 72)",
+      "u": "https://www.govinfo.gov/app/details/PLAW-119publ21",
+      "d": "2025-07-04",
+      "k": "law"
+     },
+     {
+      "t": "IRS FS-2025-03, One, Big, Beautiful Bill Act: Tax deductions for working Americans and seniors",
+      "u": "https://www.irs.gov/newsroom/one-big-beautiful-bill-act-tax-deductions-for-working-americans-and-seniors",
+      "d": "2025-07-14",
+      "k": "release"
+     }
+    ],
+    "keywords": [
+     "car loan",
+     "vehicle",
+     "auto loan interest",
+     "final assembly",
+     "passenger vehicle"
+    ]
+   },
+   {
+    "n": 9,
+    "said": "Cut taxes on domestic production and manufacturing, with 100% expensing retroactive to Jan. 20, 2025.",
+    "quote": "we want to cut taxes on domestic production and all manufacturing. And just as we did before, we will provide 100-percent expensing. It will be retroactive to January 20, 2025,",
+    "rating": "Kept",
+    "why": "P.L. 119-21 provides 100% bonus depreciation for property acquired after January 19, 2025, plus an elective 100% write-off for manufacturing and production buildings.",
+    "done": [
+     {
+      "t": "Public Law 119-21 (139 Stat. 72)",
+      "u": "https://www.govinfo.gov/app/details/PLAW-119publ21",
+      "d": "2025-07-04",
+      "k": "law"
+     },
+     {
+      "t": "CRS Report R48611, Tax Provisions in P.L. 119-21, the FY2025 Reconciliation Law",
+      "u": "https://www.everycrsreport.com/reports/R48611.html",
+      "d": "2025-07-29",
+      "k": "release"
+     }
+    ],
+    "keywords": [
+     "expensing",
+     "bonus depreciation",
+     "manufacturing",
+     "qualified production property",
+     "domestic production"
+    ]
+   },
+   {
+    "n": 10,
+    "said": "Reciprocal tariffs start April 2: whatever other countries charge the U.S., the U.S. will charge them.",
+    "quote": "April 2, reciprocal tariffs kick in. And whatever they tariff us—other countries—we will tariff them.",
+    "rating": "Blocked",
+    "why": "Executive Order 14257, signed April 2, 2025 under IEEPA, imposed a 10% baseline and country-specific tariffs; the Supreme Court held on February 20, 2026 (Learning Resources, Inc. v. Trump, 6-3) that IEEPA does not authorize tariffs.",
+    "done": [
+     {
+      "t": "Executive Order 14257, Regulating Imports With a Reciprocal Tariff To Rectify Trade Practices That Contribute to Large and Persistent Annual United States Goods Trade Deficits (90 FR 15041, FR Doc. 2025-06063)",
+      "u": "https://www.federalregister.gov/documents/2025/04/07/2025-06063/regulating-imports-with-a-reciprocal-tariff-to-rectify-trade-practices-that-contribute-to-large-and",
+      "d": "2025-04-02",
+      "k": "executive order"
+     },
+     {
+      "t": "Supreme Court of the United States, Learning Resources, Inc. v. Trump, Nos. 24-1287 and 25-250 (slip opinion)",
+      "u": "https://www.supremecourt.gov/opinions/25pdf/24-1287_4gcj.pdf",
+      "d": "2026-02-20",
+      "k": "court"
+     }
+    ],
+    "keywords": [
+     "reciprocal tariff",
+     "tariff",
+     "duties",
+     "imports",
+     "trade deficit",
+     "harmonized tariff schedule"
+    ]
+   }
+  ],
+  "testable": 10,
+  "pct": 70,
+  "grade": "C",
+  "checked": "2026-12-14",
+  "second_check": "pass"
+ },
+ "interview_rule": {
+  "title": "How interview checks work",
+  "paragraphs": [
+   "Where You Stand checks what officials say in interviews the same way it checks their big speeches: what they said against what the record shows. The same rules apply to every official and every party.",
+   "Two kinds of statements count. A promise is a specific action the official or their government says it will take (\"we will sign\", \"we're going to file\"). A claim is a specific fact that can be looked up: a number, a date, an event, a vote, a rule, an action already taken (\"we did\", \"jobs rose 117,000\"). A claim counts whether it is about the official's own record, the world, or someone else, including the other party.",
+   "These do not count, and are never graded: opinions and judgments (\"a good relationship\", \"didn't make sense\"); describing words that can't be measured (\"massive\", \"flooding\", \"strong\"); predictions about what other people or countries will do; claims about why something happened (\"that's why GDP grew\"); claims about anyone's motives; general goals that name no action (\"we'll modify where we need to\"); and questions the official declines to answer. When a sentence mixes a fact with an opinion or a cause, only the fact is graded. Each skipped statement is listed with a one-line reason, so readers can see nothing was hidden.",
+   "Promises get the same ratings as speech grades: Kept, Partly kept (half), Broken, Blocked (counts as kept), No action found (counts as not kept), and Not testable yet (not counted until it is). Claims get: Matches the record (full point), Partly matches (half), Does not match the record (zero), No record found (zero; the reviewer must list every official place searched), and Can't be checked yet (not counted; checked again when the official figure comes out). We never call a statement a lie, because a record can show a statement is wrong but not what the person knew or meant. We say what the record shows.",
+   "A claim is judged against the official figure that existed on the day of the interview. Normal rounding matches. A later revision does not change the rating. If the official corrects themselves in the same interview, the corrected version is graded. A statement repeated in the same interview counts once.",
+   "No picking and choosing. Once an interview is in, every promise and claim in it is graded, in the order spoken, from the outlet's own published transcript, checked against the outlet's own video before any 'Does not match' or 'Partly' rating is published. Which interviews are in is set by rule, not by choice: every appearance by the President, Vice President or a Cabinet member (including Cabinet-level officials the White House or agency lists as Cabinet) on Meet the Press, Face the Nation, This Week, State of the Union and Fox News Sunday, plus any other on-camera or print interview with an established news outlet of any lean that publishes a full transcript or full unedited video. Clips, edited packages, social posts and news stories about an interview are not used.",
+   "Proof comes from official records first: government statistics, the Federal Register, laws, court records, agency releases and signed agreements. Where the standard measure is published by a non-government group (for example the ISM factory index), that publisher's own release is used and named. News stories never count as proof.",
+   "Every rating is checked twice. One reviewer rates it with sources; a second reviewer, working separately, opens each source and confirms the quote, the rating and the reason. If they disagree, the item is held and not published until it is settled.",
+   "Interview results are shown as their own score, 'In interviews', on the same A to F scale (A 90+, B 80-89, C 70-79, D 60-69, F under 60), next to the speech grade. They are never blended into the speech grade, so speech grades stay comparable across every official. Each interview shows its own tally, and the official's 'In interviews' letter covers every checked interview in the term. Fewer than 5 graded statements shows 'Not enough record' instead of a letter."
+  ]
+ },
+ "interview_scoring": {
+  "promise": {
+   "Kept": 1,
+   "Partly kept": 0.5,
+   "Broken": 0,
+   "Blocked": 1,
+   "No action found": 0,
+   "Not testable yet": null
+  },
+  "claim": {
+   "Matches the record": 1,
+   "Partly matches": 0.5,
+   "Does not match the record": 0,
+   "No record found": 0,
+   "Can't be checked yet": null
+  }
+ },
+ "interview_min": 5,
+ "interviews": [
+  {
+   "id": "greer-abc-2026-12-13",
+   "official": "Jamieson Greer",
+   "role": "U.S. Trade Representative",
+   "outlet": "ABC News",
+   "show": "This Week",
+   "date": "2026-12-13",
+   "transcript_url": "https://abcnews.com/Politics/week-transcript-12-13-26-rep-jamie-raskin/story?id=138876731",
+   "video_url": "https://abcnews.com/video/138884240/",
+   "statements": [
+    {
+     "n": 1,
+     "quote": "The Biden people kept what they did and really in the in the last minute, in January 2025, put out a proposed rule",
+     "kind": "claim",
+     "rating": "Partly matches",
+     "why": "Commerce did issue a rule adding chip export controls on Jan. 15, 2025, but the Federal Register lists it as an interim final rule, not a proposed rule.",
+     "sources": [
+      {
+       "t": "Federal Register search: Framework for Artificial Intelligence Diffusion (doc. 2025-00636, interim final rule, 90 FR 4544)",
+       "u": "https://www.federalregister.gov/api/v1/documents.json?conditions[term]=%22Framework+for+Artificial+Intelligence+Diffusion%22&conditions[agencies][]=industry-and-security-bureau&order=oldest",
+       "d": "2025-01-15"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true
+    },
+    {
+     "n": 2,
+     "quote": "now the Commerce Department has replaced it",
+     "kind": "claim",
+     "rating": "Matches the record",
+     "why": "A Commerce rule published Nov. 19, 2026 formally rescinds the January 2025 rule and adds remote-access controls and license requirements for five countries it cites as diversion risks.",
+     "sources": [
+      {
+       "t": "Federal Register 91 FR 74970, Addressing Remote Access to Advanced Semiconductors (doc. 2026-23529)",
+       "u": "https://www.federalregister.gov/api/v1/documents/2026-23529.json",
+       "d": "2026-11-19"
+      },
+      {
+       "t": "BIS press release: BIS Issues Rule Addressing Remote Access to American Super Intelligence Technology",
+       "u": "https://bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology",
+       "d": "2026-11-16"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 3,
+     "quote": "We're in a manufacturing expansion for the past 11 months.",
+     "kind": "claim",
+     "rating": "Matches the record",
+     "why": "The ISM Manufacturing PMI for November 2026 was 55.4 percent, its 11th straight month of growth (ISM publishes this index; no government agency does).",
+     "sources": [
+      {
+       "t": "ISM PMI Reports Roundup: November 2026 Manufacturing",
+       "u": "https://www.ismworld.org/supply-management-news-and-reports/news-publications/inside-supply-management-magazine/blog/2026/2026-12/ism-pmi-reports-roundup-november-2026-manufacturing/",
+       "d": "2026-12-01"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 4,
+     "quote": "We've gained 117,000 manufacturing jobs.",
+     "kind": "claim",
+     "rating": "Matches the record",
+     "why": "BLS reports manufacturing employment has increased by 117,000 since a recent low in December 2025.",
+     "sources": [
+      {
+       "t": "BLS, The Employment Situation, November 2026",
+       "u": "https://www.bls.gov/news.release/archives/empsit_12042026.htm?dec4=1",
+       "d": "2026-12-04"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 5,
+     "quote": "We've cut down our agricultural goods deficit.",
+     "kind": "claim",
+     "rating": "Matches the record",
+     "why": "USDA puts the fiscal 2026 farm trade deficit at $23.3 billion, down from $42.9 billion in fiscal 2025.",
+     "sources": [
+      {
+       "t": "USDA ERS/FAS, Outlook for U.S. Agricultural Trade, AES-138",
+       "u": "https://ers.usda.gov/media/30437/aes-138.pdf",
+       "d": "2026-11-24"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 6,
+     "quote": "We're now in good surplus as of the month of October.",
+     "kind": "claim",
+     "rating": "Can't be checked yet",
+     "why": "The official October 2026 farm trade figure (USDA ERS monthly data, due Dec. 10) could not be opened today, and the BEA October trade release gives no farm trade balance; not counted until a reviewer reads it.",
+     "sources": [
+      {
+       "t": "USDA ERS, U.S. Agricultural Trade Data Update (page showed last update 11/6/2026, next 12/10/2026)",
+       "u": "https://ers.usda.gov/data-products/foreign-agricultural-trade-of-the-united-states-fatus/us-agricultural-trade-data-update",
+       "d": "2026-11-06"
+      },
+      {
+       "t": "BEA, U.S. International Trade in Goods and Services, October 2026",
+       "u": "https://bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+       "d": "2026-12-08"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": false
+    },
+    {
+     "n": 7,
+     "quote": "That's why we're seeing GDP at 4.3 percent.",
+     "kind": "claim",
+     "rating": "Matches the record",
+     "why": "BEA's latest estimate puts third-quarter 2026 real GDP growth at a 4.3 percent annual rate; the 'that's why' part is a cause claim and is not graded.",
+     "sources": [
+      {
+       "t": "BEA, GDP (Second Estimate) and Corporate Profits, 3rd Quarter 2026",
+       "u": "https://bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
+       "d": "2026-11-25"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 8,
+     "quote": "So, for a few months we had tariffs, including on some of these items.",
+     "kind": "claim",
+     "rating": "Matches the record",
+     "why": "Reciprocal tariffs started under the April 2, 2025 order, and the Nov. 14, 2025 order exempted coffee, bananas and other farm goods from Nov. 13, 2025, about seven months later.",
+     "sources": [
+      {
+       "t": "Executive Order 14360, Modifying the Scope of the Reciprocal Tariff With Respect to Certain Agricultural Products (American Presidency Project copy)",
+       "u": "https://www.presidency.ucsb.edu/documents/executive-order-14360-modifying-the-scope-the-reciprocal-tariff-with-respect-certain",
+       "d": "2025-11-14"
+      },
+      {
+       "t": "White House fact sheet on the agricultural products order",
+       "u": "https://www.whitehouse.gov/fact-sheets/2025/11/fact-sheet-following-trade-deal-announcements-president-donald-j-trump-modifies-the-scope-of-the-reciprocal-tariffs-with-respect-to-certain-agricultural-products",
+       "d": "2025-11-14"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 9,
+     "quote": "So, we took the tariffs off of those countries in connection with those deals.",
+     "kind": "claim",
+     "rating": "Partly matches",
+     "why": "The order cites the trade deals, but it removed tariffs on certain farm products from every country, not on those countries, and their other goods kept reciprocal tariffs (for example 19 percent on Malaysia).",
+     "sources": [
+      {
+       "t": "Executive Order 14360 (American Presidency Project copy)",
+       "u": "https://www.presidency.ucsb.edu/documents/executive-order-14360-modifying-the-scope-the-reciprocal-tariff-with-respect-certain",
+       "d": "2025-11-14"
+      },
+      {
+       "t": "USTR fact sheet: United States and Malaysia Reach an Agreement on Reciprocal Trade",
+       "u": "https://ustr.gov/about/policy-offices/press-office/fact-sheets/2025/october/fact-sheet-united-states-and-malaysia-reach-agreement-reciprocal-trade",
+       "d": "2025-10"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": false
+    },
+    {
+     "n": 10,
+     "quote": "They moved their tariffs on our goods to zero percent.",
+     "kind": "claim",
+     "rating": "Partly matches",
+     "why": "Indonesia agreed to remove tariff barriers on over 99 percent of U.S. products, but Ecuador agreed to 'reduce or eliminate' tariffs in key sectors and Malaysia to 'significant preferential market access', not zero across the board.",
+     "sources": [
+      {
+       "t": "White House fact sheet: Trump Administration Finalizes Trade Deal with Indonesia",
+       "u": "https://www.whitehouse.gov/fact-sheets/2026/02/fact-sheet-trump-administration-finalizes-trade-deal-with-indonesia",
+       "d": "2026-02-19"
+      },
+      {
+       "t": "White House joint statement: Framework for United States-Ecuador Agreement on Reciprocal Trade",
+       "u": "https://www.whitehouse.gov/briefings-statements/2025/11/joint-statement-on-framework-for-united-states-ecuador-agreement-on-reciprocal-trade/?query-11-page=3",
+       "d": "2025-11-13"
+      },
+      {
+       "t": "USTR fact sheet: United States and Malaysia Reach an Agreement on Reciprocal Trade",
+       "u": "https://ustr.gov/about/policy-offices/press-office/fact-sheets/2025/october/fact-sheet-united-states-and-malaysia-reach-agreement-reciprocal-trade",
+       "d": "2025-10"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true
+    }
+   ],
+   "skipped_count": 22,
+   "status": "held",
+   "held_reason": "The two reviewers disagree on statement 9, four statements still need grading, and the video check is not done. Held until both checks agree."
+  }
+ ],
+ "roster": [
+  {
+   "name": "Donald J. Trump",
+   "title": "President",
+   "match": [
+    "Trump",
+    "President Trump"
+   ]
+  },
+  {
+   "name": "JD Vance",
+   "title": "Vice President",
+   "match": [
+    "JD Vance",
+    "Vance",
+    "Vice President Vance"
+   ]
+  },
+  {
+   "name": "Marco Rubio",
+   "title": "Secretary of State (also serving as National Security Adviser)",
+   "match": [
+    "Marco Rubio",
+    "Rubio",
+    "Secretary Rubio"
+   ]
+  },
+  {
+   "name": "Scott Bessent",
+   "title": "Secretary of the Treasury",
+   "match": [
+    "Scott Bessent",
+    "Bessent",
+    "Treasury Secretary Bessent"
+   ]
+  },
+  {
+   "name": "Pete Hegseth",
+   "title": "Secretary of Defense (secondary title: Secretary of War)",
+   "match": [
+    "Pete Hegseth",
+    "Hegseth",
+    "War Secretary Hegseth"
+   ]
+  },
+  {
+   "name": "Todd Blanche",
+   "title": "Attorney General",
+   "match": [
+    "Todd Blanche",
+    "Blanche",
+    "Attorney General Blanche"
+   ]
+  },
+  {
+   "name": "Doug Burgum",
+   "title": "Secretary of the Interior",
+   "match": [
+    "Doug Burgum",
+    "Burgum",
+    "Interior Secretary Burgum"
+   ]
+  },
+  {
+   "name": "Brooke Rollins",
+   "title": "Secretary of Agriculture",
+   "match": [
+    "Brooke Rollins",
+    "Rollins",
+    "Agriculture Secretary Rollins"
+   ]
+  },
+  {
+   "name": "Howard Lutnick",
+   "title": "Secretary of Commerce",
+   "match": [
+    "Howard Lutnick",
+    "Lutnick",
+    "Commerce Secretary Lutnick"
+   ]
+  },
+  {
+   "name": "Keith Sonderling",
+   "title": "Secretary of Labor",
+   "match": [
+    "Keith Sonderling",
+    "Sonderling",
+    "Labor Secretary Sonderling"
+   ]
+  },
+  {
+   "name": "Robert F. Kennedy Jr.",
+   "title": "Secretary of Health and Human Services",
+   "match": [
+    "RFK Jr.",
+    "Robert F. Kennedy Jr.",
+    "Kennedy"
+   ]
+  },
+  {
+   "name": "Scott Turner",
+   "title": "Secretary of Housing and Urban Development",
+   "match": [
+    "Scott Turner",
+    "HUD Secretary Turner",
+    "Secretary Turner"
+   ]
+  },
+  {
+   "name": "Sean Duffy",
+   "title": "Secretary of Transportation",
+   "match": [
+    "Sean Duffy",
+    "Duffy",
+    "Transportation Secretary Duffy"
+   ]
+  },
+  {
+   "name": "Chris Wright",
+   "title": "Secretary of Energy",
+   "match": [
+    "Chris Wright",
+    "Energy Secretary Wright",
+    "Secretary Wright"
+   ]
+  },
+  {
+   "name": "Linda McMahon",
+   "title": "Secretary of Education",
+   "match": [
+    "Linda McMahon",
+    "McMahon",
+    "Education Secretary McMahon"
+   ]
+  },
+  {
+   "name": "Doug Collins",
+   "title": "Secretary of Veterans Affairs",
+   "match": [
+    "Doug Collins",
+    "VA Secretary Collins",
+    "Secretary Collins"
+   ]
+  },
+  {
+   "name": "Markwayne Mullin",
+   "title": "Secretary of Homeland Security",
+   "match": [
+    "Markwayne Mullin",
+    "Mullin",
+    "DHS Secretary Mullin"
+   ]
+  },
+  {
+   "name": "Stephen Miller",
+   "title": "White House Chief of Staff",
+   "match": [
+    "Stephen Miller",
+    "Miller",
+    "Chief of Staff Miller"
+   ]
+  },
+  {
+   "name": "Lee Zeldin",
+   "title": "Administrator, Environmental Protection Agency",
+   "match": [
+    "Lee Zeldin",
+    "Zeldin",
+    "EPA Administrator Zeldin"
+   ]
+  },
+  {
+   "name": "Russell Vought",
+   "title": "Director, Office of Management and Budget",
+   "match": [
+    "Russ Vought",
+    "Russell Vought",
+    "Vought"
+   ]
+  },
+  {
+   "name": "Jay Clayton",
+   "title": "Director of National Intelligence",
+   "match": [
+    "Jay Clayton",
+    "Clayton",
+    "DNI Clayton"
+   ]
+  },
+  {
+   "name": "John Ratcliffe",
+   "title": "Director, Central Intelligence Agency",
+   "match": [
+    "John Ratcliffe",
+    "Ratcliffe",
+    "CIA Director Ratcliffe"
+   ]
+  },
+  {
+   "name": "Jamieson Greer",
+   "title": "U.S. Trade Representative",
+   "match": [
+    "Jamieson Greer",
+    "Greer",
+    "USTR Greer"
+   ]
+  },
+  {
+   "name": "Mike Waltz",
+   "title": "U.S. Ambassador to the United Nations; named White House Press Secretary effective 2027-01-01",
+   "match": [
+    "Mike Waltz",
+    "Waltz",
+    "Ambassador Waltz"
+   ]
+  },
+  {
+   "name": "Kelly Loeffler",
+   "title": "Administrator, Small Business Administration",
+   "match": [
+    "Kelly Loeffler",
+    "Loeffler",
+    "SBA Administrator Loeffler"
+   ]
+  }
+ ],
+ "labels": {
+  "ticker": {
+   "executive_order": "Executive order",
+   "proclamation": "Proclamation",
+   "memorandum": "Memorandum",
+   "notice": "Notice",
+   "determination": "Determination",
+   "presidential_order": "Presidential order",
+   "other": "Presidential document",
+   "signed_into_law": "Signed into law",
+   "veto": "Vetoed",
+   "nomination": "Nominated",
+   "confirmed": "Confirmed",
+   "returned": "Returned"
+  },
+  "status": {
+   "white_house": "Posted by the White House",
+   "federal_register": "Published in the Federal Register"
+  },
+  "official_title_tooltip": "Official title, as written by the issuing office.",
+  "sections": {
+   "ticker": {
+    "title": "Ticker",
+    "line": "Official actions by the sitting administration, from government sources, as they post."
+   },
+   "rating": {
+    "title": "Said vs. Done",
+    "line": "The president's promises from the first major address, checked against official actions. Same method as every official."
+   },
+   "moments": {
+    "title": "Moments",
+    "line": "Administration officials on camera, in their own words, from the outlets that aired them."
+   }
+  },
+  "clip_badge": "Not graded",
+  "clip_note": "Clips are here to watch. They never count toward any grade.",
+  "avoid_words": [
+   "breaking",
+   "slams",
+   "blasts",
+   "rips",
+   "destroys",
+   "historic",
+   "major",
+   "controversial",
+   "sweeping",
+   "crackdown",
+   "rollback",
+   "win",
+   "loss",
+   "attack",
+   "extreme",
+   "radical",
+   "landmark",
+   "shocking",
+   "finally",
+   "so-called"
+  ]
+ },
+ "clip_channels": [
+  {
+   "outlet": "The White House",
+   "id": "UCYxRlFDqcWM4y7FfpiAN3KQ",
+   "lean": "n/a (government primary source)"
+  },
+  {
+   "outlet": "NBC News",
+   "id": "UCeY0bbntWzzVIaj2z3QigXg",
+   "lean": "Lean Left"
+  },
+  {
+   "outlet": "CBS News",
+   "id": "UC8p1vwvWtl6T73JiExfWs1g",
+   "lean": "Lean Left"
+  },
+  {
+   "outlet": "CBS News (Face the Nation channel)",
+   "id": "UC2x_qNZXKDxNP1j4jvHATRQ",
+   "lean": "Lean Left"
+  },
+  {
+   "outlet": "ABC News",
+   "id": "UCBi2mrWuNuyYy4gbM6fU18Q",
+   "lean": "Lean Left"
+  },
+  {
+   "outlet": "CNN",
+   "id": "UCupvZG-5ko_eiXAupbDfxWw",
+   "lean": "Lean Left"
+  },
+  {
+   "outlet": "Fox News",
+   "id": "UCXIJgqnII2ZOINSWNOGFThA",
+   "lean": "Right"
+  },
+  {
+   "outlet": "C-SPAN",
+   "id": "UCb--64Gl51jIEVE-GLDAVTg",
+   "lean": "Center"
+  },
+  {
+   "outlet": "PBS NewsHour",
+   "id": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
+   "lean": "Lean Left"
+  },
+  {
+   "outlet": "NewsNation",
+   "id": "UCCjG8NtOig0USdrT5D1FpxQ",
+   "lean": "Center"
+  },
+  {
+   "outlet": "Newsmax",
+   "id": "UCx6h-dWzJ5NpAlja1YsApdg",
+   "lean": "Lean Right"
+  },
+  {
+   "outlet": "Fox Business",
+   "id": "UCCXoCcu9Rp7NPbTzIvogpZg",
+   "lean": "Lean Right"
+  },
+  {
+   "outlet": "The Hill",
+   "id": "UCPWXiRWZ29zrxPFIQT7eHSA",
+   "lean": "Center"
+  }
+ ]
+}
