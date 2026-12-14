@@ -1,5 +1,6 @@
 // The administration section (data/admin*.json): ticker, Said vs. Done grade, interview checks, moments.
-// Checks: shows for everyone; grade letter matches the published rule; held interviews show no letter; clips say
+// Checks: shows only for testers (tester link turns it on, tester=off turns it off), others see no change; tester notes
+// open an email with the answers; grade letter matches the published rule; held interviews show no letter; clips say
 // "Not graded"; all links https; no sideways scroll; no script errors; other grades on the page unchanged with or
 // without this section; a missing ticker file or admin file shows a message instead of breaking the page; a new
 // president shows "Grade coming"; reduced motion stops the crawl. Saves screenshots to test-shots/.
@@ -20,7 +21,8 @@ fs.mkdirSync('test-shots', { recursive: true });
     await p.route(u => !u.href.startsWith('http://localhost:' + PORT), r => r.abort());
     for (const [f, body] of Object.entries(opts.files || {})) await p.route('**/data/' + f, r => body === null ? r.fulfill({ status: 404, body: '' }) : r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(body) }));
     await p.goto('http://localhost:' + PORT + '/', { waitUntil: 'load' });
-    await p.evaluate(() => { localStorage.clear(); localStorage.setItem('wysOnbSeen', '1'); localStorage.setItem('wys_zip', '90012'); }); await p.reload({ waitUntil: 'load' });
+    await p.evaluate(tester => { localStorage.clear(); localStorage.setItem('wysOnbSeen', '1'); localStorage.setItem('wys_zip', '90012'); if (tester) localStorage.setItem('wysTester', '1'); }, opts.tester !== false);
+    await p.goto('http://localhost:' + PORT + '/' + (opts.query || ''), { waitUntil: 'load' });
     await p.waitForTimeout(3000); p.errs = errs; return p;
   }
   const info = p => p.evaluate(() => { const s = document.getElementById('wysAdmin'); const box = document.getElementById('adBox');
@@ -47,11 +49,24 @@ fs.mkdirSync('test-shots', { recursive: true });
     await p.screenshot({ path: `test-shots/admin-${vp.width}.png` });
     await p.evaluate(() => document.querySelectorAll('#wysAdmin details').forEach(d => d.open = true));
     await p.screenshot({ path: `test-shots/admin-${vp.width}-open.png`, fullPage: false });
+    // Tester notes: three questions, Send opens an email to the team with the answers filled in
+    ok(await p.evaluate(() => document.querySelectorAll('#adFb textarea').length === 3 && /Test version/.test(document.getElementById('wysAdmin').textContent)), 'test version label and 3 tester questions show' + w);
+    await p.fill('#adQ1', 'Ticker date looks off'); await p.fill('#adQ3', 'No'); await p.click('#adFbGo').catch(() => {});
+    const href = await p.evaluate(() => document.getElementById('adFbGo').getAttribute('data-href') || '');
+    ok(href.startsWith('mailto:current.hue83@gmail.com?') && decodeURIComponent(href).includes('Ticker date looks off') && decodeURIComponent(href).includes('(no answer)'), 'Send to the team fills an email with the answers' + w);
     const otherWith = r.other; await p.close();
+    // Only testers see it: no tester flag, no section, every other grade the same
+    p = await page(vp, { tester: false }); r = await info(p);
+    ok(!r.exists && r.other === otherWith && p.errs.length === 0, 'visitors who are not testers see no change' + w); await p.close();
+    p = await page(vp, { tester: false, query: '?tester=wys-test-7k2' }); r = await info(p);
+    ok(r.exists && r.visible && await p.evaluate(() => localStorage.getItem('wysTester') === '1'), 'tester link turns the section on for that device' + w); await p.close();
+    p = await page(vp, { query: '?tester=off' }); r = await info(p);
+    ok(!r.exists, 'tester=off turns it back off' + w); await p.close();
     // Other grades on the page are the same when this section's files are missing
     p = await page(vp, { files: { 'admin.json': null, 'admin_ticker.json': null, 'admin_moments.json': null } }); r = await info(p);
     ok(r.other === otherWith, 'every other grade on the page unchanged without this section' + w);
     ok(/could not load/.test(r.text), 'missing files show a message, not a broken page' + w);
+    ok(await p.evaluate(() => !!document.getElementById('adFbGo')), 'tester notes still work when files are missing' + w);
     ok(p.errs.length === 0, 'no script errors when files are missing' + w); await p.close();
     p = await page(vp, { files: { 'admin_ticker.json': null } }); r = await info(p);
     ok(/ticker could not load/.test(r.text) && r.grades[0] === letter, 'missing ticker keeps the grade showing' + w); await p.close();

@@ -4663,6 +4663,11 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
    3. Moments: clips from the outlets' own channels. Never part of any grade.
    This code reads no other grade and writes none. */
 (function(){
+  /* Test group only, for now. A tester opens the site once with ?tester=wys-test-7k2 and this section shows on that
+     device from then on (?tester=off turns it off). Everyone else sees no change. Unlisted, not secret. */
+  try{ var tq=new URLSearchParams(location.search).get('tester'); if(tq==='wys-test-7k2') localStorage.setItem('wysTester','1'); else if(tq==='off') localStorage.removeItem('wysTester'); }catch(_){}
+  var isTester=false; try{ isTester=localStorage.getItem('wysTester')==='1'; }catch(_){}
+  if(!isTester) return;
   var wrap=document.querySelector('.wrap'); if(!wrap) return;
   var A=null,T=null,M=null;
   var css=document.createElement('style');
@@ -4672,10 +4677,23 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
    +'#wysAdmin .ad-tk a{margin-right:28px;color:inherit}#wysAdmin .ad-tk b{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;margin-right:6px}'
    +'@keyframes adrun{from{transform:translateX(0)}to{transform:translateX(-100%)}}@media (prefers-reduced-motion:reduce){#wysAdmin .ad-tk{white-space:normal}#wysAdmin .ad-tk .ad-run{animation:none;padding-left:0}}'
    +'#wysAdmin .ad-g{display:inline-block;min-width:44px;text-align:center;font-size:26px;font-weight:800;margin-right:10px;vertical-align:middle}#wysAdmin details{margin:6px 0}#wysAdmin details ul{margin-top:8px}'
-   +'#wysAdmin .ad-sh{min-height:44px;padding:0 14px;border-radius:22px;border:1px solid currentColor;background:transparent;color:inherit;cursor:pointer;font-size:13px}';
+   +'#wysAdmin .ad-sh{min-height:44px;padding:0 14px;border-radius:22px;border:1px solid currentColor;background:transparent;color:inherit;cursor:pointer;font-size:13px}'
+   +'#wysAdmin #adFb label{display:block;margin:0 0 10px;font-size:14px}#wysAdmin #adFb textarea{display:block;box-sizing:border-box;width:100%;min-height:64px;margin-top:6px;padding:8px;font:inherit;font-size:16px;color:inherit;background:transparent;border:1px solid currentColor;border-radius:8px}';
   document.head.appendChild(css);
   var sec=document.createElement('section'); sec.id='wysAdmin'; sec.setAttribute('aria-labelledby','ad-h');
-  sec.innerHTML='<h2 id="ad-h">The administration</h2><p class="tn-sub">What the sitting administration does, as it posts, and how its promises check out. Same rules for every party.</p><div id="adBox"><p class="tn-note">Loading…</p></div>';
+  sec.innerHTML='<h2 id="ad-h">The administration</h2><p class="tn-sub">What the sitting administration does, as it posts, and how its promises check out. Same rules for every party.</p><p class="tn-note"><strong>Test version.</strong> Only testers see this section. Tell us what's wrong, unclear or missing.</p><div id="adBox"><p class="tn-note">Loading…</p></div>';
+  sec.insertAdjacentHTML('beforeend','<div class="tn-i" id="adFb"><p class="tn-n">Tester notes</p>'
+    +'<label>1. Was anything wrong or out of date? Where?<textarea id="adQ1"></textarea></label>'
+    +'<label>2. Was anything hard to understand?<textarea id="adQ2"></textarea></label>'
+    +'<label>3. Did any part seem to take a side? Which part?<textarea id="adQ3"></textarea></label>'
+    +'<button type="button" class="ad-sh" id="adFbGo">Send to the team</button>'
+    +'<p class="tn-note">Opens your email with your notes filled in. Nothing goes out until you press Send there.</p></div>');
+  document.getElementById('adFbGo').addEventListener('click',function(){
+    var q=['Was anything wrong or out of date? Where?','Was anything hard to understand?','Did any part seem to take a side? Which part?'];
+    var body=q.map(function(x,k){ return (k+1)+'. '+x+'\n'+(document.getElementById('adQ'+(k+1)).value||'(no answer)')+'\n'; }).join('\n')+'\nPage: '+location.origin+location.pathname+'#wysAdmin\nScreen: '+innerWidth+' wide';
+    var href='mailto:current.hue83@gmail.com?subject='+encodeURIComponent('Where You Stand test notes: The administration')+'&body='+encodeURIComponent(body);
+    this.setAttribute('data-href',href); location.href=href;
+  });
   var tr=document.getElementById('wysTrending'), home=document.getElementById('wysHome');
   if(tr) wrap.insertBefore(sec,tr); else if(home&&home.nextSibling) wrap.insertBefore(sec,home.nextSibling); else wrap.appendChild(sec);
   var box=document.getElementById('adBox');
