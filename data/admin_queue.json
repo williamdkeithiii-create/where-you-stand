@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T13:07:07Z",
+ "updated": "2026-12-14T14:07:25Z",
  "people": 641,
  "feeds": {
   "https://www.cbsnews.com/latest/rss/face-the-nation": "ok",
@@ -173,6 +173,19 @@
    "note": "Found on the CBS 2026 transcripts index. No administration official in this episode."
   },
   {
+   "id": "iv:https://www.nbcnews.com/meet-the-press/video/dec-13-zohran-mamdani-rahm-emanuel-and-thom-tillis-275197509743",
+   "t": "Meet the Press, Dec. 13, 2026: Zohran Mamdani, Rahm Emanuel, Thom Tillis",
+   "u": "https://www.nbcnews.com/meet-the-press/video/dec-13-zohran-mamdani-rahm-emanuel-and-thom-tillis-275197509743",
+   "d": "2026-12-13",
+   "outlet": "NBC News",
+   "who": [
+    "Zohran Mamdani",
+    "Thom Tillis"
+   ],
+   "status": "to be checked",
+   "note": "Full episode video page; find NBC's own transcript."
+  },
+  {
    "id": "iv:https://www.cbsnews.com/news/trump-ukraine-russia-war-putin-escalations/",
    "t": "Trump says Ukraine war needs to end, confident Putin will stop escalations",
    "u": "https://www.cbsnews.com/news/trump-ukraine-russia-war-putin-escalations/",
@@ -301,6 +314,20 @@
    "note": "Opened leads Dec. 14: no Fox News Sunday transcript found on foxnews.com; this video page may be an edited segment. Needs a full transcript or full unedited video."
   },
   {
+   "id": "iv:https://www.nbcnews.com/meet-the-press/transcripts/meet-press-december-6-2026-rcna613090",
+   "t": "Meet the Press, Dec. 6, 2026 (transcript): AG Todd Blanche, Sen. Elizabeth Warren, Sen. Chris Van Hollen",
+   "u": "https://www.nbcnews.com/meet-the-press/transcripts/meet-press-december-6-2026-rcna613090",
+   "d": "2026-12-06",
+   "outlet": "NBC News",
+   "who": [
+    "Todd Blanche",
+    "Elizabeth Warren",
+    "Chris Van Hollen"
+   ],
+   "status": "held",
+   "note": "Blanche graded (blanche-nbc-2026-12-06), held: statement 5 unsettled and video check not done. Warner/Van Hollen still to be checked."
+  },
+  {
    "id": "iv:https://www.cbsnews.com/news/east-potomac-golf-course-trump-storm/",
    "t": "Golfers return to East Potomac after storm despite Trump comments",
    "u": "https://www.cbsnews.com/news/east-potomac-golf-course-trump-storm/",
@@ -341,33 +368,6 @@
    ],
    "status": "to be checked",
    "note": null
-  },
-  {
-   "id": "iv:https://www.nbcnews.com/meet-the-press/transcripts/meet-press-december-6-2026-rcna613090",
-   "t": "Meet the Press, Dec. 6, 2026 (transcript): AG Todd Blanche, Sen. Elizabeth Warren, Sen. Chris Van Hollen",
-   "u": "https://www.nbcnews.com/meet-the-press/transcripts/meet-press-december-6-2026-rcna613090",
-   "d": "2026-12-06",
-   "outlet": "NBC News",
-   "who": [
-    "Todd Blanche",
-    "Elizabeth Warren",
-    "Chris Van Hollen"
-   ],
-   "status": "held",
-   "note": "Blanche graded (blanche-nbc-2026-12-06), held: statement 5 unsettled and video check not done. Warner/Van Hollen still to be checked."
-  },
-  {
-   "id": "iv:https://www.nbcnews.com/meet-the-press/video/dec-13-zohran-mamdani-rahm-emanuel-and-thom-tillis-275197509743",
-   "t": "Meet the Press, Dec. 13, 2026: Zohran Mamdani, Rahm Emanuel, Thom Tillis",
-   "u": "https://www.nbcnews.com/meet-the-press/video/dec-13-zohran-mamdani-rahm-emanuel-and-thom-tillis-275197509743",
-   "d": "2026-12-13",
-   "outlet": "NBC News",
-   "who": [
-    "Zohran Mamdani",
-    "Thom Tillis"
-   ],
-   "status": "to be checked",
-   "note": "Full episode video page; find NBC's own transcript."
   }
  ]
 }
