@@ -53,7 +53,7 @@ jobs:
         run: |
           git config user.name "where-you-stand-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/admin_ticker.json data/admin_moments.json data/admin_queue.json data/admin_sources.json data/admin_stress.json test-shots || true
+          git add data/admin_ticker.json data/admin_moments.json data/admin_queue.json data/admin_sources.json data/admin_stress.json data/admin_history.json test-shots || true
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
           git commit -m "Administration refresh on test branch $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done
