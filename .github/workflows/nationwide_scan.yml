@@ -1,0 +1,20 @@
+name: Nationwide scan (test branch helper, run log only)
+on:
+  push:
+    branches: [leg-links-2]
+    paths: ['scripts/nationwide/scan.py', '.github/workflows/nationwide_scan.yml']
+permissions:
+  contents: read
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          curl -sSfL -o /tmp/est.csv https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/cities/totals/sub-est2024.csv
+          curl -sSfL -o /tmp/gaz.zip https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip
+          cd /tmp && unzip -o -q gaz.zip
+          git clone -q --depth 1 https://github.com/openstates/people /tmp/osp
+          pip install -q pyyaml
+      - run: python3 -I scripts/nationwide/scan.py /tmp/est.csv /tmp/2024_Gaz_place_national.txt /tmp/osp
