@@ -4676,7 +4676,7 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
    +'#wysAdmin .ad-tk .ad-run{display:inline-block;padding-left:100%;animation:adrun var(--ad-s,120s) linear infinite}#wysAdmin .ad-tk:hover .ad-run,#wysAdmin .ad-tk:focus-within .ad-run{animation-play-state:paused}'
    +'#wysAdmin .ad-tk a{margin-right:28px;color:inherit}#wysAdmin .ad-tk b{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;margin-right:6px}'
    +'@keyframes adrun{from{transform:translateX(0)}to{transform:translateX(-100%)}}@media (prefers-reduced-motion:reduce){#wysAdmin .ad-tk{white-space:normal}#wysAdmin .ad-tk .ad-run{animation:none;padding-left:0}}'
-   +'#wysAdmin .ad-g{display:inline-block;min-width:44px;text-align:center;font-size:26px;font-weight:800;margin-right:10px;vertical-align:middle}#wysAdmin details{margin:6px 0}#wysAdmin details ul{margin-top:8px}'
+   +'#wysAdmin .ad-g{display:inline-block;min-width:44px;text-align:center;font-size:26px;font-weight:800;margin-right:10px;vertical-align:middle}#wysAdmin details{margin:6px 0}#wysAdmin details ul{margin-top:8px}#wysAdmin .ad-pl{list-style:none;padding:0}#wysAdmin .ad-p{margin:0 0 14px}#wysAdmin .ad-p>p{margin:0 0 4px}'
    +'#wysAdmin .ad-sh{min-height:44px;padding:0 14px;border-radius:22px;border:1px solid currentColor;background:transparent;color:inherit;cursor:pointer;font-size:13px}'
    +'#wysAdmin #adFb label{display:block;margin:0 0 10px;font-size:14px}#wysAdmin #adFb textarea{display:block;box-sizing:border-box;width:100%;min-height:64px;margin-top:6px;padding:8px;font:inherit;font-size:16px;color:inherit;background:transparent;border:1px solid currentColor;border-radius:8px}';
   css.textContent+='#wysAdmin[hidden]{display:none!important}#wysAdminBar{box-sizing:border-box;max-width:var(--wh-w,1100px);margin:8px auto 12px}'
@@ -4712,7 +4712,8 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
     if(T&&T.new_administration){ g.textContent='Grade coming'; g.style.color=''; }
     else { try{ var s=score(A.president.promises); g.textContent=s?s.grade:'–'; g.style.color=s?gc(s.grade):''; g.title=s?'Said vs. Done: '+s.pct+' of 100':''; }catch(_){ g.textContent='–'; } }
     if(!T||!T.items||!T.items.length){ run.innerHTML='<span class="note" style="padding:8px">The ticker could not load. Try again in a minute.</span>'; tm.classList.add('still'); return; }
-    var L=T.items.slice(0,40), still=(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)||L.length<5;
+    var G=[]; try{ people().forEach(function(p){ var i=p.list[0]; if(i.status==='published') G.push({kind:'Graded',t:p.name+' · '+(p.s?p.s.grade+' ('+p.s.pct+')':'Not enough record yet')+' · '+i.outlet+(i.show?' '+i.show:''),d:i.date}); }); }catch(_){}
+    var L=G.slice(0,15).concat(T.items.slice(0,40)), still=(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)||L.length<5;
     function it(i,d){ return '<button type="button" class="ab-i'+(d?' ab-dup" aria-hidden="true" tabindex="-1"':'"')+'><b>'+e(i.kind)+'</b><span>'+e(i.t)+'</span><em>'+e(when(i.d))+'</em></button>'; }
     run.innerHTML=L.map(function(i){ return it(i,0); }).join('')+(still?'':L.map(function(i){ return it(i,1); }).join(''));
     run.style.animationDuration=Math.max(40,L.length*5)+'s'; tm.classList.toggle('still',still);
@@ -4744,20 +4745,42 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
       +'<p class="tn-note">Said: the first 10 checkable promises in '+a(p.address.u,p.address.t+', '+when(p.address.d))+'. Done: official records. Checked '+e(when(p.checked))+'.</p>'
       +'<details><summary>See all '+p.promises.length+' promises and sources</summary><ul>'+rows+'</ul></details></div>';
   }
+  /* One grade per official (Will, Dec 14, 2026): every elected official and every administration official, White House
+     staff included, is checked the same way. Only published interviews count; the same score() rule as every grade. */
+  function people(){
+    var by={}, order=[];
+    (A.interviews||[]).forEach(function(i){
+      var k=i.official; if(!by[k]){ by[k]={name:k, role:i.role, list:[], st:[]}; order.push(k); }
+      by[k].list.push(i); if(i.status==='published') by[k].st=by[k].st.concat(i.statements);
+    });
+    return order.map(function(k){ var p=by[k]; p.list.sort(function(x,y){ return String(y.date).localeCompare(String(x.date)); }); p.last=p.list[0].date; p.s=score(p.st);
+      p.n=p.st.filter(function(x){ return x.rating in PTS; }).length; return p; })
+      .sort(function(x,y){ return String(y.last).localeCompare(String(x.last)); });
+  }
   function interviews(){
     var L=(A.interviews||[]).slice().sort(function(x,y){ return String(y.date).localeCompare(String(x.date)); });
-    var pub=[]; L.forEach(function(i){ if(i.status==='published') pub=pub.concat(i.statements); });
-    var s=score(pub);
-    var head=s?'<p><span class="ad-g" style="color:'+gc(s.grade)+'">'+e(s.grade)+'</span>In interviews · '+s.pct+' of 100 on '+s.n+' checked statements</p>':'<p>In interviews: not enough checked record yet.</p>';
-    var rows=L.map(function(i){
-      var held=i.status!=='published', sc=held?null:score(i.statements);
-      var st=i.statements.map(function(x){ return '<li><strong>'+e(held?'Being checked':x.rating)+':</strong> “'+e(x.quote)+'”'+(held?'':'<br><span class="tn-note">'+e(x.why)+' '+x.sources.map(function(d){ return a(d.u,d.t); }).join(' · ')+'</span>')+'</li>'; }).join('');
-      return '<li><strong>'+e(i.official)+'</strong>, '+e(i.role)+' · '+e(i.outlet)+' '+e(i.show)+' · '+e(when(i.date))+' · '+(held?'Held for a second check':(sc?sc.grade+' ('+sc.pct+')':'Not enough record'))
-        +'<br><span class="tn-note">'+a(i.transcript_url,'Transcript')+' · '+a(i.video_url,'Video on '+i.outlet)+(held?' · '+e(i.held_reason):'')+'</span><details><summary>Statements ('+i.statements.length+')</summary><ul>'+st+'</ul></details></li>';
+    var P=people();
+    var rows=P.map(function(p){
+      var g=p.s?'<span class="ad-g" style="color:'+gc(p.s.grade)+'">'+e(p.s.grade)+'</span>':'<span class="ad-g" title="Not enough record">?</span>';
+      var sub=p.s?p.s.pct+' of 100 on '+p.s.n+' checked statements':'Not enough record yet ('+p.n+' of 5 checked statements)';
+      var ivs=p.list.map(function(i){
+        var held=i.status!=='published', sc=held?null:score(i.statements);
+        var st=i.statements.map(function(x){ return '<li><strong>'+e(held?'Being checked':x.rating)+':</strong> “'+e(x.quote)+'”'+(held?'':'<br><span class="tn-note">'+e(x.why)+' '+x.sources.map(function(d){ return a(d.u,d.t); }).join(' · ')+'</span>')+'</li>'; }).join('');
+        return '<li>'+e(i.outlet)+(i.show?' '+e(i.show):'')+' · '+e(when(i.date))+' · '+(held?'Held for a second check':(sc?sc.grade+' ('+sc.pct+')':i.statements.length+' checked'))
+          +'<br><span class="tn-note">'+a(i.transcript_url,'Transcript')+(i.video_url?' · '+a(i.video_url,'Video on '+i.outlet):'')+(held&&i.held_reason?' · '+e(i.held_reason):'')+'</span>'
+          +'<details><summary>Statements ('+i.statements.length+')</summary><ul>'+st+'</ul></details></li>';
+      }).join('');
+      return '<li class="ad-p"><p>'+g+'<strong>'+e(p.name)+'</strong>, '+e(p.role)+'<br><span class="tn-note">'+sub+'</span></p><ul>'+ivs+'</ul></li>';
     }).join('');
+    var roster=(A.roster||[]).concat(A.staff||[]), have={}; P.forEach(function(p){ have[p.name]=1; });
+    var none=roster.filter(function(r){ return !have[r.name]; }).map(function(r){ return '<li><strong>'+e(r.name)+'</strong>, '+e(r.title)+' · No interview checked yet</li>'; }).join('');
+    var q=(A.queue_count!=null)?A.queue_count:null;
     var rule=(A.interview_rule&&A.interview_rule.paragraphs||[]).map(function(x){ return '<p class="tn-note" style="margin:0 0 6px">'+e(x)+'</p>'; }).join('');
-    return '<div class="tn-i"><p class="tn-n">Interview checks</p>'+head+'<p class="tn-note">A separate score on the same scale. It never changes the Said vs. Done grade above. Opinions are never graded.</p>'
-      +(rows?'<ul>'+rows+'</ul>':'')+'<details><summary>How interview checks work</summary>'+rule+'</details></div>';
+    return '<div class="tn-i"><p class="tn-n">Interview checks · every elected official and the administration</p>'
+      +'<p class="tn-note">What officials say in interviews, checked against the record. Same rules for every office and every party. A grade needs at least 5 checked statements. Opinions are never graded. It never changes the Said vs. Done grade or any other grade.</p>'
+      +(rows?'<ul class="ad-pl">'+rows+'</ul>':'<p>No interviews checked yet.</p>')
+      +(none?'<details><summary>Administration officials with no interview checked yet</summary><ul>'+none+'</ul></details>':'')
+      +'<details><summary>How interview checks work</summary>'+rule+'</details></div>';
   }
   function moments(){
     var L=(M&&M.items)||[];
