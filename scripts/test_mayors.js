@@ -38,12 +38,13 @@ const today = new Date().toISOString().slice(0, 10);
         out.links = [...d.querySelectorAll('a')].map(a => a.href);
         out.fits = d.getBoundingClientRect().right <= innerWidth + 1 && d.scrollWidth <= d.clientWidth + 1;
         out.cur = curMayor(CITIES.find(c => c.key === k));
+        out.past = !!(MAYD && MAYD.cities && MAYD.cities[k]) && mayNameKey(MAYD.cities[k].name) !== mayNameKey(out.cur);
         return out;
       }, k);
       const m = M[k]; const a = APP.cities.find(c => c.c + '|' + c.st === k) || {};
       if (r.n !== 1) { ok(false, k + ': expected one mayor card, found ' + r.n); continue; }
       if (r.over || !r.fits) wide.push(k);
-      const past = m && m.name !== r.cur;  // that mayor's term is over: the card follows the mayor serving today
+      const past = m && r.past;  // that mayor's term is over: the card follows the mayor serving today
       if (past) {
         tally.coming++;
         ok(r.status === 'coming' && r.name === r.cur && !r.grade, `${k}: term over, card shows today's mayor ${r.cur}: "${r.name}" ${r.status}`);
