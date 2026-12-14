@@ -31,7 +31,7 @@ fs.mkdirSync('test-shots', { recursive: true });
     return { exists: !!s || !!bar, bar: !!bar && bar.offsetParent !== null, barTop: bar ? bar.getBoundingClientRect().top + scrollY : 9999, barH: bar ? bar.getBoundingClientRect().height : 0,
       barTick: document.querySelectorAll('#abRun .ab-i:not(.ab-dup)').length, barGrade: (document.getElementById('abG') || {}).textContent || '', barText: bar ? bar.textContent.replace(/\s+/g, ' ') : '',
       panel, barBg: bar ? getComputedStyle(bar).backgroundColor : '', secBg: s ? getComputedStyle(s).backgroundColor : '',
-      visible: !!s && s.offsetParent !== null, text: box ? box.textContent.replace(/\s+/g, ' ') : '', grades: [...document.querySelectorAll('#adBox .ad-g')].map(x => x.textContent.trim()),
+      visible: !!s && s.offsetParent !== null, text: box ? box.textContent.replace(/\s+/g, ' ') : '', grades: [...document.querySelectorAll('#adBox .ad-g')].map(x => x.textContent.trim()), saidG: document.querySelectorAll('#adBox .ad-said .ad-g').length,
       tick: document.querySelectorAll('#adBox .ad-tk a').length, links: box ? [...box.querySelectorAll('a')].map(a => a.href) : [], share: document.querySelectorAll('#adBox .ad-sh').length,
       anim: run ? getComputedStyle(run).animationName : '',
       other: [...document.querySelectorAll('#officials .pct, .rc-grade, .wh-my')].map(x => x.textContent.trim()).join('|') }; });
@@ -90,7 +90,7 @@ fs.mkdirSync('test-shots', { recursive: true });
     p = await page(vp, { files: { 'admin_ticker.json': null } }); r = await info(p);
     ok(/ticker could not load/.test(r.barText) && r.barGrade === letter && r.grades[0] === letter, 'missing ticker keeps the grade showing' + w); await p.close();
     p = await page(vp, { files: { 'admin_ticker.json': Object.assign({}, T, { new_administration: true }) } }); r = await info(p);
-    ok(/Grade coming/.test(r.text) && /Grade coming/.test(r.barText) && !r.grades.length, 'new president shows Grade coming, no old letter' + w); await p.close();
+    ok(/Grade coming/.test(r.text) && /Grade coming/.test(r.barText) && r.saidG === 0, 'new president shows Grade coming, no old letter' + w); await p.close();
     p = await page(vp, { reduce: true }); r = await info(p);
     ok(r.anim === 'none', 'reduced motion stops the crawl' + w); await p.close();
   }

@@ -4738,10 +4738,10 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
   }
   function said(){
     var p=A.president;
-    if(T&&T.new_administration) return '<div class="tn-i"><p class="tn-n">Said vs. Done</p><p>Grade coming. A new administration took office; its first major address is being checked.</p></div>';
+    if(T&&T.new_administration) return '<div class="tn-i ad-said"><p class="tn-n">Said vs. Done</p><p>Grade coming. A new administration took office; its first major address is being checked.</p></div>';
     var s=score(p.promises);
     var rows=p.promises.map(function(x){ return '<li><strong>'+e(x.rating)+':</strong> '+e(x.said)+'<br><span class="tn-note">“'+e(x.quote)+'” '+e(x.why)+' '+x.done.map(function(d){ return a(d.u,d.t)+(d.d?' ('+e(when(d.d))+')':''); }).join(' · ')+'</span></li>'; }).join('');
-    return '<div class="tn-i"><p class="tn-n">Said vs. Done</p><p><span class="ad-g" style="color:'+gc(s.grade)+'">'+e(s.grade)+'</span><strong>'+e(p.name)+'</strong>, '+e(p.office)+' · '+s.pct+' of 100 on '+s.n+' promises</p>'
+    return '<div class="tn-i ad-said"><p class="tn-n">Said vs. Done</p><p><span class="ad-g" style="color:'+gc(s.grade)+'">'+e(s.grade)+'</span><strong>'+e(p.name)+'</strong>, '+e(p.office)+' · '+s.pct+' of 100 on '+s.n+' promises</p>'
       +'<p class="tn-note">Said: the first 10 checkable promises in '+a(p.address.u,p.address.t+', '+when(p.address.d))+'. Done: official records. Checked '+e(when(p.checked))+'.</p>'
       +'<details><summary>See all '+p.promises.length+' promises and sources</summary><ul>'+rows+'</ul></details></div>';
   }
