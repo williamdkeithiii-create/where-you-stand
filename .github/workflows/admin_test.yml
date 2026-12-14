@@ -35,6 +35,9 @@ jobs:
           mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm i -s playwright@1.49.1 && npx playwright install --with-deps chromium
       - name: Page checks (grade matches the rule, held interviews show no letter, clips not graded, other grades unchanged)
         run: PW=/tmp/pw/node_modules/playwright node scripts/test_admin.js
+      - name: Live site check (public sees no section; tester link turns it on)
+        if: always()
+        run: PW=/tmp/pw/node_modules/playwright node scripts/check_live_admin.js
       - name: Save the refreshed files and screenshots to this test branch
         if: always()
         run: |
