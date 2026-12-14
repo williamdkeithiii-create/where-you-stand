@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-14T22:54:13Z",
+ "checked": "2026-12-14T23:01:26Z",
  "counts": {
-  "working": 12,
-  "blocked": 4,
+  "working": 10,
+  "blocked": 6,
   "not reachable": 11
  },
  "sources": [
@@ -44,8 +44,8 @@
    "name": "U.S. Senate confirmations",
    "kind": "done",
    "u": "https://www.senate.gov/legislative/LIS/nominations/NomCivilianConfirmed.xml",
-   "status": "not reachable",
-   "why": "HTTP 200, no feed items",
+   "status": "blocked",
+   "why": "HTTP 403, bot check page",
    "feed": "",
    "tried": [
     "https://www.senate.gov/legislative/LIS/nominations/NomCivilianConfirmed.xml"
@@ -89,9 +89,9 @@
    "kind": "said",
    "u": "https://www.justice.gov/",
    "who": "blanche",
-   "status": "working",
-   "why": "25 items",
-   "feed": "https://www.justice.gov/news/rss?type=press_release&m=1",
+   "status": "blocked",
+   "why": "HTTP 401",
+   "feed": "",
    "tried": [
     "https://www.justice.gov/news/rss?type=press_release&m=1"
    ]
@@ -130,11 +130,12 @@
    "kind": "said",
    "u": "https://news.va.gov/",
    "who": "collins",
-   "status": "working",
-   "why": "30 items",
-   "feed": "https://news.va.gov/feed/",
+   "status": "not reachable",
+   "why": "HTTP 200, no feed items",
+   "feed": "",
    "tried": [
-    "https://news.va.gov/feed/"
+    "https://news.va.gov/feed/",
+    "https://www.va.gov/opa/pressrel/rss.xml"
    ]
   },
   {

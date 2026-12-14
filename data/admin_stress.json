@@ -1,12 +1,12 @@
 {
- "ran": "2026-12-14T22:54:20Z",
+ "ran": "2026-12-14T23:01:28Z",
  "event": "G20 Leaders' Summit, Miami",
- "score": "15 of 17",
+ "score": "14 of 17",
  "checks": [
   {
    "check": "every source was checked and labeled working, blocked or not reachable",
    "pass": true,
-   "detail": "working 12, blocked 4, not reachable 11"
+   "detail": "working 10, blocked 6, not reachable 11"
   },
   {
    "check": "ticker refreshed within the last 2 hours",
@@ -16,16 +16,16 @@
   {
    "check": "newest White House item is under 24 hours old",
    "pass": true,
-   "detail": "2.0 h"
+   "detail": "2.1 h"
   },
   {
    "check": "every feed answered or kept its last good items",
    "pass": true,
-   "detail": "{\"Federal Register\": \"ok\", \"White House actions\": \"ok\", \"Bills, summits and agreements\": \"ok\", \"Senate confirmations\": \"ok\", \"Department actions\": \"ok\", \"Department statements\": \"ok\"}"
+   "detail": "{\"Federal Register\": \"ok\", \"White House actions\": \"ok\", \"Bills, summits and agreements\": \"ok\", \"Senate confirmations\": \"kept last good items (HTTPError)\", \"Department actions\": \"ok\", \"Department statements\": \"ok\"}"
   },
   {
    "check": "every feed answered this hour (none fell back)",
-   "pass": true,
+   "pass": false,
    "detail": ""
   },
   {
@@ -51,7 +51,7 @@
   {
    "check": "department statements are coming in",
    "pass": true,
-   "detail": "42 from 5 departments"
+   "detail": "19 from 3 departments"
   },
   {
    "check": "department actions (Federal Register) are coming in",

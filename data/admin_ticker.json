@@ -1,27 +1,27 @@
 {
- "updated": "2026-12-14T22:54:17Z",
+ "updated": "2026-12-14T23:01:28Z",
  "president": "donald-trump",
  "feeds": {
   "Federal Register": "ok",
   "White House actions": "ok",
   "Bills, summits and agreements": "ok",
-  "Senate confirmations": "ok",
+  "Senate confirmations": "kept last good items (HTTPError)",
   "Department actions": "ok",
   "Department statements": "ok"
  },
  "items": [
   {
-   "id": "st:https://news.va.gov/151810/live-whole-health-347-lighten-the-load-holiday/",
+   "id": "st:https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-issues-statement-us-india-bilateral-trade-agreement",
    "kind": "Statement",
    "n": "",
-   "t": "Live Whole Health #347: Lighten the load this holiday season",
-   "u": "https://news.va.gov/151810/live-whole-health-347-lighten-the-load-holiday/",
-   "d": "2026-12-14T21:30:00Z",
-   "src": "Secretary of Veterans Affairs (official site)",
+   "t": "Ambassador Greer Issues Statement on the U.S.-India Bilateral Trade Agreement",
+   "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-issues-statement-us-india-bilateral-trade-agreement",
+   "d": "2026-12-14T22:53:34Z",
+   "src": "U.S. Trade Representative (official site)",
    "note": "",
    "side": "said",
    "who": [
-    "collins"
+    "greer"
    ],
    "feed": "Department statements"
   },
@@ -36,21 +36,6 @@
    "src": "The White House",
    "note": "",
    "feed": "Bills, summits and agreements"
-  },
-  {
-   "id": "st:https://news.va.gov/151789/veteran-returns-work-after-27-years-va-support/",
-   "kind": "Statement",
-   "n": "",
-   "t": "Veteran returns to work after 27 years with VA support",
-   "u": "https://news.va.gov/151789/veteran-returns-work-after-27-years-va-support/",
-   "d": "2026-12-14T19:30:00Z",
-   "src": "Secretary of Veterans Affairs (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "collins"
-   ],
-   "feed": "Department statements"
   },
   {
    "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/",
@@ -76,51 +61,6 @@
    "side": "said",
    "who": [
     "greer"
-   ],
-   "feed": "Department statements"
-  },
-  {
-   "id": "st:https://news.va.gov/151774/va-reentry-support-helps-veteran-rebuild-life/",
-   "kind": "Statement",
-   "n": "",
-   "t": "VA reentry support helps Veteran rebuild his life",
-   "u": "https://news.va.gov/151774/va-reentry-support-helps-veteran-rebuild-life/",
-   "d": "2026-12-14T15:30:00Z",
-   "src": "Secretary of Veterans Affairs (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "collins"
-   ],
-   "feed": "Department statements"
-  },
-  {
-   "id": "st:https://news.va.gov/151785/hiring-veterans-jobs-week-dec-14-2026/",
-   "kind": "Statement",
-   "n": "",
-   "t": "Hiring Veterans: Jobs of the week for Dec. 14, 2026",
-   "u": "https://news.va.gov/151785/hiring-veterans-jobs-week-dec-14-2026/",
-   "d": "2026-12-14T14:30:00Z",
-   "src": "Secretary of Veterans Affairs (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "collins"
-   ],
-   "feed": "Department statements"
-  },
-  {
-   "id": "st:https://news.va.gov/151813/va-benefits-increase-3-6-with-2027-cost-of-living-adjustment/",
-   "kind": "Statement",
-   "n": "",
-   "t": "VA benefits increase 3.6% with 2027 cost-of-living adjustment",
-   "u": "https://news.va.gov/151813/va-benefits-increase-3-6-with-2027-cost-of-living-adjustment/",
-   "d": "2026-12-14T13:30:00Z",
-   "src": "Secretary of Veterans Affairs (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "collins"
    ],
    "feed": "Department statements"
   },
@@ -308,111 +248,6 @@
    ]
   },
   {
-   "id": "st:https://www.justice.gov/opa/pr/four-defendants-sentenced-total-143-months-prison-and-102m-restitution-roles-feeding-our",
-   "kind": "Statement",
-   "n": "",
-   "t": "Four Defendants Sentenced to Total of 143 Months in Prison and $10.2M in Restitution for Roles in Feeding Our Future Fraud Scheme",
-   "u": "https://www.justice.gov/opa/pr/four-defendants-sentenced-total-143-months-prison-and-102m-restitution-roles-feeding-our",
-   "d": "2026-12-14T12:00:00Z",
-   "src": "Attorney General (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "blanche"
-   ],
-   "feed": "Department statements"
-  },
-  {
-   "id": "st:https://www.justice.gov/opa/pr/5-cochran-crips-gang-members-indicted-racketeering-conspiracy-and-7-murders",
-   "kind": "Statement",
-   "n": "",
-   "t": "5 Cochran Crips Gang Members Indicted for Racketeering Conspiracy and 7 Murders",
-   "u": "https://www.justice.gov/opa/pr/5-cochran-crips-gang-members-indicted-racketeering-conspiracy-and-7-murders",
-   "d": "2026-12-14T12:00:00Z",
-   "src": "Attorney General (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "blanche"
-   ],
-   "feed": "Department statements"
-  },
-  {
-   "id": "st:https://www.justice.gov/opa/pr/dual-us-and-russian-citizen-indicted-conspiring-violate-sanctions",
-   "kind": "Statement",
-   "n": "",
-   "t": "Dual U.S. and Russian Citizen Indicted for Conspiring to Violate Sanctions",
-   "u": "https://www.justice.gov/opa/pr/dual-us-and-russian-citizen-indicted-conspiring-violate-sanctions",
-   "d": "2026-12-14T12:00:00Z",
-   "src": "Attorney General (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "blanche"
-   ],
-   "feed": "Department statements"
-  },
-  {
-   "id": "st:https://www.justice.gov/opa/pr/department-justice-files-case-us-alien-terrorist-removal-court-deport-iraqi-alien-who-led",
-   "kind": "Statement",
-   "n": "",
-   "t": "Department of Justice Files Case in U.S. Alien Terrorist Removal Court to Deport Iraqi Alien Who Led Terrorists to Attack U.S. Forces in Iraq",
-   "u": "https://www.justice.gov/opa/pr/department-justice-files-case-us-alien-terrorist-removal-court-deport-iraqi-alien-who-led",
-   "d": "2026-12-14T12:00:00Z",
-   "src": "Attorney General (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "blanche"
-   ],
-   "feed": "Department statements"
-  },
-  {
-   "id": "st:https://www.justice.gov/opa/pr/texas-promoter-and-texas-return-preparer-plead-guilty-operating-illegal-tax-shelter",
-   "kind": "Statement",
-   "n": "",
-   "t": "Texas Promoter and Texas Return Preparer Plead Guilty to Operating an Illegal Tax Shelter",
-   "u": "https://www.justice.gov/opa/pr/texas-promoter-and-texas-return-preparer-plead-guilty-operating-illegal-tax-shelter",
-   "d": "2026-12-14T12:00:00Z",
-   "src": "Attorney General (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "blanche"
-   ],
-   "feed": "Department statements"
-  },
-  {
-   "id": "st:https://www.justice.gov/opa/pr/fugitive-physician-extradited-spain-serve-sentence-medicare-fraud-scheme",
-   "kind": "Statement",
-   "n": "",
-   "t": "Fugitive Physician Extradited from Spain to Serve Sentence for Medicare Fraud Scheme",
-   "u": "https://www.justice.gov/opa/pr/fugitive-physician-extradited-spain-serve-sentence-medicare-fraud-scheme",
-   "d": "2026-12-14T12:00:00Z",
-   "src": "Attorney General (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "blanche"
-   ],
-   "feed": "Department statements"
-  },
-  {
-   "id": "st:https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks",
-   "kind": "Statement",
-   "n": "",
-   "t": "U.S. and Foreign Partners Disrupt One of the World’s Largest Ransomware Networks",
-   "u": "https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks",
-   "d": "2026-12-14T12:00:00Z",
-   "src": "Attorney General (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "blanche"
-   ],
-   "feed": "Department statements"
-  },
-  {
    "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-390th-birthday-of-the-national-guard/",
    "kind": "Statement",
    "n": "",
@@ -423,66 +258,6 @@
    "src": "The White House",
    "note": "",
    "feed": "Bills, summits and agreements"
-  },
-  {
-   "id": "st:https://news.va.gov/151722/va-health-connect-nurse-virtual-visit-call/",
-   "kind": "Statement",
-   "n": "",
-   "t": "VA Health Connect puts nurse and a virtual visit a phone call away, 24/7",
-   "u": "https://news.va.gov/151722/va-health-connect-nurse-virtual-visit-call/",
-   "d": "2026-12-13T21:30:00Z",
-   "src": "Secretary of Veterans Affairs (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "collins"
-   ],
-   "feed": "Department statements"
-  },
-  {
-   "id": "st:https://news.va.gov/151720/va-helps-veterans-access-medical-records/",
-   "kind": "Statement",
-   "n": "",
-   "t": "Oklahoma City VA helps Veterans access medical records",
-   "u": "https://news.va.gov/151720/va-helps-veterans-access-medical-records/",
-   "d": "2026-12-13T19:30:00Z",
-   "src": "Secretary of Veterans Affairs (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "collins"
-   ],
-   "feed": "Department statements"
-  },
-  {
-   "id": "st:https://news.va.gov/151714/veterans-meet-employers-va-houston-hiring-fair/",
-   "kind": "Statement",
-   "n": "",
-   "t": "Veterans meet employers and VA under one roof at Houston hiring fair",
-   "u": "https://news.va.gov/151714/veterans-meet-employers-va-houston-hiring-fair/",
-   "d": "2026-12-12T21:30:00Z",
-   "src": "Secretary of Veterans Affairs (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "collins"
-   ],
-   "feed": "Department statements"
-  },
-  {
-   "id": "st:https://news.va.gov/151704/veteran-finds-stable-housing-and-purpose/",
-   "kind": "Statement",
-   "n": "",
-   "t": "After losing his wife, Veteran finds stable housing and purpose",
-   "u": "https://news.va.gov/151704/veteran-finds-stable-housing-and-purpose/",
-   "d": "2026-12-12T19:30:00Z",
-   "src": "Secretary of Veterans Affairs (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "collins"
-   ],
-   "feed": "Department statements"
   },
   {
    "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
@@ -578,21 +353,6 @@
    "side": "done"
   },
   {
-   "id": "st:https://news.va.gov/151550/learn-the-abcs-of-social-work-at-va/",
-   "kind": "Statement",
-   "n": "",
-   "t": "Learn the ABCs of social work at VA",
-   "u": "https://news.va.gov/151550/learn-the-abcs-of-social-work-at-va/",
-   "d": "2026-12-11T21:30:00Z",
-   "src": "Secretary of Veterans Affairs (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "collins"
-   ],
-   "feed": "Department statements"
-  },
-  {
    "id": "wh:https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/",
    "kind": "Executive order",
    "n": "",
@@ -620,21 +380,6 @@
    "feed": "Department statements"
   },
   {
-   "id": "st:https://news.va.gov/151652/eps-improving-veteran-community-care-scheduling/",
-   "kind": "Statement",
-   "n": "",
-   "t": "How EPS is improving Veteran community care scheduling",
-   "u": "https://news.va.gov/151652/eps-improving-veteran-community-care-scheduling/",
-   "d": "2026-12-11T19:30:00Z",
-   "src": "Secretary of Veterans Affairs (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "collins"
-   ],
-   "feed": "Department statements"
-  },
-  {
    "id": "st:https://www.energy.gov/articles/doe-and-nsf-mark-inauguration-vera-c-rubin-observatory-chile",
    "kind": "Statement",
    "n": "",
@@ -646,21 +391,6 @@
    "side": "said",
    "who": [
     "wright"
-   ],
-   "feed": "Department statements"
-  },
-  {
-   "id": "st:https://news.va.gov/151786/remembering-navajo-code-talker-thomas-begay/",
-   "kind": "Statement",
-   "n": "",
-   "t": "Remembering Navajo Code Talker Thomas Begay",
-   "u": "https://news.va.gov/151786/remembering-navajo-code-talker-thomas-begay/",
-   "d": "2026-12-11T17:00:00Z",
-   "src": "Secretary of Veterans Affairs (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "collins"
    ],
    "feed": "Department statements"
   },
@@ -939,81 +669,6 @@
     "rollins"
    ],
    "feed": "Department actions"
-  },
-  {
-   "id": "st:https://www.justice.gov/opa/pr/federal-court-appeals-affirms-former-cuban-military-sergeants-fraud-and-money-laundering",
-   "kind": "Statement",
-   "n": "",
-   "t": "Federal Court of Appeals Affirms Former Cuban Military Sergeant’s Fraud and Money Laundering Convictions",
-   "u": "https://www.justice.gov/opa/pr/federal-court-appeals-affirms-former-cuban-military-sergeants-fraud-and-money-laundering",
-   "d": "2026-12-11T12:00:00Z",
-   "src": "Attorney General (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "blanche"
-   ],
-   "feed": "Department statements"
-  },
-  {
-   "id": "st:https://www.justice.gov/opa/pr/florida-resident-convicted-fundraising-scam-targeting-donors-2024-presidential-candidates-0",
-   "kind": "Statement",
-   "n": "",
-   "t": "Florida Resident Convicted in Fundraising Scam Targeting Donors to 2024 Presidential Candidates",
-   "u": "https://www.justice.gov/opa/pr/florida-resident-convicted-fundraising-scam-targeting-donors-2024-presidential-candidates-0",
-   "d": "2026-12-11T12:00:00Z",
-   "src": "Attorney General (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "blanche"
-   ],
-   "feed": "Department statements"
-  },
-  {
-   "id": "st:https://www.justice.gov/opa/pr/sex-traffickers-massachusetts-and-south-carolina-sentenced-over-decade-prison",
-   "kind": "Statement",
-   "n": "",
-   "t": "Sex Traffickers in Massachusetts and South Carolina Sentenced to Over a Decade in Prison",
-   "u": "https://www.justice.gov/opa/pr/sex-traffickers-massachusetts-and-south-carolina-sentenced-over-decade-prison",
-   "d": "2026-12-11T12:00:00Z",
-   "src": "Attorney General (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "blanche"
-   ],
-   "feed": "Department statements"
-  },
-  {
-   "id": "st:https://www.justice.gov/opa/pr/justice-department-supports-greek-orthodox-churchs-religious-discrimination-claims-against",
-   "kind": "Statement",
-   "n": "",
-   "t": "Justice Department Supports Greek Orthodox Church’s Religious Discrimination Claims Against City of Norwalk, Connecticut",
-   "u": "https://www.justice.gov/opa/pr/justice-department-supports-greek-orthodox-churchs-religious-discrimination-claims-against",
-   "d": "2026-12-11T12:00:00Z",
-   "src": "Attorney General (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "blanche"
-   ],
-   "feed": "Department statements"
-  },
-  {
-   "id": "st:https://www.justice.gov/opa/pr/florida-man-sentenced-strangling-spouse-two-occasions-and-lying-fbi",
-   "kind": "Statement",
-   "n": "",
-   "t": "Florida Man Sentenced for Strangling Spouse on Two Occasions and Lying to FBI",
-   "u": "https://www.justice.gov/opa/pr/florida-man-sentenced-strangling-spouse-two-occasions-and-lying-fbi",
-   "d": "2026-12-11T12:00:00Z",
-   "src": "Attorney General (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "blanche"
-   ],
-   "feed": "Department statements"
   },
   {
    "id": "st:https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/united-states-seeks-mexicos-review-alleged-denial-workers-rights-hansuh-automotive-mexico",
@@ -3219,9 +2874,273 @@
    "src": "The White House",
    "note": "",
    "feed": "Bills, summits and agreements"
+  },
+  {
+   "id": "fr:2026-24499",
+   "kind": "Determination",
+   "n": "",
+   "t": "Presidential Determination on Eligibility of the Syrian Arab Republic To Receive Defense Articles and Defense Services Under the Foreign Assistance Act of 1961 and the Arms Export Control Act",
+   "u": "https://www.federalregister.gov/documents/2026/12/02/2026-24499/presidential-determination-on-eligibility-of-the-syrian-arab-republic-to-receive-defense-articles",
+   "d": "2026-11-20T12:00:00Z",
+   "src": "Federal Register",
+   "note": "Published 2026-12-02",
+   "feed": "Federal Register",
+   "side": "done"
+  },
+  {
+   "id": "fr:2026-24498",
+   "kind": "Determination",
+   "n": "",
+   "t": "Presidential Determination With Respect to the Efforts of Foreign Governments Regarding Trafficking in Persons",
+   "u": "https://www.federalregister.gov/documents/2026/12/02/2026-24498/presidential-determination-with-respect-to-the-efforts-of-foreign-governments-regarding-trafficking",
+   "d": "2026-11-20T12:00:00Z",
+   "src": "Federal Register",
+   "note": "Published 2026-12-02",
+   "feed": "Federal Register",
+   "side": "done"
+  },
+  {
+   "id": "fr:2026-24114",
+   "kind": "Executive order",
+   "n": "14439",
+   "t": "Protecting the Executive's Privileges and Enhancing Efficiencies in Federal Contracting",
+   "u": "https://www.federalregister.gov/documents/2026/11/25/2026-24114/protecting-the-executives-privileges-and-enhancing-efficiencies-in-federal-contracting",
+   "d": "2026-11-20T12:00:00Z",
+   "src": "Federal Register",
+   "note": "Published 2026-11-25",
+   "feed": "Federal Register",
+   "side": "done"
+  },
+  {
+   "id": "fr:2026-24113",
+   "kind": "Proclamation",
+   "n": "11082",
+   "t": "National Adoption Month, 2026",
+   "u": "https://www.federalregister.gov/documents/2026/11/25/2026-24113/national-adoption-month-2026",
+   "d": "2026-11-20T12:00:00Z",
+   "src": "Federal Register",
+   "note": "Published 2026-11-25",
+   "feed": "Federal Register",
+   "side": "done"
+  },
+  {
+   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/11/presidential-message-on-national-rural-health-day/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Presidential Message on National Rural Health Day",
+   "u": "https://www.whitehouse.gov/briefings-statements/2026/11/presidential-message-on-national-rural-health-day/",
+   "side": "said",
+   "d": "2026-11-19T22:00:00Z",
+   "src": "The White House",
+   "note": "",
+   "feed": "Bills, summits and agreements"
+  },
+  {
+   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/11/u-s-russia-china-heads-of-state-declaration-toward-peace/",
+   "kind": "Statement",
+   "n": "",
+   "t": "U.S.-Russia-China Heads of State Declaration toward Peace",
+   "u": "https://www.whitehouse.gov/briefings-statements/2026/11/u-s-russia-china-heads-of-state-declaration-toward-peace/",
+   "side": "said",
+   "d": "2026-11-19T13:53:04Z",
+   "src": "The White House",
+   "note": "",
+   "feed": "Bills, summits and agreements"
+  },
+  {
+   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/11/presidential-message-on-american-education-week-ddcb/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Presidential Message on American Education Week",
+   "u": "https://www.whitehouse.gov/briefings-statements/2026/11/presidential-message-on-american-education-week-ddcb/",
+   "side": "said",
+   "d": "2026-11-17T22:56:40Z",
+   "src": "The White House",
+   "note": "",
+   "feed": "Bills, summits and agreements"
+  },
+  {
+   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/11/quad-leaders-summit-joint-press-release/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Quad Leaders’ Summit Joint Press Release",
+   "u": "https://www.whitehouse.gov/briefings-statements/2026/11/quad-leaders-summit-joint-press-release/",
+   "side": "said",
+   "d": "2026-11-17T15:20:56Z",
+   "src": "The White House",
+   "note": "",
+   "feed": "Bills, summits and agreements",
+   "event": [
+    "auto:quad"
+   ]
+  },
+  {
+   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/11/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-kingdom-of-thailand-on-reciprocal-trade/",
+   "kind": "Joint statement",
+   "n": "",
+   "t": "Joint Statement on an Agreement Between the United States of America and the Kingdom of Thailand on Reciprocal Trade",
+   "u": "https://www.whitehouse.gov/briefings-statements/2026/11/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-kingdom-of-thailand-on-reciprocal-trade/",
+   "side": "said",
+   "d": "2026-11-17T12:43:27Z",
+   "src": "The White House",
+   "note": "",
+   "feed": "Bills, summits and agreements"
+  },
+  {
+   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-honors-americas-fallen-heroes-at-the-tomb-of-the-unknown-soldier/",
+   "kind": "Statement",
+   "n": "",
+   "t": "First Lady Melania Trump Honors America’s Fallen Heroes at the Tomb of The Unknown Soldier",
+   "u": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-honors-americas-fallen-heroes-at-the-tomb-of-the-unknown-soldier/",
+   "side": "said",
+   "d": "2026-11-12T22:36:37Z",
+   "src": "The White House",
+   "note": "",
+   "feed": "Bills, summits and agreements"
+  },
+  {
+   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/11/presidential-message-on-national-native-american-heritage-month-39c4/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Presidential Message on National Native American Heritage Month",
+   "u": "https://www.whitehouse.gov/briefings-statements/2026/11/presidential-message-on-national-native-american-heritage-month-39c4/",
+   "side": "said",
+   "d": "2026-11-12T21:35:41Z",
+   "src": "The White House",
+   "note": "",
+   "feed": "Bills, summits and agreements"
+  },
+  {
+   "id": "wh:https://www.whitehouse.gov/presidential-actions/2026/11/nominations-and-withdrawals-sent-to-the-senate-b6a4/",
+   "kind": "Nominated",
+   "n": "",
+   "t": "Nominations and Withdrawals Sent to the Senate",
+   "u": "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-and-withdrawals-sent-to-the-senate-b6a4/",
+   "d": "2026-11-10T21:56:49Z",
+   "src": "The White House",
+   "note": "",
+   "feed": "White House actions",
+   "side": "done"
+  },
+  {
+   "id": "fr:2026-23349",
+   "kind": "Determination",
+   "n": "",
+   "t": "Presidential Determination Concerning Wildfire Suppression Activities in the United States",
+   "u": "https://www.federalregister.gov/documents/2026/11/16/2026-23349/presidential-determination-concerning-wildfire-suppression-activities-in-the-united-states",
+   "d": "2026-11-10T12:00:00Z",
+   "src": "Federal Register",
+   "note": "Published 2026-11-16",
+   "feed": "Federal Register",
+   "side": "done"
+  },
+  {
+   "id": "fr:2026-23348",
+   "kind": "Proclamation",
+   "n": "11081",
+   "t": "Veterans Day, 2026",
+   "u": "https://www.federalregister.gov/documents/2026/11/16/2026-23348/veterans-day-2026",
+   "d": "2026-11-10T12:00:00Z",
+   "src": "Federal Register",
+   "note": "Published 2026-11-16",
+   "feed": "Federal Register",
+   "side": "done"
+  },
+  {
+   "id": "fr:2026-23113",
+   "kind": "Proclamation",
+   "n": "11080",
+   "t": "Establishment of the Oval Office National Monument",
+   "u": "https://www.federalregister.gov/documents/2026/11/12/2026-23113/establishment-of-the-oval-office-national-monument",
+   "d": "2026-11-05T12:00:00Z",
+   "src": "Federal Register",
+   "note": "Published 2026-11-12",
+   "feed": "Federal Register",
+   "side": "done"
+  },
+  {
+   "id": "fr:2026-22789",
+   "kind": "Proclamation",
+   "n": "11079",
+   "t": "The American Declaration of Freedom in Space",
+   "u": "https://www.federalregister.gov/documents/2026/11/06/2026-22789/the-american-declaration-of-freedom-in-space",
+   "d": "2026-11-03T12:00:00Z",
+   "src": "Federal Register",
+   "note": "Published 2026-11-06",
+   "feed": "Federal Register",
+   "side": "done"
+  },
+  {
+   "id": "fr:2026-22787",
+   "kind": "Proclamation",
+   "n": "11078",
+   "t": "Anti-Communism Week, 2026",
+   "u": "https://www.federalregister.gov/documents/2026/11/06/2026-22787/anti-communism-week-2026",
+   "d": "2026-11-03T12:00:00Z",
+   "src": "Federal Register",
+   "note": "Published 2026-11-06",
+   "feed": "Federal Register",
+   "side": "done"
+  },
+  {
+   "id": "fr:2026-22688",
+   "kind": "Notice",
+   "n": "",
+   "t": "Continuation of the National Emergency With Respect to the Threat From Securities Investments That Finance Certain Companies of the People's Republic of China",
+   "u": "https://www.federalregister.gov/documents/2026/11/05/2026-22688/continuation-of-the-national-emergency-with-respect-to-the-threat-from-securities-investments-that",
+   "d": "2026-11-03T12:00:00Z",
+   "src": "Federal Register",
+   "note": "Published 2026-11-05",
+   "feed": "Federal Register",
+   "side": "done"
+  },
+  {
+   "id": "fr:2026-22687",
+   "kind": "Notice",
+   "n": "",
+   "t": "Continuation of the National Emergency With Respect to the Situation in Nicaragua",
+   "u": "https://www.federalregister.gov/documents/2026/11/05/2026-22687/continuation-of-the-national-emergency-with-respect-to-the-situation-in-nicaragua",
+   "d": "2026-11-03T12:00:00Z",
+   "src": "Federal Register",
+   "note": "Published 2026-11-05",
+   "feed": "Federal Register",
+   "side": "done"
+  },
+  {
+   "id": "fr:2026-22686",
+   "kind": "Notice",
+   "n": "",
+   "t": "Continuation of the National Emergency With Respect to the Proliferation of Weapons of Mass Destruction",
+   "u": "https://www.federalregister.gov/documents/2026/11/05/2026-22686/continuation-of-the-national-emergency-with-respect-to-the-proliferation-of-weapons-of-mass",
+   "d": "2026-11-03T12:00:00Z",
+   "src": "Federal Register",
+   "note": "Published 2026-11-05",
+   "feed": "Federal Register",
+   "side": "done"
+  },
+  {
+   "id": "fr:2026-22685",
+   "kind": "Notice",
+   "n": "",
+   "t": "Continuation of the National Emergency With Respect to Iran",
+   "u": "https://www.federalregister.gov/documents/2026/11/05/2026-22685/continuation-of-the-national-emergency-with-respect-to-iran",
+   "d": "2026-11-03T12:00:00Z",
+   "src": "Federal Register",
+   "note": "Published 2026-11-05",
+   "feed": "Federal Register",
+   "side": "done"
   }
  ],
  "events": [
+  {
+   "id": "auto:quad",
+   "name": "QUAD",
+   "where": "",
+   "start": "2026-11-17",
+   "end": "",
+   "n": 1,
+   "last": "2026-11-17T15:20:56Z"
+  },
   {
    "id": "g20-2026",
    "name": "G20 Leaders' Summit",
