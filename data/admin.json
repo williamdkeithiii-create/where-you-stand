@@ -2709,7 +2709,10 @@
    "veto": "Vetoed",
    "nomination": "Nominated",
    "confirmed": "Confirmed",
-   "returned": "Returned", "joint_statement": "Joint statement", "readout": "Meeting readout", "agreement": "Agreement"
+   "returned": "Returned",
+   "joint_statement": "Joint statement",
+   "readout": "Meeting readout",
+   "agreement": "Agreement"
   },
   "status": {
    "white_house": "Posted by the White House",
@@ -2998,5 +3001,18 @@
    "State lawmakers",
    "City and county officials"
   ]
- }
+ },
+ "pledge_rule": {
+  "decided": "2026-12-14",
+  "by": "Current Hue agency (Strategist, Editor), under Will's standing rule on method questions",
+  "paragraphs": [
+   "New pledges a president makes after the address (summits like the G20, signed agreements) can become graded promises under the same Said vs. Done scale.",
+   "Only pledges in the president's own words from an official transcript, or commitments in a joint statement the United States signed, that name a specific, checkable action.",
+   "Goals, praise and opinions are never graded. News stories never count.",
+   "A pledge is not graded until its own deadline passes, or 90 days after it was made if it names none; until then it shows as \"Too soon to grade\".",
+   "The 10 promises from the address stay the core of the grade; a pledge joins the grade only once it is due and checked.",
+   "The same rule applies to every administration."
+  ]
+ },
+ "pledges": []
 }
