@@ -4688,7 +4688,7 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
     +'<label>3. Did any part seem to take a side? Which part?<textarea id="adQ3"></textarea></label>'
     +'<button type="button" class="ad-sh" id="adFbGo">Send to the team</button>'
     +'<p class="tn-note">Opens your email with your notes filled in. Nothing goes out until you press Send there.</p></div>');
-  document.getElementById('adFbGo').addEventListener('click',function(){
+  sec.querySelector('#adFbGo').addEventListener('click',function(){
     var q=['Was anything wrong or out of date? Where?','Was anything hard to understand?','Did any part seem to take a side? Which part?'];
     var body=q.map(function(x,k){ return (k+1)+'. '+x+'\n'+(document.getElementById('adQ'+(k+1)).value||'(no answer)')+'\n'; }).join('\n')+'\nPage: '+location.origin+location.pathname+'#wysAdmin\nScreen: '+innerWidth+' wide';
     var href='mailto:current.hue83@gmail.com?subject='+encodeURIComponent('Where You Stand test notes: The administration')+'&body='+encodeURIComponent(body);
