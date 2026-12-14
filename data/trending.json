@@ -1,6 +1,6 @@
 {
  "_about": "Trending stories on Where You Stand. Same file for every visitor, in every ZIP. Each story shows what officials did and how each one voted, linked to the official record. Trending stories never count toward any grade. Hand-checked fields: t, d, place, facts, action, votes. scripts/trending_refresh.py adds the newest coverage, the ZIP list and the end date every hour, and refuses to save a file that fails its checks.",
- "updated": "2026-12-14T17:35Z",
+ "updated": "2026-12-14T18:06Z",
  "keep_days": 14,
  "stories": [
   {
@@ -80,28 +80,28 @@
    ],
    "news": [
     {
+     "t": "Organization looks to keep John Wayne’s name on Orange County’s largest airport",
+     "s": "KTLA",
+     "d": "2026-12-14T16:57Z",
+     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa2ZqSjdFMkpabVRwVmRDTWZvNkhMNFFRVzg1dWkxZFZocEJ2ZW5UWDBmTjNWYTE3bExsbzdVSVZ5eDN3b1loYk5SaFVWbTZkNGxpTU9hdU8yNVNQcUp5b1hobVZVXzJLTUtHQjBtMWRMTExNeFEzaU5USXYtSk4zWDZPaVllaHpzdlBtLTl6Q2lkT3Q5U2tBSUpzNDBGYzdjYWVWYThYN3BmV3JOTDh0TGVJLTnSAboBQVVfeXFMTVpmeVgySUh2cnh0LUZHU3BFdklObDBZMUd1b0hNVEJPWnUtX2ozMU5qcDVNZHVxd29zSUlmVGEtbHZoN3JqRWJiZmpuVjA2UlRkZC1VcmRBY0hreVhXUVNOR3J3LWNSSndyWTUxMGpjNV9GUXl2R3VFbDIxWVNBY1pkZVRqMzB3Y0Z4bm11NnI4bHh2RnlnNkY1dzNVQU0tZldPWVRRQkkxUVhSUk9mcHJnUXZjaW15UkhR?oc=5"
+    },
+    {
+     "t": "John Wayne Airport Name Change: How to Have a Say Before Vote",
+     "s": "Newsweek",
+     "d": "2026-12-14T16:25Z",
+     "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPY1pyOC1iWFZrSlZTbTE5b1M3VGZ3UFRncGk2b19kR1JBRE1fVnE4TXU5TmVJeHl6N3BDSXR4VjhodGExQ0F5Q0RRN04wcDVaYjQtd3IyWGZ0dmNaU09wZjZqSTB4Tm52NGRER2dWZE1McGJSYVktXzdrd2c2U1lDT3IxTkY2ZlZIVXp3eA?oc=5"
+    },
+    {
      "t": "John Wayne’s name on the Orange County airport was a mistake from the start",
      "s": "San Francisco Chronicle",
      "d": "2026-12-14T12:10Z",
      "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONDFSX0ZaYS1KQ3V1Z010QjRHdThTQmxYcVQ2THNqOWRBY2ZtaUFqMFdtUm9TS09OVEdzMG1pV0VSX2Y0TXBwczdUbUk0WEJoMk5wZGpLTGpHcUhKSzRmOHQ2OVdaYmF1U1hvX0ZtNGFDQ1phWGduMTY3Sy0tOFhMcEM3Tk9kUEFyRngwVWotRTh5aDY1TEJFTzhHN1JtNjhCQXhGNEt6UE4?oc=5"
     },
     {
-     "t": "John Wayne’s Family Say Final Vote Needed To Change Airport Name",
-     "s": "Newsweek",
-     "d": "2026-12-13T11:58Z",
-     "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTHNMNjN6QjFYeE83SkZVbmMySHRKVHRWSmpneHlYZ0tOdnVIRjZZZVlnOTBKbmw1YkJ1TlRlM2FGQU1ON1JPUndLNGU4d1ZCLUw0dUxaS0d2Ml8xaFFxOXZRblhBX05SdlRDal9FNk9aZnBxazRzNlk3eFRtd3N4LUNTa1U2eUJycWc?oc=5"
-    },
-    {
      "t": "John Wayne’s family breaks silence as airport renaming fight heats up",
      "s": "New York Post",
      "d": "2026-12-13T00:58Z",
      "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOU1F5MGN4c3Y2cGNheDVJdGhpSWxZQTVZSllmTTh6M2V1VjBhY0J4bEw0VjBGQjJRUURsS05JRlE0ZUMxMjlRYlZjX0NOeHdpTkR5ZzlqVG8yanlrX19zNGxRbnJZc0VQR2xnZkpkU1EzZkxaX3lCdmdCeEhxdE1yR2pBVnlLVVBtSExTQm5nNWhMMGZzbk9UaWtyay1zM3VITjVzWUp4LXZ3U2J5bGt4eVd2aGx1TllKdkQyekJ3?oc=5"
-    },
-    {
-     "t": "Family asks OC to donate John Wayne statue at county airport to their cancer foundation",
-     "s": "Orange County Register",
-     "d": "2026-12-11T20:11Z",
-     "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQY3JZRnhIVl9OWDQ0TTdiNFg2Q3cxMDNVWTN1OFVuNGlNb04yZFlwTFZNNE9xQjd4Q2g5VS1ZY1pDWjlSdXFvSHNEenM3UXpMVUFIS1VUR3lzbi0tODhkajRtblhtWVEyb3NqUGJfb1ZpZmpXb282QUpQNVpDcGNsVGl3T1BpNVhsQmNlQzZjUFVBMVI5R0tSNTRsUVRWcncybmQzT245MWJJM0xMdk54TmV6ZmdvS1hzVUVJbjJneEJyek41NV8zQmlERzNOMnpFVEh6emprSWRJOGo3eW5F?oc=5"
     },
     {
      "t": "Orange County begins removing John Wayne signage as federal officials reject airport name change",
