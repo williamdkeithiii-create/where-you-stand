@@ -875,7 +875,7 @@
     "brokers, many of whom we've charged, to lie and falsify records: repeat of statements 2 and 3"
    ],
    "status": "held",
-   "held_reason": "Statement 6: both reviewers rate it Partly matches, but Blanche's words 'Yes, that was -- that he admitted to' (spoken over crosstalk) do not appear in either of ABC's own YouTube caption tracks (full interview HwNOKkwNGk0, full broadcast DBI4F3XP03A near 15:03), so the video check is not done. Statements 2 and 3 (Partly matches) were confirmed on ABC's video. All 8 ratings agree.",
+   "held_reason": "Statement 6: both reviewers rate it Partly matches, but Blanche's words 'Yes, that was -- that he admitted to' (spoken over crosstalk) do not appear in either of ABC's own YouTube caption tracks (full interview HwNOKkwNGk0, full broadcast DBI4F3XP03A near 15:03), so the video check is not done. Statements 2 and 3 (Partly matches) were confirmed on ABC's video. All 8 ratings agree. Dec. 14 recheck: YouTube refused automated reading from the checking environment and no full-interview video was found on abcnews.com, so statement 6 is still not video-checked.",
    "checked": "2026-12-14",
    "statements": [
     {
@@ -1063,8 +1063,7 @@
     "I don't have that information right now, and neither do the prosecutors: internal, not a public record",
     "the answer to this point is yes to that ... it might change: opinion and prediction"
    ],
-   "status": "held",
-   "held_reason": "All 12 ratings agree between the two reviewers, but statements 6, 8, 9 and 10 (Partly matches) still need the video check: CBS's own full video could not be read from the checking environment this run (YouTube returned errors). CBS's interview-only transcript also differs from the full-show transcript in small wording (for example statement 10 lacks 'They said'), which the video check should settle.",
+   "status": "published",
    "checked": "2026-12-14",
    "statements": [
     {
@@ -1186,7 +1185,9 @@
       }
      ],
      "second": "Partly matches",
-     "agree": true
+     "agree": true,
+     "video_checked": true,
+     "video_note": "Confirmed on CBS's own caption track for its full 11-minute interview video."
     },
     {
      "n": 7,
@@ -1218,7 +1219,9 @@
       }
      ],
      "second": "Partly matches",
-     "agree": true
+     "agree": true,
+     "video_checked": true,
+     "video_note": "Confirmed on CBS's own caption track for its full 11-minute interview video."
     },
     {
      "n": 9,
@@ -1244,7 +1247,9 @@
       }
      ],
      "second": "Partly matches",
-     "agree": true
+     "agree": true,
+     "video_checked": true,
+     "video_note": "Confirmed on CBS's own caption track for its full 11-minute interview video. The captions read 'They lie to NVIDIA' where the transcript has 'They'd lie'; the rating does not change."
     },
     {
      "n": 10,
@@ -1265,7 +1270,9 @@
       }
      ],
      "second": "Partly matches",
-     "agree": true
+     "agree": true,
+     "video_checked": true,
+     "video_note": "Confirmed on CBS's own caption track for its full 11-minute interview video. The video includes 'They said', as in the full-show transcript."
     },
     {
      "n": 11,
@@ -1304,7 +1311,8 @@
      "second": "Matches the record",
      "agree": true
     }
-   ]
+   ],
+   "video_url": "https://www.cbsnews.com/video/ag-todd-blanche-says-hes-seen-no-evidence-nvidias-jensen-huang-has-been-offered-a-pardon/"
   },
   {
    "id": "blanche-nbc-2026-12-06",
@@ -1361,8 +1369,7 @@
     "I very much reject that statement ... extremely careful: opinion",
     "it was done here after a thorough process and a jury convicted him and ordered him to die: repeat of statements 10 and 11"
    ],
-   "status": "held",
-   "held_reason": "Statement 5: reviewer 1 rates it Can't be checked yet (no official hearing transcript shows the order of Huang's spoken remarks) and reviewer 2 rates it Partly matches; not settled. The second reviewer could not open NBC's transcript, so the quotes are not yet independently confirmed. Statements 2, 3 and 8 (Partly matches) still need the check against NBC's own video, which could not be read this run.",
+   "status": "published",
    "checked": "2026-12-14",
    "statements": [
     {
@@ -1405,7 +1412,9 @@
       }
      ],
      "second": "Partly matches",
-     "agree": true
+     "agree": true,
+     "video_checked": true,
+     "video_note": "Confirmed on NBC's own caption track for its full-interview video (mtp_full_blanche_261206)."
     },
     {
      "n": 3,
@@ -1426,7 +1435,9 @@
       }
      ],
      "second": "Partly matches",
-     "agree": true
+     "agree": true,
+     "video_checked": true,
+     "video_note": "Confirmed on NBC's own caption track for its full-interview video (mtp_full_blanche_261206)."
     },
     {
      "n": 4,
@@ -1462,8 +1473,9 @@
        "d": "2026-12-03"
       }
      ],
-     "second": "Partly matches",
-     "agree": false
+     "second": "Can't be checked yet",
+     "agree": true,
+     "settle_note": "Settled Dec. 14, 2026: on re-opening the sources, the second check also found the committee page has no transcript or other official record showing the order of Huang's spoken remarks."
     },
     {
      "n": 6,
@@ -1540,7 +1552,9 @@
       }
      ],
      "second": "Partly matches",
-     "agree": true
+     "agree": true,
+     "video_checked": true,
+     "video_note": "Confirmed on NBC's own caption track for its full-interview video (mtp_full_blanche_261206)."
     },
     {
      "n": 9,
@@ -1621,7 +1635,8 @@
      "second": "Matches the record",
      "agree": true
     }
-   ]
+   ],
+   "quote_check": "All 12 quotes independently confirmed word for word against NBC's transcript; statements 2, 3 and 8 confirmed on NBC's own full-interview captions."
   }
  ],
  "roster": [
@@ -1976,7 +1991,169 @@
    "lean": "Center"
   }
  ],
- "staff": [],
+ "staff": [
+  {
+   "name": "Steven Cheung",
+   "title": "White House Communications Director",
+   "src": "https://www.whitehouse.gov/releases/2026/12/president-trump-names-decorated-green-beret-and-un-ambassador-mike-waltz-as-white-house-press-secretary/",
+   "match": [
+    "Steven Cheung",
+    "Cheung"
+   ]
+  },
+  {
+   "name": "Peter Navarro",
+   "title": "Senior Counselor to the President for Trade and Manufacturing",
+   "src": "https://www.whitehouse.gov/releases/2026/11/president-trump-names-stephen-miller-as-33rd-white-house-chief-of-staff/",
+   "match": [
+    "Peter Navarro",
+    "Navarro"
+   ]
+  },
+  {
+   "name": "Kevin Hassett",
+   "title": "Director, National Economic Council",
+   "src": "https://www.whitehouse.gov/releases/2026/09/made-in-america-manufacturing-private-hiring-power-explosive-august-jobs-report/",
+   "match": [
+    "Kevin Hassett",
+    "Hassett"
+   ]
+  },
+  {
+   "name": "Christopher Phelan",
+   "title": "Chairman, Council of Economic Advisers",
+   "src": "https://www.whitehouse.gov/cea/",
+   "match": [
+    "Christopher Phelan",
+    "CEA Chairman Phelan"
+   ]
+  },
+  {
+   "name": "Michael Kratsios",
+   "title": "Director, White House Office of Science and Technology Policy",
+   "src": "https://www.whitehouse.gov/ostp/michael-kratsios/",
+   "match": [
+    "Michael Kratsios",
+    "Kratsios"
+   ]
+  },
+  {
+   "name": "Dan Scavino",
+   "title": "Deputy Chief of Staff and Director of the Office of Presidential Personnel (as listed in the White House's July 1, 2026 staff report)",
+   "src": "https://www.whitehouse.gov/wp-content/uploads/2026/07/2026-Annual-Report-to-Congress-on-White-House-Staff.pdf",
+   "match": [
+    "Dan Scavino",
+    "Daniel Scavino",
+    "Scavino"
+   ]
+  },
+  {
+   "name": "William Harrison",
+   "title": "Deputy Chief of Staff for Operations (as listed in the White House's July 1, 2026 staff report)",
+   "src": "https://www.whitehouse.gov/wp-content/uploads/2026/07/2026-Annual-Report-to-Congress-on-White-House-Staff.pdf",
+   "match": [
+    "William Harrison",
+    "Will Harrison"
+   ]
+  },
+  {
+   "name": "Vincent Haley",
+   "title": "Director, Domestic Policy Council (as listed in the White House's July 1, 2026 staff report)",
+   "src": "https://www.whitehouse.gov/wp-content/uploads/2026/07/2026-Annual-Report-to-Congress-on-White-House-Staff.pdf",
+   "match": [
+    "Vincent Haley",
+    "Vince Haley"
+   ]
+  },
+  {
+   "name": "David Warrington",
+   "title": "Counsel to the President (as listed in the White House's July 1, 2026 staff report)",
+   "src": "https://www.whitehouse.gov/wp-content/uploads/2026/07/2026-Annual-Report-to-Congress-on-White-House-Staff.pdf",
+   "match": [
+    "David Warrington",
+    "Warrington"
+   ]
+  },
+  {
+   "name": "William Scharf",
+   "title": "Staff Secretary (as listed in the White House's July 1, 2026 staff report)",
+   "src": "https://www.whitehouse.gov/wp-content/uploads/2026/07/2026-Annual-Report-to-Congress-on-White-House-Staff.pdf",
+   "match": [
+    "William Scharf",
+    "Will Scharf"
+   ]
+  },
+  {
+   "name": "Meghan Bauer",
+   "title": "Cabinet Secretary (as listed in the White House's July 1, 2026 staff report)",
+   "src": "https://www.whitehouse.gov/wp-content/uploads/2026/07/2026-Annual-Report-to-Congress-on-White-House-Staff.pdf",
+   "match": [
+    "Meghan Bauer"
+   ]
+  },
+  {
+   "name": "Walker Barrett",
+   "title": "Assistant to the President for Policy (as listed in the White House's July 1, 2026 staff report)",
+   "src": "https://www.whitehouse.gov/wp-content/uploads/2026/07/2026-Annual-Report-to-Congress-on-White-House-Staff.pdf",
+   "match": [
+    "Walker Barrett"
+   ]
+  },
+  {
+   "name": "Anna Kelly",
+   "title": "Principal Deputy Press Secretary (as listed in the White House's July 1, 2026 staff report)",
+   "src": "https://www.whitehouse.gov/wp-content/uploads/2026/07/2026-Annual-Report-to-Congress-on-White-House-Staff.pdf",
+   "match": [
+    "Anna Kelly"
+   ]
+  },
+  {
+   "name": "Kush Desai",
+   "title": "Senior Deputy Press Secretary (as listed in the White House's July 1, 2026 staff report)",
+   "src": "https://www.whitehouse.gov/wp-content/uploads/2026/07/2026-Annual-Report-to-Congress-on-White-House-Staff.pdf",
+   "match": [
+    "Kush Desai",
+    "Desai"
+   ]
+  },
+  {
+   "name": "Abigail Jackson",
+   "title": "Deputy Press Secretary (as listed in the White House's July 1, 2026 staff report)",
+   "src": "https://www.whitehouse.gov/wp-content/uploads/2026/07/2026-Annual-Report-to-Congress-on-White-House-Staff.pdf",
+   "match": [
+    "Abigail Jackson"
+   ]
+  },
+  {
+   "name": "Tom Homan",
+   "title": "Border Czar (as listed in the White House's July 1, 2026 staff report)",
+   "src": "https://www.whitehouse.gov/wp-content/uploads/2026/07/2026-Annual-Report-to-Congress-on-White-House-Staff.pdf",
+   "match": [
+    "Tom Homan",
+    "Thomas Homan",
+    "Homan"
+   ]
+  },
+  {
+   "name": "Steve Witkoff",
+   "title": "Special Envoy for Peace Missions (as listed in the White House's July 1, 2026 staff report)",
+   "src": "https://www.whitehouse.gov/wp-content/uploads/2026/07/2026-Annual-Report-to-Congress-on-White-House-Staff.pdf",
+   "match": [
+    "Steve Witkoff",
+    "Steven Witkoff",
+    "Witkoff"
+   ]
+  },
+  {
+   "name": "Jarrod Agen",
+   "title": "Executive Director, National Energy Dominance Council (as listed in the White House's July 1, 2026 staff report)",
+   "src": "https://www.whitehouse.gov/wp-content/uploads/2026/07/2026-Annual-Report-to-Congress-on-White-House-Staff.pdf",
+   "match": [
+    "Jarrod Agen",
+    "Agen"
+   ]
+  }
+ ],
  "interview_scope": {
   "decided": "2026-12-14",
   "by": "Will",
