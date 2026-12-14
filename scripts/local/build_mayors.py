@@ -32,8 +32,14 @@ import json, os, sys, glob, datetime as dt
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 RATINGS = {'kept', 'partly', 'broken', 'blocked', 'no_action_found', 'not_testable'}
 SCORE = {'kept': 1, 'blocked': 1, 'partly': 0.5, 'broken': 0, 'no_action_found': 0}
+import re
+def shown_name(n):
+    """'Robert M. "Bobby" Dyer' -> 'Bobby Dyer', the name the city itself uses for the mayor"""
+    m = re.match(r'^.*"([^"]+)".*?(\S+)$', n)
+    return f'{m.group(1)} {m.group(2)}' if m else n
+
 # a mayor leaving office: the card is labeled with the term it covers
-TERM = {'Los Angeles|CA': '2022–2026 term, ends Dec 14, 2026'}
+TERM = {'Los Angeles|CA': '2022–2026 term, ends Dec 14, 2026', 'Long Beach|CA': '2022–2026 term, ends Dec 14, 2026'}
 RULE = ('Mayor grade: Said vs. Done score, the share of testable promises kept from the first major address of the '
         "mayor's current term (partly kept counts half). A 90+, B 80+, C 70+, D 60+. Fewer than 5 testable promises: "
         'Not enough record.')
@@ -73,7 +79,7 @@ def build(folder):
             notes.append(f'{key}: rating or source not usable, skipped'); continue
         testable = [x for x in ps if x['r'] != 'not_testable']
         n = len(testable)
-        o = {'city': c['city'], 'st': c['st'], 'name': c['name'], 'party': c.get('party') or '',
+        o = {'city': c['city'], 'st': c['st'], 'name': shown_name(c['name']), 'party': c.get('party') or '',
              'speech': c.get('speech') or '', 'ssrc': c['ssrc'], 'n': n, 'total': len(ps),
              'checked': (c.get('check') or {}).get('date') or c.get('checked') or ''}
         if key in TERM:
