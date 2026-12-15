@@ -1,0 +1,15 @@
+name: City roster check (test branch helper, run log only)
+on:
+  push:
+    branches: [leg-links-2]
+    paths: ['scripts/local/check_city_names.py', 'scripts/local/batch7_check.json', '.github/workflows/city_check.yml']
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get install -y -qq poppler-utils >/dev/null 2>&1 || true
+      - run: python3 -I scripts/local/check_city_names.py scripts/local/batch7_check.json
