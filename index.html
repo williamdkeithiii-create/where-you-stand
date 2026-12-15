@@ -4668,7 +4668,7 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
     if(you.length) out+='<p class="tn-n" style="margin-top:10px">Your members of Congress</p><ul class="tr-yours">'+you.map(row).join('')+'</ul>';
     else out+='<p class="tn-note">Add your ZIP code to see how your own members of Congress voted.</p>';
     var fol=followed(s).filter(function(b){ return you.indexOf(b)<0; });
-    if(fol.length) out+='<p class="tn-n" style="margin-top:10px">Reps you follow</p><ul class="tr-yours tr-fol">'+fol.map(row).join('')+'</ul>';
+    if(fol.length) out+='<p class="tn-n" style="margin-top:10px">How members you follow voted on this</p><ul class="tr-yours tr-fol">'+fol.map(row).join('')+'</ul>';
     return out;
   }
   /* In their own words: the member's statement or video on this story, only from their own official site (scripts/member_statements.py).

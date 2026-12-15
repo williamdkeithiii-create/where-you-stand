@@ -134,7 +134,7 @@ const S = TR.stories.find(x => x.zips && x.votes && x.votes.length); const C = T
         'your member\'s statement and video show next to their vote, each marked and linked to their own official site' + w);
       ok(q.pad.length === 1 && q.pad[0].k === 'none', 'a member who said nothing on it shows "no statement on this on their official site yet"' + w);
       ok(q.sch.length === 1 && q.sch[0].k === 'unchecked', 'a member whose site hasn\'t been read shows as not checked, not as silent' + w);
-      ok(q.fol && q.folw.length === 1 && q.folw[0].k === 'said', 'a rep you follow outside your district shows under "Reps you follow" with their vote and their own words' + w);
+      ok(q.fol && q.folw.length === 1 && q.folw[0].k === 'said', 'a rep you follow outside your district shows under "How members you follow voted on this" with their vote and their own words' + w);
       ok(p.errs.length === 0, 'no script errors with statements (' + p.errs.join(' | ') + ')' + w); await p.close();
       p = await page(vp, { prof: P, trending: JSON.stringify(x), member: false });
       ok(await p.evaluate(() => document.querySelectorAll('.tr-words, .tr-fol').length === 0), 'statements and followed reps\' votes are members only' + w); await p.close();
