@@ -1,6 +1,6 @@
 {
  "_about": "Trending stories on Where You Stand. Same file for every visitor, in every ZIP. Each story shows what officials did and how each one voted, linked to the official record. Trending stories never count toward any grade. Hand-checked fields: t, d, place, facts, action, votes. scripts/trending_refresh.py adds the newest coverage, the ZIP list and the end date every hour, and refuses to save a file that fails its checks.",
- "updated": "2026-12-15T03:38Z",
+ "updated": "2026-12-15T03:45Z",
  "keep_days": 14,
  "stories": [
   {
@@ -274,6 +274,12 @@
      "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbXdZZ0NsMFgwVkJ0UEo1X2tXcU1nNGNwRDhEUVRCRnhKemZiNmU5OTJHcjdZeVBMN1hVYS1jZW1Lb3pRN29yeS1RWHZZNDF0ckpJZHo5ZFRaZjEwZm5HdzRKaHd6eFA0WHhuTFRmYVZpSjBqVHJQUGloenpsS1o3UTFXVzZhdW1OVVk4a202ek5Yb2tFeTZwZ1VESDFCV1FKNWFHWmt0WlRQNGxjd1U2b01oQWJXdlpjTWotaE1TaUV0WkNSMlUwR0Nn?oc=5"
     },
     {
+     "t": "A government shutdown was averted. Here are the winners and losers",
+     "s": "USA Today",
+     "d": "2026-12-13T15:05Z",
+     "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYnU3STd0VVpqTk1vQTBzUWVNek9VX0JJTE0wSnd4UzA3RGNqUVhCbk1tQ2NqYkU3LTZhcjl4dTdjT2FhaW1QcUtXUXlRNVdta0hYcHN5YXRjem5xanZQS2pRNjVnU0RHQ19FMEZZZ2ptdVpYZFNmYVIwSTV4Mm1vV283N3I4a1ZfOGxSSnNwMEVhQWN3cTFERjRMa1hVdG41eDJLQzZ3?oc=5"
+    },
+    {
      "t": "What’s Hidden in the Government Funding Bill Trump Just Signed",
      "s": "Newsweek",
      "d": "2026-12-13T05:09Z",
@@ -284,12 +290,6 @@
      "s": "The Washington Post",
      "d": "2026-12-13T02:30Z",
      "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVm4zZGVBZ3I4aFJ0NlE3eEUwN0hZM1gtNklRc1RpQXNhWDJKZGdOYlFBVVdqa2JYNXM4Tjl3eWU0bXJhQzM3QUlidHNzZHcyMkk5bTFfR1NjbUxSSWZSQmxLbXRxLThGYUo2anBybU1jRHMtY3NEQy1Ua205cVZrVkhCdm9za0xJeHhuWWthXzFhMWFNQTcxNQ?oc=5"
-    },
-    {
-     "t": "Trump signs bill to avert government shutdown",
-     "s": "Reuters",
-     "d": "2026-12-13T02:21Z",
-     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5"
     },
     {
      "t": "Will government shut down Friday? Latest Senate vote update",
@@ -8088,8 +8088,11 @@
     "E000296": [],
     "E000235": [],
     "F000246": [],
+    "F000482": [],
     "F000446": [],
     "F000110": [],
+    "F000481": [],
+    "F000484": [],
     "F000475": [],
     "F000470": [],
     "F000471": [],
@@ -8104,13 +8107,87 @@
      }
     ],
     "F000474": [],
+    "F000480": [],
     "F000454": [],
     "F000477": [],
     "F000450": [],
     "F000462": [],
     "F000472": [],
+    "F000483": [],
     "F000476": [],
+    "F000478": [],
     "F000469": [],
+    "F000485": [],
+    "G000559": [],
+    "G000597": [],
+    "G000598": [],
+    "G000586": [],
+    "G000587": [],
+    "G000603": [],
+    "G000602": [],
+    "G000593": [],
+    "G000592": [],
+    "G000599": [],
+    "G000601": [],
+    "G000581": [],
+    "G000589": [],
+    "G000604": [],
+    "G000565": [],
+    "G000583": [],
+    "G000546": [],
+    "G000605": [],
+    "G000553": [],
+    "G000568": [],
+    "G000606": [],
+    "G000576": [],
+    "G000591": [],
+    "G000558": [
+     {
+      "t": "Guthrie Votes in Favor of Continuing Resolution to Avoid Government Shutdown",
+      "u": "https://guthrie.house.gov/news/documentsingle.aspx?DocumentID=391254",
+      "d": "2026-12-09T05:00:00Z",
+      "k": "Statement"
+     }
+    ],
+    "H001096": [],
+    "H001098": [],
+    "H001090": [],
+    "H001099": [],
+    "H001101": [],
+    "H001052": [],
+    "H001102": [],
+    "H001086": [],
+    "H001081": [],
+    "H001077": [],
+    "H001072": [],
+    "H001047": [],
+    "H001091": [],
+    "H001066": [],
+    "H001093": [],
+    "H001085": [],
+    "H000874": [],
+    "H001094": [],
+    "H001067": [],
+    "H001068": [],
+    "H001058": [],
+    "H001095": [],
+    "H001100": [],
+    "I000056": [],
+    "I000058": [],
+    "J000298": [],
+    "J000294": [],
+    "J000288": [],
+    "J000299": [
+     {
+      "t": "Speaker Johnson: The House Will Act Responsibly to Prevent Another Government Shutdown",
+      "u": "https://mikejohnson.house.gov/news/documentsingle.aspx?DocumentID=2959",
+      "d": "2026-12-09T05:00:00Z",
+      "k": "Statement"
+     }
+    ],
+    "J000289": [],
+    "J000295": [],
+    "G000600": [],
     "A000382": [],
     "B001299": [],
     "B001261": [
@@ -8141,7 +8218,16 @@
     "C001114": [],
     "D000618": [],
     "D000622": [],
-    "D000563": []
+    "D000563": [],
+    "F000479": [],
+    "G000555": [],
+    "G000608": [],
+    "H000601": [],
+    "H001089": [],
+    "H001082": [],
+    "H000273": [],
+    "H001079": [],
+    "J000293": []
    }
   }
  ]

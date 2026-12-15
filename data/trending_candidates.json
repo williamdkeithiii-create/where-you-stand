@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-15T03:38Z",
+ "checked": "2026-12-15T03:45Z",
  "about": "Not shown on the site. Government votes and political news in the last day, covered by 3+ outlets, each with the official roll call it matches. News that matches exactly one official roll call becomes a story on its own; news with no recorded roll call is never given one.",
  "candidates": [
   {
-   "outlets": 19,
+   "outlets": 20,
    "items": [
     {
      "t": "US Congress averts government shutdown; House passes Farm Bill",
@@ -41,7 +41,7 @@
    "note": "fewer than 3 straight-news outlets"
   },
   {
-   "outlets": 19,
+   "outlets": 20,
    "items": [
     {
      "t": "U.S. House passes Farm Bill with Rep. Dusty Johnson's backing; Senate vote this week",
@@ -56,6 +56,12 @@
      "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSlRlcktuSFJfRmFoLXhwT25PMGdfbXRvb3o3cVlINDZiUmxoUkZoQURlZ1loM3daaXphVUd6eXVjX2FzNy1KdXBMT1VkZVd4MmNUVFVMMjJmNEFNSUw2cVJWT2xUZlhBVWRWVzhCcmxXRXduRDA5d1N4QXJQckhTOHkyeDFrZU1NWGcteHpB?oc=5"
     },
     {
+     "t": "US House Passes Chinese Car Ban Until 2042 As Senate Fight Looms",
+     "s": "Motor1.com",
+     "d": "2026-12-14T21:14Z",
+     "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ORER0Mk9BMnlfX3dqcWVmNEowclBWa0IwOFFSR2FBZTVZM29Rd0RWd19CczY0V0p2aEc0eS13ZTAyUF82SzBiWUp4UkRjVmxOd2RkeE1yc3RYWXpVOXpXUEc3c3NTMmJQQjktcDJ2aw?oc=5"
+    },
+    {
      "t": "UPDATE: Senate Vote Expected Late Monday after House Passes Farm Bill",
      "s": "Madison's Country Q106",
      "d": "2026-12-14T19:13Z",
@@ -66,12 +72,6 @@
      "s": "QSR Web",
      "d": "2026-12-14T14:33Z",
      "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOVY0SmdsM1J5bmtPT3BORWlUcGlic0VoblRhTDdIb1NFUGJwQm8yNEZDS09uV2x1cGdRMjJLaFF6VllkMGFOLVhQU0hIek5ERk9zV3Vad0xXTkpjQ05MaWQ3R25GaGxJSENRMTJENF9RVmlQS2E4bXEyV0RVLVBnRUR3d3JUNGk5WjMtdGltcTkwVjg?oc=5"
-    },
-    {
-     "t": "House passes negotiated farm bill with beef origin labeling provisions",
-     "s": "The National Provisioner",
-     "d": "2026-12-14T15:10Z",
-     "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ1R6NU9KeG1JdEwxVXBaUkt3M1d5cTJSZmFjeXFud19Vekd4OVA2a3Rmd2RqY0NoRmcxYnAzeS1SSlktMnMzRHhuZFFxMlZTUjJfRGE3d3QyR1cwYVJUaE1NMzhidW81NGN4V2N0ZUlQVXd6VkU0RFdwb2NrRVV4ZDFFVFJ4dV8zOXlnTjRRMzhpalUwallaR0lZbHlhM2xIWWJ5dGxjZ3U1V2hDcDhIejIyVjdhTy1VbGE0aA?oc=5"
     }
    ],
    "roll": "",
@@ -106,9 +106,9 @@
     },
     {
      "t": "Japan upper house passes bill for temporary sales tax cut on food items",
-     "s": "Tacoma News Tribune",
-     "d": "2026-12-14T05:47Z",
-     "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcENSZEdLSVA2bF9KbXJta3hGWjFuR3UxMVJ5SEs2YnZSRkxMcElIamVjamU1VzNRVEtmeVdQb1dHbUV0WlowZURuT1VwZ2NlTTdwRERxUVYxTlFKV1cwbXFzaVlrVnhybjlHZmtaY3VLQ2Ewc3N4MWJnOTdEcVZNd3ZFLUNVZw?oc=5"
+     "s": "Yahoo",
+     "d": "2026-12-14T05:20Z",
+     "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONnlkLU85bXpOZVZSVnJGWjkwUThXaE5JemN5UGl6cW5aTzQ5czVVN0pMLWZ3OUZ2enNOZGQ2T2xqQ1BPVlNJdUV1U1hOZGFnOFd3b1Y4RVoyRHIxOE42N2MxTTZIM1JMOGdRV2R0RUpZenNoQ0R1Slhuel9hekJXSjdR?oc=5"
     }
    ],
    "roll": "",
@@ -155,10 +155,10 @@
    "outlets": 6,
    "items": [
     {
-     "t": "Denison City Council to vote on nearly $250,000 for water meter replacements",
-     "s": "KXII",
-     "d": "2026-12-14T23:14Z",
-     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZ1hoYVlxRXRlYkJUSTF2ekxxWWlmTHd0NkVnN1ozeHVTWEVoWmZXNE0ycXJ2RW5lTERXTHJMZlFuclNvcW9SR2IxRXJfSDZHNUVnSTRYN0RNM0V2UXpUN1drLWNuWlM0SDFDSkxUZjhQQjM4VTVTLVBDNlBWUW5JR05DOWJFSXpBNzlCaU1WbURyZkFUYURvOTRRTnlsdw?oc=5"
+     "t": "Charlotte City Council delays vote on proposal to require air conditioning in homes",
+     "s": "WCNC",
+     "d": "2026-12-15T03:37Z",
+     "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNZmxmZTEwb19VQ0xneHdNWm9waGpHRkV3Y2R6TmtaYUdQaWhUZHFId0ZzNjFkZDdZVnVNSlU2QVVRUjZtLUM5bDdpaE1DVVRPZkhQejh3T3JaNHNOdGtQbDdkRGQycTZha2J4SkdLZkRaajYyOVREWm5Jb2gtOU44YkQwbUN1aTVvYVpOckk1ZmZDZ3Y5V01CVnZBZlF3ak9DamhPc3NRMmgzUGhVSVRKRzE1Tkpza2pFWjlwQWNtazhJTnIxSXViQTFUUV85ZTZIQXJpMzV3M3RFbWFwYVliVmRSeVNRYndfVWU2ajF3RGpCYVZibWVWbGEtTQ?oc=5"
     },
     {
      "t": "Charlotte City Council to vote on proposed AC mandate",
@@ -173,35 +173,29 @@
      "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSmRLc2RhMEFfRFZUbXdrcGl2c0FjeGcyd29GdS13SmRFb1BrTmJBOE92R3B2SGpIc1RkQnFiQkpTdU1Dbk1lU0lFajJaNVJFSlV5TW9QTVd1UkJaU2Y3YWI3MmIxbFZtemVlS0k2UXVtVnh5TlRXb1ZHUm5FS2FRMVlodXpWc0dyOHcya3pUU29DYUZmRkJJWndzQWc1V2N4MzJXY3hVUzVsZWhqemFZUzRrWVV0YjJB?oc=5"
     },
     {
-     "t": "Pueblo City Council to vote on Project Falcon",
-     "s": "Yahoo",
-     "d": "2026-12-14T23:09Z",
-     "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNi1sVXNUelpIQ24yN3EwRnZsYnZicHF0djBhNVIxVnB6ZzZ6aGx4N2hTcjd5dlBCekJTYXlJTWNJZUdiR3VkQndXX2s5QTZjNmhQVHBYTmcwdVFLR0lVXzJnLUFaRElsOUxuVVJ5SDJjc1g2OEhyWDRnTVhWOGxMVllWU2hrWW1KUHlBWlVtSWx0a1NLX2ww?oc=5"
-    },
-    {
      "t": "Vote on 2027 City Budget Highlights Wednesday’s Council Meeting",
      "s": "Rye Record",
      "d": "2026-12-14T19:22Z",
      "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPM0FsREQwRmFCSW54MGZPZlNuNzVoVlYtX2VBS1ZOa0p1MmRoMF85TUhxb2dTWUhEOG5hQ05CNDUyaEU3TGRTOE80UDJ1RnhDeEhzNGt2bGRkQzJNQ0h4OHE1VTlzTUJmYVRRbm96eGxXSXNNVTRBQzkxY1lUM0YxSFlGWW5INUdlV1pRU1J3?oc=5"
+    },
+    {
+     "t": "Pueblo City Council to vote on Project Falcon",
+     "s": "Yahoo",
+     "d": "2026-12-14T23:09Z",
+     "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNi1sVXNUelpIQ24yN3EwRnZsYnZicHF0djBhNVIxVnB6ZzZ6aGx4N2hTcjd5dlBCekJTYXlJTWNJZUdiR3VkQndXX2s5QTZjNmhQVHBYTmcwdVFLR0lVXzJnLUFaRElsOUxuVVJ5SDJjc1g2OEhyWDRnTVhWOGxMVllWU2hrWW1KUHlBWlVtSWx0a1NLX2ww?oc=5"
     }
    ],
    "roll": "",
    "record": "no recorded roll call matched"
   },
   {
-   "outlets": 6,
+   "outlets": 5,
    "items": [
     {
      "t": "California Supreme Court presses lawyers on governor’s bid to commute hundreds of death sentences",
      "s": "Orange County Register",
      "d": "2026-12-14T23:11Z",
      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4ZExDamZHUEh3MmtXMlowZnNGTERhRnB5M3hYVnhwbjJlNVlSeTBCN0NfWWlNcUo0V0ZObHBxSWlncWRlejctNFdEUkhISUlzZ0o1bFZRdndXV2ltWk1MeHg5ellqODdZaEd2anRham0?oc=5"
-    },
-    {
-     "t": "California Supreme Court indicates governor is 1 vote short in bid to commute death sentences",
-     "s": "Idaho State Journal",
-     "d": "2026-12-15T02:46Z",
-     "u": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNbXpEa3JyRVE0TVZxc0d2NTdBVFFhc0NhODFSZEp2TEE3WmdYUG40N1ZYdEhZWTJTWWVIczhjWkhSVVJ0MC1pMUk1c0l6ZkNSbmM4UThZcEl0Y2JwX2M4Y0laYmVJM0JGRFlzeVpTVmY5ZjJZMlhsYWRHNHV1YWdGUWpMaldWandSNmdYYmJsWk5DTjZjVDVkRldGVXBVT005STVMd2Y4MEU2Ry10UzJWT29VY2p6Sl9aREZSMENnRWFabUtwSi1NWWZ4ODd0WGQwcW1Ld1ZwTzBGZlFCa0s1ckx6YkxFXzQyb25VeEdTRDlJTk4tSEVXRmp3c3lfd3R2SUxCSVd5U1YtamhuRHJ6S1daeDhRdk1qb2c?oc=5"
     },
     {
      "t": "California’s Supreme Court presses lawyers on governor’s move to commute hundreds of death sentences",
@@ -220,37 +214,12 @@
      "s": "Messenger-Inquirer",
      "d": "2026-12-14T17:57Z",
      "u": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOdFZSbkJtLUh1cTY0YklhRXNyd3dHaWRtb0VkN19aM3hyU29RbXpqYjJhZUxNaVQ5YTVSNXUtOVV1U1BiX3pmdDdPSUFzRUFIOEtsWHdMbzhzcXhSNEM0dVdjVVhVdlR1YjZlNlNLM2ttVG51VmltYkVYWlZzMWlhT1BFVTdWckR5c3F0YmthaEpKeHdMdTBuTXFnY2JLLVRxUEFIcGh0ZUJ0Wm1obTFwdzZUTUNWOEdBSlBDWUdlSDNpWnF0bHg5NE5CSHBoVmg4T0VkMUlCRmwyLUsxZHdTNElHamZBaGx0ZTZYZFpIQl9ZbXpyTTYxYTEwd0FNRUtoX0ZmVjhXOExsTzFTa0pDTlpRUlNIWGJxMlJvMw?oc=5"
-    }
-   ],
-   "roll": "",
-   "record": "no recorded roll call matched"
-  },
-  {
-   "outlets": 4,
-   "items": [
-    {
-     "t": "Panola County supervisors vote down data center moratorium request",
-     "s": "Action News 5",
-     "d": "2026-12-15T01:34Z",
-     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRDlfMjZhWko4WEdyYzh6enNWVDlwbG4wdWU0NWd6Tk5sa3lrVGR5RzA4WDE1NWpDbld0SG9zLVZWSV9mdzJvSU15YUt0b1AtbHFhWVFiTGd0TFBtdGlvZTFFS1BwWnYtcnNRVThWajZmUTEwZ3VmbVJuSFhpZ2lzX3h5YXBfdm4zckxjUUxLNW1rZVQ2OWc0TnpIVkczMFEyMmR2aGpMNE4wd9IBvgFBVV95cUxQb3Q5RGliQ0NEX09uM3ZJcHAzUlp3Qkl6WDNoQkJreWdHS1FINS1iZDVjSzBiNENrazJOWTN0THRvTFhMTW94NHFEZzZlTFVicnlCMVgxUDNveG5zU3FVRVBaVzVDei1tU1N6c05QR2JJa0xVRF9IMVNGaUNDUzh6azJBRVlCaERibXdhMjFMTXhPQ0FXWVN4YUptcnZ2Rnh4TV9SM1V5TE5SRTh5YzZtU2JGYmZUWHl2eXlIbG5B?oc=5"
     },
     {
-     "t": "Botetourt supervisors to vote on appeal, hearing for new Google data center agreement",
-     "s": "Roanoke Times",
-     "d": "2026-12-14T22:45Z",
-     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSFBGWmNvSnYtaHFYRWI0RV9wTDFlWkp0RFNhWXYxS1lKSDRlcEw4RVk0a1MybUJpVXdjVTVabTFyTmFXeV8zeUVTS0NGOUtuaWtsekQtclBiRlNTUGtrN01jNEZleldjTnhrcHVLbVMxYXRzc2VHSE51NmczV08xQ1BrbGpSLWs3dDFsZ2ZCWlp3MmZqQ3RRZm53b2ZoYzBtdThV?oc=5"
-    },
-    {
-     "t": "County Commission advances proposed data center development moratorium",
-     "s": "localmemphis.com",
-     "d": "2026-12-14T23:51Z",
-     "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNc21JcnVBcW93bl90YUY2Uk1tenFIdUxCbVR5endGMkNDalhRY0drajhkYmd0di1mazI3d1RPMEl5Qk1wMWgwMXprcGU1UE1KRVRkWlp1eWYwRXVoSjQ5QWNMLWh3TVAyMFMwUm5Icmh0dk1iZzAyd1cxMlJLVTZkcFU2NkVibTRRMUlLS1JqWHFOVFVsLVVqUUh2bWhCWUNXR0NQWjVrY2NYM2UzYXNwQ0JiMWhQSFRDQVU0emJsUVZZY3BJMXRtcVMwWS1kRTlQZk5uY2E1Rkg2SmZ4dlN1VlBicDNuTU1hYjc2cEtVdlA?oc=5"
-    },
-    {
-     "t": "Shelby County Commission gets close to passing data center moratorium",
-     "s": "The Commercial Appeal",
-     "d": "2026-12-15T00:36Z",
-     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeGxPVmw3ZlBiWjlKR1FBUjFnQUIyQm1BSnFOZXI4MnV2a3lwMG5CX1Y5VENDejQzUXdsWkVwUmROY2toN3MwTzNGR2FLWkxhbDZiUXBjek5hT2xqVU9CYnpLXzFkV19aUExSNGpzYWZub2FUNnM0Z01mS0dQX3pqRXZZcEVzV3Y3elhLZm9nS3BqczlJVktqeFFmUmJDZkhZR3oyQzFQbDlYaHN5NHdsUG9Gd3EwRVdjS215NGsyVUo?oc=5"
+     "t": "California Supreme Court presses lawyers on governor's bid to commute hundreds of death sentences",
+     "s": "Temple Daily Telegram",
+     "d": "2026-12-14T09:00Z",
+     "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUVhlZGtVWF9Sb2JEbEpzb3BnOFdObC15X1pfekVXY2trMWc2MklxZWVtSnpzYW40endtdG9kN2FXeTdoWFZ0N0ZSQTNYa1Q2Y1l6bnFmNlpaOVlCU25NWDBnOTZFVVlMSDJETFgwbFFDVjdLU3U2QWZ4b3NUZjBpOUlKUjdRcFZfMVBaWjVxdjRnLXJZYnc?oc=5"
     }
    ],
    "roll": "",
@@ -291,37 +260,6 @@
    "outlets": 4,
    "items": [
     {
-     "t": "House passes healthcare package, sending it to Senate",
-     "s": "The Hill",
-     "d": "2026-12-15T00:14Z",
-     "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSnd2dW53VkYtd3lJdkdSOWxXMzBSajE0cVdaLU56ODlwUGxJN1UyQzVXRDJ4SkNqblBzb0dxMmFNOURBSi1OVUdmN2prN201cFJPemVsVlFORHBtcGNWUG51TXp4T213bE5seWJlVVpVc2dpSVpkWW15RzZNWEVBOUp0eHdDX2PSAYwBQVVfeXFMTWRMWlo1V2JaRGFXSHF5RkRXZzBtUmQ5YTdmd0swZmh1c1NpNFgwX3QyYjdJS3RPMVdwUjJHNzFCekp3djZtQnh0LVJpRVFLanZCMkdoS3ZKcXg5bUJMLUtNZ296UTNiU2Z2aUczbTRra2Z2RGQ0ZnRobFJxeUpCcEdNbzNHbHAyM2tRN1g?oc=5"
-    },
-    {
-     "t": "House passes bipartisan healthcare package",
-     "s": "Modern Healthcare",
-     "d": "2026-12-15T00:09Z",
-     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcmJGdUQzR3E4Vm42Wk9DOVBTVm04bEZ0eWF1eXMtRkhxX3UwN0V3bnNQZURiUHN0WWprRG9aVnNKN2FXdU1ldUV2NEZ4Vm5YbUNmSVZuNVd3YXdQNzliVHBBXzFDTko1QzgzZmZKM2pKdDZYdEdrcVZvWEU4aGJxVVo5Zk5RbVdnajNkOWRBZUFNTGQ5SzEyaFd2VEpKZw?oc=5"
-    },
-    {
-     "t": "US House Passes Chinese Car Ban Until 2042 As Senate Fight Looms",
-     "s": "Motor1.com",
-     "d": "2026-12-14T21:14Z",
-     "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ORER0Mk9BMnlfX3dqcWVmNEowclBWa0IwOFFSR2FBZTVZM29Rd0RWd19CczY0V0p2aEc0eS13ZTAyUF82SzBiWUp4UkRjVmxOd2RkeE1yc3RYWXpVOXpXUEc3c3NTMmJQQjktcDJ2aw?oc=5"
-    },
-    {
-     "t": "Farm Bill passes the House, now heads to Senate",
-     "s": "Wynne Progress",
-     "d": "2026-12-14T15:37Z",
-     "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNDdBWGFFQ0ZucW5BYmtjRUxlRjg5ckVhSFlWRGdNYk5xUHlrV1FndnVvV0dHcWxPamVQUEVnVnJiRjVUMUtsbXM3R0p5dWMxWWJod2ZEaXNZLV9aeXlDTkxZdU12aURDX2txd2t1djJGODVQLURmcDRibHNNbHB4T1J3?oc=5"
-    }
-   ],
-   "roll": "",
-   "record": "no recorded roll call matched"
-  },
-  {
-   "outlets": 4,
-   "items": [
-    {
      "t": "House passes health care package that includes Fedorchak bills on rural hospitals and infant formula",
      "s": "Valley News Live",
      "d": "2026-12-15T00:47Z",
@@ -344,6 +282,37 @@
      "s": "Traders Union",
      "d": "2026-12-15T02:17Z",
      "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ1dCRjdNNnFVR1RTSTZ3T2VaU29lZzF3M2tDVE95VWtISk52T2loZGx6NGk4QkZRUEREdnVXOUhJRmpUajhVQklkbDFGamhlRzVFWTBLT2xzUUhoUGFEeDZLNUpSbERYNlR1TV91WXdDUFNhT1NqRk8zUU5yZHp1R2FRU0VzOEhGOGxrMmtvYkJWNXotd2JN?oc=5"
+    }
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
+  },
+  {
+   "outlets": 4,
+   "items": [
+    {
+     "t": "Congress moves toward first farm bill since 2018, delaying SNAP cuts and expanding cheaper fuel options",
+     "s": "Scripps News",
+     "d": "2026-12-14T22:06Z",
+     "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTFdfT3Z6aVJJUlhDcVhWeXNOTmdGUWJnaTkwaGRuZGZiTGU5NUNKMldsZmFKcHJ2c0N6ajF2T0EyZ3dzT2wzSXZmcUFYRnlPcWtJMkt1NWtNNk1CT2FCZDlGaGhIR2g1ckRVTmJZU1lKSmRqTXFnVzVyY3c2ODhNcjRLVEk2MjEwampwbHFFR1VDbDA2SW0zekJ3YS1peEsyeTMzTHFZZlJ2UFljVGJPNWF6RVRTU3JIYTVaOHhVa2Z1V2p0REFiNDlMOG1PTElGQ0RZTlc2N2FGUWRzMmc4R0RR?oc=5"
+    },
+    {
+     "t": "Congress moves toward first farm bill since 2018, delaying SNAP cuts and expanding cheaper fuel options",
+     "s": "Denver7",
+     "d": "2026-12-14T21:12Z",
+     "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPM2k3eFJfbVVHR3BTOG1HRU9QZGRIdEZ6MzFVMVRkb3pBR1I2djF2M0RCa1NIT005R2dwbnowUUoxRFNhTDFxNG5TUTRLS3cyYXBLNVdoT2dkSHFONnV6UDM2aEgxa2tnNFZTWTFTX1NFaG9oNzNJbDlvY2hMSmdtZEFmdkVzRXVfaWdhSlN6ZmJZbnFvMjREVHNEdndralE0SE5zcWh4dHVDN3FuQm1ReUtlN1J5UzBMT3Zoc25iMll6eWFPa2ZCTFRPQzdvQnd4VGdWcVhXOWc0Rm9O?oc=5"
+    },
+    {
+     "t": "Congress moves toward first farm bill since 2018, delaying SNAP cuts and expanding cheaper fuel options",
+     "s": "WCPO 9 News",
+     "d": "2026-12-14T21:11Z",
+     "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVVAwWTRaUnVaNXpRTEVPNTJFLVVnLThSdkhTOW9ZREFDNFFPZ25TVUN4aW01RG9TVU1WSjdUUFhjdEE5ZnA3bW9LNFRXb0ZZNlRwWjBLTTNUOUFyS1R3M1I2cndoTkp2VnozakhFVkZyS2hpbzVqRDhXRFUxaDJEUkFHeTZOYXdSMDZWMUluMUNVZjVuZVhrbTk0MDdwMGRqeE1aVEJuVE1uRFE2V1NJb2xlaVRvQWxvVjRrZU8tVE5DMmtwZnpxdkFzeVNQVDFQM1BEcXVHMnI?oc=5"
+    },
+    {
+     "t": "Senate advances farm bill that delays SNAP cuts",
+     "s": "The Hill",
+     "d": "2026-12-14T23:38Z",
+     "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaUZvVGJ1VHQyXzFSUjhCSGN4bkZpQTlkNkVyZk53VDRKakNpcEFuWGZmLUNBN2RiQ0xVcHpXWjFva3pGTUxyMWJBaVhBWkVsOVlnWlNRUThSQ1AwaVY4THhjMVBOanI4b21Bd0VPalpjdVlRcE1wSlN5WWt2aTZhd3RkeUlTYmZyRThIaDdNSHdvYWVEcU400gGcAUFVX3lxTE93Qm0yQmdhdU5QMG1yNjFiQnB1M3JpUnRwemVOZjhidlpGYWp4WThXWWtuRnRrVldxU0g4bWdvVHBaVktSWTBXS3FyZzRld3dBMWo0dTM3RlJsSm5vQWUwVjNPRXFfLUszRDR6T1BiYkdoQVlHU1JmZ3NtS2hBNHVKTzcycWFrWVh4VWktaExuTnVPRUNiajM2Z21LcA?oc=5"
     }
    ],
    "roll": "",
@@ -409,22 +378,22 @@
    "outlets": 3,
    "items": [
     {
-     "t": "Hobart City Council rejects bid for mandatory Acknowledgement of Country",
-     "s": "ABC News & Headlines – Australian Broadcasting Corporation",
-     "d": "2026-12-14T22:07Z",
-     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQkhuUXBHODZlSEtfNGl3UkEyMXFXZnpGN043UFdqR1h5RzV4VV9hZTk5V2hzZlhBajk0ZXlWRUdDSG5vYkU5NUJYUnRYS2NQVVVJeUlvMk9QSmxfY0tRMmlaSE9YV1VCaV9UQlZqUGRUREh6YUVic3IyYlZLeUZkYUNnZXdEQXFfQ3BxeVU3N2Y3MHV0NWQyMjdMaUlxZWthNXc?oc=5"
+     "t": "Minneapolis City Council to finish budget amendments Monday ahead of Tuesday's final vote",
+     "s": "Audacy",
+     "d": "2026-12-14T14:04Z",
+     "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSzF5RnBPS3hsTmlURE1ickY2aUNxMFNMZ3hIZ28zTk5mM3FfSjhCX3lNcmlqeWd1YkVueWNLYm4tdlJickRLMUt0bVNHMlREQWVLOHRvbnBhT1dvRXozby1jM2h2TlBoNGtaVXpUNFFrd2M1czBSVlRkWkk2RVl6azBtbDhwUjc1NEE4V0xOWQ?oc=5"
     },
     {
-     "t": "Hobart council rejects mandatory country bid",
-     "s": "The Mercury",
-     "d": "2026-12-14T20:45Z",
-     "u": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNdzhTanRUcTBnMzNmNGhwVmdfZzhNRjZpcHdESHhGa09qcVlpLUN3cy0zLXJlZWNOLWZ2eE1VZ1R1VFhESlRaVXJRZFAyQkd5YzFUWUZVTFFMMDdiZGNLUlRFcWoyclQ1MkpsMGFqREJuaEltRkJyZjlNb3BuM1Q2eUFjM095alFwLTNFYXFwTlpNRG1JaGRra1Q2ZU85NWFic2U0OTBEOHoxMUtFWFEyck1qZ3BIUzkxS1JHX2ZRcVdLTDBlUmVlamJpVGZFRjU4aHc1X2hrdURhZmtBU3pvX19veTRTN2JSOE5weFV5b0o1eFhIeDFDOVZESUpEUkwwU2ZUdTlOMA?oc=5"
+     "t": "Minneapolis budget vote set for Tuesday as deadline looms",
+     "s": "FOX 9 Minneapolis-St. Paul",
+     "d": "2026-12-15T00:28Z",
+     "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSDlOb19xei1mU2VaZUttWUhIVGtiUC1rVGdpY2FGdmZtRGtDS3h4WlBnaVctOXExSFhyS3Vqc0RSbEtxOXprN3VHWXJYN1oyYl9yQzBSd2RwSmtoX21COTlwUHEzd1ZsS3FKeHBvNENjWTRvQ2U2Z1V2VVZUWUNVUjlB0gGHAUFVX3lxTE5OXzNMWHdRdjRHbTd3bzh3R2Qta3g1bXFFNnJTRmdMZEVCTUQ3aXBmd2VTS2NyLTJ0MUk3djBMOUxWYm9lbGdBQjczVzIyMTU5b3BzT3QzWlY1UDNpaTNLZkJxdmlubVE1Njhld0k0WFBaQXdWeW82OU5UX3BsMFdXNU1IcHZkcw?oc=5"
     },
     {
-     "t": "Hobart councillors reject compulsory Acknowledgement of Country at meetings",
-     "s": "Pulse Tasmania",
-     "d": "2026-12-14T09:09Z",
-     "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSUg5YWI3VTc1c0xfR0VuNEF5Q2dydUV3ZV84QWt3TFlvNGJtdnd3dU1WMGh5RXI2aTdFVzl2bkpYbjdQX25sUmdJTnVveE5rMU84M2R0aEk2RXBNNHpRdVNpR3g5YmRVTzlBcXVKWXg4UzdQY3p5UE42cU93dHhVUHhtQnZSdTRGZTdEbXlGcFc5Q0NxWkw5ZjVRRHF1b2dWLWN4M192X1Zmemozak9v?oc=5"
+     "t": "This Week Ahead: City Council to vote on adopting 2027 budget",
+     "s": "New Castle News",
+     "d": "2026-12-14T12:00Z",
+     "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPb3UtdHZrUzExaEJNNHdZQjd3WDhQaGo4bS1EUXdROU5MN3lTRm9FNFpyTldORmN2TG9IWVZLcWFlN2hYcE5NcXBOOWt3UldvS2xyQUwzTGctRF9kMEZ6azFBRTFDWktwR1I1MjJia3M4Y1pwMnRQM1JMSHktVkxSd25EV25tMkgtdEhsTGRlby1MX1JqUjh5YU00WVJHalNuZ2RITlExY2dwalF6Vk9pMjdhYjNYd1o2NUcyTjRZNU8ySWlEOFVvSmhvUTRlOVFXdXdFR2ZEaURnNlZWeTFVbGZRb3gxVktGZFEw?oc=5"
     }
    ],
    "roll": "",
@@ -434,22 +403,22 @@
    "outlets": 3,
    "items": [
     {
-     "t": "Congress moves toward first farm bill since 2018, delaying SNAP cuts and expanding cheaper fuel options",
-     "s": "Scripps News",
-     "d": "2026-12-14T22:06Z",
-     "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTFdfT3Z6aVJJUlhDcVhWeXNOTmdGUWJnaTkwaGRuZGZiTGU5NUNKMldsZmFKcHJ2c0N6ajF2T0EyZ3dzT2wzSXZmcUFYRnlPcWtJMkt1NWtNNk1CT2FCZDlGaGhIR2g1ckRVTmJZU1lKSmRqTXFnVzVyY3c2ODhNcjRLVEk2MjEwampwbHFFR1VDbDA2SW0zekJ3YS1peEsyeTMzTHFZZlJ2UFljVGJPNWF6RVRTU3JIYTVaOHhVa2Z1V2p0REFiNDlMOG1PTElGQ0RZTlc2N2FGUWRzMmc4R0RR?oc=5"
+     "t": "House passes bipartisan healthcare package",
+     "s": "Modern Healthcare",
+     "d": "2026-12-15T00:09Z",
+     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcmJGdUQzR3E4Vm42Wk9DOVBTVm04bEZ0eWF1eXMtRkhxX3UwN0V3bnNQZURiUHN0WWprRG9aVnNKN2FXdU1ldUV2NEZ4Vm5YbUNmSVZuNVd3YXdQNzliVHBBXzFDTko1QzgzZmZKM2pKdDZYdEdrcVZvWEU4aGJxVVo5Zk5RbVdnajNkOWRBZUFNTGQ5SzEyaFd2VEpKZw?oc=5"
     },
     {
-     "t": "Congress moves toward first farm bill since 2018, delaying SNAP cuts and expanding cheaper fuel options",
-     "s": "WCPO 9 News",
-     "d": "2026-12-14T21:11Z",
-     "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVVAwWTRaUnVaNXpRTEVPNTJFLVVnLThSdkhTOW9ZREFDNFFPZ25TVUN4aW01RG9TVU1WSjdUUFhjdEE5ZnA3bW9LNFRXb0ZZNlRwWjBLTTNUOUFyS1R3M1I2cndoTkp2VnozakhFVkZyS2hpbzVqRDhXRFUxaDJEUkFHeTZOYXdSMDZWMUluMUNVZjVuZVhrbTk0MDdwMGRqeE1aVEJuVE1uRFE2V1NJb2xlaVRvQWxvVjRrZU8tVE5DMmtwZnpxdkFzeVNQVDFQM1BEcXVHMnI?oc=5"
-    },
-    {
-     "t": "Senate advances farm bill that delays SNAP cuts",
+     "t": "House passes healthcare package, sending it to Senate",
      "s": "The Hill",
-     "d": "2026-12-14T23:38Z",
-     "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaUZvVGJ1VHQyXzFSUjhCSGN4bkZpQTlkNkVyZk53VDRKakNpcEFuWGZmLUNBN2RiQ0xVcHpXWjFva3pGTUxyMWJBaVhBWkVsOVlnWlNRUThSQ1AwaVY4THhjMVBOanI4b21Bd0VPalpjdVlRcE1wSlN5WWt2aTZhd3RkeUlTYmZyRThIaDdNSHdvYWVEcU400gGcAUFVX3lxTE93Qm0yQmdhdU5QMG1yNjFiQnB1M3JpUnRwemVOZjhidlpGYWp4WThXWWtuRnRrVldxU0g4bWdvVHBaVktSWTBXS3FyZzRld3dBMWo0dTM3RlJsSm5vQWUwVjNPRXFfLUszRDR6T1BiYkdoQVlHU1JmZ3NtS2hBNHVKTzcycWFrWVh4VWktaExuTnVPRUNiajM2Z21LcA?oc=5"
+     "d": "2026-12-15T00:14Z",
+     "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSnd2dW53VkYtd3lJdkdSOWxXMzBSajE0cVdaLU56ODlwUGxJN1UyQzVXRDJ4SkNqblBzb0dxMmFNOURBSi1OVUdmN2prN201cFJPemVsVlFORHBtcGNWUG51TXp4T213bE5seWJlVVpVc2dpSVpkWW15RzZNWEVBOUp0eHdDX2PSAYwBQVVfeXFMTWRMWlo1V2JaRGFXSHF5RkRXZzBtUmQ5YTdmd0swZmh1c1NpNFgwX3QyYjdJS3RPMVdwUjJHNzFCekp3djZtQnh0LVJpRVFLanZCMkdoS3ZKcXg5bUJMLUtNZ296UTNiU2Z2aUczbTRra2Z2RGQ0ZnRobFJxeUpCcEdNbzNHbHAyM2tRN1g?oc=5"
+    },
+    {
+     "t": "House passes healthcare package, sending it to Senate",
+     "s": "AOL.com",
+     "d": "2026-12-15T00:34Z",
+     "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQ0UzMEJxNFRzSElqakJ2RDRjSkdra1kxZkp1QVFTZjZ6S0ZrRVJjb1VzLXpTNnV6Z0JtTjh1Nlg0SlU2Qm1jTDFfYWxBb0JGUTZGa0Q1dE9KMjhrVmt2RGpfaFNyazdFZzdrdjVaYlRibmJ0bHJoTjFtdng4amw4a1RXWjh5OEVMSXZn?oc=5"
     }
    ],
    "roll": "",
