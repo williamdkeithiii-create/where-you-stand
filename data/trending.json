@@ -1,6 +1,6 @@
 {
  "_about": "Trending stories on Where You Stand. Same file for every visitor, in every ZIP. Each story shows what officials did and how each one voted, linked to the official record. Trending stories never count toward any grade. Hand-checked fields: t, d, place, facts, action, votes. scripts/trending_refresh.py adds the newest coverage, the ZIP list and the end date every hour, and refuses to save a file that fails its checks.",
- "updated": "2026-12-15T03:32Z",
+ "updated": "2026-12-15T03:35Z",
  "keep_days": 14,
  "stories": [
   {
@@ -7968,7 +7968,7 @@
     "A000369": [],
     "A000381": [
      {
-      "t": "Ansari Votes NO on Funding Bill That Continues Trump&#x2019;s Unpopular, Reckless War in Iran",
+      "t": "Ansari Votes NO on Funding Bill That Continues Trump’s Unpopular, Reckless War in Iran",
       "u": "https://ansari.house.gov/media/press-releases/ansari-votes-no-on-funding-bill-that-continues-trumps-unpopular-reckless-war-in-iran",
       "d": "2026-12-09T17:00:00Z",
       "k": "Statement"

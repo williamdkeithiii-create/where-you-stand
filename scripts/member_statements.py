@@ -16,7 +16,7 @@ within a time budget, so every member is read over a few runs.
 
 Run: python3 -I scripts/member_statements.py [ROOT] [--offline]
 """
-import json, os, re, sys, time, urllib.request
+import html, json, os, re, sys, time, urllib.request
 from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
 from urllib.parse import urljoin, urlparse
@@ -94,7 +94,7 @@ def parse_feed(text, base, w):
         if f.get('link') is not None:
             u = (f['link'].text or f['link'].get('href') or '').strip()
         d = when((f.get('pubDate') if f.get('pubDate') is not None else f.get('published') if f.get('published') is not None else f.get('updated') if f.get('updated') is not None else ET.Element('x')).text)
-        t = re.sub(r'\s+', ' ', t).strip()
+        t = re.sub(r'\s+', ' ', html.unescape(html.unescape(t))).strip()
         u = urljoin(base, u) if u else ''
         if u.startswith('http://'):
             u = 'https://' + u[7:]
