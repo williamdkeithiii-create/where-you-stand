@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T21:14:27Z",
+ "updated": "2026-12-15T22:07:27Z",
  "president": "donald-trump",
  "feeds": {
   "Federal Register": "ok",
@@ -11,6 +11,21 @@
   "World leaders at summits": "ok"
  },
  "items": [
+  {
+   "id": "st:https://news.va.gov/151727/nurse-noah-clamans-exemplify-va-care/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Nurse Noah Claman’s humility, hope and humor exemplify VA care",
+   "u": "https://news.va.gov/151727/nurse-noah-clamans-exemplify-va-care/",
+   "d": "2026-12-15T21:30:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
+   ],
+   "feed": "Department statements"
+  },
   {
    "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-bill-of-rights-day/",
    "kind": "Statement",
@@ -62,6 +77,21 @@
    "side": "said",
    "who": [
     "collins"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.energy.gov/articles/energy-department-keeps-tennessee-coal-plant-online-prevent-blackouts",
+   "kind": "Statement",
+   "n": "",
+   "t": "Energy Department Keeps Tennessee Coal Plant Online to Prevent Blackouts",
+   "u": "https://www.energy.gov/articles/energy-department-keeps-tennessee-coal-plant-online-prevent-blackouts",
+   "d": "2026-12-15T16:09:59Z",
+   "src": "Secretary of Energy (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "wright"
    ],
    "feed": "Department statements"
   },
@@ -336,11 +366,41 @@
    "feed": "Department actions"
   },
   {
+   "id": "st:https://www.justice.gov/opa/pr/justice-department-seeks-shut-down-louisiana-based-return-preparer",
+   "kind": "Statement",
+   "n": "",
+   "t": "Justice Department Seeks to Shut Down Louisiana-Based Return Preparer",
+   "u": "https://www.justice.gov/opa/pr/justice-department-seeks-shut-down-louisiana-based-return-preparer",
+   "d": "2026-12-15T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
+  },
+  {
    "id": "st:https://www.justice.gov/opa/pr/maryland-union-leader-sentenced-defrauding-union-enrich-herself",
    "kind": "Statement",
    "n": "",
    "t": "Maryland Union Leader Sentenced for Defrauding Union to Enrich Herself",
    "u": "https://www.justice.gov/opa/pr/maryland-union-leader-sentenced-defrauding-union-enrich-herself",
+   "d": "2026-12-15T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/four-additional-medical-practices-florida-and-louisiana-agree-pay-more-5m-resolve",
+   "kind": "Statement",
+   "n": "",
+   "t": "Four Additional Medical Practices in Florida and Louisiana Agree to Pay More Than $5M to Resolve Allegations of Fraudulent Claims for Cranial Ultrasounds",
+   "u": "https://www.justice.gov/opa/pr/four-additional-medical-practices-florida-and-louisiana-agree-pay-more-5m-resolve",
    "d": "2026-12-15T12:00:00Z",
    "src": "Attorney General (official site)",
    "note": "",
@@ -798,21 +858,6 @@
    "feed": "Department statements"
   },
   {
-   "id": "st:https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks",
-   "kind": "Statement",
-   "n": "",
-   "t": "U.S. and Foreign Partners Disrupt One of the World’s Largest Ransomware Networks",
-   "u": "https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks",
-   "d": "2026-12-14T12:00:00Z",
-   "src": "Attorney General (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "blanche"
-   ],
-   "feed": "Department statements"
-  },
-  {
    "id": "w:governo-33288",
    "t": "Italy's Prime Minister Giorgia Meloni: address at the first G20 plenary session in Miami",
    "u": "https://www.governo.it/en/articolo/president-meloni-s-address-first-g20-plenary-session-miami/33288",
@@ -878,21 +923,6 @@
    "t": "Veterans meet employers and VA under one roof at Houston hiring fair",
    "u": "https://news.va.gov/151714/veterans-meet-employers-va-houston-hiring-fair/",
    "d": "2026-12-12T21:30:00Z",
-   "src": "Secretary of Veterans Affairs (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "collins"
-   ],
-   "feed": "Department statements"
-  },
-  {
-   "id": "st:https://news.va.gov/151704/veteran-finds-stable-housing-and-purpose/",
-   "kind": "Statement",
-   "n": "",
-   "t": "After losing his wife, Veteran finds stable housing and purpose",
-   "u": "https://news.va.gov/151704/veteran-finds-stable-housing-and-purpose/",
-   "d": "2026-12-12T19:30:00Z",
    "src": "Secretary of Veterans Affairs (official site)",
    "note": "",
    "side": "said",
@@ -1311,21 +1341,6 @@
     "rollins"
    ],
    "feed": "Department actions"
-  },
-  {
-   "id": "st:https://www.justice.gov/opa/pr/federal-court-appeals-affirms-former-cuban-military-sergeants-fraud-and-money-laundering",
-   "kind": "Statement",
-   "n": "",
-   "t": "Federal Court of Appeals Affirms Former Cuban Military Sergeant’s Fraud and Money Laundering Convictions",
-   "u": "https://www.justice.gov/opa/pr/federal-court-appeals-affirms-former-cuban-military-sergeants-fraud-and-money-laundering",
-   "d": "2026-12-11T12:00:00Z",
-   "src": "Attorney General (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "blanche"
-   ],
-   "feed": "Department statements"
   },
   {
    "id": "st:https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/united-states-seeks-mexicos-review-alleged-denial-workers-rights-hansuh-automotive-mexico",
@@ -3216,18 +3231,6 @@
    "src": "The White House",
    "note": "",
    "feed": "Bills, summits and agreements"
-  },
-  {
-   "id": "fr:2026-24500",
-   "kind": "Proclamation",
-   "n": "11083",
-   "t": "Thanksgiving Day, 2026",
-   "u": "https://www.federalregister.gov/documents/2026/12/02/2026-24500/thanksgiving-day-2026",
-   "d": "2026-11-24T12:00:00Z",
-   "src": "Federal Register",
-   "note": "Published 2026-12-02",
-   "feed": "Federal Register",
-   "side": "done"
   }
  ],
  "events": [

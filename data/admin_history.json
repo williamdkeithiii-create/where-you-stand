@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-15T21:14:27Z",
+ "updated": "2026-12-15T22:07:27Z",
  "since": "2026-11-17T12:43:27Z",
  "items": [
+  {
+   "id": "st:https://news.va.gov/151727/nurse-noah-clamans-exemplify-va-care/",
+   "t": "Nurse Noah Claman’s humility, hope and humor exemplify VA care",
+   "u": "https://news.va.gov/151727/nurse-noah-clamans-exemplify-va-care/",
+   "d": "2026-12-15T21:30:00Z",
+   "kind": "Statement",
+   "side": "said",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "feed": "Department statements",
+   "who": [
+    "collins"
+   ]
+  },
   {
    "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-bill-of-rights-day/",
    "t": "Presidential Message on Bill of Rights Day",
@@ -46,6 +59,19 @@
    "feed": "Department statements",
    "who": [
     "collins"
+   ]
+  },
+  {
+   "id": "st:https://www.energy.gov/articles/energy-department-keeps-tennessee-coal-plant-online-prevent-blackouts",
+   "t": "Energy Department Keeps Tennessee Coal Plant Online to Prevent Blackouts",
+   "u": "https://www.energy.gov/articles/energy-department-keeps-tennessee-coal-plant-online-prevent-blackouts",
+   "d": "2026-12-15T16:09:59Z",
+   "kind": "Statement",
+   "side": "said",
+   "src": "Secretary of Energy (official site)",
+   "feed": "Department statements",
+   "who": [
+    "wright"
    ]
   },
   {
@@ -283,9 +309,35 @@
    ]
   },
   {
+   "id": "st:https://www.justice.gov/opa/pr/justice-department-seeks-shut-down-louisiana-based-return-preparer",
+   "t": "Justice Department Seeks to Shut Down Louisiana-Based Return Preparer",
+   "u": "https://www.justice.gov/opa/pr/justice-department-seeks-shut-down-louisiana-based-return-preparer",
+   "d": "2026-12-15T12:00:00Z",
+   "kind": "Statement",
+   "side": "said",
+   "src": "Attorney General (official site)",
+   "feed": "Department statements",
+   "who": [
+    "blanche"
+   ]
+  },
+  {
    "id": "st:https://www.justice.gov/opa/pr/maryland-union-leader-sentenced-defrauding-union-enrich-herself",
    "t": "Maryland Union Leader Sentenced for Defrauding Union to Enrich Herself",
    "u": "https://www.justice.gov/opa/pr/maryland-union-leader-sentenced-defrauding-union-enrich-herself",
+   "d": "2026-12-15T12:00:00Z",
+   "kind": "Statement",
+   "side": "said",
+   "src": "Attorney General (official site)",
+   "feed": "Department statements",
+   "who": [
+    "blanche"
+   ]
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/four-additional-medical-practices-florida-and-louisiana-agree-pay-more-5m-resolve",
+   "t": "Four Additional Medical Practices in Florida and Louisiana Agree to Pay More Than $5M to Resolve Allegations of Fraudulent Claims for Cranial Ultrasounds",
+   "u": "https://www.justice.gov/opa/pr/four-additional-medical-practices-florida-and-louisiana-agree-pay-more-5m-resolve",
    "d": "2026-12-15T12:00:00Z",
    "kind": "Statement",
    "side": "said",
@@ -683,19 +735,6 @@
    ]
   },
   {
-   "id": "st:https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks",
-   "t": "U.S. and Foreign Partners Disrupt One of the World’s Largest Ransomware Networks",
-   "u": "https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks",
-   "d": "2026-12-14T12:00:00Z",
-   "kind": "Statement",
-   "side": "said",
-   "src": "Attorney General (official site)",
-   "feed": "Department statements",
-   "who": [
-    "blanche"
-   ]
-  },
-  {
    "id": "w:governo-33288",
    "t": "Italy's Prime Minister Giorgia Meloni: address at the first G20 plenary session in Miami",
    "u": "https://www.governo.it/en/articolo/president-meloni-s-address-first-g20-plenary-session-miami/33288",
@@ -709,6 +748,19 @@
    ],
    "foreign": true,
    "country": "Italy"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks",
+   "t": "U.S. and Foreign Partners Disrupt One of the World’s Largest Ransomware Networks",
+   "u": "https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks",
+   "d": "2026-12-14T12:00:00Z",
+   "kind": "Statement",
+   "side": "said",
+   "src": "Attorney General (official site)",
+   "feed": "Department statements",
+   "who": [
+    "blanche"
+   ]
   },
   {
    "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-390th-birthday-of-the-national-guard/",

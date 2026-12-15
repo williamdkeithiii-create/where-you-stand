@@ -1,6 +1,6 @@
 {
  "_about": "Trending stories on Where You Stand. Same file for every visitor, in every ZIP. Each story shows what officials did and how each one voted, linked to the official record. Trending stories never count toward any grade. Hand-checked fields: t, d, place, facts, action, votes. scripts/trending_refresh.py adds the newest coverage, the ZIP list and the end date every hour, and refuses to save a file that fails its checks.",
- "updated": "2026-12-15T21:14Z",
+ "updated": "2026-12-15T22:07Z",
  "keep_days": 14,
  "stories": [
   {
@@ -80,28 +80,28 @@
    ],
    "news": [
     {
+     "t": "Orange County Airport debate continues as supervisors reiterate support for John Wayne name removal",
+     "s": "CBS News",
+     "d": "2026-12-15T22:03Z",
+     "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYnJuVU9rVUZ0WHdvaG9ycV9BX1F0cTRidEJCTG1LT1RYc0pDRTFwRUctVFB0Nm9VempEbmdjRVJ0VE1TQXplZEZSX1FDWTN2YzNyak45THRxclNMT3VMS0ctVDd3VXp1UmtwS004WUFpODZ1WWFoelhVeC1IcmNGd0ZUajQ?oc=5"
+    },
+    {
+     "t": "OC supervisors unswayed by community opposition to removing John Wayne from airport’s name",
+     "s": "Orange County Register",
+     "d": "2026-12-15T21:19Z",
+     "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZllRY082STI0YTIzdk5TTlgxUVZtSUFlVVd4T3pvWmhqMVRlVU5lZkZ6NmJ3WlBuQ2ZMeFhUN1ZoYjBFcnkxWTRqN3ZCVHgyUXZTTmd6M2VNVVBoQ3hmZGJHXzAyVDVTOFYyaTdzY0FBYVJzLXBiekJDOUNMdE8wdzNZbnRmY1ZvbGlMUkpkSlJCZzlnZGdyWVB3VUxneVV1U3VMa24zczdMZ2VNMWs0VUM0YXRzZXZRRTdEdHlPRXFDTHJDVlVR?oc=5"
+    },
+    {
+     "t": "Fight over John Wayne Airport’s name finds its way back to Orange County officials",
+     "s": "KTLA",
+     "d": "2026-12-15T21:05Z",
+     "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWXBxaHk1clFvdGxFMEl2MDRadW85YkYyT1Zmd3Q4T3Z3dndsOGdPNV9vQkhXeVZtZ3VWNXBHRTE0LXZOV0pUcGUzYmJVYXdoeG56aFhWZ1dRaU9ETUp1M21SdUQ1M3h4OW9pN2ZTTTQzN1hBYV9ucFpWWVpld1A5NWJ1VHhPc0EwZTZNM2d2MUhoMC0yWUVBTmF2NmJlTjFMWUhWMWdYQXBJbThKZXhUbEYydE9VZ1IwTGfSAb8BQVVfeXFMTldYWnBFcEdhaEYzUmJmcWRZb3pQMEJrZWhsbDctSUdlR1VoTVNOX2pRai03cFZKYTJpVk5nVTZMaVJQOGRBN0NmWlJPSVZtM1I3VENGOWNRUDdmb2tfQkxwX3FJX19lNmpoN0NZMmRpR01rLWl5QjhSX2NGcEdaNlBrZWwzbzd6Tzh4SWRMWVpweWJOMlZGbWtZWjU1RVdadWVJUjQ1SlVSQ29rTF9LUWNwMDN0RUQ3bDJqbGNVRHM?oc=5"
+    },
+    {
      "t": "John Wayne Airport Update: Orange County’s Latest Move Causes More Fury",
      "s": "Newsweek",
      "d": "2026-12-15T19:55Z",
      "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPa1pJNm5tSWhZUFNtYmZqWW5xeTF5Q2ZtX0k1V3YtaHZqWWR2NzNkVU1PX2Ria3hLODEzLW5NMDh0bjlGTWZocndMV3Q1ZjVSQ1djNEU3UFpQeUlsU2szRGI3aXlEOEdXdEtBbWJfVlkwdHB2U01zM0ptanRJMVFMaHNaR2lrbEQydmRHUEd5UWlTLXhOS1E?oc=5"
-    },
-    {
-     "t": "Twist in John Wayne Airport fallout as furious OC locals find way to revive legend’s name",
-     "s": "New York Post",
-     "d": "2026-12-15T19:53Z",
-     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVEFOMFc2WnIyZTJtcnk4MVJIRVNkanJfcEhEanh3M1lMZk9COHRFeVliQ3M4NE9nbmt6WXJRckNRc1labFNEQ2p3SFFKOHNKb3RMUW5lNmo4ZmRuLTVfNUE0NWxiUnlPZXBILWF0cUpsWnhLMjdiX1dHY0dwcTM1Y2pXZHE5bHJtbFhacEN0NVhTaWg2bEhnWmhZejlqMmVwUEpSdzNSNE1UYjZVb2szbw?oc=5"
-    },
-    {
-     "t": "John Wayne Airport name change debate",
-     "s": "NBC Los Angeles",
-     "d": "2026-12-15T18:08Z",
-     "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZS1jTDRRNHVtN0llMGR0cDYwOHI1QnFsa1cyMDZpRE9uSVdKT3Q1RmMydzlKVWhUQVI2RENSZXpBVGctZDcyWGhDcWNUaXBDb0N6MDF6QU1WS3E0T3NWVlhkMGdjbWt0bVEzQTZXY2h3OEdKMzhLUXJaYVQ5Q2tCdXZJemtBTE5nNHcyWWpuNVE5S09LNE80eNIBoAFBVV95cUxQdTV2aEFBUTNtSURnTU5GQjA2NEZDSDRlWGxVMjVzZzA2ZmlfWEdBY183NHhMNmhfeVduMF9FX0dQMUhvRU8tdW5vQjVwX1pJSzRteTctVFltQm15UTZlTXpEX0pNVUo5X2U2ckhzaWNDcGJOcWJsTkYzVEJQTWU0V09peGdCN0UxcDJFcWZJaXZPTHk3YzRRQ1NUZDVoR0Ff?oc=5"
-    },
-    {
-     "t": "Orange County voters could get final say on John Wayne airport name",
-     "s": "KCRA",
-     "d": "2026-12-15T15:43Z",
-     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObVBrTVpZVHNmX2hacDFscVFIangyeU5QbnBJLVd5ZHp3TklkanNDSU9kRHk0cV9aa3Y3c2EwV0dhdFU1cjRxT1RxOXVXVDBjZjNPQmdjV29VVFlsT183ZFJJbVNGdzJzLWxSZE9WcWpNRDJiMmFUdThrTkstU2xDYi0wRjdWLThuVk1lUVRlWi1NaV85V2lhVEtIekgxSGFNQmZaRUZtM3c?oc=5"
     },
     {
      "t": "Orange County begins removing John Wayne signage as federal officials reject airport name change",
