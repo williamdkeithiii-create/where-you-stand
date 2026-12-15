@@ -45,7 +45,8 @@ const APPM = JSON.parse(fs.readFileSync('data/app.json', 'utf8')).members; const
     p = await open(vp, { follow: true }); ok(await p.evaluate(() => !document.querySelector('#abRun .ab-rep')), 'a free visitor who picked a rep does not get it in the ticker (paid)' + w); await p.ctx.close();
     p = await open(vp, { follow: true, paid: true });
     const r = await p.evaluate(() => { const x = document.querySelector('#abRun .ab-rep:not(.ab-dup)'); if (!x) return null; const chip = (x.querySelector('.ab-ig') || {}).textContent || ''; x.dispatchEvent(new MouseEvent('click', { bubbles: true })); const c = document.getElementById('abCard'); return { chip, first: document.querySelector('#abRun .ab-i') === x, card: c && !c.hidden ? c.textContent : '' }; });
-    ok(!!r && r.first && /^[A-F]$|Grade coming/.test(r.chip) && /Where You Stand grade/.test(r.card), `paid member: picked rep leads the ticker with their grade (${r && r.chip}) and opens their card` + w);
+    ok(!!r && r.first && /^[A-F]$/.test(r.chip) && /Where You Stand grade/.test(r.card), `paid member: picked rep leads the ticker with their grade (${r && r.chip}) and opens their card` + w);
+    await p.evaluate(() => { const x = document.querySelector('#abCard .ab-x'); if (x) x.dispatchEvent(new MouseEvent('click', { bubbles: true })); }); await p.waitForTimeout(400);
     ok(p.errs.length === 0 && await moving(p), 'paid ticker still moves, no script errors' + w);
     await p.screenshot({ path: `test-shots/ticker-paid-rep-${vp.width}.png` }); await p.ctx.close();
     p = await open(vp, { reduce: true }); s = await st(p);

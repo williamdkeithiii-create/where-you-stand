@@ -5001,7 +5001,7 @@ var VT={ok:'✓ Verified',mt:'Matched: 2 sources',chk:'Being checked',no:'Not ch
     try{ var P=JSON.parse(localStorage.getItem('wysProfile')||'null')||{v:1,follows:[]}; P.follows=P.follows||[]; var i=P.follows.indexOf(k); if(i>=0) P.follows.splice(i,1); else P.follows.push(k); localStorage.setItem('wysProfile',JSON.stringify(P)); }catch(_){} }
   function repList(){ try{ return CONGO; }catch(_){ return []; } }
   function repO(k){ var L=repList(); for(var i=0;i<L.length;i++) if(L[i].key===k) return L[i]; return null; }
-  function repG(o){ try{ var g=gOf(o); if(g) return g; }catch(_){} return ''; }
+  function repG(o){ try{ var G=(window.CG_GRADES||{})[o.key]; if(G&&G.label){ var g=G.label.split(' ')[0]; if(/^[A-F]$/.test(g)) return g; } }catch(_){} return ''; }
   function vword(v){ return {Y:'Yes',N:'No',P:'Present',NV:'Did not vote'}[v]||v; }
   function evName(id){ var L=(RM&&RM.events)||[]; for(var i=0;i<L.length;i++) if(L[i].id===id) return L[i].name; return id; }
   function repItem(it){
