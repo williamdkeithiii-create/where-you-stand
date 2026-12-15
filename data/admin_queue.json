@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T07:12:33Z",
+ "updated": "2026-12-15T08:07:14Z",
  "people": 659,
  "feeds": {
   "https://www.cbsnews.com/latest/rss/face-the-nation": "ok",
@@ -362,6 +362,31 @@
    "note": "Blanche published Dec. 14 (blanche-nbc-2026-12-06): quotes confirmed, statement 5 settled as Can't be checked yet, video check done on NBC's own captions. Warren and Van Hollen still to be checked. Dec. 15: nbcnews.com robots.txt bars Anthropic's reader, so the remaining interviews cannot be read automatically."
   },
   {
+   "id": "iv:https://www.cbsnews.com/news/mark-warner-virginia-democrat-face-the-nation-transcript-12-06-2026/",
+   "t": "Transcript: Sen. Mark Warner on \"Face the Nation with Margaret Brennan,\" Dec. 6, 2026",
+   "u": "https://www.cbsnews.com/news/mark-warner-virginia-democrat-face-the-nation-transcript-12-06-2026/",
+   "d": "2026-12-06",
+   "outlet": "CBS News",
+   "who": [
+    "Mark Warner"
+   ],
+   "status": "to be checked"
+  },
+  {
+   "id": "iv:https://www.cbsnews.com/news/brian-fitzpatrick-michael-mccaul-don-bacon-mike-turner-face-the-nation-transcript/",
+   "t": "Transcript: Reps. Brian Fitzpatrick, Michael McCaul, Don Bacon and Mike Turner on \"Face the Nation,\" Dec. 6, 2026",
+   "u": "https://www.cbsnews.com/news/brian-fitzpatrick-michael-mccaul-don-bacon-mike-turner-face-the-nation-transcript/",
+   "d": "2026-12-06",
+   "outlet": "CBS News",
+   "who": [
+    "Brian Fitzpatrick",
+    "Michael McCaul",
+    "Don Bacon",
+    "Mike Turner"
+   ],
+   "status": "to be checked"
+  },
+  {
    "id": "iv:https://www.cbsnews.com/video/kevin-hassett-says-ai-boom-is-a-much-much-different-situation-than-dotcom-bubble/",
    "t": "Kevin Hassett says AI boom is a \"much, much different situation\" than dotcom bubble",
    "u": "https://www.cbsnews.com/video/kevin-hassett-says-ai-boom-is-a-much-much-different-situation-than-dotcom-bubble/",
@@ -431,67 +456,6 @@
    "note": "Published as hassett-cbs-2026-11-29: 13 claims graded, both reviewers agree, video checked."
   },
   {
-   "id": "iv:https://www.cbsnews.com/news/read-the-full-transcript-of-ross-douthats-interview-with-president-trump/",
-   "t": "Read the full transcript of Ross Douthat's interview with President Trump",
-   "u": "https://www.cbsnews.com/news/read-the-full-transcript-of-ross-douthats-interview-with-president-trump/",
-   "d": "2026-11-08",
-   "outlet": "CBS News",
-   "who": [
-    "Donald J. Trump"
-   ],
-   "status": "held",
-   "note": "26 statements rated and agreed by both reviewers; 49 still to grade (listed under pending in trump-cbs-2026-11-08)."
-  },
-  {
-   "id": "iv:https://www.cbsnews.com/news/donald-trump-2026-post-midterm-elections-interview-60-minutes-transcript/",
-   "t": "60 Minutes Transcript: Donald Trump, the 2026 post-midterm elections interview",
-   "u": "https://www.cbsnews.com/news/donald-trump-2026-post-midterm-elections-interview-60-minutes-transcript/",
-   "d": "2026-11-08",
-   "outlet": "CBS News",
-   "who": [
-    "Donald J. Trump"
-   ],
-   "status": "not a full interview",
-   "note": "Edited broadcast version; the full transcript has its own row."
-  },
-  {
-   "id": "iv:https://www.cbsnews.com/news/calley-means-health-and-human-services-face-the-nation-transcript-11-08-2026/",
-   "t": "Transcript: Calley Means on \"Face the Nation with Margaret Brennan,\" Nov. 8, 2026",
-   "u": "https://www.cbsnews.com/news/calley-means-health-and-human-services-face-the-nation-transcript-11-08-2026/",
-   "d": "2026-11-08",
-   "outlet": "CBS News",
-   "who": [
-    "Calley Means"
-   ],
-   "status": "to be checked",
-   "note": "Confirm his government post on the interview date from an official page before grading."
-  },
-  {
-   "id": "iv:https://www.cbsnews.com/news/full-transcript-face-the-nation-with-margaret-brennan-11-08-2026/",
-   "t": "Full transcript of \"Face the Nation with Margaret Brennan,\" Nov. 8, 2026",
-   "u": "https://www.cbsnews.com/news/full-transcript-face-the-nation-with-margaret-brennan-11-08-2026/",
-   "d": "2026-11-08",
-   "outlet": "CBS News",
-   "who": [
-    "Elizabeth Warren",
-    "French Hill"
-   ],
-   "status": "to be checked"
-  },
-  {
-   "id": "iv:https://www.cbsnews.com/news/face-the-nation-full-transcript-11-01-2026/",
-   "t": "Full transcript of \"Face the Nation with Margaret Brennan,\" Nov. 1, 2026",
-   "u": "https://www.cbsnews.com/news/face-the-nation-full-transcript-11-01-2026/",
-   "d": "2026-11-01",
-   "outlet": "CBS News",
-   "who": [
-    "Josh Shapiro",
-    "Bernie Sanders",
-    "Mike Lawler"
-   ],
-   "status": "to be checked"
-  },
-  {
    "id": "iv:https://www.cbsnews.com/news/face-the-nation-full-transcript-11-29-2026/",
    "t": "Full transcript of \"Face the Nation with Margaret Brennan,\" Nov. 29, 2026",
    "u": "https://www.cbsnews.com/news/face-the-nation-full-transcript-11-29-2026/",
@@ -503,31 +467,6 @@
    ],
    "status": "to be checked",
    "note": "Hassett's interview from this broadcast is already graded."
-  },
-  {
-   "id": "iv:https://www.cbsnews.com/news/mark-warner-virginia-democrat-face-the-nation-transcript-12-06-2026/",
-   "t": "Transcript: Sen. Mark Warner on \"Face the Nation with Margaret Brennan,\" Dec. 6, 2026",
-   "u": "https://www.cbsnews.com/news/mark-warner-virginia-democrat-face-the-nation-transcript-12-06-2026/",
-   "d": "2026-12-06",
-   "outlet": "CBS News",
-   "who": [
-    "Mark Warner"
-   ],
-   "status": "to be checked"
-  },
-  {
-   "id": "iv:https://www.cbsnews.com/news/brian-fitzpatrick-michael-mccaul-don-bacon-mike-turner-face-the-nation-transcript/",
-   "t": "Transcript: Reps. Brian Fitzpatrick, Michael McCaul, Don Bacon and Mike Turner on \"Face the Nation,\" Dec. 6, 2026",
-   "u": "https://www.cbsnews.com/news/brian-fitzpatrick-michael-mccaul-don-bacon-mike-turner-face-the-nation-transcript/",
-   "d": "2026-12-06",
-   "outlet": "CBS News",
-   "who": [
-    "Brian Fitzpatrick",
-    "Michael McCaul",
-    "Don Bacon",
-    "Mike Turner"
-   ],
-   "status": "to be checked"
   }
  ]
 }
