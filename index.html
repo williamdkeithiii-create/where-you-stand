@@ -5041,4 +5041,144 @@ var VT={ok:'✓ Verified',mt:'Matched: 2 sources',chk:'Being checked',no:'Not ch
     if(!A||!A.president){ box.innerHTML='<p class="tn-note">This section could not load. Try again in a minute.</p>'; document.getElementById('abRun').innerHTML='<span class="note" style="padding:8px">The administration could not load. Try again in a minute.</span>'; document.getElementById('abTm').classList.add('still'); document.getElementById('abG').textContent='–'; return; } render(); }); }catch(_){}
 })();
 </script>
+<script>
+/* Live ticker (Will, Dec 14, 2026): one strip pinned across the top of the screen, always moving.
+   One chip per member of the sitting administration: grade, name, job, and their newest official action or
+   statement with how long ago it posted. Reads data/admin.json and data/admin_ticker.json (refreshed hourly
+   by GitHub) and re-checks them every 60 seconds, so a new post slides in without a reload and that
+   official's chip flashes "New". Grades come from the same Said vs. Done rules as the rest of the app; this
+   code computes no new grade. Touch or drag to swipe it by hand; it starts moving again on its own.
+   Visibility follows the tester flag for now; set LT_PUBLIC=true to show it to everyone. */
+(function(){
+  var LT_PUBLIC=false;
+  var isTester=false; try{ isTester=localStorage.getItem('wysTester')==='1'; }catch(_){}
+  if(!LT_PUBLIC&&!isTester) return;
+  var SPEED=45, POLL=60000, H=40;   // px per second, refresh every minute, strip height
+  var css=document.createElement('style');
+  css.textContent=
+   '#wysLT{position:fixed;left:0;right:0;top:0;height:'+H+'px;z-index:1000;display:flex;align-items:stretch;background:#0b0f14;color:#eef2f6;border-bottom:1px solid #1e2732;font-family:var(--body,system-ui,sans-serif);padding-top:env(safe-area-inset-top,0px);box-sizing:content-box}'
+  +'body.has-lt{padding-top:'+H+'px}body.has-lt .bar{top:'+H+'px}body.has-lt #wysAdminBar{top:'+H+'px}'
+  +'#wysLT .lt-tag{flex:none;display:flex;align-items:center;gap:7px;padding:0 12px;background:#c8102e;color:#fff;font-size:11px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;z-index:2;box-shadow:6px 0 12px rgba(0,0,0,.45)}'
+  +'#wysLT .lt-tag i{width:7px;height:7px;border-radius:50%;background:#fff;animation:ltBlink 1.4s ease-in-out infinite}'
+  +'@keyframes ltBlink{50%{opacity:.25}}'
+  +'#wysLT .lt-vp{flex:1;overflow:hidden;position:relative;touch-action:pan-y;cursor:grab;-webkit-mask-image:linear-gradient(90deg,#000 94%,transparent);mask-image:linear-gradient(90deg,#000 94%,transparent)}'
+  +'#wysLT .lt-vp.drag{cursor:grabbing}'
+  +'#wysLT .lt-tr{position:absolute;left:0;top:0;height:100%;display:flex;align-items:center;will-change:transform;white-space:nowrap}'
+  +'#wysLT .lt-c{display:inline-flex;align-items:center;gap:8px;height:100%;padding:0 16px;border:0;border-right:1px solid #1e2732;background:none;color:inherit;font:inherit;font-size:13px;cursor:pointer;user-select:none;-webkit-user-select:none}'
+  +'#wysLT .lt-g,#ltPop .lt-g{display:inline-flex;align-items:center;justify-content:center;min-width:24px;height:24px;padding:0 4px;box-sizing:border-box;border-radius:6px;font-weight:900;font-size:13px;color:#0b0f14}'
+  +'#wysLT .lt-g.none,#ltPop .lt-g.none{background:#26303c;color:#9aa6b2;font-size:10px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;padding:0 7px}'
+  +'#wysLT .lt-n{font-weight:800}#wysLT .lt-j{color:#8b97a5;font-size:11.5px}'
+  +'#wysLT .lt-s,#ltPop .lt-s{display:inline-block;font-size:9.5px;font-weight:900;letter-spacing:.06em;text-transform:uppercase;padding:1px 5px;border-radius:3px;background:#2fe0a0;color:#06231a}'
+  +'#wysLT .lt-s.said,#ltPop .lt-s.said{background:transparent;border:1px dashed #8b97a5;color:#c5ced8}'
+  +'#wysLT .lt-a{max-width:340px;overflow:hidden;text-overflow:ellipsis;color:#d6dde5}#wysLT .lt-w{color:#8b97a5;font-size:11.5px}'
+  +'#wysLT .lt-new{font-size:9.5px;font-weight:900;letter-spacing:.06em;text-transform:uppercase;padding:1px 6px;border-radius:999px;background:#F5C542;color:#1b1400;display:none}'
+  +'#wysLT .lt-c.fresh .lt-new{display:inline-block}#wysLT .lt-c.flash{animation:ltFlash 1.2s ease-out 3}'
+  +'@keyframes ltFlash{0%{background:rgba(245,197,66,.35)}100%{background:transparent}}'
+  +'@media (max-width:600px){#wysLT .lt-j{display:none}#wysLT .lt-a{max-width:190px}#wysLT .lt-c{padding:0 12px;gap:6px}#wysLT .lt-tag{padding:0 9px}}'
+  +'#wysLT .lt-p{flex:none;width:40px;border:0;border-left:1px solid #1e2732;background:#0b0f14;color:#c5ced8;font-size:13px;cursor:pointer}'
+  +'#ltPop{position:fixed;z-index:1001;top:'+(H+6)+'px;left:50%;transform:translateX(-50%);width:min(420px,calc(100vw - 32px));max-height:60vh;overflow:auto;box-sizing:border-box;padding:14px 16px;border-radius:14px;background:#fff;color:#14181f;box-shadow:0 14px 34px rgba(0,0,0,.35);font-family:var(--body,system-ui,sans-serif)}'
+  +'#ltPop[hidden]{display:none}#ltPop h3{margin:0;font-size:17px;display:flex;align-items:center;gap:10px}#ltPop .lt-g{color:#fff}#ltPop .lt-g.none{background:#e7e3d9;color:#4b5563}'
+  +'#ltPop .lt-sub{margin:2px 0 10px;font-size:13px;color:#4b5563}#ltPop ul{list-style:none;margin:0;padding:0}#ltPop li{margin:0 0 9px;font-size:14px;line-height:1.4}'
+  +'#ltPop li a{color:#14181f;font-weight:700}#ltPop li em{display:block;font-style:normal;font-size:12px;color:#6b7280}#ltPop .lt-x{position:absolute;right:8px;top:6px;border:0;background:none;font-size:24px;cursor:pointer;color:#6b7280;min-width:40px;min-height:40px}'
+  +'#ltPop .lt-note{font-size:12px;color:#6b7280;margin:8px 0 0}';
+  document.head.appendChild(css);
+
+  var root=document.createElement('div'); root.id='wysLT'; root.setAttribute('role','region'); root.setAttribute('aria-label','The administration, live');
+  root.innerHTML='<span class="lt-tag"><i></i>Live</span><div class="lt-vp" id="ltVp"><div class="lt-tr" id="ltTr"></div></div><button type="button" class="lt-p" id="ltP" aria-label="Pause ticker" aria-pressed="false">❚❚</button>';
+  var pop=document.createElement('div'); pop.id='ltPop'; pop.hidden=true; pop.setAttribute('role','dialog'); pop.setAttribute('aria-label','Official details');
+  document.body.insertBefore(pop,document.body.firstChild); document.body.insertBefore(root,document.body.firstChild); document.body.classList.add('has-lt');
+
+  var vp=document.getElementById('ltVp'), tr=document.getElementById('ltTr');
+  var A=null,T=null,ROWS=[],seen={},first=true,x=0,half=0,paused=false,held=false,resumeAt=0,last=0,drag=null;
+  function e(s){ return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
+  function ok(u){ return /^https:\/\//.test(u||''); }
+  var PTS={'Kept':1,'Blocked':1,'Partly kept':.5,'Broken':0,'No action found':0,'Matches the record':1,'Partly matches':.5,'Does not match the record':0,'No record found':0};
+  function letter(p){ return p>=90?'A':p>=80?'B':p>=70?'C':p>=60?'D':'F'; }
+  function score(list){ var t=(list||[]).filter(function(x){ return x.rating in PTS; }); if(t.length<5) return null; var s=0; t.forEach(function(x){ s+=PTS[x.rating]; }); var p=Math.round(100*s/t.length); return {pct:p,grade:letter(p),n:t.length}; }
+  function gcol(g){ return {A:'#2fe0a0',B:'#7fd4f0',C:'#F5C542',D:'#f08a3c',F:'#ef4f5a'}[g]||'#26303c'; }
+  function ago(d){ var t=Date.parse(d); if(isNaN(t)) return ''; var m=Math.max(0,Math.round((Date.now()-t)/60000));
+    return m<1?'just now':m<60?m+'m ago':m<1440?Math.round(m/60)+'h ago':Math.round(m/1440)+'d ago'; }
+  function short(t){ return String(t||'').split(/[;(]/)[0].replace(/^U\.S\. /,'').trim(); }
+  function norm(s){ return String(s||'').toLowerCase(); }
+
+  function build(){
+    var heads={}; (A.heads||[]).forEach(function(h){ heads[norm(h.name)]=h; });
+    var interviews={}; (A.interviews||[]).forEach(function(i){ if(i.status!=='published') return; var k=norm(i.official); (interviews[k]=interviews[k]||[]).push.apply(interviews[k],i.statements||[]); });
+    var ppl=[], have={};
+    function add(p,kind){ var k=norm(p.name); if(have[k]) return; have[k]=1; ppl.push({name:p.name,title:p.title||p.role||'',match:p.match||[],kind:kind}); }
+    (A.roster||[]).forEach(function(p){ add(p,'cab'); }); (A.staff||[]).forEach(function(p){ add(p,'staff'); });
+    var items=(T&&T.items)||[];
+    return ppl.map(function(p){
+      var k=norm(p.name), h=heads[k], g=null, gl='';
+      if(A.president&&norm(A.president.name).indexOf(k.split(' ').slice(-1)[0])>=0&&/President$/.test(p.title)){ g=A.president.grade?{grade:A.president.grade,pct:A.president.pct,what:'Said vs. Done'}:null; }
+      else if(h){ var s=score(h.promises); if(s) g={grade:s.grade,pct:s.pct,what:'Said vs. Done'}; }
+      if(!g&&interviews[k]){ var si=score(interviews[k]); if(si) g={grade:si.grade,pct:si.pct,what:'Interview check'}; }
+      if(T&&T.new_administration) g=null;
+      if(!g) gl='Grade coming';
+      var slug=h&&h.slug, terms=(Array.isArray(p.match)?p.match:[]).concat([p.name]).filter(function(m){ return m&&m.split(' ').length>1; }).map(norm);
+      var pres=/^President$/.test(p.title);
+      var mine=pres?[]:items.filter(function(i){ if(slug&&(i.who||[]).indexOf(slug)>=0) return true; var t=norm(i.t); return !/airport|building|courthouse|post office/.test(t)&&terms.some(function(m){ return t.indexOf(m)>=0; }); });
+      if(pres) mine=items.filter(function(i){ return /White House|Federal Register/i.test((i.src||'')+' '+(i.feed||''))&&!i.foreign; });
+      mine.sort(function(a,b){ return String(b.d).localeCompare(String(a.d)); });
+      return {id:k,name:p.name,title:short(p.title),g:g,gl:gl,latest:mine[0]||null,recent:mine.slice(0,4)};
+    }).sort(function(a,b){ return String((b.latest||{}).d||'').localeCompare(String((a.latest||{}).d||'')); });
+  }
+  function chip(r,dup){
+    var l=r.latest;
+    return '<button type="button" class="lt-c" data-id="'+e(r.id)+'"'+(dup?' aria-hidden="true" tabindex="-1"':'')+'>'
+      +(r.g?'<span class="lt-g" style="background:'+gcol(r.g.grade)+'" title="'+e(r.g.what+': '+r.g.pct+' of 100')+'">'+e(r.g.grade)+'</span>':'<span class="lt-g none">'+e(r.gl)+'</span>')
+      +'<span class="lt-n">'+e(r.name)+'</span><span class="lt-j">'+e(r.title)+'</span>'
+      +(l?'<span class="lt-s '+(l.side==='said'?'said':'')+'">'+(l.side==='said'?'Said':'Done')+'</span><span class="lt-a">'+e(l.t)+'</span><span class="lt-w" data-d="'+e(l.d)+'">'+e(ago(l.d))+'</span>':'<span class="lt-w">No new official post yet</span>')
+      +'<span class="lt-new">New</span></button>';
+  }
+  function render(){
+    var fresh={}; ROWS.forEach(function(r){ var id=r.latest&&r.latest.id; if(id&&!first&&!seen[id]) fresh[r.id]=1; if(id) seen[id]=1; });
+    var html=ROWS.map(function(r){ return chip(r,0); }).join('');
+    tr.innerHTML=html+ROWS.map(function(r){ return chip(r,1); }).join('');
+    Object.keys(fresh).forEach(function(id){ [].forEach.call(tr.querySelectorAll('.lt-c[data-id="'+id.replace(/"/g,'')+'"]'),function(c){ c.classList.add('fresh','flash'); }); });
+    half=tr.scrollWidth/2; if(half>0) x=((x%half)-half)%half; first=false;
+  }
+  function load(){
+    var q='?t='+Math.floor(Date.now()/POLL);
+    return Promise.all([fetch('data/admin.json'+q,{cache:'no-store'}).then(function(r){return r.json();}),fetch('data/admin_ticker.json'+q,{cache:'no-store'}).then(function(r){return r.json();})])
+      .then(function(r){ var changed=!T||r[1].updated!==T.updated||!A||r[0].checked!==A.checked; A=r[0]; T=r[1]; if(changed){ ROWS=build(); render(); } })
+      .catch(function(){ if(!ROWS.length) tr.innerHTML='<span class="lt-c" style="cursor:default">The live ticker could not load. It will try again in a minute.</span>'; });
+  }
+  function tick(now){
+    var dt=last?Math.min(64,now-last):0; last=now;
+    if(!paused&&!held&&!drag&&now>=resumeAt&&half>0){ x-=SPEED*dt/1000; if(x<=-half) x+=half; }
+    tr.style.transform='translate3d('+x+'px,0,0)'; requestAnimationFrame(tick);
+  }
+  setInterval(function(){ [].forEach.call(tr.querySelectorAll('.lt-w[data-d]'),function(s){ s.textContent=ago(s.getAttribute('data-d')); }); },30000);
+  setInterval(load,POLL);
+  document.addEventListener('visibilitychange',function(){ if(!document.hidden) load(); });
+
+  /* Swipe by hand: drag moves it, a tap opens the card. Hover holds it still on a computer. */
+  vp.addEventListener('pointerdown',function(ev){ drag={sx:ev.clientX,x0:x,moved:false,id:ev.pointerId}; });
+  vp.addEventListener('pointermove',function(ev){ if(!drag) return; var dx=ev.clientX-drag.sx; if(Math.abs(dx)>6){ drag.moved=true; vp.classList.add('drag'); }
+    if(drag.moved){ x=drag.x0+dx; if(half>0){ while(x>0) x-=half; while(x<=-half) x+=half; } } });
+  function endDrag(){ if(!drag) return; var m=drag.moved; drag=null; vp.classList.remove('drag'); resumeAt=performance.now()+2500; return m; }
+  vp.addEventListener('pointerup',function(ev){ var m=drag&&drag.moved; endDrag(); if(m) return; var c=ev.target.closest&&ev.target.closest('.lt-c[data-id]'); if(c) open(c.getAttribute('data-id')); });
+  vp.addEventListener('pointercancel',endDrag); vp.addEventListener('pointerleave',function(){ held=false; if(drag) endDrag(); });
+  vp.addEventListener('pointerenter',function(ev){ if(ev.pointerType==='mouse') held=true; });
+  vp.addEventListener('keydown',function(ev){ if(ev.key==='Enter'||ev.key===' '){ var c=ev.target.closest('.lt-c[data-id]'); if(c){ ev.preventDefault(); open(c.getAttribute('data-id')); } } });
+  vp.addEventListener('focusin',function(){ held=true; }); vp.addEventListener('focusout',function(){ held=false; });
+  document.getElementById('ltP').addEventListener('click',function(){ paused=!paused; this.textContent=paused?'▶':'❚❚'; this.setAttribute('aria-pressed',String(paused)); this.setAttribute('aria-label',paused?'Play ticker':'Pause ticker'); });
+
+  function open(id){
+    var r=ROWS.filter(function(z){ return z.id===id; })[0]; if(!r) return; paused=true; var pb=document.getElementById('ltP'); pb.textContent='▶'; pb.setAttribute('aria-pressed','true');
+    pop.innerHTML='<button type="button" class="lt-x" aria-label="Close">×</button><h3>'+(r.g?'<span class="lt-g" style="background:'+gcol(r.g.grade)+';color:#0b0f14">'+e(r.g.grade)+'</span>':'<span class="lt-g none">'+e(r.gl)+'</span>')+e(r.name)+'</h3>'
+      +'<p class="lt-sub">'+e(r.title)+(r.g?' · '+e(r.g.what)+' grade, '+e(r.g.pct)+' of 100':' · Not enough checked record yet for a grade')+'</p>'
+      +(r.recent.length?'<ul>'+r.recent.map(function(i){ return '<li><span class="lt-s'+(i.side==='said'?' said':'')+'" style="'+(i.side==='said'?'color:#4b5563;border-color:#9ca3af':'')+'">'+(i.side==='said'?'Said':'Done')+'</span> '+(ok(i.u)?'<a href="'+e(i.u)+'" target="_blank" rel="noopener">'+e(i.t)+'</a>':e(i.t))+'<em>'+e(ago(i.d))+(i.src?' · '+e(i.src):'')+'</em></li>'; }).join('')+'</ul>':'<p class="lt-note">No new official action or statement in the current feed.</p>')
+      +'<p class="lt-note">From official sources only, checked every hour. "Said" is a statement; "Done" is an official action. Posts here never change a grade until a reviewer checks them.</p>';
+    pop.hidden=false; [].forEach.call(tr.querySelectorAll('.lt-c[data-id="'+id+'"]'),function(c){ c.classList.remove('fresh'); });
+  }
+  function close(){ pop.hidden=true; paused=false; var pb=document.getElementById('ltP'); pb.textContent='❚❚'; pb.setAttribute('aria-pressed','false'); }
+  pop.addEventListener('click',function(ev){ if(ev.target.closest('.lt-x')) close(); });
+  document.addEventListener('keydown',function(ev){ if(ev.key==='Escape'&&!pop.hidden) close(); });
+  document.addEventListener('pointerdown',function(ev){ if(!pop.hidden&&!pop.contains(ev.target)&&!root.contains(ev.target)) close(); });
+
+  load(); requestAnimationFrame(tick);
+})();
+</script>
 </body></html>
