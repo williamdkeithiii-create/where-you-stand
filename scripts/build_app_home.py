@@ -26,10 +26,11 @@ Sources (all already in the repo, nothing fetched):
        "mayors": {"<City>|<ST>": {"g": "B", "pct": 84}}, "rule": "<how the grade is made>"}
       District keys are the site's: U or L, then state FIPS and district, e.g. U06024.
 
-Record grade = the site's own formula (index.html recGrade):
+Grade = the site's own formula (index.html recGrade and window.WYS_ONE):
   attendance score = clamp(100 - 4 x missed %), lawmaking Above/Meets/Below = 100/75/40,
   funding score from data/funding.json (scripts/build_funding.py),
-  average of the parts present, then A 90+, B 80+, C 70+, D 60+, else F.
+  one_grade(): the same four checks for every official (Said vs. Done x2; shows up, lawmaking, funding x1),
+  averaged over the checks present, then A 90+, B 80+, C 70+, D 60+, else F.
 
 Run:  python3 scripts/build_app_home.py            (writes data/app.json)
       python3 scripts/build_app_home.py --www      (also copies it into app/www for the bundled offline copy)
@@ -84,20 +85,41 @@ def letter(pct):
     return 'A' if pct >= 90 else 'B' if pct >= 80 else 'C' if pct >= 70 else 'D' if pct >= 60 else 'F'
 
 
+# One grade for every elected official (Will, Dec 15, 2026): the same four checks, same weights, same scale
+# at every level. Weights set by the Current Hue agency: Said vs. Done x2 (40%), shows up, lawmaking and
+# who funds them x1 (20% each). Graded on the checks that have data; funding alone never makes a grade.
+# Must match window.WYS_ONE in index.html.
+ONE_W = {'said': 2, 'show': 1, 'law': 1, 'fund': 1}
+ONE_RULE = ('One grade for every official, from Congress to city council, on the same four checks: Said vs. Done (40%), '
+            'shows up (20%), lawmaking (20%) and who funds them (20%). Graded on the checks that have data; the rest say '
+            '"not checked yet". Funding alone never makes a grade. A 90+, B 80+, C 70+, D 60+.')
+
+
+def one_grade(checks):
+    num = lambda x: isinstance(x, (int, float)) and not isinstance(x, bool)
+    c = {k: v for k, v in (checks or {}).items() if k in ONE_W and num(v)}
+    if not any(k in c for k in ('said', 'show', 'law')):
+        return None
+    tot = 0.0   # plain left-to-right adding in the site's order (Python 3.12's sum() rounds differently from JS)
+    for k in ('said', 'show', 'law', 'fund'):
+        if k in c:
+            tot = tot + c[k] * ONE_W[k]
+    pct = int(tot / sum(ONE_W[k] for k in c) + 0.5)   # JS Math.round
+    return {'g': letter(pct), 'pct': pct}
+
+
 def rec_grade(att_pair, law_label, fund=None):
+    """Congress: shows up, lawmaking and who funds them (Said vs. Done for Congress isn't checked yet)."""
     m = None
     if att_pair and att_pair[1]:
         m = round(1000 * att_pair[0] / att_pair[1]) / 10
     att = None if m is None else max(0, min(100, 100 - 4 * m))
     lg = law_label.split(' ')[0] if law_label else None
     law = {'Above': 100, 'Meets': 75, 'Below': 40}.get(lg)
-    parts = [x for x in (att, law, fund) if isinstance(x, (int, float))]   # funding: data/funding.json, same as the site
-    if att is None and law is None:   # funding alone doesn't make a record grade (same as the site)
+    o = one_grade({'show': att, 'law': law, 'fund': fund})   # funding: data/funding.json
+    if not o:
         return None
-    # JS Math.round rounds .5 up; Python round() rounds to even
-    avg = sum(parts) / len(parts)
-    pct = int(avg + 0.5)
-    out = {'g': letter(pct), 'pct': pct, 'm': m, 'lg': lg}
+    out = {'g': o['g'], 'pct': o['pct'], 'm': m, 'lg': lg}
     if isinstance(fund, (int, float)): out['f'] = fund
     return out
 
@@ -167,7 +189,7 @@ def state_local(html):
         if x and x.get('name') == nm:
             o['p'] = party_letter(x.get('party'))
             if x.get('st') not in GOV_HOLD and isinstance(x.get('pct'), (int, float)):
-                o['gr'] = {'g': letter(x['pct']), 'pct': x['pct']}
+                o['gr'] = one_grade({'said': x['pct']})
         gov[ab] = o
 
     legn = parse_literal(html, 'const LEGN=')
@@ -207,7 +229,7 @@ def state_local(html):
         mc = may.get(c['city'] + '|' + c['st'])
         if mc and name_key(mc.get('name')) == name_key(m):   # the page's mayor card (data/local/mayors.json), current mayor only
             if mc.get('status') == 'graded' and isinstance(mc.get('pct'), (int, float)):
-                gr = {'g': letter(mc['pct']), 'pct': mc['pct']}
+                gr = one_grade({'said': mc['pct']})
             elif mc.get('status') == 'not_enough_record':
                 gr = None
                 o['gs'] = 'Not enough record'
@@ -215,7 +237,7 @@ def state_local(html):
             o['gr'] = gr
         cities.append(o)
     return {'gov': gov, 'leg': leg, 'low': low, 'cities': cities,
-            'local_rule': extra.get('rule') or may_rule}
+            'local_rule': 'State lawmakers, city councils and county boards: Grade coming, on the same four checks.'}
 
 
 def build():
@@ -300,7 +322,7 @@ def build():
         'v': 1,
         'built': dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%MZ'),
         'note': 'Free parts only: grades and contact details. Full records live on whereyoustand.app.',
-        'grade_rule': 'Record grade: attendance (100 minus 4 x missed %), lawmaking (Above 100, Meets 75, Below 40) and funding (PAC money, small donors, home-state donors and lobby money tied to their committees, compared with their chamber), averaged. A 90+, B 80+, C 70+, D 60+.',
+        'grade_rule': ONE_RULE + ' For Congress now: shows up (100 minus 4 x missed %), lawmaking (Above 100, Meets 75, Below 40) and who funds them (PAC money, small donors, home-state donors and lobby money tied to their committees, compared with their chamber); Said vs. Done for Congress is being built.',
         'att': att_meta,
         'law_src': 'https://thelawmakers.org/',
         'members': members,
@@ -310,7 +332,7 @@ def build():
     }
     sl = state_local(html)
     out.update(sl)
-    out['gov_rule'] = 'Governor grade: Said vs Done score, the share of State of the State promises kept (partly kept counts half). A 90+, B 80+, C 70+, D 60+.'
+    out['gov_rule'] = 'Governors and mayors are graded on Said vs. Done now (the share of promises from their first major address kept, partly kept counts half); their other three checks are being built. Fewer than 5 testable promises: Not enough record.'
     return out
 
 
