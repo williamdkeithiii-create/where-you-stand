@@ -3012,7 +3012,8 @@
    "briefing": "Press briefing (transcript)",
    "rule": "Final rule",
    "proposed_rule": "Proposed rule",
-   "video": "Official video"
+   "video": "Official video",
+   "leader_speech": "World leader speech"
   },
   "status": {
    "white_house": "Posted by the White House",
@@ -6604,6 +6605,31 @@
    "kind": "said",
    "u": "https://x.com/",
    "needs": "paid X API"
+  }
+ ],
+ "world_rule": {
+  "paragraphs": [
+   "Leaders from other countries who speak at summits the administration attends (like the G20) can show on the ticker as Said, linked to their own government's official page. They are never graded: Said vs. Done grades only US officials.",
+   "Only a government's own site counts as the source. News coverage of a speech is never used as the source."
+  ]
+ },
+ "world_domains": [
+  "governo.it"
+ ],
+ "world_said": [
+  {
+   "id": "w:governo-33288",
+   "t": "Italy's Prime Minister Giorgia Meloni: address at the first G20 plenary session in Miami",
+   "u": "https://www.governo.it/en/articolo/president-meloni-s-address-first-g20-plenary-session-miami/33288",
+   "u_it": "https://www.governo.it/it/articolo/vertice-g20-di-miami-intervento-del-presidente-meloni-alla-prima-sessione-plenaria/33287",
+   "d": "2026-12-14T12:00:00Z",
+   "src": "Government of Italy",
+   "kind": "World leader speech",
+   "event": [
+    "g20-2026"
+   ],
+   "country": "Italy",
+   "added": "2026-12-15"
   }
  ]
 }

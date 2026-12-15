@@ -434,6 +434,25 @@ def validate(items, what):
             assert not LOADED.search(i['kind'] + ' ' + i.get('note', '')), 'loaded word in our wording'
 
 
+
+def world():
+    """Leaders of other countries speaking at summits the administration attends. Their own government's page only.
+    Shown as Said, never graded (Said vs. Done grades US officials only)."""
+    out = []
+    for w in ADMIN.get('world_said', []):
+        host = re.sub(r'^https://([^/]+)/.*$', r'\1', w['u'])
+        if not w['u'].startswith('https://') or not any(host == d or host.endswith('.' + d) for d in ADMIN.get('world_domains', [])):
+            continue
+        i = {k: w[k] for k in ('id', 't', 'u', 'd', 'src', 'kind', 'event', 'country') if w.get(k)}
+        i.update({'side': 'said', 'foreign': True, 'note': 'Not a US official: shown, never graded.'})
+        try:
+            get(w['u']); i['opened'] = True
+        except Exception:
+            pass
+        out.append(i)
+    return out
+
+
 def main():
     old_t = {'items': []}
     if os.path.exists(P('data', 'admin_ticker.json')):
@@ -442,7 +461,8 @@ def main():
     got, status, pres = {}, {}, None
     for name, fn in [('Federal Register', fed_register), ('White House actions', white_house),
                      ('Bills, summits and agreements', bills), ('Senate confirmations', senate),
-                     ('Department actions', agencies), ('Department statements', statements)]:
+                     ('Department actions', agencies), ('Department statements', statements),
+                     ('World leaders at summits', world)]:
         try:
             r = fn()
             if name == 'Federal Register':
@@ -529,7 +549,7 @@ def main():
     # Same fields as the ticker; never a grade field. Said items stay Said; only promises carry a Said vs. Done result.
     hist_p = P('data', 'admin_history.json')
     old_h = json.load(open(hist_p)) if os.path.exists(hist_p) else {'items': []}
-    hk = ('id', 't', 'u', 'd', 'kind', 'side', 'src', 'feed', 'who', 'event', 'matched', 'related', 'head_related')
+    hk = ('id', 't', 'u', 'd', 'kind', 'side', 'src', 'feed', 'who', 'event', 'matched', 'related', 'head_related', 'foreign', 'country')
     seen_h, hist = set(), []
     for i in items + old_h.get('items', []):
         if i['id'] in seen_h or not i.get('u', '').startswith('https://'):
