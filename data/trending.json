@@ -1,6 +1,6 @@
 {
  "_about": "Trending stories on Where You Stand. Same file for every visitor, in every ZIP. Each story shows what officials did and how each one voted, linked to the official record. Trending stories never count toward any grade. Hand-checked fields: t, d, place, facts, action, votes. scripts/trending_refresh.py adds the newest coverage, the ZIP list and the end date every hour, and refuses to save a file that fails its checks.",
- "updated": "2026-12-15T03:29Z",
+ "updated": "2026-12-15T03:32Z",
  "keep_days": 14,
  "stories": [
   {
@@ -7950,6 +7950,116 @@
    "qx": {
     "S-2026-304": "Motion to Waive: All Applicable Budgetary Discipline Re: H.R. 1520",
     "S-2026-305": "Motion to Concur in the House Amendment to the Senate Amendment to H.R. 1520"
+   },
+   "said": {
+    "A000370": [],
+    "A000055": [],
+    "A000371": [],
+    "A000379": [
+     {
+      "t": "Alford Applauds Senate Passage of Government Funding Bill",
+      "u": "https://alford.house.gov/news/documentsingle.aspx?DocumentID=1973",
+      "d": "2026-12-11T05:00:00Z",
+      "k": "Statement"
+     }
+    ],
+    "A000372": [],
+    "A000380": [],
+    "A000369": [],
+    "A000381": [
+     {
+      "t": "Ansari Votes NO on Funding Bill That Continues Trump&#x2019;s Unpopular, Reckless War in Iran",
+      "u": "https://ansari.house.gov/media/press-releases/ansari-votes-no-on-funding-bill-that-continues-trumps-unpopular-reckless-war-in-iran",
+      "d": "2026-12-09T17:00:00Z",
+      "k": "Statement"
+     }
+    ],
+    "A000375": [],
+    "A000148": [],
+    "B001291": [],
+    "B001298": [],
+    "B001307": [],
+    "B001306": [],
+    "B001318": [],
+    "B001282": [],
+    "B001300": [],
+    "B001321": [],
+    "B001322": [],
+    "B001314": [],
+    "B001281": [],
+    "B001323": [],
+    "B001324": [],
+    "B000668": [],
+    "B001287": [],
+    "B001301": [],
+    "B001292": [],
+    "B000740": [],
+    "B001302": [],
+    "B001325": [],
+    "B001257": [],
+    "B000490": [],
+    "B001328": [],
+    "B000825": [],
+    "B001278": [],
+    "B001295": [],
+    "B001296": [],
+    "B001317": [],
+    "B001327": [],
+    "B001313": [],
+    "B001285": [],
+    "B001260": [],
+    "B001315": [],
+    "B001309": [],
+    "B001316": [],
+    "B001326": [],
+    "C000059": [],
+    "C001039": [],
+    "C001072": [],
+    "C001051": [],
+    "C001055": [],
+    "C001066": [],
+    "C001080": [],
+    "C001067": [
+     {
+      "t": "CLARKE RELEASES STATEMENT ON BIPARTISAN VOTE TO PREVENT GOVERNMENT SHUTDOWN",
+      "u": "https://clarke.house.gov/clarke-releases-statement-on-bipartisan-vote-to-prevent-government-shutdown/",
+      "d": "2026-12-09T20:48:56Z",
+      "k": "Statement"
+     }
+    ],
+    "C001061": [],
+    "C000537": [],
+    "C001068": [],
+    "C001053": [],
+    "C001059": [],
+    "C001069": [],
+    "C001087": [],
+    "C001063": [],
+    "A000382": [],
+    "B001299": [],
+    "B001261": [
+     {
+      "t": "Barrasso Blasts Democrats for Threatening Another Reckless Government Shutdown",
+      "u": "https://www.barrasso.senate.gov/barrasso-blasts-democrats-for-threatening-another-reckless-government-shutdown/",
+      "d": "2026-12-10T17:30:22Z",
+      "k": "Statement"
+     },
+     {
+      "t": "Barrasso Warns Another Democrat Shutdown Would Wreak Havoc Ahead of Christmas",
+      "u": "https://www.barrasso.senate.gov/barrasso-warns-another-democrat-shutdown-would-wreak-havoc-ahead-of-christmas/",
+      "d": "2026-12-08T16:53:11Z",
+      "k": "Statement"
+     }
+    ],
+    "B001267": [],
+    "B001243": [],
+    "B001303": [],
+    "B001236": [],
+    "B001319": [],
+    "B001305": [],
+    "C000127": [],
+    "C001075": [],
+    "C001056": []
    }
   }
  ]
