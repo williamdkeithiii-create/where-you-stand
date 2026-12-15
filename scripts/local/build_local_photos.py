@@ -37,12 +37,57 @@ def base(host):
     return '.'.join(p[-3:]) if len(p) >= 3 and p[-2] in ('co', 'ci', 'gov', 'state', 'us') else '.'.join(p[-2:])
 
 
-def fetch(u):
-    req = urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0 (where-you-stand-bot; official portraits)'})
-    d = urllib.request.urlopen(req, timeout=40).read()
-    im = Image.open(io.BytesIO(d))
-    im.load()
-    return im
+UA = 'Mozilla/5.0 (where-you-stand-bot; official portraits)'  # honest bot name; a site that refuses it stays missing
+
+
+def clean(u):
+    # Encode spaces and non-ASCII in the path and query, keep what is already encoded.
+    from urllib.parse import urlsplit, urlunsplit, quote
+    a = urlsplit(u)
+    return urlunsplit((a.scheme, a.netloc, quote(a.path, safe='/%:@!$&\'()*+,;=-._~'),
+                       quote(a.query, safe='=&%:@!$\'()*+,;/?-._~'), a.fragment))
+
+
+def bigger(u):
+    """Larger copies of the SAME file on the same official host, tried before the listed one."""
+    out = []
+    if re.search(r'[?&]dimension=userprofile', u):
+        out.append(re.sub(r'\?.*$', '?w=1200', u))
+    if 'thumbnailSize=' in u:
+        out.append(re.sub(r'&thumbnailSize=\d+', '', u))
+    m = re.search(r'/styles/[^/]+/public/', u)
+    if m:
+        out.append(re.sub(r'\?.*$', '', u.replace(m.group(0), '/')))
+    if re.search(r'-\d+x\d+(-preferred)?\.(jpe?g|png)$', u):
+        out.append(re.sub(r'-\d+x\d+(-preferred)?(\.(jpe?g|png))$', r'\2', u))
+    return out
+
+
+def fetch(u, referer=None, tries=3):
+    h = {'User-Agent': UA, 'Accept': 'image/avif,image/webp,image/png,image/jpeg,*/*;q=0.8'}
+    last = None
+    for i in range(tries):
+        try:
+            d = urllib.request.urlopen(urllib.request.Request(clean(u), headers=h), timeout=40).read()
+            im = Image.open(io.BytesIO(d))
+            im.load()
+            return im
+        except Exception as e:  # noqa: BLE001
+            last = e
+            time.sleep(1 + 2 * i)
+    raise last
+
+
+def best(img, page):
+    """Try larger copies of the same file first; fall back to the listed image."""
+    for c in bigger(img):
+        try:
+            im = fetch(c, page, tries=1)
+            if min(im.size) >= MIN_SIDE:
+                return im, c
+        except Exception:  # noqa: BLE001
+            pass
+    return fetch(img, page), img
 
 
 src = json.load(open(os.path.join(ROOT, 'data', 'local', 'photo_urls.json')))
@@ -69,7 +114,7 @@ for key, bodies in sorted(src.items()):
                 MISS.setdefault(key, {})[name] = 'Photo host needs a check'
                 continue
             try:
-                im = fetch(img)
+                im, img = best(img, page)
             except Exception as e:
                 MISS.setdefault(key, {})[name] = f'Download failed ({type(e).__name__})'
                 continue
