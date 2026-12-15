@@ -48,9 +48,21 @@ jobs:
       - name: Page checks (grade matches the rule, held interviews show no letter, clips not graded, other grades unchanged)
         if: always()
         run: PW=/tmp/pw/node_modules/playwright node scripts/test_admin.js
+      - name: Reps' posts are paid (public sees none, paid test member does)
+        if: always()
+        run: PW=/tmp/pw/node_modules/playwright node scripts/test_paywall_posts.js
+      - name: Ticker keeps moving, every item opens a grade, picked reps paid
+        if: always()
+        run: PW=/tmp/pw/node_modules/playwright node scripts/test_ticker_motion.js
       - name: Live site check (public sees no section; tester link turns it on)
         if: always()
         run: PW=/tmp/pw/node_modules/playwright node scripts/check_live_admin.js
+      - name: Live site - reps' posts are paid
+        if: always()
+        run: BASE=https://whereyoustand.app/ PW=/tmp/pw/node_modules/playwright node scripts/test_paywall_posts.js
+      - name: Live site - ticker keeps moving
+        if: always()
+        run: BASE=https://whereyoustand.app/ PW=/tmp/pw/node_modules/playwright node scripts/test_ticker_motion.js
       - name: Save the refreshed files and screenshots to this test branch
         if: always()
         run: |
