@@ -12,15 +12,21 @@ What it does, for every story:
   4. Checks: every story must pass validate() (required fields, https links only, votes Yes/No/Abstain/Absent,
      official record present, no grade fields, no loaded words in our own wording). If any check fails, the
      file is NOT saved, the old file stays, and the step fails so the run shows red.
-  5. Candidates: searches for new government votes in the news (last 24 hours) and writes
-     data/trending_candidates.json. Candidates are never shown; a story is added only after its official
-     record is checked.
+  5. Candidates: searches for new government votes and political news (last 24 hours) and writes
+     data/trending_candidates.json, each with the official roll call it matches or "no recorded roll call".
+  6. The vote behind the story (scripts/trending_votes.py): every story that names a bill gets every House and
+     Senate roll call on it from data/rolls.json (the official record), member by member, recounted against the
+     official totals. Political news covered by 3+ straight-news outlets that matches exactly one official roll
+     call (by bill number, or by its exact tally within 3 days) becomes a story on its own, written from the
+     official record only. News with no recorded vote is never given one: it says so plainly.
 
 Trending stories never change a grade: this script writes nothing but data/trending*.json.
 
 Usage: python3 -I scripts/trending_refresh.py REPO_DIR [--offline]
 """
 import csv, html, io, json, os, re, sys, time, urllib.parse, urllib.request
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import trending_votes as TV
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 
@@ -110,11 +116,18 @@ def county_zips(fips):
     return sorted(ZMAP.get(fips, ()))
 
 
+DOCS, MEMBERS, STATEMENTS = {}, {}, {}
+
+
 def validate(s):
     bad = []
-    for f in ('id', 't', 'd', 'level', 'place', 'st', 'facts', 'action', 'votes', 'q', 'must'):
+    for f in ('id', 't', 'd', 'level', 'place', 'st', 'facts', 'action', 'q', 'must'):
         if not s.get(f):
             bad.append('missing ' + f)
+    if not (s.get('votes') or s.get('rolls') or s.get('novote')):
+        bad.append('no votes: needs the vote record, official roll calls, or a plain "no recorded vote" line')
+    bad += TV.check_rolls(s, DOCS)
+    bad += TV.check_said(s, MEMBERS)
     for f in ('grade', 'score', 'points', 'weight'):
         if f in s:
             bad.append('grade field not allowed: ' + f)
@@ -149,7 +162,8 @@ def validate(s):
 
 def candidates():
     qs = ['"board of supervisors" voted', '"city council" voted', '"county commission" voted',
-          '"House passes"', '"Senate passes"', 'legislature passes bill', 'governor signs']
+          '"House passes"', '"Senate passes"', 'legislature passes bill', 'governor signs',
+          '"House votes"', '"Senate votes"', 'Congress vote bill', 'government shutdown vote', '"roll call" vote']
     groups = {}
     for q in qs:
         try:
@@ -164,7 +178,13 @@ def candidates():
             if n['s'] not in g['outlets']:
                 g['outlets'].add(n['s']); g['items'].append(n)
         time.sleep(1)
-    out = [{'outlets': len(g['outlets']), 'items': g['items'][:5]} for g in groups.values() if len(g['outlets']) >= 3]
+    out = []
+    for g in groups.values():
+        if len(g['outlets']) < 3:
+            continue
+        k = TV.match_roll(g['items'], DOCS)
+        out.append({'outlets': len(g['outlets']), 'items': g['items'][:5],
+                    'roll': k or '', 'record': DOCS[k]['url'] if k else 'no recorded roll call matched'})
     out.sort(key=lambda x: -x['outlets'])
     return out[:20]
 
@@ -172,12 +192,27 @@ def candidates():
 def main():
     path = P('data', 'trending.json')
     D = json.load(open(path))
+    try:
+        DOCS.update(json.load(open(P('data', 'rolls.json')))['docs'])
+    except Exception as e:
+        print('official roll file missing, roll calls not updated this run:', e)
+    try:
+        MEMBERS.update(json.load(open(P('data', 'app.json')))['members'])
+    except Exception as e:
+        print('member names missing:', e)
+    try:
+        STATEMENTS.update(json.load(open(P('data', 'member_statements.json'))))
+    except Exception as e:
+        print('member statements not read yet (shown as not checked):', e)
     keep_days = int(D.get('keep_days', 14))
     archive_p = P('data', 'trending_archive.json')
     archive = json.load(open(archive_p)) if os.path.exists(archive_p) else {'stories': []}
     live, problems = [], []
     for s in D['stories']:
         print('story', s.get('id'))
+        if (DOCS and (s.get('bill') or s.get('rolls_add') or s.get('auto'))) or s.get('kind'):
+            TV.attach(s, DOCS, MEMBERS)
+            print('  roll calls:', len(s.get('rolls') or []), s.get('novote', ''))
         refresh_news(s)
         if s.get('fips') and not s.get('zips') and not OFFLINE:
             try:
@@ -188,6 +223,9 @@ def main():
         newest = max([s['d']] + [n['d'][:10] for n in s.get('news', [])])
         s['last'] = newest
         s['until'] = (day(newest) + timedelta(days=keep_days)).strftime('%Y-%m-%d')
+        TV.said(s, STATEMENTS, MEMBERS)
+        if s.get('said'):
+            print('  own words from official sites:', sum(len(v) for v in s['said'].values()), 'from', len(s['said']), 'members read')
         bad = validate(s)
         if bad:
             problems.append((s.get('id'), bad))
@@ -203,16 +241,35 @@ def main():
             print('REFUSED', i, '; '.join(b))
         print('Not saved: the old data/trending.json stays up until this is fixed.')
         sys.exit(1)
-    D['stories'] = live
     D['updated'] = NOW.strftime('%Y-%m-%dT%H:%MZ')
+    if not OFFLINE and DOCS:
+        c = candidates()
+        have = set().union(*[{TV.norm(b) for b in (s.get('bill') or [])} | {TV.norm((r.get('bill') or '')) for r in s.get('rolls') or []} for s in live + archive['stories']] or [set()])
+        added = 0
+        for g in c:
+            if added >= 3 or not g['roll']:
+                continue
+            items = [i for i in g['items'] if NEWSROOM.search(i['s'].strip()) and not OPINION.search(i['t'])]
+            if len({i['s'] for i in items}) < 3:
+                g['note'] = 'fewer than 3 straight-news outlets'; continue
+            ns = TV.auto_story(items, DOCS, MEMBERS, have)
+            if not ns:
+                continue
+            newest = max([ns['d']] + [n['d'][:10] for n in ns['news']])
+            ns['last'], ns['until'] = newest, (day(newest) + timedelta(days=keep_days)).strftime('%Y-%m-%d')
+            TV.said(ns, STATEMENTS, MEMBERS)
+            bad = validate(ns)
+            if bad:
+                print('auto story left out', ns['id'], '; '.join(bad)); g['note'] = 'left out: ' + '; '.join(bad); continue
+            print('auto story added', ns['id'], ns['t'])
+            live.append(ns); have |= {TV.norm(b) for b in ns['bill']}; added += 1; g['story'] = ns['id']
+        json.dump({'checked': D['updated'], 'about': 'Not shown on the site. Government votes and political news in the last day, covered by 3+ outlets, each with the official roll call it matches. News that matches exactly one official roll call becomes a story on its own; news with no recorded roll call is never given one.', 'candidates': c},
+                  open(P('data', 'trending_candidates.json'), 'w'), indent=1, ensure_ascii=False)
+        print('candidates:', len(c))
+    D['stories'] = live
     json.dump(D, open(path, 'w'), indent=1, ensure_ascii=False)
     if archive['stories']:
         json.dump(archive, open(archive_p, 'w'), indent=1, ensure_ascii=False)
-    if not OFFLINE:
-        c = candidates()
-        json.dump({'checked': D['updated'], 'about': 'Not shown on the site. News of government votes in the last day, covered by 3+ outlets. A story is added only after its official record is checked.', 'candidates': c},
-                  open(P('data', 'trending_candidates.json'), 'w'), indent=1, ensure_ascii=False)
-        print('candidates:', len(c))
     print('saved', len(live), 'stories')
 
 
