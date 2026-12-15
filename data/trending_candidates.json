@@ -1,5 +1,615 @@
 {
- "checked": "2026-12-15T03:18Z",
- "about": "Not shown on the site. News of government votes in the last day, covered by 3+ outlets. A story is added only after its official record is checked.",
- "candidates": []
+ "checked": "2026-12-15T03:26Z",
+ "about": "Not shown on the site. Government votes and political news in the last day, covered by 3+ outlets, each with the official roll call it matches. News that matches exactly one official roll call becomes a story on its own; news with no recorded roll call is never given one.",
+ "candidates": [
+  {
+   "outlets": 20,
+   "items": [
+    {
+     "t": "U.S. House passes Farm Bill with Rep. Dusty Johnson's backing; Senate vote this week",
+     "s": "SDPB",
+     "d": "2026-12-14T16:25Z",
+     "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWElvaEZFUHp0THp2Z1VJaVhoM1V3ZlpxbURvNy1ZVGVFLUY5NlB2dTROZHZoRDRpVTRvZzh0aTNsUXFiTVhEZFN4SEZiNGNXS1RjRXZDRlh6MTlSS05NZDlfbHU2WTVYd0R4Sml1UjJ0OWhmMDRJckxCMEhJQ09vNTJXSzhJWU1MaTg5MmNFakVHdVZXM3pMQWVmdW5KTFJPZzZPUUZQWHc5WjgtRjY1cFRwRWU1YkhPemNmMk5R?oc=5"
+    },
+    {
+     "t": "House passes TAS Act with SECURE 2.0 corrections",
+     "s": "Accounting Today",
+     "d": "2026-12-15T01:48Z",
+     "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSlRlcktuSFJfRmFoLXhwT25PMGdfbXRvb3o3cVlINDZiUmxoUkZoQURlZ1loM3daaXphVUd6eXVjX2FzNy1KdXBMT1VkZVd4MmNUVFVMMjJmNEFNSUw2cVJWT2xUZlhBVWRWVzhCcmxXRXduRDA5d1N4QXJQckhTOHkyeDFrZU1NWGcteHpB?oc=5"
+    },
+    {
+     "t": "UPDATE: Senate Vote Expected Late Monday after House Passes Farm Bill",
+     "s": "Madison's Country Q106",
+     "d": "2026-12-14T19:13Z",
+     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOUxGeGNwRWFjUGg1Skhhc3hRTVRsVkt4LTR2eUxvQTV3LWpJSV8tVHlvODhYVjExdHlGZHdqYm5BbFdZQlM4SFowT21JV3V5OGpyczVWNUhPbU1hbjZIMUtxNEhFY2lTQjRVMmpKeTF1c1p3VGtPQWlaLXAzUkVvZk5aSVZfNDRpa3F0eFJwMXdqTUdUcWFzZ1MtZUNFUzBhZzdR?oc=5"
+    },
+    {
+     "t": "House passes Farm Bill with 2-year delay of SNAP cost shifts",
+     "s": "QSR Web",
+     "d": "2026-12-14T14:33Z",
+     "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOVY0SmdsM1J5bmtPT3BORWlUcGlic0VoblRhTDdIb1NFUGJwQm8yNEZDS09uV2x1cGdRMjJLaFF6VllkMGFOLVhQU0hIek5ERk9zV3Vad0xXTkpjQ05MaWQ3R25GaGxJSENRMTJENF9RVmlQS2E4bXEyV0RVLVBnRUR3d3JUNGk5WjMtdGltcTkwVjg?oc=5"
+    },
+    {
+     "t": "House passes negotiated farm bill with beef origin labeling provisions",
+     "s": "The National Provisioner",
+     "d": "2026-12-14T15:10Z",
+     "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ1R6NU9KeG1JdEwxVXBaUkt3M1d5cTJSZmFjeXFud19Vekd4OVA2a3Rmd2RqY0NoRmcxYnAzeS1SSlktMnMzRHhuZFFxMlZTUjJfRGE3d3QyR1cwYVJUaE1NMzhidW81NGN4V2N0ZUlQVXd6VkU0RFdwb2NrRVV4ZDFFVFJ4dV8zOXlnTjRRMzhpalUwallaR0lZbHlhM2xIWWJ5dGxjZ3U1V2hDcDhIejIyVjdhTy1VbGE0aA?oc=5"
+    }
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
+  },
+  {
+   "outlets": 19,
+   "items": [
+    {
+     "t": "US Congress averts government shutdown; House passes Farm Bill",
+     "s": "SeafoodSource",
+     "d": "2026-12-14T19:19Z",
+     "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOUc4ZzRhelVyS25ZLXBEcHpTT3lPN1M2aU1JY1ZSOXpnLXQ1dUtHaFZUSHU4QVJyaXduWWRWS2E5Qjk0cko1LVBkWVBnYjlnRzFMdjloRmo3TGljQnQwTGRKT1duampiYXZ1dXZqSThVMGhCVEo0c2pwcFcwSzdLcW1DTndKS2NWelk1VGRCUHljSGJydHU0Vlh0bXo?oc=5"
+    },
+    {
+     "t": "House Passes Long Overdue Farm Bill",
+     "s": "iowafarmbureau.com",
+     "d": "2026-12-14T17:40Z",
+     "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wRVR0N2g5Q2pCNVZNeGNPYVYyalFmampUOC02ekZ4dC1RZjlXc2haMGFvVG84SFdwNThNdTRZdzNkZUlPUTVvZmw5TzZ3UldJZzBySC1xYWxoQ3d4NkFOU19nSTREb2JoUmZLdG5pcXh5TkExVHZQczdtMTNteEE?oc=5"
+    },
+    {
+     "t": "House Passes Secure 2.0 Update Bill With RMD Provision",
+     "s": "ThinkAdvisor",
+     "d": "2026-12-15T01:36Z",
+     "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNjdVa2Q1aWRONlB2OWRYQ000RHZIRm1MSWlSTDVwZWY2bkpqWW5OR3I0VWxsTkEycGFpZDlBZ2FjbEs0aWVxck5XaWNxWVNTWElVR0dCMVYweFg1OVpBN2dxNkNmdDB0b1pXYTVPTkxpb0lsc09DMHdHT0NvTEwxeThidGxQcU1CaGhlVzZCdHl2R2tz?oc=5"
+    },
+    {
+     "t": "House passes farm bill with backing from Sewell",
+     "s": "Alabama Political Reporter",
+     "d": "2026-12-14T12:05Z",
+     "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9tUm55RjE2cExhd3FDWXdoZ21KLXBHa0JsY2xSdHE1REp6RnV0bm1lZWxPd3BlbU5CbEd2cTBHamZFN2NoWThhTnY1RlRQQUh4ZHZnaklwMjhMV2R0WGxMT3I4YVRjeHFvUS16bHRzYzcycVA2dmlj?oc=5"
+    },
+    {
+     "t": "House passes Farm Bill",
+     "s": "The River Reporter",
+     "d": "2026-12-14T16:39Z",
+     "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBJUWJMWHhKT0Jwd3d2VnhJNUxWazBxNHdUczZsX0d5dHNTSHBLWEhmU0xmX1I0cTJPQXNIRVIyQ25xOEFGRnIzNzY4bmRnZjdGbVRpV2xCRUw0SEdKVVBlVm9SUXYza3g1SVE5Y014VjU?oc=5"
+    }
+   ],
+   "roll": "H-2026-355",
+   "record": "https://clerk.house.gov/Votes/2026355",
+   "note": "fewer than 3 straight-news outlets"
+  },
+  {
+   "outlets": 7,
+   "items": [
+    {
+     "t": "US House passes five-year farm bill, including food-aid provision backed by Democrats",
+     "s": "Red Lake Nation News",
+     "d": "2026-12-14T07:02Z",
+     "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQVVdxWGRMZUJ4TVQxTERzOGJ0NnZRWjJmZ245cHFMMC1LaTJYYnhicXlMQnVpQk4yNHpJbWZBZzhzc3NlS1diek03ZmlxbFFwY0NkdkRQaW5TRTZWdVROeEY4NG82NXdVMk9vYU1oVjRZODVnTWpqMmpZVXpldjk1NmNTVnpMYXZieEh5Q0pSYVlMdU9iRnE0cGU2NGdHR0NXV3R3UDJWbDAyT3hta09ydVVNSTBJeXhhQVlCcjZxQm9qVzJPUUNDUDBuaUUtVWRSTUZqQ2tDNkNNVU5jQkNpUkRBZEtpVThheGJNLQ?oc=5"
+    },
+    {
+     "t": "Japan passes two-year food tax cut in win for PM Takaichi",
+     "s": "Reuters",
+     "d": "2026-12-14T08:58Z",
+     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWkdoYlpPeEI4blA3WUpxejVrR1ktVjA3Ty01SVZCbHdnMFRXZGhOWGN5dzFQcVlBLTVjWmtQaVoyYll4blprYnQ4U3hTREdfMzUyTkp5cjlSdkVGckFoY3NxdnM4UE8wc1NFVUdEaHZMNjl6MkY3WXVfa3BIS1pnVGRkUFRqdjB2RXpaQndYMEJQQ2pLVEpZVWo5V2k3VDJ5WGYzMWgzdktrLTkzNVZsYQ?oc=5"
+    },
+    {
+     "t": "Japan upper house passes bill for temporary sales tax cut on food items",
+     "s": "Belleville News-Democrat",
+     "d": "2026-12-14T05:47Z",
+     "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE40UHo3aXdKck1HSTJSN01uWG9qc1NtbXRMS2dQSGdSMUFuY2VmSGRKYVBFQm5lRUVNdHQxeUJuRkxsYlBzWnAxTnNsaXB2NDFVR09RT01aeGpLbUdLZ0VhNnJNXzE0QzgxNTRHcmRjRjBFWU1iajZj?oc=5"
+    },
+    {
+     "t": "Japan upper house passes bill for temporary sales tax cut on food items",
+     "s": "The Lufkin Daily News",
+     "d": "2026-12-14T05:20Z",
+     "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOZXdweEdHUFNNT3VFLXF1dWhfOXJnSDZOU0htWmZBZWdLWkNFcXMwS2h6alJXSlJCWlBIT3ZWLU9ocVJfT1pFa0dTZ0FHOXBod3pXRTlBQTdUUWNTajlHQlVZdE9EQ1dWMDlfLUFZeEpidThmYzVmTUtjbkIxN1hqc0h1MjMyY0piQVlWRW1LdmNKRkVqY0ZXTDU4ajdFbHlvV3poRmRQVEhsQ3RfLTREWlBtYkF4MVhvMzdBOEJ0bjZqd3B3NGRKYWpvd2s1N3dpa05UNGxLVHM5cHUtN3B5STZzZWRZaWdVbG9HX0hkR3BsWjdWZTlxTEN1c3EwZ2JS?oc=5"
+    },
+    {
+     "t": "Japan upper house passes bill for temporary sales tax cut on food items",
+     "s": "TradingView",
+     "d": "2026-12-14T05:10Z",
+     "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPX0s5QW1oOFZ5d1k3c19vUWpPb0g2TEd5dl9wM3dfV2UtcTV0RkZvZ3ljVlQyQWtxVDFMc29zQTM5a2xnTUJTdmhJWlpCZkxMM2FEdjhUVzB0R3B4U3BJcmxvM2pET085cXlmRFNaazRmcktWVTFCb1lZNHNzc1hham9vMmpKeXNuN2UzRjg5c1BnajZqRF90ZFFXQVF4WE94YnZBNDQyUkVVUlZHVmNvZ3V4VDI3REQyUVN1SjZEVlVVa1ZfOGVuSHpHLWpZclJwbF9mWTU1ZHk?oc=5"
+    }
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
+  },
+  {
+   "outlets": 6,
+   "items": [
+    {
+     "t": "Denison City Council to vote on nearly $250,000 for water meter replacements",
+     "s": "KXII",
+     "d": "2026-12-14T23:14Z",
+     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZ1hoYVlxRXRlYkJUSTF2ekxxWWlmTHd0NkVnN1ozeHVTWEVoWmZXNE0ycXJ2RW5lTERXTHJMZlFuclNvcW9SR2IxRXJfSDZHNUVnSTRYN0RNM0V2UXpUN1drLWNuWlM0SDFDSkxUZjhQQjM4VTVTLVBDNlBWUW5JR05DOWJFSXpBNzlCaU1WbURyZkFUYURvOTRRTnlsdw?oc=5"
+    },
+    {
+     "t": "Charlotte City Council to vote on proposed AC mandate",
+     "s": "WSOC TV",
+     "d": "2026-12-14T19:22Z",
+     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWmljbWpaOTYxakNFN3JvYVo3ajUxVHJTYTcxal9NUFdaS0phZmpqaVJiNzZ0QmZMNnJOeEVzeGNnemk2UGpZNjY5QlUySnJWTlBqamJZaVEySHVWTHBlSjF6eGxmQmQ1YW1mMXN6QlRKRVBuQVkzM0x4cFlsOWgtNTFJVUs2LTdsRWZDZmNLMThGYlAyVGRCTnByZ0pMLVUwek9ObUVRLXBWX1dIaGfSAcIBQVVfeXFMTXZzbm5CU2lOa09DWnBmOVJuZ21iVEdlNG5VOWhXRlFzNFNLcEhSLW05V1p0N1BZdmhZMlZOS1hzajd4eklQcGNLQkwyRWItWXNBQ1k4OFByU3pCVWg1MldWSm1haGJ4VzhPWFZ0VU5ZOXRkYlV0cHBDUlRQZlRKb2ZjUW1zQllLUm1ySUdCOWltQXFxVndmSlJmZk44XzNUN1F3U3dtbTJFbnJnUnVWSmMxX3BHcE9RblU0WjdqdXNON0E?oc=5"
+    },
+    {
+     "t": "Holyoke City Council to vote on property tax classification Tuesday",
+     "s": "MassLive",
+     "d": "2026-12-14T20:27Z",
+     "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSmRLc2RhMEFfRFZUbXdrcGl2c0FjeGcyd29GdS13SmRFb1BrTmJBOE92R3B2SGpIc1RkQnFiQkpTdU1Dbk1lU0lFajJaNVJFSlV5TW9QTVd1UkJaU2Y3YWI3MmIxbFZtemVlS0k2UXVtVnh5TlRXb1ZHUm5FS2FRMVlodXpWc0dyOHcya3pUU29DYUZmRkJJWndzQWc1V2N4MzJXY3hVUzVsZWhqemFZUzRrWVV0YjJB?oc=5"
+    },
+    {
+     "t": "Vote on 2027 City Budget Highlights Wednesday’s Council Meeting",
+     "s": "Rye Record",
+     "d": "2026-12-14T19:22Z",
+     "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPM0FsREQwRmFCSW54MGZPZlNuNzVoVlYtX2VBS1ZOa0p1MmRoMF85TUhxb2dTWUhEOG5hQ05CNDUyaEU3TGRTOE80UDJ1RnhDeEhzNGt2bGRkQzJNQ0h4OHE1VTlzTUJmYVRRbm96eGxXSXNNVTRBQzkxY1lUM0YxSFlGWW5INUdlV1pRU1J3?oc=5"
+    },
+    {
+     "t": "Pueblo City Council to vote on Project Falcon",
+     "s": "Yahoo",
+     "d": "2026-12-14T23:09Z",
+     "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNi1sVXNUelpIQ24yN3EwRnZsYnZicHF0djBhNVIxVnB6ZzZ6aGx4N2hTcjd5dlBCekJTYXlJTWNJZUdiR3VkQndXX2s5QTZjNmhQVHBYTmcwdVFLR0lVXzJnLUFaRElsOUxuVVJ5SDJjc1g2OEhyWDRnTVhWOGxMVllWU2hrWW1KUHlBWlVtSWx0a1NLX2ww?oc=5"
+    }
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
+  },
+  {
+   "outlets": 6,
+   "items": [
+    {
+     "t": "Rajasthan becomes fifth state to pass UCC Bill; Congress walks out amid stormy Assembly debate",
+     "s": "The Times of India",
+     "d": "2026-12-14T09:14Z",
+     "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQXoxZk1lWEhRejRTaHozSnk4MjFuc0paMWFRNGNhNUFfN1B5RncwWUc1eVJabTg5a01TaTFfTnRzM3k0N2lqTEJJcVRFLXM0VXVEdEFsSFdhSTVZVlN5MHByR19STFh0dXNjVExFRHhuamhld1pNX25GWWhtQ1VGRXB5VlA5S1pMUGJSeFl4UUQ2QVliWFREMW56WmdjV3pOYzZMTHRSMlRJUmJuRGR1a1ZOQ2xuQS1QNWpGMERvbTNwc2lWZXdVWGY4SkN5N3RnUDZzcF8tejJwVE9XQmo1QWIweUJNa1NJcUdyaWR6emlDMGc?oc=5"
+    },
+    {
+     "t": "Rajasthan Assembly passes UCC Bill, becomes fifth state to adopt legislation",
+     "s": "DD News",
+     "d": "2026-12-14T10:45Z",
+     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaGh0aUlHWWd4Qzh2eTloWGR4MkdkWHc3eHJsclpGX1QxbFY0d0R5Z2tYSks0UzNGaXNOZTdMUURxcEpYc29TSElLVnVWekZJX2RYQmQtUzVEc1VwczBYUHhVaVdHOVFwTXZTNG0tQkpiakhock8zMWxOYkRJWFNCbzlJbnRoV1VrNWcxZjVWazRBek04eV9NQXBTbk1SM0VVTHJ3?oc=5"
+    },
+    {
+     "t": "Rajasthan Becomes Fifth State To Pass Uniform Civil Code Bill, Assembly Clears Legislation Amid Congress Boycott",
+     "s": "Swarajya",
+     "d": "2026-12-14T11:17Z",
+     "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVlZiM21Bd1FndUQ3NmhKQlVYazVNWXdTWGNndFVFYTlWa3RLYTJrbkpSX2FhdHFwSjhraWdTVENVcDl0NkRuRHllc1RGTjhhbnV0YVBaTHZRcUlqVTkzQm4yUkUtMlY4cjJzeDRqYzZtcWVteDFwdEVNQmRtZ3RoZXp0YnNpcDdRWWhLSUtIVnViLVlQa2VXMXNJWjZ5bk1lQl9oN0pVS3JXZmQtSFFXTHBLVldoLTZnQzN4VHRpdXRsUjU4VnRzNVprVnNIVWRRYzZuLThHY0RNZ9IB6gFBVV95cUxOZEpUMEtqYk9EU1g2S284SWtwOXpLdXYwd2g5VktMWWpDeW4wa01jcDdaVmZTVm8xYXlSOGlaQ3hqZFZRbWYyc1NYRUpMMmtPN2paMFg5Zm9iVUtyb1RDT040c2lmVDJCUkdWT090dmxTUHJ3cEtJV0s2QUpZUmxYbWM1ampkS0pCR29VWV9GSUJabFZTdU4yOTZENDlVd3BrX1pJU1BTQlBZTk9KQ1ZuNmZpWnRGbDVaT01haE1IMU5SMm96RFJrZ0hnbnFBSXB1TFBJOHA3ZGxaMU1Lc0MwUHFHZWRMeUphVnc?oc=5"
+    },
+    {
+     "t": "Rajasthan Assembly passes Uniform Civil Code Bill; becomes fifth state to adopt legislation",
+     "s": "ANI News",
+     "d": "2026-12-14T09:24Z",
+     "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMmZQQ2FwMlN3RklLUDQxY0VkM1dSSGttMWNtTEhwWWtNMTJZOFFQLS1tQzhqU0RfT21ncm9RamdYQmwwOHM5eHhYQ2t4cmM1RHh1UEQwZUxaU0FoNTVQNlhVajhpNU1KU095MW44eG82c192NUg0dzRwaHQ2SS1XS3hxQ3VXQk00VzJWQVM5czFVSzhweFFjbUU2UnAyWVROaktjdmVpWmRJMnd5NGx1OGlJMlY4VjlaRGRsRGF0NEtYMHRpQ2xfWHNqdktIRzhLcjlGWDlodU9YejhPNE9CUjB0MmJqclFPZlFN?oc=5"
+    },
+    {
+     "t": "Rajasthan Assembly passes Uniform Civil Code Bill; becomes fifth state to adopt legislation",
+     "s": "First India",
+     "d": "2026-12-14T10:34Z",
+     "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNElRT21VdWF2bjNGb21hd0Rac1N3eHFfN0NSZXNxbkZzOTZXZUdJME03N2ZMVXpDei14OWNFb2hLRDJpRV96NVRteWtZVlROaEZBeTVTSjVLdmo4VmQ5VjQxcXl5OEs2R1BadU5WbHEwX0h5MS1DelJzVmlfbzAzTGEyZW9XUVFLTTJCVTNNcXpOV1poVTJwYm5lSlVYU3VKb1lfX0tfcG5KZzNvaUNzdHdGb2NSanQ4eURyUGFzWW5saXBGVzQyRU1vQXViRjVJZGV3QjdZTGI?oc=5"
+    }
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
+  },
+  {
+   "outlets": 6,
+   "items": [
+    {
+     "t": "California Supreme Court presses lawyers on governor’s bid to commute hundreds of death sentences",
+     "s": "Orange County Register",
+     "d": "2026-12-14T23:11Z",
+     "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4ZExDamZHUEh3MmtXMlowZnNGTERhRnB5M3hYVnhwbjJlNVlSeTBCN0NfWWlNcUo0V0ZObHBxSWlncWRlejctNFdEUkhISUlzZ0o1bFZRdndXV2ltWk1MeHg5ellqODdZaEd2anRham0?oc=5"
+    },
+    {
+     "t": "California Supreme Court indicates governor is 1 vote short in bid to commute death sentences",
+     "s": "Idaho State Journal",
+     "d": "2026-12-15T02:46Z",
+     "u": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNbXpEa3JyRVE0TVZxc0d2NTdBVFFhc0NhODFSZEp2TEE3WmdYUG40N1ZYdEhZWTJTWWVIczhjWkhSVVJ0MC1pMUk1c0l6ZkNSbmM4UThZcEl0Y2JwX2M4Y0laYmVJM0JGRFlzeVpTVmY5ZjJZMlhsYWRHNHV1YWdGUWpMaldWandSNmdYYmJsWk5DTjZjVDVkRldGVXBVT005STVMd2Y4MEU2Ry10UzJWT29VY2p6Sl9aREZSMENnRWFabUtwSi1NWWZ4ODd0WGQwcW1Ld1ZwTzBGZlFCa0s1ckx6YkxFXzQyb25VeEdTRDlJTk4tSEVXRmp3c3lfd3R2SUxCSVd5U1YtamhuRHJ6S1daeDhRdk1qb2c?oc=5"
+    },
+    {
+     "t": "California’s Supreme Court presses lawyers on governor’s move to commute hundreds of death sentences",
+     "s": "KWKT - FOX 44",
+     "d": "2026-12-14T20:51Z",
+     "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbHVoaUZ1NWExVllJbzVDYXZuLUJWMHEzWnNWYXd0eklvRjN3YVFjNEo0VGM2bzNfS2tBYkFiWlJLMk9kVng5T0ZubktGbEJ6VEs0Yi1LRURCeTFKclowSHFNNVluYUQzSnNfQ3BlRzNBYTFPVEg3UGFOaVRINUI3YVFhWVlhdzNfcThrcTFuT2NUbkxzOU5Ob25IU3A0aHdKRXVub29nQTVNaEpXeU83RzhDd2pFdkVLYjdSUHRrWlpuMUdyVlZwMTd0cnpKTWRBemliV0dXbjhTQdIB3wFBVV95cUxPNk5HQllQb3ppZ3ZfRkN3by1lMm95RHNPaDZIaHVJaTk2U19EWFBwRC1ONFhXU3ZNZXh4LVViakdFVU9aQUljOGpJRUVVTlpoVmx0Q2Q3czN5QmxUZGZ1TlUtcmt5MGJ1UGNhd3hlbmdWUjJncnBMXzZxV1oxaGNBb2RzeWQtZm9XNGttc3RSV3p0eUZ0Tl9sOXZxNVdFd2NuT3Y0cUR1NkNsNzNMRnQ2al9BanI4RXFsZXBjbUtpV2IyTHZkS0pJRVlyZnh3bVZrc2hMNUpPQjVKN1ZQNktZ?oc=5"
+    },
+    {
+     "t": "California Supreme Court presses lawyers on governor’s bid to commute hundreds of death sentences",
+     "s": "Mainline Media News",
+     "d": "2026-12-14T23:23Z",
+     "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5keFowdUVseGNEX19UYXFEZENxcFdZUDBfYXU1T0FQQkYwMy1MdWxZNGcyZl9iaGpZaEljdVlhaEFLcGdjN1dkdzltOUpZd19sdzZVX2lnWXVObTZUMFl4MFVfcFN5ZG1aRE9rOEpxTlk5bEJLZVRLTDdB?oc=5"
+    },
+    {
+     "t": "California's Supreme Court to weigh governor's move to change hundreds of death sentences",
+     "s": "Messenger-Inquirer",
+     "d": "2026-12-14T17:57Z",
+     "u": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOdFZSbkJtLUh1cTY0YklhRXNyd3dHaWRtb0VkN19aM3hyU29RbXpqYjJhZUxNaVQ5YTVSNXUtOVV1U1BiX3pmdDdPSUFzRUFIOEtsWHdMbzhzcXhSNEM0dVdjVVhVdlR1YjZlNlNLM2ttVG51VmltYkVYWlZzMWlhT1BFVTdWckR5c3F0YmthaEpKeHdMdTBuTXFnY2JLLVRxUEFIcGh0ZUJ0Wm1obTFwdzZUTUNWOEdBSlBDWUdlSDNpWnF0bHg5NE5CSHBoVmg4T0VkMUlCRmwyLUsxZHdTNElHamZBaGx0ZTZYZFpIQl9ZbXpyTTYxYTEwd0FNRUtoX0ZmVjhXOExsTzFTa0pDTlpRUlNIWGJxMlJvMw?oc=5"
+    }
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
+  },
+  {
+   "outlets": 5,
+   "items": [
+    {
+     "t": "Congress moves toward first farm bill since 2018, delaying SNAP cuts and expanding cheaper fuel options",
+     "s": "Scripps News",
+     "d": "2026-12-14T22:06Z",
+     "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTFdfT3Z6aVJJUlhDcVhWeXNOTmdGUWJnaTkwaGRuZGZiTGU5NUNKMldsZmFKcHJ2c0N6ajF2T0EyZ3dzT2wzSXZmcUFYRnlPcWtJMkt1NWtNNk1CT2FCZDlGaGhIR2g1ckRVTmJZU1lKSmRqTXFnVzVyY3c2ODhNcjRLVEk2MjEwampwbHFFR1VDbDA2SW0zekJ3YS1peEsyeTMzTHFZZlJ2UFljVGJPNWF6RVRTU3JIYTVaOHhVa2Z1V2p0REFiNDlMOG1PTElGQ0RZTlc2N2FGUWRzMmc4R0RR?oc=5"
+    },
+    {
+     "t": "Congress moves toward first farm bill since 2018, delaying SNAP cuts and expanding cheaper fuel options",
+     "s": "NBC26",
+     "d": "2026-12-14T21:12Z",
+     "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTVZNTnRNQ1FpdlVHSklNZV9rekE4Rkl0NUFoeklwM1VoVkJkM3Nqc1N0elVzQlZmZEFXX213UTVtV09TLUQxLUJNVWE3Z1VVWk5FRHJDV2JxT2w3TmN4Q085NGgwUEtJLTFMSGx6a1l0SktoZFl6VV83Q3BoSXpsTE5PWHZ5cm1EdGlYd3pla2Z1THNQek1nTGNodXNuUVJFemRLaTlmeU5uQkpRNWNlTWd5UXpRR1p2NGtFSTdjTnRrQ0xkTGpEUWtzVU9ZTU9JN2VIb29ldEludw?oc=5"
+    },
+    {
+     "t": "Congress moves toward first farm bill since 2018, delaying SNAP cuts and expanding cheaper fuel options",
+     "s": "Denver7",
+     "d": "2026-12-14T21:12Z",
+     "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPM2k3eFJfbVVHR3BTOG1HRU9QZGRIdEZ6MzFVMVRkb3pBR1I2djF2M0RCa1NIT005R2dwbnowUUoxRFNhTDFxNG5TUTRLS3cyYXBLNVdoT2dkSHFONnV6UDM2aEgxa2tnNFZTWTFTX1NFaG9oNzNJbDlvY2hMSmdtZEFmdkVzRXVfaWdhSlN6ZmJZbnFvMjREVHNEdndralE0SE5zcWh4dHVDN3FuQm1ReUtlN1J5UzBMT3Zoc25iMll6eWFPa2ZCTFRPQzdvQnd4VGdWcVhXOWc0Rm9O?oc=5"
+    },
+    {
+     "t": "Congress moves toward first farm bill since 2018, delaying SNAP cuts and expanding cheaper fuel options",
+     "s": "WCPO 9 News",
+     "d": "2026-12-14T21:11Z",
+     "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVVAwWTRaUnVaNXpRTEVPNTJFLVVnLThSdkhTOW9ZREFDNFFPZ25TVUN4aW01RG9TVU1WSjdUUFhjdEE5ZnA3bW9LNFRXb0ZZNlRwWjBLTTNUOUFyS1R3M1I2cndoTkp2VnozakhFVkZyS2hpbzVqRDhXRFUxaDJEUkFHeTZOYXdSMDZWMUluMUNVZjVuZVhrbTk0MDdwMGRqeE1aVEJuVE1uRFE2V1NJb2xlaVRvQWxvVjRrZU8tVE5DMmtwZnpxdkFzeVNQVDFQM1BEcXVHMnI?oc=5"
+    },
+    {
+     "t": "Senate advances farm bill that delays SNAP cuts",
+     "s": "The Hill",
+     "d": "2026-12-14T23:38Z",
+     "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaUZvVGJ1VHQyXzFSUjhCSGN4bkZpQTlkNkVyZk53VDRKakNpcEFuWGZmLUNBN2RiQ0xVcHpXWjFva3pGTUxyMWJBaVhBWkVsOVlnWlNRUThSQ1AwaVY4THhjMVBOanI4b21Bd0VPalpjdVlRcE1wSlN5WWt2aTZhd3RkeUlTYmZyRThIaDdNSHdvYWVEcU400gGcAUFVX3lxTE93Qm0yQmdhdU5QMG1yNjFiQnB1M3JpUnRwemVOZjhidlpGYWp4WThXWWtuRnRrVldxU0g4bWdvVHBaVktSWTBXS3FyZzRld3dBMWo0dTM3RlJsSm5vQWUwVjNPRXFfLUszRDR6T1BiYkdoQVlHU1JmZ3NtS2hBNHVKTzcycWFrWVh4VWktaExuTnVPRUNiajM2Z21LcA?oc=5"
+    }
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
+  },
+  {
+   "outlets": 4,
+   "items": [
+    {
+     "t": "Panola County supervisors vote down data center moratorium request",
+     "s": "Action News 5",
+     "d": "2026-12-15T01:34Z",
+     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRDlfMjZhWko4WEdyYzh6enNWVDlwbG4wdWU0NWd6Tk5sa3lrVGR5RzA4WDE1NWpDbld0SG9zLVZWSV9mdzJvSU15YUt0b1AtbHFhWVFiTGd0TFBtdGlvZTFFS1BwWnYtcnNRVThWajZmUTEwZ3VmbVJuSFhpZ2lzX3h5YXBfdm4zckxjUUxLNW1rZVQ2OWc0TnpIVkczMFEyMmR2aGpMNE4wd9IBvgFBVV95cUxQb3Q5RGliQ0NEX09uM3ZJcHAzUlp3Qkl6WDNoQkJreWdHS1FINS1iZDVjSzBiNENrazJOWTN0THRvTFhMTW94NHFEZzZlTFVicnlCMVgxUDNveG5zU3FVRVBaVzVDei1tU1N6c05QR2JJa0xVRF9IMVNGaUNDUzh6azJBRVlCaERibXdhMjFMTXhPQ0FXWVN4YUptcnZ2Rnh4TV9SM1V5TE5SRTh5YzZtU2JGYmZUWHl2eXlIbG5B?oc=5"
+    },
+    {
+     "t": "Botetourt supervisors to vote on appeal, hearing for new Google data center agreement",
+     "s": "Roanoke Times",
+     "d": "2026-12-14T22:45Z",
+     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSFBGWmNvSnYtaHFYRWI0RV9wTDFlWkp0RFNhWXYxS1lKSDRlcEw4RVk0a1MybUJpVXdjVTVabTFyTmFXeV8zeUVTS0NGOUtuaWtsekQtclBiRlNTUGtrN01jNEZleldjTnhrcHVLbVMxYXRzc2VHSE51NmczV08xQ1BrbGpSLWs3dDFsZ2ZCWlp3MmZqQ3RRZm53b2ZoYzBtdThV?oc=5"
+    },
+    {
+     "t": "County Commission advances proposed data center development moratorium",
+     "s": "localmemphis.com",
+     "d": "2026-12-14T23:51Z",
+     "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNc21JcnVBcW93bl90YUY2Uk1tenFIdUxCbVR5endGMkNDalhRY0drajhkYmd0di1mazI3d1RPMEl5Qk1wMWgwMXprcGU1UE1KRVRkWlp1eWYwRXVoSjQ5QWNMLWh3TVAyMFMwUm5Icmh0dk1iZzAyd1cxMlJLVTZkcFU2NkVibTRRMUlLS1JqWHFOVFVsLVVqUUh2bWhCWUNXR0NQWjVrY2NYM2UzYXNwQ0JiMWhQSFRDQVU0emJsUVZZY3BJMXRtcVMwWS1kRTlQZk5uY2E1Rkg2SmZ4dlN1VlBicDNuTU1hYjc2cEtVdlA?oc=5"
+    },
+    {
+     "t": "Shelby County Commission gets close to passing data center moratorium",
+     "s": "The Commercial Appeal",
+     "d": "2026-12-15T00:36Z",
+     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeGxPVmw3ZlBiWjlKR1FBUjFnQUIyQm1BSnFOZXI4MnV2a3lwMG5CX1Y5VENDejQzUXdsWkVwUmROY2toN3MwTzNGR2FLWkxhbDZiUXBjek5hT2xqVU9CYnpLXzFkV19aUExSNGpzYWZub2FUNnM0Z01mS0dQX3pqRXZZcEVzV3Y3elhLZm9nS3BqczlJVktqeFFmUmJDZkhZR3oyQzFQbDlYaHN5NHdsUG9Gd3EwRVdjS215NGsyVUo?oc=5"
+    }
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
+  },
+  {
+   "outlets": 4,
+   "items": [
+    {
+     "t": "House passes healthcare package, sending it to Senate",
+     "s": "The Hill",
+     "d": "2026-12-15T00:14Z",
+     "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSnd2dW53VkYtd3lJdkdSOWxXMzBSajE0cVdaLU56ODlwUGxJN1UyQzVXRDJ4SkNqblBzb0dxMmFNOURBSi1OVUdmN2prN201cFJPemVsVlFORHBtcGNWUG51TXp4T213bE5seWJlVVpVc2dpSVpkWW15RzZNWEVBOUp0eHdDX2PSAYwBQVVfeXFMTWRMWlo1V2JaRGFXSHF5RkRXZzBtUmQ5YTdmd0swZmh1c1NpNFgwX3QyYjdJS3RPMVdwUjJHNzFCekp3djZtQnh0LVJpRVFLanZCMkdoS3ZKcXg5bUJMLUtNZ296UTNiU2Z2aUczbTRra2Z2RGQ0ZnRobFJxeUpCcEdNbzNHbHAyM2tRN1g?oc=5"
+    },
+    {
+     "t": "US House Passes Chinese Car Ban Until 2042 As Senate Fight Looms",
+     "s": "Motor1.com",
+     "d": "2026-12-14T21:14Z",
+     "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ORER0Mk9BMnlfX3dqcWVmNEowclBWa0IwOFFSR2FBZTVZM29Rd0RWd19CczY0V0p2aEc0eS13ZTAyUF82SzBiWUp4UkRjVmxOd2RkeE1yc3RYWXpVOXpXUEc3c3NTMmJQQjktcDJ2aw?oc=5"
+    },
+    {
+     "t": "House passes healthcare package, sending it to Senate",
+     "s": "AOL.com",
+     "d": "2026-12-15T00:34Z",
+     "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQ0UzMEJxNFRzSElqakJ2RDRjSkdra1kxZkp1QVFTZjZ6S0ZrRVJjb1VzLXpTNnV6Z0JtTjh1Nlg0SlU2Qm1jTDFfYWxBb0JGUTZGa0Q1dE9KMjhrVmt2RGpfaFNyazdFZzdrdjVaYlRibmJ0bHJoTjFtdng4amw4a1RXWjh5OEVMSXZn?oc=5"
+    },
+    {
+     "t": "Farm Bill passes the House, now heads to Senate",
+     "s": "Wynne Progress",
+     "d": "2026-12-14T15:37Z",
+     "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNDdBWGFFQ0ZucW5BYmtjRUxlRjg5ckVhSFlWRGdNYk5xUHlrV1FndnVvV0dHcWxPamVQUEVnVnJiRjVUMUtsbXM3R0p5dWMxWWJod2ZEaXNZLV9aeXlDTkxZdU12aURDX2txd2t1djJGODVQLURmcDRibHNNbHB4T1J3?oc=5"
+    }
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
+  },
+  {
+   "outlets": 4,
+   "items": [
+    {
+     "t": "House passes health care package that includes Fedorchak bills on rural hospitals and infant formula",
+     "s": "Valley News Live",
+     "d": "2026-12-15T00:47Z",
+     "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTUZaeS1CREVJVTlYWlRLVlZfcXFjNXZzQU1SWEFTMXVKRXZyMVUzWFJyNk1GaGZERVhnWEdLaHFUWlV0TWtRdC1zQ2lnaVo2dENxVTRaQUIzMHgzOHJQX1dvVEZrU0tLbmV0UHlCbEJ0TzJtVlU3ZWxmREdHWnJyZ1QyeXlQN0hGOUwxUGxaTktHdllVWGJ0LTMwNTVXaXptcXkyNWpneTR2aHRUaHRHUk9XQ3RMMzl0SXJBTGlpeWRIOVBQa3JHcUVYeFo5TkExaHc?oc=5"
+    },
+    {
+     "t": "U.S. House passes bipartisan bill boosting Medicare, community health care",
+     "s": "The Center Square",
+     "d": "2026-12-15T00:15Z",
+     "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQazlpTnVCZWllenpiNXVnMnVVQ191eHM4MzlKQUhOZ0FRNWsxXzFHOGdYSmtWdjJSZHFyV0RScjhZamNFdVRvX3FFU2JKRklNeTJ2UkYyNWFVY3JjV0NNOVVHdkR2aFV0VnFXUHhtRnpQU1pjaUl6djllX0hVTFA5WXJoMERWdnE3VGxYd0RSX2dBaDhY0gGaAUFVX3lxTFA2bldNcHdEOU10eWFhWWpjSFpkYldscVhPT1cyUFV0d0N1cVpvLWxSTkExLUI4Vl9xN01LTmU3VG12Wm5sb1VtMUNDVU9Xa0xtRVpibTVCT3ZmVjQ1VzFYQkg1cDhIV3pBWkFONG9MSE9MbUYxVmVmUEViLWU4N0VQQ2Nmdmp4SzdyUFVBd2x3R2UyZEJYX3VOUEE?oc=5"
+    },
+    {
+     "t": "House passes health care package benefiting rural North Dakota hospitals",
+     "s": "WDAY Radio",
+     "d": "2026-12-15T00:08Z",
+     "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU0d2SEJmNEFpYXRaUlRZbUZmXzZWR0VLd25sV0xCdnA3OVNSeEdxT0VKS0hFb2gtOG1rMXNOQXNEZ2c1U2FVUEkxREUwVkVzOE9LLWF3N3Z4Wm9mQmY5dFNpdnVqSm53d3VpYlk2OWdUNFFRRGZZc2RfbmFQUEhjX0huLXJYWXVjUnpLa20xVnNnSG0xcmI3b2pPS2RkanpVZzBOVmFJSGFRcFlWNzh0bzhYMEJjRm5lRXRra3B3?oc=5"
+    },
+    {
+     "t": "U.S. House passes health package targeting costs and hidden prices",
+     "s": "Traders Union",
+     "d": "2026-12-15T02:17Z",
+     "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ1dCRjdNNnFVR1RTSTZ3T2VaU29lZzF3M2tDVE95VWtISk52T2loZGx6NGk4QkZRUEREdnVXOUhJRmpUajhVQklkbDFGamhlRzVFWTBLT2xzUUhoUGFEeDZLNUpSbERYNlR1TV91WXdDUFNhT1NqRk8zUU5yZHp1R2FRU0VzOEhGOGxrMmtvYkJWNXotd2JN?oc=5"
+    }
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
+  },
+  {
+   "outlets": 4,
+   "items": [
+    {
+     "t": "Trump signs stopgap spending bill, averting a U.S. government shutdown",
+     "s": "Quartz",
+     "d": "2026-12-14T12:16Z",
+     "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9EZ3FYMkxBYXpfQ1Y0TW54X2lUandzRGlNRlhQOTlvTy1UVVQ3RVB5UjNXcFcwWW1oT0ZFdmk2VGxjNFp4NE5kN2xOb2h5cEZ2MHJGQVRRLV9OYm1WUU44S3hRMGpyTW8waXdQSDM2SjdfY1lFR0IyVWhn?oc=5"
+    },
+    {
+     "t": "Government shutdown: Short-term spending bill vote expected today",
+     "s": "Boston 25 News",
+     "d": "2026-12-15T00:24Z",
+     "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOXBHQjF0NWRxcldpTUxVQ0o1aWFmREVRTWdQSE5XRUltS1Vua0hQQlJaYTNVZXFvQ3FjT000LWYzb1pWRVptRk9OMGIwN210N1NzWmhOczY1dVRoenlJQVI5cU5MS2JPY1hyR3BBMFFLMjBqeXpoZno5WWRhYTFRNEhFemhjTndwWmU0MW8wU1VHOUo1TjR2MGxUTkNoTzQ5YUJQUzEyb3diTHZTVFlIbW1wMzZiaXJWQ3VTZ2NXTGhyRkhFZHhScjVhMjJqN2FlYkE?oc=5"
+    },
+    {
+     "t": "‘No shutdown’: Trump signs funding bill to keep government open",
+     "s": "ABC Columbia",
+     "d": "2026-12-14T20:09Z",
+     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOem0xb0RkLTVfMUdfSTJPTjBJMk9UM2xsZ3BZVFhvejRRcUZDdTRLNXZZei1lQTlESjJ2cld4Rkd0V19qRTdEcjQ5LWE0R05TWWloWnZwNzVNMjJVZFBVQzl5OFViR0UtLXdRbHQwdlloN0U0MHFSM1pMamtFaWZNdGxmbHB3V1NOZ3FLdnNEbV84NDQ2ZjkyRzN1OTluQ0I5dVE?oc=5"
+    },
+    {
+     "t": "US Senate approves spending deal, averting federal government shutdown",
+     "s": "The Business Standard",
+     "d": "2026-12-14T13:01Z",
+     "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQXlObkloUnNwWjZDNEYyYm13TEtWQkhJZWNkRFJ3dDVVUGlFZWtpWjZycmpuendENkJJb0Q5Wm9sYlZoQVFHSmRtNXhhWTVBcVZ6a0tEclE2UDVSNmVSMkJuTFRMVWlESlZJWGhMTEJXTXdrYUFTMkNmbERsRDhaTGd0NmwxSkE3bzRodGZMMG4tUHFVYzd6ZGhCZVBHekthOG5icW9lS0VyT3lZeHlHbTFtREQ4a2preXVWdA?oc=5"
+    }
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
+  },
+  {
+   "outlets": 3,
+   "items": [
+    {
+     "t": "North Little Rock City Council approves 3.5% raises for elected officials, including retiring Robinson",
+     "s": "The Arkansas Democrat-Gazette",
+     "d": "2026-12-15T03:10Z",
+     "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdXBwb2RrV1d0c29nSExLOHRRdTJEeGh5N0xfRkw5Z2VqdF96Q1YyRTlJQXdOVTF6NzRmMXhYRkhESGdQZHhvMXU3T0Q5WWJOWlFEWlEyMGNLcWx3SFp0dU9NekZHN2Yyd0RfMDJrd0g1clE5ZzdPeHhqVkRyZUVPaEFBVnhGR0lZSVZUQnJNVTE4cF84dkdwOEwzOHhydWc?oc=5"
+    },
+    {
+     "t": "Moorhead City Council approves 2027 budget, tax hike and council pay raises",
+     "s": "The Mighty 790 KFGO",
+     "d": "2026-12-15T03:21Z",
+     "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPclFTR2tFUGJYamdJTDFOaEY4TXNNcVpHWUlIanpTekQ1SzZJWnpmcWFrQXg0bS1lQjV1WG1Va1ZzVXB0cC1nN0lydDB6cmtfSjdSYWVpcUhyT3dVNk5RckFOZVF4MG9YR0g5aWUtd2d0eW5LUE9kUkFETGVrd2F0Y291by1wU3JTYmIzTVcyX3VnMERNSklacjk0akJfU1IxWERlVlZB?oc=5"
+    },
+    {
+     "t": "Anderson elected to Shreveport City Council",
+     "s": "The Black Chronicle",
+     "d": "2026-12-14T05:45Z",
+     "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONUd3TkVYRXBKVVVrb09HNTA0LTY3ZW5QbWN6cm9MQ1VFWjBlc2p3NUpwLWJvTFppbkxjX3VBb3B1RHA5YmRGT3ZPRXRCQzFRRldRS19mSHRoQ3J3d1Yyb3lGMXlWYXV0OUg2ZkloRFhEOE5EeWJHZmRJMlZqWVRIcXdR?oc=5"
+    }
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
+  },
+  {
+   "outlets": 3,
+   "items": [
+    {
+     "t": "Cheyenne construction site, data center rule changes up for final city council vote tonight",
+     "s": "Cap City News",
+     "d": "2026-12-14T21:16Z",
+     "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYTdHb3FIam1rYS1xaHpBYnlaTk9OSDQ1OFFsU09kblpiN3F6XzlCNnRLakdzSWloSF9NM1Z3RXFHbG52ekRSbmNzek9qUHF3OVc3aWtlc3VheGd6X2JPZmdBY2Y0LTJvdmFmTFo2YnlNMkFyT1NOT1hTMG0tcUY5TlY4Z0JqdmpiQzFTRXA3aGJYcVF0dUFxbFZBU0J4UGRVcWlfSGsyU2NxR3g2UnF3ZHVYYlZoTURSNDlJcWxFbWtSRG5OOGJtc0lDcGQtaWUteWs2Zg?oc=5"
+    },
+    {
+     "t": "Harrisburg City Council to hold final vote on next year's budget",
+     "s": "WGAL",
+     "d": "2026-12-14T23:37Z",
+     "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNN2JlRVJhSm5IT3U4TjREOUJLSzBnQ1VGejJTLVdTVldXemdQc1pCRmtIbGMxWDgyTnBjN0tTRWdOYVdCSF80YXhBTy1RQkwzWXlGVHFLMFNmWWVYQWZtaWFpMGZMQmN3allucmI4QnBDaFN3eGVvUmtNeE5LbDBrUkFad0g1SnYzSVBMbA?oc=5"
+    },
+    {
+     "t": "City Council Has an Empty Seat Again. What Changes?",
+     "s": "westsidecurrent.com",
+     "d": "2026-12-14T10:00Z",
+     "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZkpNRlBuWWpQN1ZCaU9KUktuaC1UTWxjTkFZV1JaSEQzT0FIOUxMaXJkZXFzc0RUZUh2aVdyX2xCR01TTEJFX29rNHV2dlQ3aWdGWmw5d2NNSzlfZ3hUeVRnRHZQSWI3eHVXLVkwRE9wenNGSXpUTkRsTkkxSG1HeTFqa1dxQmtsWmNHQkJHNGFNdm9iXzdPU18zX2dCUklWMGJrX21ITUtEMm1iNG1tUjA0VFB5MGdJYjZhMTZMcFoxb2VvWFlrOFg4R1JiY24yNjhsYTFHdDIzOUpKbWdQVQ?oc=5"
+    }
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
+  },
+  {
+   "outlets": 3,
+   "items": [
+    {
+     "t": "Harrisburg City Council overrides Mayor Williams’ veto of dirt bike, ATV ordinance",
+     "s": "ABC27",
+     "d": "2026-12-14T21:08Z",
+     "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYVM0UFZnWnpLcDJFaFgxVWtvT3dWOXpIUF9kYkhLNmtBblVxVG15bmVZR3NObEtDWGFrclFVZWRLWlRVQUdEajQyTXc3R2JSZzhhZDBSNVF6cGhhN1dEengydk4tVkpMY2psSFJTejhSdHlDbXd3S3JwZm9wQzEzNVJzQ1ZVbVdKM29aMUNEQjlrVURZRTMtSExKdjQ3Y1U5NFUxaU9kTGRPVzBGOWVIQlJsZ2J3TGt0QkcyUTNXRjFKUWhfYjNHaXdGTklQVDU0dkdR0gHYAUFVX3lxTFAxOWk3WjJpMFpOSkJ0SWw3R0ltSElsNlhjSzhNV09nMWNaX2d5MEFKZFpuRWdUUGNIWDEzZlJBVGdpeXVuM01iQnZDQ2k3QnR5RlF2cmJsMVUxcndjdU5mVE1uRUlydFpzczFHWVJ5c05XMF9kcXFKREZCUUg0TS1QSnJsZ1ZHalhWZzRRWnprQ2tKTm43dDVIbnNsbHE5dkxSeXB5TFVfVFJJekt5X1NiTDB3UkkzQWR4U1g2WGRRWktuNFh5d0U4Sm5wOWlBSl9tTkpTczZreg?oc=5"
+    },
+    {
+     "t": "Harrisburg City Council to vote on overriding Mayor Williams’ veto of dirt bike, ATV ordinance",
+     "s": "Yahoo",
+     "d": "2026-12-14T21:08Z",
+     "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdGVVX05TUEIzWTJITlhJTmVMZGw5MWM4OVZYZlY2ak03elN4b3NnUkR6R3dhMTFnMG9lY3AxYVF3UjRXdVpqdWtZRnlEa2RwX2JBZGo0ZEhfNjNwYjlLSlR6OW0ySVZuSjd1YVE2ZFNaYVJxSVRac3RJU0M5bFM5VUhvZ1Uxdm1EU2xjMDFMbThYWElXT0FZbDJxc2FVVmV3?oc=5"
+    },
+    {
+     "t": "Harrisburg City Council to vote on overriding Mayor Williams' veto of dirt bike, ATV ordinance",
+     "s": "28/22 News",
+     "d": "2026-12-14T22:08Z",
+     "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVng4ejhPS3RmTFZSRjZyZkdHUGNkMTdkMFppdUtIQ2VNTXV3OVo1c0NRbHN1Y1NmcW1Mb05rd2x4WlZQZGtNc1IxbFpCMFpWNHN3eTA4SDZVWkQ0V0xUd3ZvejA0c2NZWnpTSG05TkV1QU9Qbl9Ua2tsSHBJbTBDQXlnY19XZEF4dlpKOWdSQ0tjbGdMTmVWTzFTc3lBVS1qRm9NMlVNUzI0QzhGRVFJU2ZDS0Fqa2ZpRjJVNVBPcjJrVnBrX3RxVmdsbmhvUQ?oc=5"
+    }
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
+  },
+  {
+   "outlets": 3,
+   "items": [
+    {
+     "t": "Georgia Mayor Escorted From City Council Meeting Faces 11 Charges",
+     "s": "The Daily Signal",
+     "d": "2026-12-15T00:08Z",
+     "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHOHpUbW1zbE90OTdxS2hxSHg1RzJLS01uSmtZd08wUmM5RHFUU3lNb2R0VlJfOFY1LWhPWXJ6cE5Bb2ZzMGxHNDN3Z2ZKaGZjb0tZeGtaNmpvVzliVlVjTXFoOS1hQnhyM2tJeVpUcjRiRi1jY2lF?oc=5"
+    },
+    {
+     "t": "Georgia mayor Donya Sartor escorted from meeting after refusing to give up gavel as council adopts ouster charges",
+     "s": "New York Post",
+     "d": "2026-12-14T09:03Z",
+     "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd0l2NFJ6X1RTTXE5MUpiT3c4dVRCUHd4WGd5ZlZvYXVwOUoyQy1GS0J6QWJ3eHJpYmxhWTVZcFVWVmdLWVF1STR5YnhseDd0OWhKcTlKQjRwbkdDc0ZoMGlHMzZMMzd4UFBSRE1sQXRVQVVkaWZ5VjYySTJLZmRuaGJBbVA5MDFxc2RVWUNEb0d2Y3RUN2VwZ0ctYjQ5NC1xRmNZd1dWbFdTRzRzX3N3?oc=5"
+    },
+    {
+     "t": "Georgia mayor escorted out of council meeting after refusing to surrender gavel",
+     "s": "inkl",
+     "d": "2026-12-14T10:45Z",
+     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUDIzOGg5aWhpdU1HbkNQblhoUXMzcXRuYUlJTnY3UDhkTWZjNlZxQzNlVEVRUlM3NFZ6ajFzZDVaUW91cU56dDFHOG5LRFV0ZW1DbUV1QjVERjBQRW1iOWVZbkpCcnRKbkh2Z3BqOEtJWE9ESWQ0YjI4YVdqdWlQTWFJRTVqQWJpQlk2ZDlvb1dZOS1HZ2lFcjY2LXJ3V2IxRy1ibnZPNVU?oc=5"
+    }
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
+  },
+  {
+   "outlets": 3,
+   "items": [
+    {
+     "t": "Hobart City Council rejects bid for mandatory Acknowledgement of Country",
+     "s": "ABC News & Headlines – Australian Broadcasting Corporation",
+     "d": "2026-12-14T22:07Z",
+     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQkhuUXBHODZlSEtfNGl3UkEyMXFXZnpGN043UFdqR1h5RzV4VV9hZTk5V2hzZlhBajk0ZXlWRUdDSG5vYkU5NUJYUnRYS2NQVVVJeUlvMk9QSmxfY0tRMmlaSE9YV1VCaV9UQlZqUGRUREh6YUVic3IyYlZLeUZkYUNnZXdEQXFfQ3BxeVU3N2Y3MHV0NWQyMjdMaUlxZWthNXc?oc=5"
+    },
+    {
+     "t": "Hobart council rejects mandatory country bid",
+     "s": "The Mercury",
+     "d": "2026-12-14T20:45Z",
+     "u": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNdzhTanRUcTBnMzNmNGhwVmdfZzhNRjZpcHdESHhGa09qcVlpLUN3cy0zLXJlZWNOLWZ2eE1VZ1R1VFhESlRaVXJRZFAyQkd5YzFUWUZVTFFMMDdiZGNLUlRFcWoyclQ1MkpsMGFqREJuaEltRkJyZjlNb3BuM1Q2eUFjM095alFwLTNFYXFwTlpNRG1JaGRra1Q2ZU85NWFic2U0OTBEOHoxMUtFWFEyck1qZ3BIUzkxS1JHX2ZRcVdLTDBlUmVlamJpVGZFRjU4aHc1X2hrdURhZmtBU3pvX19veTRTN2JSOE5weFV5b0o1eFhIeDFDOVZESUpEUkwwU2ZUdTlOMA?oc=5"
+    },
+    {
+     "t": "Hobart councillors reject compulsory Acknowledgement of Country at meetings",
+     "s": "Pulse Tasmania",
+     "d": "2026-12-14T09:09Z",
+     "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSUg5YWI3VTc1c0xfR0VuNEF5Q2dydUV3ZV84QWt3TFlvNGJtdnd3dU1WMGh5RXI2aTdFVzl2bkpYbjdQX25sUmdJTnVveE5rMU84M2R0aEk2RXBNNHpRdVNpR3g5YmRVTzlBcXVKWXg4UzdQY3p5UE42cU93dHhVUHhtQnZSdTRGZTdEbXlGcFc5Q0NxWkw5ZjVRRHF1b2dWLWN4M192X1Zmemozak9v?oc=5"
+    }
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
+  },
+  {
+   "outlets": 3,
+   "items": [
+    {
+     "t": "Senate passes Major Richard Star Take Care of America’s Veterans Act",
+     "s": "Military Times",
+     "d": "2026-12-14T17:54Z",
+     "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQRUExRUtDOTVSYnk5eXRJNjRoRFFCbFpPSkp5OWl4VDEwbHYyeFVZd2VYUnRLUUxUSk9nNHp2enpkd3lScGxJbTEtOVYzejNRMDNuWHdRdG82OHlrQndSRGN0R3c1SC0tcVE2b3B4YXRmYTNOM3hwVVh4anhtVXFHdE9oSzhWZE5WdUN3ZHZyeERtVzMtR0pZOXdHNXNqeW1ycDFvNWZ2ei13RlhIeGQtd0xmM1p6SF9CV213dzNsQ1M0OXF0QnhfSGE1emRQeGhuY0h5dWROTll1cjVWVE0xNnBWMldjcWtnODRFZlVn?oc=5"
+    },
+    {
+     "t": "Veterans groups urge Congress to ‘finish the job’ after Senate passes revised Take Care of America’s Veterans Act",
+     "s": "Stars and Stripes",
+     "d": "2026-12-14T16:09Z",
+     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMV9EZlRPOFA4cjA5MmlfVlM4WUV5dXN2NGJvbnlXbkxWRDVEeXliYkNtUTdHMlhtYm50VzJ4dXp5YUVONmZlcDdxNXBPZVp1LWs0UmlkWXpweTVpeW40dU1aMjNmVWNBYWhpZnVxS2piZDBzSmtQOUhrbjdodVVTN1hVRENzWERGOUNPczF6VEliZTJMNUpsdWZwN1Jadm0zSG1v?oc=5"
+    },
+    {
+     "t": "Senate Unanimously Passes Major Richard Star Act, Restoring Full Pay for Combat‑Wounded Veterans",
+     "s": "Forth.News",
+     "d": "2026-12-14T23:00Z",
+     "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DODl1bW53Tkg1RnQxNFliQnJvNVhxdTlUcE8wLXFMOFNrSWkxRFJvRGdyMzVNdWNGRVVKQ2lwUEFyNGloMzAzNFBKQTUwb3JtRjhMQVEyTThlNk11QWJJSnRB?oc=5"
+    }
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
+  },
+  {
+   "outlets": 3,
+   "items": [
+    {
+     "t": "Senate poised to pass bill to avoid shutdown before midnight Friday deadline",
+     "s": "VernonReporter",
+     "d": "2026-12-14T14:21Z",
+     "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSGd6QTFFQVBWTDhRSDczTXl0eHAxaFNPTGVZQnBfeTc3ZmxtdENmc3VrcHpwa2l1NVdTM1NUVEZ6QUdNZTZoWjBMclhnM2xqMS1rMnVmSmg0aENubWIxN2tDbTlTZVhDbzZqWW4tM3pmZEZKMU1LS1JuV2R0UENNRHFadkxSRmNkdGFITkFrNjdlYUsxdlB2VnpkQWNaV0dnd3libFBycw?oc=5"
+    },
+    {
+     "t": "Senate votes to avert government shutdown ahead of midnight deadline",
+     "s": "Local 3 News",
+     "d": "2026-12-14T17:23Z",
+     "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOT29vSnFQclFRellFVVdSUVk0VENnVDBnN25hTW9fTFBpR3RVWXJyTVpCajVpb0twQUVONzdjcXNXdzdrb2tzanZKeEFyeWJHQnNnZzFhSllkMHJXZUc2eUllY1hnT0hUemVzcmVvaDZWTGtUWGVQQ2V2Mk5fS2JvSVNZZVhGUXVrSUtfcU1JNW5QSlo0MG93NVJjTzB0R3ozTlB1eUVnQlZVTjlOYWFRemJ5cUVsQUlRUUJwNERhbFg1dmFVcks3Vm94Nm1uM1pTYTl0bnl3VDUtVlZ6S3JwZEFZc281REVROTZQczN6SS1DazlnTlE?oc=5"
+    },
+    {
+     "t": "Video Senate tees up Friday test vote on funding bill to avoid shutdown",
+     "s": "ABC News - Breaking News, Latest News and Videos",
+     "d": "2026-12-14T18:55Z",
+     "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5Yc09BTmtZdjNfV1F0VmVxUmczZlkxbWRnTC1leTZHSWxzUG5RMWs4TFNPQ0t0emhRdDVfczB5U21XTnN2dDZOLS1kenY?oc=5"
+    }
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
+  },
+  {
+   "outlets": 3,
+   "items": [
+    {
+     "t": "Rajasthan Legislative Assembly passes Uniform Civil Code Bill 2026",
+     "s": "News On AIR",
+     "d": "2026-12-14T09:53Z",
+     "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbFE3Tzl6MzdtYkdXRDJNVVhzUlNQdzJjMnhkVUVUbGVHMXNEeHJSSjNrN1NldExtQ0ZVT19jVEdSYVJUQjVfQkNuMmJnRk5GalNYcVdReFlBbzJza3ZmczZ0cWEzNWtmM0h3d2MwTlZrbEtfMDhPR21uWTN5NFhLYWJCZENjUGtJRzJMWHlISklzUVA3VFlV?oc=5"
+    },
+    {
+     "t": "Rajasthan Assembly Passes Uniform Civil Code Bill Mandating Registration Of Marriage, Live-In...",
+     "s": "Live Law",
+     "d": "2026-12-14T10:09Z",
+     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVHh5SWlELUJLNmJIR3lTeEtxYXFVWWJteVlkOGVHYmREVy1HSTR1Z3BSanFlc1habU15WVFmVnE4aWJWVFFRVHBIeG9wZ1NsbVhheVdtOHh5RWxYYk1iM1FfVWxyZUs3ZXJ0d2Jyc3g5RW15WnZONkUya0hSSW1FQmM3aWh4R2M1SnRIYkVNTC11S2ZneExPNXB1U0xBdUdLQ3NtRmFxalF6WF9o0gGsAUFVX3lxTE1UeHlJaUQtQks2YkhHeVN4S3FhcVVZYm15WWQ4ZUdiZERXLUdJNHVncFJqcWVzWFptTXlZUWZWcThpYlZUUVFUcEh4b3BnU2xtWGF5V204eHlFbFhiTWIzUV9VbHJlSzdlcnR3YnJzeDlFbXladk42RTJrSFJJbUVCYzdpaHhHYzVKdEhiRU1MLXVLZmd4TE81cHVTTEF1R0tDc21GYXFqUXpYX2g?oc=5"
+    },
+    {
+     "t": "Rajasthan Passes Uniform Civil Code Bill 2026",
+     "s": "Dainik Jagran MP CG",
+     "d": "2026-12-14T10:08Z",
+     "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNekotQ2FsVTJRYnU5RGU0T250ekI5TGtGYlE2OWVnSkw0dG1RQXZIaEpkQkNUaVJ5MC16RTcwVE1tREJkc3FMQkEtcUdUekx1ZWRDa3dsN1d3clJrQl9MRU9jTFRNSktPZlJxN09vQUE2RHRjenNCUk1IOUExUjJRYWl5dU4xbEFvUTdFMWg3T01EaXRFLVJtZmN4eGJpZjV2T3Ixc3BnX3BTRlltekJKOHk3YjZ3MkxwMjFmS2lRcUdMWDJs?oc=5"
+    }
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
+  },
+  {
+   "outlets": 3,
+   "items": [
+    {
+     "t": "Ohio governor signs abortion restrictions, vetoes concealed carry bill",
+     "s": "Heartlander News",
+     "d": "2026-12-14T18:14Z",
+     "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZEJkNWZ6Zm14QWJybjY1WWJrZDN4R0dkWURyLWVBN09fc1ZyTDBxcUhlRVhWRVVvRkhnTy1pWmM5bGZaMmpBbE9JTXE0QUdFbFAwNHVJc1lRUGViSDhiNC1uV1pQX1VJQ1JQT3BDUG1qcldMQ09ZR2wycWk5Q0VvcUhqSjhDMVNGZDZxNjVzQjJRN29fX1lnckJleGtsUUU?oc=5"
+    },
+    {
+     "t": "GOP Governor On His Way Out Slams Door Shut On Constitutional Carry Bill",
+     "s": "The Daily Caller",
+     "d": "2026-12-14T16:37Z",
+     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZE9idGowODZIa3RVOF85TjFZUzlGTVlrS0ZZRlJ4aXNmSElqckcwSEJ6Ykx2bUN0RGY2bTV2eW9vc2tmOHRObHdRZ2lDZ2p3b2lIUTNJQldVa0VZaVVRb1g0bDkxQk02aW45OGczTU1XV2RfVm03NGNVeGE5VS1PMVEyZWNEUm9DaXNmTGlhaUlITnZEcGdaOUVINF9MTnJ3UFpFNFZlOW1JX0ZH?oc=5"
+    },
+    {
+     "t": "DeWine Vetoes Ohio Freedom to Carry Act, Blocking Permitless Carry at 18",
+     "s": "AmmoLand Shooting Sports News",
+     "d": "2026-12-14T17:27Z",
+     "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9BbDRLckdpVzRuSC1sODRuMWMwM25wUXpFdkZ5T3FNMGFZcXpxelF3dkZNa0oxUExCeEFCTFM0YW5NZC1JOVZmZTNmX0h6azlaZjJRTkFreTJfNExfdGozd19nOWNsY0pYMEdOQ25ISm45NkU0TG1TNm1hTQ?oc=5"
+    }
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
+  }
+ ]
 }
