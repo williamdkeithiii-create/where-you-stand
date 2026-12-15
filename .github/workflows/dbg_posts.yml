@@ -7,7 +7,7 @@ jobs:
   t:
     runs-on: ubuntu-24.04
     timeout-minutes: 20
-    strategy: { fail-fast: false, matrix: { ref: [dbg-main-posts, dbg-leg-posts, dbg-trend-posts, dbg-c-posts, dbg-c-vw] } }
+    strategy: { fail-fast: false, matrix: { ref: [dbg-p-380ecff7, dbg-p-7060f270] } }
     steps:
       - uses: actions/checkout@v4
         with: { ref: '${{ matrix.ref }}' }
