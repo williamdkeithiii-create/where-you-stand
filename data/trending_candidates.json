@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-14T23:07Z",
+ "checked": "2026-12-15T00:06Z",
  "about": "Not shown on the site. News of government votes in the last day, covered by 3+ outlets. A story is added only after its official record is checked.",
  "candidates": [
   {
-   "outlets": 19,
+   "outlets": 18,
    "items": [
     {
      "t": "US Congress averts government shutdown; House passes Farm Bill",
@@ -18,12 +18,6 @@
      "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wRVR0N2g5Q2pCNVZNeGNPYVYyalFmampUOC02ekZ4dC1RZjlXc2haMGFvVG84SFdwNThNdTRZdzNkZUlPUTVvZmw5TzZ3UldJZzBySC1xYWxoQ3d4NkFOU19nSTREb2JoUmZLdG5pcXh5TkExVHZQczdtMTNteEE?oc=5"
     },
     {
-     "t": "House passes bill to map critical supply chain risks",
-     "s": "Supply Chain Dive",
-     "d": "2026-12-14T15:36Z",
-     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV2VGMlJtajh6VjNNcU56eVpUVUhUSWxMQ3hia1dackJyVWY2QmxNT3ljMG4xTTFjLTBSME04cmNfb0VTSG9GVDV6NXBMV0lvdVduamE1cElqTGp4V2YxN1RFQkhXY0FKNFVCMWhLT19oZGYyQlZqaHVEMng5WWtTVndUVDhBSHdDZmZCYS01RHRFLUxONUZlZ2VxLWJfZw?oc=5"
-    },
-    {
      "t": "House passes farm bill with backing from Sewell",
      "s": "Alabama Political Reporter",
      "d": "2026-12-14T12:05Z",
@@ -34,17 +28,29 @@
      "s": "The River Reporter",
      "d": "2026-12-14T16:39Z",
      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBJUWJMWHhKT0Jwd3d2VnhJNUxWazBxNHdUczZsX0d5dHNTSHBLWEhmU0xmX1I0cTJPQXNIRVIyQ25xOEFGRnIzNzY4bmRnZjdGbVRpV2xCRUw0SEdKVVBlVm9SUXYza3g1SVE5Y014VjU?oc=5"
+    },
+    {
+     "t": "House Passes 5-year Farm Bill; Senate Action Awaits",
+     "s": "Food Manufacturing",
+     "d": "2026-12-14T16:45Z",
+     "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQVctR204RkNLQzFHODVKUjNzZm45YjJXSjBPbEcxSUxnQWotVnl5ZkMwaGM1OF9INXdVVjVuVDZ2WjdJX0xRZU9ibGFnV1dZN3hQVFp6djhFX0ZBOUFKemp0czVNUnctUGhuUTY3VHhPOGwzd2xLenp3bThFbUlsLVJMM2RjSlpSVkI3RGg0MUp0R09mZ3NnNWhIZ0l3dmlzeXFrOHpxMENSVXRiZ3BZ?oc=5"
     }
    ]
   },
   {
-   "outlets": 12,
+   "outlets": 16,
    "items": [
     {
      "t": "U.S. House passes Farm Bill with Rep. Dusty Johnson's backing; Senate vote this week",
      "s": "SDPB",
      "d": "2026-12-14T16:25Z",
      "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWElvaEZFUHp0THp2Z1VJaVhoM1V3ZlpxbURvNy1ZVGVFLUY5NlB2dTROZHZoRDRpVTRvZzh0aTNsUXFiTVhEZFN4SEZiNGNXS1RjRXZDRlh6MTlSS05NZDlfbHU2WTVYd0R4Sml1UjJ0OWhmMDRJckxCMEhJQ09vNTJXSzhJWU1MaTg5MmNFakVHdVZXM3pMQWVmdW5KTFJPZzZPUUZQWHc5WjgtRjY1cFRwRWU1YkhPemNmMk5R?oc=5"
+    },
+    {
+     "t": "US House Passes Chinese Car Ban Until 2042 As Senate Fight Looms",
+     "s": "Motor1.com",
+     "d": "2026-12-14T21:14Z",
+     "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ORER0Mk9BMnlfX3dqcWVmNEowclBWa0IwOFFSR2FBZTVZM29Rd0RWd19CczY0V0p2aEc0eS13ZTAyUF82SzBiWUp4UkRjVmxOd2RkeE1yc3RYWXpVOXpXUEc3c3NTMmJQQjktcDJ2aw?oc=5"
     },
     {
      "t": "UPDATE: Senate Vote Expected Late Monday after House Passes Farm Bill",
@@ -63,58 +69,17 @@
      "s": "The National Provisioner",
      "d": "2026-12-14T15:10Z",
      "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ1R6NU9KeG1JdEwxVXBaUkt3M1d5cTJSZmFjeXFud19Vekd4OVA2a3Rmd2RqY0NoRmcxYnAzeS1SSlktMnMzRHhuZFFxMlZTUjJfRGE3d3QyR1cwYVJUaE1NMzhidW81NGN4V2N0ZUlQVXd6VkU0RFdwb2NrRVV4ZDFFVFJ4dV8zOXlnTjRRMzhpalUwallaR0lZbHlhM2xIWWJ5dGxjZ3U1V2hDcDhIejIyVjdhTy1VbGE0aA?oc=5"
-    },
-    {
-     "t": "US House Passes Chinese Car Ban Until 2042 As Senate Fight Looms",
-     "s": "Motor1.com",
-     "d": "2026-12-14T12:50Z",
-     "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ORER0Mk9BMnlfX3dqcWVmNEowclBWa0IwOFFSR2FBZTVZM29Rd0RWd19CczY0V0p2aEc0eS13ZTAyUF82SzBiWUp4UkRjVmxOd2RkeE1yc3RYWXpVOXpXUEc3c3NTMmJQQjktcDJ2aw?oc=5"
     }
    ]
   },
   {
-   "outlets": 10,
+   "outlets": 6,
    "items": [
     {
-     "t": "Rajasthan Assembly passes UCC Bill, becomes fifth state to adopt legislation",
-     "s": "DD News",
-     "d": "2026-12-14T10:45Z",
-     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaGh0aUlHWWd4Qzh2eTloWGR4MkdkWHc3eHJsclpGX1QxbFY0d0R5Z2tYSks0UzNGaXNOZTdMUURxcEpYc29TSElLVnVWekZJX2RYQmQtUzVEc1VwczBYUHhVaVdHOVFwTXZTNG0tQkpiakhock8zMWxOYkRJWFNCbzlJbnRoV1VrNWcxZjVWazRBek04eV9NQXBTbk1SM0VVTHJ3?oc=5"
-    },
-    {
-     "t": "Rajasthan becomes fifth state to pass UCC Bill; Congress walks out amid stormy Assembly debate",
-     "s": "The Times of India",
-     "d": "2026-12-14T09:14Z",
-     "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQXoxZk1lWEhRejRTaHozSnk4MjFuc0paMWFRNGNhNUFfN1B5RncwWUc1eVJabTg5a01TaTFfTnRzM3k0N2lqTEJJcVRFLXM0VXVEdEFsSFdhSTVZVlN5MHByR19STFh0dXNjVExFRHhuamhld1pNX25GWWhtQ1VGRXB5VlA5S1pMUGJSeFl4UUQ2QVliWFREMW56WmdjV3pOYzZMTHRSMlRJUmJuRGR1a1ZOQ2xuQS1QNWpGMERvbTNwc2lWZXdVWGY4SkN5N3RnUDZzcF8tejJwVE9XQmo1QWIweUJNa1NJcUdyaWR6emlDMGc?oc=5"
-    },
-    {
-     "t": "Rajasthan Becomes Fifth State To Pass Uniform Civil Code Bill, Assembly Clears Legislation Amid Congress Boycott",
-     "s": "Swarajya",
-     "d": "2026-12-14T11:17Z",
-     "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVlZiM21Bd1FndUQ3NmhKQlVYazVNWXdTWGNndFVFYTlWa3RLYTJrbkpSX2FhdHFwSjhraWdTVENVcDl0NkRuRHllc1RGTjhhbnV0YVBaTHZRcUlqVTkzQm4yUkUtMlY4cjJzeDRqYzZtcWVteDFwdEVNQmRtZ3RoZXp0YnNpcDdRWWhLSUtIVnViLVlQa2VXMXNJWjZ5bk1lQl9oN0pVS3JXZmQtSFFXTHBLVldoLTZnQzN4VHRpdXRsUjU4VnRzNVprVnNIVWRRYzZuLThHY0RNZ9IB6gFBVV95cUxOZEpUMEtqYk9EU1g2S284SWtwOXpLdXYwd2g5VktMWWpDeW4wa01jcDdaVmZTVm8xYXlSOGlaQ3hqZFZRbWYyc1NYRUpMMmtPN2paMFg5Zm9iVUtyb1RDT040c2lmVDJCUkdWT090dmxTUHJ3cEtJV0s2QUpZUmxYbWM1ampkS0pCR29VWV9GSUJabFZTdU4yOTZENDlVd3BrX1pJU1BTQlBZTk9KQ1ZuNmZpWnRGbDVaT01haE1IMU5SMm96RFJrZ0hnbnFBSXB1TFBJOHA3ZGxaMU1Lc0MwUHFHZWRMeUphVnc?oc=5"
-    },
-    {
-     "t": "Rajasthan Assembly passes Uniform Civil Code Bill; becomes fifth state to adopt legislation",
-     "s": "ANI News",
-     "d": "2026-12-14T09:24Z",
-     "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMmZQQ2FwMlN3RklLUDQxY0VkM1dSSGttMWNtTEhwWWtNMTJZOFFQLS1tQzhqU0RfT21ncm9RamdYQmwwOHM5eHhYQ2t4cmM1RHh1UEQwZUxaU0FoNTVQNlhVajhpNU1KU095MW44eG82c192NUg0dzRwaHQ2SS1XS3hxQ3VXQk00VzJWQVM5czFVSzhweFFjbUU2UnAyWVROaktjdmVpWmRJMnd5NGx1OGlJMlY4VjlaRGRsRGF0NEtYMHRpQ2xfWHNqdktIRzhLcjlGWDlodU9YejhPNE9CUjB0MmJqclFPZlFN?oc=5"
-    },
-    {
-     "t": "Rajasthan Legislative Assembly passes Uniform Civil Code Bill 2026",
-     "s": "News On AIR",
-     "d": "2026-12-14T09:53Z",
-     "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbFE3Tzl6MzdtYkdXRDJNVVhzUlNQdzJjMnhkVUVUbGVHMXNEeHJSSjNrN1NldExtQ0ZVT19jVEdSYVJUQjVfQkNuMmJnRk5GalNYcVdReFlBbzJza3ZmczZ0cWEzNWtmM0h3d2MwTlZrbEtfMDhPR21uWTN5NFhLYWJCZENjUGtJRzJMWHlISklzUVA3VFlV?oc=5"
-    }
-   ]
-  },
-  {
-   "outlets": 7,
-   "items": [
-    {
-     "t": "Cheyenne construction site, data center rule changes up for final city council vote tonight",
-     "s": "Cap City News",
-     "d": "2026-12-14T21:16Z",
-     "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYTdHb3FIam1rYS1xaHpBYnlaTk9OSDQ1OFFsU09kblpiN3F6XzlCNnRLakdzSWloSF9NM1Z3RXFHbG52ekRSbmNzek9qUHF3OVc3aWtlc3VheGd6X2JPZmdBY2Y0LTJvdmFmTFo2YnlNMkFyT1NOT1hTMG0tcUY5TlY4Z0JqdmpiQzFTRXA3aGJYcVF0dUFxbFZBU0J4UGRVcWlfSGsyU2NxR3g2UnF3ZHVYYlZoTURSNDlJcWxFbWtSRG5OOGJtc0lDcGQtaWUteWs2Zg?oc=5"
+     "t": "Denison City Council to vote on nearly $250,000 for water meter replacements",
+     "s": "KXII",
+     "d": "2026-12-14T23:14Z",
+     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZ1hoYVlxRXRlYkJUSTF2ekxxWWlmTHd0NkVnN1ozeHVTWEVoWmZXNE0ycXJ2RW5lTERXTHJMZlFuclNvcW9SR2IxRXJfSDZHNUVnSTRYN0RNM0V2UXpUN1drLWNuWlM0SDFDSkxUZjhQQjM4VTVTLVBDNlBWUW5JR05DOWJFSXpBNzlCaU1WbURyZkFUYURvOTRRTnlsdw?oc=5"
     },
     {
      "t": "Charlotte City Council to vote on proposed AC mandate",
@@ -129,16 +94,51 @@
      "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSmRLc2RhMEFfRFZUbXdrcGl2c0FjeGcyd29GdS13SmRFb1BrTmJBOE92R3B2SGpIc1RkQnFiQkpTdU1Dbk1lU0lFajJaNVJFSlV5TW9QTVd1UkJaU2Y3YWI3MmIxbFZtemVlS0k2UXVtVnh5TlRXb1ZHUm5FS2FRMVlodXpWc0dyOHcya3pUU29DYUZmRkJJWndzQWc1V2N4MzJXY3hVUzVsZWhqemFZUzRrWVV0YjJB?oc=5"
     },
     {
-     "t": "Harrisburg City Council to hold final vote on next year's budget",
-     "s": "WGAL",
-     "d": "2026-12-14T15:59Z",
-     "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNN2JlRVJhSm5IT3U4TjREOUJLSzBnQ1VGejJTLVdTVldXemdQc1pCRmtIbGMxWDgyTnBjN0tTRWdOYVdCSF80YXhBTy1RQkwzWXlGVHFLMFNmWWVYQWZtaWFpMGZMQmN3allucmI4QnBDaFN3eGVvUmtNeE5LbDBrUkFad0g1SnYzSVBMbA?oc=5"
+     "t": "Pueblo City Council to vote on Project Falcon",
+     "s": "Yahoo",
+     "d": "2026-12-14T23:09Z",
+     "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNi1sVXNUelpIQ24yN3EwRnZsYnZicHF0djBhNVIxVnB6ZzZ6aGx4N2hTcjd5dlBCekJTYXlJTWNJZUdiR3VkQndXX2s5QTZjNmhQVHBYTmcwdVFLR0lVXzJnLUFaRElsOUxuVVJ5SDJjc1g2OEhyWDRnTVhWOGxMVllWU2hrWW1KUHlBWlVtSWx0a1NLX2ww?oc=5"
     },
     {
      "t": "Vote on 2027 City Budget Highlights Wednesday’s Council Meeting",
      "s": "Rye Record",
      "d": "2026-12-14T19:22Z",
      "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPM0FsREQwRmFCSW54MGZPZlNuNzVoVlYtX2VBS1ZOa0p1MmRoMF85TUhxb2dTWUhEOG5hQ05CNDUyaEU3TGRTOE80UDJ1RnhDeEhzNGt2bGRkQzJNQ0h4OHE1VTlzTUJmYVRRbm96eGxXSXNNVTRBQzkxY1lUM0YxSFlGWW5INUdlV1pRU1J3?oc=5"
+    }
+   ]
+  },
+  {
+   "outlets": 6,
+   "items": [
+    {
+     "t": "Rajasthan becomes fifth state to pass UCC Bill; Congress walks out amid stormy Assembly debate",
+     "s": "The Times of India",
+     "d": "2026-12-14T09:14Z",
+     "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQXoxZk1lWEhRejRTaHozSnk4MjFuc0paMWFRNGNhNUFfN1B5RncwWUc1eVJabTg5a01TaTFfTnRzM3k0N2lqTEJJcVRFLXM0VXVEdEFsSFdhSTVZVlN5MHByR19STFh0dXNjVExFRHhuamhld1pNX25GWWhtQ1VGRXB5VlA5S1pMUGJSeFl4UUQ2QVliWFREMW56WmdjV3pOYzZMTHRSMlRJUmJuRGR1a1ZOQ2xuQS1QNWpGMERvbTNwc2lWZXdVWGY4SkN5N3RnUDZzcF8tejJwVE9XQmo1QWIweUJNa1NJcUdyaWR6emlDMGc?oc=5"
+    },
+    {
+     "t": "Rajasthan Assembly passes UCC Bill, becomes fifth state to adopt legislation",
+     "s": "DD News",
+     "d": "2026-12-14T10:45Z",
+     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaGh0aUlHWWd4Qzh2eTloWGR4MkdkWHc3eHJsclpGX1QxbFY0d0R5Z2tYSks0UzNGaXNOZTdMUURxcEpYc29TSElLVnVWekZJX2RYQmQtUzVEc1VwczBYUHhVaVdHOVFwTXZTNG0tQkpiakhock8zMWxOYkRJWFNCbzlJbnRoV1VrNWcxZjVWazRBek04eV9NQXBTbk1SM0VVTHJ3?oc=5"
+    },
+    {
+     "t": "Rajasthan Becomes Fifth State To Pass Uniform Civil Code Bill, Assembly Clears Legislation Amid Congress Boycott",
+     "s": "Swarajya",
+     "d": "2026-12-14T11:17Z",
+     "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVlZiM21Bd1FndUQ3NmhKQlVYazVNWXdTWGNndFVFYTlWa3RLYTJrbkpSX2FhdHFwSjhraWdTVENVcDl0NkRuRHllc1RGTjhhbnV0YVBaTHZRcUlqVTkzQm4yUkUtMlY4cjJzeDRqYzZtcWVteDFwdEVNQmRtZ3RoZXp0YnNpcDdRWWhLSUtIVnViLVlQa2VXMXNJWjZ5bk1lQl9oN0pVS3JXZmQtSFFXTHBLVldoLTZnQzN4VHRpdXRsUjU4VnRzNVprVnNIVWRRYzZuLThHY0RNZ9IB6gFBVV95cUxOZEpUMEtqYk9EU1g2S284SWtwOXpLdXYwd2g5VktMWWpDeW4wa01jcDdaVmZTVm8xYXlSOGlaQ3hqZFZRbWYyc1NYRUpMMmtPN2paMFg5Zm9iVUtyb1RDT040c2lmVDJCUkdWT090dmxTUHJ3cEtJV0s2QUpZUmxYbWM1ampkS0pCR29VWV9GSUJabFZTdU4yOTZENDlVd3BrX1pJU1BTQlBZTk9KQ1ZuNmZpWnRGbDVaT01haE1IMU5SMm96RFJrZ0hnbnFBSXB1TFBJOHA3ZGxaMU1Lc0MwUHFHZWRMeUphVnc?oc=5"
+    },
+    {
+     "t": "Rajasthan Assembly passes Uniform Civil Code Bill; becomes fifth state to adopt legislation",
+     "s": "ANI News",
+     "d": "2026-12-14T09:24Z",
+     "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMmZQQ2FwMlN3RklLUDQxY0VkM1dSSGttMWNtTEhwWWtNMTJZOFFQLS1tQzhqU0RfT21ncm9RamdYQmwwOHM5eHhYQ2t4cmM1RHh1UEQwZUxaU0FoNTVQNlhVajhpNU1KU095MW44eG82c192NUg0dzRwaHQ2SS1XS3hxQ3VXQk00VzJWQVM5czFVSzhweFFjbUU2UnAyWVROaktjdmVpWmRJMnd5NGx1OGlJMlY4VjlaRGRsRGF0NEtYMHRpQ2xfWHNqdktIRzhLcjlGWDlodU9YejhPNE9CUjB0MmJqclFPZlFN?oc=5"
+    },
+    {
+     "t": "Rajasthan Assembly passes Uniform Civil Code Bill; becomes fifth state to adopt legislation",
+     "s": "Public TV English",
+     "d": "2026-12-14T10:32Z",
+     "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVUdkS0M5aTB2V1o0VWw0T2JobkV4a05fTzdpX0lyamN4SWVmTVVwX2djWXJFcWRkenRrell5SmxpUnJxSGl4Zm9zTDFNODdtRGVyWWoxMWtqWUlnd1RsczBpTUU3cE9iSmp1XzgtcGN5YTREUWpSaXJhb3lmaHlBU3c2WllEQWQ2d2dTekFCZTAwdTdUbWdpXzRDTFl6aTNWMjFJb2hnRFoyQnRpaEY5TUV3V3AyRjVjc29j?oc=5"
     }
    ]
   },
@@ -150,6 +150,12 @@
      "s": "Red Lake Nation News",
      "d": "2026-12-14T07:02Z",
      "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQVVdxWGRMZUJ4TVQxTERzOGJ0NnZRWjJmZ245cHFMMC1LaTJYYnhicXlMQnVpQk4yNHpJbWZBZzhzc3NlS1diek03ZmlxbFFwY0NkdkRQaW5TRTZWdVROeEY4NG82NXdVMk9vYU1oVjRZODVnTWpqMmpZVXpldjk1NmNTVnpMYXZieEh5Q0pSYVlMdU9iRnE0cGU2NGdHR0NXV3R3UDJWbDAyT3hta09ydVVNSTBJeXhhQVlCcjZxQm9qVzJPUUNDUDBuaUUtVWRSTUZqQ2tDNkNNVU5jQkNpUkRBZEtpVThheGJNLQ?oc=5"
+    },
+    {
+     "t": "Japan passes two-year food tax cut in win for PM Takaichi",
+     "s": "Reuters",
+     "d": "2026-12-14T08:58Z",
+     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWkdoYlpPeEI4blA3WUpxejVrR1ktVjA3Ty01SVZCbHdnMFRXZGhOWGN5dzFQcVlBLTVjWmtQaVoyYll4blprYnQ4U3hTREdfMzUyTkp5cjlSdkVGckFoY3NxdnM4UE8wc1NFVUdEaHZMNjl6MkY3WXVfa3BIS1pnVGRkUFRqdjB2RXpaQndYMEJQQ2pLVEpZVWo5V2k3VDJ5WGYzMWgzdktrLTkzNVZsYQ?oc=5"
     },
     {
      "t": "Japan Upper House Passes Bill for Temporary Sales Tax Cut on Food Items",
@@ -164,12 +170,6 @@
      "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE40UHo3aXdKck1HSTJSN01uWG9qc1NtbXRMS2dQSGdSMUFuY2VmSGRKYVBFQm5lRUVNdHQxeUJuRkxsYlBzWnAxTnNsaXB2NDFVR09RT01aeGpLbUdLZ0VhNnJNXzE0QzgxNTRHcmRjRjBFWU1iajZj?oc=5"
     },
     {
-     "t": "Japan passes two-year food tax cut in win for PM Takaichi",
-     "s": "Reuters",
-     "d": "2026-12-14T08:58Z",
-     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWkdoYlpPeEI4blA3WUpxejVrR1ktVjA3Ty01SVZCbHdnMFRXZGhOWGN5dzFQcVlBLTVjWmtQaVoyYll4blprYnQ4U3hTREdfMzUyTkp5cjlSdkVGckFoY3NxdnM4UE8wc1NFVUdEaHZMNjl6MkY3WXVfa3BIS1pnVGRkUFRqdjB2RXpaQndYMEJQQ2pLVEpZVWo5V2k3VDJ5WGYzMWgzdktrLTkzNVZsYQ?oc=5"
-    },
-    {
      "t": "Japan upper house passes bill for temporary sales tax cut on food items",
      "s": "TradingView",
      "d": "2026-12-14T05:10Z",
@@ -181,40 +181,46 @@
    "outlets": 5,
    "items": [
     {
-     "t": "Senate passes Major Richard Star Take Care of America’s Veterans Act",
-     "s": "Military Times",
-     "d": "2026-12-14T17:54Z",
-     "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQRUExRUtDOTVSYnk5eXRJNjRoRFFCbFpPSkp5OWl4VDEwbHYyeFVZd2VYUnRLUUxUSk9nNHp2enpkd3lScGxJbTEtOVYzejNRMDNuWHdRdG82OHlrQndSRGN0R3c1SC0tcVE2b3B4YXRmYTNOM3hwVVh4anhtVXFHdE9oSzhWZE5WdUN3ZHZyeERtVzMtR0pZOXdHNXNqeW1ycDFvNWZ2ei13RlhIeGQtd0xmM1p6SF9CV213dzNsQ1M0OXF0QnhfSGE1emRQeGhuY0h5dWROTll1cjVWVE0xNnBWMldjcWtnODRFZlVn?oc=5"
+     "t": "Rajasthan Legislative Assembly passes Uniform Civil Code Bill 2026",
+     "s": "News On AIR",
+     "d": "2026-12-14T09:53Z",
+     "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbFE3Tzl6MzdtYkdXRDJNVVhzUlNQdzJjMnhkVUVUbGVHMXNEeHJSSjNrN1NldExtQ0ZVT19jVEdSYVJUQjVfQkNuMmJnRk5GalNYcVdReFlBbzJza3ZmczZ0cWEzNWtmM0h3d2MwTlZrbEtfMDhPR21uWTN5NFhLYWJCZENjUGtJRzJMWHlISklzUVA3VFlV?oc=5"
     },
     {
-     "t": "Veterans groups urge Congress to ‘finish the job’ after Senate passes revised Take Care of America’s Veterans Act",
-     "s": "Stars and Stripes",
-     "d": "2026-12-14T21:10Z",
-     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMV9EZlRPOFA4cjA5MmlfVlM4WUV5dXN2NGJvbnlXbkxWRDVEeXliYkNtUTdHMlhtYm50VzJ4dXp5YUVONmZlcDdxNXBPZVp1LWs0UmlkWXpweTVpeW40dU1aMjNmVWNBYWhpZnVxS2piZDBzSmtQOUhrbjdodVVTN1hVRENzWERGOUNPczF6VEliZTJMNUpsdWZwN1Jadm0zSG1v?oc=5"
+     "t": "Rajasthan Assembly Passes Uniform Civil Code Bill Mandating Registration Of Marriage, Live-In...",
+     "s": "Live Law",
+     "d": "2026-12-14T10:09Z",
+     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVHh5SWlELUJLNmJIR3lTeEtxYXFVWWJteVlkOGVHYmREVy1HSTR1Z3BSanFlc1habU15WVFmVnE4aWJWVFFRVHBIeG9wZ1NsbVhheVdtOHh5RWxYYk1iM1FfVWxyZUs3ZXJ0d2Jyc3g5RW15WnZONkUya0hSSW1FQmM3aWh4R2M1SnRIYkVNTC11S2ZneExPNXB1U0xBdUdLQ3NtRmFxalF6WF9o0gGsAUFVX3lxTE1UeHlJaUQtQks2YkhHeVN4S3FhcVVZYm15WWQ4ZUdiZERXLUdJNHVncFJqcWVzWFptTXlZUWZWcThpYlZUUVFUcEh4b3BnU2xtWGF5V204eHlFbFhiTWIzUV9VbHJlSzdlcnR3YnJzeDlFbXladk42RTJrSFJJbUVCYzdpaHhHYzVKdEhiRU1MLXVLZmd4TE81cHVTTEF1R0tDc21GYXFqUXpYX2g?oc=5"
     },
     {
-     "t": "Senate passes Take Care of America’s Veterans Act;includes Roseburg funding",
-     "s": "KOBI-TV NBC5 / KOTI-TV NBC2",
-     "d": "2026-12-14T20:24Z",
-     "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbHNYbmJuSldiR1UyOWtsVVFjb2RHRUhYbWFTNHd2NlZrVGJIRFZfSXBudUxtdm5zVkZNWDdRVERncS1BUlVLMFllMXJuQk1NWnc2ZFlaTnNyNWxaQXRqUHVnenBMeW04Vy1Rb0ZyMUZ2UVFuQ1gtVlNKTWMxZEFvMVhYbklOU0ZsZ0NhbExZZFhnMnJVLWVwckNMaDlYMTk3N1Rjcklfbw?oc=5"
+     "t": "Rajasthan passes Uniform Civil Code Bill, 2026: CM Bhajanlal Sharma pushes one law for all as UCC momentum gathers pace",
+     "s": "Organiser",
+     "d": "2026-12-14T11:12Z",
+     "u": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPS0FDVzZ0aU9qNTFSR1Q2NHlVYUwwcUs1bTdFbVZqMFJVTHdJT19wMzVQQmtpTG5HTmJLRWhPVjhfTktXMkhMUHU2M2V0LV9ZbXdvaFZmTW9NajRST19IbjF0VEhFZS1oQ0FtQVRPYVpUOHRuU3pDOU1ydEZkbnBqQTBzc09PLW1DS3N0R1ZuZThmN1BiaTNHNmdKWmVocDd6QjhOVXJHcW10QW9ZZnZiR3Y2OGtpdGROLXBXaFRxWEJFMVRuS19YSmswaDNzRjNORUNVSzdVNnh2Y3VKZTJGVjRxYTBSMjdENHpWNzlWQTJWOUMtcjgteklxOVFsVlM2dkE4LVVB0gGLAkFVX3lxTE83Nm1WZVRnOUJRWjc4emFnZC12MWRaZWF0Y1RNLVVvNUZRMjFJb28xZGdPdVo4R1BydHFtd1ZUd1VJRGw5eGdUc0FhZngtT2M4WkdNZF84bU5kQzdNQUtObkUyUnNnN3FYRTdrYjhHdGR2c19VMlFfYkxQZ0NscVVzaUt4bjZIVGdRWDNqRGRjZjBjWjAzOXozanM3dTJfUjNRYk9yMFVNRUp4Z1JIZ012QWdCQmZsRUFaT0ZSVkMwY3BjT0NHa29WenJnOVE0NzhubGtvejZTUHlQTlN1SVctcXg2V2FCamNqZjkyOFRjSzJXVG4tTWRzdnFNZjlPNElyUmpDLURxMGQ0QQ?oc=5"
     },
     {
-     "t": "Senate passes Take Care of America's Veterans Act to protect veterans and their families",
-     "s": "13WMAZ",
-     "d": "2026-12-13T23:23Z",
-     "u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxObDA3d29vQUFOMk9qMnBkS0hSTU1IZ3V0VjJJMUVLdFdVbHhuZ1lybDRrY1hZcTZQM2dsc3d0eEdxaGdKRzd4LW5SdHQyT3V4dFJfQ3NpTkx1OWwyaE9GWFBickJwc2JlU1FwSFVLM1JTZlNvUzRsM0JrbUlQbjY0aGdUeGFxTHNVVzR4bmFmSlZiVkJiZk02bG4yeFJzb2hwU3VQck9yWEJHUk45VUlOOFJfLVBlOWJwREJMc0h1SnVZSDJCeXg0bWMxa2ZGYUFXWVNMSW50ZmpBUnpOalBkczhzVHhUNTJ3ZWFDMGNWT2FPWFUtclpMa0dPNXZqR2M?oc=5"
+     "t": "Rajasthan Passes Uniform Civil Code Bill 2026",
+     "s": "Dainik Jagran MP CG",
+     "d": "2026-12-14T10:08Z",
+     "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNekotQ2FsVTJRYnU5RGU0T250ekI5TGtGYlE2OWVnSkw0dG1RQXZIaEpkQkNUaVJ5MC16RTcwVE1tREJkc3FMQkEtcUdUekx1ZWRDa3dsN1d3clJrQl9MRU9jTFRNSktPZlJxN09vQUE2RHRjenNCUk1IOUExUjJRYWl5dU4xbEFvUTdFMWg3T01EaXRFLVJtZmN4eGJpZjV2T3Ixc3BnX3BTRlltekJKOHk3YjZ3MkxwMjFmS2lRcUdMWDJs?oc=5"
     },
     {
-     "t": "Senate passes Take Care of America's Veterans Act to protect veterans and their families",
-     "s": "Yahoo",
-     "d": "2026-12-13T23:23Z",
-     "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX3JVRkJiSDlCSVZmbkVtTmNEUXRkenBSM2Q4dHZ1a1lvNkxWMWZaTWFTVTBxWVowYkVrWFNKU0NORms4VzdoUXpBSFVEYzh1OTFGQlJwaXhGWDk0TWZ1ZHEyaEJYamMtRlVuV2pwbmlhZjhKZjhnZGF2NDZfaGw5MmlidEVuUVRtS1paODNn?oc=5"
+     "t": "Rajasthan Assembly Passes UCC Bill 2026, Becoming Fifth State to Approve Uniform Civil Code Legislation",
+     "s": "Republic World",
+     "d": "2026-12-14T09:43Z",
+     "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbHJQX0JHVXRWaFhpYW5GWjBlamFkTkVyX0FiSzlqZEdUM3ZiR2ltTFJEeGRiSnRiQi1UbFJpNXlfd2NMQTBEVmY3blloMzlMYk1NSWZuVmtoNGRTQUlWckFuLV9sWFB0aEtQYVM1VHJfdngwa1B6X0tOZW5aV0hVXzZKWHNDc0x2RnlrNkpjUGxWU0JSOFhkbHRhd2YxZXhmYUR5enJydW5HUGtkLWJpVkFiM3UydUVRZFB6MW5FTW1JUVFhTkw2azR5TUdGRU5DbzRyazFXeWV2M3BOSUtaWUcxXzU0eDEtN09DWTJ0cUtyZ9IB8gFBVV95cUxNbHJQX0JHVXRWaFhpYW5GWjBlamFkTkVyX0FiSzlqZEdUM3ZiR2ltTFJEeGRiSnRiQi1UbFJpNXlfd2NMQTBEVmY3blloMzlMYk1NSWZuVmtoNGRTQUlWckFuLV9sWFB0aEtQYVM1VHJfdngwa1B6X0tOZW5aV0hVXzZKWHNDc0x2RnlrNkpjUGxWU0JSOFhkbHRhd2YxZXhmYUR5enJydW5HUGtkLWJpVkFiM3UydUVRZFB6MW5FTW1JUVFhTkw2azR5TUdGRU5DbzRyazFXeWV2M3BOSUtaWUcxXzU0eDEtN09DWTJ0cUtyZw?oc=5"
     }
    ]
   },
   {
    "outlets": 5,
    "items": [
+    {
+     "t": "California Supreme Court presses lawyers on governor’s bid to commute hundreds of death sentences",
+     "s": "Orange County Register",
+     "d": "2026-12-14T23:11Z",
+     "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4ZExDamZHUEh3MmtXMlowZnNGTERhRnB5M3hYVnhwbjJlNVlSeTBCN0NfWWlNcUo0V0ZObHBxSWlncWRlejctNFdEUkhISUlzZ0o1bFZRdndXV2ltWk1MeHg5ellqODdZaEd2anRham0?oc=5"
+    },
     {
      "t": "California’s Supreme Court presses lawyers on governor’s move to commute hundreds of death sentences",
      "s": "KWKT - FOX 44",
@@ -234,12 +240,6 @@
      "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUVhlZGtVWF9Sb2JEbEpzb3BnOFdObC15X1pfekVXY2trMWc2MklxZWVtSnpzYW40endtdG9kN2FXeTdoWFZ0N0ZSQTNYa1Q2Y1l6bnFmNlpaOVlCU25NWDBnOTZFVVlMSDJETFgwbFFDVjdLU3U2QWZ4b3NUZjBpOUlKUjdRcFZfMVBaWjVxdjRnLXJZYnc?oc=5"
     },
     {
-     "t": "California Supreme Court presses lawyers on governor's bid to commute hundreds of death sentences",
-     "s": "The Batesville Daily Guard",
-     "d": "2026-12-14T22:13Z",
-     "u": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQTVJReno1T3RKc185NTBwa1ZMNjdfNER6ZkQ2VEJxZmlGbDl5bVBZTUh1amg0c2pwR2pSNGM5VFJXNHE0UUJyV0JoZm1LdHJwQ0ZSb3g0LXpnZG1oY0lRbWsyX0ZrcWd1YUpQOUNaazNDMlRqd3RYV19IRklrd3A3dHdIdjRzZVNpRlBTaDAyR3VNZm5GX0FPRXVfc1hpTXZLSGl6a0UzQ1B2eUw1dlcwUTY0cmRNYjFaNTlFVEFqdWRJTjRFS2FrbFRjd2FRWk91ZC1vdU83X0lfUDRjbExtcUQ2NmcySm5XajF5X0VEbWhza0NhUWZkZ0xjT25LVElDX0JNRmlNcjF5WUZzMW1VZkwyUzRBYzg?oc=5"
-    },
-    {
      "t": "California's Supreme Court to weigh governor's move to change hundreds of death sentences",
      "s": "Bluefield Daily Telegraph",
      "d": "2026-12-14T17:57Z",
@@ -248,8 +248,14 @@
    ]
   },
   {
-   "outlets": 3,
+   "outlets": 4,
    "items": [
+    {
+     "t": "Harrisburg City Council to vote on overriding Mayor Williams’ veto of dirt bike, ATV ordinance",
+     "s": "ABC27",
+     "d": "2026-12-14T21:08Z",
+     "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYVM0UFZnWnpLcDJFaFgxVWtvT3dWOXpIUF9kYkhLNmtBblVxVG15bmVZR3NObEtDWGFrclFVZWRLWlRVQUdEajQyTXc3R2JSZzhhZDBSNVF6cGhhN1dEengydk4tVkpMY2psSFJTejhSdHlDbXd3S3JwZm9wQzEzNVJzQ1ZVbVdKM29aMUNEQjlrVURZRTMtSExKdjQ3Y1U5NFUxaU9kTGRPVzBGOWVIQlJsZ2J3TGt0QkcyUTNXRjFKUWhfYjNHaXdGTklQVDU0dkdR0gHYAUFVX3lxTFAxOWk3WjJpMFpOSkJ0SWw3R0ltSElsNlhjSzhNV09nMWNaX2d5MEFKZFpuRWdUUGNIWDEzZlJBVGdpeXVuM01iQnZDQ2k3QnR5RlF2cmJsMVUxcndjdU5mVE1uRUlydFpzczFHWVJ5c05XMF9kcXFKREZCUUg0TS1QSnJsZ1ZHalhWZzRRWnprQ2tKTm43dDVIbnNsbHE5dkxSeXB5TFVfVFJJekt5X1NiTDB3UkkzQWR4U1g2WGRRWktuNFh5d0U4Sm5wOWlBSl9tTkpTczZreg?oc=5"
+    },
     {
      "t": "Tampa City Council set to vote on override of Mayor Castor's veto to proposed charter amendments",
      "s": "Tampa Bay 28",
@@ -257,16 +263,39 @@
      "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQN0ZVS0NKWHE1NjNIOVBYZ0Q4SkhYelhpc1hZbk8tQTByU2xGWUxIcnY2TkVKWUI4Wlo1LTBGaXlfWmZIamFXcjFXSVhmV2hWbk9VNmJReWpwM0dfWVF6T0k2WkpjQ2o3VzZKMURaVmdQQzhxem1GQjhxYVFaNnZsd2doWHlac2k4eVh6VUtFN1RxSTBCVlZkNDVKZEhkNTB6b2JxR21zSnc2elFmWEtSZXkwWVBtSS0zOE13a2tpbDJMRmEzRzNqbVNYQnNtSFJtd3dOMlFRSmNmel9nSmFqNw?oc=5"
     },
     {
-     "t": "Harrisburg City Council to vote on overriding Mayor Williams’ veto of dirt bike, ATV ordinance",
-     "s": "Yahoo",
-     "d": "2026-12-14T21:08Z",
-     "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdGVVX05TUEIzWTJITlhJTmVMZGw5MWM4OVZYZlY2ak03elN4b3NnUkR6R3dhMTFnMG9lY3AxYVF3UjRXdVpqdWtZRnlEa2RwX2JBZGo0ZEhfNjNwYjlLSlR6OW0ySVZuSjd1YVE2ZFNaYVJxSVRac3RJU0M5bFM5VUhvZ1Uxdm1EU2xjMDFMbThYWElXT0FZbDJxc2FVVmV3?oc=5"
+     "t": "Harrisburg City Council to vote on overriding Mayor Williams' veto of dirt bike, ATV ordinance",
+     "s": "28/22 News",
+     "d": "2026-12-14T22:08Z",
+     "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVng4ejhPS3RmTFZSRjZyZkdHUGNkMTdkMFppdUtIQ2VNTXV3OVo1c0NRbHN1Y1NmcW1Mb05rd2x4WlZQZGtNc1IxbFpCMFpWNHN3eTA4SDZVWkQ0V0xUd3ZvejA0c2NZWnpTSG05TkV1QU9Qbl9Ua2tsSHBJbTBDQXlnY19XZEF4dlpKOWdSQ0tjbGdMTmVWTzFTc3lBVS1qRm9NMlVNUzI0QzhGRVFJU2ZDS0Fqa2ZpRjJVNVBPcjJrVnBrX3RxVmdsbmhvUQ?oc=5"
     },
     {
-     "t": "Charlotte City Council to vote on proposed air conditioning requirement for landlords",
-     "s": "WCNC",
-     "d": "2026-12-14T10:29Z",
-     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMmdQWVZ6eHlZYnRkWDc0cTNNaVBWMHNlRktKdzFZa1NhbmtmaG00U25jcU9hR0pJZ3hiQlktazNEWEtuclpZN3pjeU9aREVmRlQ1LUR3YTdocjBoYkExWjVYRVBOekpId045ejJxRURqNGptWXdzaE44VHlXX2pQMkxYZGZQMDl3cmhobVBCU0Q1UHpyVkh5M2hPZjcwZDBUZ21z?oc=5"
+     "t": "Harrisburg City Council to vote on overriding Mayor Williams' veto of dirt bike, ATV ordinance",
+     "s": "Yahoo",
+     "d": "2026-12-14T22:08Z",
+     "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcGw5OWliYkZjWlctbFpBY2JzTk1pUnlEM3FxeGhIVTJWTzZpQnNhMVNjNGw2V3BTMy1aQXAzMkJRYzRxTFM5UUJIdEdUVk5rbkp6R3Fqa3k5b3VmNGhGbGxCZ09HZzl3cVlOajZUSVdpdHdoQzRxNjhIZjJ4VEFfUjZ1SHZWSjhabDNybzZMeUJZdw?oc=5"
+    }
+   ]
+  },
+  {
+   "outlets": 3,
+   "items": [
+    {
+     "t": "Cheyenne construction site, data center rule changes up for final city council vote tonight",
+     "s": "Cap City News",
+     "d": "2026-12-14T21:16Z",
+     "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYTdHb3FIam1rYS1xaHpBYnlaTk9OSDQ1OFFsU09kblpiN3F6XzlCNnRLakdzSWloSF9NM1Z3RXFHbG52ekRSbmNzek9qUHF3OVc3aWtlc3VheGd6X2JPZmdBY2Y0LTJvdmFmTFo2YnlNMkFyT1NOT1hTMG0tcUY5TlY4Z0JqdmpiQzFTRXA3aGJYcVF0dUFxbFZBU0J4UGRVcWlfSGsyU2NxR3g2UnF3ZHVYYlZoTURSNDlJcWxFbWtSRG5OOGJtc0lDcGQtaWUteWs2Zg?oc=5"
+    },
+    {
+     "t": "Harrisburg City Council to hold final vote on next year's budget",
+     "s": "WGAL",
+     "d": "2026-12-14T23:37Z",
+     "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNN2JlRVJhSm5IT3U4TjREOUJLSzBnQ1VGejJTLVdTVldXemdQc1pCRmtIbGMxWDgyTnBjN0tTRWdOYVdCSF80YXhBTy1RQkwzWXlGVHFLMFNmWWVYQWZtaWFpMGZMQmN3allucmI4QnBDaFN3eGVvUmtNeE5LbDBrUkFad0g1SnYzSVBMbA?oc=5"
+    },
+    {
+     "t": "City Council Has an Empty Seat Again. What Changes?",
+     "s": "westsidecurrent.com",
+     "d": "2026-12-14T10:00Z",
+     "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZkpNRlBuWWpQN1ZCaU9KUktuaC1UTWxjTkFZV1JaSEQzT0FIOUxMaXJkZXFzc0RUZUh2aVdyX2xCR01TTEJFX29rNHV2dlQ3aWdGWmw5d2NNSzlfZ3hUeVRnRHZQSWI3eHVXLVkwRE9wenNGSXpUTkRsTkkxSG1HeTFqa1dxQmtsWmNHQkJHNGFNdm9iXzdPU18zX2dCUklWMGJrX21ITUtEMm1iNG1tUjA0VFB5MGdJYjZhMTZMcFoxb2VvWFlrOFg4R1JiY24yNjhsYTFHdDIzOUpKbWdQVQ?oc=5"
     }
    ]
   },
@@ -290,6 +319,29 @@
      "s": "Pulse Tasmania",
      "d": "2026-12-14T06:56Z",
      "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVV9wWEljdFJySXFZOVBhXzRkVmJtVjFSWllhRmdLMzNJekNLd2kxWVJvQWRhMWNyeXA2c2h4bFFRYXNhV2h5UTNrVXloaGZKVVNVREZlc0JKcm1oNnJUWXQxZGctanZNdThMUVdkM3FLMGZMQV96S2NKUFV4SS16X19FakwwZTYtc182SnppTmtuNllEeU1kRHotVzA1dlhmZEE?oc=5"
+    }
+   ]
+  },
+  {
+   "outlets": 3,
+   "items": [
+    {
+     "t": "Hobart City Council rejects bid for mandatory Acknowledgement of Country",
+     "s": "ABC News & Headlines – Australian Broadcasting Corporation",
+     "d": "2026-12-14T22:07Z",
+     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQkhuUXBHODZlSEtfNGl3UkEyMXFXZnpGN043UFdqR1h5RzV4VV9hZTk5V2hzZlhBajk0ZXlWRUdDSG5vYkU5NUJYUnRYS2NQVVVJeUlvMk9QSmxfY0tRMmlaSE9YV1VCaV9UQlZqUGRUREh6YUVic3IyYlZLeUZkYUNnZXdEQXFfQ3BxeVU3N2Y3MHV0NWQyMjdMaUlxZWthNXc?oc=5"
+    },
+    {
+     "t": "Hobart council rejects mandatory country bid",
+     "s": "The Mercury",
+     "d": "2026-12-14T20:45Z",
+     "u": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNdzhTanRUcTBnMzNmNGhwVmdfZzhNRjZpcHdESHhGa09qcVlpLUN3cy0zLXJlZWNOLWZ2eE1VZ1R1VFhESlRaVXJRZFAyQkd5YzFUWUZVTFFMMDdiZGNLUlRFcWoyclQ1MkpsMGFqREJuaEltRkJyZjlNb3BuM1Q2eUFjM095alFwLTNFYXFwTlpNRG1JaGRra1Q2ZU85NWFic2U0OTBEOHoxMUtFWFEyck1qZ3BIUzkxS1JHX2ZRcVdLTDBlUmVlamJpVGZFRjU4aHc1X2hrdURhZmtBU3pvX19veTRTN2JSOE5weFV5b0o1eFhIeDFDOVZESUpEUkwwU2ZUdTlOMA?oc=5"
+    },
+    {
+     "t": "Hobart councillors reject compulsory Acknowledgement of Country at meetings",
+     "s": "Pulse Tasmania",
+     "d": "2026-12-14T09:09Z",
+     "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSUg5YWI3VTc1c0xfR0VuNEF5Q2dydUV3ZV84QWt3TFlvNGJtdnd3dU1WMGh5RXI2aTdFVzl2bkpYbjdQX25sUmdJTnVveE5rMU84M2R0aEk2RXBNNHpRdVNpR3g5YmRVTzlBcXVKWXg4UzdQY3p5UE42cU93dHhVUHhtQnZSdTRGZTdEbXlGcFc5Q0NxWkw5ZjVRRHF1b2dWLWN4M192X1Zmemozak9v?oc=5"
     }
    ]
   },
