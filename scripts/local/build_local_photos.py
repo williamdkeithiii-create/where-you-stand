@@ -37,7 +37,7 @@ def base(host):
     return '.'.join(p[-3:]) if len(p) >= 3 and p[-2] in ('co', 'ci', 'gov', 'state', 'us') else '.'.join(p[-2:])
 
 
-UA = 'Mozilla/5.0 (where-you-stand-bot; official portraits)'  # honest bot name; a site that refuses it stays missing
+UA = 'Mozilla/5.0 (where-you-stand-bot; official portraits)'
 
 
 def clean(u):
@@ -102,13 +102,13 @@ for key, bodies in sorted(src.items()):
             if not img:
                 MISS.setdefault(key, {})[name] = rec.get('why') or 'No photo on an official page'
                 continue
+            if rec.get('check'):
+                REVIEW.setdefault(key, {})[name] = rec['check']
             rel = f"ph/l/{slug(key)}/{slug(name)}.png"
             path = os.path.join(ROOT, rel)
             if os.path.exists(path) and not REFRESH and name in P.get(key, {}):
                 continue
             hi, hp = urlparse(img).hostname, urlparse(page or '').hostname
-            if rec.get('check'):
-                REVIEW.setdefault(key, {})[name] = rec['check']
             if base(hi) != base(hp) and not ALLOW_CDN and not rec.get('cdn_ok'):
                 REVIEW.setdefault(key, {})[name] = f'image host {hi} differs from page host {hp}'
                 MISS.setdefault(key, {})[name] = 'Photo host needs a check'

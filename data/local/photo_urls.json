@@ -1904,19 +1904,24 @@
     "why": "Roster and her own profile page show no headshot"
    },
    "Scotty Johnson": {
-    "why": "Not checked yet"
+    "page": "https://www.cincinnati-oh.gov/council/council-members/council-member-scotty-johnson/",
+    "why": "fetched copy had no image markup (roster, council list, city leadership and member page all had no portrait <img>; portraits likely loaded by script)"
    },
    "Anna Albi": {
-    "why": "Not checked yet"
+    "page": "https://www.cincinnati-oh.gov/council/council-members/council-member-anna-albi/",
+    "why": "fetched copy had no image markup (roster, council list, city leadership and member page all had no portrait <img>; portraits likely loaded by script)"
    },
    "Jeff Cramerding": {
-    "why": "Not checked yet"
+    "page": "https://www.cincinnati-oh.gov/council/council-members/council-member-jeff-cramerding/",
+    "why": "fetched copy had no image markup (roster, council list, city leadership and member page all had no portrait <img>; portraits likely loaded by script)"
    },
    "Mark Jeffreys": {
-    "why": "Not checked yet"
+    "page": "https://www.cincinnati-oh.gov/council/council-members/council-member-mark-jeffreys/",
+    "why": "fetched copy had no image markup (roster, council list, city leadership and member page all had no portrait <img>; portraits likely loaded by script)"
    },
    "Evan Nolan": {
-    "why": "Not checked yet"
+    "page": "https://www.cincinnati-oh.gov/council/council-members/council-member-evan-nolan/",
+    "why": "fetched copy had no image markup (roster, council list, city leadership and member page all had no portrait <img>; portraits likely loaded by script)"
    }
   }
  },
@@ -5463,25 +5468,39 @@
   },
   "county": {
    "Tara Jebens-Singh": {
-    "why": "Not checked yet"
+    "page": "https://www.ramseycountymn.gov/your-government/leadership/board-commissioners/tara-jebens-singh-district-1",
+    "why": null,
+    "img": "https://assets.ramseycountymn.gov/files/2025-08/Tara%20Jebens-Singh%20200x250.jpg?v=1755793433"
    },
    "Mary Jo McGuire": {
-    "why": "Not checked yet"
+    "page": "https://www.ramseycountymn.gov/your-government/leadership/board-commissioners/mary-jo-mcguire-district-2",
+    "why": null,
+    "img": "https://assets.ramseycountymn.gov/files/2026-02/Mary-Jo-McGuire-2026-200x250_0.jpg?v=1770245669"
    },
    "Garrison McMurtrey": {
-    "why": "Not checked yet"
+    "page": "https://www.ramseycountymn.gov/your-government/leadership/board-commissioners/garrison-mcmurtrey-district-3",
+    "why": "alt text misspells surname as McCurtrey",
+    "img": "https://assets.ramseycountymn.gov/files/2025-08/Garrison-McMurtrey-200x250.jpg?v=1755791663"
    },
    "Rena Moran": {
-    "why": "Not checked yet"
+    "page": "https://www.ramseycountymn.gov/your-government/leadership/board-commissioners/rena-moran-district-4",
+    "why": null,
+    "img": "https://assets.ramseycountymn.gov/files/2025-08/Rena-Moran-200x250.jpg?v=1755792958"
    },
    "Rafael E. Ortega": {
-    "why": "Not checked yet"
+    "page": "https://www.ramseycountymn.gov/your-government/leadership/board-commissioners/rafael-ortega-district-5",
+    "why": null,
+    "img": "https://assets.ramseycountymn.gov/files/2025-08/Rafael-Ortega-200x250.jpg?v=1755792271"
    },
    "Mai Chong Xiong": {
-    "why": "Not checked yet"
+    "page": "https://www.ramseycountymn.gov/your-government/leadership/board-commissioners/mai-chong-xiong-district-6-board-vice-chair",
+    "why": null,
+    "img": "https://assets.ramseycountymn.gov/files/migrated-files/Mai-Chong-Xiong-200x250.jpg?v=1753925257"
    },
    "Kelly Miller": {
-    "why": "Not checked yet"
+    "page": "https://www.ramseycountymn.gov/your-government/leadership/board-commissioners/kelly-miller-district-7",
+    "why": null,
+    "img": "https://assets.ramseycountymn.gov/files/2025-08/Kelly-Miller-200x250.jpg?v=1755791910"
    }
   }
  },
@@ -5832,19 +5851,24 @@
     "why": "Roster shows only a group photo; profile page has no headshot (only logos and a video embed, no og:image)"
    },
    "Sana Siddiqui": {
-    "why": "Not checked yet"
+    "page": "https://raleighnc.gov/city-council/sana-siddiqui",
+    "why": "Raleigh roster has only a group photo (https://raleighnc.gov/sites/default/files/2026-11/city-council-2026-2028.jpg); member page has no headshot (logos and a video embed only)"
    },
    "Megan Patton": {
-    "why": "Not checked yet"
+    "page": "https://raleighnc.gov/city-council/megan-patton",
+    "why": "Raleigh roster has only a group photo (https://raleighnc.gov/sites/default/files/2026-11/city-council-2026-2028.jpg); member page has no headshot (logos and a video embed only)"
    },
    "Corey Branch": {
-    "why": "Not checked yet"
+    "page": "https://raleighnc.gov/city-council/corey-branch",
+    "why": "Raleigh roster has only a group photo (https://raleighnc.gov/sites/default/files/2026-11/city-council-2026-2028.jpg); member page has no headshot (logos and a video embed only)"
    },
    "Jane Harrison": {
-    "why": "Not checked yet"
+    "page": "https://raleighnc.gov/mpt-harrison",
+    "why": "Raleigh roster has only a group photo (https://raleighnc.gov/sites/default/files/2026-11/city-council-2026-2028.jpg); member page has no headshot (logos and a video embed only)"
    },
    "Christina Jones": {
-    "why": "Not checked yet"
+    "page": "https://raleighnc.gov/city-council/christina-jones",
+    "why": "Raleigh roster has only a group photo (https://raleighnc.gov/sites/default/files/2026-11/city-council-2026-2028.jpg); member page has no headshot (logos and a video embed only)"
    }
   },
   "county": {
@@ -5855,28 +5879,52 @@
     "cdn_ok": true
    },
    "Safiyah Jackson": {
-    "why": "Not checked yet"
+    "page": "https://www.wake.gov/departments-government/board-commissioners/about-board/commissioners/district-2",
+    "why": null,
+    "img": "https://s3.us-west-1.amazonaws.com/wakegov.com.if-us-west-1/s3fs-public/styles/max_1300x1300/public/images/2026-12/2027JacksonPortraitDigital.jpg?itok=f-CiL9C8",
+    "cdn_ok": true
    },
    "Cheryl Stallings": {
-    "why": "Not checked yet"
+    "page": "https://www.wake.gov/departments-government/board-commissioners/about-board/commissioners/district-3",
+    "why": null,
+    "img": "https://s3.us-west-1.amazonaws.com/wakegov.com.if-us-west-1/s3fs-public/styles/max_1300x1300/public/images/2026-12/2027stallingsportraitdigital.jpg?itok=h9fqn-4i",
+    "cdn_ok": true
    },
    "Susan Evans": {
-    "why": "Not checked yet"
+    "page": "https://www.wake.gov/departments-government/board-commissioners/about-board/commissioners/district-4",
+    "why": null,
+    "img": "https://s3.us-west-1.amazonaws.com/wakegov.com.if-us-west-1/s3fs-public/styles/max_1300x1300/public/images/2026-12/2027EvansPortraitDigital.jpg?itok=IFV94ehl",
+    "cdn_ok": true
    },
    "Tara Waters": {
-    "why": "Not checked yet"
+    "page": "https://www.wake.gov/departments-government/board-commissioners/about-board/commissioners/district-5",
+    "why": null,
+    "img": "https://s3.us-west-1.amazonaws.com/wakegov.com.if-us-west-1/s3fs-public/styles/max_1300x1300/public/images/2026-01/Waters_PortraitDigital.jpg?itok=-dHYDRJf",
+    "cdn_ok": true
    },
    "Shinica Thomas": {
-    "why": "Not checked yet"
+    "page": "https://www.wake.gov/departments-government/board-commissioners/about-board/commissioners/district-6",
+    "why": null,
+    "img": "https://s3.us-west-1.amazonaws.com/wakegov.com.if-us-west-1/s3fs-public/styles/max_1300x1300/public/images/2026-01/Thomas_PortraitDigital.jpg?itok=uBiaRIdL",
+    "cdn_ok": true
    },
    "Vickie Adamson": {
-    "why": "Not checked yet"
+    "page": "https://www.wake.gov/departments-government/board-commissioners/about-board/commissioners/district-7",
+    "why": null,
+    "img": "https://s3.us-west-1.amazonaws.com/wakegov.com.if-us-west-1/s3fs-public/styles/max_1300x1300/public/images/2026-01/Adamson_PortraitDigital.jpg?itok=DbVOwFwM",
+    "cdn_ok": true
    },
    "Mona Singh": {
-    "why": "Not checked yet"
+    "page": "https://www.wake.gov/departments-government/board-commissioners/about-board/commissioners/large-1",
+    "why": null,
+    "img": "https://s3.us-west-1.amazonaws.com/wakegov.com.if-us-west-1/s3fs-public/styles/max_1300x1300/public/images/2026-12/singhportraitdigital.jpg?itok=8dUfGFkB",
+    "cdn_ok": true
    },
    "Christine Kushner": {
-    "why": "Not checked yet"
+    "page": "https://www.wake.gov/departments-government/board-commissioners/about-board/commissioners/large-2",
+    "why": null,
+    "img": "https://s3.us-west-1.amazonaws.com/wakegov.com.if-us-west-1/s3fs-public/styles/max_1300x1300/public/images/2026-12/kushnerportraitdigital.jpg?itok=8S7EWylc",
+    "cdn_ok": true
    }
   }
  },
@@ -5973,19 +6021,28 @@
     "why": "Page text says 'Biography headshot of Council Member Gerdes' but no image src is exposed to fetch; roster page has no photos"
    },
    "Mike Harting": {
-    "why": "Not checked yet"
+    "page": "https://www.stpete.org/government/mayor___city_council/city_council/district_3.php",
+    "why": "fetched copy of roster and District 3 page had no portrait markup"
    },
    "Lisset Hanewicz": {
-    "why": "Not checked yet"
+    "page": "https://www.stpete.org/government/mayor___city_council/city_council/district_4.php",
+    "why": "spaces in path encoded as %20",
+    "img": "https://www.stpete.org/defaults/Photo%20Tiles/hanewicz_dist4_web.jpg?t=202201061045490"
    },
    "Deborah Figgs-Sanders": {
-    "why": "Not checked yet"
+    "page": "https://www.stpete.org/government/mayor___city_council/city_council/district_5.php",
+    "why": "spaces in path encoded as %20",
+    "img": "https://www.stpete.org/defaults/Photo%20Tiles/figgs-sanders1.png?t=202406040854420"
    },
    "Gina Driscoll": {
-    "why": "Not checked yet"
+    "page": "https://www.stpete.org/government/mayor___city_council/city_council/district_6.php",
+    "why": "232x326 per filename; spaces encoded as %20",
+    "img": "https://www.stpete.org/defaults/Photo%20Tiles/Driscoll%20232x326.jpeg?t=202109020909240"
    },
    "Corey Givens Jr.": {
-    "why": "Not checked yet"
+    "page": "https://www.stpete.org/government/mayor___city_council/city_council/district_7.php",
+    "why": "spaces in path encoded as %20",
+    "img": "https://www.stpete.org/defaults/Photo%20Tiles/givens.png?t=202501021031430"
    }
   },
   "county": {
@@ -6129,22 +6186,32 @@
   },
   "council": {
    "Ryan Balius": {
-    "why": "Not checked yet"
+    "page": "https://www.anaheim.net/3522/Council-Member-Ryan-Balius",
+    "why": "environmental photo at a transit center rather than a studio headshot",
+    "img": "https://www.anaheim.net/ImageRepository/Document?documentID=57980"
    },
    "Norma Campos Kurtz": {
-    "why": "Not checked yet"
+    "page": "https://www.anaheim.net/3524/Council-Member-Norma-Campos-Kurtz",
+    "why": "fetched copy had no image markup (only a 'Kurtz web' label, no src)"
    },
    "Kristen Maahs": {
-    "why": "Not checked yet"
+    "page": "https://www.anaheim.net/3521/Council-Member-Kristen-Maahs",
+    "why": "alt says 'wideshot'; may be a wide crop rather than a tight headshot",
+    "img": "https://www.anaheim.net/ImageRepository/Document?documentID=58009"
    },
    "Carlos A. Leon": {
-    "why": "Not checked yet"
+    "page": "https://www.anaheim.net/2314/Mayor-Pro-Tem-Carlos-A-Leon",
+    "why": "member page could not be fetched (site client_error twice); anaheim.net/173/City-Council roster also failed"
    },
    "Natalie Rubalcava": {
-    "why": "Not checked yet"
+    "page": "https://www.anaheim.net/3523/Council-Member-Natalie-Rubalcava",
+    "why": null,
+    "img": "https://www.anaheim.net/ImageRepository/Document?documentID=58060"
    },
    "Natalie Meeks": {
-    "why": "Not checked yet"
+    "page": "https://www.anaheim.net/5175/Council-Member-Natalie-Meeks",
+    "why": null,
+    "img": "https://www.anaheim.net/ImageRepository/Document?documentID=58063"
    }
   }
  },
@@ -6692,27 +6759,39 @@
     "why": "department page lists name with no portrait and no member page link; other county pages not checked (fetch budget ran out)"
    },
    "Curtis Parrish": {
-    "why": "Not checked yet"
+    "page": "https://www.lubbockcounty.gov/department/division.php?fDD=6-21",
+    "why": "fetched copy had no image markup (County Judge page)"
    }
   },
   "council": {
    "Christy Martinez-Garcia": {
-    "why": "Not checked yet"
+    "page": "https://www.mylubbock.us/835/City-Council",
+    "why": "alt text misspells Garcia",
+    "img": "https://www.mylubbock.us/ImageRepository/Document?documentID=10766"
    },
    "Gordon Harris": {
-    "why": "Not checked yet"
+    "page": "https://www.mylubbock.us/835/City-Council",
+    "why": null,
+    "img": "https://www.mylubbock.us/ImageRepository/Document?documentID=10768"
    },
    "David Bruegel": {
-    "why": "Not checked yet"
-   },
-   "Brayden Rose": {
-    "why": "Not checked yet"
+    "page": "https://www.mylubbock.us/835/City-Council",
+    "why": null,
+    "img": "https://www.mylubbock.us/ImageRepository/Document?documentID=10767"
    },
    "Jennifer Wilson": {
-    "why": "Not checked yet"
+    "page": "https://www.mylubbock.us/835/City-Council",
+    "why": "listed as Dr. Jennifer Wilson, D5 Mayor Pro Tem; alt misspells Wilson",
+    "img": "https://www.mylubbock.us/ImageRepository/Document?documentID=10769"
    },
    "Tim Collins": {
-    "why": "Not checked yet"
+    "page": "https://www.mylubbock.us/835/City-Council",
+    "why": null,
+    "img": "https://www.mylubbock.us/ImageRepository/Document?documentID=10771"
+   },
+   "Brayden Rose": {
+    "page": "https://www.mylubbock.us/865/District-4",
+    "why": "STALE NAME: official roster and District 4 page show Tim Green in D4 (elected Aug 2026; photo documentID=10772); Brayden Rose not on roster, not swapped"
    }
   }
  },
@@ -6832,365 +6911,554 @@
    },
    "Maria Tu": {
     "page": "https://www.plano.gov/councilmember-maria-tu",
-    "why": "Fetcher got a cached copy with no headshot image exposed; other Plano pages show headshots on content.civicplus.com, so a re-check may find it"
+    "why": "fetched copy of official member page had no headshot markup (only City of Plano logos/og:image); roster has no portraits"
    },
    "John B. Muns": {
     "page": "https://www.plano.gov/mayor-john-b-muns",
-    "why": "Fetcher got a cached copy with no headshot image exposed; re-check needed (fetch budget ran out)"
+    "why": "image hosted on CivicPlus CMS (content.civicplus.com), embedded on plano.gov",
+    "img": "https://content.civicplus.com/api/assets/tx-plano/c22823c0-59f3-4bc3-86ed-44453c8543f6?cache=1800",
+    "cdn_ok": true
    },
    "Rick Horne": {
     "page": "https://www.plano.gov/mayor-pro-tem-rick-horne",
-    "why": "Fetcher got a cached copy with no headshot image exposed; re-check needed (fetch budget ran out)"
+    "why": "fetched copy of official member page had no headshot markup (only City of Plano logos/og:image); roster has no portraits"
    },
    "Vidal Quintanilla": {
-    "page": "https://www.plano.gov/deputy-mayor-pro-tem-vidal-quintanilla",
-    "why": "Fetcher got a cached copy with no headshot image exposed; re-check needed (fetch budget ran out)"
+    "page": "https://www.plano.gov/deputy-mayor-pro-tem-vidal-quintanilla?contentId=204cc62f-1db3-4226-a9d2-cfce051e08d4",
+    "why": "image hosted on CivicPlus CMS (content.civicplus.com), embedded on plano.gov",
+    "img": "https://content.civicplus.com/api/assets/tx-plano/d7e28bad-d5a9-4cee-9b53-9bd47333b584?cache=1800",
+    "cdn_ok": true
    },
    "Bob Kehr": {
     "page": "https://www.plano.gov/councilmember-bob-kehr",
-    "why": "Fetcher got a cached copy with no headshot image exposed; re-check needed (fetch budget ran out)"
-   }
-  }
- },
- "Louisville|KY": {
-  "council": {
-   "Tammy Hawkins": {
-    "why": "Not checked yet"
-   },
-   "Barbara Shanklin": {
-    "why": "Not checked yet"
-   },
-   "Shameka Parrish-Wright": {
-    "why": "Not checked yet"
-   },
-   "Ken Herndon": {
-    "why": "Not checked yet"
-   },
-   "Donna L. Purvis": {
-    "why": "Not checked yet"
-   },
-   "JP Lyninger": {
-    "why": "Not checked yet"
-   },
-   "Paula McCraney": {
-    "why": "Not checked yet"
-   },
-   "Ben Reno-Weber": {
-    "why": "Not checked yet"
-   },
-   "Andrew Owen": {
-    "why": "Not checked yet"
-   },
-   "Josie Raymond": {
-    "why": "Not checked yet"
-   },
-   "Kevin Kramer": {
-    "why": "Not checked yet"
-   },
-   "Jonathan \"JJ\" Joseph": {
-    "why": "Not checked yet"
-   },
-   "Dan Seum, Jr.": {
-    "why": "Not checked yet"
-   },
-   "Crystal Bast": {
-    "why": "Not checked yet"
-   },
-   "Jennifer Chappell": {
-    "why": "Not checked yet"
-   },
-   "Scott Reed": {
-    "why": "Not checked yet"
-   },
-   "Markus Winkler": {
-    "why": "Not checked yet"
-   },
-   "Marilyn Parker": {
-    "why": "Not checked yet"
-   },
-   "Anthony Piagentini": {
-    "why": "Not checked yet"
-   },
-   "Stuart Benson": {
-    "why": "Not checked yet"
-   },
-   "Betsy Ruhe": {
-    "why": "Not checked yet"
-   },
-   "Kevin Bratcher": {
-    "why": "Not checked yet"
-   },
-   "Jeff Hudson": {
-    "why": "Not checked yet"
-   },
-   "Ginny Mulvey-Woolridge": {
-    "why": "Not checked yet"
-   },
-   "Khalil Batshon": {
-    "why": "Not checked yet"
-   },
-   "Brent Ackerson": {
-    "why": "Not checked yet"
-   }
-  }
- },
- "Virginia Beach|VA": {
-  "council": {
-   "David Hutcheson": {
-    "why": "Not checked yet"
-   },
-   "Barbara M. Henley": {
-    "why": "Not checked yet"
-   },
-   "Michael F. Berlucchi": {
-    "why": "Not checked yet"
-   },
-   "Dr. Amelia N. Ross-Hammond": {
-    "why": "Not checked yet"
-   },
-   "Rosemary Wilson": {
-    "why": "Not checked yet"
-   },
-   "Robert W. \"Worth\" Remick": {
-    "why": "Not checked yet"
-   },
-   "Cal \"Cash\" Jackson-Green": {
-    "why": "Not checked yet"
-   },
-   "Stacy Cummings": {
-    "why": "Not checked yet"
-   },
-   "Joashua F. \"Joash\" Schulman": {
-    "why": "Not checked yet"
-   },
-   "Jennifer V. Rouse": {
-    "why": "Not checked yet"
+    "why": "fetched copy of official member page had no headshot markup (only City of Plano logos/og:image); roster has no portraits"
    }
   }
  },
  "Tulsa|OK": {
   "council": {
    "Vanessa Hall-Harper": {
-    "why": "Not checked yet"
+    "page": "https://www.tulsacouncil.org/",
+    "why": "official council site serves images from Wix CDN static.wixstatic.com; 207x259 thumbnail, no larger link in HTML",
+    "img": "https://static.wixstatic.com/media/555e67_07fb1cb78d4945fa8c8e2302de4d8049~mv2.jpg/v1/crop/x_1,y_0,w_1657,h_2073/fill/w_207,h_259,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/D1-Vanessa-Hall-Harper-2026.jpg",
+    "cdn_ok": true
    },
    "Anthony Archie": {
-    "why": "Not checked yet"
+    "page": "https://www.tulsacouncil.org/",
+    "why": "official council site serves images from Wix CDN static.wixstatic.com; 207x259 thumbnail, no larger link in HTML",
+    "img": "https://static.wixstatic.com/media/555e67_80468d97e1754ab19f19972baac1656c~mv2.jpg/v1/crop/x_1,y_0,w_1959,h_2451/fill/w_207,h_259,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/D2-Anthony-Archie-2026.jpg",
+    "cdn_ok": true
    },
    "Jackie Dutton": {
-    "why": "Not checked yet"
+    "page": "https://www.tulsacouncil.org/",
+    "why": "official council site serves images from Wix CDN static.wixstatic.com; 207x259 thumbnail, no larger link in HTML",
+    "img": "https://static.wixstatic.com/media/555e67_9d6ba120cd804b6f921ed6fdd61f09b0~mv2.jpg/v1/crop/x_1,y_0,w_2215,h_2771/fill/w_207,h_259,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/D3-Jackie-Dutton-2026.jpg",
+    "cdn_ok": true
    },
    "Laura Bellis": {
-    "why": "Not checked yet"
+    "page": "https://www.tulsacouncil.org/",
+    "why": "official council site serves images from Wix CDN static.wixstatic.com; 207x259 thumbnail, no larger link in HTML",
+    "img": "https://static.wixstatic.com/media/555e67_a8b27dfbc03f457387317c65c0fd6814~mv2.jpg/v1/crop/x_2,y_0,w_3500,h_4379/fill/w_207,h_259,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/D4-Laura-Bellis-2026.jpg",
+    "cdn_ok": true
    },
    "Karen Gilbert": {
-    "why": "Not checked yet"
+    "page": "https://www.tulsacouncil.org/",
+    "why": "official council site serves images from Wix CDN static.wixstatic.com; 207x259 thumbnail, no larger link in HTML",
+    "img": "https://static.wixstatic.com/media/555e67_3966ed1032574ff4bdb2d6f19b11e822~mv2.jpg/v1/crop/x_1,y_0,w_1955,h_2446/fill/w_207,h_259,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/D5-Karen-Gilbert-2026.jpg",
+    "cdn_ok": true
    },
    "Christian Bengel": {
-    "why": "Not checked yet"
+    "page": "https://www.tulsacouncil.org/",
+    "why": "official council site serves images from Wix CDN static.wixstatic.com; 207x259 thumbnail, no larger link in HTML",
+    "img": "https://static.wixstatic.com/media/555e67_5c22cc0f93994c4a851f7b1df81dd0c6~mv2.jpg/v1/crop/x_1,y_0,w_1865,h_2334/fill/w_207,h_259,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/D6-Christian-Bengel-2026.jpg",
+    "cdn_ok": true
    },
    "Lori Decter Wright": {
-    "why": "Not checked yet"
+    "page": "https://www.tulsacouncil.org/",
+    "why": "official council site serves images from Wix CDN static.wixstatic.com; 207x259 thumbnail, no larger link in HTML",
+    "img": "https://static.wixstatic.com/media/555e67_c682761a43f64402ae6728df84c46776~mv2.jpg/v1/crop/x_1,y_0,w_1897,h_2374/fill/w_207,h_259,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/D7-Lori-Decter-Wright-2026.jpg",
+    "cdn_ok": true
    },
    "Phil Lakin, Jr.": {
-    "why": "Not checked yet"
+    "page": "https://www.tulsacouncil.org/",
+    "why": "official council site serves images from Wix CDN static.wixstatic.com; 207x259 thumbnail, no larger link in HTML",
+    "img": "https://static.wixstatic.com/media/555e67_f027b16fec9d47ecbbaf44ce24a9d360~mv2.jpg/v1/crop/x_0,y_45,w_3190,h_3897/fill/w_212,h_259,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/D8-Phil-Lakin-2026.jpg",
+    "cdn_ok": true
    },
    "Pete Regan": {
-    "why": "Not checked yet"
+    "page": "https://www.tulsacouncil.org/district-9",
+    "why": "roster shows a Tulsa flag graphic for District 9; district page names Pete Regan in heading but bio/captions describe Carol Bush; unlabeled top image not identifiable as Regan"
    }
   },
   "county": {
    "Stan Sallee": {
-    "why": "Not checked yet"
+    "page": "https://www2.tulsacounty.org/government/elected-officials/stan-sallee/",
+    "why": "roster page copy had no image markup; photo from member page (relative src resolved to page host)",
+    "img": "https://www2.tulsacounty.org/media/urafena4/ss.jpg"
    },
    "Karen Keith": {
-    "why": "Not checked yet"
+    "page": "https://www2.tulsacounty.org/government/elected-officials/karen-keith/",
+    "why": "roster page copy had no image markup; photo from member page (relative src resolved to page host)",
+    "img": "https://www2.tulsacounty.org/media/3debdhlo/kk.jpg"
    },
    "Kelly Dunkerley": {
-    "why": "Not checked yet"
-   }
-  }
- },
- "Riverside|CA": {
-  "council": {
-   "Philip Falcone": {
-    "why": "Not checked yet"
-   },
-   "Aram Ayra": {
-    "why": "Not checked yet"
-   },
-   "Steven Robillard": {
-    "why": "Not checked yet"
-   },
-   "Chuck Conder": {
-    "why": "Not checked yet"
-   },
-   "Sean Mill": {
-    "why": "Not checked yet"
-   },
-   "Luis Hernandez": {
-    "why": "Not checked yet"
-   },
-   "Steve Hemenway": {
-    "why": "Not checked yet"
-   }
-  },
-  "county": {
-   "Jose Medina": {
-    "why": "Not checked yet"
-   },
-   "Karen Spiegel": {
-    "why": "Not checked yet"
-   },
-   "Chuck Washington": {
-    "why": "Not checked yet"
-   },
-   "V. Manuel Perez": {
-    "why": "Not checked yet"
-   },
-   "Yxstian Gutierrez": {
-    "why": "Not checked yet"
+    "page": "https://www2.tulsacounty.org/government/elected-officials/kelly-dunkerley/",
+    "why": "roster page copy had no image markup; photo from member page (relative src resolved to page host)",
+    "img": "https://www2.tulsacounty.org/media/fvxj0uzj/dunkerley-heashot-pdf.jpg"
    }
   }
  },
  "Wichita|KS": {
   "council": {
    "Joseph Shepard": {
-    "why": "Not checked yet"
+    "page": "https://www.wichita.gov/599/City-Council",
+    "why": null,
+    "img": "https://www.wichita.gov/ImageRepository/Document?documentId=36340"
    },
    "Becky Pattison Tuttle": {
-    "why": "Not checked yet"
+    "page": "https://www.wichita.gov/599/City-Council",
+    "why": "roster captions her 'Becky Tuttle' (District 2); image has empty alt",
+    "img": "https://www.wichita.gov/ImageRepository/Document?documentId=10148"
    },
    "Mike Hoheisel": {
-    "why": "Not checked yet"
+    "page": "https://www.wichita.gov/599/City-Council",
+    "why": null,
+    "img": "https://www.wichita.gov/ImageRepository/Document?documentId=10139"
    },
    "Dalton Glasscock": {
-    "why": "Not checked yet"
+    "page": "https://www.wichita.gov/599/City-Council",
+    "why": "CHECK: roster places this image under Glasscock (D4) but its title attribute reads 'Jeff Blubaugh' (possibly stale metadata); member page copy showed no image, so not independently confirmed",
+    "img": "https://www.wichita.gov/ImageRepository/Document?documentID=10140",
+    "check": "CHECK: roster places this image under Glasscock (D4) but its title attribute reads 'Jeff Blubaugh' (possibly stale metadata); member page copy showed no image, so not independently confirmed"
    },
    "J.V. Johnston": {
-    "why": "Not checked yet"
+    "page": "https://www.wichita.gov/751/Council-Member",
+    "why": "roster image title read 'Bryan Frye' but member page confirms same image with alt/title 'J.V. Johnston'",
+    "img": "https://www.wichita.gov/ImageRepository/Document?documentID=10141"
    },
    "Maggie Ballard": {
-    "why": "Not checked yet"
+    "page": "https://www.wichita.gov/599/City-Council",
+    "why": "image has empty alt; title attribute 'Maggie Ballard'",
+    "img": "https://www.wichita.gov/ImageRepository/Document?documentID=10142"
    }
   },
   "county": {
    "Pete Meitzner": {
-    "why": "Not checked yet"
+    "page": "https://www.sedgwickcounty.org/commissioners/1st-district-pete-meitzner/",
+    "why": "no standalone portrait on roster or member page; only a wide header banner https://www.sedgwickcounty.org/media/68177/d1-website-header.jpg (alt 'District 1 Pete Meitzner'), not confirmed to be a portrait"
    },
    "Jeff Blubaugh": {
-    "why": "Not checked yet"
+    "page": "https://sedgwickcounty.org/commissioners",
+    "why": null,
+    "img": "https://www.sedgwickcounty.org/media/68164/jeff-blubaugh_web.jpg"
    },
    "Stephanie Wise": {
-    "why": "Not checked yet"
+    "page": "https://sedgwickcounty.org/commissioners",
+    "why": null,
+    "img": "https://www.sedgwickcounty.org/media/68165/stephanie-wise_web.jpg"
    },
    "Ryan Baty": {
-    "why": "Not checked yet"
+    "page": "https://www.sedgwickcounty.org/commissioners/4th-district-ryan-baty/",
+    "why": "no standalone portrait on roster or member page; only a wide header banner https://www.sedgwickcounty.org/media/68178/d4-website-header.jpg (alt 'District 4 Ryan Baty'), not confirmed to be a portrait"
    },
    "Jim Howell": {
-    "why": "Not checked yet"
-   }
-  }
- },
- "Winston-Salem|NC": {
-  "council": {
-   "Denise D. Adams": {
-    "why": "Not checked yet"
-   },
-   "Barbara H. Burke": {
-    "why": "Not checked yet"
-   },
-   "Annette Scippio": {
-    "why": "Not checked yet"
-   },
-   "James Taylor Jr.": {
-    "why": "Not checked yet"
-   },
-   "Vivian V. Joiner": {
-    "why": "Not checked yet"
-   },
-   "Scott Andree-Bowen": {
-    "why": "Not checked yet"
-   },
-   "Robert C. Clark": {
-    "why": "Not checked yet"
-   },
-   "Regina Ford Hall": {
-    "why": "Not checked yet"
-   }
-  },
-  "county": {
-   "Gloria D. Whisenhunt": {
-    "why": "Not checked yet"
-   },
-   "G. Gray Wilson": {
-    "why": "Not checked yet"
-   },
-   "Richard V. Linville": {
-    "why": "Not checked yet"
-   },
-   "Marsie West": {
-    "why": "Not checked yet"
-   },
-   "Malishai Woodbury": {
-    "why": "Not checked yet"
-   },
-   "Tonya D. McDaniel": {
-    "why": "Not checked yet"
-   },
-   "Dan Besse": {
-    "why": "Not checked yet"
+    "page": "https://www.sedgwickcounty.org/commissioners/5th-district-jim-howell/",
+    "why": "no standalone portrait on roster or member page; only a wide header banner https://www.sedgwickcounty.org/media/68179/d5-website-header.jpg (alt 'District 5 Jim Howell'), not confirmed to be a portrait"
    }
   }
  },
  "Santa Ana|CA": {
   "council": {
    "Thai Viet Phan": {
-    "why": "Not checked yet"
+    "page": "https://santa-ana.org/thai-phan",
+    "why": "member page copy had no portrait markup (only ward maps); santa-ana.gov roster returned client_error to fetcher"
    },
    "Jessie Lopez": {
-    "why": "Not checked yet"
+    "page": "https://santa-ana.gov/jessie-lopez/",
+    "why": "santa-ana.gov (roster and member page) returned client_error to fetcher; not reached"
    },
    "Johnathan Ryan Hernandez": {
-    "why": "Not checked yet"
+    "page": "https://santa-ana.org/johnathan-hernandez",
+    "why": "member page has a headshot (alt seen) but fetched copy gave no image URL; santa-ana.gov returned client_error"
    }
   },
   "county": {
    "Janet Nguyen": {
-    "why": "Not checked yet"
+    "page": "https://board.oc.gov/about-board",
+    "why": null,
+    "img": "https://board.oc.gov/sites/bos.egovoc.com/files/2026-08/BOS_Nguyen.jpg"
    },
    "Vicente Sarmiento": {
-    "why": "Not checked yet"
+    "page": "https://board.oc.gov/about-board",
+    "why": null,
+    "img": "https://board.oc.gov/sites/bos.egovoc.com/files/2026-08/BOS_Sarmiento.jpg"
    },
    "Donald P. Wagner": {
-    "why": "Not checked yet"
+    "page": "https://board.oc.gov/about-board",
+    "why": null,
+    "img": "https://board.oc.gov/sites/bos.egovoc.com/files/2026-08/BOS_Wagner.jpg"
    },
    "Doug Chaffee": {
-    "why": "Not checked yet"
+    "page": "https://board.oc.gov/about-board",
+    "why": null,
+    "img": "https://board.oc.gov/sites/bos.egovoc.com/files/2026-08/BOS_Chaffeet.jpg"
    },
    "Katrina Foley": {
-    "why": "Not checked yet"
+    "page": "https://board.oc.gov/about-board",
+    "why": null,
+    "img": "https://board.oc.gov/sites/bos.egovoc.com/files/2026-08/BOS_Foley.jpg"
+   }
+  }
+ },
+ "Louisville|KY": {
+  "council": {
+   "Tammy Hawkins": {
+    "page": "https://louisvilleky.gov/government/metro-council-district-1",
+    "why": "300x300 headshot style; relative src resolved to louisvilleky.gov",
+    "img": "https://louisvilleky.gov/sites/default/files/styles/headshot/public/2025-03/d1-tammy-hawkins-300x300_0.png?itok=THiNK4-y"
+   },
+   "Barbara Shanklin": {
+    "page": "https://louisvilleky.gov/government/metro-council-district-2",
+    "why": "300x300 headshot style; relative src resolved to louisvilleky.gov",
+    "img": "https://louisvilleky.gov/sites/default/files/styles/headshot/public/2025-02/d2-barbara-shanklin-300x300.png?itok=DCaMMqjq"
+   },
+   "Shameka Parrish-Wright": {
+    "page": "https://louisvilleky.gov/government/metro-council-district-3",
+    "why": "300x300 headshot style; relative src resolved to louisvilleky.gov",
+    "img": "https://louisvilleky.gov/sites/default/files/styles/headshot/public/2023-12/d3-parrish-wright-300x300_0.png?itok=Tj1kTQoX"
+   },
+   "Ken Herndon": {
+    "page": "https://louisvilleky.gov/government/metro-council-district-4",
+    "why": "300x300 headshot style; relative src resolved to louisvilleky.gov",
+    "img": "https://louisvilleky.gov/sites/default/files/styles/headshot/public/2026-03/D4%20-%20Ken%20Herndon%202026%20-%20300x300.png?itok=H6trhUD3"
+   },
+   "JP Lyninger": {
+    "page": "https://louisvilleky.gov/government/metro-council-district-6",
+    "why": "300x300 headshot style; relative src resolved to louisvilleky.gov",
+    "img": "https://louisvilleky.gov/sites/default/files/styles/headshot/public/2025-03/d6-jp-lyninger-300x300.png?itok=P94i7dV9"
+   },
+   "Ben Reno-Weber": {
+    "page": "https://louisvilleky.gov/government/metro-council-district-8",
+    "why": "300x300 headshot style; relative src resolved to louisvilleky.gov",
+    "img": "https://louisvilleky.gov/sites/default/files/styles/headshot/public/2025-03/d08-ben-reno-weber-300x300_0.png?itok=235ynH5Z"
+   },
+   "Andrew Owen": {
+    "page": "https://louisvilleky.gov/government/metro-council-district-9",
+    "why": "300x300 headshot style; relative src resolved to louisvilleky.gov",
+    "img": "https://louisvilleky.gov/sites/default/files/styles/headshot/public/2025-03/d09-andrew-owen-300x300.png?itok=azj4aBx0"
+   },
+   "Josie Raymond": {
+    "page": "https://louisvilleky.gov/government/metro-council-district-10",
+    "why": "300x300 headshot style; relative src resolved to louisvilleky.gov",
+    "img": "https://louisvilleky.gov/sites/default/files/styles/headshot/public/2025-03/d10-josie-raymond-300x300.png?itok=Th4YiHM9"
+   },
+   "Jennifer Chappell": {
+    "page": "https://louisvilleky.gov/government/metro-council-district-15",
+    "why": "300x300 headshot style; relative src resolved to louisvilleky.gov",
+    "img": "https://louisvilleky.gov/sites/default/files/styles/headshot/public/2025-03/d15-jennifer-chappell-300x300.png?itok=pqgmRNJr"
+   },
+   "Betsy Ruhe": {
+    "page": "https://louisvilleky.gov/government/metro-council-district-21",
+    "why": "300x300 headshot style; relative src resolved to louisvilleky.gov",
+    "img": "https://louisvilleky.gov/sites/default/files/styles/headshot/public/2025-03/d21-betsy-ruhe-300x300.2.png?itok=qzVOqAln"
+   },
+   "Brent Ackerson": {
+    "page": "https://louisvilleky.gov/government/metro-council-district-26",
+    "why": "300x300 headshot style; relative src resolved to louisvilleky.gov",
+    "img": "https://louisvilleky.gov/sites/default/files/styles/headshot/public/2025-03/d26-brent-ackerson-300x300.png?itok=A32-yl-k"
+   },
+   "Donna L. Purvis": {
+    "page": "https://louisvilleky.gov/government/metro-council-district-5",
+    "why": "not reached: district page returned client_error to fetcher (district number assumed from roster order); roster page copy had no member list"
+   },
+   "Paula McCraney": {
+    "page": "https://louisvilleky.gov/government/metro-council-district-7",
+    "why": "not reached: district page returned client_error to fetcher (district number assumed from roster order); roster page copy had no member list"
+   },
+   "Kevin Kramer": {
+    "page": "https://louisvilleky.gov/government/metro-council-district-11",
+    "why": "not reached: district page returned client_error to fetcher (district number assumed from roster order); roster page copy had no member list"
+   },
+   "Jonathan \"JJ\" Joseph": {
+    "page": "https://louisvilleky.gov/government/metro-council-district-12",
+    "why": "not reached: district page returned client_error to fetcher (district number assumed from roster order); roster page copy had no member list"
+   },
+   "Dan Seum, Jr.": {
+    "page": "https://louisvilleky.gov/government/metro-council-district-13",
+    "why": "not reached: district page returned client_error to fetcher (district number assumed from roster order); roster page copy had no member list"
+   },
+   "Crystal Bast": {
+    "page": "https://louisvilleky.gov/government/metro-council-district-14",
+    "why": "not reached: district page returned client_error to fetcher (district number assumed from roster order); roster page copy had no member list"
+   },
+   "Scott Reed": {
+    "page": "https://louisvilleky.gov/government/metro-council-district-16",
+    "why": "not reached: district page returned client_error to fetcher (district number assumed from roster order); roster page copy had no member list"
+   },
+   "Markus Winkler": {
+    "page": "https://louisvilleky.gov/government/metro-council-district-17",
+    "why": "not reached: district page returned client_error to fetcher (district number assumed from roster order); roster page copy had no member list"
+   },
+   "Anthony Piagentini": {
+    "page": "https://louisvilleky.gov/government/metro-council-district-19",
+    "why": "not reached: district page returned client_error to fetcher (district number assumed from roster order); roster page copy had no member list"
+   },
+   "Stuart Benson": {
+    "page": "https://louisvilleky.gov/government/metro-council-district-20",
+    "why": "not reached: district page returned client_error to fetcher (district number assumed from roster order); roster page copy had no member list"
+   },
+   "Kevin Bratcher": {
+    "page": "https://louisvilleky.gov/government/metro-council-district-22",
+    "why": "not reached: district page returned client_error to fetcher (district number assumed from roster order); roster page copy had no member list"
+   },
+   "Ginny Mulvey-Woolridge": {
+    "page": "https://louisvilleky.gov/government/metro-council-district-24",
+    "why": "not reached: district page returned client_error to fetcher (district number assumed from roster order); roster page copy had no member list"
+   },
+   "Khalil Batshon": {
+    "page": "https://louisvilleky.gov/government/metro-council-district-25",
+    "why": "not reached: district page returned client_error to fetcher (district number assumed from roster order); roster page copy had no member list"
+   },
+   "Marilyn Parker": {
+    "page": "https://louisvilleky.gov/government/metro-council-district-18",
+    "why": "page names her and shows portrait label but fetched copy gave no image URL"
+   },
+   "Jeff Hudson": {
+    "page": "https://louisvilleky.gov/government/metro-council-district-23",
+    "why": "fetched copy of District 23 page had only a heading, no member name or image markup"
+   }
+  }
+ },
+ "Winston-Salem|NC": {
+  "council": {
+   "Denise D. Adams": {
+    "page": "https://www.cityofws.org/3565/Council-Member-Denise-D-Adams",
+    "why": null,
+    "img": "https://www.cityofws.org/ImageRepository/Document?documentId=36346"
+   },
+   "Barbara H. Burke": {
+    "page": "https://www.cityofws.org/3555/Council-Member-Barbara-H-Burke",
+    "why": null,
+    "img": "https://www.cityofws.org/ImageRepository/Document?documentId=36344"
+   },
+   "Annette Scippio": {
+    "page": "https://www.cityofws.org/640/Council-Member-Annette-Scippio",
+    "why": null,
+    "img": "https://www.cityofws.org/ImageRepository/Document?documentId=36343"
+   },
+   "James Taylor Jr.": {
+    "page": "https://www.cityofws.org/3574/Council-Member-James-Taylor-Jr",
+    "why": "alt text says 'John Taylor' but image is on James Taylor Jr.'s official member page",
+    "img": "https://www.cityofws.org/ImageRepository/Document?documentId=36348"
+   },
+   "Vivian V. Joiner": {
+    "page": "https://www.cityofws.org/3559/Council-Member-Vivian-Joiner",
+    "why": "alt text spells surname 'Joyner'; page says Joiner",
+    "img": "https://www.cityofws.org/ImageRepository/Document?documentId=36349"
+   },
+   "Scott Andree-Bowen": {
+    "page": "https://www.cityofws.org/3562/Council-Member-Scott-Andree-Bowen",
+    "why": null,
+    "img": "https://www.cityofws.org/ImageRepository/Document?documentId=36366"
+   },
+   "Robert C. Clark": {
+    "page": "https://www.cityofws.org/3568/Council-Member-Robert-C-Clark",
+    "why": null,
+    "img": "https://www.cityofws.org/ImageRepository/Document?documentId=36325"
+   },
+   "Regina Ford Hall": {
+    "page": "https://www.cityofws.org/3569/Council-Member-Regina-Ford-Hall",
+    "why": "alt text says West Ward; page says Northwest Ward",
+    "img": "https://www.cityofws.org/ImageRepository/Document?documentId=36324"
+   }
+  },
+  "county": {
+   "Gloria D. Whisenhunt": {
+    "page": "https://forsyth.cc/Commissioners/meet_whisenhunt.aspx",
+    "why": null,
+    "img": "https://forsyth.cc/commissioners/assets/img/gloria_whisenhunt.jpg"
+   },
+   "G. Gray Wilson": {
+    "page": "https://www.forsyth.cc/commissioners/meet_wilson.aspx",
+    "why": null,
+    "img": "https://www.forsyth.cc/commissioners/assets/img/gray_wilson.jpg"
+   },
+   "Richard V. Linville": {
+    "page": "https://forsyth.cc/Commissioners/meet_linville.aspx",
+    "why": null,
+    "img": "https://forsyth.cc/commissioners/assets/img/linville.jpg"
+   },
+   "Marsie West": {
+    "page": "https://forsyth.cc/Commissioners/meet_west.aspx",
+    "why": "roster's district map section names Chris Parker (meet_parker.aspx) rather than West; West still has her own member page",
+    "img": "https://forsyth.cc/commissioners/assets/img/west.jpg"
+   },
+   "Malishai Woodbury": {
+    "page": "https://forsyth.cc/Commissioners/meet_woodbury.aspx",
+    "why": null,
+    "img": "https://forsyth.cc/commissioners/assets/img/Malishai_Woodbury.jpg"
+   },
+   "Tonya D. McDaniel": {
+    "page": "https://forsyth.cc/Commissioners/meet_mcdaniel.aspx",
+    "why": null,
+    "img": "https://forsyth.cc/commissioners/assets/img/Tonya_McDaniel.jpg"
+   },
+   "Dan Besse": {
+    "page": "https://forsyth.cc/Commissioners/meet_besse.aspx",
+    "why": null,
+    "img": "https://forsyth.cc/commissioners/assets/img/besse.jpg"
+   }
+  }
+ },
+ "Riverside|CA": {
+  "council": {
+   "Philip Falcone": {
+    "page": "https://riversideca.gov/council/wards/ward-1",
+    "why": null,
+    "img": "https://riversideca.gov/sites/default/files/Ward%201-Philip%20Falcone_Council%20Hexagon.jpg"
+   },
+   "Aram Ayra": {
+    "page": "https://riversideca.gov/council/wards/ward-2",
+    "why": null,
+    "img": "https://riversideca.gov/sites/default/files/Ward%202-AramAyra_Council%20Hexagon.jpg"
+   },
+   "Steven Robillard": {
+    "page": "https://riversideca.gov/council/wards/ward-3",
+    "why": null,
+    "img": "https://riversideca.gov/sites/default/files/council/images/2026/Ward%203-Steven%20Robillard_Council%20Hexagon.jpg"
+   },
+   "Chuck Conder": {
+    "page": "https://riversideca.gov/council/wards/ward-4",
+    "why": "filename spells surname 'Condor'; hexagon-cropped graphic",
+    "img": "https://riversideca.gov/sites/default/files/Chuck%20Condor%20Council%20Hexagon.png"
+   },
+   "Sean Mill": {
+    "page": "https://riversideca.gov/council/wards/ward-5",
+    "why": null,
+    "img": "https://riversideca.gov/sites/default/files/Ward%205-Sean%20Mill_Council%20Hexagon.jpg"
+   },
+   "Luis Hernandez": {
+    "page": "https://riversideca.gov/council/wards/ward-6",
+    "why": "src written with raw spaces on page; percent-encoded here",
+    "img": "https://riversideca.gov/sites/default/files/council/images/2026/Luis%20Hernandez_Council%20Hexagon.png"
+   },
+   "Steve Hemenway": {
+    "page": "https://riversideca.gov/council/wards/ward-7",
+    "why": "Ward 7 page's only portrait is a 2019 file named 'Ronaldo Ward 3 Close Council Hexagon Template.jpg' (https://riversideca.gov/sites/default/files/council/images/2019/Ronaldo%20Ward%203%20Close%20Council%20Hexagon%20Template.jpg), apparently a stale image of a former Ward 3 member, not Hemenway"
+   }
+  },
+  "county": {
+   "Jose Medina": {
+    "page": "https://rivcodistrict1.org/",
+    "why": "fetched copy of the county District 1 site had no image markup (only 'Small Headshot' label); rivco.org/node/776 and rivcocob.org stored copies have no images and still list Kevin Jeffries for District 1"
+   },
+   "Karen Spiegel": {
+    "page": "https://rivcodistrict2.org/",
+    "why": "fetched copy had no image markup (only 'Supervisor Spiegel' image label, no src)"
+   },
+   "Chuck Washington": {
+    "page": "https://supervisorchuckwashington.com/",
+    "why": "fetched copy had no image markup (only 'CW Headshot New' label, no src); site is the District 3 office site on a .com domain"
+   },
+   "V. Manuel Perez": {
+    "page": "https://rivco4.org/about-manuel-team",
+    "why": "fetched copy had no image markup (only 'Manuel Perez Portrait' label, no src); rivco4.org/node/1366 also none"
+   },
+   "Yxstian Gutierrez": {
+    "page": "https://rivco.org/node/776",
+    "why": "no official District 5 site found by search; county board page copy had no image markup"
+   }
+  }
+ },
+ "Virginia Beach|VA": {
+  "council": {
+   "David Hutcheson": {
+    "page": "https://clerk.virginiabeach.gov/city-council/city-council-members",
+    "why": "400x400 crop; image served from the city's CloudFront CDN (d1ivb2c2d81ilf.cloudfront.net), embedded on the official clerk roster",
+    "img": "https://d1ivb2c2d81ilf.cloudfront.net/city-clerk/City-Council/_400x400_crop_center-center_none/David-Hutcheson.jpg",
+    "cdn_ok": true
+   },
+   "Barbara M. Henley": {
+    "page": "https://clerk.virginiabeach.gov/city-council/city-council-members",
+    "why": "400x400 crop; image served from the city's CloudFront CDN (d1ivb2c2d81ilf.cloudfront.net), embedded on the official clerk roster",
+    "img": "https://d1ivb2c2d81ilf.cloudfront.net/city-clerk/City-Council/_400x400_crop_center-center_none/Barbara-Henley.jpg",
+    "cdn_ok": true
+   },
+   "Michael F. Berlucchi": {
+    "page": "https://clerk.virginiabeach.gov/city-council/city-council-members",
+    "why": "400x400 crop; image served from the city's CloudFront CDN (d1ivb2c2d81ilf.cloudfront.net), embedded on the official clerk roster",
+    "img": "https://d1ivb2c2d81ilf.cloudfront.net/city-clerk/City-Council/_400x400_crop_center-center_none/Michael-Berlucchi.jpg",
+    "cdn_ok": true
+   },
+   "Dr. Amelia N. Ross-Hammond": {
+    "page": "https://clerk.virginiabeach.gov/city-council/city-council-members",
+    "why": "400x400 crop; image served from the city's CloudFront CDN (d1ivb2c2d81ilf.cloudfront.net), embedded on the official clerk roster",
+    "img": "https://d1ivb2c2d81ilf.cloudfront.net/city-clerk/City-Council/_400x400_crop_center-center_none/Amelia-Ross-Hammond.jpg",
+    "cdn_ok": true
+   },
+   "Rosemary Wilson": {
+    "page": "https://clerk.virginiabeach.gov/city-council/city-council-members",
+    "why": "400x400 crop; image served from the city's CloudFront CDN (d1ivb2c2d81ilf.cloudfront.net), embedded on the official clerk roster",
+    "img": "https://d1ivb2c2d81ilf.cloudfront.net/city-clerk/City-Council/_400x400_crop_center-center_none/Rosemary-Wilson.jpg",
+    "cdn_ok": true
+   },
+   "Robert W. \"Worth\" Remick": {
+    "page": "https://clerk.virginiabeach.gov/city-council/city-council-members",
+    "why": "400x400 crop; image served from the city's CloudFront CDN (d1ivb2c2d81ilf.cloudfront.net), embedded on the official clerk roster",
+    "img": "https://d1ivb2c2d81ilf.cloudfront.net/city-clerk/City-Council/_400x400_crop_center-center_none/Worth-Remick.jpg",
+    "cdn_ok": true
+   },
+   "Cal \"Cash\" Jackson-Green": {
+    "page": "https://clerk.virginiabeach.gov/city-council/city-council-members",
+    "why": "400x400 crop; image served from the city's CloudFront CDN (d1ivb2c2d81ilf.cloudfront.net), embedded on the official clerk roster",
+    "img": "https://d1ivb2c2d81ilf.cloudfront.net/city-clerk/City-Council/_400x400_crop_center-center_none/Cal-Cash-Jackson-Green.png",
+    "cdn_ok": true
+   },
+   "Stacy Cummings": {
+    "page": "https://clerk.virginiabeach.gov/city-council/city-council-members",
+    "why": "400x400 crop; image served from the city's CloudFront CDN (d1ivb2c2d81ilf.cloudfront.net), embedded on the official clerk roster",
+    "img": "https://d1ivb2c2d81ilf.cloudfront.net/city-clerk/City-Council/_400x400_crop_center-center_none/Stacy-Cummings.png",
+    "cdn_ok": true
+   },
+   "Joashua F. \"Joash\" Schulman": {
+    "page": "https://clerk.virginiabeach.gov/city-council/city-council-members",
+    "why": "400x400 crop; image served from the city's CloudFront CDN (d1ivb2c2d81ilf.cloudfront.net), embedded on the official clerk roster",
+    "img": "https://d1ivb2c2d81ilf.cloudfront.net/city-clerk/City-Council/_400x400_crop_center-center_none/Joash-Schulman.jpg",
+    "cdn_ok": true
+   },
+   "Jennifer V. Rouse": {
+    "page": "https://clerk.virginiabeach.gov/city-council/city-council-members",
+    "why": "400x400 crop; image served from the city's CloudFront CDN (d1ivb2c2d81ilf.cloudfront.net), embedded on the official clerk roster",
+    "img": "https://d1ivb2c2d81ilf.cloudfront.net/city-clerk/City-Council/_400x400_crop_center-center_none/Jennifer-Rouse.jpg",
+    "cdn_ok": true
    }
   }
  },
  "Gilbert|AZ": {
   "council": {
    "Scott Anderson": {
-    "why": "Not checked yet"
+    "page": "https://gilbertaz.gov/departments/town-hall/mayor-town-council",
+    "why": "Gilbert official pages unusable: mayor-town-council stored copy (gilbertaz.gov) has no image markup and is stale (lists Mayor Brigette Peterson, Kathy Tilque); www. copy and staff directory failed (client_error); clerk town-council page copy is older still"
    },
    "Chuck Bongiovanni": {
-    "why": "Not checked yet"
+    "page": "https://gilbertaz.gov/departments/town-hall/mayor-town-council",
+    "why": "Gilbert official pages unusable: mayor-town-council stored copy (gilbertaz.gov) has no image markup and is stale (lists Mayor Brigette Peterson, Kathy Tilque); www. copy and staff directory failed (client_error); clerk town-council page copy is older still"
    },
    "Bobbi Buchli": {
-    "why": "Not checked yet"
+    "page": "https://gilbertaz.gov/departments/town-hall/mayor-town-council",
+    "why": "Gilbert official pages unusable: mayor-town-council stored copy (gilbertaz.gov) has no image markup and is stale (lists Mayor Brigette Peterson, Kathy Tilque); www. copy and staff directory failed (client_error); clerk town-council page copy is older still"
    },
    "Yung Koprowski": {
-    "why": "Not checked yet"
+    "page": "https://gilbertaz.gov/departments/town-hall/mayor-town-council",
+    "why": "Gilbert official pages unusable: mayor-town-council stored copy (gilbertaz.gov) has no image markup and is stale (lists Mayor Brigette Peterson, Kathy Tilque); www. copy and staff directory failed (client_error); clerk town-council page copy is older still"
    },
    "Jim Torgeson": {
-    "why": "Not checked yet"
+    "page": "https://gilbertaz.gov/departments/town-hall/mayor-town-council",
+    "why": "Gilbert official pages unusable: mayor-town-council stored copy (gilbertaz.gov) has no image markup and is stale (lists Mayor Brigette Peterson, Kathy Tilque); www. copy and staff directory failed (client_error); clerk town-council page copy is older still"
    },
    "Monte Lyons": {
-    "why": "Not checked yet"
+    "page": "https://gilbertaz.gov/departments/town-hall/mayor-town-council",
+    "why": "Gilbert official pages unusable: mayor-town-council stored copy (gilbertaz.gov) has no image markup and is stale (lists Mayor Brigette Peterson, Kathy Tilque); www. copy and staff directory failed (client_error); clerk town-council page copy is older still"
    }
   }
  }
