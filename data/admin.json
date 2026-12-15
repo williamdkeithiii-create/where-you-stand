@@ -2762,6 +2762,454 @@
      "video_checked": false
     }
    ]
+  },
+  {
+   "id": "mamdani-nbc-2026-12-13",
+   "official": "Zohran Mamdani",
+   "role": "Mayor of New York City",
+   "outlet": "NBC News",
+   "show": "Meet the Press",
+   "date": "2026-12-13",
+   "transcript_url": "https://www.nbcnews.com/meet-the-press/transcripts/meet-press-december-13-2026-rcna614234",
+   "video_url": "https://www.nbcnews.com/meet-the-press/video/dec-13-zohran-mamdani-rahm-emanuel-and-thom-tillis-275197509743",
+   "skipped_count": 22,
+   "skipped": [
+    "A reaction of horror, of sadness ... of fear: opinion",
+    "it's assumed that it is almost as if an immigrant religion: opinion",
+    "writings that make it very clear that this is someone who hates Black people ...: repeats the host's report of writings investigators are still authenticating; claim about motives",
+    "this isn't just a mosque, it's a pillar of community life: opinion",
+    "He was dreaming of becoming a veterinarian, he loved basketball, and he gave his life to save the lives of those around him: personal details of a private person, not a public record",
+    "that is the holiest time of the week for Muslims: religious description, not a public-record fact",
+    "it sends a real sense of fear: unmeasurable",
+    "I have heard from so many Muslims across the city the same fear: unmeasurable",
+    "a normalization of bigotry: opinion",
+    "it creates a permission structure for this kind of violence: claim about cause",
+    "prominent figures, especially within the Republican Party ... silence: unmeasurable, names no one",
+    "Muslims are described again and again as invaders: unmeasurable, names no one",
+    "a moment that has also brought forth reckoning: opinion",
+    "it is a conversation that is far overdue: opinion",
+    "when I met with Jacky's family ... he shared with me ...: private conversation, not a public record",
+    "My job is to ensure that we are pursuing justice to the fullest availability that the law provides: general goal",
+    "long-standing fears within that same community: unmeasurable",
+    "the inability of city government to tackle that in years past: opinion",
+    "there's only one majority in this country, and that's the working class: opinion",
+    "what we saw in the midterms ... hungry for a new kind of politics: opinion",
+    "James Talarico fighting for universal pre-K or Annie Andrews fighting for an end to endless wars: general description of campaign themes",
+    "I think it's time for a new direction: opinion"
+   ],
+   "status": "published",
+   "checked": "2026-12-15",
+   "statements": [
+    {
+     "n": 1,
+     "kind": "claim",
+     "quote": "more than one in ten Muslim Americans are African American.",
+     "rating": "Matches the record",
+     "why": "Pew Research Center's 2017 survey of U.S. Muslims, the standard measure, found Black Muslims are 20% of the U.S. Muslim population.",
+     "sources": [
+      {
+       "t": "Pew Research Center: Black Muslims account for a fifth of all U.S. Muslims",
+       "u": "https://www.pewresearch.org/short-reads/2019/01/17/black-muslims-account-for-a-fifth-of-all-u-s-muslims-and-about-half-are-converts-to-islam/",
+       "d": "2019-01-17"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 2,
+     "kind": "claim",
+     "quote": "it's a pillar of community life in Milwaukee that has been serving as one of the largest pantries in the city, more than 10,000 pounds being distributed, which they started again the next day.",
+     "rating": "No record found",
+     "why": "The Milwaukee Common Council statement mentions the center's food pantry but gives no amount, and no official figure was found.",
+     "sources": [
+      {
+       "t": "Statement on the shooting at the Milwaukee Islamic Da'wa Center, Milwaukee Common Council",
+       "u": "https://city.milwaukee.gov/ImageLibrary/Groups/ccCouncil/News/2026/District-01/01---Statement-on-the-shooting-at-the-Milwaukee-Islamic-Dawa-Center.pdf",
+       "d": "2026-12-11"
+      }
+     ],
+     "searched": [
+      "city.milwaukee.gov news and Common Council statements",
+      "Milwaukee Police Department releases",
+      "fbi.gov"
+     ],
+     "second": "No record found",
+     "agree": true
+    },
+    {
+     "n": 3,
+     "kind": "claim",
+     "quote": "it was his first shift as a security guard for the mosque and he had just come back from Umrah.",
+     "rating": "No record found",
+     "why": "The Milwaukee police release gives no victim details, and no official record of the guard's shift or travel was found.",
+     "sources": [
+      {
+       "t": "Statement on the shooting at the Milwaukee Islamic Da'wa Center, Milwaukee Common Council",
+       "u": "https://city.milwaukee.gov/ImageLibrary/Groups/ccCouncil/News/2026/District-01/01---Statement-on-the-shooting-at-the-Milwaukee-Islamic-Dawa-Center.pdf",
+       "d": "2026-12-11"
+      }
+     ],
+     "searched": [
+      "city.milwaukee.gov news and Common Council statements",
+      "Milwaukee Police Department releases",
+      "fbi.gov"
+     ],
+     "second": "No record found",
+     "agree": true
+    },
+    {
+     "n": 4,
+     "kind": "claim",
+     "quote": "it was 20 minutes into Friday prayers.",
+     "rating": "No record found",
+     "why": "The Milwaukee police release puts the shooting at about 1:18 p.m. but no official record gives the start of Friday prayers.",
+     "sources": [
+      {
+       "t": "Statement on the shooting at the Milwaukee Islamic Da'wa Center, Milwaukee Common Council",
+       "u": "https://city.milwaukee.gov/ImageLibrary/Groups/ccCouncil/News/2026/District-01/01---Statement-on-the-shooting-at-the-Milwaukee-Islamic-Dawa-Center.pdf",
+       "d": "2026-12-11"
+      }
+     ],
+     "searched": [
+      "city.milwaukee.gov news and Common Council statements",
+      "Milwaukee Police Department releases",
+      "fbi.gov"
+     ],
+     "second": "No record found",
+     "agree": true
+    },
+    {
+     "n": 5,
+     "kind": "claim",
+     "quote": "at this time, there hasn't been evidence of specific hate animus in the attack itself and you can see that reflected in the charges.",
+     "rating": "Matches the record",
+     "why": "The Brooklyn District Attorney's releases list murder, manslaughter, attempted murder and assault charges, and no hate crime charge.",
+     "sources": [
+      {
+       "t": "Brooklyn DA: Statement following the death of Jacky Jie Cai Liang",
+       "u": "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
+       "d": "2026-12-04"
+      },
+      {
+       "t": "Brooklyn DA: Brooklyn teenager to be prosecuted as an adult for murder",
+       "u": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/",
+       "d": "2026-12-14"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 6,
+     "kind": "claim",
+     "quote": "I called the president and I made the request that these visas be approved and that they would be approved alongside those of the families of the Flatbush building collapse. And I was incredibly grateful that the president agreed to both of those requests.",
+     "rating": "Matches the record",
+     "why": "The Mayor's Office statement of Dec. 6, 2026 records the call and that the President granted visas for both families.",
+     "sources": [
+      {
+       "t": "Statement from Mayor Mamdani, NYC Mayor's Office",
+       "u": "https://www.nyc.gov/mayors-office/news/2026/12/statement-from-mayor-mamdani",
+       "d": "2026-12-06"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 7,
+     "kind": "claim",
+     "quote": "Jacky's entire family is now here in New York City together",
+     "rating": "No record found",
+     "why": "No official record was found confirming the family's arrival in New York City.",
+     "sources": [
+      {
+       "t": "Statement from Mayor Mamdani, NYC Mayor's Office",
+       "u": "https://www.nyc.gov/mayors-office/news/2026/12/statement-from-mayor-mamdani",
+       "d": "2026-12-06"
+      }
+     ],
+     "searched": [
+      "nyc.gov Mayor's Office news",
+      "whitehouse.gov",
+      "state.gov"
+     ],
+     "second": "No record found",
+     "agree": true
+    },
+    {
+     "n": 8,
+     "kind": "claim",
+     "quote": "the limitations on this law is a state law that puts forward that the maximum charge can be 18 months for a child who was 12 years old at the time of the attack.",
+     "rating": "Matches the record",
+     "why": "New York Family Court Act section 353.3(5) caps the initial placement of a juvenile delinquent who committed a felony at 18 months.",
+     "sources": [
+      {
+       "t": "N.Y. Family Court Act sec. 353.3",
+       "u": "https://nysenate.gov/legislation/laws/FCT/353.3",
+       "d": "current law"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 9,
+     "kind": "claim",
+     "quote": "And so the prosecutor put forward 18 months for the case.",
+     "rating": "No record found",
+     "why": "Family Court juvenile proceedings are not public, and no official record of the prosecutor's request was found.",
+     "sources": [
+      {
+       "t": "Brooklyn DA: Brooklyn teenager to be prosecuted as an adult for murder",
+       "u": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/",
+       "d": "2026-12-14"
+      }
+     ],
+     "searched": [
+      "brooklynda.org",
+      "nyc.gov Mayor's Office and Law Department news",
+      "nycourts.gov"
+     ],
+     "second": "No record found",
+     "agree": true
+    },
+    {
+     "n": 10,
+     "kind": "claim",
+     "quote": "that amount of time can be extended towards the end of those 18 months.",
+     "rating": "Matches the record",
+     "why": "Family Court Act section 355.3 lets the court extend a placement on a petition filed at least 60 days before the placement ends.",
+     "sources": [
+      {
+       "t": "N.Y. Family Court Act sec. 355.3",
+       "u": "https://nysenate.gov/legislation/laws/FCT/355.3",
+       "d": "current law"
+      },
+      {
+       "t": "N.Y. Family Court Act sec. 353.3",
+       "u": "https://nysenate.gov/legislation/laws/FCT/353.3",
+       "d": "current law"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 11,
+     "kind": "claim",
+     "quote": "we've also increased the deployment of NYPD officers within our subway system with an additional hundred officers",
+     "rating": "Partly matches",
+     "why": "The Governor's Dec. 8, 2026 transcript confirms the mayor added NYPD officers to the subway, but no official record of the number 100 was found.",
+     "sources": [
+      {
+       "t": "Governor Hochul subway safety announcement, rush transcript",
+       "u": "https://governor.ny.gov/news/video-audio-photos-rush-transcript-governor-hochul-makes-subway-safety-announcement",
+       "d": "2026-12-08"
+      },
+      {
+       "t": "Transcript: Mayor Mamdani unveils comprehensive plan to bring homeless New Yorkers inside",
+       "u": "https://www.nyc.gov/mayors-office/news/2026/12/transcript--mayor-mamdani-unveils-comprehensive-plan-to-bring-ho",
+       "d": "2026-12-09"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 12,
+     "kind": "claim",
+     "quote": "announced a new plan to tackle homelessness and the mental health crisis by investing more than $150 million over the next few years to finally provide mental health assistance alongside the provision of housing.",
+     "rating": "Matches the record",
+     "why": "The Dec. 9, 2026 city plan grows to a $162 million investment by Fiscal Year 2029 and adds behavioral health services and pathways to permanent housing.",
+     "sources": [
+      {
+       "t": "Mayor Mamdani unveils comprehensive plan to bring homeless New Yorkers inside",
+       "u": "https://www.nyc.gov/mayors-office/news/2026/12/mayor-mamdani-unveils-comprehensive-plan-to-bring-homeless-new-y",
+       "d": "2026-12-09"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "tillis-nbc-2026-12-13",
+   "official": "Thom Tillis",
+   "role": "U.S. Senator, North Carolina",
+   "outlet": "NBC News",
+   "show": "Meet the Press",
+   "date": "2026-12-13",
+   "transcript_url": "https://www.nbcnews.com/meet-the-press/transcripts/meet-press-december-13-2026-rcna614234",
+   "video_url": "https://www.nbcnews.com/meet-the-press/video/dec-13-zohran-mamdani-rahm-emanuel-and-thom-tillis-275197509743",
+   "skipped_count": 27,
+   "skipped": [
+    "the buck should stop with anybody who is guilty of what seems to be a series of lapses: opinion",
+    "It looks like all leads, or all roads, lead to Lutnick: opinion",
+    "it seems to be a series of bad decisions: opinion",
+    "No. I don't think so (Lutnick should not keep his job): opinion",
+    "the colossal failure of Liberation Day: opinion",
+    "fundamentally Democratic proposals for market control: opinion",
+    "these lapses ... are not what the president needs: opinion",
+    "all of them have questions they'll have to answer: opinion",
+    "In Marco's case ... valid rationale: opinion",
+    "the Republican Party needs to ... get back to the party of Reagan: opinion",
+    "some of JD's proposals ... it's just a bad look: opinion",
+    "Nobody is going to repeat what President Trump did: prediction",
+    "it was in many cases policy: claim about cause",
+    "I'm seeing a lot of people get richer: unmeasurable",
+    "hyperbolic language: opinion",
+    "Most of the American people are really going to be satisfied: prediction",
+    "which is something that JD seemed to suggest: characterization of another's views, opinion",
+    "pretend you're like Spiderman ... which I kind of use this analogy in the book: opinion (an analogy)",
+    "he made a bad bet early ... thinks there is a space for a Russia: claim about motives",
+    "Vladimir Putin has authorized the murder, rape, and torture of countless Ukrainians: claim about a leader's personal orders and intent, with no countable figure",
+    "one of the reasons why I think Putin wants to come to the table is he's going to lose: claim about motives and prediction",
+    "This future Congress is going to condition future spending: prediction",
+    "Putin's days are numbered ... Putin loses: prediction",
+    "the Russian people who are starving: unmeasurable",
+    "I still hope to play a role in rebuilding our party: personal plan, not a government action",
+    "the worst environments for Republicans since the Watergate era: opinion",
+    "I'll just spend more time with my grandchildren and in business: personal plan"
+   ],
+   "status": "held",
+   "held_reason": "Statement 2: both reviewers found no official transcript of the Vice President saying he is not running on 'Bush-ism', but the White House posted video of his Dec. 1 Birmingham, AL remarks with no transcript, and YouTube refused automated reading, so that official record could not be checked. All 6 ratings agree; statements 3 and 5 were confirmed against NBC's own full-episode captions.",
+   "checked": "2026-12-15",
+   "statements": [
+    {
+     "n": 1,
+     "kind": "claim",
+     "quote": "I had a colleague, I think it was Senator Moreno from Ohio, suggest that I have some sort of vendetta against Lutnick.",
+     "rating": "No record found",
+     "why": "No official record was found of Sen. Moreno saying Tillis has a vendetta against Secretary Lutnick.",
+     "sources": [
+      {
+       "t": "Congressional Record, Senate, Dec. 10, 2026 (Vol. 172, No. 188)",
+       "u": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/pdf/CREC-2026-12-10-senate.pdf",
+       "d": "2026-12-10"
+      }
+     ],
+     "searched": [
+      "Congressional Record (govinfo.gov), Senate, Dec. 10, 2026",
+      "moreno.senate.gov press releases",
+      "senate.gov and congress.gov search"
+     ],
+     "second": "No record found",
+     "agree": true
+    },
+    {
+     "n": 2,
+     "kind": "claim",
+     "quote": "JD's going out there saying that he's not running on Bush-ism, whatever that is.",
+     "rating": "No record found",
+     "why": "No official White House transcript or release was found with the Vice President making this statement.",
+     "sources": [
+      {
+       "t": "Vice President JD Vance's Remarks in Birmingham, AL (White House video, no transcript)",
+       "u": "https://www.whitehouse.gov/videos/vice-president-jd-vances-remarks-in-birmingham-al/",
+       "d": "2026-12-01"
+      }
+     ],
+     "searched": [
+      "whitehouse.gov remarks, videos and releases (video pages have no transcript)"
+     ],
+     "second": "No record found",
+     "agree": true
+    },
+    {
+     "n": 3,
+     "kind": "claim",
+     "quote": "making some of the provisions in the Big Beautiful Bill workable like we did this week by extending some of the requirements for the SNAP program by a couple of years.",
+     "rating": "Partly matches",
+     "why": "The House passed H.R. 11270, which delays the SNAP state cost-share requirement by two years, on Dec. 11, 2026, but the Senate had not passed it by the interview date.",
+     "sources": [
+      {
+       "t": "House Roll Call 355, H.R. 11270, Farm, Food, and National Security Act",
+       "u": "https://clerk.house.gov/evs/2026/roll355.xml",
+       "d": "2026-12-11"
+      },
+      {
+       "t": "Bill summary, H.R. 11270 (119th Congress)",
+       "u": "https://www.govinfo.gov/bulkdata/BILLSUM/119/hr/BILLSUM-119hr11270.xml",
+       "d": "2026-12-09"
+      },
+      {
+       "t": "Senate Agriculture Committee: Agriculture community calls on Senate to pass farm bill",
+       "u": "https://www.agriculture.senate.gov/newsroom/rep/press/release/what-they-are-saying-agriculture-community-calls-on-senate-to-pass-farm-bill-and-send-it-to-presidents-desk",
+       "d": "2026-12-14"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 4,
+     "kind": "claim",
+     "quote": "I did my farewell speech this week",
+     "rating": "Matches the record",
+     "why": "The Dec. 10, 2026 Congressional Record notes that Sen. Tillis delivered his farewell address on the Senate floor the day before, Dec. 9.",
+     "sources": [
+      {
+       "t": "Congressional Record, Senate, Dec. 10, 2026 (Vol. 172, No. 188)",
+       "u": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/pdf/CREC-2026-12-10-senate.pdf",
+       "d": "2026-12-10"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 5,
+     "kind": "claim",
+     "quote": "He's sent nearly a million Russians to their death.",
+     "rating": "Does not match the record",
+     "why": "The UK government's latest estimate before the interview, on Dec. 5, 2026, put Russian soldiers killed at over 600,000, out of more than 1.6 million total casualties.",
+     "sources": [
+      {
+       "t": "Speech by Blaise Metreweli, Chief of SIS",
+       "u": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+       "d": "2026-12-05"
+      },
+      {
+       "t": "UK Statement to the OSCE: GCHQ confirms heavy Russian losses",
+       "u": "https://www.gov.uk/government/speeches/gchq-confirms-heavy-russian-losses-as-moscow-avoids-negotiations-and-civilian-casualties-grow-uk-statement-to-the-osce",
+       "d": "2026-06-03"
+      },
+      {
+       "t": "Chief of Defence Intelligence speech, Cambridge Intelligence Seminar",
+       "u": "https://www.gov.uk/government/speeches/chief-of-defence-intelligence-speech-at-cambridge-intelligence-seminar-20-november-2026",
+       "d": "2026-11-20"
+      }
+     ],
+     "second": "Does not match the record",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 6,
+     "kind": "claim",
+     "quote": "Twenty days.",
+     "rating": "Matches the record",
+     "why": "Senators' terms end at noon on Jan. 3, 2027, 21 days after the interview, and Tillis told the Senate on Dec. 10 he had served 'just short of 24 days and 12 years.'",
+     "sources": [
+      {
+       "t": "Congressional Record, Senate, Dec. 10, 2026 (Vol. 172, No. 188)",
+       "u": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/pdf/CREC-2026-12-10-senate.pdf",
+       "d": "2026-12-10"
+      },
+      {
+       "t": "U.S. Senate: Class II senators (terms expire 2027)",
+       "u": "https://www.senate.gov/senators/Class_II.htm",
+       "d": "2026"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    }
+   ]
   }
  ],
  "roster": [
