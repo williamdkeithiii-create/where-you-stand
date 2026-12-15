@@ -48,6 +48,9 @@ jobs:
       - name: Page checks (grade matches the rule, held interviews show no letter, clips not graded, other grades unchanged)
         if: always()
         run: PW=/tmp/pw/node_modules/playwright node scripts/test_admin.js
+      - name: Reps' posts are paid (public sees none, paid test member does)
+        if: always()
+        run: PW=/tmp/pw/node_modules/playwright node scripts/test_paywall_posts.js
       - name: Live site check (public sees no section; tester link turns it on)
         if: always()
         run: PW=/tmp/pw/node_modules/playwright node scripts/check_live_admin.js
