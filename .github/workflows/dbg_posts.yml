@@ -1,0 +1,20 @@
+name: Debug paid posts on the combined test version (scratch, changes nothing)
+on:
+  push:
+    branches: [dbg-posts]
+permissions: { contents: read }
+jobs:
+  t:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy: { matrix: { ref: [dbg-posts, admin-paywall-posts] } }
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: '${{ matrix.ref }}' }
+      - uses: actions/checkout@v4
+        with: { ref: dbg-posts, path: dbg }
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - run: mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm i -s playwright@1.49.1 && npx playwright install --with-deps chromium
+      - run: PW=/tmp/pw/node_modules/playwright node dbg/dbg_posts.js || true
+      - run: PW=/tmp/pw/node_modules/playwright node scripts/test_paywall_posts.js || true
