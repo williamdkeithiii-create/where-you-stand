@@ -3254,6 +3254,781 @@
      "agree": true
     }
    ]
+  },
+  {
+   "id": "bessent-cbs-2026-11-22",
+   "official": "Scott Bessent",
+   "role": "Secretary of the Treasury",
+   "outlet": "CBS News",
+   "show": "Face the Nation",
+   "date": "2026-11-22",
+   "transcript_url": "https://www.cbsnews.com/news/full-transcript-of-face-the-nation-with-margaret-brennan-nov-22-2026/",
+   "video_url": "https://www.cbsnews.com/video/112226-face-the-nation/",
+   "skipped": [
+    "no, they shouldn't (worry) ... by far the most resilient companies in the U.S. economy: opinion",
+    "The banks have been at the forefront of cybersecurity for decades. They experience attacks every day: general description",
+    "the patches may cause a glitch, which is what happened last week. J.P. Morgan went in: claim about a cause",
+    "the board ... has slowed things down; the board is moving very quickly: unmeasurable",
+    "there is near unlimited demand for their chips worldwide: unmeasurable",
+    "The Democratic position on the SI build-out has spooked a lot of investors: claim about a cause",
+    "very hawkish remarks from the Federal Reserve ... a policy mistake if they overtighten: opinion",
+    "I haven't spoken to the president about that. I was sitting in that press conference: private conversation and personal detail",
+    "the president's very concerned ... he's worried about the same thing: claim about motives",
+    "we hope to have substantial onshoring of the chip business by the end of this administration: hope that names no action",
+    "There are many centers in Southeast Asia. They get access from around the world: unmeasurable",
+    "The industry has done a terrible job of explaining themselves ... I have said it many times: opinion and unmeasurable",
+    "they need to have a conversation with the American people: opinion",
+    "once we see that, then we could see a more substantial build out: prediction",
+    "he's talking about American companies doing it: reading of another person's remarks",
+    "we've been in touch with the temporary management, with the lead directors, with their lawyers: private contacts, not a public record",
+    "it behooves Nvidia to move quickly: opinion",
+    "what I said was, we do need to see who was in charge of compliance; I said the possibility: restates his own remarks to another outlet",
+    "there's no such thing as an untraceable handshake deal. There are bills of lading: general description",
+    "I have confidence that the Nvidia committees ... will come up with some very fulsome and robust answers: prediction",
+    "were these malicious actors down at the bottom of the company: open question",
+    "that is kind of a canard: opinion",
+    "I assume he didn't know that she was an alleged spy: claim about another person's state of mind",
+    "we will see if Megaspeed was indeed a pass-through company: open question",
+    "we at Treasury and several other departments have pushed for it: internal discussions, not a public record",
+    "which I actually think may be more important: opinion"
+   ],
+   "statements": [
+    {
+     "n": 1,
+     "kind": "claim",
+     "quote": "The CFO is now in charge.",
+     "rating": "Matches the record",
+     "why": "NVIDIA announced on Nov. 12, 2026 that Chief Financial Officer Colette Kress became interim chief executive; a filing the next day says the board reinstated Jensen Huang on Nov. 22.",
+     "sources": [
+      {
+       "t": "NVIDIA CEO transition press release (Form 8-K)",
+       "u": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm",
+       "d": "2026-11-12"
+      },
+      {
+       "t": "NVIDIA Form 8-K, reinstatement of Jensen Huang",
+       "u": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nvda-20261122.htm",
+       "d": "2026-11-23"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 2,
+     "kind": "claim",
+     "quote": "Nvidia continues to be fantastically profitable",
+     "rating": "Matches the record",
+     "why": "NVIDIA reported net income of $65.3 billion for the quarter that ended Oct. 25, 2026.",
+     "sources": [
+      {
+       "t": "NVIDIA third quarter fiscal 2027 results",
+       "u": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
+       "d": "2026-11-17"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 3,
+     "kind": "claim",
+     "quote": "the market sell-off actually began as the Democrats moved ahead in the polls and then accelerated after Election Day.",
+     "rating": "Partly matches",
+     "why": "The S&P 500 did fall faster after Election Day (about 3 percent from Oct. 6 to Nov. 3, then about 9 percent by Nov. 20), but polls showed Democrats ahead about a year before the decline began.",
+     "sources": [
+      {
+       "t": "S&P 500 daily closes (FRED)",
+       "u": "https://fred.stlouisfed.org/data/SP500",
+       "d": "2026-11-20"
+      },
+      {
+       "t": "Marist Poll, November 2025",
+       "u": "https://maristpoll.marist.edu/polls/a-look-to-the-2026-midterms-november-2025/",
+       "d": "2025-11"
+      },
+      {
+       "t": "Marist Poll, October 2026",
+       "u": "https://maristpoll.marist.edu/polls/u-s-midterm-elections-october-2026/",
+       "d": "2026-10"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 4,
+     "kind": "claim",
+     "quote": "We've seen a substantial tightening in financial conditions over the past few months.",
+     "rating": "Matches the record",
+     "why": "The Federal Reserve's October 2026 meeting minutes say a majority of participants noted a tightening in financial conditions since September.",
+     "sources": [
+      {
+       "t": "FOMC Minutes, October 27-28, 2026",
+       "u": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm",
+       "d": "2026-11-18"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 5,
+     "kind": "claim",
+     "quote": "the U.S. used to be the leader in the chip industry, and now we see that 97 percent of the high-end chips are made in Taiwan",
+     "rating": "Partly matches",
+     "why": "A U.S. International Trade Commission paper puts Taiwan's share of the most advanced chip-making capacity at about 92 percent, not 97.",
+     "sources": [
+      {
+       "t": "USITC, U.S. Exposure to the Taiwanese Semiconductor Industry",
+       "u": "https://www.usitc.gov/publications/332/working_papers/us_exposure_to_the_taiwanese_semiconductor_industry_11-21-2023_508.pdf",
+       "d": "2023-11-21"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 6,
+     "kind": "claim",
+     "quote": "There are large fabs being built by TSMC in Arizona.",
+     "rating": "Matches the record",
+     "why": "The Commerce Department says TSMC is expanding to 12 facilities in Arizona, and the City of Phoenix says the first plant is producing and the second has been built.",
+     "sources": [
+      {
+       "t": "Commerce Department release on TSMC investment",
+       "u": "https://www.nist.gov/document/tsmc-doc-release-2026-07-16",
+       "d": "2026-07-16"
+      },
+      {
+       "t": "City of Phoenix: TSMC announces additional $100 billion investment in Arizona",
+       "u": "https://www.phoenix.gov/newsroom/ced-news/tsmc-announces-additional--100-billion-investment-in-arizona.html",
+       "d": "2026-07"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 7,
+     "kind": "claim",
+     "quote": "Jensen is on the outside now",
+     "rating": "Matches the record",
+     "why": "NVIDIA announced on Nov. 12, 2026 that Jensen Huang resigned as president, chief executive and board member; a filing the next day says the board reinstated him on Nov. 22.",
+     "sources": [
+      {
+       "t": "NVIDIA CEO transition press release (Form 8-K)",
+       "u": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm",
+       "d": "2026-11-12"
+      },
+      {
+       "t": "NVIDIA Form 8-K, reinstatement of Jensen Huang",
+       "u": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nvda-20261122.htm",
+       "d": "2026-11-23"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 8,
+     "kind": "claim",
+     "quote": "Nvidia actually took them off their vendor list or sales list in August of '25, so they wouldn't have gotten any chips since then.",
+     "rating": "Partly matches",
+     "why": "The Nov. 17, 2026 Commerce and Justice statement says NVIDIA put Megaspeed on its no-sell list in June 2025, not August.",
+     "sources": [
+      {
+       "t": "Joint Statement from Department of Commerce and Department of Justice on Megaspeed Investigation",
+       "u": "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
+       "d": "2026-11-17"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 9,
+     "kind": "claim",
+     "quote": "last week, we did something called the connected – or the remote access rule, which prevents certain countries, certain entities from accessing chips via lease capacity",
+     "rating": "Matches the record",
+     "why": "The Commerce Department rule published Nov. 19, 2026 requires licenses for data centers that supply large amounts of remote computing to companies based in China and certain other countries.",
+     "sources": [
+      {
+       "t": "Federal Register, BIS interim final rule on remote access to advanced semiconductors",
+       "u": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm",
+       "d": "2026-11-19"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 10,
+     "kind": "claim",
+     "quote": "The president's been very clear that the H – and drawn a very hard line at the… … H200s.",
+     "rating": "Matches the record",
+     "why": "A January 2026 Commerce rule sets the limit for case-by-case China licenses at chips no more powerful than the H200 class.",
+     "sources": [
+      {
+       "t": "Federal Register, BIS rule on license review for advanced computing commodities",
+       "u": "https://www.govinfo.gov/content/pkg/FR-2026-01-15/html/2026-00789.htm",
+       "d": "2026-01-15"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 11,
+     "kind": "claim",
+     "quote": "I think one of them is Alibaba, which is, in general, a social media and online platform.",
+     "rating": "Partly matches",
+     "why": "The House Foreign Affairs Committee named Alibaba among the approved companies, but Alibaba's annual report describes e-commerce, cloud and AI businesses, not social media.",
+     "sources": [
+      {
+       "t": "House Foreign Affairs Committee: AI chip license information for China",
+       "u": "https://foreignaffairs.house.gov/news/press-releases/chairman-brian-mast-exercises-legislative-authority-to-publicly-release-ai-chip-license-information-for-china",
+       "d": "2026-11-19"
+      },
+      {
+       "t": "Alibaba Group annual report, fiscal year 2026",
+       "u": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0618/2026061800844.pdf",
+       "d": "2026-06-18"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 12,
+     "kind": "claim",
+     "quote": "this isn't Chinese military. These are companies that do business with the Chinese military.",
+     "rating": "Partly matches",
+     "why": "The companies are not part of the armed forces, but the Defense Department formally lists Alibaba as a Chinese military company that contributes to China's defense industry.",
+     "sources": [
+      {
+       "t": "Notice of Designation of Chinese Military Companies (Section 1260H)",
+       "u": "https://public-inspection.federalregister.gov/2026-11571.pdf",
+       "d": "2026-06-10"
+      },
+      {
+       "t": "House Foreign Affairs Committee: AI chip license information for China",
+       "u": "https://foreignaffairs.house.gov/news/press-releases/chairman-brian-mast-exercises-legislative-authority-to-publicly-release-ai-chip-license-information-for-china",
+       "d": "2026-11-19"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    }
+   ],
+   "skipped_count": 26,
+   "status": "published",
+   "checked": "2026-12-15"
+  },
+  {
+   "id": "duffy-cbs-2026-11-15",
+   "official": "Sean Duffy",
+   "role": "Secretary of Transportation",
+   "outlet": "CBS News",
+   "show": "Face the Nation",
+   "date": "2026-11-15",
+   "transcript_url": "https://www.cbsnews.com/news/face-the-nation-full-transcript-11-15-2026/",
+   "video_url": "https://www.cbsnews.com/video/111526-face-the-nation/",
+   "skipped": [
+    "we have some delays in the airspace right now ... we should be running at full capacity: unmeasurable and a prediction",
+    "it takes a little bit of time for the airlines to get back: general description",
+    "it has to be updated, upgraded, and I think built brand new: opinion",
+    "this was done appropriately: opinion",
+    "We're going to have to reevaluate now when we do this work: general goal that names no specific change",
+    "the risk historically has been very low: judgment",
+    "we do risk assessments on everything: unmeasurable",
+    "they'll say, hey, this is risky America. Make the investments: opinion",
+    "the Congress gave me $12.5 billion: repeated later in the interview and counted once there",
+    "We keep airplanes safe in the sky. That's our number one priority: opinion",
+    "which is why we shut down the airspace on Friday: claim about a motive",
+    "we are going I think, at the right speed: opinion",
+    "We're doing incredible work: opinion",
+    "For decades, this work in the FAA has not been done ... because it's hard: unmeasurable, and a cause",
+    "with my leadership, we are solving the problem: opinion",
+    "I need more money to build a new telecom network: opinion",
+    "I can't answer for other secretaries or other FAA administrators: declined question",
+    "A lot of money was given. Not a lot of work was done: unmeasurable",
+    "I'm buying radios, but they're not on the shelf. They have to be built: general description",
+    "it's been historically underinvested in: opinion",
+    "for the first time, the FAA is taking your money, and we're actually building with your money: opinion",
+    "Let's finish the job ... let's not let it happen again: general goal"
+   ],
+   "statements": [
+    {
+     "n": 1,
+     "kind": "claim",
+     "quote": "the Amarillo facility, that work had been done weeks ago.",
+     "rating": "No record found",
+     "why": "The FAA names Amarillo as one of the two sites involved, but no record apart from the secretary's own statements says when work was done there.",
+     "sources": [
+      {
+       "t": "FAA: Nationwide Ground Stop, Questions and Answers",
+       "u": "https://www.faa.gov/newsroom/nationwide-ground-stop-questions-and-answers",
+       "d": "2026-11-15"
+      },
+      {
+       "t": "DOT release: Secretary Duffy provides update across Sunday shows",
+       "u": "https://www.transportation.gov/briefing-room/icymi-trumps-transportation-secretary-sean-p-duffy-provides-update-across-sunday",
+       "d": "2026-11-15"
+      }
+     ],
+     "searched": [
+      "FAA questions and answers on the ground stop",
+      "transportation.gov releases and the Dec. 2 memo to the Inspector General",
+      "FAA and DOT testimony to Congress, Dec. 1 and 2, 2026",
+      "GAO-26-107992",
+      "USAspending.gov",
+      "L3Harris statements"
+     ],
+     "second": "No record found",
+     "agree": true
+    },
+    {
+     "n": 2,
+     "kind": "claim",
+     "quote": "We actually have both routers with L3Harris, who operates and owns our network. FAA is on site as well. FBI is offering support.",
+     "rating": "Partly matches",
+     "why": "The department says the routers were at L3Harris laboratories and L3Harris says it owns the network equipment, but the FBI offer appears only in the secretary's own words.",
+     "sources": [
+      {
+       "t": "DOT release: Secretary Duffy provides update across Sunday shows",
+       "u": "https://www.transportation.gov/briefing-room/icymi-trumps-transportation-secretary-sean-p-duffy-provides-update-across-sunday",
+       "d": "2026-11-15"
+      },
+      {
+       "t": "L3Harris, FAA Telecommunications Infrastructure program profile",
+       "u": "https://l3harris.com/sites/default/files/2025-03/fti-program-profile-sell-sheet-l3harris-sas-mn.pdf",
+       "d": "2025-03"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 3,
+     "kind": "promise",
+     "quote": "when we know what the root cause of this issue was, was it not – was it the install from L3Harris, was it the router, I'm going to tell you and the American people what we find.",
+     "rating": "Kept",
+     "why": "The secretary told the Senate Commerce Committee on Dec. 2, 2026 that a wrong router configuration had flooded the network; no final written report has been published.",
+     "sources": [
+      {
+       "t": "Senate Commerce Committee, Cantwell-Duffy hearing transcript",
+       "u": "https://www.commerce.senate.gov/wp-content/uploads/2026/12/Duffy-Aviation-Hearing-Cantwell-Transcript-12.2.26-1.pdf",
+       "d": "2026-12-02"
+      },
+      {
+       "t": "Written statement of Secretary Sean P. Duffy, Senate Commerce Committee",
+       "u": "https://www.commerce.senate.gov/wp-content/uploads/meetings/3608aaea-589b-4724-a377-483e765859b9/Testimony-Sec.-Duffy-BNATCS_Final_8021dbec-a2ee-4213-86b5-caa1b4b307b8.pdf",
+       "d": "2026-12-02"
+      }
+     ],
+     "second": "Kept",
+     "agree": true
+    },
+    {
+     "n": 4,
+     "kind": "claim",
+     "quote": "it was an old copper wire that basically was – it was going to be decommissioned. They said it can't be used anymore. So we were forced by the telecom provider to actually update that copper to fiber, and we brought in our routers and did the work.",
+     "rating": "Matches the record",
+     "why": "The FAA says this kind of work replaces old copper wires that are being disconnected because they are obsolete, and that a new router was installed at El Dorado.",
+     "sources": [
+      {
+       "t": "FAA: Nationwide Ground Stop, Questions and Answers",
+       "u": "https://www.faa.gov/newsroom/nationwide-ground-stop-questions-and-answers",
+       "d": "2026-11-15"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 5,
+     "kind": "claim",
+     "quote": "every institution, every company, not just in the U.S., but around the world, they're – they've all switched over to digital and fiber. It's just the FAA is still using this really old telecom network",
+     "rating": "Does not match the record",
+     "why": "The FCC counted 18 million traditional switched phone lines still in use in mid-2024, so the FAA is not the only user of older networks.",
+     "sources": [
+      {
+       "t": "FCC 26-19, Network and Services Modernization Order",
+       "u": "https://docs.fcc.gov/public/attachments/FCC-26-19A1.pdf",
+       "d": "2026-03"
+      },
+      {
+       "t": "GAO-26-107992, Air Traffic Control Systems: Ambitious New Modernization Effort Needs Cost and Schedule Planning",
+       "u": "https://files.gao.gov/reports/GAO-26-107992/index.html?pubDate=20260922",
+       "d": "2026-09-14"
+      }
+     ],
+     "second": "Does not match the record",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 6,
+     "kind": "claim",
+     "quote": "They do all of the work on FAA- owned equipment. This union doesn't do any work on telecom, and it's our telecom contractor and providers, like L3Harris in this situation, they're the ones that actually do the work.",
+     "rating": "Partly matches",
+     "why": "L3Harris owns the equipment and runs the network, but the FAA says its own technicians also update telecommunications infrastructure and supported the copper replacement.",
+     "sources": [
+      {
+       "t": "L3Harris, FAA Telecommunications Infrastructure program profile",
+       "u": "https://l3harris.com/sites/default/files/2025-03/fti-program-profile-sell-sheet-l3harris-sas-mn.pdf",
+       "d": "2025-03"
+      },
+      {
+       "t": "FAA: technicians bring life to new air traffic control system",
+       "u": "https://www.faa.gov/blog/clearedfortakeoff/faa-technicians-bring-life-new-air-traffic-control-system",
+       "d": "2026"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 7,
+     "kind": "claim",
+     "quote": "it's been done thousands of times. We've never had this situation.",
+     "rating": "Partly matches",
+     "why": "GAO counted 2,560 copper-to-fiber replacements by May 2026, but a 2010 Inspector General report describes a 2009 nationwide outage on the same network after a contractor put in a wrongly configured router.",
+     "sources": [
+      {
+       "t": "GAO-26-107992, Air Traffic Control Systems: Ambitious New Modernization Effort Needs Cost and Schedule Planning",
+       "u": "https://files.gao.gov/reports/GAO-26-107992/index.html?pubDate=20260922",
+       "d": "2026-09-14"
+      },
+      {
+       "t": "DOT Inspector General, FTI outage of Nov. 19, 2009 (CC-2010-012)",
+       "u": "https://www.oig.dot.gov/sites/default/files/WEB%20FILE2_FTI%20%20Nov%2019%20outage-6-18-10_Final%20Signature(a)%20(2).pdf",
+       "d": "2010-06-17"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 8,
+     "kind": "claim",
+     "quote": "if you have a big facility, a Newark or an Atlanta or an L.A., we have work to do, we do that at night. But, in a remote location, we can do it during the day",
+     "rating": "Matches the record",
+     "why": "The FAA says work at large air traffic facilities is typically done at night and that routine replacements at remote sites have regularly been done at other times.",
+     "sources": [
+      {
+       "t": "FAA: Nationwide Ground Stop, Questions and Answers",
+       "u": "https://www.faa.gov/newsroom/nationwide-ground-stop-questions-and-answers",
+       "d": "2026-11-15"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 9,
+     "kind": "claim",
+     "quote": "it flooded our network, and we had to take the extraordinary step of issuing a ground stop.",
+     "rating": "Matches the record",
+     "why": "The FAA issued a nationwide ground stop on Nov. 13, 2026 after instability at several facilities disrupted the airspace system.",
+     "sources": [
+      {
+       "t": "FAA: Nationwide Ground Stop, Questions and Answers",
+       "u": "https://www.faa.gov/newsroom/nationwide-ground-stop-questions-and-answers",
+       "d": "2026-11-15"
+      },
+      {
+       "t": "Testimony of FAA Administrator Bryan Bedford, House Aviation Subcommittee",
+       "u": "https://www.faa.gov/testimony/testimony-bryan-bedford-faa-administrator-hearing-house-committee-transportation",
+       "d": "2026-12-01"
+      },
+      {
+       "t": "Written statement of Secretary Sean P. Duffy, Senate Commerce Committee",
+       "u": "https://www.commerce.senate.gov/wp-content/uploads/meetings/3608aaea-589b-4724-a377-483e765859b9/Testimony-Sec.-Duffy-BNATCS_Final_8021dbec-a2ee-4213-86b5-caa1b4b307b8.pdf",
+       "d": "2026-12-02"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 10,
+     "kind": "claim",
+     "quote": "the GAO has done a risk assessment on my network, on all of the old equipment",
+     "rating": "Partly matches",
+     "why": "GAO reported on the old systems, but the risk assessment of all 138 systems was done by the FAA itself in 2023.",
+     "sources": [
+      {
+       "t": "GAO-26-107992, Air Traffic Control Systems: Ambitious New Modernization Effort Needs Cost and Schedule Planning",
+       "u": "https://files.gao.gov/reports/GAO-26-107992/index.html?pubDate=20260922",
+       "d": "2026-09-14"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 11,
+     "kind": "claim",
+     "quote": "I have got – ordered new radar, new radios, new voice switches.",
+     "rating": "Matches the record",
+     "why": "The FAA awarded radar contracts in January 2026 and had converted 485 radio sites and installed 226 new voice switches by Oct. 31, 2026.",
+     "sources": [
+      {
+       "t": "FAA: radar contracts awarded to RTX and Indra",
+       "u": "https://www.faa.gov/newsroom/trumps-transportation-secretary-duffy-faa-administrator-bedford-announce-radar-contracts",
+       "d": "2026-01-05"
+      },
+      {
+       "t": "Testimony of FAA Administrator Bryan Bedford, House Aviation Subcommittee",
+       "u": "https://www.faa.gov/testimony/testimony-bryan-bedford-faa-administrator-hearing-house-committee-transportation",
+       "d": "2026-12-01"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 12,
+     "kind": "claim",
+     "quote": "we're operating on a 1980s network with copper wires.",
+     "rating": "Matches the record",
+     "why": "The department describes the network as a 1980s-era copper system, and GAO says some copper cables date to the 1960s.",
+     "sources": [
+      {
+       "t": "Written statement of Secretary Sean P. Duffy, Senate Commerce Committee",
+       "u": "https://www.commerce.senate.gov/wp-content/uploads/meetings/3608aaea-589b-4724-a377-483e765859b9/Testimony-Sec.-Duffy-BNATCS_Final_8021dbec-a2ee-4213-86b5-caa1b4b307b8.pdf",
+       "d": "2026-12-02"
+      },
+      {
+       "t": "GAO-26-107992, Air Traffic Control Systems: Ambitious New Modernization Effort Needs Cost and Schedule Planning",
+       "u": "https://files.gao.gov/reports/GAO-26-107992/index.html?pubDate=20260922",
+       "d": "2026-09-14"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 13,
+     "kind": "claim",
+     "quote": "So we've done a risk assessment, how do you switch over from copper to fiber?",
+     "rating": "No record found",
+     "why": "No public record was found that describes a risk assessment for the switch from copper to fiber.",
+     "sources": [
+      {
+       "t": "FAA: Nationwide Ground Stop, Questions and Answers",
+       "u": "https://www.faa.gov/newsroom/nationwide-ground-stop-questions-and-answers",
+       "d": "2026-11-15"
+      },
+      {
+       "t": "GAO-26-107992, Air Traffic Control Systems: Ambitious New Modernization Effort Needs Cost and Schedule Planning",
+       "u": "https://files.gao.gov/reports/GAO-26-107992/index.html?pubDate=20260922",
+       "d": "2026-09-14"
+      }
+     ],
+     "searched": [
+      "FAA questions and answers on the ground stop",
+      "transportation.gov releases and the Dec. 2 memo to the Inspector General",
+      "FAA and DOT testimony to Congress, Dec. 1 and 2, 2026",
+      "GAO-26-107992",
+      "House Appropriations and Senate Commerce hearing records"
+     ],
+     "second": "No record found",
+     "agree": true
+    },
+    {
+     "n": 14,
+     "kind": "claim",
+     "quote": "I have already switched over 70 percent of copper to fiber without incident, without issue.",
+     "rating": "Partly matches",
+     "why": "The FAA reported over 70 percent replaced by Oct. 31, 2026, but the Nov. 13 ground stop followed this same kind of replacement work.",
+     "sources": [
+      {
+       "t": "Testimony of FAA Administrator Bryan Bedford, House Aviation Subcommittee",
+       "u": "https://www.faa.gov/testimony/testimony-bryan-bedford-faa-administrator-hearing-house-committee-transportation",
+       "d": "2026-12-01"
+      },
+      {
+       "t": "Ranking Members Larsen and Carson, hearing statements",
+       "u": "https://democrats-transportation.house.gov/news/press-releases/ranking-members-larsen-carson-statements-from-hearing-with-administrator-bedford",
+       "d": "2026-12-01"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 15,
+     "kind": "claim",
+     "quote": "Almost 470 radios have been switched over, new – new electronic flight strips and towers.",
+     "rating": "Matches the record",
+     "why": "The department counted 469 converted radio sites, and the FAA counted 26 towers moved to electronic flight strips by Oct. 31, 2026.",
+     "sources": [
+      {
+       "t": "DOT release: Secretary Duffy provides update across Sunday shows",
+       "u": "https://www.transportation.gov/briefing-room/icymi-trumps-transportation-secretary-sean-p-duffy-provides-update-across-sunday",
+       "d": "2026-11-15"
+      },
+      {
+       "t": "Testimony of FAA Administrator Bryan Bedford, House Aviation Subcommittee",
+       "u": "https://www.faa.gov/testimony/testimony-bryan-bedford-faa-administrator-hearing-house-committee-transportation",
+       "d": "2026-12-01"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 16,
+     "kind": "claim",
+     "quote": "they said, OK, we'll give you a partial funding, $12.5 billion, in One, Big Beautiful Bill. And they were very specific in how we spend it.",
+     "rating": "Matches the record",
+     "why": "Section 40003 of Public Law 119-21 divides the money among 14 named purposes, each with its own dollar amount.",
+     "sources": [
+      {
+       "t": "Public Law 119-21, Sec. 40003, Air traffic control improvements",
+       "u": "https://www.congress.gov/119/plaws/publ21/PLAW-119publ21.htm",
+       "d": "2025-07-04"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 17,
+     "kind": "claim",
+     "quote": "So we've asked those who won the contract, I want them to build the radar in America.",
+     "rating": "Matches the record",
+     "why": "The FAA said when it announced the RTX and Indra contracts that the purchases would bring radar production back to the United States.",
+     "sources": [
+      {
+       "t": "FAA: radar contracts awarded to RTX and Indra",
+       "u": "https://www.faa.gov/newsroom/trumps-transportation-secretary-duffy-faa-administrator-bedford-announce-radar-contracts",
+       "d": "2026-01-05"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 18,
+     "kind": "promise",
+     "quote": "They'll start to deliver those radar to us in the spring. All of them will be deployed by the end of 2028.",
+     "rating": "Not testable yet",
+     "why": "The dates promised are spring 2027 and the end of 2028, which have not arrived.",
+     "sources": [
+      {
+       "t": "GAO-26-107992, Air Traffic Control Systems: Ambitious New Modernization Effort Needs Cost and Schedule Planning",
+       "u": "https://files.gao.gov/reports/GAO-26-107992/index.html?pubDate=20260922",
+       "d": "2026-09-14"
+      }
+     ],
+     "second": "Not testable yet",
+     "agree": true
+    },
+    {
+     "n": 19,
+     "kind": "claim",
+     "quote": "So all that money hasn't been spent, but it's been obligated to radar.",
+     "rating": "Partly matches",
+     "why": "The radar money is mostly unspent, as he said, but federal contract records show roughly $0.9 billion obligated on the main radar contracts out of $3 billion provided.",
+     "sources": [
+      {
+       "t": "USAspending.gov, FAA contracts 693KA726C00051 (Raytheon) and 693KA726C00050 (Indra)",
+       "u": "https://www.usaspending.gov/award/CONT_AWD_693KA726C00051_6920_-NONE-_-NONE-",
+       "d": "2026-11-17"
+      },
+      {
+       "t": "Public Law 119-21, Sec. 40003, Air traffic control improvements",
+       "u": "https://www.congress.gov/119/plaws/publ21/PLAW-119publ21.htm",
+       "d": "2025-07-04"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 20,
+     "kind": "claim",
+     "quote": "I have got it all spent, ready to be deployed by the end of the president's tenure in office.",
+     "rating": "Does not match the record",
+     "why": "Federal account data show about $4.2 billion of the $12.5 billion obligated and about $1 billion paid out through September 2026.",
+     "sources": [
+      {
+       "t": "USAspending.gov, Treasury account 069-2025/2029-1308-000, fiscal year 2026",
+       "u": "https://api.usaspending.gov/api/v2/agency/treasury_account/069-2025/2029-1308-000/program_activity/?fiscal_year=2026",
+       "d": "2026-09-30"
+      },
+      {
+       "t": "Ranking Members Larsen and Carson, hearing statements",
+       "u": "https://democrats-transportation.house.gov/news/press-releases/ranking-members-larsen-carson-statements-from-hearing-with-administrator-bedford",
+       "d": "2026-12-01"
+      },
+      {
+       "t": "Written statement of Secretary Sean P. Duffy, Senate Commerce Committee",
+       "u": "https://www.commerce.senate.gov/wp-content/uploads/meetings/3608aaea-589b-4724-a377-483e765859b9/Testimony-Sec.-Duffy-BNATCS_Final_8021dbec-a2ee-4213-86b5-caa1b4b307b8.pdf",
+       "d": "2026-12-02"
+      }
+     ],
+     "second": "Does not match the record",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 21,
+     "kind": "claim",
+     "quote": "But what I don't have money for is a new telecom system. I don't have money for new software.",
+     "rating": "Partly matches",
+     "why": "The 2025 law provided $4.75 billion for telecommunications modernization, while GAO says the new automation software of phase 2 has not been funded in full.",
+     "sources": [
+      {
+       "t": "Public Law 119-21, Sec. 40003, Air traffic control improvements",
+       "u": "https://www.congress.gov/119/plaws/publ21/PLAW-119publ21.htm",
+       "d": "2025-07-04"
+      },
+      {
+       "t": "GAO-26-107992, Air Traffic Control Systems: Ambitious New Modernization Effort Needs Cost and Schedule Planning",
+       "u": "https://files.gao.gov/reports/GAO-26-107992/index.html?pubDate=20260922",
+       "d": "2026-09-14"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 22,
+     "kind": "claim",
+     "quote": "yes, $50 billion.",
+     "rating": "Matches the record",
+     "why": "The administration's supplemental funding request for air traffic control is $50.1 billion.",
+     "sources": [
+      {
+       "t": "Testimony of FAA Administrator Bryan Bedford, House Aviation Subcommittee",
+       "u": "https://www.faa.gov/testimony/testimony-bryan-bedford-faa-administrator-hearing-house-committee-transportation",
+       "d": "2026-12-01"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    }
+   ],
+   "skipped_count": 22,
+   "status": "published",
+   "checked": "2026-12-15"
   }
  ],
  "roster": [
