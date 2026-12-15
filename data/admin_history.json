@@ -1,7 +1,30 @@
 {
- "updated": "2026-12-15T20:07:12Z",
+ "updated": "2026-12-15T21:14:27Z",
  "since": "2026-11-17T12:43:27Z",
  "items": [
+  {
+   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-bill-of-rights-day/",
+   "t": "Presidential Message on Bill of Rights Day",
+   "u": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-bill-of-rights-day/",
+   "d": "2026-12-15T20:13:33Z",
+   "kind": "Statement",
+   "side": "said",
+   "src": "The White House",
+   "feed": "Bills, summits and agreements"
+  },
+  {
+   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trumps-fostering-the-future-togethers-g20-leaders-summit-features-private-sector-tech-companies-google-zoom-intel/",
+   "t": "First Lady Melania Trump’s Fostering the Future Together’s G20 Leaders’ Summit Features Private Sector Tech Companies: Google, Zoom, Intel",
+   "u": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trumps-fostering-the-future-togethers-g20-leaders-summit-features-private-sector-tech-companies-google-zoom-intel/",
+   "d": "2026-12-15T20:07:44Z",
+   "kind": "Statement",
+   "side": "said",
+   "src": "The White House",
+   "feed": "Bills, summits and agreements",
+   "event": [
+    "g20-2026"
+   ]
+  },
   {
    "id": "wh:https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
    "t": "Doral Declaration",
@@ -257,6 +280,45 @@
    "feed": "Department actions",
    "who": [
     "kennedy"
+   ]
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/maryland-union-leader-sentenced-defrauding-union-enrich-herself",
+   "t": "Maryland Union Leader Sentenced for Defrauding Union to Enrich Herself",
+   "u": "https://www.justice.gov/opa/pr/maryland-union-leader-sentenced-defrauding-union-enrich-herself",
+   "d": "2026-12-15T12:00:00Z",
+   "kind": "Statement",
+   "side": "said",
+   "src": "Attorney General (official site)",
+   "feed": "Department statements",
+   "who": [
+    "blanche"
+   ]
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/extradited-nigerian-national-sentenced-money-laundering-connection-sextortion-and-other",
+   "t": "Extradited Nigerian National Sentenced for Money Laundering in Connection with Sextortion and Other Fraud Schemes",
+   "u": "https://www.justice.gov/opa/pr/extradited-nigerian-national-sentenced-money-laundering-connection-sextortion-and-other",
+   "d": "2026-12-15T12:00:00Z",
+   "kind": "Statement",
+   "side": "said",
+   "src": "Attorney General (official site)",
+   "feed": "Department statements",
+   "who": [
+    "blanche"
+   ]
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/former-goldman-sachs-banker-sentenced-scheme-bribe-ghanaian-officials",
+   "t": "Former Goldman Sachs Banker Sentenced in Scheme to Bribe Ghanaian Officials",
+   "u": "https://www.justice.gov/opa/pr/former-goldman-sachs-banker-sentenced-scheme-bribe-ghanaian-officials",
+   "d": "2026-12-15T12:00:00Z",
+   "kind": "Statement",
+   "side": "said",
+   "src": "Attorney General (official site)",
+   "feed": "Department statements",
+   "who": [
+    "blanche"
    ]
   },
   {

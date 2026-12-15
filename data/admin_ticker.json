@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T20:07:12Z",
+ "updated": "2026-12-15T21:14:27Z",
  "president": "donald-trump",
  "feeds": {
   "Federal Register": "ok",
@@ -11,6 +11,33 @@
   "World leaders at summits": "ok"
  },
  "items": [
+  {
+   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-bill-of-rights-day/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Presidential Message on Bill of Rights Day",
+   "u": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-bill-of-rights-day/",
+   "side": "said",
+   "d": "2026-12-15T20:13:33Z",
+   "src": "The White House",
+   "note": "",
+   "feed": "Bills, summits and agreements"
+  },
+  {
+   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trumps-fostering-the-future-togethers-g20-leaders-summit-features-private-sector-tech-companies-google-zoom-intel/",
+   "kind": "Statement",
+   "n": "",
+   "t": "First Lady Melania Trump’s Fostering the Future Together’s G20 Leaders’ Summit Features Private Sector Tech Companies: Google, Zoom, Intel",
+   "u": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trumps-fostering-the-future-togethers-g20-leaders-summit-features-private-sector-tech-companies-google-zoom-intel/",
+   "side": "said",
+   "d": "2026-12-15T20:07:44Z",
+   "src": "The White House",
+   "note": "",
+   "feed": "Bills, summits and agreements",
+   "event": [
+    "g20-2026"
+   ]
+  },
   {
    "id": "wh:https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
    "kind": "Proclamation",
@@ -307,6 +334,51 @@
     "kennedy"
    ],
    "feed": "Department actions"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/maryland-union-leader-sentenced-defrauding-union-enrich-herself",
+   "kind": "Statement",
+   "n": "",
+   "t": "Maryland Union Leader Sentenced for Defrauding Union to Enrich Herself",
+   "u": "https://www.justice.gov/opa/pr/maryland-union-leader-sentenced-defrauding-union-enrich-herself",
+   "d": "2026-12-15T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/extradited-nigerian-national-sentenced-money-laundering-connection-sextortion-and-other",
+   "kind": "Statement",
+   "n": "",
+   "t": "Extradited Nigerian National Sentenced for Money Laundering in Connection with Sextortion and Other Fraud Schemes",
+   "u": "https://www.justice.gov/opa/pr/extradited-nigerian-national-sentenced-money-laundering-connection-sextortion-and-other",
+   "d": "2026-12-15T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/former-goldman-sachs-banker-sentenced-scheme-bribe-ghanaian-officials",
+   "kind": "Statement",
+   "n": "",
+   "t": "Former Goldman Sachs Banker Sentenced in Scheme to Bribe Ghanaian Officials",
+   "u": "https://www.justice.gov/opa/pr/former-goldman-sachs-banker-sentenced-scheme-bribe-ghanaian-officials",
+   "d": "2026-12-15T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
   },
   {
    "id": "st:https://www.justice.gov/opa/pr/nevada-and-texas-defendants-charged-distributing-toxic-food-products-called-diamond-shruumz",
@@ -1246,51 +1318,6 @@
    "n": "",
    "t": "Federal Court of Appeals Affirms Former Cuban Military Sergeant’s Fraud and Money Laundering Convictions",
    "u": "https://www.justice.gov/opa/pr/federal-court-appeals-affirms-former-cuban-military-sergeants-fraud-and-money-laundering",
-   "d": "2026-12-11T12:00:00Z",
-   "src": "Attorney General (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "blanche"
-   ],
-   "feed": "Department statements"
-  },
-  {
-   "id": "st:https://www.justice.gov/opa/pr/florida-resident-convicted-fundraising-scam-targeting-donors-2024-presidential-candidates-0",
-   "kind": "Statement",
-   "n": "",
-   "t": "Florida Resident Convicted in Fundraising Scam Targeting Donors to 2024 Presidential Candidates",
-   "u": "https://www.justice.gov/opa/pr/florida-resident-convicted-fundraising-scam-targeting-donors-2024-presidential-candidates-0",
-   "d": "2026-12-11T12:00:00Z",
-   "src": "Attorney General (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "blanche"
-   ],
-   "feed": "Department statements"
-  },
-  {
-   "id": "st:https://www.justice.gov/opa/pr/sex-traffickers-massachusetts-and-south-carolina-sentenced-over-decade-prison",
-   "kind": "Statement",
-   "n": "",
-   "t": "Sex Traffickers in Massachusetts and South Carolina Sentenced to Over a Decade in Prison",
-   "u": "https://www.justice.gov/opa/pr/sex-traffickers-massachusetts-and-south-carolina-sentenced-over-decade-prison",
-   "d": "2026-12-11T12:00:00Z",
-   "src": "Attorney General (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "blanche"
-   ],
-   "feed": "Department statements"
-  },
-  {
-   "id": "st:https://www.justice.gov/opa/pr/justice-department-supports-greek-orthodox-churchs-religious-discrimination-claims-against",
-   "kind": "Statement",
-   "n": "",
-   "t": "Justice Department Supports Greek Orthodox Church’s Religious Discrimination Claims Against City of Norwalk, Connecticut",
-   "u": "https://www.justice.gov/opa/pr/justice-department-supports-greek-orthodox-churchs-religious-discrimination-claims-against",
    "d": "2026-12-11T12:00:00Z",
    "src": "Attorney General (official site)",
    "note": "",
@@ -3201,30 +3228,6 @@
    "note": "Published 2026-12-02",
    "feed": "Federal Register",
    "side": "done"
-  },
-  {
-   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/11/congressional-bills-h-r-1550-h-r-4930-and-h-r-8552-signed-into-law/",
-   "kind": "Signed into law",
-   "n": "",
-   "t": "Congressional Bills H.R. 1550, H.R. 4930, and H.R. 8552 Signed into Law",
-   "u": "https://www.whitehouse.gov/briefings-statements/2026/11/congressional-bills-h-r-1550-h-r-4930-and-h-r-8552-signed-into-law/",
-   "side": "done",
-   "d": "2026-11-23T23:39:52Z",
-   "src": "The White House",
-   "note": "",
-   "feed": "Bills, summits and agreements"
-  },
-  {
-   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-hails-americas-armed-forces/",
-   "kind": "Statement",
-   "n": "",
-   "t": "First Lady Melania Trump Hails America’s Armed Forces",
-   "u": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-hails-americas-armed-forces/",
-   "side": "said",
-   "d": "2026-11-23T19:20:12Z",
-   "src": "The White House",
-   "note": "",
-   "feed": "Bills, summits and agreements"
   }
  ],
  "events": [
@@ -3234,8 +3237,8 @@
    "where": "Miami",
    "start": "2026-12-14",
    "end": "2026-12-15",
-   "n": 1,
-   "last": "2026-12-14T12:00:00Z"
+   "n": 2,
+   "last": "2026-12-15T20:07:44Z"
   }
  ],
  "new_administration": false
