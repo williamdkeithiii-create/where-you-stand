@@ -2684,7 +2684,7 @@ const platOf=p=>PLAT[p.p]?p.p:'X';
 const okX=p=>!!(p&&PLAT[platOf(p)].re.test(p.u||''));
 let tkP='';   // ticker platform filter ('' = all)
 const unEnt=t=>String(t||'').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&amp;/g,'&');
-function xposts(k,pl){ return (XP.m[k]||[]).filter(p=>okX(p)&&(!pl||platOf(p)===pl)).map(p=>p._u?p:Object.assign(p,{t:unEnt(p.t),_u:1})).sort((a,b)=>Date.parse(b.d)-Date.parse(a.d)); }
+/* Reps' posts are paid (Will, Dec 15, 2026): public visitors see none; test members (wysMember=test) do. */ const paidX=()=>{ try{ return localStorage.getItem('wysMember')==='test'; }catch(e){ return false; } }; function xposts(k,pl){ if(!paidX()) return []; return (XP.m[k]||[]).filter(p=>okX(p)&&(!pl||platOf(p)===pl)).map(p=>p._u?p:Object.assign(p,{t:unEnt(p.t),_u:1})).sort((a,b)=>Date.parse(b.d)-Date.parse(a.d)); }
 function vmOf(r){ if(!r) return {}; if(r.vm) return r.vm; if(vmCache[r.id]) return vmCache[r.id];
   const m={}, conv={Y:'Y',N:'N',P:'P',V:'NV'}; for(let i=0;i<r.v.length;i++){ const c=r.v[i]; if(c!=='-') m[r.order[i]]=conv[c]; } return vmCache[r.id]=m; }
 function curRoll(ch){ ch=ch||st.ch; const L=RL[ch]; if(!L.length) return null;
@@ -2787,7 +2787,7 @@ function draw(){
   if(st.view==='map'){ drawMap(svg); zoomTo(svg); } else drawSeats(svg);
   bar(); legend(); head(); list(); foot(); ticker(); markSel(); save(); animate();
 }
-function ticker(){ const T=$('cgTick'); if(!T) return; if(st.fut){ T.hidden=true; return; }
+function ticker(){ const T=$('cgTick'); if(!T) return; if(st.fut||!paidX()){ T.hidden=true; return; }
   const ms=members(st.ch).filter(pass); const rows=[]; const have={};
   ms.forEach(o=>{ xposts(o.key).forEach(p=>have[platOf(p)]=1); xposts(o.key,tkP).slice(0,1).forEach(p=>rows.push({o,p})); });
   rows.sort((a,b)=>(isFol(b.o.key)-isFol(a.o.key))||Date.parse(b.p.d)-Date.parse(a.p.d)); const top=rows.slice(0,16);
@@ -3513,8 +3513,8 @@ if(/#congress/.test(location.hash)){ decodeView(decodeURIComponent(location.hash
   if(typeof q.onSnapshot==='function') q.onSnapshot(s=>apply(s.docs||[]),()=>{ q.get().then(s=>apply(s.docs||[])).catch(()=>{}); });
   else { const s=await q.get(); apply(s.docs||[]); }
   // live X posts (hourly)
-  try{ const SC=(window.WYS_FILEDB||db).collection('social'); const take=docs=>{ let n=0; (docs||[]).forEach(d=>{ if(!/^posts_/.test(d.id)) return; let x=d.data&&d.data(); if(!x||!x.m) return; try{ x=JSON.parse(JSON.stringify(x)); }catch(e){ return; } Object.assign(XP.m,x.m); if(x.updated&&(!XP.updated||x.updated>XP.updated)) XP.updated=x.updated; n++; }); if(n) refresh(); };
-    window.__xpErr=''; const note=m=>{ window.__xpErr=m; window.__xpMsg='Live posts could not load ('+String(m).slice(0,80)+')'; const T=document.getElementById('cgTick'); if(T&&!Object.keys(XP.m).length){ T.hidden=false; T.innerHTML='<div class="cg-tk"><span class="note" style="padding:6px 10px">Live posts could not load ('+String(m).replace(/[<>&"]/g,'').slice(0,80)+')</span></div>'; } };
+  try{ const SC=(window.WYS_FILEDB||db).collection('social'); const take=docs=>{ if(!paidX()) return; let n=0; (docs||[]).forEach(d=>{ if(!/^posts_/.test(d.id)) return; let x=d.data&&d.data(); if(!x||!x.m) return; try{ x=JSON.parse(JSON.stringify(x)); }catch(e){ return; } Object.assign(XP.m,x.m); if(x.updated&&(!XP.updated||x.updated>XP.updated)) XP.updated=x.updated; n++; }); if(n) refresh(); };
+    window.__xpErr=''; const note=m=>{ window.__xpErr=m; window.__xpMsg='Live posts could not load ('+String(m).slice(0,80)+')'; const T=document.getElementById('cgTick'); if(T&&paidX()&&!Object.keys(XP.m).length){ T.hidden=false; T.innerHTML='<div class="cg-tk"><span class="note" style="padding:6px 10px">Live posts could not load ('+String(m).replace(/[<>&"]/g,'').slice(0,80)+')</span></div>'; } };
     const once=()=>SC.get().then(s=>{ const n=(s&&s.docs||[]).length; take(s&&s.docs); if(!Object.keys(XP.m).length) note('read ok, '+n+' docs, 0 posts'); }).catch(e=>note(e&&e.message||'read refused'));
     if(typeof SC.onSnapshot==='function'){ try{ SC.onSnapshot(s=>take(s&&s.docs),()=>{ once(); }); }catch(e){ once(); } setTimeout(()=>{ if(!Object.keys(XP.m).length) once(); },4000); } else await once(); }catch(e){}
   // roll calls added after this page was published (one document per vote, map of member id to vote)
@@ -3598,7 +3598,7 @@ const ME=(()=>{
       <div class="onb-ans">${[2,1,0,-1,-2].map(v=>`<button type="button" data-qa="${v}" aria-pressed="${cur===v}">${LABELS[v+2]}</button>`).join('')}<button type="button" data-qa="skip" class="onb-skipq">Skip this one</button></div>
       <p class="onb-priv">Saved after every tap. Your answers stay only in this browser.</p>`; }
     if(step===3){ const R=reps(tmp.g,tmp.st);
-      body=`<h2>Your reps</h2><p class="onb-sub">${tmp.g?esc(distLabel(tmp.g))+' · '+esc(tmp.st):'Add your ZIP to see them'}. Follow them to see their posts first and get vote alerts.</p>
+      body=`<h2>Your reps</h2><p class="onb-sub">${tmp.g?esc(distLabel(tmp.g))+' · '+esc(tmp.st):'Add your ZIP to see them'}. Follow them to get vote alerts.</p>
       ${cds.length>1?`<div class="onb-msg">Your ZIP crosses ${cds.length} districts. Not yours? Tap the right one:</div><div class="onb-cds" style="margin-bottom:12px">${cds.map(g=>`<button type="button" data-cd="${g}" aria-pressed="${g===tmp.g}">${esc(distLabel(g))}${VACANT[g]?' (vacant)':''}</button>`).join('')}</div>`:''}
       <div class="onb-reps">${R.map(o=>{ const on=tmp.follows.includes(o.key), p=pOf(o); return `<button type="button" class="onb-rep" data-fol="${esc(o.key)}" aria-pressed="${on}"><span class="av">${avIn(o,64)}</span><span class="onb-rn"><b>${esc(o.name)}</b><em>${esc(o.chamber==='S'?'Senator · '+o.st:'House · '+distLabel(o.g))}${p?' · '+esc(PARTY[p]||p):''}${clsOf(o)?'<br>'+esc(clsTxt(o)):''}${GONE[o.key]?`<br><span class="wh-gone">${esc(GONE[o.key].t)}</span>`:''}</em></span><span class="onb-f">${on?'★ Following':'☆ Follow'}</span></button>`; }).join('')}</div>
       <label class="onb-al"><input type="checkbox" id="onbAl" ${tmp.alerts?'checked':''}> <span><b>Vote alerts</b><em>When you come back: how each followed member voted, or if they missed it</em></span></label>
@@ -3650,7 +3650,7 @@ const ME=(()=>{
     try{ localStorage.removeItem('wysOnbDraft'); }catch(e){} save(); close(false); paintChip(); markFollows(); try{ ticker(); }catch(e){}
     if(zipChanged){ try{ const z=$('mrZip'); if(z){ z.value=P.zip; const btn=z.parentElement&&[...z.parentElement.querySelectorAll('button')].find(x=>/races/i.test(x.textContent)); if(btn) btn.click(); } }catch(e){}
       try{ localStorage.setItem('wys_zip',P.zip); }catch(e){} }
-    toast(P.follows.length?`Following ${P.follows.length}. Their posts come first; vote alerts show here when you come back.`:'Saved.'); }
+    toast(P.follows.length?`Following ${P.follows.length}. Vote alerts show here when you come back.`:'Saved.'); }
   function toast(t){ let x=$('wysToast'); if(!x){ x=document.createElement('div'); x.id='wysToast'; x.className='wys-toast'; x.setAttribute('role','status'); document.body.appendChild(x); }
     x.textContent=t; x.classList.add('on'); clearTimeout(x._t); x._t=setTimeout(()=>x.classList.remove('on'),4200); }
   /* ---- vote alerts since last visit ---- */
