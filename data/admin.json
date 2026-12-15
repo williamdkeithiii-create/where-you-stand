@@ -4029,6 +4029,531 @@
    "skipped_count": 22,
    "status": "published",
    "checked": "2026-12-15"
+  },
+  {
+   "id": "trump-cbs-2026-11-08",
+   "official": "Donald J. Trump",
+   "role": "President of the United States",
+   "outlet": "CBS News",
+   "show": "60 Minutes (extended interview)",
+   "date": "2026-11-08",
+   "transcript_url": "https://www.cbsnews.com/news/read-the-full-transcript-of-ross-douthats-interview-with-president-trump/",
+   "video_url": "https://www.cbsnews.com/video/president-donald-trumps-extended-november-2026-60-minutes-interview/",
+   "skipped_count": 0,
+   "status": "held",
+   "held_reason": "Recorded Nov. 6, aired Nov. 8, 2026. 26 statements are rated and both reviewers agree (statements 11 and 13 were settled after the sources were reopened), with words checked against the captions of CBS's own extended video. 49 more statements, listed under pending, still need grading, and the skipped list still has to be written. Statement 19 also needs a search of Netflix's SEC filings.",
+   "checked": "2026-12-15",
+   "pending": [
+    "In Iowa, it was $1.85 cents a gallon",
+    "I settled eight wars",
+    "They had 11 planes shot down",
+    "The prime minister of Pakistan said, \"Trump saved 30-50 million lives.\"",
+    "Husted was 15 down; he ended up losing by a point, maybe less",
+    "30 rallies in, like, 28 days",
+    "we lost yesterday ... $3 trillion",
+    "We picked up $25 trillion in worth",
+    "way beyond anybody's expectations ... by over 125,000, 130,000",
+    "401(k)s are at their all-time high",
+    "Space Force, which I created",
+    "the three [sites] that we blew up",
+    "The strait is open",
+    "more oil going through the Hormuz Strait than at the beginning of the war",
+    "those countries ... are going to pay us back any and all costs (promise)",
+    "They were two weeks away from having a nuclear weapon",
+    "atomic energy went in and they said it was the most accurate imaginable",
+    "many of those people ... were from prisons ... mental institutions",
+    "11,888 murderers ... We've gotten most of 'em out",
+    "Audi just announced $4 billion",
+    "Eli Lilly, Merck, Pfizer ... hundreds of billions",
+    "Every one of those centers that goes up now ... is building their own electric",
+    "They're building 'em in Finland",
+    "China has no guardrails",
+    "the DOJ ... we called them (AI company)",
+    "We won that [Venezuela] war in less than one hour",
+    "nobody was killed",
+    "billions of dollars already (Venezuela)",
+    "we had 201; left the aircraft carriers at 1:00 in the morning",
+    "they're right now awaiting trial",
+    "Their navy's gone. Their air force is gone",
+    "I don't take a salary; every other president took their salary",
+    "most of my money ... given to the biggest firms on Wall Street; 40,000 / 50,000 stocks",
+    "it was rigged (2020 election)",
+    "that war never happened during my four years",
+    "a meeting ... on Saturday ... to Tuesday (Abu Dhabi)",
+    "anti-tank busters; Obama gave them sheets",
+    "I didn't lift diesel sanctions",
+    "not us, but to the world (Russian diesel)",
+    "I give it to Europe, sell it at full price, and they pay us",
+    "he turned it back up (Starlink)",
+    "I intend to issue tremendous numbers of pardons (promise)",
+    "Every group of police endorsed me, the fraternal order",
+    "Now we haven't had a murder in a long time",
+    "in the last six months ... we haven't lost one soldier",
+    "18 people, and that includes Venezuela",
+    "50 times what the war has cost (Venezuela)",
+    "Afghanistan, 20 years, thousands; Iraq War, nine years, 5,000",
+    "I got indicted"
+   ],
+   "statements": [
+    {
+     "n": 1,
+     "kind": "claim",
+     "quote": "when you look at $1.85 and you go up to $3.50, $4 -- still lower than Biden, lower than Obama",
+     "rating": "Partly matches",
+     "why": "The U.S. average was $4.29 a gallon on Nov. 2, 2026, below the highest week under President Biden ($5.11, June 2022) but above the highest week under President Obama ($4.02, May 2011).",
+     "sources": [
+      {
+       "t": "EIA, Weekly U.S. All Grades All Formulations Retail Gasoline Prices",
+       "u": "https://www.eia.gov/dnav/pet/hist_xls/EMM_EPM0_PTE_NUS_DPGw.xls",
+       "d": "2026-11-02"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 2,
+     "kind": "claim",
+     "quote": "I won South Carolina by the highest vote in history by far.",
+     "rating": "Matches the record",
+     "why": "He received 1,483,747 votes in South Carolina in 2024, more than the previous high of 1,385,103 he received in 2020; 'by far' is not graded.",
+     "sources": [
+      {
+       "t": "FEC, Official 2024 Presidential General Election Results",
+       "u": "https://www.fec.gov/resources/cms-content/documents/2024presgeresults.pdf",
+       "d": "2025-01-16"
+      },
+      {
+       "t": "FEC, Official 2020 Presidential General Election Results",
+       "u": "https://www.fec.gov/resources/cms-content/documents/2020presgeresults.pdf",
+       "d": "2022-10"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 3,
+     "kind": "claim",
+     "quote": "I won Texas by the highest vote in history by far.",
+     "rating": "Matches the record",
+     "why": "He received 6,393,597 votes in Texas in 2024, more than the 5,890,347 he received in 2020 and the 5,259,126 for Joe Biden that year; 'by far' is not graded.",
+     "sources": [
+      {
+       "t": "FEC, Official 2024 Presidential General Election Results",
+       "u": "https://www.fec.gov/resources/cms-content/documents/2024presgeresults.pdf",
+       "d": "2025-01-16"
+      },
+      {
+       "t": "FEC, Official 2020 Presidential General Election Results",
+       "u": "https://www.fec.gov/resources/cms-content/documents/2020presgeresults.pdf",
+       "d": "2022-10"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 4,
+     "kind": "claim",
+     "quote": "I won Ohio by the most votes in history too.",
+     "rating": "Matches the record",
+     "why": "He received 3,180,116 votes in Ohio in 2024, more than the 3,154,834 he received there in 2020.",
+     "sources": [
+      {
+       "t": "FEC, Official 2024 Presidential General Election Results",
+       "u": "https://www.fec.gov/resources/cms-content/documents/2024presgeresults.pdf",
+       "d": "2025-01-16"
+      },
+      {
+       "t": "FEC, Official 2020 Presidential General Election Results",
+       "u": "https://www.fec.gov/resources/cms-content/documents/2020presgeresults.pdf",
+       "d": "2022-10"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 5,
+     "kind": "claim",
+     "quote": "We have the highest stock market in history.",
+     "rating": "Partly matches",
+     "why": "The S&P 500 set its record close on Oct. 6, 2026 (7,818.93) and the Dow on Aug. 5, but on the interview date both were lower (7,376.86 for the S&P 500).",
+     "sources": [
+      {
+       "t": "Federal Reserve Bank of St. Louis (FRED), S&P 500 and Dow Jones Industrial Average daily closes (source: S&P Dow Jones Indices)",
+       "u": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500,DJIA&cosd=2024-11-01",
+       "d": "2026-11-06"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 6,
+     "kind": "claim",
+     "quote": "The market lost almost 2,000 points",
+     "rating": "Matches the record",
+     "why": "The Dow Jones Industrial Average closed 1,833 points lower on Nov. 5, 2026, the day before the interview; the cause is not graded.",
+     "sources": [
+      {
+       "t": "Federal Reserve Bank of St. Louis (FRED), S&P 500 and Dow Jones Industrial Average daily closes (source: S&P Dow Jones Indices)",
+       "u": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500,DJIA&cosd=2024-11-01",
+       "d": "2026-11-06"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 7,
+     "kind": "claim",
+     "quote": "you've just seen job numbers that came out the day after the election",
+     "rating": "Does not match the record",
+     "why": "The election was Nov. 3, 2026 and the October jobs report was released Nov. 6, three days later.",
+     "sources": [
+      {
+       "t": "Joint Economic Committee, Monthly Employment Update (BLS Employment Situation, October 2026)",
+       "u": "https://www.jec.senate.gov/wp-content/uploads/Monthly-Employment-Update-PDF.pdf",
+       "d": "2026-11-06"
+      }
+     ],
+     "second": "Does not match the record",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 8,
+     "kind": "claim",
+     "quote": "We had 165,000 jobs--",
+     "rating": "Matches the record",
+     "why": "The October 2026 jobs report showed payroll employment up by 165,000.",
+     "sources": [
+      {
+       "t": "Joint Economic Committee, Monthly Employment Update (BLS Employment Situation, October 2026)",
+       "u": "https://www.jec.senate.gov/wp-content/uploads/Monthly-Employment-Update-PDF.pdf",
+       "d": "2026-11-06"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 9,
+     "kind": "claim",
+     "quote": "So we have trillions of dollars right now being built in factories and everything else.",
+     "rating": "Partly matches",
+     "why": "Census put all U.S. construction at about a $2.2 trillion annual rate in September 2026, but factory construction was about $169 billion of it, down from $237 billion in February 2025.",
+     "sources": [
+      {
+       "t": "FRED copy of BLS payroll employment (PAYEMS), Census construction spending (TLMFGCONS, TTLCONS) and BEA exports (BOPTEXP)",
+       "u": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS,TLMFGCONS,BOPTEXP,TTLCONS&cosd=2021-01-01",
+       "d": "2026-11"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 10,
+     "kind": "claim",
+     "quote": "we had 25 million people come in through Biden over a four-year period",
+     "rating": "Does not match the record",
+     "why": "The House Homeland Security Committee's count of CBP data shows 10.8 million encounters nationwide from fiscal 2021 through fiscal 2024, a figure that counts repeat crossings more than once.",
+     "sources": [
+      {
+       "t": "House Committee on Homeland Security, Startling Stats Factsheet, Fiscal Year 2024 (CBP encounter data)",
+       "u": "https://homeland.house.gov/2024/10/24/startling-stats-factsheet-fiscal-year-2024-ends-with-nearly-3-million-inadmissible-encounters-10-8-million-total-encounters-since-fy2021/",
+       "d": "2024-10-24"
+      },
+      {
+       "t": "White House release with DHS and CBP border figures, October 2026 and fiscal year 2026",
+       "u": "https://www.whitehouse.gov/releases/2026/11/icymi-trump-border-crackdown-drives-encounters-to-record-october-low-as-zero-release-streak-hits-18-months/",
+       "d": "2026-11-16"
+      }
+     ],
+     "second": "Does not match the record",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 11,
+     "kind": "claim",
+     "quote": "in the last 17 months, just came out, zero people came in through our southern border",
+     "rating": "Partly matches",
+     "why": "The streak he cites counts months with no one released into the country after arrest, not months with no crossings; Border Patrol recorded 98,708 southwest border apprehensions in fiscal year 2026.",
+     "sources": [
+      {
+       "t": "White House release with DHS and CBP border figures, October 2026 and fiscal year 2026",
+       "u": "https://www.whitehouse.gov/releases/2026/11/icymi-trump-border-crackdown-drives-encounters-to-record-october-low-as-zero-release-streak-hits-18-months/",
+       "d": "2026-11-16"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 12,
+     "kind": "claim",
+     "quote": "They impeached me twice.",
+     "rating": "Matches the record",
+     "why": "The Senate's list shows two impeachments of Donald J. Trump, with verdicts of not guilty on Feb. 5, 2020 and Feb. 13, 2021.",
+     "sources": [
+      {
+       "t": "U.S. Senate, List of Individuals Impeached by the House of Representatives",
+       "u": "https://www.senate.gov/about/powers-procedures/impeachment/impeachment-list.htm",
+       "d": "2024"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 13,
+     "kind": "claim",
+     "quote": "we have for 91 days, the highest stock market in history.",
+     "rating": "Partly matches",
+     "why": "From Jan. 20, 2025 through Nov. 6, 2026 there were 87 days with a record close for the S&P 500 or the Dow (67 for the S&P 500, 43 for the Dow), not 91.",
+     "sources": [
+      {
+       "t": "Federal Reserve Bank of St. Louis (FRED), S&P 500 and Dow Jones Industrial Average daily closes (source: S&P Dow Jones Indices)",
+       "u": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500,DJIA&cosd=2024-11-01",
+       "d": "2026-11-06"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 14,
+     "kind": "claim",
+     "quote": "We have more jobs created than ever before in history.",
+     "rating": "Does not match the record",
+     "why": "BLS data show payrolls rose by about 0.9 million from January 2025 to October 2026, compared with about 11 million over the same span beginning January 2021.",
+     "sources": [
+      {
+       "t": "FRED copy of BLS payroll employment (PAYEMS), Census construction spending (TLMFGCONS, TTLCONS) and BEA exports (BOPTEXP)",
+       "u": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS,TLMFGCONS,BOPTEXP,TTLCONS&cosd=2021-01-01",
+       "d": "2026-11"
+      }
+     ],
+     "second": "Does not match the record",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 15,
+     "kind": "claim",
+     "quote": "We have the highest amount of exporting.",
+     "rating": "Matches the record",
+     "why": "BEA data show monthly U.S. exports of goods and services reached a record $330 billion in April 2026.",
+     "sources": [
+      {
+       "t": "FRED copy of BLS payroll employment (PAYEMS), Census construction spending (TLMFGCONS, TTLCONS) and BEA exports (BOPTEXP)",
+       "u": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS,TLMFGCONS,BOPTEXP,TTLCONS&cosd=2021-01-01",
+       "d": "2026-11"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 16,
+     "kind": "claim",
+     "quote": "President Xi left here two weeks ago.",
+     "rating": "Does not match the record",
+     "why": "The White House said the state visit ended on Sept. 25, 2026, six weeks before the interview.",
+     "sources": [
+      {
+       "t": "White House: President Trump, First Lady Conclude Historic China State Visit",
+       "u": "https://www.whitehouse.gov/releases/2026/09/president-trump-first-lady-conclude-historic-china-state-visit/",
+       "d": "2026-09-25"
+      }
+     ],
+     "second": "Does not match the record",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 17,
+     "kind": "claim",
+     "quote": "the problem with interest rates is we have a board that was largely composed of Obama and Biden people.",
+     "rating": "Matches the record",
+     "why": "Four of the seven Federal Reserve Board members first joined under President Obama (Powell, whom President Trump later named chair) or President Biden (Jefferson, Barr, Cook).",
+     "sources": [
+      {
+       "t": "Federal Reserve Board, Board of Governors Members, 1914-Present",
+       "u": "https://www.federalreserve.gov/aboutthefed/bios/board/boardmembership.htm",
+       "d": "2026"
+      },
+      {
+       "t": "Federal Reserve Board, Board Members",
+       "u": "https://www.federalreserve.gov/aboutthefed/bios/board/default.htm",
+       "d": "2026"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 18,
+     "kind": "claim",
+     "quote": "He made the deal during his presidency--",
+     "rating": "Does not match the record",
+     "why": "Netflix announced its agreement with the Obamas on May 21, 2018, 16 months after President Obama left office.",
+     "sources": [
+      {
+       "t": "Netflix newsroom: Netflix Forming Storytelling Partnership With Barack and Michelle Obama",
+       "u": "https://about.netflix.com/en/news/netflix-to-partner-with-barack-and-michelle-obama",
+       "d": "2018-05-21"
+      }
+     ],
+     "second": "Does not match the record",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 19,
+     "kind": "claim",
+     "quote": "Obama got $100 million from Netflix--",
+     "rating": "No record found",
+     "why": "The Netflix announcement of the agreement gives no dollar amount, and no official record of one was found.",
+     "sources": [
+      {
+       "t": "Netflix newsroom: Netflix Forming Storytelling Partnership With Barack and Michelle Obama",
+       "u": "https://about.netflix.com/en/news/netflix-to-partner-with-barack-and-michelle-obama",
+       "d": "2018-05-21"
+      }
+     ],
+     "searched": [
+      "Netflix newsroom announcement of the agreement (May 21, 2018)"
+     ],
+     "second": "No record found",
+     "agree": true
+    },
+    {
+     "n": 20,
+     "kind": "claim",
+     "quote": "We're supplying the weapons.",
+     "rating": "Matches the record",
+     "why": "The inspector general reports the United States continued to deliver defense articles to Ukraine, with NATO allies paying through the PURL program.",
+     "sources": [
+      {
+       "t": "Special Inspector General for Operation Atlantic Resolve, Quarterly Report to Congress, April 1 - June 30, 2026",
+       "u": "https://oig.usaid.gov/sites/default/files/2026-09/OAR_Q3_Jun2026_Final_508.pdf",
+       "d": "2026-08"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 21,
+     "kind": "claim",
+     "quote": "Biden gave them $350 billion worth of cash and weapons.",
+     "rating": "Does not match the record",
+     "why": "The inspector general counts $196.43 billion made available for the Ukraine response from February 2022 through June 30, 2026, including funds provided after President Biden left office.",
+     "sources": [
+      {
+       "t": "Special Inspector General for Operation Atlantic Resolve, Quarterly Report to Congress, April 1 - June 30, 2026",
+       "u": "https://oig.usaid.gov/sites/default/files/2026-09/OAR_Q3_Jun2026_Final_508.pdf",
+       "d": "2026-08"
+      }
+     ],
+     "second": "Does not match the record",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 22,
+     "kind": "claim",
+     "quote": "I pardoned the J6ers.",
+     "rating": "Matches the record",
+     "why": "A Jan. 20, 2025 proclamation pardoned people convicted of offenses related to Jan. 6, 2021 and commuted the sentences of a named group to time served.",
+     "sources": [
+      {
+       "t": "Proclamation of Jan. 20, 2025, Granting Pardons and Commutation of Sentences for Certain Offenses Relating to the Events at or Near the United States Capitol on January 6, 2021 (FR Doc. 2025-01950)",
+       "u": "https://www.federalregister.gov/documents/2025/01/29/2025-01950/granting-pardons-and-commutation-of-sentences-for-certain-offenses-relating-to-the-events-at-or-near",
+       "d": "2025-01-29"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 23,
+     "kind": "claim",
+     "quote": "the crime rate in Washington, D.C. is down 89%.",
+     "rating": "Does not match the record",
+     "why": "D.C. police data show all reported crime down 18 percent in 2025 and 9 percent so far in 2026, and homicides down 32 percent and 26 percent.",
+     "sources": [
+      {
+       "t": "Metropolitan Police Department, District Crime Data at a Glance",
+       "u": "https://mpdc.dc.gov/dailycrime",
+       "d": "2026-12-14"
+      }
+     ],
+     "second": "Does not match the record",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 24,
+     "kind": "claim",
+     "quote": "when I was here it was a killing field, three murders a week.",
+     "rating": "Matches the record",
+     "why": "D.C. police counted 187 homicides in 2024 (3.6 a week) and 127 in 2025 (2.4 a week); 'killing field' is not graded.",
+     "sources": [
+      {
+       "t": "Metropolitan Police Department, District Crime Data at a Glance",
+       "u": "https://mpdc.dc.gov/dailycrime",
+       "d": "2026-12-14"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 25,
+     "kind": "claim",
+     "quote": "Vietnam, 21 years, 60,000 people killed.",
+     "rating": "Partly matches",
+     "why": "The Department of Veterans Affairs lists 58,220 deaths in theater, which rounds to 60,000, but dates the war 1964 to 1975, or 11 years.",
+     "sources": [
+      {
+       "t": "Department of Veterans Affairs, America's Wars",
+       "u": "https://department.va.gov/americas-wars/",
+       "d": "2025"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 26,
+     "kind": "claim",
+     "quote": "The Korean War, four years, 40,000 people killed.",
+     "rating": "Partly matches",
+     "why": "The Department of Veterans Affairs lists 36,574 deaths in theater and dates the war 1950 to 1953, or three years.",
+     "sources": [
+      {
+       "t": "Department of Veterans Affairs, America's Wars",
+       "u": "https://department.va.gov/americas-wars/",
+       "d": "2025"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    }
+   ]
   }
  ],
  "roster": [
