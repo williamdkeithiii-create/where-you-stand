@@ -1,13 +1,14 @@
 {
- "updated": "2026-12-15T00:07:19Z",
+ "updated": "2026-12-15T00:47:12Z",
  "president": "donald-trump",
  "feeds": {
   "Federal Register": "ok",
   "White House actions": "ok",
   "Bills, summits and agreements": "ok",
-  "Senate confirmations": "ok",
+  "Senate confirmations": "kept last good items (HTTPError)",
   "Department actions": "ok",
-  "Department statements": "ok"
+  "Department statements": "ok",
+  "World leaders at summits": "ok"
  },
  "items": [
   {
@@ -426,6 +427,23 @@
     "blanche"
    ],
    "feed": "Department statements"
+  },
+  {
+   "id": "w:governo-33288",
+   "t": "Italy's Prime Minister Giorgia Meloni: address at the first G20 plenary session in Miami",
+   "u": "https://www.governo.it/en/articolo/president-meloni-s-address-first-g20-plenary-session-miami/33288",
+   "d": "2026-12-14T12:00:00Z",
+   "src": "Government of Italy",
+   "kind": "World leader speech",
+   "event": [
+    "g20-2026"
+   ],
+   "country": "Italy",
+   "side": "said",
+   "foreign": true,
+   "note": "Not a US official: shown, never graded.",
+   "opened": true,
+   "feed": "World leaders at summits"
   },
   {
    "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-390th-birthday-of-the-national-guard/",
@@ -3201,18 +3219,6 @@
    "src": "The White House",
    "note": "",
    "feed": "Bills, summits and agreements"
-  },
-  {
-   "id": "fr:2026-24499",
-   "kind": "Determination",
-   "n": "",
-   "t": "Presidential Determination on Eligibility of the Syrian Arab Republic To Receive Defense Articles and Defense Services Under the Foreign Assistance Act of 1961 and the Arms Export Control Act",
-   "u": "https://www.federalregister.gov/documents/2026/12/02/2026-24499/presidential-determination-on-eligibility-of-the-syrian-arab-republic-to-receive-defense-articles",
-   "d": "2026-11-20T12:00:00Z",
-   "src": "Federal Register",
-   "note": "Published 2026-12-02",
-   "feed": "Federal Register",
-   "side": "done"
   }
  ],
  "events": [
@@ -3221,7 +3227,9 @@
    "name": "G20 Leaders' Summit",
    "where": "Miami",
    "start": "2026-12-14",
-   "end": "2026-12-15"
+   "end": "2026-12-15",
+   "n": 1,
+   "last": "2026-12-14T12:00:00Z"
   }
  ],
  "new_administration": false

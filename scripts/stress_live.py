@@ -32,7 +32,8 @@ check('every feed answered or kept its last good items', all(v == 'ok' or v.star
 check('every feed answered this hour (none fell back)', all(v == 'ok' for v in T.get('feeds', {}).values()))
 check('every item is labeled Said or Done', all(i.get('side') in ('said', 'done') for i in items))
 check('no statement is linked to a promise as if it were done', not any(i.get('side') == 'said' and (i.get('related') or i.get('head_related')) for i in items))
-bad = [i['u'] for i in items if not OFFICIAL.match(i['u'])]
+WD = tuple(json.load(open(os.path.join(ROOT, 'data', 'admin.json'))).get('world_domains', []))
+bad = [i['u'] for i in items if not OFFICIAL.match(i['u']) and not (i.get('foreign') and re.match(r'^https://([a-z0-9\-]+\.)*(' + '|'.join(re.escape(d) for d in WD) + r')/', i['u']))]
 check('every item links to an official source (.gov, .mil, official mission)', not bad, '; '.join(bad[:3]))
 check('no duplicate items', len({i['id'] for i in items}) == len(items))
 dept_said = [i for i in items if i['id'].startswith('st:')]
