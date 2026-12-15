@@ -1,5 +1,5 @@
 {
- "ran": "2026-12-14T23:08:59Z",
+ "ran": "2026-12-15T00:47:15Z",
  "event": "G20 Leaders' Summit, Miami",
  "score": "15 of 17",
  "checks": [
@@ -16,16 +16,16 @@
   {
    "check": "newest White House item is under 24 hours old",
    "pass": true,
-   "detail": "2.2 h"
+   "detail": "3.8 h"
   },
   {
    "check": "every feed answered or kept its last good items",
    "pass": true,
-   "detail": "{\"Federal Register\": \"ok\", \"White House actions\": \"ok\", \"Bills, summits and agreements\": \"ok\", \"Senate confirmations\": \"ok\", \"Department actions\": \"ok\", \"Department statements\": \"ok\"}"
+   "detail": "{\"Federal Register\": \"ok\", \"White House actions\": \"ok\", \"Bills, summits and agreements\": \"ok\", \"Senate confirmations\": \"kept last good items (HTTPError)\", \"Department actions\": \"ok\", \"Department statements\": \"ok\", \"World leaders at summits\": \"ok\"}"
   },
   {
    "check": "every feed answered this hour (none fell back)",
-   "pass": true,
+   "pass": false,
    "detail": ""
   },
   {
@@ -56,7 +56,7 @@
   {
    "check": "department actions (Federal Register) are coming in",
    "pass": true,
-   "detail": "140 from 12 departments"
+   "detail": "138 from 12 departments"
   },
   {
    "check": "items are tied to the right department head",
@@ -70,8 +70,8 @@
   },
   {
    "check": "G20 items found and tagged to the summit",
-   "pass": false,
-   "detail": "0 items: "
+   "pass": true,
+   "detail": "1 items: Italy's Prime Minister Giorgia Meloni: address at the first G20 plenar"
   },
   {
    "check": "summit shows as a live event",
