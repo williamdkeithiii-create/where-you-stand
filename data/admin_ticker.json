@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:07:25Z",
+ "updated": "2026-12-15T17:08:41Z",
  "president": "donald-trump",
  "feeds": {
   "Federal Register": "ok",
@@ -11,6 +11,18 @@
   "World leaders at summits": "ok"
  },
  "items": [
+  {
+   "id": "wh:https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration/",
+   "kind": "Proclamation",
+   "n": "",
+   "t": "The Trump Route for International Peace and Prosperity Accords Declaration",
+   "u": "https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration/",
+   "d": "2026-12-15T16:07:33Z",
+   "src": "The White House",
+   "note": "",
+   "feed": "White House actions",
+   "side": "done"
+  },
   {
    "id": "st:https://news.va.gov/151822/caregiver-save-veteran-husband-quick-action/",
    "kind": "Statement",
@@ -3213,18 +3225,6 @@
    "note": "Published 2026-11-27",
    "feed": "Federal Register",
    "side": "done"
-  },
-  {
-   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/11/congressional-bills-h-r-5284-h-r-8352-and-h-r-10159-signed-into-law/",
-   "kind": "Signed into law",
-   "n": "",
-   "t": "Congressional Bills H.R. 5284, H.R. 8352, and H.R. 10159 Signed into Law",
-   "u": "https://www.whitehouse.gov/briefings-statements/2026/11/congressional-bills-h-r-5284-h-r-8352-and-h-r-10159-signed-into-law/",
-   "side": "done",
-   "d": "2026-11-21T02:33:50Z",
-   "src": "The White House",
-   "note": "",
-   "feed": "Bills, summits and agreements"
   }
  ],
  "events": [

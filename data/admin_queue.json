@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:07:25Z",
+ "updated": "2026-12-15T17:08:41Z",
  "people": 659,
  "feeds": {
   "https://www.cbsnews.com/latest/rss/face-the-nation": "ok",
@@ -10,6 +10,20 @@
   "https://www.whitehouse.gov/releases/feed/": "ok"
  },
  "items": [
+  {
+   "id": "iv:https://www.cbsnews.com/news/trump-turkey-f-35-fighter-jets/",
+   "t": "U.S. agrees to sell Turkey F-35s, Trump says",
+   "u": "https://www.cbsnews.com/news/trump-turkey-f-35-fighter-jets/",
+   "d": "2026-12-15T16:21:36Z",
+   "outlet": "CBS News",
+   "who": [
+    "Donald J. Trump"
+   ],
+   "office": [
+    "President"
+   ],
+   "status": "to be checked"
+  },
   {
    "id": "iv:https://www.nbcnews.com/politics/donald-trump/trump-world-leaders-g20-like-respect-putin-ukraine-lavrov-rubio-vance-rcna614673",
    "t": "I don’t like or respect some of you, Trump tells world leaders at G20",
