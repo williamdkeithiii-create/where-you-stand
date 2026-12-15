@@ -1,8 +1,8 @@
-name: Trending stories test (trending test branch)
+name: Trending stories test (trending test branches)
 
 on:
   push:
-    branches: [trending]
+    branches: [trending, trending-votes]
   workflow_dispatch: {}
 
 permissions:
@@ -24,15 +24,21 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: In their own words - read members' own official sites (house.gov, senate.gov)
+        run: python3 -I scripts/member_statements.py . || echo "statement reader failed; members show as not checked"
       - name: Refresh, the same step the hourly update runs (coverage, ZIP list, end dates, checks)
         run: python3 -I scripts/trending_refresh.py .
       - name: Refresh refuses bad files and never touches grades
         run: python3 -I scripts/test_trending_refresh.py .
+      - name: The vote behind the headline (TV1-TV10)
+        run: python3 -I scripts/check_trending_votes.py .
+      - name: In their own words (official statements and videos next to the vote)
+        run: python3 -I scripts/test_member_statements.py
       - name: Save the refreshed file to this test branch
         run: |
           git config user.name "where-you-stand-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/trending*.json
+          git add data/trending*.json data/member_statements.json
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
           git commit -m "Trending refresh on test branch $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done
