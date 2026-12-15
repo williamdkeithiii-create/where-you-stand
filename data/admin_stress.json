@@ -1,5 +1,5 @@
 {
- "ran": "2026-12-15T03:38:02Z",
+ "ran": "2026-12-15T04:28:37Z",
  "event": "G20 Leaders' Summit, Miami",
  "score": "16 of 17",
  "checks": [
@@ -16,7 +16,7 @@
   {
    "check": "newest White House item is under 24 hours old",
    "pass": true,
-   "detail": "6.7 h"
+   "detail": "7.5 h"
   },
   {
    "check": "every feed answered or kept its last good items",
