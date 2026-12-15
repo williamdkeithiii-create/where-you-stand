@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T03:19:29Z",
+ "updated": "2026-12-15T03:34:04Z",
  "people": 659,
  "feeds": {
   "https://www.cbsnews.com/latest/rss/face-the-nation": "ok",
@@ -429,51 +429,6 @@
    ],
    "status": "graded",
    "note": "Published as hassett-cbs-2026-11-29: 13 claims graded, both reviewers agree, video checked."
-  },
-  {
-   "id": "iv:https://www.cbsnews.com/news/read-the-full-transcript-of-ross-douthats-interview-with-president-trump/",
-   "t": "Read the full transcript of Ross Douthat's interview with President Trump (60 Minutes extended interview)",
-   "u": "https://www.cbsnews.com/news/read-the-full-transcript-of-ross-douthats-interview-with-president-trump/",
-   "d": "2026-11-08",
-   "outlet": "CBS News",
-   "who": [
-    "Donald J. Trump"
-   ],
-   "office": [
-    "President"
-   ],
-   "status": "to be checked",
-   "note": "Next in line (administration). About 12,900 words. Full video with captions: https://www.cbsnews.com/video/president-donald-trumps-extended-november-2026-60-minutes-interview/"
-  },
-  {
-   "id": "iv:https://www.cnbc.com/amp/2026/11/20/cnbc-exclusive-transcript-us-treasury-secretary-scott-bessent-speaks-with-cnbcs-sara-eisen-on-squawk-on-the-street-today.html",
-   "t": "CNBC Exclusive Transcript: Treasury Secretary Scott Bessent on \"Squawk on the Street\"",
-   "u": "https://www.cnbc.com/amp/2026/11/20/cnbc-exclusive-transcript-us-treasury-secretary-scott-bessent-speaks-with-cnbcs-sara-eisen-on-squawk-on-the-street-today.html",
-   "d": "2026-11-20",
-   "outlet": "CNBC",
-   "who": [
-    "Scott Bessent"
-   ],
-   "office": [
-    "Secretary of the Treasury"
-   ],
-   "status": "transcript not readable automatically",
-   "note": "cnbc.com refused automated reading (403)."
-  },
-  {
-   "id": "iv:https://www.cbsnews.com/news/donald-trump-2026-post-midterm-elections-interview-60-minutes-transcript/",
-   "t": "60 Minutes broadcast transcript: Donald Trump, post-midterm interview",
-   "u": "https://www.cbsnews.com/news/donald-trump-2026-post-midterm-elections-interview-60-minutes-transcript/",
-   "d": "2026-11-08",
-   "outlet": "CBS News",
-   "who": [
-    "Donald J. Trump"
-   ],
-   "office": [
-    "President"
-   ],
-   "status": "not a full interview",
-   "note": "Edited broadcast version; the full transcript has its own row."
   }
  ]
 }
