@@ -19,9 +19,10 @@ Object.entries(S.docs || {}).forEach(([id, d]) => { if (!/^posts_/.test(id)) ret
     await p.goto(BASE, { waitUntil: 'load' });
     await p.evaluate(([paid, tester]) => { localStorage.clear(); localStorage.setItem('wysOnbSeen', '1'); localStorage.setItem('wys_zip', '90012'); if (paid) localStorage.setItem('wysMember', 'test'); if (tester) localStorage.setItem('wysTester', '1'); }, [paid, tester]);
     await p.goto(BASE, { waitUntil: 'load' }); await p.waitForTimeout(LIVE ? 9000 : 5000);
+    await p.evaluate(() => { const tab = document.querySelector('#mapTabs [data-tab="congress"], [data-tab="congress"]'); if (tab) tab.dispatchEvent(new MouseEvent('click', { bubbles: true })); }); await p.waitForTimeout(3000);
     await p.evaluate(() => { const t = document.getElementById('cgTick'); if (t) t.scrollIntoView(); }); await p.waitForTimeout(2500);
     // open the first member's Votecard from the Congress list, where the newest post used to show
-    await p.evaluate(() => { const k = document.querySelector('button[data-k], li[data-k], a[data-k]') || document.querySelector('[data-k]'); if (k) k.dispatchEvent(new MouseEvent('click', { bubbles: true })); }); await p.waitForTimeout(1500);
+    await p.evaluate(() => { const k = document.querySelector('#congWrap .cg-list [data-k], #congWrap button[data-k], #congWrap [data-k]') || document.querySelector('[data-k]'); if (k) k.dispatchEvent(new MouseEvent('click', { bubbles: true })); }); await p.waitForTimeout(1500);
     const r = await p.evaluate(U => { const hrefs = [...document.querySelectorAll('a[href]')].map(a => a.href); const T = document.getElementById('cgTick');
       return { postLinks: hrefs.filter(h => U.includes(h)).length, tick: !!T && !T.hidden && T.offsetParent !== null, tickItems: T ? T.querySelectorAll('.cg-ti').length : 0,
         cardPosts: document.querySelectorAll('.cm-x, .cm-xl').length, bar: !!document.getElementById('wysAdminBar'), grade: ((document.getElementById('abG') || {}).textContent || '').trim(),
