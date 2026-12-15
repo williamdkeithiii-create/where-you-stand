@@ -35,6 +35,9 @@ jobs:
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: python3 -I scripts/admin_refresh.py .
+      - name: Reps' posts paired with votes (paid side)
+        if: always()
+        run: python3 -I scripts/rep_media.py . && python3 -I scripts/test_rep_media.py .
       - name: Live-event stress test (G20)
         if: always()
         run: python3 -I scripts/stress_live.py .
@@ -53,7 +56,7 @@ jobs:
         run: |
           git config user.name "where-you-stand-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/admin_ticker.json data/admin_moments.json data/admin_queue.json data/admin_sources.json data/admin_stress.json data/admin_history.json test-shots || true
+          git add data/admin_ticker.json data/admin_moments.json data/admin_queue.json data/admin_sources.json data/admin_stress.json data/admin_history.json data/rep_media.json test-shots || true
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
           git commit -m "Administration refresh on test branch $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done

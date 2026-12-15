@@ -14,6 +14,8 @@ const PTS = { 'Kept': 1, 'Blocked': 1, 'Partly kept': .5, 'Broken': 0, 'No actio
 const t = A.president.promises.filter(p => p.rating in PTS); const pct = Math.round(100 * t.reduce((s, p) => s + PTS[p.rating], 0) / t.length);
 const letter = pct >= 90 ? 'A' : pct >= 80 ? 'B' : pct >= 70 ? 'C' : pct >= 60 ? 'D' : 'F';
 fs.mkdirSync('test-shots', { recursive: true });
+const RM = fs.existsSync('data/rep_media.json') ? JSON.parse(fs.readFileSync('data/rep_media.json', 'utf8')) : { m: {} }; const APPM = JSON.parse(fs.readFileSync('data/app.json', 'utf8')).members;
+const RMV = Object.keys(RM.m).find(k => APPM[k] && RM.m[k].slice(0, 5).some(x => x.votes && x.votes.length)); const RMY = Object.keys(RM.m).find(k => k !== RMV && APPM[k] && RM.m[k].slice(0, 5).some(x => x.yt));
 (async () => {
   const b = await chromium.launch(); let bad = 0, n = 0; const ok = (c, w) => { n++; if (!c) bad++; console.log((c ? '  ok   ' : '  FAIL ') + w); };
   async function page(vp, opts = {}) {
@@ -67,6 +69,10 @@ fs.mkdirSync('test-shots', { recursive: true });
     const al = await p.evaluate(() => document.getElementById('abCard').textContent);
     ok(/Said, not done yet/.test(al) && /Free for everyone/.test(al), 'alerts list "Said, not done yet" and say free for everyone' + w);
     ok(await p.evaluate(() => !document.querySelector('#wysAdminBar [class*=paywall], #wysAdminBar [data-paid]')), 'nothing in the ticker or alerts is behind the paywall' + w);
+    const tg = await p.evaluate(() => ({ free: !!document.querySelector('#wysAdminBar .ab-free'), chips: [...document.querySelectorAll('#abRun .ab-i:not(.ab-dup) .ab-ig')].map(x => x.textContent) }));
+    ok(tg.free, 'the ticker says Free' + w);
+    ok(tg.chips.length > 0 && tg.chips.every(c => /^[ABCDF]$|^Grade coming$|^Not enough record$/.test(c)), `ticker items show the official's grade (${tg.chips.length} chips: ${[...new Set(tg.chips)].join(', ')})` + w);
+
     await p.screenshot({ path: `test-shots/admin-alerts-${vp.width}.png` });
     const liveEv = (T.events || []).filter(v => { const end = Date.parse((v.end || v.start || '') + 'T23:59:59Z'), last = Date.parse(v.last || ''); return (end && end >= Date.now() - 864e5) || (last && last >= Date.now() - 2 * 864e5); });
     ok(await p.evaluate(n => document.querySelectorAll('#abEv .ab-ev').length === Math.min(2, n), liveEv.length), `live summits show as a chip in the bar (${liveEv.map(v => v.name).join(', ') || 'none live'})` + w);
@@ -75,7 +81,7 @@ fs.mkdirSync('test-shots', { recursive: true });
     await p.click('#wysAdminBar .ab-top'); await p.waitForTimeout(300);
     const lk = await p.evaluate(() => { const x = document.querySelector('#abPaid'); return x ? { lock: !!x.querySelector('[data-paid=lock]'), txt: x.textContent, q: !!x.querySelector('#abHq') } : null; });
     ok(lk && lk.lock && !lk.q && /\$4\.99/.test(lk.txt) && /charges nothing/.test(lk.txt), 'paid features start locked, show $4.99 and say the test charges nothing' + w);
-    ok(lk && /stay free/.test(lk.txt), 'lock says grades, the ticker and basic alerts stay free' + w);
+    ok(lk && /stays? free/.test(lk.txt) && /reps? you follow|Follow any rep/i.test(lk.txt), 'lock says the administration ticker stays free and following reps is on the paid side' + w);
     await p.click('#abTry'); await p.waitForTimeout(1200);
     const hn = A.heads[0].name;
     await p.fill('#abHq', hn.split(' ').slice(-1)[0]); await p.waitForTimeout(300);
@@ -91,13 +97,31 @@ fs.mkdirSync('test-shots', { recursive: true });
     await p.click('.ab-is[data-is="Veterans"]'); await p.waitForTimeout(300);
     const iss = await p.evaluate(() => ({ on: document.querySelector('.ab-is[data-is="Veterans"]').getAttribute('aria-pressed'), n: document.querySelectorAll('[data-paid=issues] .ab-hl li').length, none: /Nothing on these issues/.test(document.querySelector('[data-paid=issues]').textContent) }));
     ok(iss.on === 'true' && (iss.n > 0 || iss.none), `picking Veterans shows issue alerts (${iss.n})` + w);
+    // Reps you follow (paid): official posts and videos next to the rep's recorded vote; Said, not checked, never graded
+    ok(await p.evaluate(() => !!document.querySelector('#abPaid [data-paid=reps]')), 'paid side shows Reps you follow' + w);
+    for (const [key, why] of [[RMV, 'a post with a recorded vote'], [RMY, 'an official video']].filter(x => x[0])) {
+      const nm = APPM[key].n; await p.fill('#abRq', nm.split(' ').slice(-1)[0]); await p.waitForTimeout(300);
+      const has = await p.evaluate(k => !!document.querySelector('#abRres [data-rk="' + k + '"]'), key);
+      ok(has, `searching "${nm.split(' ').slice(-1)[0]}" finds ${nm} to follow` + w);
+      if (has) { await p.click('#abRres [data-rk="' + key + '"]'); await p.waitForTimeout(400); }
+      const rs = await p.evaluate(() => [...document.querySelectorAll('[data-paid=reps] .ab-rm')].map(li => ({ said: !!li.querySelector('.ab-s.said'), mark: (li.querySelector('.ab-v') || {}).textContent, vote: (li.querySelector('.ab-rv') || {}).textContent || '', a: [...li.querySelectorAll('a')].map(x => x.href), yt: !!li.querySelector('.ab-play') })));
+      ok(rs.length > 0, `following ${nm} shows their official posts (${rs.length}), for ${why}` + w);
+      ok(rs.every(x => x.said && x.mark === 'Not checked yet'), 'every rep post says Said and Not checked yet' + w);
+      ok(rs.every(x => /Their vote on this bill|No bill named/.test(x.vote)), 'every rep post shows their vote on the bill it names, or says no bill named' + w);
+      ok(rs.every(x => x.a.every(u => u.startsWith('https://'))), 'every rep link is https' + w);
+    }
+    if (RMV) ok(await p.evaluate(() => [...document.querySelectorAll('[data-paid=reps] .ab-rv')].some(x => /Their vote on this bill: (Yes|No|Present|Did not vote) on/.test(x.textContent) && x.querySelector('a[href*="clerk.house.gov"],a[href*="senate.gov"]'))), 'a paired vote links the official roll call' + w);
+    if (RMY) { await p.click('[data-paid=reps] .ab-play'); await p.waitForTimeout(300);
+      ok(await p.evaluate(() => /^https:\/\/www\.youtube-nocookie\.com\/embed\/[\w-]{11}/.test((document.querySelector('[data-paid=reps] .ab-yt iframe') || {}).src || '')), 'Play official video loads the rep\'s own YouTube embed' + w); }
+    const ra = await p.evaluate(() => { document.getElementById('abBell') && 0; return document.getElementById('abBn') ? document.getElementById('abBn').textContent : ''; });
+    ok(+ra > 0 || ra === '', 'followed reps feed the alerts (' + (ra || 'none new') + ')' + w);
     const bar2 = await p.evaluate(() => document.getElementById('abG').textContent);
     ok(bar2 === letter, 'the test version changes no grade (' + bar2 + ')' + w);
     ok(await p.evaluate(() => !document.querySelector('#wysAdminBar [class*=paywall], #wysAdminBar [data-paid]')), 'the ticker bar still has nothing paid in it' + w);
     await p.locator('#abPaid').screenshot({ path: `test-shots/admin-paid-${vp.width}.png` });
     await p.click('#abLeave'); await p.waitForTimeout(200);
     ok(await p.evaluate(() => !!document.querySelector('#abPaid [data-paid=lock]')), 'Leave the test version locks it again' + w);
-    await p.evaluate(() => { localStorage.removeItem('wysMember'); localStorage.removeItem('wysIssues'); });
+    await p.evaluate(() => { localStorage.removeItem('wysMember'); localStorage.removeItem('wysIssues'); localStorage.removeItem('wysProfile'); });
     await p.click('#wysAdminBar .ab-top'); await p.waitForTimeout(300);
     await p.click('#wysAdminBar [data-abf="all"]'); await p.waitForTimeout(200);
     ok(r.barGrade === letter, `bar grade is ${r.barGrade}, rule says ${letter}` + w);
