@@ -1,8 +1,8 @@
-name: Trending stories test (trending test branch)
+name: Trending stories test (trending test branches)
 
 on:
   push:
-    branches: [trending]
+    branches: [trending, trending-votes]
   workflow_dispatch: {}
 
 permissions:
@@ -28,6 +28,8 @@ jobs:
         run: python3 -I scripts/trending_refresh.py .
       - name: Refresh refuses bad files and never touches grades
         run: python3 -I scripts/test_trending_refresh.py .
+      - name: The vote behind the headline (TV1-TV10)
+        run: python3 -I scripts/check_trending_votes.py .
       - name: Save the refreshed file to this test branch
         run: |
           git config user.name "where-you-stand-bot"
