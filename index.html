@@ -18,7 +18,24 @@
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0e1117">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-<meta name="apple-mobile-web-app-capable" content="yes"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style><style>
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}.lmc-grid{list-style:none;margin:8px 0 4px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}
+.lmc{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:4px;background:#fff;color:#14181f;border:1px solid #e6e2d8;border-radius:20px;padding:16px;box-shadow:0 8px 24px rgba(20,24,31,.06);min-width:0}
+.lmc a{color:inherit;text-decoration:underline;text-decoration-color:#cfcabd}
+.lmc-g{position:absolute;top:12px;right:12px;width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:"Barlow Condensed","Oswald","Arial Narrow",Impact,sans-serif;font-size:32px;font-weight:900;color:#fff;background:var(--gc,#8a94a3);box-shadow:0 0 0 4px color-mix(in oklab,var(--gc,#8a94a3) 20%,#fff)}
+.lmc-g.none{background:#cfcabd;font-size:24px}
+.lmc-g::after{content:'RECORD';position:absolute;top:56px;font-family:var(--mono);font-size:8.5px;letter-spacing:.08em;color:#6b6a66;font-weight:700}
+.lmc-av{width:80px;height:80px;border-radius:50%;overflow:hidden;display:grid;place-items:center;background:#efece4;border:2px solid #e6e2d8;margin-bottom:6px;flex:none}
+.lmc-av img{width:100%;height:100%;object-fit:cover;display:block}
+.lmc-av.nophoto{border-style:dashed}
+.lmc-in{font-family:var(--mono);font-weight:700;font-size:22px;color:#6b6a66}
+.lmc-n{font-size:15px;line-height:1.2;padding-right:58px;overflow-wrap:anywhere}
+.lmc-s{font-size:12px;color:#6b6a66}
+.lmc-parts{display:grid;gap:3px;width:100%;margin-top:4px}
+.lmc-pt{display:flex;justify-content:space-between;gap:6px;font-size:11.5px;background:#f6f4ee;border-radius:8px;padding:4px 8px}
+.lmc-pt i{font-style:normal;color:#3d3c38;font-weight:700}.lmc-pt em{font-style:normal;color:#8a8780}.lmc-pt b{color:#14181f}
+.lmc-ph{font-size:11px;color:#8a8780}
+@media (max-width:600px){.lmc-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.lmc{padding:12px;border-radius:16px}.lmc-g{width:40px;height:40px;font-size:24px;top:10px;right:10px}.lmc-g::after{top:43px}.lmc-av{width:64px;height:64px}.lmc-n{padding-right:44px;font-size:14px}}
+</style><style>
 #measuresWrap .mcard{border:1px solid rgba(128,128,128,.45);border-radius:10px;padding:14px;margin:12px 0}
 #measuresWrap .mnum{font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.7}
 #measuresWrap h3{margin:4px 0 8px;font-size:18px}
@@ -1523,14 +1540,38 @@ function legCard(key,n,lbl,extra){
 }
 let LOCALR=null;
 function localRoster(){ return LOCALR||(LOCALR=fetch('data/local/roster.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)); }
-function localListCard(title,people,seats,src,checked,exec){
+let LOCALPH=null;
+function localPhotos(){ return LOCALPH||(LOCALPH=fetch('data/local/photos.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null).then(d=>d||{p:{},missing:{}})); }
+/* Council and county members get the same record-grade framework as Congress (recGrade):
+   attendance = 100 minus 4 x missed %, lawmaking Above 100 / Meets 75 / Below 40, funding 0-100 compared with their body;
+   averaged, A 90+, B 80+, C 70+, D 60+. Funding alone never makes a grade. Until a member's record is in
+   (roster.json member field rec:{miss, lg, fund, src:{att,lg,fund}}), each part shows "Grade coming". Nothing is estimated. */
+function localRec(m){ const R=m&&m.rec||{}; const att=typeof R.miss==='number'?Math.max(0,Math.min(100,100-4*R.miss)):null;
+  const law={Above:100,Meets:75,Below:40}[R.lg]; const fund=typeof R.fund==='number'?R.fund:null;
+  const parts=[att,law,fund].filter(x=>typeof x==='number'); if(typeof att!=='number'&&typeof law!=='number') return {R,att,law,fund,g:null};
+  const pct=Math.round(parts.reduce((a,b)=>a+b,0)/parts.length); const g=pct>=90?'A':pct>=80?'B':pct>=70?'C':pct>=60?'D':'F'; return {R,att,law,fund,g,pct}; }
+const LGC={A:'#1f9d6b',B:'#5aa832',C:'#d9a400',D:'#e07b24',F:'#d64541'};
+function localInit(n){ const w=String(n||'').replace(/["“”(].*?["“”)]/g,'').split(/\s+/).filter(x=>/^[A-Za-zÀ-ž]/.test(x)&&!/^(jr|sr|ii|iii|iv)\.?$/i.test(x)); return ((w[0]||'')[0]||'').toUpperCase()+((w.length>1?w[w.length-1]:'')[0]||'').toUpperCase(); }
+function localMember(m){ const G=localRec(m);
+  const part=(lab,val,txt)=>`<span class="lmc-pt"><i>${lab}</i>${val==null?'<em>Grade coming</em>':`<b>${esc(txt)}</b>`}</span>`;
+  const name=m.u&&/^https:/.test(m.u)?`<a href="${esc(m.u)}" target="_blank" rel="noopener">${esc(m.n)}</a>`:esc(m.n);
+  return `<li class="lmc" data-n="${esc(m.n)}"><span class="lmc-g${G.g?'':' none'}" ${G.g?`style="--gc:${LGC[G.g]}" title="Record grade ${G.pct}/100"`:'title="Grade coming: records not in yet"'}>${G.g||'?'}</span>
+    <span class="lmc-av" aria-hidden="true"><span class="lmc-in">${esc(localInit(m.n))}</span></span>
+    <b class="lmc-n">${name}</b><span class="lmc-s">${[m.s,m.r].filter(Boolean).map(esc).join(' · ')}</span>
+    <span class="lmc-parts">${part('Attendance',G.att,G.R.miss!=null?'Missed '+G.R.miss+'% of votes':'')}${part('Votes and lawmaking',G.law,G.R.lg||'')}${part('Funding',G.fund,G.fund!=null?G.fund+'/100':'')}</span>
+    <span class="lmc-ph"></span></li>`; }
+function localListCard(title,people,seats,src,checked,exec,key){
   const d=document.createElement('div'); d.className='card coming lroster';
-  const row=m=>`<li style="margin:2px 0">${m.u?`<a href="${esc(m.u)}" target="_blank" rel="noopener" style="color:var(--accent)">${esc(m.n)}</a>`:esc(m.n)}${m.s?` <span class="note">· ${esc(m.s)}</span>`:''}${m.r?` <span class="note">· ${esc(m.r)}</span>`:''}</li>`;
   const ex=exec&&exec.n?`<p class="note" style="margin:4px 0">${esc(exec.title||'County executive')}: ${esc(exec.n)}</p>`:'';
   const gap=seats&&people.length<seats?`<p class="note" style="margin:4px 0">${people.length} of ${seats} seats listed. The rest aren't confirmed on an official page yet.</p>`:'';
   const ck=checked?(' · checked '+new Date(checked+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})):'';
-  d.innerHTML=`<div class="ctop"><div class="who"><div style="min-width:0"><div class="cname">${esc(title)} <span class="tag">Records coming</span></div><div class="coffice">${people.length} members serving now</div></div></div><div class="pct">—</div></div><div class="meta">${ex}<ul style="margin:6px 0 4px 18px;padding:0">${people.slice(0,8).map(row).join('')}</ul><ul class="lmore" style="display:none;margin:0 0 4px 18px;padding:0">${people.slice(8).map(row).join('')}</ul>${people.length>8?`<button class="expand lmb" type="button">Show all ${people.length}</button>`:''}${gap}<p class="note" style="margin:4px 0">Votes and grades are coming. ${/^https:/.test(src||'')?`<a href="${esc(src)}" target="_blank" rel="noopener" style="color:var(--accent)">Official list</a>`:'Official list'}${ck}</p></div>`;
+  d.innerHTML=`<div class="ctop"><div class="who"><div style="min-width:0"><div class="cname">${esc(title)} <span class="tag">Records coming</span></div><div class="coffice">${people.length} members serving now</div></div></div><div class="pct">—</div></div><div class="meta">${ex}<ul class="lmc-grid">${people.slice(0,8).map(localMember).join('')}</ul><div class="lmore" style="display:none"><ul class="lmc-grid">${people.slice(8).map(localMember).join('')}</ul></div>${people.length>8?`<button class="expand lmb" type="button">Show all ${people.length}</button>`:''}${gap}<p class="note" style="margin:4px 0">Record grade = attendance + votes and lawmaking + funding, the same as Congress. Records for city and county members are being collected; no grade is shown until they're in. ${/^https:/.test(src||'')?`<a href="${esc(src)}" target="_blank" rel="noopener" style="color:var(--accent)">Official list</a>`:'Official list'}${ck}</p></div>`;
   const b=d.querySelector('.lmb'); if(b) b.addEventListener('click',()=>{const m=d.querySelector('.lmore'); const open=m.style.display==='none'; m.style.display=open?'block':'none'; b.textContent=open?'Show fewer':'Show all '+people.length;});
+  if(key) localPhotos().then(P=>{ const ph=(P.p||{})[key]||{}, miss=(P.missing||{})[key]||{};
+    d.querySelectorAll('.lmc').forEach(li=>{ const n=li.dataset.n, x=ph[n], av=li.querySelector('.lmc-av'), cap=li.querySelector('.lmc-ph');
+      if(x&&/^ph\/l\//.test(x.p)){ const im=new Image(); im.alt=n; im.loading='lazy'; im.src=x.p; im.onload=()=>{av.textContent=''; av.appendChild(im); av.classList.add('has');};
+        if(/^https:/.test(x.src||'')) cap.innerHTML=`<a href="${esc(x.src)}" target="_blank" rel="noopener">Official photo</a>`; }
+      else { av.classList.add('nophoto'); cap.textContent='No official photo yet'; } }); });
   return d;
 }
 /* ---- mayor Said vs. Done report cards (data/local/mayors.json). Same rules, scale and labels as the governor report cards.
@@ -1651,8 +1692,8 @@ function renderOfficials(){
     const cyc=comingCard(`${c.county}`,'County board','Board members and votes coming');
     groups.City.push(ccc); groups.County.push(cyc);
     localRoster().then(R=>{const x=R&&R[c.city+'|'+c.st]; if(!x) return;
-      if(x.council&&x.council.length&&ccc.isConnected) ccc.replaceWith(localListCard(`${c.city} City Council`,x.council,c.council,x.src,x.checked));
-      if(x.county&&x.county.board&&x.county.board.length&&cyc.isConnected) cyc.replaceWith(localListCard(x.county.name||c.county,x.county.board,0,x.county.src,x.checked,x.county.exec));});
+      if(x.council&&x.council.length&&ccc.isConnected) ccc.replaceWith(localListCard(`${c.city} City Council`,x.council,c.council,x.src,x.checked,null,c.city+'|'+c.st));
+      if(x.county&&x.county.board&&x.county.board.length&&cyc.isConnected) cyc.replaceWith(localListCard(x.county.name||c.county,x.county.board,0,x.county.src,x.checked,x.county.exec,c.city+'|'+c.st));});
     head=`Officials for ${c.city}, ${c.st}`;
     note=`City and county records are next to be collected. State and federal offices ${c.st==='CA'?'use real records.':'show current officeholders, with records coming.'}`;
   } else if(rep_){
