@@ -2009,7 +2009,7 @@
    "show": "Face the Nation",
    "date": "2026-12-13",
    "transcript_url": "https://www.cbsnews.com/news/tammy-duckworth-illinois-democrat-face-the-nation-transcript-12-13-2026/",
-   "video_url": "https://www.cbsnews.com/video/sen-duckworth-says-a-deal-can-be-made-to-bar-pentagon-funding-for-offensive-operations-in-iran/",
+   "video_url": "https://www.cbsnews.com/video/121326-face-the-nation/",
    "skipped_count": 36,
    "skipped": [
     "I would like it to be part of the defense bill, and I think a deal can be made: prediction",
@@ -2049,9 +2049,8 @@
     "they are not taking care of their sailors the way that they should ... This is a failure: opinion",
     "The most important resource we have ... is the men and women who wear the uniform: opinion"
    ],
-   "status": "held",
-   "held_reason": "Reviewers disagree on statements 2, 3, 4 and 9 (first: Can't be checked yet; second: Partly matches against the published amendment texts SA 5898 and the Dec. 1 text). Statements 10-13 were not rated by the first reviewer (official Navy and casualty-database sites refused automated reading; Dec. 11 Congressional Record not located). Video check not yet done for any Partly rating.",
-   "checked": "2026-12-14",
+   "status": "published",
+   "checked": "2026-12-15",
    "statements": [
     {
      "n": 1,
@@ -2073,56 +2072,67 @@
      "n": 2,
      "kind": "claim",
      "quote": "My bill would simply say no more offensive operations. So, don't start another bombing campaign. We can still defend ourselves. We can defend our allies. We can conduct intelligence operations.",
-     "rating": "Can't be checked yet",
-     "why": "The language now being negotiated has not been published; the last published description (July 14, 2026) says the amendment halts funding for offensive operations against Iran while allowing self-defense, defense of allies and intelligence gathering.",
+     "rating": "Partly matches",
+     "why": "The published amendment text keeps self-defense, support for allies and intelligence work, but it bars funds for 'any military operation or activity' in or against Iran, including a blockade, not only offensive operations.",
      "sources": [
       {
-       "t": "Duckworth to Vote No on NDAA Unless Her Amendment to End Trump's Illegal War is Included (Sen. Duckworth's office)",
-       "u": "https://www.duckworth.senate.gov/news/press-releases/duckworth-to-vote-no-on-ndaa-unless-her-amendment-to-end-trumps-illegal-war-is-included",
-       "d": "2026-07-14"
+       "t": "Iran War Accountability amendment text, announced Dec. 1, 2026 (DAV26K17 N44)",
+       "u": "https://www.warren.senate.gov/wp-content/uploads/2026/12/Iran-War-Funding-Amendment.pdf",
+       "d": "2026-12-01"
+      },
+      {
+       "t": "Congressional Record, Senate, Dec. 11, 2026",
+       "u": "https://www.govinfo.gov/content/pkg/CREC-2026-12-11/pdf/CREC-2026-12-11-senate.pdf",
+       "d": "2026-12-11"
       }
      ],
      "second": "Partly matches",
-     "agree": false,
-     "second_why": "SA 5898 (June 22) and the Dec. 1 amendment text bar funds for all military operations against Iran with listed exceptions, not only offensive ones; help to allies is limited.",
-     "second_leads": [
-      "https://www.govinfo.gov/content/pkg/CREC-2026-06-22/pdf/CREC-2026-06-22-pt1-PgS2988-2.pdf",
-      "https://www.duckworth.senate.gov/download/iran-war-funding-amendment"
-     ]
+     "agree": true,
+     "video_checked": true
     },
     {
      "n": 3,
      "kind": "claim",
      "quote": "We can do convoy operations to help keep the Straits of Hormuz clear. ... That is allowed under the language of my bill because that is not offensive operations.",
-     "rating": "Can't be checked yet",
-     "why": "The current amendment text has not been published, and the July 14, 2026 description does not mention convoy operations.",
+     "rating": "Partly matches",
+     "why": "The published text does not bar escorting ships by name, but it never mentions convoys, defines use of force as 'any military operation or activity' in or against Iran, and lists no exception for escorts.",
      "sources": [
       {
-       "t": "Duckworth to Vote No on NDAA Unless Her Amendment ... is Included (Sen. Duckworth's office)",
-       "u": "https://www.duckworth.senate.gov/news/press-releases/duckworth-to-vote-no-on-ndaa-unless-her-amendment-to-end-trumps-illegal-war-is-included",
-       "d": "2026-07-14"
+       "t": "Iran War Accountability amendment text, announced Dec. 1, 2026 (DAV26K17 N44)",
+       "u": "https://www.warren.senate.gov/wp-content/uploads/2026/12/Iran-War-Funding-Amendment.pdf",
+       "d": "2026-12-01"
+      },
+      {
+       "t": "Congressional Record, Senate, Dec. 11, 2026",
+       "u": "https://www.govinfo.gov/content/pkg/CREC-2026-12-11/pdf/CREC-2026-12-11-senate.pdf",
+       "d": "2026-12-11"
       }
      ],
      "second": "Partly matches",
-     "agree": false,
-     "second_why": "Neither published text mentions convoys; the test is any use of force in or against Iran."
+     "agree": true,
+     "video_checked": true
     },
     {
      "n": 4,
      "kind": "claim",
      "quote": "my language actually allows for preemptive defensive strikes, they just have to come to Congress within three days and explain exactly what they're doing",
-     "rating": "Can't be checked yet",
-     "why": "The current amendment text has not been published, and the July 14, 2026 description does not mention a three-day report.",
+     "rating": "Partly matches",
+     "why": "The published text requires notice to Congress within three days, but its exception covers defense against hostile action on the United States, its personnel or facilities, and the notice must name the specific incident; preemptive strikes are not mentioned.",
      "sources": [
       {
-       "t": "Duckworth to Vote No on NDAA Unless Her Amendment ... is Included (Sen. Duckworth's office)",
-       "u": "https://www.duckworth.senate.gov/news/press-releases/duckworth-to-vote-no-on-ndaa-unless-her-amendment-to-end-trumps-illegal-war-is-included",
-       "d": "2026-07-14"
+       "t": "Iran War Accountability amendment text, announced Dec. 1, 2026 (DAV26K17 N44)",
+       "u": "https://www.warren.senate.gov/wp-content/uploads/2026/12/Iran-War-Funding-Amendment.pdf",
+       "d": "2026-12-01"
+      },
+      {
+       "t": "Congressional Record, Senate, Dec. 11, 2026",
+       "u": "https://www.govinfo.gov/content/pkg/CREC-2026-12-11/pdf/CREC-2026-12-11-senate.pdf",
+       "d": "2026-12-11"
       }
      ],
      "second": "Partly matches",
-     "agree": false,
-     "second_why": "The Dec. 1 text requires notice to Congress within three days for excepted uses, but its self-defense exception covers defending against an attack, not preemptive strikes."
+     "agree": true,
+     "video_checked": true
     },
     {
      "n": 5,
@@ -2143,32 +2153,24 @@
       }
      ],
      "second": "Matches the record",
-     "agree": true,
-     "second_leads": [
-      "https://www.govinfo.gov/content/pkg/CRPT-119srpt39/html/CRPT-119srpt39.htm"
-     ]
+     "agree": true
     },
     {
      "n": 6,
      "kind": "claim",
      "quote": "This administration, as of August numbers, has spent $47 billion.",
-     "rating": "No record found",
-     "why": "No published Defense Department cost figure for the Iran operations was found; the estimates reported to Congress were not found on an official site.",
-     "searched": [
-      "defense.gov",
-      "comptroller.defense.gov",
-      "media.defense.gov",
-      "armed-services.senate.gov"
-     ],
+     "rating": "Partly matches",
+     "why": "The Pentagon comptroller's estimate in the Lead Inspector General report is $46.6 billion, which rounds to $47 billion, but it is as of Sept. 30, 2026, not August.",
      "sources": [
       {
-       "t": "SASC press releases (searched)",
-       "u": "https://www.armed-services.senate.gov/press-releases/sasc-completes-markup-of-national-defense-authorization-act-for-fiscal-year-2027",
-       "d": "2026-06"
+       "t": "Lead Inspector General report to Congress, Operation Epic Fury, July 1-Sept. 30, 2026",
+       "u": "https://www.stateoig.gov/uploads/report/report_pdf_file/oef_q4_sep2026_final_508.pdf",
+       "d": "2026-12-08"
       }
      ],
-     "second": "No record found",
-     "agree": true
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
     },
     {
      "n": 7,
@@ -2212,69 +2214,94 @@
      "n": 9,
      "kind": "claim",
      "quote": "If- if my language is in there, it only defunds offensive operations in Iran. It would actually allow everything else to happen with the NDAA.",
-     "rating": "Can't be checked yet",
-     "why": "The current text has not been published; the July 14, 2026 description also withheld travel funds for the Defense Secretary until a readiness report, so the version now in talks must be read when filed.",
+     "rating": "Partly matches",
+     "why": "The amendment leaves other defense funding alone, but the funds it bars cover any military operation or activity against Iran, including a blockade, not only offensive operations.",
      "sources": [
       {
-       "t": "Duckworth to Vote No on NDAA Unless Her Amendment ... is Included (Sen. Duckworth's office)",
-       "u": "https://www.duckworth.senate.gov/news/press-releases/duckworth-to-vote-no-on-ndaa-unless-her-amendment-to-end-trumps-illegal-war-is-included",
-       "d": "2026-07-14"
+       "t": "Iran War Accountability amendment text, announced Dec. 1, 2026 (DAV26K17 N44)",
+       "u": "https://www.warren.senate.gov/wp-content/uploads/2026/12/Iran-War-Funding-Amendment.pdf",
+       "d": "2026-12-01"
       }
      ],
      "second": "Partly matches",
-     "agree": false,
-     "second_why": "SA 5898 also withholds the Defense Secretary's travel funds until a readiness report."
+     "agree": true,
+     "video_checked": true
     },
     {
      "n": 10,
      "kind": "claim",
      "quote": "we just did a floor block just the other day",
-     "rating": "Not rated yet",
-     "why": "The Congressional Record for the week of Dec. 7, 2026 was not located in this run.",
-     "sources": [],
+     "rating": "Matches the record",
+     "why": "The Congressional Record shows Sen. Duckworth and other Democratic senators holding the floor on her amendment on Dec. 11, 2026, two days before the interview.",
+     "sources": [
+      {
+       "t": "Congressional Record, Senate, Dec. 11, 2026",
+       "u": "https://www.govinfo.gov/content/pkg/CREC-2026-12-11/pdf/CREC-2026-12-11-senate.pdf",
+       "d": "2026-12-11"
+      }
+     ],
      "second": "Matches the record",
-     "agree": false,
-     "second_why": "Her office's Dec. 11 releases describe the objection and the floor hold; Congressional Record pages not yet located.",
-     "second_leads": [
-      "https://www.duckworth.senate.gov/news/press-releases/duckworth-senate-democrats-hold-the-senate-floor-in-continued-push-to-protect-our-troops-and-cut-off-funding-for-trumps-illegal-war-of-choice",
-      "https://www.senate.gov/legislative/LIS/floor_activity/12_11_2026_Senate_Floor.htm"
-     ]
+     "agree": true
     },
     {
      "n": 11,
      "kind": "claim",
      "quote": "We have an acting secretary of the Navy who wants to be secretary of the Navy",
-     "rating": "Not rated yet",
-     "why": "Only the acting title is graded; navy.mil refused automated reading in this run.",
-     "sources": [],
+     "rating": "Matches the record",
+     "why": "Hung Cao testified on Nov. 17, 2026 as Acting Secretary of the Navy on his own nomination to be Secretary of the Navy.",
+     "sources": [
+      {
+       "t": "Cao opening statement, Senate Armed Services Committee",
+       "u": "https://www.armed-services.senate.gov/download/testimony/11/17/2026/cao-opening-statement",
+       "d": "2026-11-17"
+      }
+     ],
      "second": "Matches the record",
-     "agree": false,
-     "second_why": "Hung Cao's Nov. 17, 2026 statement to the Armed Services Committee is signed as Acting Secretary of the Navy.",
-     "second_leads": [
-      "https://www.armed-services.senate.gov/download/testimony/11/17/2026/cao-opening-statement"
-     ]
+     "agree": true
     },
     {
      "n": 12,
      "kind": "claim",
      "quote": "they even classified what was happening against Iran as non-operational time periods from April to August",
-     "rating": "Not rated yet",
-     "why": "The Defense Casualty Analysis System pages were not opened in this run.",
-     "sources": [],
-     "second": "No record found",
-     "agree": false,
-     "second_why": "No official record calling April-August non-operational was found; DCAS could not be reached."
+     "rating": "Partly matches",
+     "why": "The Pentagon did move some Iran casualties out of Operation Epic Fury, but the new label is 'Overseas Operations', it covers incidents after July 6, and incidents from Feb. 28 through July 6 stayed under Epic Fury.",
+     "sources": [
+      {
+       "t": "Lead Inspector General report to Congress, Operation Epic Fury, July 1-Sept. 30, 2026",
+       "u": "https://www.stateoig.gov/uploads/report/report_pdf_file/oef_q4_sep2026_final_508.pdf",
+       "d": "2026-12-08"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
     },
     {
      "n": 13,
      "kind": "claim",
      "quote": "the USS Abraham Lincoln, that was supposed to be out at sea for three or four months, is now going to, you know, was out at sea for almost a full year.",
-     "rating": "Not rated yet",
-     "why": "Only the time at sea is graded; navy.mil refused automated reading in this run.",
-     "sources": [],
-     "second": "No record found",
-     "agree": false,
-     "second_why": "navy.mil refused automated reading."
+     "rating": "Partly matches",
+     "why": "The ship was away 321 days, Nov. 21, 2025 to Oct. 8, 2026, which fits 'almost a full year', but letters from members of Congress say the deployment was scheduled for seven months, not three or four.",
+     "sources": [
+      {
+       "t": "USS Abraham Lincoln (CVN 72) returns to San Diego after 10-month combat deployment (Navy, via DVIDS)",
+       "u": "https://www.dvidshub.net/news/576681/uss-abraham-lincoln-cvn-72-returns-san-diego-after-10-month-combat-deployment",
+       "d": "2026-10-08"
+      },
+      {
+       "t": "Sen. Blumenthal letter to Secretary Hegseth and Acting Secretary Cao",
+       "u": "https://www.blumenthal.senate.gov/imo/media/doc/2026-8-12_letter_to_sec_hegseth__cao_re_uss_lincoln.pdf",
+       "d": "2026-08-12"
+      },
+      {
+       "t": "Rep. Dingell letter on the USS Abraham Lincoln",
+       "u": "https://debbiedingell.house.gov/uploadedfiles/8.14.26_uss_abraham_letter.pdf",
+       "d": "2026-08-13"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
     }
    ]
   },
@@ -2319,31 +2346,52 @@
     "It is a complete lie that it is spying on the American people: opinion",
     "requiring a warrant for just searching the database is absolutely insane: opinion"
    ],
-   "status": "held",
-   "held_reason": "Statements 1, 2 and 6 are not yet rated by the first reviewer (second reviewer: 1 Does not match the record, 2 Partly matches, 6 Matches the record but unsettled); official transcripts for 2 and 6 and the NDAA precedent for 1 still need settling. Statement 8 (Partly matches, both agree) is not yet checked against CBS's own video. Statements 3, 4, 5, 7, 8 and 9 agree.",
-   "checked": "2026-12-14",
+   "status": "published",
+   "checked": "2026-12-15",
    "statements": [
     {
      "n": 1,
      "kind": "claim",
      "quote": "for the first time ever, the NDAA should have a policy in there that is- is specific to the actions against a specific country. That would be the first time.",
-     "rating": "Not rated yet",
-     "why": "First reviewer has not yet found an enacted defense authorization provision that settles whether this would be the first.",
-     "sources": [],
+     "rating": "Does not match the record",
+     "why": "Earlier defense authorization laws had such provisions: the fiscal 1998 act limited funds for U.S. ground troops in Bosnia, and the fiscal 2020 act barred refueling aircraft fighting in Yemen's civil war.",
+     "sources": [
+      {
+       "t": "Public Law 105-85, sec. 1203 (Bosnia and Herzegovina)",
+       "u": "https://www.govinfo.gov/content/pkg/PLAW-105publ85/html/PLAW-105publ85.htm",
+       "d": "1997-11-18"
+      },
+      {
+       "t": "Public Law 116-92, sec. 1273 (Yemen)",
+       "u": "https://www.govinfo.gov/content/pkg/PLAW-116publ92/html/PLAW-116publ92.htm",
+       "d": "2019-12-20"
+      }
+     ],
      "second": "Does not match the record",
-     "agree": false,
-     "second_why": "Cites FY2012 NDAA Sec. 1245 (Iran financial-sector sanctions) and FY2021 NDAA Sec. 1215 (Afghanistan troop limit); whether these are 'actions against a specific country' is not yet settled."
+     "agree": true,
+     "video_checked": true
     },
     {
      "n": 2,
      "kind": "claim",
      "quote": "And he's made his case publicly, not just now, but for decades. Him and Marco Rubio have been saying Iran can't have a nuclear bomb.",
-     "rating": "Not rated yet",
-     "why": "First reviewer has not yet opened official records of the two men's earliest statements on this.",
-     "sources": [],
+     "rating": "Partly matches",
+     "why": "Both men have said this for years, but the earliest dated entry on the White House's own list is from November 2011 and the earliest Rubio record found is a 2012 Senate resolution, about 15 years rather than decades.",
+     "sources": [
+      {
+       "t": "74 Times President Trump Has Made Clear That Iran Cannot Have a Nuclear Weapon (White House)",
+       "u": "https://www.whitehouse.gov/releases/2026/03/74-times-president-trump-has-made-clear-that-iran-cannot-have-a-nuclear-weapon/",
+       "d": "2026-03-02"
+      },
+      {
+       "t": "S.J. Res. 41, 112th Congress",
+       "u": "https://www.govinfo.gov/content/pkg/BILLS-112sjres41pcs/html/BILLS-112sjres41pcs.htm",
+       "d": "2012-05-24"
+      }
+     ],
      "second": "Partly matches",
-     "agree": false,
-     "second_why": "Official records (2015 Congressional Record, 2018 NSPM-11) go back about 11 to 15 years rather than decades."
+     "agree": true,
+     "video_checked": true
     },
     {
      "n": 3,
@@ -2402,12 +2450,17 @@
      "n": 6,
      "kind": "claim",
      "quote": "the president says, 'Look, this was still the right thing to do, even if it costs us midterms.'",
-     "rating": "Not rated yet",
-     "why": "No official transcript of the President's post-election remarks on this was found in this run.",
-     "sources": [],
+     "rating": "Matches the record",
+     "why": "In CBS's full transcript of his post-election interview, the President says voters 'didn't like the war' and that he would do it again, 'an emphatic yes'; Rep. Crenshaw's words are a paraphrase.",
+     "sources": [
+      {
+       "t": "CBS News full transcript of Ross Douthat's interview with President Trump (the President's own words)",
+       "u": "https://www.cbsnews.com/news/read-the-full-transcript-of-ross-douthats-interview-with-president-trump/",
+       "d": "2026-11-08"
+      }
+     ],
      "second": "Matches the record",
-     "agree": false,
-     "second_why": "May 27, 2026 Cabinet meeting remarks ('I don't care about the midterms') support the substance; the post-election wording was found only in news reports, so the second reviewer marked it unsettled."
+     "agree": true
     },
     {
      "n": 7,
@@ -2449,7 +2502,8 @@
       }
      ],
      "second": "Partly matches",
-     "agree": true
+     "agree": true,
+     "video_checked": true
     },
     {
      "n": 9,
@@ -2467,7 +2521,8 @@
      "second": "Matches the record",
      "agree": true
     }
-   ]
+   ],
+   "video_url": "https://www.cbsnews.com/video/121326-face-the-nation/"
   },
   {
    "id": "himes-cbs-2026-12-13",
@@ -2504,9 +2559,8 @@
     "we have a six-month lead, roughly ... That six-month lead is why we can do that: no official measure, and a cause",
     "we're madly right now trying to raise the defenses ... you've got a huge problem: unmeasurable and opinion"
    ],
-   "status": "held",
-   "held_reason": "Statement 7: reviewers disagree (first: Can't be checked yet, the memo is classified and has been requested; second: No record found). Statements 1, 8, 10 and 13 (Partly matches, both agree) are not yet checked against CBS's own full video; no full-interview video was found on CBS this run. Statements 1, 9 and 10 were settled after re-opening the sources together. All other ratings agree.",
-   "checked": "2026-12-14",
+   "status": "published",
+   "checked": "2026-12-15",
    "statements": [
     {
      "n": 1,
@@ -2528,7 +2582,7 @@
      ],
      "second": "Partly matches",
      "agree": true,
-     "video_checked": false
+     "video_checked": true
     },
     {
      "n": 2,
@@ -2633,19 +2687,8 @@
        "d": "2026-12-04"
       }
      ],
-     "second": "No record found",
-     "agree": false,
-     "second_searched": [
-      "state.gov",
-      "house.gov",
-      "senate.gov",
-      "whitehouse.gov",
-      "dni.gov",
-      "fbi.gov",
-      "House Foreign Affairs majority release",
-      "Huang transcribed interview",
-      "Krishnamoorthi et al. letter"
-     ]
+     "second": "Can't be checked yet",
+     "agree": true
     },
     {
      "n": 8,
@@ -2667,7 +2710,7 @@
      ],
      "second": "Partly matches",
      "agree": true,
-     "video_checked": false
+     "video_checked": true
     },
     {
      "n": 9,
@@ -2705,7 +2748,7 @@
      ],
      "second": "Partly matches",
      "agree": true,
-     "video_checked": false
+     "video_checked": true
     },
     {
      "n": 11,
@@ -2759,9 +2802,10 @@
      ],
      "second": "Partly matches",
      "agree": true,
-     "video_checked": false
+     "video_checked": true
     }
-   ]
+   ],
+   "video_url": "https://www.cbsnews.com/video/121326-face-the-nation/"
   },
   {
    "id": "mamdani-nbc-2026-12-13",

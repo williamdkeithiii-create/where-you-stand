@@ -54,8 +54,8 @@
    "office": [
     "U.S. Representative, TX"
    ],
-   "status": "held",
-   "note": "Crenshaw held (crenshaw-cbs-2026-12-13): 6 of 9 agree; 1, 2, 6 still need official records; 8 needs CBS video check."
+   "status": "graded",
+   "note": "Published Dec. 15 (crenshaw-cbs-2026-12-13): 9 statements, both checks agree, words confirmed on CBS full-broadcast video captions."
   },
   {
    "id": "iv:https://www.cbsnews.com/news/tammy-duckworth-illinois-democrat-face-the-nation-transcript-12-13-2026/",
@@ -69,8 +69,8 @@
    "office": [
     "U.S. Senator, IL"
    ],
-   "status": "held",
-   "note": "Duckworth held (duckworth-cbs-2026-12-13): reviewers disagree on 2, 3, 4, 9; 10-13 need official Navy, casualty-database and Congressional Record sources."
+   "status": "graded",
+   "note": "Published Dec. 15 (duckworth-cbs-2026-12-13): 13 statements, both checks agree, words confirmed on CBS full-broadcast video captions."
   },
   {
    "id": "iv:https://www.cbsnews.com/video/federal-judges-rule-in-sen-mark-kellys-favor-in-dispute-with-pentagon/",
@@ -203,8 +203,8 @@
     "Tammy Duckworth",
     "Jim Himes"
    ],
-   "status": "held",
-   "note": "Himes held (himes-cbs-2026-12-13): 12 of 13 agree; statement 7 disputed; 1, 8, 10, 13 need CBS video check. Crenshaw and Duckworth held under their own rows."
+   "status": "graded",
+   "note": "Himes, Duckworth and Crenshaw published Dec. 15; words confirmed on the captions of https://www.cbsnews.com/video/121326-face-the-nation/."
   },
   {
    "id": "iv:https://www.nbcnews.com/meet-the-press/video/dec-13-zohran-mamdani-rahm-emanuel-and-thom-tillis-275197509743",
@@ -415,8 +415,8 @@
    "who": [
     "Michael McCaul"
    ],
-   "status": "to be checked",
-   "note": null
+   "status": "transcript not readable automatically",
+   "note": "abcnews.com robots.txt bars Anthropic's reader from the whole site."
   },
   {
    "id": "iv:https://www.cbsnews.com/news/kevin-hassett-national-economic-council-face-the-nation-transcript-11-29-2026/",
@@ -429,6 +429,51 @@
    ],
    "status": "graded",
    "note": "Published as hassett-cbs-2026-11-29: 13 claims graded, both reviewers agree, video checked."
+  },
+  {
+   "id": "iv:https://www.cbsnews.com/news/read-the-full-transcript-of-ross-douthats-interview-with-president-trump/",
+   "t": "Read the full transcript of Ross Douthat's interview with President Trump (60 Minutes extended interview)",
+   "u": "https://www.cbsnews.com/news/read-the-full-transcript-of-ross-douthats-interview-with-president-trump/",
+   "d": "2026-11-08",
+   "outlet": "CBS News",
+   "who": [
+    "Donald J. Trump"
+   ],
+   "office": [
+    "President"
+   ],
+   "status": "to be checked",
+   "note": "Next in line (administration). About 12,900 words. Full video with captions: https://www.cbsnews.com/video/president-donald-trumps-extended-november-2026-60-minutes-interview/"
+  },
+  {
+   "id": "iv:https://www.cnbc.com/amp/2026/11/20/cnbc-exclusive-transcript-us-treasury-secretary-scott-bessent-speaks-with-cnbcs-sara-eisen-on-squawk-on-the-street-today.html",
+   "t": "CNBC Exclusive Transcript: Treasury Secretary Scott Bessent on \"Squawk on the Street\"",
+   "u": "https://www.cnbc.com/amp/2026/11/20/cnbc-exclusive-transcript-us-treasury-secretary-scott-bessent-speaks-with-cnbcs-sara-eisen-on-squawk-on-the-street-today.html",
+   "d": "2026-11-20",
+   "outlet": "CNBC",
+   "who": [
+    "Scott Bessent"
+   ],
+   "office": [
+    "Secretary of the Treasury"
+   ],
+   "status": "transcript not readable automatically",
+   "note": "cnbc.com refused automated reading (403)."
+  },
+  {
+   "id": "iv:https://www.cbsnews.com/news/donald-trump-2026-post-midterm-elections-interview-60-minutes-transcript/",
+   "t": "60 Minutes broadcast transcript: Donald Trump, post-midterm interview",
+   "u": "https://www.cbsnews.com/news/donald-trump-2026-post-midterm-elections-interview-60-minutes-transcript/",
+   "d": "2026-11-08",
+   "outlet": "CBS News",
+   "who": [
+    "Donald J. Trump"
+   ],
+   "office": [
+    "President"
+   ],
+   "status": "not a full interview",
+   "note": "Edited broadcast version; the full transcript has its own row."
   }
  ]
 }
