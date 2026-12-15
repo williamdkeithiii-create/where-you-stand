@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T05:11:47Z",
- "since": "2026-11-20T12:00:00Z",
+ "updated": "2026-12-15T06:12:49Z",
+ "since": "2026-11-17T12:43:27Z",
  "items": [
   {
    "id": "st:https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-issues-statement-us-india-bilateral-trade-agreement",
@@ -2809,6 +2809,89 @@
    "side": "done",
    "src": "Federal Register",
    "feed": "Federal Register"
+  },
+  {
+   "id": "fr:2026-24498",
+   "t": "Presidential Determination With Respect to the Efforts of Foreign Governments Regarding Trafficking in Persons",
+   "u": "https://www.federalregister.gov/documents/2026/12/02/2026-24498/presidential-determination-with-respect-to-the-efforts-of-foreign-governments-regarding-trafficking",
+   "d": "2026-11-20T12:00:00Z",
+   "kind": "Determination",
+   "side": "done",
+   "src": "Federal Register",
+   "feed": "Federal Register"
+  },
+  {
+   "id": "fr:2026-24114",
+   "t": "Protecting the Executive's Privileges and Enhancing Efficiencies in Federal Contracting",
+   "u": "https://www.federalregister.gov/documents/2026/11/25/2026-24114/protecting-the-executives-privileges-and-enhancing-efficiencies-in-federal-contracting",
+   "d": "2026-11-20T12:00:00Z",
+   "kind": "Executive order",
+   "side": "done",
+   "src": "Federal Register",
+   "feed": "Federal Register"
+  },
+  {
+   "id": "fr:2026-24113",
+   "t": "National Adoption Month, 2026",
+   "u": "https://www.federalregister.gov/documents/2026/11/25/2026-24113/national-adoption-month-2026",
+   "d": "2026-11-20T12:00:00Z",
+   "kind": "Proclamation",
+   "side": "done",
+   "src": "Federal Register",
+   "feed": "Federal Register"
+  },
+  {
+   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/11/presidential-message-on-national-rural-health-day/",
+   "t": "Presidential Message on National Rural Health Day",
+   "u": "https://www.whitehouse.gov/briefings-statements/2026/11/presidential-message-on-national-rural-health-day/",
+   "d": "2026-11-19T22:00:00Z",
+   "kind": "Statement",
+   "side": "said",
+   "src": "The White House",
+   "feed": "Bills, summits and agreements"
+  },
+  {
+   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/11/u-s-russia-china-heads-of-state-declaration-toward-peace/",
+   "t": "U.S.-Russia-China Heads of State Declaration toward Peace",
+   "u": "https://www.whitehouse.gov/briefings-statements/2026/11/u-s-russia-china-heads-of-state-declaration-toward-peace/",
+   "d": "2026-11-19T13:53:04Z",
+   "kind": "Statement",
+   "side": "said",
+   "src": "The White House",
+   "feed": "Bills, summits and agreements"
+  },
+  {
+   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/11/presidential-message-on-american-education-week-ddcb/",
+   "t": "Presidential Message on American Education Week",
+   "u": "https://www.whitehouse.gov/briefings-statements/2026/11/presidential-message-on-american-education-week-ddcb/",
+   "d": "2026-11-17T22:56:40Z",
+   "kind": "Statement",
+   "side": "said",
+   "src": "The White House",
+   "feed": "Bills, summits and agreements"
+  },
+  {
+   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/11/quad-leaders-summit-joint-press-release/",
+   "t": "Quad Leaders’ Summit Joint Press Release",
+   "u": "https://www.whitehouse.gov/briefings-statements/2026/11/quad-leaders-summit-joint-press-release/",
+   "d": "2026-11-17T15:20:56Z",
+   "kind": "Statement",
+   "side": "said",
+   "src": "The White House",
+   "feed": "Bills, summits and agreements",
+   "event": [
+    "auto:quad"
+   ]
+  },
+  {
+   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/11/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-kingdom-of-thailand-on-reciprocal-trade/",
+   "t": "Joint Statement on an Agreement Between the United States of America and the Kingdom of Thailand on Reciprocal Trade",
+   "u": "https://www.whitehouse.gov/briefings-statements/2026/11/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-kingdom-of-thailand-on-reciprocal-trade/",
+   "d": "2026-11-17T12:43:27Z",
+   "kind": "Joint statement",
+   "side": "said",
+   "src": "The White House",
+   "feed": "Bills, summits and agreements"
   }
  ]
 }

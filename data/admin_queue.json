@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T05:11:47Z",
+ "updated": "2026-12-15T06:12:49Z",
  "people": 659,
  "feeds": {
   "https://www.cbsnews.com/latest/rss/face-the-nation": "ok",
@@ -429,60 +429,6 @@
    ],
    "status": "graded",
    "note": "Published as hassett-cbs-2026-11-29: 13 claims graded, both reviewers agree, video checked."
-  },
-  {
-   "id": "iv:https://www.cbsnews.com/news/full-transcript-of-face-the-nation-with-margaret-brennan-nov-22-2026/",
-   "t": "Full transcript of Face the Nation, 2026-11-22: Scott Bessent",
-   "u": "https://www.cbsnews.com/news/full-transcript-of-face-the-nation-with-margaret-brennan-nov-22-2026/",
-   "d": "2026-11-22",
-   "outlet": "CBS News",
-   "who": [
-    "Scott Bessent",
-    "Hakeem Jeffries"
-   ],
-   "status": "graded",
-   "note": "Scott Bessent published Dec. 15 (bessent-cbs-2026-11-22): 12 statements, both checks agree, words confirmed on CBS full-broadcast captions. Other officials in this broadcast still to be checked."
-  },
-  {
-   "id": "iv:https://www.cbsnews.com/news/face-the-nation-full-transcript-11-15-2026/",
-   "t": "Full transcript of Face the Nation, 2026-11-15: Sean Duffy",
-   "u": "https://www.cbsnews.com/news/face-the-nation-full-transcript-11-15-2026/",
-   "d": "2026-11-15",
-   "outlet": "CBS News",
-   "who": [
-    "Sean Duffy",
-    "Jim Himes",
-    "John Moolenaar",
-    "Bill Cassidy"
-   ],
-   "status": "graded",
-   "note": "Sean Duffy published Dec. 15 (duffy-cbs-2026-11-15): 22 statements, both checks agree, words confirmed on CBS full-broadcast captions. Other officials in this broadcast still to be checked."
-  },
-  {
-   "id": "iv:https://www.cbsnews.com/news/face-the-nation-full-transcript-10-25-2026/",
-   "t": "Full transcript of Face the Nation, 2026-10-25: Todd Blanche, Jason Crow, Thom Tillis",
-   "u": "https://www.cbsnews.com/news/face-the-nation-full-transcript-10-25-2026/",
-   "d": "2026-10-25",
-   "outlet": "CBS News",
-   "who": [
-    "Todd Blanche",
-    "Jason Crow",
-    "Thom Tillis"
-   ],
-   "status": "to be checked",
-   "note": "Readable; Blanche is next in priority order."
-  },
-  {
-   "id": "iv:https://www.cnbc.com/2026/11/20/cnbc-exclusive-transcript-us-treasury-secretary-scott-bessent-speaks-with-cnbcs-sara-eisen-on-squawk-on-the-street-today.html",
-   "t": "CNBC transcript: Scott Bessent, Squawk on the Street",
-   "u": "https://www.cnbc.com/2026/11/20/cnbc-exclusive-transcript-us-treasury-secretary-scott-bessent-speaks-with-cnbcs-sara-eisen-on-squawk-on-the-street-today.html",
-   "d": "2026-11-20",
-   "outlet": "CNBC",
-   "who": [
-    "Scott Bessent"
-   ],
-   "status": "transcript not readable automatically",
-   "note": "cnbc.com refused automated reading on Dec. 15."
   }
  ]
 }
