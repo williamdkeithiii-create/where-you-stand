@@ -14,8 +14,8 @@ const S = TR.stories[0];
     await p.route(u => !u.href.startsWith('http://localhost:8766'), r => r.abort());
     if (opts.trending !== undefined) await p.route('**/data/trending.json', r => opts.trending === null ? r.fulfill({ status: 404, body: '' }) : r.fulfill({ status: 200, contentType: 'application/json', body: opts.trending }));
     await p.goto('http://localhost:8766/' + (opts.q || ''), { waitUntil: 'load' });
-    if (opts.zip) { await p.evaluate(z => { localStorage.clear(); localStorage.setItem('wys_zip', z); localStorage.setItem('wysOnbSeen', '1'); }, opts.zip); await p.reload({ waitUntil: 'load' }); }
-    else { await p.evaluate(() => { localStorage.clear(); localStorage.setItem('wysOnbSeen', '1'); }); await p.reload({ waitUntil: 'load' }); }
+    const m = opts.member !== false; // members see the votes (test flag); opts.member === false is a visitor
+    await p.evaluate(([z, m]) => { localStorage.clear(); if (z) localStorage.setItem('wys_zip', z); localStorage.setItem('wysOnbSeen', '1'); if (m) localStorage.setItem('wysMember', 'test'); }, [opts.zip || '', m]); await p.reload({ waitUntil: 'load' });
     await p.waitForTimeout(2500); p.errs = errs; return p;
   }
   const info = p => p.evaluate(() => { const t = document.getElementById('wysTrending'); const L = document.getElementById('trList');
@@ -72,6 +72,18 @@ const S = TR.stories[0];
     // 7. Phone app opens the site with ?source=app: same stories
     p = await page(vp, { q: '?source=app' }); r = await info(p);
     ok(r.stories === TR.stories.length, 'the phone app address shows the same stories' + w); await p.close();
+
+    // 8. Paywall (Will, Dec 15): a visitor who is not a member sees the stories but not how anyone voted
+    for (const z of ['', inZip].filter((x, i) => i === 0 || x)) {
+      p = await page(vp, { zip: z, member: false }); r = await info(p);
+      const lk = await p.evaluate(() => document.querySelectorAll('#trList [data-paid="lock"]').length);
+      ok(r.stories === TR.stories.length && r.votes.length === 0 && lk === r.stories, 'a non-member sees every story locked, with no votes' + (z ? ' in ZIP ' + z : '') + w);
+      ok(r.lines.length === 0 && r.cards === 0, 'a non-member gets no vote lines or vote cards under their officials' + (z ? ' in ZIP ' + z : '') + w);
+      ok(!r.links.includes(S.action.u) || (S.facts || []).some(f => f.u === S.action.u), 'the vote record is behind the lock' + w);
+      ok(p.errs.length === 0, 'no script errors for a non-member (' + p.errs.join(' | ') + ')' + w);
+      await p.click('#trList .tr-try'); await p.waitForTimeout(400); r = await info(p);
+      ok(r.votes.join(',') === S.votes.map(v => v.v).join(','), 'trying the test version shows the votes' + w); await p.close();
+    }
   }
   console.log(`\n${n - bad} of ${n} passed`);
   await b.close(); srv.close(); process.exit(bad ? 1 : 0);
