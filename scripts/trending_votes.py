@@ -18,7 +18,10 @@ Trending stories never count toward any grade: nothing here reads or writes a gr
 """
 import re
 from collections import Counter
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
+import os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import member_statements as MS
 
 OFFICIAL = re.compile(r'^https://(clerk\.house\.gov|www\.senate\.gov)/')
 CODES = {'Y', 'N', 'P', 'NV'}
@@ -107,6 +110,62 @@ def attach(s, docs, members):
         s['action'] = {'what': last['what'] or last['q'], 'date': last['date'],
                        's': '%s roll call %s, %s' % (CH[last['ch']], last['id'].split('-')[-1], day_label(last['date'])), 'u': last['u']}
         s['facts'] = [roll_fact(r) for r in rolls]
+
+
+def bill_rx(bills):
+    """'H.R. 1520' also matches 'HR 1520', 'H.R.1520' and 'H. R. 1520' in a statement title."""
+    out = []
+    for b in bills or []:
+        m = re.match(r'([A-Za-z. ]+?)\s*(\d+)$', pretty(b))
+        if m:
+            letters = r'\.?\s*'.join(re.escape(c) for c in m.group(1).replace('.', '').replace(' ', ''))
+            out.append(letters + r'\.?\s*' + m.group(2) + r'\b')
+    return out
+
+
+def said(s, st, members, now=None):
+    """Each member's own words on this story, from their own official site (data/member_statements.json).
+    s['said'][bioguide] = [{t,u,d,k}] for members whose site was read; a member missing from s['said'] is not checked yet.
+    An item counts when it is on the member's own official site, dated inside the story's window, and names the bill
+    or the story's subject (its 'must' words)."""
+    s.pop('said', None)
+    if not s.get('cv') or not st:
+        return
+    items, feeds = st.get('items') or {}, st.get('feeds') or {}
+    pats = bill_rx(s.get('bill')) + ([s['must']] if s.get('must') else [])
+    if not pats:
+        return
+    rx = re.compile('|'.join('(?:%s)' % p for p in pats), re.I)
+    start = min([r['date'] for r in s.get('rolls') or []] + [s.get('d') or '9999'])
+    lo = (datetime.strptime(start[:10], '%Y-%m-%d') - timedelta(days=3)).strftime('%Y-%m-%d')
+    hi = s.get('until') or '9999'
+    out = {}
+    for b in s['cv']:
+        f = feeds.get(b) or {}
+        if not f.get('ok'):
+            continue
+        w = (members.get(b) or {}).get('w', '')
+        hits = [x for x in items.get(b, []) if lo <= x['d'][:10] <= hi and rx.search(x['t']) and MS.same_site(x['u'], w)]
+        out[b] = sorted(hits, key=lambda x: x['d'], reverse=True)[:2]
+    if out:
+        s['said'] = out
+
+
+def check_said(s, members):
+    """Every statement shown is the member's own, from their own official site, and marked for what it is."""
+    bad = []
+    for b, xs in (s.get('said') or {}).items():
+        if b not in (s.get('cv') or {}):
+            bad.append('%s has a statement but no recorded vote on this story' % b)
+        w = (members.get(b) or {}).get('w', '')
+        for x in xs:
+            if not MS.same_site(x.get('u', ''), w):
+                bad.append('%s: %s is not on their own official site' % (b, x.get('u')))
+            if x.get('k') not in ('Statement', 'Video'):
+                bad.append('%s: unknown kind %r' % (b, x.get('k')))
+            if not x.get('t') or not re.match(r'\d{4}-\d\d-\d\d', x.get('d', '')):
+                bad.append('%s: statement without a title or date' % b)
+    return bad
 
 
 def roll_fact(r):

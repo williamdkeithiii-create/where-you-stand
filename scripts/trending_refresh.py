@@ -116,7 +116,7 @@ def county_zips(fips):
     return sorted(ZMAP.get(fips, ()))
 
 
-DOCS, MEMBERS = {}, {}
+DOCS, MEMBERS, STATEMENTS = {}, {}, {}
 
 
 def validate(s):
@@ -127,6 +127,7 @@ def validate(s):
     if not (s.get('votes') or s.get('rolls') or s.get('novote')):
         bad.append('no votes: needs the vote record, official roll calls, or a plain "no recorded vote" line')
     bad += TV.check_rolls(s, DOCS)
+    bad += TV.check_said(s, MEMBERS)
     for f in ('grade', 'score', 'points', 'weight'):
         if f in s:
             bad.append('grade field not allowed: ' + f)
@@ -199,6 +200,10 @@ def main():
         MEMBERS.update(json.load(open(P('data', 'app.json')))['members'])
     except Exception as e:
         print('member names missing:', e)
+    try:
+        STATEMENTS.update(json.load(open(P('data', 'member_statements.json'))))
+    except Exception as e:
+        print('member statements not read yet (shown as not checked):', e)
     keep_days = int(D.get('keep_days', 14))
     archive_p = P('data', 'trending_archive.json')
     archive = json.load(open(archive_p)) if os.path.exists(archive_p) else {'stories': []}
@@ -218,6 +223,9 @@ def main():
         newest = max([s['d']] + [n['d'][:10] for n in s.get('news', [])])
         s['last'] = newest
         s['until'] = (day(newest) + timedelta(days=keep_days)).strftime('%Y-%m-%d')
+        TV.said(s, STATEMENTS, MEMBERS)
+        if s.get('said'):
+            print('  own words from official sites:', sum(len(v) for v in s['said'].values()), 'from', len(s['said']), 'members read')
         bad = validate(s)
         if bad:
             problems.append((s.get('id'), bad))
@@ -249,6 +257,7 @@ def main():
                 continue
             newest = max([ns['d']] + [n['d'][:10] for n in ns['news']])
             ns['last'], ns['until'] = newest, (day(newest) + timedelta(days=keep_days)).strftime('%Y-%m-%d')
+            TV.said(ns, STATEMENTS, MEMBERS)
             bad = validate(ns)
             if bad:
                 print('auto story left out', ns['id'], '; '.join(bad)); g['note'] = 'left out: ' + '; '.join(bad); continue

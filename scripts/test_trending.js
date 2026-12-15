@@ -118,6 +118,27 @@ const S = TR.stories.find(x => x.zips && x.votes && x.votes.length); const C = T
       ok(u.rolls >= 1 && u.cards >= 1, 'trying membership on the test version shows the votes and the card lines' + w);
       ok(p.errs.length === 0, 'no script errors on the locked view (' + p.errs.join(' | ') + ')' + w); await p.close();
     }
+    // 11. In their own words: next to the vote, each member's statement or video from their own official site; reps you follow get the same
+    if (C) {
+      const x = JSON.parse(JSON.stringify(TR)); const c = x.stories.find(y => y.id === C.id);
+      const other = Object.keys(c.mem).find(k => c.mem[k][3] === 'H' && c.mem[k][4] !== '0647');
+      c.said = { M001241: [{ t: 'Min statement on the funding bill', u: 'https://min.house.gov/media/press-releases/funding', d: '2026-12-11T18:00:00Z', k: 'Statement' },
+                           { t: 'Video: Min on the floor', u: 'https://min.house.gov/media/videos/floor', d: '2026-12-11T19:00:00Z', k: 'Video' }], P000145: [] };
+      c.said[other] = [{ t: 'Their statement on the bill', u: 'https://example.house.gov/news/1', d: '2026-12-11T18:00:00Z', k: 'Statement' }];
+      const P = { v: 1, zip: '92626', g: '0647', st: 'CA', issues: [], follows: ['M001241', other], alerts: false, seen: {}, done: true };
+      p = await page(vp, { prof: P, trending: JSON.stringify(x) });
+      const q = await p.evaluate(([id, other]) => { const el = document.querySelector('.tr-s[data-id="' + id + '"]'); const row = b => el.querySelector('li[data-b="' + b + '"]');
+        const w = b => [...(row(b) || document.createElement('i')).querySelectorAll('.tr-words')].map(z => ({ k: z.dataset.w, t: z.textContent, a: (z.querySelector('a') || {}).href || '' }));
+        return { min: w('M001241'), pad: w('P000145'), sch: w('S001150'), fol: !!el.querySelector('.tr-fol li[data-b="' + other + '"]'), folw: w(other) }; }, [C.id, other]);
+      ok(q.min.length === 2 && q.min.every(z => z.k === 'said' && /^https:\/\/min\.house\.gov\//.test(z.a)) && /Video, Said/.test(q.min[1].t) && /Statement, Said/.test(q.min[0].t),
+        'your member\'s statement and video show next to their vote, each marked and linked to their own official site' + w);
+      ok(q.pad.length === 1 && q.pad[0].k === 'none', 'a member who said nothing on it shows "no statement on this on their official site yet"' + w);
+      ok(q.sch.length === 1 && q.sch[0].k === 'unchecked', 'a member whose site hasn\'t been read shows as not checked, not as silent' + w);
+      ok(q.fol && q.folw.length === 1 && q.folw[0].k === 'said', 'a rep you follow outside your district shows under "Reps you follow" with their vote and their own words' + w);
+      ok(p.errs.length === 0, 'no script errors with statements (' + p.errs.join(' | ') + ')' + w); await p.close();
+      p = await page(vp, { prof: P, trending: JSON.stringify(x), member: false });
+      ok(await p.evaluate(() => document.querySelectorAll('.tr-words, .tr-fol').length === 0), 'statements and followed reps\' votes are members only' + w); await p.close();
+    }
     // 7. Phone app opens the site with ?source=app: same stories
     p = await page(vp, { q: '?source=app' }); r = await info(p);
     ok(r.stories === TR.stories.length, 'the phone app address shows the same stories' + w); await p.close();

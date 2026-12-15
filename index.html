@@ -4662,12 +4662,23 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
         +' <span class="m"><a href="'+e(r.u)+'" target="_blank" rel="noopener">Official record</a></span>'
         +'<div class="tn-note" style="margin:2px 0 0">'+by+'</div>'
         +'<details class="tr-all" data-i="'+i+'"><summary>Every member\u2019s vote</summary><div class="tr-names"></div></details></li>'; }).join('')+'</ul>';
-    if(you.length){ out+='<p class="tn-n" style="margin-top:10px">Your members of Congress</p><ul class="tr-yours">'+you.map(function(b){ var m=s.mem[b];
+    function row(b){ var m=s.mem[b];
         var vs=s.rolls.map(function(r,i){ return r.ch===m[3]&&s.cv[b][i]?when(r.date)+' '+r.q+': <strong>'+VW[s.cv[b][i]]+'</strong>':''; }).filter(Boolean).join('; ');
-        return '<li>'+e(m[0])+' ('+e(m[1])+'-'+e(m[2])+'), '+(m[3]==='S'?'Senator':'Representative')+': '+vs+'</li>'; }).join('')+'</ul>'; }
+        return '<li data-b="'+e(b)+'">'+e(m[0])+' ('+e(m[1])+'-'+e(m[2])+'), '+(m[3]==='S'?'Senator':'Representative')+': '+vs+words(s,b)+'</li>'; }
+    if(you.length) out+='<p class="tn-n" style="margin-top:10px">Your members of Congress</p><ul class="tr-yours">'+you.map(row).join('')+'</ul>';
     else out+='<p class="tn-note">Add your ZIP code to see how your own members of Congress voted.</p>';
+    var fol=followed(s).filter(function(b){ return you.indexOf(b)<0; });
+    if(fol.length) out+='<p class="tn-n" style="margin-top:10px">Reps you follow</p><ul class="tr-yours tr-fol">'+fol.map(row).join('')+'</ul>';
     return out;
   }
+  /* In their own words: the member's statement or video on this story, only from their own official site (scripts/member_statements.py).
+     Marked Said, never graded. Not read yet shows as not checked, never as silent. */
+  function words(s,b){
+    if(!s.said||!(b in s.said)) return '<br><span class="tn-note tr-words" data-w="unchecked">In their own words: their official site hasn\u2019t been checked for this story yet.</span>';
+    var xs=(s.said[b]||[]).filter(function(x){ return ok(x.u); });
+    if(!xs.length) return '<br><span class="tn-note tr-words" data-w="none">In their own words: no statement on this on their official site yet.</span>';
+    return xs.map(function(x){ return '<br><span class="tn-note tr-words" data-w="said">In their own words ('+e(x.k)+', Said, '+e(when(x.d))+'): <a href="'+e(x.u)+'" target="_blank" rel="noopener">'+e(x.t)+'</a> \u00b7 their official site</span>'; }).join(''); }
+  function followed(s){ var F=(prof().follows||[]); return Object.keys(s.mem||{}).filter(function(b){ return F.indexOf(b)>=0; }); }
   function names(s,i){ var g={Y:[],N:[],P:[],NV:[]}; Object.keys(s.cv).forEach(function(b){ var v=s.cv[b][i]; if(v&&g[v]){ var m=s.mem[b]; g[v].push(m[0]+' ('+m[1]+'-'+m[2]+')'); } });
     return ['Y','N','P','NV'].filter(function(k){ return g[k].length; }).map(function(k){ g[k].sort(); return '<p class="tn-note" style="margin:6px 0 2px"><strong>'+VW[k]+' ('+g[k].length+')</strong></p><p class="tn-note" style="margin:0">'+e(g[k].join(', '))+'</p>'; }).join(''); }
   if(box) box.addEventListener('toggle',function(ev){ var d=ev.target; if(!d.classList||!d.classList.contains('tr-all')||!d.open) return; var c=d.querySelector('.tr-names'); if(c.innerHTML) return;
