@@ -1,7 +1,30 @@
 {
- "updated": "2026-12-15T19:15:31Z",
+ "updated": "2026-12-15T20:07:12Z",
  "since": "2026-11-17T12:43:27Z",
  "items": [
+  {
+   "id": "wh:https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
+   "t": "Doral Declaration",
+   "u": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
+   "d": "2026-12-15T19:34:10Z",
+   "kind": "Proclamation",
+   "side": "done",
+   "src": "The White House",
+   "feed": "White House actions"
+  },
+  {
+   "id": "st:https://news.va.gov/151828/va-hiring-pathway-reunites-veteran-psychologist/",
+   "t": "VA hiring pathway reunites Veteran with trusted psychologist",
+   "u": "https://news.va.gov/151828/va-hiring-pathway-reunites-veteran-psychologist/",
+   "d": "2026-12-15T19:30:00Z",
+   "kind": "Statement",
+   "side": "said",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "feed": "Department statements",
+   "who": [
+    "collins"
+   ]
+  },
   {
    "id": "wh:https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration/",
    "t": "The Trump Route for International Peace and Prosperity Accords Declaration",

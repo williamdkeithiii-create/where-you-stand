@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T19:15:31Z",
+ "updated": "2026-12-15T20:07:12Z",
  "president": "donald-trump",
  "feeds": {
   "Federal Register": "ok",
@@ -11,6 +11,33 @@
   "World leaders at summits": "ok"
  },
  "items": [
+  {
+   "id": "wh:https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
+   "kind": "Proclamation",
+   "n": "",
+   "t": "Doral Declaration",
+   "u": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
+   "d": "2026-12-15T19:34:10Z",
+   "src": "The White House",
+   "note": "",
+   "feed": "White House actions",
+   "side": "done"
+  },
+  {
+   "id": "st:https://news.va.gov/151828/va-hiring-pathway-reunites-veteran-psychologist/",
+   "kind": "Statement",
+   "n": "",
+   "t": "VA hiring pathway reunites Veteran with trusted psychologist",
+   "u": "https://news.va.gov/151828/va-hiring-pathway-reunites-veteran-psychologist/",
+   "d": "2026-12-15T19:30:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
+   ],
+   "feed": "Department statements"
+  },
   {
    "id": "wh:https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration/",
    "kind": "Proclamation",
@@ -894,21 +921,6 @@
    "note": "",
    "feed": "White House actions",
    "side": "done"
-  },
-  {
-   "id": "st:https://news.va.gov/151550/learn-the-abcs-of-social-work-at-va/",
-   "kind": "Statement",
-   "n": "",
-   "t": "Learn the ABCs of social work at VA",
-   "u": "https://news.va.gov/151550/learn-the-abcs-of-social-work-at-va/",
-   "d": "2026-12-11T21:30:00Z",
-   "src": "Secretary of Veterans Affairs (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "collins"
-   ],
-   "feed": "Department statements"
   },
   {
    "id": "wh:https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/",
@@ -3213,18 +3225,6 @@
    "src": "The White House",
    "note": "",
    "feed": "Bills, summits and agreements"
-  },
-  {
-   "id": "fr:2026-24236",
-   "kind": "Memorandum",
-   "n": "",
-   "t": "Expeditious Enforcement of Capital Sentences and the Pursuit of Justice for Victims of Heinous Crimes",
-   "u": "https://www.federalregister.gov/documents/2026/11/27/2026-24236/expeditious-enforcement-of-capital-sentences-and-the-pursuit-of-justice-for-victims-of-heinous",
-   "d": "2026-11-23T12:00:00Z",
-   "src": "Federal Register",
-   "note": "Published 2026-11-27",
-   "feed": "Federal Register",
-   "side": "done"
   }
  ],
  "events": [
