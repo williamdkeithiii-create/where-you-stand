@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-15T00:54:52Z",
+ "checked": "2026-12-15T01:16:21Z",
  "counts": {
-  "working": 12,
-  "blocked": 4,
-  "not reachable": 11
+  "working": 11,
+  "blocked": 6,
+  "not reachable": 10
  },
  "sources": [
   {
@@ -44,8 +44,8 @@
    "name": "U.S. Senate confirmations",
    "kind": "done",
    "u": "https://www.senate.gov/legislative/LIS/nominations/NomCivilianConfirmed.xml",
-   "status": "not reachable",
-   "why": "HTTP 200, no feed items",
+   "status": "blocked",
+   "why": "HTTP 403, bot check page",
    "feed": "",
    "tried": [
     "https://www.senate.gov/legislative/LIS/nominations/NomCivilianConfirmed.xml"
@@ -264,9 +264,9 @@
    "kind": "said",
    "u": "https://www.usda.gov/",
    "who": "rollins",
-   "status": "working",
-   "why": "10 items",
-   "feed": "https://www.usda.gov/rss/latest-releases.xml",
+   "status": "blocked",
+   "why": "HTTP 403, bot check page",
+   "feed": "",
    "tried": [
     "https://www.usda.gov/rss/latest-releases.xml"
    ]
@@ -344,7 +344,7 @@
    "u": "https://www.epa.gov/",
    "who": "zeldin",
    "status": "not reachable",
-   "why": "HTTP 202, no feed items",
+   "why": "HTTP 405, no feed items",
    "feed": "",
    "tried": [
     "https://www.epa.gov/newsreleases/search/rss"
