@@ -4647,6 +4647,9 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
   function myCong(s){ var P=prof(); if(!s.mem||!P.st) return [];
     return Object.keys(s.mem).filter(function(b){ var m=s.mem[b]; return (m[3]==='H'&&P.g&&m[4]===P.g)||(m[3]==='S'&&m[2]===P.st); })
       .sort(function(a,b){ return (s.mem[a][3]==='H'?0:1)-(s.mem[b][3]==='H'?0:1); }); }
+  /* The vote behind the headline is a paid feature (Will, Dec 15: "none of this is free"). Same test flag as the other paid parts. */
+  function paid(){ try{ return localStorage.getItem('wysMember')==='test'; }catch(_){ return false; } }
+  box.addEventListener('click',function(ev){ if(ev.target&&ev.target.closest&&ev.target.closest('.tr-try')){ try{ localStorage.setItem('wysMember','test'); }catch(_){} render(); } });
   function mine(s){ if(s.rolls) return myCong(s).length>0; var z=zip(); return !!(z&&s.zips&&s.zips.indexOf(z)>=0); }
   var VW={Y:'Yes',N:'No',P:'Present',NV:'Did not vote'}, PW={R:'Republicans',D:'Democrats',I:'Independents'}, CHW={H:'House',S:'Senate'};
   function rollName(r,s){ var x=(s.qx&&s.qx[r.id])||''; return CHW[r.ch]+' · '+when(r.date)+' · '+r.q+(x?' ('+x+')':'')+(r.bill?' · '+r.bill:''); }
@@ -4684,9 +4687,10 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
     return '<div class="tn-i tr-s" data-id="'+e(s.id)+'"><p class="tn-n">'+e(s.t)+'</p>'
       +'<p class="tn-note" style="margin:0 0 6px">'+e(s.place)+' · '+e(s.level)+' · '+e(when(s.d))+(you?' <span class="tag tr-you">Your officials</span>':'')+(s.auto?' · Added on its own from the official record':'')+'</p>'
       +facts
-      +'<p class="tn-n" style="margin-top:10px">The vote behind the headline</p>'+votes
+      +(paid()?'<div data-paid="vote"><p class="tn-n" style="margin-top:10px">The vote behind the headline</p>'+votes
       +(/^(State|City|County)$/.test(s.level||'')?'<p class="tn-note tr-late" style="margin:4px 0 0">'+e(s.level)+' votes can post days late. They are added here once the official record is posted.</p>':'')
-      +'<p class="tn-note" style="margin:4px 0 0">Official record: <a href="'+e(s.action.u)+'" target="_blank" rel="noopener">'+e(s.action.s)+'</a></p>'
+      +'<p class="tn-note" style="margin:4px 0 0">Official record: <a href="'+e(s.action.u)+'" target="_blank" rel="noopener">'+e(s.action.s)+'</a></p></div>'
+      :'<div class="tr-lock" data-paid="lock"><p class="tn-n" style="margin-top:10px">The vote behind the headline</p><p class="tn-note">Members see every official vote behind this story, with how your own officials voted. <button type="button" class="tr-try">Try it on the test version</button></p></div>')
       +news+'</div>';
   }
   function render(){
@@ -4701,6 +4705,7 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
   function addCards(){
     var el=document.getElementById('officials'); if(!el||!TR) return;
     el.querySelectorAll('.tr-add').forEach(function(x){ x.remove(); });
+    if(!paid()) return;   /* paid feature (Will, Dec 15): card lines only for members */
     list().filter(mine).forEach(function(s){
       if(s.rolls){ myCong(s).forEach(function(b){ var m=s.mem[b], i=-1; s.rolls.forEach(function(r,j){ if(r.ch===m[3]&&s.cv[b][j]) i=j; }); if(i<0) return; var r=s.rolls[i];
           var v=s.cv[b][i], line='The vote behind the headline ('+when(r.date)+'): '+(v==='NV'?'did not vote':'voted '+VW[v])+' on the '+CHW[r.ch]+' vote "'+r.q+'"'+((s.qx&&s.qx[r.id])?' ('+s.qx[r.id]+')':'')+(r.bill?' on '+r.bill:'')+'. Story: '+s.t+'. Not part of any grade.';

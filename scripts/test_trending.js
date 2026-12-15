@@ -9,14 +9,16 @@ const TR = JSON.parse(fs.readFileSync('data/trending.json', 'utf8'));
 const S = TR.stories.find(x => x.zips && x.votes && x.votes.length); const C = TR.stories.find(x => x.rolls && x.rolls.length);
 (async () => {
   const b = await chromium.launch(); let bad = 0, n = 0; const ok = (c, w) => { n++; if (!c) bad++; console.log((c ? '  ok   ' : '  FAIL ') + w); };
+  // The vote behind the headline is a paid feature: tests act as a member unless member: false
+  const mem = (p, opts) => opts.member === false ? null : p.evaluate(() => localStorage.setItem('wysMember', 'test'));
   async function page(vp, opts = {}) {
     const p = await b.newPage({ viewport: vp }); const errs = []; p.on('pageerror', e => errs.push(String(e).slice(0, 200)));
     await p.route(u => !u.href.startsWith('http://localhost:8766'), r => r.abort());
     if (opts.trending !== undefined) await p.route('**/data/trending.json', r => opts.trending === null ? r.fulfill({ status: 404, body: '' }) : r.fulfill({ status: 200, contentType: 'application/json', body: opts.trending }));
     await p.goto('http://localhost:8766/' + (opts.q || ''), { waitUntil: 'load' });
-    if (opts.prof) { await p.evaluate(P => { localStorage.clear(); localStorage.setItem('wys_zip', P.zip); localStorage.setItem('wysProfile', JSON.stringify(P)); localStorage.setItem('wysOnbSeen', '1'); }, opts.prof); await p.reload({ waitUntil: 'load' }); }
-    else if (opts.zip) { await p.evaluate(z => { localStorage.clear(); localStorage.setItem('wys_zip', z); localStorage.setItem('wysOnbSeen', '1'); }, opts.zip); await p.reload({ waitUntil: 'load' }); }
-    else { await p.evaluate(() => { localStorage.clear(); localStorage.setItem('wysOnbSeen', '1'); }); await p.reload({ waitUntil: 'load' }); }
+    if (opts.prof) { await p.evaluate(P => { localStorage.clear(); localStorage.setItem('wys_zip', P.zip); localStorage.setItem('wysProfile', JSON.stringify(P)); localStorage.setItem('wysOnbSeen', '1'); }, opts.prof); await mem(p, opts); await p.reload({ waitUntil: 'load' }); }
+    else if (opts.zip) { await p.evaluate(z => { localStorage.clear(); localStorage.setItem('wys_zip', z); localStorage.setItem('wysOnbSeen', '1'); }, opts.zip); await mem(p, opts); await p.reload({ waitUntil: 'load' }); }
+    else { await p.evaluate(() => { localStorage.clear(); localStorage.setItem('wysOnbSeen', '1'); }); await mem(p, opts); await p.reload({ waitUntil: 'load' }); }
     await p.waitForTimeout(2500); p.errs = errs; return p;
   }
   const info = p => p.evaluate(SID => { const t = document.getElementById('wysTrending'); const L = document.getElementById('trList');
@@ -103,6 +105,19 @@ const S = TR.stories.find(x => x.zips && x.votes && x.votes.length); const C = T
       ok(z.late, 'state and local stories note their votes can post days late' + w);
       ok(p.errs.length === 0, 'no script errors with a no-vote story' + w); await p.close(); }
 
+    // 10. Paid feature: a visitor who isn't a member sees the stories but not the votes, and no vote lines on cards
+    if (C) {
+      const P = { v: 1, zip: '92626', g: '0647', st: 'CA', issues: [], follows: [], alerts: false, seen: {}, done: true };
+      p = await page(vp, { prof: P, member: false });
+      const q = await p.evaluate(() => { const L = document.getElementById('trList'); return { stories: L.querySelectorAll('.tr-s').length, locks: L.querySelectorAll('.tr-s .tr-lock').length,
+        rolls: L.querySelectorAll('.tr-rolls, .tr-yours, [data-paid="vote"]').length, cards: [...document.querySelectorAll('#officials .meta')].filter(m => /^The vote behind the headline/.test(m.textContent)).length }; });
+      ok(q.stories >= 2 && q.locks === q.stories, `a visitor who isn't a member still sees all ${q.stories} stories, each with the vote behind the headline locked` + w);
+      ok(q.rolls === 0 && q.cards === 0, 'no votes, no member lists and no card lines show without membership' + w);
+      await p.click('.tr-s .tr-try'); await p.waitForTimeout(500);
+      const u = await p.evaluate(() => ({ rolls: document.querySelectorAll('#trList .tr-rolls').length, cards: [...document.querySelectorAll('#officials .meta')].filter(m => /^The vote behind the headline/.test(m.textContent)).length }));
+      ok(u.rolls >= 1 && u.cards >= 1, 'trying membership on the test version shows the votes and the card lines' + w);
+      ok(p.errs.length === 0, 'no script errors on the locked view (' + p.errs.join(' | ') + ')' + w); await p.close();
+    }
     // 7. Phone app opens the site with ?source=app: same stories
     p = await page(vp, { q: '?source=app' }); r = await info(p);
     ok(r.stories === TR.stories.length, 'the phone app address shows the same stories' + w); await p.close();
