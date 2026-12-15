@@ -5001,7 +5001,8 @@ var VT={ok:'✓ Verified',mt:'Matched: 2 sources',chk:'Being checked',no:'Not ch
     try{ var P=JSON.parse(localStorage.getItem('wysProfile')||'null')||{v:1,follows:[]}; P.follows=P.follows||[]; var i=P.follows.indexOf(k); if(i>=0) P.follows.splice(i,1); else P.follows.push(k); localStorage.setItem('wysProfile',JSON.stringify(P)); }catch(_){} }
   function repList(){ try{ return CONGO; }catch(_){ return []; } }
   function repO(k){ var L=repList(); for(var i=0;i<L.length;i++) if(L[i].key===k) return L[i]; return null; }
-  function repG(o){ try{ var G=(window.CG_GRADES||{})[o.key]; if(G&&G.label){ var g=G.label.split(' ')[0]; if(/^[A-F]$/.test(g)) return g; } }catch(_){} return ''; }
+  function repG(o){ try{ var G=((RM&&RM.grades)||{})[o.key]; if(G&&/^[A-F]$/.test(G.g)) return G.g; }catch(_){} return ''; }
+  function repPct(o){ try{ return ((RM&&RM.grades)||{})[o.key].pct; }catch(_){ return null; } }
   function vword(v){ return {Y:'Yes',N:'No',P:'Present',NV:'Did not vote'}[v]||v; }
   function evName(id){ var L=(RM&&RM.events)||[]; for(var i=0;i<L.length;i++) if(L[i].id===id) return L[i].name; return id; }
   function repItem(it){
@@ -5026,7 +5027,7 @@ var VT={ok:'✓ Verified',mt:'Matched: 2 sources',chk:'Being checked',no:'Not ch
      test version). Each rides at the front of the ticker with their grade; a tap opens their card. The administration stays free. */
   function repTick(){ if(!member()) return []; if(!RM) loadReps(); var out=[]; repsF().forEach(function(k){ var o=repO(k); if(!o) return; var g=repG(o); var p=((RM&&RM.m)||{})[k]||[]; var x=p[0];
       out.push({rep:1,kind:'Your rep',g:g,gl:g?'':'Grade coming',gt:' '+o.name+'\'s Where You Stand grade',t:o.name+(x?': '+x.t.slice(0,140):' · '+(o.office||'')),d:x?x.d:'',src:x?x.src:'',side:x?'said':'',v:x?'no':'',
-        full:o.name+', '+(o.office||'')+'. '+(g?'Grade '+g+' on attendance, lawmaking and funding.':'Grade coming.')+(x?' Latest official post (Said, not checked yet, never graded): '+x.t:''),
+        full:o.name+', '+(o.office||'')+'. '+(g?'Grade '+g+(repPct(o)!=null?' ('+repPct(o)+' of 100)':'')+' on attendance, lawmaking and funding.':'Grade coming.')+(x?' Latest official post (Said, not checked yet, never graded): '+x.t:''),
         links:(x&&ok(x.u)?[['Official post',x.u]]:[])}); }); return out; }
   document.addEventListener('wys:profile',function(){ try{ barRender(); }catch(_){} });
   function repAlerts(){ if(!member()||!RM) return []; var out=[]; repsF().forEach(function(k){ var o=repO(k); if(!o) return; ((RM.m||{})[k]||[]).forEach(function(it){ var live=(it.ev||[]).length;

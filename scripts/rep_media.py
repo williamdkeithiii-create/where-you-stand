@@ -69,6 +69,19 @@ def iso(s):
         return None
 
 
+def grades():
+    try:
+        M = json.load(open(D('app.json')))['members']
+    except Exception:
+        return {}
+    out = {}
+    for k, v in M.items():
+        g = (v or {}).get('gr') or {}
+        if g.get('g') in ('A', 'B', 'C', 'D', 'F') and isinstance(g.get('pct'), (int, float)):
+            out[k] = {'g': g['g'], 'pct': g['pct']}
+    return out
+
+
 def main():
     social = json.load(open(D('social.json')))['docs']
     posts = {}
@@ -140,6 +153,9 @@ def main():
             'paid': True, 'free_note': 'The live administration ticker and its alerts stay free for everyone.'},
         'events': [{'id': e['id'], 'name': e['name'], 'start': e.get('start'), 'end': e.get('end')} for e in events],
         'm': out,
+        # Each member's Where You Stand grade (attendance, lawmaking, funding), copied as is from data/app.json so a picked
+        # rep's ticker chip matches the grade everywhere else. Posts above never change it.
+        'grades': grades(),
     }
     for m, L in out.items():
         for x in L:
