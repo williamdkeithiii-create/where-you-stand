@@ -1,5 +1,5 @@
 // The administration section (data/admin*.json): ticker, Said vs. Done grade, interview checks, moments.
-// Checks: shows only for testers (tester link turns it on, tester=off turns it off), others see no change; tester notes
+// Checks: the bar is public (Will's yes, Dec 15); the tester notes and paid test panel show only for testers; tester notes
 // open an email with the answers; grade letter matches the published rule; held interviews show no letter; clips say
 // "Not graded"; all links https; no sideways scroll; no script errors; other grades on the page unchanged with or
 // without this section; a missing ticker file or admin file shows a message instead of breaking the page; a new
@@ -157,13 +157,28 @@ const RMV = Object.keys(RM.m).find(k => APPM[k] && RM.m[k].slice(0, 5).some(x =>
     const href = await p.evaluate(() => document.getElementById('adFbGo').getAttribute('data-href') || '');
     ok(href.startsWith('mailto:current.hue83@gmail.com?') && decodeURIComponent(href).includes('Ticker date looks off') && decodeURIComponent(href).includes('(no answer)'), 'Send to the team fills an email with the answers' + w);
     const otherWith = r.other; await p.close();
-    // Only testers see it: no tester flag, no section, every other grade the same
-    p = await page(vp, { tester: false }); r = await info(p);
-    ok(!r.exists && !r.bar && r.other === otherWith && p.errs.length === 0, 'visitors who are not testers see no change' + w); await p.close();
-    p = await page(vp, { tester: false, query: '?tester=wys-test-7k2' }); r = await info(p);
-    ok(r.bar && await p.evaluate(() => localStorage.getItem('wysTester') === '1'), 'tester link turns the bar on for that device' + w); await p.close();
-    p = await page(vp, { query: '?tester=off' }); r = await info(p);
-    ok(!r.exists, 'tester=off turns it back off' + w); await p.close();
+    // Public: everyone sees the bar and its grade; only testers see the tester notes and the paid test panel
+    const testParts = p => p.evaluate(() => ({ notes: !!document.getElementById('adFb'), paid: !!document.getElementById('abPaid') || !!document.getElementById('abTry'), label: /Test version/.test((document.getElementById('wysAdmin') || {}).textContent || '') }));
+    p = await page(vp, { tester: false }); r = await info(p); let tp = await testParts(p);
+    ok(r.bar && r.barGrade.trim() === letter && r.barTick > 0 && r.other === otherWith && p.errs.length === 0, `public visitor sees the bar with grade ${r.barGrade.trim()} and ${r.barTick} items; other grades unchanged` + w);
+    ok(!tp.notes && !tp.paid && !tp.label, 'public visitor sees no tester notes, no test label and no paid test panel' + w);
+    await p.evaluate(() => localStorage.setItem('wysMember', 'test')); await p.reload({ waitUntil: 'load' }); await p.waitForTimeout(3000); tp = await testParts(p);
+    ok(!tp.paid && await p.evaluate(() => !document.querySelector('#abRun .ab-rep')), 'a stored test-member flag unlocks nothing for a non-tester' + w); await p.close();
+    p = await page(vp, { tester: false, query: '?tester=wys-test-7k2' }); r = await info(p); tp = await testParts(p);
+    ok(r.bar && tp.notes && tp.paid && await p.evaluate(() => localStorage.getItem('wysTester') === '1'), 'tester link adds the tester notes and paid test panel on that device' + w); await p.close();
+    p = await page(vp, { query: '?tester=off' }); r = await info(p); tp = await testParts(p);
+    ok(r.bar && !tp.notes && !tp.paid, 'tester=off goes back to the public view' + w); await p.close();
+    // One grade source: the ticker shows what data/grades.json says, and follows it when it changes
+    const GRF = JSON.parse(fs.readFileSync('data/grades.json', 'utf8'));
+    ok(GRF.admin.president && GRF.admin.president.g === letter, `grades.json carries the same president grade as the rule (${GRF.admin.president && GRF.admin.president.g})` + w);
+    const gs = Object.keys(GRF.admin.heads).find(k => GRF.admin.heads[k]); const alt = JSON.parse(JSON.stringify(GRF));
+    alt.admin.president = { g: letter === 'A' ? 'B' : 'A', pct: letter === 'A' ? 85 : 95, n: 9 }; alt.admin.heads[gs] = { g: 'F', pct: 40, n: 5 };
+    p = await page(vp, { tester: false, files: { 'grades.json': alt } }); r = await info(p);
+    const gn = A.heads.find(h => h.slug === gs).name;
+    const cabG = await p.evaluate(nm => { const b = [...document.querySelectorAll('#adBox li')].find(li => li.textContent.includes(nm)); return b ? (b.querySelector('.ad-g') || {}).textContent : ''; }, gn);
+    ok(r.barGrade.trim() === alt.admin.president.g && cabG === 'F', `ticker and cards read grades.json (president ${r.barGrade.trim()}, ${gn} ${cabG})` + w); await p.close();
+    p = await page(vp, { tester: false, files: { 'grades.json': null } }); r = await info(p);
+    ok(r.barGrade.trim() === letter && p.errs.length === 0, 'without grades.json the same rule shows the same grade' + w); await p.close();
     // Other grades on the page are the same when this section's files are missing
     p = await page(vp, { files: { 'admin.json': null, 'admin_ticker.json': null, 'admin_moments.json': null } }); r = await info(p);
     ok(r.other === otherWith, 'every other grade on the page unchanged without this section' + w);

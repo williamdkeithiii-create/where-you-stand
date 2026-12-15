@@ -4706,11 +4706,11 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
    3. Moments: clips from the outlets' own channels. Never part of any grade.
    This code reads no other grade and writes none. */
 (function(){
-  /* Test group only, for now. A tester opens the site once with ?tester=wys-test-7k2 and this section shows on that
-     device from then on (?tester=off turns it off). Everyone else sees no change. Unlisted, not secret. */
+  /* The ticker, its grades, filters, cards, free follows and alerts are public (Will's yes, Dec 15). Test parts stay
+     with the test group: a tester opens the site once with ?tester=wys-test-7k2 (?tester=off turns it off) and sees the
+     tester notes and the paid test features. */
   try{ var tq=new URLSearchParams(location.search).get('tester'); if(tq==='wys-test-7k2') localStorage.setItem('wysTester','1'); else if(tq==='off') localStorage.removeItem('wysTester'); }catch(_){}
   var isTester=false; try{ isTester=localStorage.getItem('wysTester')==='1'; }catch(_){}
-  if(!isTester) return;
   var wrap=document.querySelector('.wrap'); if(!wrap) return;
   var A=null,T=null,M=null;
   var css=document.createElement('style');
@@ -4748,14 +4748,14 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
     +'<div class="ab-ctl" role="group" aria-label="Ticker controls"><button type="button" class="ab-f" data-abf="all" aria-pressed="true">All</button><button type="button" class="ab-f" data-abf="Graded" aria-pressed="false">Grades</button><button type="button" class="ab-f" data-abf="cab" aria-pressed="false">Cabinet</button><button type="button" class="ab-f" data-abf="said" aria-pressed="false">Said</button><button type="button" class="ab-f" data-abf="act" aria-pressed="false">Done</button><span id="abEv"></span><button type="button" class="ab-f ab-bell" id="abBell" aria-pressed="false">Alerts<b id="abBn" hidden></b></button><button type="button" class="ab-p" id="abPause" aria-pressed="false" aria-label="Pause ticker">❚❚</button></div>'
     +'<div class="cg-tm" id="abTm"><div class="cg-tr2" id="abRun"><span class="note" style="padding:8px">Loading…</span></div></div><div class="ab-card" id="abCard" hidden></div>';
   var sec=document.createElement('section'); sec.id='wysAdmin'; sec.hidden=true; sec.setAttribute('aria-labelledby','ad-h');
-  sec.innerHTML='<h2 id="ad-h">The administration</h2><p class="tn-sub">What the sitting administration does, as it posts, and how its promises check out. Same rules for every party.</p><p class="tn-note"><strong>Test version.</strong> Only testers see this section. Tell us what is wrong, unclear or missing.</p><div id="adBox"><p class="tn-note">Loading…</p></div>';
-  sec.insertAdjacentHTML('beforeend','<div class="tn-i" id="adFb"><p class="tn-n">Tester notes</p>'
+  sec.innerHTML='<h2 id="ad-h">The administration</h2><p class="tn-sub">What the sitting administration does, as it posts, and how its promises check out. Same rules for every party.</p>'+(isTester?'<p class="tn-note"><strong>Test version.</strong> Only testers see this note. Tell us what is wrong, unclear or missing.</p>':'')+'<div id="adBox"><p class="tn-note">Loading…</p></div>';
+  if(isTester) sec.insertAdjacentHTML('beforeend','<div class="tn-i" id="adFb"><p class="tn-n">Tester notes</p>'
     +'<label>1. Was anything wrong or out of date? Where?<textarea id="adQ1"></textarea></label>'
     +'<label>2. Was anything hard to understand?<textarea id="adQ2"></textarea></label>'
     +'<label>3. Did any part seem to take a side? Which part?<textarea id="adQ3"></textarea></label>'
     +'<button type="button" class="ad-sh" id="adFbGo">Send to the team</button>'
     +'<p class="tn-note">Opens your email with your notes filled in. Nothing goes out until you press Send there.</p></div>');
-  sec.querySelector('#adFbGo').addEventListener('click',function(){
+  if(isTester) sec.querySelector('#adFbGo').addEventListener('click',function(){
     var q=['Was anything wrong or out of date? Where?','Was anything hard to understand?','Did any part seem to take a side? Which part?'];
     var body=q.map(function(x,k){ return (k+1)+'. '+x+'\n'+(document.getElementById('adQ'+(k+1)).value||'(no answer)')+'\n'; }).join('\n')+'\nPage: '+location.origin+location.pathname+'#wysAdmin\nScreen: '+innerWidth+' wide';
     var href='mailto:current.hue83@gmail.com?subject='+encodeURIComponent('Where You Stand test notes: The administration')+'&body='+encodeURIComponent(body);
@@ -4795,7 +4795,7 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
   function saveFollows(F){ try{ localStorage.setItem('wysFollow',JSON.stringify(F)); }catch(_){} }
   var ABAL=[];
   function cabinet(){
-    var out=(A.heads||[]).map(function(h){ var s=score(h.promises||[]); var n=(h.promises||[]).filter(function(x){ return x.rating in PTS; }).length;
+    var out=(A.heads||[]).map(function(h){ var s=oneS(h.slug,score(h.promises||[])); var n=(h.promises||[]).filter(function(x){ return x.rating in PTS; }).length;
       var gaps=(h.promises||[]).filter(function(x){ return x.rating==='Broken'||x.rating==='No action found'; }).length;
       return {slug:h.slug,name:h.name,title:h.title,s:s,n:n,gaps:gaps,review:h.review,checked:h.checked,said_source:h.said_source,promises:h.promises}; });
     (A.heads_missing||[]).forEach(function(m){ out.push({name:m.name,title:m.title,missing:true,why:m.name+', '+m.title+'. '+m.why,n:0}); });
@@ -4834,7 +4834,7 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
   function barRender(){
     var g=document.getElementById('abG'), run=document.getElementById('abRun'), tm=document.getElementById('abTm');
     if(T&&T.new_administration){ g.textContent='Grade coming'; g.style.color=''; }
-    else { try{ var s=score(A.president.promises); g.textContent=s?s.grade:'–'; g.style.color=s?gc(s.grade):''; g.title=s?'Said vs. Done: '+s.pct+' of 100':''; }catch(_){ g.textContent='–'; } }
+    else { try{ var s=oneS('president',score(A.president.promises)); g.textContent=s?s.grade:'–'; g.style.color=s?gc(s.grade):''; g.title=s?'Said vs. Done: '+s.pct+' of 100':''; }catch(_){ g.textContent='–'; } }
     if(!T||!T.items||!T.items.length){ run.innerHTML='<span class="note" style="padding:8px">The ticker could not load. Try again in a minute.</span>'; tm.classList.add('still'); return; }
 var VT={ok:'✓ Verified',mt:'Matched: 2 sources',chk:'Being checked',no:'Not checked yet'}, VX={ok:'Verified: checked against the official record and counted in the grade.',mt:'Matched: the same thing shows in at least two separate official sources (for example the department site and the White House). That shows it was said or done; it is not yet counted in a grade.',chk:'Being checked: it may bear on one of the promises. It does not count until a reviewer checks it.',no:'Not checked yet: shown as the official source posted it. It does not touch any grade.'};
     var DONE={}; try{ A.president.promises.forEach(function(p){ (p.done||[]).forEach(function(d){ if(d&&d.u) DONE[d.u]=1; }); }); }catch(_){}
@@ -4843,7 +4843,7 @@ var VT={ok:'✓ Verified',mt:'Matched: 2 sources',chk:'Being checked',no:'Not ch
       links:[['Transcript',i.transcript_url],['Video',i.video_url]]}); }); }catch(_){}
     var HN={}; (A.heads||[]).forEach(function(h){ HN[h.slug]=h; });
     var HG={}; try{ cabinet().forEach(function(h){ if(h.slug) HG[h.slug]=h.missing?{gl:'Grade coming'}:h.s?{g:h.s.grade}:{gl:'Not enough record'}; }); }catch(_){}
-    var PG={}; try{ if(T.new_administration) PG={gl:'Grade coming'}; else { var ps=score(A.president.promises); PG=ps?{g:ps.grade}:{gl:'Not enough record'}; } }catch(_){}
+    var PG={}; try{ if(T.new_administration) PG={gl:'Grade coming'}; else { var ps=oneS('president',score(A.president.promises)); PG=ps?{g:ps.grade}:{gl:'Not enough record'}; } }catch(_){}
     function ogr(i,who){ if(who.length) return HG[who[0]]||{gl:'Grade coming'}; if(i.foreign) return {}; return /White House|Federal Register|President/i.test((i.src||'')+' '+(i.feed||''))?PG:{}; }
     var ALL=T.items.map(function(i){ var sd=i.side==='said', hr=(i.head_related||[]).length, who=(i.who||[]).filter(function(w){return HN[w];});
       var og=ogr(i,who);
@@ -4872,6 +4872,14 @@ var VT={ok:'✓ Verified',mt:'Matched: 2 sources',chk:'Being checked',no:'Not ch
   var PTS={'Kept':1,'Blocked':1,'Partly kept':.5,'Broken':0,'No action found':0,'Matches the record':1,'Partly matches':.5,'Does not match the record':0,'No record found':0};
   function letter(p){ return p>=90?'A':p>=80?'B':p>=70?'C':p>=60?'D':'F'; }
   function score(list){ var t=list.filter(function(x){ return x.rating in PTS; }); if(t.length<5) return null; var s=0; t.forEach(function(x){ s+=PTS[x.rating]; }); var p=Math.round(100*s/t.length); return {pct:p,grade:letter(p),n:t.length}; }
+  /* One grade source: data/grades.json (scripts/build_grades.py), the same grades every card on the site uses.
+     The ticker never grades on its own; until the file loads it shows the same rule worked out here. */
+  var GR=null, GRS='';
+  function oneS(key,fb){ try{ var x=key==='president'?GR.admin.president:GR.admin.heads[key]; if(GR&&GR.admin&&(key==='president'||key in GR.admin.heads)) return x?{pct:x.pct,grade:x.g,n:x.n}:null; }catch(_){} return fb; }
+  function loadGrades(){ fetch('data/grades.json?t='+Date.now(),{cache:'no-store'}).then(function(r){ return r.ok?r.text():''; },function(){ return ''; }).then(function(t){
+    if(!t||t===GRS) return; var j=null; try{ j=JSON.parse(t); }catch(_){ return; } if(!j||!j.members) return; GRS=t; GR=j;
+    if(A&&T&&ABSEL===-1&&!ABT){ try{ barRender(); }catch(_){} } }); }
+  loadGrades(); setInterval(loadGrades,300000);
   function gc(g){ return (typeof GC!=='undefined'&&GC[g])||({A:'#1f9d6b',B:'#5aa832',C:'#d9a400',D:'#e07b24',F:'#d64541'})[g]||'#6b7280'; }
   function ticker(){
     if(!T||!T.items||!T.items.length) return '<p class="tn-note">The ticker could not load. Try again in a minute.</p>';
@@ -4885,7 +4893,7 @@ var VT={ok:'✓ Verified',mt:'Matched: 2 sources',chk:'Being checked',no:'Not ch
   function said(){
     var p=A.president;
     if(T&&T.new_administration) return '<div class="tn-i ad-said"><p class="tn-n">Said vs. Done</p><p>Grade coming. A new administration took office; its first major address is being checked.</p></div>';
-    var s=score(p.promises);
+    var s=oneS('president',score(p.promises));
     var rows=p.promises.map(function(x){ return '<li><strong>'+e(x.rating)+':</strong> '+e(x.said)+'<br><span class="tn-note">“'+e(x.quote)+'” '+e(x.why)+' '+x.done.map(function(d){ return a(d.u,d.t)+(d.d?' ('+e(when(d.d))+')':''); }).join(' · ')+'</span></li>'; }).join('');
     return '<div class="tn-i ad-said"><p class="tn-n">Said vs. Done</p><p><span class="ad-g" style="color:'+gc(s.grade)+'">'+e(s.grade)+'</span><strong>'+e(p.name)+'</strong>, '+e(p.office)+' · '+s.pct+' of 100 on '+s.n+' promises</p>'
       +'<p class="tn-note">Said: the first 10 checkable promises in '+a(p.address.u,p.address.t+', '+when(p.address.d))+'. Done: official records. Checked '+e(when(p.checked))+'.</p>'
@@ -4953,7 +4961,7 @@ var VT={ok:'✓ Verified',mt:'Matched: 2 sources',chk:'Being checked',no:'Not ch
     try{ h+=cabinetSec(); }catch(_){ h+='<p class="tn-note">Department heads could not load.</p>'; }
     try{ h+=interviews(); }catch(_){}
     try{ h+=moments(); }catch(_){}
-    try{ h+='<div id="abPaid">'+paidSec()+'</div>'; }catch(_){}
+    if(isTester){ try{ h+='<div id="abPaid">'+paidSec()+'</div>'; }catch(_){} }
     box.innerHTML=h;
     try{ loadHist(); }catch(_){}
     try{ barRender(); }catch(_){}
@@ -4969,7 +4977,7 @@ var VT={ok:'✓ Verified',mt:'Matched: 2 sources',chk:'Being checked',no:'Not ch
   var PC={LOCK_TITLE:"Statement history, issue alerts and reps you follow",LOCK_BODY:"Follow any rep and see their official posts and videos next to their vote on the bill each post names, plus statement history and issue alerts. The administration ticker, with its grades and alerts, stays free for everyone.",PRICE_LINE:'$4.99 a month at launch. This test version charges nothing.',TRY_BUTTON:'Try the test version',HISTORY_TITLE:'Statement history',HISTORY_HINT:'Search past statements',HISTORY_EMPTY:'No statements match that search. Try another word.',HISTORY_NOTE:'Statements not tied to a promise are not graded. Each is matched against official sources only. News and opinion never count.',ISSUES_TITLE:'Issue alerts',ISSUES_HINT:'Pick your issues. Get an alert when an official you follow, or the administration, says or does something on them.',TEST_NOTE:'This is the test version. Nothing is charged.'};
   var ISSUES=[['Housing','housing|rent|rental|mortgage|homeless\\w*|HUD|home ?buyers?|homeowners?'],['Health care','health|medicare|medicaid|drugs?|hospitals?|vaccines?|FDA|patients?|insurance'],['Jobs and prices','jobs?|wages?|inflation|prices?|tariffs?|employment|workers?|labor|economy|economic|cost of living|trade'],['Immigration','immigration|immigrants?|border|asylum|deport\\w*|visas?|aliens?|migrants?|citizenship'],['Energy and environment','energy|oil|natural gas|coal|electric\\w*|grid|climate|EPA|emissions|nuclear|water|environment\\w*'],['Veterans','[Vv]eterans?|VA'],['Education','education|schools?|students?|colleges?|teachers?|universit\\w+'],['Public safety','crimes?|criminal|police|fentanyl|gangs?|sentenced|indicted|terror\\w*|ransomware|trafficking'],['Taxes and spending','tax\\w*|budget|spending|deficit|debt|appropriations?|IRS'],['Elections and voting','elections?|voting|voters?|ballots?']];
   var IRX=ISSUES.map(function(x){ return new RegExp('\\b('+x[1]+')\\b',x[0]==='Veterans'?'':'i'); });
-  function member(){ try{ return localStorage.getItem('wysMember')==='test'; }catch(_){ return false; } }
+  function member(){ if(!isTester) return false; try{ return localStorage.getItem('wysMember')==='test'; }catch(_){ return false; } }
   function myIssues(){ try{ return JSON.parse(localStorage.getItem('wysIssues')||'[]')||[]; }catch(_){ return []; } }
   var H=null, HQ='', HW='';
   function histRows(){ var out=[], HN={}; (A.heads||[]).forEach(function(h){ HN[h.slug]=h; });
@@ -5007,8 +5015,8 @@ var VT={ok:'✓ Verified',mt:'Matched: 2 sources',chk:'Being checked',no:'Not ch
     try{ var P=JSON.parse(localStorage.getItem('wysProfile')||'null')||{v:1,follows:[]}; P.follows=P.follows||[]; var i=P.follows.indexOf(k); if(i>=0) P.follows.splice(i,1); else P.follows.push(k); localStorage.setItem('wysProfile',JSON.stringify(P)); }catch(_){} }
   function repList(){ try{ return CONGO; }catch(_){ return []; } }
   function repO(k){ var L=repList(); for(var i=0;i<L.length;i++) if(L[i].key===k) return L[i]; return null; }
-  function repG(o){ try{ var G=((RM&&RM.grades)||{})[o.key]; if(G&&/^[A-F]$/.test(G.g)) return G.g; }catch(_){} return ''; }
-  function repPct(o){ try{ return ((RM&&RM.grades)||{})[o.key].pct; }catch(_){ return null; } }
+  function repG(o){ try{ var G=(GR&&GR.members&&GR.members[o.key])||((RM&&RM.grades)||{})[o.key]; if(G&&/^[A-F]$/.test(G.g)) return G.g; }catch(_){} return ''; }
+  function repPct(o){ try{ return ((GR&&GR.members&&GR.members[o.key])||((RM&&RM.grades)||{})[o.key]).pct; }catch(_){ return null; } }
   function vword(v){ return {Y:'Yes',N:'No',P:'Present',NV:'Did not vote'}[v]||v; }
   function evName(id){ var L=(RM&&RM.events)||[]; for(var i=0;i<L.length;i++) if(L[i].id===id) return L[i].name; return id; }
   function repItem(it){
