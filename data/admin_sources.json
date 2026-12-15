@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-15T06:12:49Z",
+ "checked": "2026-12-15T07:12:33Z",
  "counts": {
-  "working": 11,
+  "working": 12,
   "blocked": 4,
-  "not reachable": 12
+  "not reachable": 11
  },
  "sources": [
   {
@@ -170,12 +170,11 @@
    "kind": "said",
    "u": "https://www.war.gov/",
    "who": "hegseth",
-   "status": "not reachable",
-   "why": "HTTP 200, no feed items",
-   "feed": "",
+   "status": "working",
+   "why": "10 items",
+   "feed": "https://www.war.gov/DesktopModules/ArticleCS/RSS.ashx?ContentType=9&Site=945&max=10",
    "tried": [
-    "https://www.war.gov/DesktopModules/ArticleCS/RSS.ashx?ContentType=9&Site=945&max=10",
-    "https://www.defense.gov/DesktopModules/ArticleCS/RSS.ashx?ContentType=9&Site=945&max=10"
+    "https://www.war.gov/DesktopModules/ArticleCS/RSS.ashx?ContentType=9&Site=945&max=10"
    ]
   },
   {
