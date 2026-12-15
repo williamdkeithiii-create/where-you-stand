@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:09:03Z",
+ "updated": "2026-12-15T16:07:25Z",
  "president": "donald-trump",
  "feeds": {
   "Federal Register": "ok",
@@ -11,6 +11,21 @@
   "World leaders at summits": "ok"
  },
  "items": [
+  {
+   "id": "st:https://news.va.gov/151822/caregiver-save-veteran-husband-quick-action/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Caregiver helps save Veteran husband through quick action",
+   "u": "https://news.va.gov/151822/caregiver-save-veteran-husband-quick-action/",
+   "d": "2026-12-15T15:30:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
+   ],
+   "feed": "Department statements"
+  },
   {
    "id": "st:https://news.va.gov/151690/special-education-guidance-veteran-families/",
    "kind": "Statement",
@@ -892,21 +907,6 @@
    "side": "said",
    "who": [
     "hegseth"
-   ],
-   "feed": "Department statements"
-  },
-  {
-   "id": "st:https://news.va.gov/151652/eps-improving-veteran-community-care-scheduling/",
-   "kind": "Statement",
-   "n": "",
-   "t": "How EPS is improving Veteran community care scheduling",
-   "u": "https://news.va.gov/151652/eps-improving-veteran-community-care-scheduling/",
-   "d": "2026-12-11T19:30:00Z",
-   "src": "Secretary of Veterans Affairs (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "collins"
    ],
    "feed": "Department statements"
   },

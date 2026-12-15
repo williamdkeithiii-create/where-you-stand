@@ -1,6 +1,6 @@
 {
  "_about": "Trending stories on Where You Stand. Same file for every visitor, in every ZIP. Each story shows what officials did and how each one voted, linked to the official record. Trending stories never count toward any grade. Hand-checked fields: t, d, place, facts, action, votes. scripts/trending_refresh.py adds the newest coverage, the ZIP list and the end date every hour, and refuses to save a file that fails its checks.",
- "updated": "2026-12-15T15:08Z",
+ "updated": "2026-12-15T16:06Z",
  "keep_days": 14,
  "stories": [
   {
@@ -80,6 +80,12 @@
    ],
    "news": [
     {
+     "t": "Orange County voters could get final say on John Wayne airport name",
+     "s": "KCRA",
+     "d": "2026-12-15T15:09Z",
+     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObVBrTVpZVHNmX2hacDFscVFIangyeU5QbnBJLVd5ZHp3TklkanNDSU9kRHk0cV9aa3Y3c2EwV0dhdFU1cjRxT1RxOXVXVDBjZjNPQmdjV29VVFlsT183ZFJJbVNGdzJzLWxSZE9WcWpNRDJiMmFUdThrTkstU2xDYi0wRjdWLThuVk1lUVRlWi1NaV85V2lhVEtIekgxSGFNQmZaRUZtM3c?oc=5"
+    },
+    {
      "t": "John Wayne's son defends his father after Orange County strips his name from airport",
      "s": "CBS News",
      "d": "2026-12-15T06:00Z",
@@ -96,12 +102,6 @@
      "s": "Newsweek",
      "d": "2026-12-14T16:25Z",
      "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPY1pyOC1iWFZrSlZTbTE5b1M3VGZ3UFRncGk2b19kR1JBRE1fVnE4TXU5TmVJeHl6N3BDSXR4VjhodGExQ0F5Q0RRN04wcDVaYjQtd3IyWGZ0dmNaU09wZjZqSTB4Tm52NGRER2dWZE1McGJSYVktXzdrd2c2U1lDT3IxTkY2ZlZIVXp3eA?oc=5"
-    },
-    {
-     "t": "John Wayne’s name on the Orange County airport was a mistake from the start",
-     "s": "San Francisco Chronicle",
-     "d": "2026-12-14T12:10Z",
-     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONDFSX0ZaYS1KQ3V1Z010QjRHdThTQmxYcVQ2THNqOWRBY2ZtaUFqMFdtUm9TS09OVEdzMG1pV0VSX2Y0TXBwczdUbUk0WEJoMk5wZGpLTGpHcUhKSzRmOHQ2OVdaYmF1U1hvX0ZtNGFDQ1phWGduMTY3Sy0tOFhMcEM3Tk9kUEFyRngwVWotRTh5aDY1TEJFTzhHN1JtNjhCQXhGNEt6UE4?oc=5"
     },
     {
      "t": "Orange County begins removing John Wayne signage as federal officials reject airport name change",
