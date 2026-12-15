@@ -29,7 +29,7 @@ Sources (all already in the repo, nothing fetched):
 Record grade = the site's own formula (index.html recGrade):
   attendance score = clamp(100 - 4 x missed %), lawmaking Above/Meets/Below = 100/75/40,
   funding score from data/funding.json (scripts/build_funding.py),
-  average of the parts present, then A 90+, B 80+, C 70+, D 60+, else F.
+  weighted average of the parts present (voting record x2, lawmaking x1, funding x1), then A 90+, B 80+, C 70+, D 60+, else F.
 
 Run:  python3 scripts/build_app_home.py            (writes data/app.json)
       python3 scripts/build_app_home.py --www      (also copies it into app/www for the bundled offline copy)
@@ -91,11 +91,12 @@ def rec_grade(att_pair, law_label, fund=None):
     att = None if m is None else max(0, min(100, 100 - 4 * m))
     lg = law_label.split(' ')[0] if law_label else None
     law = {'Above': 100, 'Meets': 75, 'Below': 40}.get(lg)
-    parts = [x for x in (att, law, fund) if isinstance(x, (int, float))]   # funding: data/funding.json, same as the site
+    # voting record (showing up to vote) counts double: half the grade; lawmaking and funding a quarter each (same as the site)
+    parts = [(x, w) for x, w in ((att, 2), (law, 1), (fund, 1)) if isinstance(x, (int, float))]   # funding: data/funding.json
     if att is None and law is None:   # funding alone doesn't make a record grade (same as the site)
         return None
     # JS Math.round rounds .5 up; Python round() rounds to even
-    avg = sum(parts) / len(parts)
+    avg = sum(x * w for x, w in parts) / sum(w for _, w in parts)
     pct = int(avg + 0.5)
     out = {'g': letter(pct), 'pct': pct, 'm': m, 'lg': lg}
     if isinstance(fund, (int, float)): out['f'] = fund
@@ -300,7 +301,7 @@ def build():
         'v': 1,
         'built': dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%MZ'),
         'note': 'Free parts only: grades and contact details. Full records live on whereyoustand.app.',
-        'grade_rule': 'Record grade: attendance (100 minus 4 x missed %), lawmaking (Above 100, Meets 75, Below 40) and funding (PAC money, small donors, home-state donors and lobby money tied to their committees, compared with their chamber), averaged. A 90+, B 80+, C 70+, D 60+.',
+        'grade_rule': 'Record grade: voting record counts for half (attendance, 100 minus 4 x missed %), lawmaking (Above 100, Meets 75, Below 40) a quarter and funding (PAC money, small donors, home-state donors and lobby money tied to their committees, compared with their chamber) a quarter. A 90+, B 80+, C 70+, D 60+.',
         'att': att_meta,
         'law_src': 'https://thelawmakers.org/',
         'members': members,
