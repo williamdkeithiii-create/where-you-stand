@@ -32,6 +32,8 @@ jobs:
         with: { ref: '${{ inputs.site_ref || ''main'' }}', path: site, fetch-depth: 0 }
       - uses: actions/checkout@v4
         with: { ref: '${{ inputs.app_ref || ''ios-build'' }}', path: ios }
+      - uses: actions/checkout@v4
+        with: { ref: main, path: live }
       - uses: actions/setup-node@v4
         with: { node-version: '22' }
       - uses: actions/setup-python@v5
@@ -71,6 +73,12 @@ jobs:
           [ -f scripts/check_trending_votes.py ] && t vote_behind_headline python3 -I scripts/check_trending_votes.py .
           [ -f scripts/test_trending.js ] && t trending_page env PW=/tmp/pw/node_modules/playwright node scripts/test_trending.js
           if [ -f scripts/test_quiz.js ]; then (python3 -m http.server 8000 >/dev/null 2>&1 &); sleep 2; t quiz env NODE_PATH=/tmp/pw/node_modules node scripts/test_quiz.js http://127.0.0.1:8000/; fi
+          [ -f scripts/test_paywall_posts.js ] && t members_only_posts env PW=/tmp/pw/node_modules/playwright node scripts/test_paywall_posts.js
+          [ -f scripts/test_admin.js ] && t admin_ticker_free_grades env PW=/tmp/pw/node_modules/playwright node scripts/test_admin.js
+          [ -f scripts/test_rep_media.py ] && t reps_own_words_official python3 -I scripts/test_rep_media.py .
+          [ -f scripts/test_member_statements.py ] && t member_statements python3 -I scripts/test_member_statements.py
+          [ -f scripts/test_state_money.js ] && t state_money env PW=/tmp/pw/node_modules/playwright node scripts/test_state_money.js
+          [ "${{ inputs.site_ref || 'main' }}" != main ] && t sync_with_live_site python3 -I ../runner/scripts/check_sync.py . ../live
           for x in leg_links local_roster mayors; do [ -f scripts/test_$x.js ] && t $x env PW=/tmp/pw/node_modules/playwright node scripts/test_$x.js; done
           if [ -f scripts/test_gov_switch.js ]; then [ -f data/gov_next.json ] && python3 -I scripts/gov_next_apply.py . >/dev/null; t governor_switch env PW=/tmp/pw/node_modules/playwright node scripts/test_gov_switch.js .; fi
           } | tee /tmp/existing.txt
