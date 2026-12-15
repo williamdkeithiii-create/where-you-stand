@@ -35,6 +35,9 @@ jobs:
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: python3 -I scripts/admin_refresh.py .
+      - name: One grade file for the ticker (same grades as every card)
+        if: always()
+        run: python3 -I scripts/build_grades.py .
       - name: Reps' posts paired with votes (paid side)
         if: always()
         run: python3 -I scripts/rep_media.py . && python3 -I scripts/test_rep_media.py .
