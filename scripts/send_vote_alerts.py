@@ -40,7 +40,7 @@ def tally_row(ch, d):
     return {'ch': ch, 'roll': d.get('roll'), 'date': d.get('date'), 'time': d.get('time'),
             'bill': d.get('bill'), 'title': short(d.get('title'), 120), 'q': d.get('question'),
             'res': d.get('result'), 'y': tot.get('Y', 0), 'n': tot.get('N', 0),
-            'nv': tot.get('NV', tot.get('V', 0)), 'url': d.get('url')}
+            'nv': tot.get('NV', tot.get('V', 0)), 'url': d.get('url'), 'posted': d.get('posted')}
 
 
 SESSION_OVERRIDE = None   # tests put a fake (session, project) here

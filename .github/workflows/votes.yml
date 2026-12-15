@@ -1,7 +1,7 @@
-name: Votes (every 20 minutes) and freshness watchdog
+name: Votes (every 5 minutes) and freshness watchdog
 
 # Votes and attendance run on their own, so a slow headline search can never hold them back.
-# GitHub sometimes skips scheduled runs; three tries an hour means votes are rarely more than 40 minutes old.
+# The clock starts a check every 5 minutes; this schedule is only the backup if the clock stops.
 # The watchdog step starts the headline update if it has fallen behind, and opens an issue if data is over 2 hours old.
 
 on:
