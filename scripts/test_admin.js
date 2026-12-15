@@ -21,7 +21,7 @@ const RMV = Object.keys(RM.m).find(k => APPM[k] && RM.m[k].slice(0, 5).some(x =>
   async function page(vp, opts = {}) {
     const p = await b.newPage({ viewport: vp, reducedMotion: opts.reduce ? 'reduce' : 'no-preference' }); const errs = []; p.on('pageerror', e => errs.push(String(e).slice(0, 200)));
     await p.route(u => !u.href.startsWith('http://localhost:' + PORT), r => r.abort());
-    for (const [f, body] of Object.entries(opts.files || {})) await p.route('**/data/' + f, r => body === null ? r.fulfill({ status: 404, body: '' }) : r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(body) }));
+    for (const [f, body] of Object.entries(opts.files || {})) await p.route(u => u.pathname.endsWith('/data/' + f), r => body === null ? r.fulfill({ status: 404, body: '' }) : r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(body) }));
     await p.goto('http://localhost:' + PORT + '/', { waitUntil: 'load' });
     await p.evaluate(tester => { localStorage.clear(); localStorage.setItem('wysOnbSeen', '1'); localStorage.setItem('wys_zip', '90012'); if (tester) localStorage.setItem('wysTester', '1'); }, opts.tester !== false);
     await p.goto('http://localhost:' + PORT + '/' + (opts.query || ''), { waitUntil: 'load' });
