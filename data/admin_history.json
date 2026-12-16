@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T13:07:55Z",
+ "updated": "2026-12-16T14:07:44Z",
  "since": "2026-11-17T12:43:27Z",
  "items": [
   {
@@ -137,6 +137,19 @@
    "feed": "Department actions",
    "who": [
     "mullin"
+   ]
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/nevada-man-charged-56m-medicare-wound-care-fraud-scheme",
+   "t": "Nevada Man Charged in $56M Medicare Wound Care Fraud Scheme",
+   "u": "https://www.justice.gov/opa/pr/nevada-man-charged-56m-medicare-wound-care-fraud-scheme",
+   "d": "2026-12-16T12:00:00Z",
+   "kind": "Statement",
+   "side": "said",
+   "src": "Attorney General (official site)",
+   "feed": "Department statements",
+   "who": [
+    "blanche"
    ]
   },
   {
@@ -859,19 +872,6 @@
    ]
   },
   {
-   "id": "st:https://www.justice.gov/opa/pr/texas-promoter-and-texas-return-preparer-plead-guilty-operating-illegal-tax-shelter",
-   "t": "Texas Promoter and Texas Return Preparer Plead Guilty to Operating an Illegal Tax Shelter",
-   "u": "https://www.justice.gov/opa/pr/texas-promoter-and-texas-return-preparer-plead-guilty-operating-illegal-tax-shelter",
-   "d": "2026-12-14T12:00:00Z",
-   "kind": "Statement",
-   "side": "said",
-   "src": "Attorney General (official site)",
-   "feed": "Department statements",
-   "who": [
-    "blanche"
-   ]
-  },
-  {
    "id": "w:governo-33288",
    "t": "Italy's Prime Minister Giorgia Meloni: address at the first G20 plenary session in Miami",
    "u": "https://www.governo.it/en/articolo/president-meloni-s-address-first-g20-plenary-session-miami/33288",
@@ -885,6 +885,19 @@
    ],
    "foreign": true,
    "country": "Italy"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/texas-promoter-and-texas-return-preparer-plead-guilty-operating-illegal-tax-shelter",
+   "t": "Texas Promoter and Texas Return Preparer Plead Guilty to Operating an Illegal Tax Shelter",
+   "u": "https://www.justice.gov/opa/pr/texas-promoter-and-texas-return-preparer-plead-guilty-operating-illegal-tax-shelter",
+   "d": "2026-12-14T12:00:00Z",
+   "kind": "Statement",
+   "side": "said",
+   "src": "Attorney General (official site)",
+   "feed": "Department statements",
+   "who": [
+    "blanche"
+   ]
   },
   {
    "id": "st:https://www.justice.gov/opa/pr/fugitive-physician-extradited-spain-serve-sentence-medicare-fraud-scheme",

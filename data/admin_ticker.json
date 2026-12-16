@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T13:07:55Z",
+ "updated": "2026-12-16T14:07:44Z",
  "president": "donald-trump",
  "feeds": {
   "Federal Register": "ok",
   "White House actions": "ok",
   "Bills, summits and agreements": "ok",
-  "Senate confirmations": "kept last good items (HTTPError)",
+  "Senate confirmations": "ok",
   "Department actions": "ok",
   "Department statements": "ok",
   "World leaders at summits": "ok"
@@ -169,6 +169,21 @@
     "mullin"
    ],
    "feed": "Department actions"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/nevada-man-charged-56m-medicare-wound-care-fraud-scheme",
+   "kind": "Statement",
+   "n": "",
+   "t": "Nevada Man Charged in $56M Medicare Wound Care Fraud Scheme",
+   "u": "https://www.justice.gov/opa/pr/nevada-man-charged-56m-medicare-wound-care-fraud-scheme",
+   "d": "2026-12-16T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
   },
   {
    "id": "st:https://news.va.gov/151727/nurse-noah-clamans-exemplify-va-care/",
@@ -992,21 +1007,6 @@
    "n": "",
    "t": "Department of Justice Files Case in U.S. Alien Terrorist Removal Court to Deport Iraqi Alien Who Led Terrorists to Attack U.S. Forces in Iraq",
    "u": "https://www.justice.gov/opa/pr/department-justice-files-case-us-alien-terrorist-removal-court-deport-iraqi-alien-who-led",
-   "d": "2026-12-14T12:00:00Z",
-   "src": "Attorney General (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "blanche"
-   ],
-   "feed": "Department statements"
-  },
-  {
-   "id": "st:https://www.justice.gov/opa/pr/texas-promoter-and-texas-return-preparer-plead-guilty-operating-illegal-tax-shelter",
-   "kind": "Statement",
-   "n": "",
-   "t": "Texas Promoter and Texas Return Preparer Plead Guilty to Operating an Illegal Tax Shelter",
-   "u": "https://www.justice.gov/opa/pr/texas-promoter-and-texas-return-preparer-plead-guilty-operating-illegal-tax-shelter",
    "d": "2026-12-14T12:00:00Z",
    "src": "Attorney General (official site)",
    "note": "",
