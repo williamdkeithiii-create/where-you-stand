@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T14:07:44Z",
+ "updated": "2026-12-16T15:08:28Z",
  "president": "donald-trump",
  "feeds": {
   "Federal Register": "ok",
@@ -11,6 +11,21 @@
   "World leaders at summits": "ok"
  },
  "items": [
+  {
+   "id": "st:https://news.va.gov/151756/beyond-broken-recognizing-patterns-we-carry/",
+   "kind": "Statement",
+   "n": "",
+   "t": "I couldn’t heal what I couldn’t yet see: Recognizing the patterns we carry",
+   "u": "https://news.va.gov/151756/beyond-broken-recognizing-patterns-we-carry/",
+   "d": "2026-12-16T14:30:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
+   ],
+   "feed": "Department statements"
+  },
   {
    "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-secures-historic-legislative-victory-as-fostering-the-future-act-becomes-federal-law/",
    "kind": "Statement",
@@ -1067,21 +1082,6 @@
    "t": "Oklahoma City VA helps Veterans access medical records",
    "u": "https://news.va.gov/151720/va-helps-veterans-access-medical-records/",
    "d": "2026-12-13T19:30:00Z",
-   "src": "Secretary of Veterans Affairs (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "collins"
-   ],
-   "feed": "Department statements"
-  },
-  {
-   "id": "st:https://news.va.gov/151714/veterans-meet-employers-va-houston-hiring-fair/",
-   "kind": "Statement",
-   "n": "",
-   "t": "Veterans meet employers and VA under one roof at Houston hiring fair",
-   "u": "https://news.va.gov/151714/veterans-meet-employers-va-houston-hiring-fair/",
-   "d": "2026-12-12T21:30:00Z",
    "src": "Secretary of Veterans Affairs (official site)",
    "note": "",
    "side": "said",
