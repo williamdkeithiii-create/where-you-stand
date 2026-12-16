@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-16T10:07:05Z",
+ "checked": "2026-12-16T11:15:46Z",
  "counts": {
-  "working": 11,
-  "blocked": 5,
+  "working": 12,
+  "blocked": 4,
   "not reachable": 11
  },
  "sources": [
@@ -89,9 +89,9 @@
    "kind": "said",
    "u": "https://www.justice.gov/",
    "who": "blanche",
-   "status": "blocked",
-   "why": "HTTP 401",
-   "feed": "",
+   "status": "working",
+   "why": "25 items",
+   "feed": "https://www.justice.gov/news/rss?type=press_release&m=1",
    "tried": [
     "https://www.justice.gov/news/rss?type=press_release&m=1"
    ]

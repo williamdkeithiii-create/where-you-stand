@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:07:05Z",
+ "updated": "2026-12-16T11:15:47Z",
  "since": "2026-11-17T12:43:27Z",
  "items": [
   {
@@ -797,21 +797,6 @@
    ]
   },
   {
-   "id": "w:governo-33288",
-   "t": "Italy's Prime Minister Giorgia Meloni: address at the first G20 plenary session in Miami",
-   "u": "https://www.governo.it/en/articolo/president-meloni-s-address-first-g20-plenary-session-miami/33288",
-   "d": "2026-12-14T12:00:00Z",
-   "kind": "World leader speech",
-   "side": "said",
-   "src": "Government of Italy",
-   "feed": "World leaders at summits",
-   "event": [
-    "g20-2026"
-   ],
-   "foreign": true,
-   "country": "Italy"
-  },
-  {
    "id": "st:https://www.justice.gov/opa/pr/four-defendants-sentenced-total-143-months-prison-and-102m-restitution-roles-feeding-our",
    "t": "Four Defendants Sentenced to Total of 143 Months in Prison and $10.2M in Restitution for Roles in Feeding Our Future Fraud Scheme",
    "u": "https://www.justice.gov/opa/pr/four-defendants-sentenced-total-143-months-prison-and-102m-restitution-roles-feeding-our",
@@ -875,6 +860,21 @@
    "who": [
     "blanche"
    ]
+  },
+  {
+   "id": "w:governo-33288",
+   "t": "Italy's Prime Minister Giorgia Meloni: address at the first G20 plenary session in Miami",
+   "u": "https://www.governo.it/en/articolo/president-meloni-s-address-first-g20-plenary-session-miami/33288",
+   "d": "2026-12-14T12:00:00Z",
+   "kind": "World leader speech",
+   "side": "said",
+   "src": "Government of Italy",
+   "feed": "World leaders at summits",
+   "event": [
+    "g20-2026"
+   ],
+   "foreign": true,
+   "country": "Italy"
   },
   {
    "id": "st:https://www.justice.gov/opa/pr/fugitive-physician-extradited-spain-serve-sentence-medicare-fraud-scheme",
