@@ -1,6 +1,6 @@
 {
  "_about": "Trending stories on Where You Stand. Same file for every visitor, in every ZIP. Each story shows what officials did and how each one voted, linked to the official record. Trending stories never count toward any grade. Hand-checked fields: t, d, place, facts, action, votes. scripts/trending_refresh.py adds the newest coverage, the ZIP list and the end date every hour, and refuses to save a file that fails its checks.",
- "updated": "2026-12-16T05:06Z",
+ "updated": "2026-12-16T06:07Z",
  "keep_days": 14,
  "stories": [
   {
@@ -80,6 +80,12 @@
    ],
    "news": [
     {
+     "t": "‘Failure of leadership’: Panelist says John Wayne Airport renaming is unserious",
+     "s": "Fox News",
+     "d": "2026-12-16T04:53Z",
+     "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WdGV6RHpLdUZBMjd6QzliejJXNGtkcnZScUVlTVE1Q1dnRk9JeXowNnh3N29EcGhrUzFxbGVrdlRWWkdaUktKMjNQZnJYUVRhS1dmQnBn?oc=5"
+    },
+    {
      "t": "Orange County doubles down on decision to rename John Wayne Airport",
      "s": "NBC Los Angeles",
      "d": "2026-12-16T01:21Z",
@@ -96,12 +102,6 @@
      "s": "CBS News",
      "d": "2026-12-15T22:03Z",
      "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYnJuVU9rVUZ0WHdvaG9ycV9BX1F0cTRidEJCTG1LT1RYc0pDRTFwRUctVFB0Nm9VempEbmdjRVJ0VE1TQXplZEZSX1FDWTN2YzNyak45THRxclNMT3VMS0ctVDd3VXp1UmtwS004WUFpODZ1WWFoelhVeC1IcmNGd0ZUajQ?oc=5"
-    },
-    {
-     "t": "OC supervisors unswayed by community opposition to removing John Wayne from airport’s name",
-     "s": "Orange County Register",
-     "d": "2026-12-15T21:19Z",
-     "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZllRY082STI0YTIzdk5TTlgxUVZtSUFlVVd4T3pvWmhqMVRlVU5lZkZ6NmJ3WlBuQ2ZMeFhUN1ZoYjBFcnkxWTRqN3ZCVHgyUXZTTmd6M2VNVVBoQ3hmZGJHXzAyVDVTOFYyaTdzY0FBYVJzLXBiekJDOUNMdE8wdzNZbnRmY1ZvbGlMUkpkSlJCZzlnZGdyWVB3VUxneVV1U3VMa24zczdMZ2VNMWs0VUM0YXRzZXZRRTdEdHlPRXFDTHJDVlVR?oc=5"
     },
     {
      "t": "Orange County begins removing John Wayne signage as federal officials reject airport name change",

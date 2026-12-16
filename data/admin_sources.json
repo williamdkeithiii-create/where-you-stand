@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-16T05:07:12Z",
+ "checked": "2026-12-16T06:07:37Z",
  "counts": {
-  "working": 11,
-  "blocked": 5,
+  "working": 12,
+  "blocked": 4,
   "not reachable": 11
  },
  "sources": [
@@ -264,9 +264,9 @@
    "kind": "said",
    "u": "https://www.usda.gov/",
    "who": "rollins",
-   "status": "blocked",
-   "why": "HTTP 403, bot check page",
-   "feed": "",
+   "status": "working",
+   "why": "10 items",
+   "feed": "https://www.usda.gov/rss/latest-releases.xml",
    "tried": [
     "https://www.usda.gov/rss/latest-releases.xml"
    ]

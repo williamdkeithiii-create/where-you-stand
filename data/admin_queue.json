@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-16T05:07:12Z",
+ "updated": "2026-12-16T06:07:37Z",
  "people": 659,
  "feeds": {
   "https://www.cbsnews.com/latest/rss/face-the-nation": "ok",
   "https://www.cbsnews.com/latest/rss/politics": "ok",
   "https://abcnews.com/abcnews/politicsheadlines": "ok",
   "https://feeds.nbcnews.com/nbcnews/public/politics": "ok",
-  "https://moxie.foxnews.com/google-publisher/politics.xml": "ok",
+  "https://moxie.foxnews.com/google-publisher/politics.xml": "failed (URLError)",
   "https://www.whitehouse.gov/releases/feed/": "ok"
  },
  "items": [
