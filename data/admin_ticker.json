@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:11:49Z",
+ "updated": "2026-12-16T22:07:50Z",
  "president": "donald-trump",
  "feeds": {
   "Federal Register": "ok",
@@ -11,6 +11,39 @@
   "World leaders at summits": "ok"
  },
  "items": [
+  {
+   "id": "st:https://www.war.gov/News/Releases/Release/Article/4679837/the-office-of-religious-affairs-convenes-inaugural-summit-with-the-chiefs-of-ch/",
+   "kind": "Statement",
+   "n": "",
+   "t": "The Office of Religious Affairs Convenes Inaugural Summit With the Chiefs of Chaplains",
+   "u": "https://www.war.gov/News/Releases/Release/Article/4679837/the-office-of-religious-affairs-convenes-inaugural-summit-with-the-chiefs-of-ch/",
+   "d": "2026-12-16T21:32:00Z",
+   "src": "Secretary of Defense (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "hegseth"
+   ],
+   "feed": "Department statements",
+   "event": [
+    "auto:religious-affairs-convenes-inaugural-summit"
+   ]
+  },
+  {
+   "id": "st:https://news.va.gov/151777/va-completes-major-data-upgrade-federal-ehr/",
+   "kind": "Statement",
+   "n": "",
+   "t": "VA completes major health data upgrade to Federal EHR",
+   "u": "https://news.va.gov/151777/va-completes-major-data-upgrade-federal-ehr/",
+   "d": "2026-12-16T21:30:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
+   ],
+   "feed": "Department statements"
+  },
   {
    "id": "st:https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/united-states-calls-more-member-driven-world-trade-organization-achieve-meaningful-reform-and-secure",
    "kind": "Statement",
@@ -259,6 +292,36 @@
     "mullin"
    ],
    "feed": "Department actions"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/former-army-soldier-sentenced-15-years-prison-child-exploitation-crimes",
+   "kind": "Statement",
+   "n": "",
+   "t": "Former Army Soldier Sentenced to 15 Years in Prison for Child Exploitation Crimes",
+   "u": "https://www.justice.gov/opa/pr/former-army-soldier-sentenced-15-years-prison-child-exploitation-crimes",
+   "d": "2026-12-16T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/cuban-national-sentenced-international-alien-smuggling-and-money-laundering-conspiracy",
+   "kind": "Statement",
+   "n": "",
+   "t": "Cuban National Sentenced for International Alien Smuggling and Money Laundering Conspiracy",
+   "u": "https://www.justice.gov/opa/pr/cuban-national-sentenced-international-alien-smuggling-and-money-laundering-conspiracy",
+   "d": "2026-12-16T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
   },
   {
    "id": "st:https://www.justice.gov/opa/pr/licensed-psychotherapist-pleads-guilty-making-false-statements-connection-medicaid-fraud",
@@ -780,36 +843,6 @@
    "feed": "Department statements"
   },
   {
-   "id": "st:https://www.justice.gov/opa/pr/extradited-nigerian-national-sentenced-money-laundering-connection-sextortion-and-other",
-   "kind": "Statement",
-   "n": "",
-   "t": "Extradited Nigerian National Sentenced for Money Laundering in Connection with Sextortion and Other Fraud Schemes",
-   "u": "https://www.justice.gov/opa/pr/extradited-nigerian-national-sentenced-money-laundering-connection-sextortion-and-other",
-   "d": "2026-12-15T12:00:00Z",
-   "src": "Attorney General (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "blanche"
-   ],
-   "feed": "Department statements"
-  },
-  {
-   "id": "st:https://www.justice.gov/opa/pr/former-goldman-sachs-banker-sentenced-scheme-bribe-ghanaian-officials",
-   "kind": "Statement",
-   "n": "",
-   "t": "Former Goldman Sachs Banker Sentenced in Scheme to Bribe Ghanaian Officials",
-   "u": "https://www.justice.gov/opa/pr/former-goldman-sachs-banker-sentenced-scheme-bribe-ghanaian-officials",
-   "d": "2026-12-15T12:00:00Z",
-   "src": "Attorney General (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "blanche"
-   ],
-   "feed": "Department statements"
-  },
-  {
    "id": "st:https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-issues-statement-us-india-bilateral-trade-agreement",
    "kind": "Statement",
    "n": "",
@@ -1149,21 +1182,6 @@
    "src": "The White House",
    "note": "",
    "feed": "Bills, summits and agreements"
-  },
-  {
-   "id": "st:https://news.va.gov/151722/va-health-connect-nurse-virtual-visit-call/",
-   "kind": "Statement",
-   "n": "",
-   "t": "VA Health Connect puts nurse and a virtual visit a phone call away, 24/7",
-   "u": "https://news.va.gov/151722/va-health-connect-nurse-virtual-visit-call/",
-   "d": "2026-12-13T21:30:00Z",
-   "src": "Secretary of Veterans Affairs (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "collins"
-   ],
-   "feed": "Department statements"
   },
   {
    "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
@@ -2243,21 +2261,6 @@
    "feed": "Department actions"
   },
   {
-   "id": "st:https://www.war.gov/News/Releases/Release/Article/4671741/deputy-secretary-of-war-stephen-a-feinberg-releases-economic-analysis-report-on/",
-   "kind": "Statement",
-   "n": "",
-   "t": "Deputy Secretary of War Stephen A. Feinberg Releases Economic Analysis Report on President Trump's FY27 Budget Request",
-   "u": "https://www.war.gov/News/Releases/Release/Article/4671741/deputy-secretary-of-war-stephen-a-feinberg-releases-economic-analysis-report-on/",
-   "d": "2026-12-08T21:49:00Z",
-   "src": "Secretary of Defense (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "hegseth"
-   ],
-   "feed": "Department statements"
-  },
-  {
    "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-brings-hope-and-comfort-to-children-and-their-families-at-childrens-national-hospital/",
    "kind": "Statement",
    "n": "",
@@ -3237,6 +3240,15 @@
   }
  ],
  "events": [
+  {
+   "id": "auto:religious-affairs-convenes-inaugural-summit",
+   "name": "Religious Affairs Convenes Inaugural Summit",
+   "where": "",
+   "start": "2026-12-16",
+   "end": "",
+   "n": 1,
+   "last": "2026-12-16T21:32:00Z"
+  },
   {
    "id": "g20-2026",
    "name": "G20 Leaders' Summit",
