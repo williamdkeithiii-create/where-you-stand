@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:15:47Z",
+ "updated": "2026-12-16T20:07:22Z",
  "president": "donald-trump",
  "feeds": {
   "Federal Register": "ok",
@@ -231,6 +231,36 @@
    "feed": "Department actions"
   },
   {
+   "id": "st:https://www.justice.gov/opa/pr/macdill-air-force-base-bomber-arrested",
+   "kind": "Statement",
+   "n": "",
+   "t": "MacDill Air Force Base Bomber Arrested",
+   "u": "https://www.justice.gov/opa/pr/macdill-air-force-base-bomber-arrested",
+   "d": "2026-12-16T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/3-illegal-alien-ms-13-members-sentenced-life-prison-murder-spree-across-california-and",
+   "kind": "Statement",
+   "n": "",
+   "t": "3 Illegal Alien MS-13 Members Sentenced to Life in Prison for Murder Spree Across California and Nevada Following Homeland Security Task Force Investigation",
+   "u": "https://www.justice.gov/opa/pr/3-illegal-alien-ms-13-members-sentenced-life-prison-murder-spree-across-california-and",
+   "d": "2026-12-16T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
+  },
+  {
    "id": "st:https://www.justice.gov/opa/pr/indian-national-charged-smuggling-5-aliens-across-northern-border-united-states",
    "kind": "Statement",
    "n": "",
@@ -341,6 +371,21 @@
    "side": "said",
    "who": [
     "collins"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.war.gov/News/Releases/Release/Article/4678371/department-of-war-releases-new-mypay-mobile-app-for-all-military-retirees-annui/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Department of War Releases New Mypay Mobile App for all Military, Retirees, Annuitants and Civilian Personnel",
+   "u": "https://www.war.gov/News/Releases/Release/Article/4678371/department-of-war-releases-new-mypay-mobile-app-for-all-military-retirees-annui/",
+   "d": "2026-12-15T18:32:36Z",
+   "src": "Secretary of Defense (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "hegseth"
    ],
    "feed": "Department statements"
   },
@@ -1045,36 +1090,6 @@
    "head_related": [
     "wright:2"
    ]
-  },
-  {
-   "id": "st:https://www.justice.gov/opa/pr/four-defendants-sentenced-total-143-months-prison-and-102m-restitution-roles-feeding-our",
-   "kind": "Statement",
-   "n": "",
-   "t": "Four Defendants Sentenced to Total of 143 Months in Prison and $10.2M in Restitution for Roles in Feeding Our Future Fraud Scheme",
-   "u": "https://www.justice.gov/opa/pr/four-defendants-sentenced-total-143-months-prison-and-102m-restitution-roles-feeding-our",
-   "d": "2026-12-14T12:00:00Z",
-   "src": "Attorney General (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "blanche"
-   ],
-   "feed": "Department statements"
-  },
-  {
-   "id": "st:https://www.justice.gov/opa/pr/5-cochran-crips-gang-members-indicted-racketeering-conspiracy-and-7-murders",
-   "kind": "Statement",
-   "n": "",
-   "t": "5 Cochran Crips Gang Members Indicted for Racketeering Conspiracy and 7 Murders",
-   "u": "https://www.justice.gov/opa/pr/5-cochran-crips-gang-members-indicted-racketeering-conspiracy-and-7-murders",
-   "d": "2026-12-14T12:00:00Z",
-   "src": "Attorney General (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "blanche"
-   ],
-   "feed": "Department statements"
   },
   {
    "id": "w:governo-33288",
@@ -3219,18 +3234,6 @@
    "src": "The White House",
    "note": "",
    "feed": "Bills, summits and agreements"
-  },
-  {
-   "id": "fr:2026-24615",
-   "kind": "Notice",
-   "n": "",
-   "t": "Continuation of the National Emergency With Respect to the Global Illicit Drug Trade",
-   "u": "https://www.federalregister.gov/documents/2026/12/03/2026-24615/continuation-of-the-national-emergency-with-respect-to-the-global-illicit-drug-trade",
-   "d": "2026-11-30T12:00:00Z",
-   "src": "Federal Register",
-   "note": "Published 2026-12-03",
-   "feed": "Federal Register",
-   "side": "done"
   }
  ],
  "events": [

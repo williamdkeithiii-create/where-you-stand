@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:15:47Z",
+ "updated": "2026-12-16T20:07:22Z",
  "since": "2026-11-17T12:43:27Z",
  "items": [
   {
@@ -192,6 +192,32 @@
    ]
   },
   {
+   "id": "st:https://www.justice.gov/opa/pr/macdill-air-force-base-bomber-arrested",
+   "t": "MacDill Air Force Base Bomber Arrested",
+   "u": "https://www.justice.gov/opa/pr/macdill-air-force-base-bomber-arrested",
+   "d": "2026-12-16T12:00:00Z",
+   "kind": "Statement",
+   "side": "said",
+   "src": "Attorney General (official site)",
+   "feed": "Department statements",
+   "who": [
+    "blanche"
+   ]
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/3-illegal-alien-ms-13-members-sentenced-life-prison-murder-spree-across-california-and",
+   "t": "3 Illegal Alien MS-13 Members Sentenced to Life in Prison for Murder Spree Across California and Nevada Following Homeland Security Task Force Investigation",
+   "u": "https://www.justice.gov/opa/pr/3-illegal-alien-ms-13-members-sentenced-life-prison-murder-spree-across-california-and",
+   "d": "2026-12-16T12:00:00Z",
+   "kind": "Statement",
+   "side": "said",
+   "src": "Attorney General (official site)",
+   "feed": "Department statements",
+   "who": [
+    "blanche"
+   ]
+  },
+  {
    "id": "st:https://www.justice.gov/opa/pr/indian-national-charged-smuggling-5-aliens-across-northern-border-united-states",
    "t": "Indian National Charged with Smuggling 5 Aliens Across Northern Border into United States",
    "u": "https://www.justice.gov/opa/pr/indian-national-charged-smuggling-5-aliens-across-northern-border-united-states",
@@ -287,6 +313,19 @@
    "feed": "Department statements",
    "who": [
     "collins"
+   ]
+  },
+  {
+   "id": "st:https://www.war.gov/News/Releases/Release/Article/4678371/department-of-war-releases-new-mypay-mobile-app-for-all-military-retirees-annui/",
+   "t": "Department of War Releases New Mypay Mobile App for all Military, Retirees, Annuitants and Civilian Personnel",
+   "u": "https://www.war.gov/News/Releases/Release/Article/4678371/department-of-war-releases-new-mypay-mobile-app-for-all-military-retirees-annui/",
+   "d": "2026-12-15T18:32:36Z",
+   "kind": "Statement",
+   "side": "said",
+   "src": "Secretary of Defense (official site)",
+   "feed": "Department statements",
+   "who": [
+    "hegseth"
    ]
   },
   {
@@ -898,6 +937,21 @@
    ]
   },
   {
+   "id": "w:governo-33288",
+   "t": "Italy's Prime Minister Giorgia Meloni: address at the first G20 plenary session in Miami",
+   "u": "https://www.governo.it/en/articolo/president-meloni-s-address-first-g20-plenary-session-miami/33288",
+   "d": "2026-12-14T12:00:00Z",
+   "kind": "World leader speech",
+   "side": "said",
+   "src": "Government of Italy",
+   "feed": "World leaders at summits",
+   "event": [
+    "g20-2026"
+   ],
+   "foreign": true,
+   "country": "Italy"
+  },
+  {
    "id": "st:https://www.justice.gov/opa/pr/four-defendants-sentenced-total-143-months-prison-and-102m-restitution-roles-feeding-our",
    "t": "Four Defendants Sentenced to Total of 143 Months in Prison and $10.2M in Restitution for Roles in Feeding Our Future Fraud Scheme",
    "u": "https://www.justice.gov/opa/pr/four-defendants-sentenced-total-143-months-prison-and-102m-restitution-roles-feeding-our",
@@ -922,21 +976,6 @@
    "who": [
     "blanche"
    ]
-  },
-  {
-   "id": "w:governo-33288",
-   "t": "Italy's Prime Minister Giorgia Meloni: address at the first G20 plenary session in Miami",
-   "u": "https://www.governo.it/en/articolo/president-meloni-s-address-first-g20-plenary-session-miami/33288",
-   "d": "2026-12-14T12:00:00Z",
-   "kind": "World leader speech",
-   "side": "said",
-   "src": "Government of Italy",
-   "feed": "World leaders at summits",
-   "event": [
-    "g20-2026"
-   ],
-   "foreign": true,
-   "country": "Italy"
   },
   {
    "id": "st:https://www.justice.gov/opa/pr/dual-us-and-russian-citizen-indicted-conspiring-violate-sanctions",
