@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-09T09:33Z",
+ "checked": "2026-12-16T04:23Z",
  "links": 78,
- "links_ok": 68,
- "links_blocked_robots": 10,
+ "links_ok": 70,
+ "links_blocked_robots": 8,
  "phones": 13,
  "phones_ok": 13,
  "bad_links": [],
@@ -21,19 +21,11 @@
    "status": 403
   },
   {
-   "u": "https://doc.alaska.gov/",
-   "status": 403
-  },
-  {
-   "u": "https://doc.sd.gov/",
-   "status": 403
-  },
-  {
    "u": "https://vote.gov/register/",
    "status": 403
   },
   {
-   "u": "https://www.mass.gov/orgs/massachusetts-department-of-correction",
+   "u": "https://www.tn.gov/correction.html",
    "status": 403
   },
   {
