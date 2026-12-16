@@ -1,16 +1,28 @@
 {
- "updated": "2026-12-16T12:07:33Z",
+ "updated": "2026-12-16T13:07:55Z",
  "president": "donald-trump",
  "feeds": {
   "Federal Register": "ok",
   "White House actions": "ok",
   "Bills, summits and agreements": "ok",
-  "Senate confirmations": "ok",
+  "Senate confirmations": "kept last good items (HTTPError)",
   "Department actions": "ok",
   "Department statements": "ok",
   "World leaders at summits": "ok"
  },
  "items": [
+  {
+   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-secures-historic-legislative-victory-as-fostering-the-future-act-becomes-federal-law/",
+   "kind": "Statement",
+   "n": "",
+   "t": "First Lady Melania Trump Secures Historic Legislative Victory as Fostering the Future Act Becomes Federal Law",
+   "u": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-secures-historic-legislative-victory-as-fostering-the-future-act-becomes-federal-law/",
+   "side": "said",
+   "d": "2026-12-16T12:12:03Z",
+   "src": "The White House",
+   "note": "",
+   "feed": "Bills, summits and agreements"
+  },
   {
    "id": "fr:2026-25681",
    "kind": "Memorandum",
@@ -3213,18 +3225,6 @@
    "src": "The White House",
    "note": "",
    "feed": "Bills, summits and agreements"
-  },
-  {
-   "id": "fr:2026-24500",
-   "kind": "Proclamation",
-   "n": "11083",
-   "t": "Thanksgiving Day, 2026",
-   "u": "https://www.federalregister.gov/documents/2026/12/02/2026-24500/thanksgiving-day-2026",
-   "d": "2026-11-24T12:00:00Z",
-   "src": "Federal Register",
-   "note": "Published 2026-12-02",
-   "feed": "Federal Register",
-   "side": "done"
   }
  ],
  "events": [

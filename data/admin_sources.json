@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-16T12:07:33Z",
+ "checked": "2026-12-16T13:07:55Z",
  "counts": {
   "working": 12,
-  "blocked": 4,
-  "not reachable": 11
+  "blocked": 5,
+  "not reachable": 10
  },
  "sources": [
   {
@@ -44,8 +44,8 @@
    "name": "U.S. Senate confirmations",
    "kind": "done",
    "u": "https://www.senate.gov/legislative/LIS/nominations/NomCivilianConfirmed.xml",
-   "status": "not reachable",
-   "why": "HTTP 200, no feed items",
+   "status": "blocked",
+   "why": "HTTP 403, bot check page",
    "feed": "",
    "tried": [
     "https://www.senate.gov/legislative/LIS/nominations/NomCivilianConfirmed.xml"
@@ -344,7 +344,7 @@
    "u": "https://www.epa.gov/",
    "who": "zeldin",
    "status": "not reachable",
-   "why": "HTTP 202, no feed items",
+   "why": "HTTP 405, no feed items",
    "feed": "",
    "tried": [
     "https://www.epa.gov/newsreleases/search/rss"
