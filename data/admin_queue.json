@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T23:08:04Z",
+ "updated": "2026-12-16T00:07:13Z",
  "people": 659,
  "feeds": {
   "https://www.cbsnews.com/latest/rss/face-the-nation": "ok",
@@ -10,6 +10,20 @@
   "https://www.whitehouse.gov/releases/feed/": "ok"
  },
  "items": [
+  {
+   "id": "iv:https://www.cbsnews.com/live-updates/trump-g20-press-conference-miami/",
+   "t": "Trump says he thinks Putin wants to make a deal, but not Zelenskyy",
+   "u": "https://www.cbsnews.com/live-updates/trump-g20-press-conference-miami/",
+   "d": "2026-12-15T23:36:33Z",
+   "outlet": "CBS News",
+   "who": [
+    "Donald J. Trump"
+   ],
+   "office": [
+    "President"
+   ],
+   "status": "to be checked"
+  },
   {
    "id": "iv:https://www.nbcnews.com/now/video/trump-says-his-relationship-with-putin-is-a-positive-for-geopolitics-275332165836",
    "t": "Trump says his relationship with Putin is a 'positive' for geopolitics",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T23:08:04Z",
+ "updated": "2026-12-16T00:07:13Z",
  "since": "2026-11-17T12:43:27Z",
  "items": [
   {
@@ -306,6 +306,19 @@
    "feed": "Department actions",
    "who": [
     "kennedy"
+   ]
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/ohio-missionary-sentenced-33-years-prison-sexually-abusing-children-haiti",
+   "t": "Ohio Missionary Sentenced to 33 Years in Prison for Sexually Abusing Children in Haiti",
+   "u": "https://www.justice.gov/opa/pr/ohio-missionary-sentenced-33-years-prison-sexually-abusing-children-haiti",
+   "d": "2026-12-15T12:00:00Z",
+   "kind": "Statement",
+   "side": "said",
+   "src": "Attorney General (official site)",
+   "feed": "Department statements",
+   "who": [
+    "blanche"
    ]
   },
   {
@@ -722,19 +735,6 @@
    ]
   },
   {
-   "id": "st:https://www.justice.gov/opa/pr/fugitive-physician-extradited-spain-serve-sentence-medicare-fraud-scheme",
-   "t": "Fugitive Physician Extradited from Spain to Serve Sentence for Medicare Fraud Scheme",
-   "u": "https://www.justice.gov/opa/pr/fugitive-physician-extradited-spain-serve-sentence-medicare-fraud-scheme",
-   "d": "2026-12-14T12:00:00Z",
-   "kind": "Statement",
-   "side": "said",
-   "src": "Attorney General (official site)",
-   "feed": "Department statements",
-   "who": [
-    "blanche"
-   ]
-  },
-  {
    "id": "w:governo-33288",
    "t": "Italy's Prime Minister Giorgia Meloni: address at the first G20 plenary session in Miami",
    "u": "https://www.governo.it/en/articolo/president-meloni-s-address-first-g20-plenary-session-miami/33288",
@@ -748,6 +748,19 @@
    ],
    "foreign": true,
    "country": "Italy"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/fugitive-physician-extradited-spain-serve-sentence-medicare-fraud-scheme",
+   "t": "Fugitive Physician Extradited from Spain to Serve Sentence for Medicare Fraud Scheme",
+   "u": "https://www.justice.gov/opa/pr/fugitive-physician-extradited-spain-serve-sentence-medicare-fraud-scheme",
+   "d": "2026-12-14T12:00:00Z",
+   "kind": "Statement",
+   "side": "said",
+   "src": "Attorney General (official site)",
+   "feed": "Department statements",
+   "who": [
+    "blanche"
+   ]
   },
   {
    "id": "st:https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks",

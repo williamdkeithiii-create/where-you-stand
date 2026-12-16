@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T23:08:04Z",
+ "updated": "2026-12-16T00:07:13Z",
  "president": "donald-trump",
  "feeds": {
   "Federal Register": "ok",
@@ -364,6 +364,21 @@
     "kennedy"
    ],
    "feed": "Department actions"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/ohio-missionary-sentenced-33-years-prison-sexually-abusing-children-haiti",
+   "kind": "Statement",
+   "n": "",
+   "t": "Ohio Missionary Sentenced to 33 Years in Prison for Sexually Abusing Children in Haiti",
+   "u": "https://www.justice.gov/opa/pr/ohio-missionary-sentenced-33-years-prison-sexually-abusing-children-haiti",
+   "d": "2026-12-15T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
   },
   {
    "id": "st:https://www.justice.gov/opa/pr/justice-department-seeks-shut-down-louisiana-based-return-preparer",
@@ -833,21 +848,6 @@
    "n": "",
    "t": "Texas Promoter and Texas Return Preparer Plead Guilty to Operating an Illegal Tax Shelter",
    "u": "https://www.justice.gov/opa/pr/texas-promoter-and-texas-return-preparer-plead-guilty-operating-illegal-tax-shelter",
-   "d": "2026-12-14T12:00:00Z",
-   "src": "Attorney General (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "blanche"
-   ],
-   "feed": "Department statements"
-  },
-  {
-   "id": "st:https://www.justice.gov/opa/pr/fugitive-physician-extradited-spain-serve-sentence-medicare-fraud-scheme",
-   "kind": "Statement",
-   "n": "",
-   "t": "Fugitive Physician Extradited from Spain to Serve Sentence for Medicare Fraud Scheme",
-   "u": "https://www.justice.gov/opa/pr/fugitive-physician-extradited-spain-serve-sentence-medicare-fraud-scheme",
    "d": "2026-12-14T12:00:00Z",
    "src": "Attorney General (official site)",
    "note": "",
