@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:09:33Z",
+ "updated": "2026-12-16T19:15:47Z",
  "president": "donald-trump",
  "feeds": {
   "Federal Register": "ok",
@@ -53,6 +53,21 @@
    "side": "said",
    "who": [
     "collins"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.energy.gov/articles/energy-department-announces-43-billion-loan-fervo-energy-worlds-largest-enhanced",
+   "kind": "Statement",
+   "n": "",
+   "t": "Energy Department Announces $4.3 Billion Loan to Fervo Energy for the World’s Largest Enhanced Geothermal Project",
+   "u": "https://www.energy.gov/articles/energy-department-announces-43-billion-loan-fervo-energy-worlds-largest-enhanced",
+   "d": "2026-12-16T14:02:29Z",
+   "src": "Secretary of Energy (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "wright"
    ],
    "feed": "Department statements"
   },
@@ -3211,18 +3226,6 @@
    "n": "",
    "t": "Continuation of the National Emergency With Respect to the Global Illicit Drug Trade",
    "u": "https://www.federalregister.gov/documents/2026/12/03/2026-24615/continuation-of-the-national-emergency-with-respect-to-the-global-illicit-drug-trade",
-   "d": "2026-11-30T12:00:00Z",
-   "src": "Federal Register",
-   "note": "Published 2026-12-03",
-   "feed": "Federal Register",
-   "side": "done"
-  },
-  {
-   "id": "fr:2026-24614",
-   "kind": "Notice",
-   "n": "",
-   "t": "Continuation of the National Emergency With Respect to Serious Human Rights Abuse and Corruption",
-   "u": "https://www.federalregister.gov/documents/2026/12/03/2026-24614/continuation-of-the-national-emergency-with-respect-to-serious-human-rights-abuse-and-corruption",
    "d": "2026-11-30T12:00:00Z",
    "src": "Federal Register",
    "note": "Published 2026-12-03",
