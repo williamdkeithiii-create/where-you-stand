@@ -1,6 +1,6 @@
 {
  "_about": "Trending stories on Where You Stand. Same file for every visitor, in every ZIP. Each story shows what officials did and how each one voted, linked to the official record. Trending stories never count toward any grade. Hand-checked fields: t, d, place, facts, action, votes. scripts/trending_refresh.py adds the newest coverage, the ZIP list and the end date every hour, and refuses to save a file that fails its checks.",
- "updated": "2026-12-17T18:06Z",
+ "updated": "2026-12-17T18:29Z",
  "keep_days": 14,
  "stories": [
   {
@@ -80,6 +80,12 @@
    ],
    "news": [
     {
+     "t": "OC Supervisors Continue Removing John Wayne From Airport Name Amid Outcry",
+     "s": "Voice of OC",
+     "d": "2026-12-17T18:00Z",
+     "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcUFPOV9obzRCbEpHWXFWbHc2LVBVMmJVcXl5Y0JkWVlWZHRRM3RuNGE0ak5XS0l3QTVma0NkTWpMUHFMX1pGYnpha3BKbUQtc1RXckZWOGdUZWRxTHNfT2tYN0o4VHNjWmpYekJLVHBEcE1SSUFETVpkQVRmSnU5NjlxVlBUbklKNEprb19WX1VOWUFTZUczS3VSc3dUNXNfdk15VU10RQ?oc=5"
+    },
+    {
      "t": "New Push in John Wayne Airport Fight as Republicans Team Up To Keep Name",
      "s": "Newsweek",
      "d": "2026-12-16T10:00Z",
@@ -96,12 +102,6 @@
      "s": "NBC Los Angeles",
      "d": "2026-12-16T01:21Z",
      "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQc3NFYVljMjlhbmQ0UllVQS1aMjNoZHhYN3ozN252Z0lIN2lWbnQtZ2NMc2Zwd3dqbkYtTUlKSmMzRUtiOHF2ei1jYmFEemx6VldNNTE4M043WU0tZ1c1MzFVVHBuMEdoMEFvbDZ6YWhfX3NQZU1NdzEzZjRoZGkxaWxENHIxUXBjZ1hrQnlfamczdU84MUlmWjRqN3c0Rm5fcnhXc213?oc=5"
-    },
-    {
-     "t": "Orange County Airport name change moves forward despite John Wayne protest",
-     "s": "Los Angeles Times",
-     "d": "2026-12-15T23:49Z",
-     "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSFhIcW5mRUE5cGpoaXdTYndmclJRenhqTUNBSkIzMzNQLXJUSXIxRDc0NFpFWFhKQmRLSmxfeC1Ea0dtNDJJVFMzU0hwbE96U2hRY0JiODFKZ282enpvMUtmSWhuZnJyVnp3OU45alVWT0F1Q1hCNWlDa3NrVGdqQ1FfdlhBQ2ZFSnVBRk5INERCR2hSTW1wbzFn?oc=5"
     },
     {
      "t": "Orange County begins removing John Wayne signage as federal officials reject airport name change",
@@ -219,8 +219,8 @@
     "92886",
     "92887"
    ],
-   "last": "2026-12-16",
-   "until": "2026-12-30"
+   "last": "2026-12-17",
+   "until": "2026-12-31"
   }
  ]
 }

@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-17T18:07:19Z",
+ "checked": "2026-12-17T18:29:50Z",
  "counts": {
-  "working": 11,
+  "working": 12,
   "blocked": 5,
-  "not reachable": 11
+  "not reachable": 10
  },
  "sources": [
   {
@@ -44,8 +44,8 @@
    "name": "U.S. Senate confirmations",
    "kind": "done",
    "u": "https://www.senate.gov/legislative/LIS/nominations/NomCivilianConfirmed.xml",
-   "status": "not reachable",
-   "why": "HTTP 200, no feed items",
+   "status": "blocked",
+   "why": "HTTP 403, bot check page",
    "feed": "",
    "tried": [
     "https://www.senate.gov/legislative/LIS/nominations/NomCivilianConfirmed.xml"
@@ -264,9 +264,9 @@
    "kind": "said",
    "u": "https://www.usda.gov/",
    "who": "rollins",
-   "status": "blocked",
-   "why": "HTTP 403, bot check page",
-   "feed": "",
+   "status": "working",
+   "why": "10 items",
+   "feed": "https://www.usda.gov/rss/latest-releases.xml",
    "tried": [
     "https://www.usda.gov/rss/latest-releases.xml"
    ]
