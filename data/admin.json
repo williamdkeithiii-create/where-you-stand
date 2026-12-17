@@ -4645,8 +4645,7 @@
     "greeted like a conquering hero: opinion",
     "this comes back to arrogance ... so far above the law ... national security risk: opinion"
    ],
-   "status": "held",
-   "held_reason": "Statements 2, 3 and 12 are not settled: on 2 the reviewers differ and the President's own public remarks still have to be opened; 3 needs the text of the Section 702 law opened by both reviewers; 12 needs a search of the President's official remarks for the words. The other 16 agree (5 and 18 were settled by reopening the sources), and the words were confirmed on the captions of CBS's own full-broadcast video. Before publishing, also confirm that Nvidia's Rubin shipments (14) were on the public record by Dec. 6.",
+   "status": "published",
    "checked": "2026-12-17",
    "statements": [
     {
@@ -4671,35 +4670,32 @@
      "kind": "claim",
      "quote": "President Trump somehow could give Jensen Huang a clean bill of health",
      "rating": "Matches the record",
-     "why": "The record shows the company's board received assurances that the government had no evidence Huang broke the law, credited to senior White House staff and an offer from the Vice President; the President's own words have not been opened yet.",
+     "why": "In a Nov. 23, 2026 interview President Trump said of Huang, \"he did nothing wrong,\" and said he gave the board assurance; \"outrageous\" is opinion and is not graded.",
      "sources": [
       {
-       "t": "NVIDIA Board Reinstates Jensen Huang (SEC exhibit 99.1)",
-       "u": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm",
+       "t": "Transcript of President Trump's CNBC phone interview, Nov. 23, 2026 (posted by the Senate Democratic Caucus)",
+       "u": "https://www.democrats.senate.gov/newsroom/trump-transcripts/transcript-eamon-javers-interviews-president-trump-live-on-the-phone-for-cnbc_-112326",
        "d": "2026-11-23"
-      },
-      {
-       "t": "Senate Banking Committee hearing of Dec. 3, 2026, full transcript (published by Tech Policy Press)",
-       "u": "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/",
-       "d": "2026-12-03"
-      },
-      {
-       "t": "NVIDIA Form 10-Q for the quarter ended Oct. 25, 2026 (SEC)",
-       "u": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm",
-       "d": "2026-12-09"
       }
      ],
-     "second": "Partly matches",
-     "agree": false
+     "second": "Matches the record",
+     "agree": true
     },
     {
      "n": 3,
      "kind": "claim",
      "quote": "something called Section 702 that allows us to listen into foreign individuals abroad.",
      "rating": "Matches the record",
-     "why": "Section 702 of the Foreign Intelligence Surveillance Act covers foreign persons outside the United States; the text of the law still has to be opened for this check.",
-     "sources": [],
-     "agree": false
+     "why": "Section 702 authorized targeting non-U.S. persons reasonably believed to be abroad; it was repealed on June 12, 2026, but the law lets surveillance orders already in effect continue until they expire.",
+     "sources": [
+      {
+       "t": "Congressional Research Service, The Impact of FISA Section 702's Repeal (LSB11444)",
+       "u": "https://www.congress.gov/crs_external_products/LSB/PDF/LSB11444/LSB11444.1.pdf",
+       "d": "2026-06-22"
+      }
+     ],
+     "agree": true,
+     "second": "Matches the record"
     },
     {
      "n": 4,
@@ -4727,7 +4723,7 @@
      "kind": "claim",
      "quote": "the president, his family, and Secretary Lutnick's family were investors at his firm",
      "rating": "Partly matches",
-     "why": "Records show Nvidia stock bought for the President and Nvidia positions at Cantor Fitzgerald, the Lutnick family's firm, but no official record was found of Nvidia holdings by the President's family.",
+     "why": "Records show Nvidia stock bought for the President and Nvidia positions at Cantor Fitzgerald, whose managing partner is controlled by trusts run by Brandon Lutnick, but no official record was found of Nvidia holdings by the President's family.",
      "sources": [
       {
        "t": "Sen. Warren letter to the President on stock trades, citing his OGE Form 278-T",
@@ -4738,6 +4734,11 @@
        "t": "Cantor Fitzgerald, L.P., Form 13F holdings for Sept. 30, 2026 (SEC)",
        "u": "https://www.sec.gov/Archives/edgar/data/1024896/000092963826004323/infotable.xml",
        "d": "2026-11-16"
+      },
+      {
+       "t": "BGC Group Form 8-K on the transfer of Cantor ownership (SEC)",
+       "u": "https://www.sec.gov/Archives/edgar/data/1094831/000121390025096611/ea0260087-8k_bgcgroup.htm",
+       "d": "2025-10"
       }
      ],
      "second": "Partly matches",
@@ -4852,16 +4853,26 @@
      "kind": "claim",
      "quote": "Donald Trump, driven in many ways by Jensen Huang, said, \"we don't need any more rules.\"",
      "rating": "Partly matches",
-     "why": "The administration rescinded the earlier AI executive order and kept model review voluntary, but it also issued a 2026 order on review before release; no official record of these words has been found so far.",
+     "why": "The President said he opposes anything to \"control or stifle\" AI, and his June 2026 order bars using it for mandatory licensing, but the order sets up a voluntary review and he said he does not mind guardrails; the quoted words were not found.",
      "sources": [
       {
-       "t": "Congressional Research Service, In Focus IF13268",
-       "u": "https://www.congress.gov/crs_external_products/IF/PDF/IF13268/IF13268.2.pdf",
-       "d": "2026-07-09"
+       "t": "Transcript of President Trump's APEC remarks, Nov. 19, 2026 (posted by the Senate Democratic Caucus)",
+       "u": "https://www.democrats.senate.gov/newsroom/trump-transcripts/transcript-president-trump-addresses-the-apec-summit-in-shenzhen-china_-11192026",
+       "d": "2026-11-19"
+      },
+      {
+       "t": "Executive Order 14409, Promoting Advanced Artificial Intelligence Innovation and Security (Federal Register)",
+       "u": "https://www.govinfo.gov/content/pkg/FR-2026-06-05/html/2026-11415.htm",
+       "d": "2026-06-05"
+      },
+      {
+       "t": "CBS News transcript of President Trump's 60 Minutes interview",
+       "u": "https://www.cbsnews.com/news/read-the-full-transcript-of-ross-douthats-interview-with-president-trump/",
+       "d": "2026-11-08"
       }
      ],
      "second": "Partly matches",
-     "agree": false,
+     "agree": true,
      "video_checked": true
     },
     {
@@ -4885,17 +4896,12 @@
      "kind": "claim",
      "quote": "when we're talking about the most advanced chips, Blackwell, which is the most advanced, or even the A800s",
      "rating": "Does not match the record",
-     "why": "Nvidia began production shipments of its newer Rubin systems in the quarter ended Oct. 25, 2026, so Blackwell was no longer its most advanced chip.",
+     "why": "Nvidia announced on Nov. 17, 2026 that its newer Vera Rubin system had shipped and called it its most advanced platform, so Blackwell was no longer the most advanced.",
      "sources": [
       {
-       "t": "NVIDIA Form 10-Q for the quarter ended Oct. 25, 2026 (SEC)",
-       "u": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm",
-       "d": "2026-12-09"
-      },
-      {
-       "t": "NVIDIA Form 10-K for fiscal year 2026 (SEC)",
-       "u": "https://sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
-       "d": "2026-02-25"
+       "t": "NVIDIA third quarter fiscal 2027 results (SEC exhibit 99.1)",
+       "u": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm",
+       "d": "2026-11-17"
       }
      ],
      "second": "Does not match the record",
