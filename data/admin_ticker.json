@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:07:20Z",
+ "updated": "2026-12-17T01:16:20Z",
  "president": "donald-trump",
  "feeds": {
   "Federal Register": "ok",
@@ -11,6 +11,24 @@
   "World leaders at summits": "ok"
  },
  "items": [
+  {
+   "id": "st:https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/president-trump-delivers-lasting-wins-american-farmers-workers-and-businesses-g20-leaders-summit",
+   "kind": "Statement",
+   "n": "",
+   "t": "President Trump Delivers Lasting Wins for American Farmers, Workers, and Businesses at the G20 Leaders’ Summit",
+   "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/president-trump-delivers-lasting-wins-american-farmers-workers-and-businesses-g20-leaders-summit",
+   "d": "2026-12-17T00:11:44Z",
+   "src": "U.S. Trade Representative (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "greer"
+   ],
+   "feed": "Department statements",
+   "event": [
+    "g20-2026"
+   ]
+  },
   {
    "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-framework-for-united-states-colombia-agreement-on-reciprocal-trade/",
    "kind": "Joint statement",
@@ -2565,21 +2583,6 @@
    "feed": "Department statements"
   },
   {
-   "id": "st:https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/road-massachusetts-ambassador-greer-tours-robotic-innovation-and-manufacturing-hubs-and-speaks",
-   "kind": "Statement",
-   "n": "",
-   "t": "On the Road in Massachusetts: Ambassador Greer Tours Robotic Innovation and Manufacturing Hubs and Speaks with Students and Faculty in Cambridge",
-   "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/road-massachusetts-ambassador-greer-tours-robotic-innovation-and-manufacturing-hubs-and-speaks",
-   "d": "2026-12-07T15:30:20Z",
-   "src": "U.S. Trade Representative (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "greer"
-   ],
-   "feed": "Department statements"
-  },
-  {
    "id": "fra:2026-24804",
    "kind": "Final rule",
    "n": "",
@@ -3257,6 +3260,15 @@
  ],
  "events": [
   {
+   "id": "g20-2026",
+   "name": "G20 Leaders' Summit",
+   "where": "Miami",
+   "start": "2026-12-14",
+   "end": "2026-12-15",
+   "n": 3,
+   "last": "2026-12-17T00:11:44Z"
+  },
+  {
    "id": "auto:religious-affairs-convenes-inaugural-summit",
    "name": "Religious Affairs Convenes Inaugural Summit",
    "where": "",
@@ -3264,15 +3276,6 @@
    "end": "",
    "n": 1,
    "last": "2026-12-16T21:32:00Z"
-  },
-  {
-   "id": "g20-2026",
-   "name": "G20 Leaders' Summit",
-   "where": "Miami",
-   "start": "2026-12-14",
-   "end": "2026-12-15",
-   "n": 2,
-   "last": "2026-12-15T20:07:44Z"
   }
  ],
  "new_administration": false
