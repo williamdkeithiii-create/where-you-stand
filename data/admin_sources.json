@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-17T22:07:47Z",
+ "checked": "2026-12-17T22:52:12Z",
  "counts": {
   "working": 11,
-  "blocked": 4,
-  "not reachable": 12
+  "blocked": 5,
+  "not reachable": 11
  },
  "sources": [
   {
@@ -130,12 +130,11 @@
    "kind": "said",
    "u": "https://news.va.gov/",
    "who": "collins",
-   "status": "not reachable",
-   "why": "HTTP 200, no feed items",
-   "feed": "",
+   "status": "working",
+   "why": "30 items",
+   "feed": "https://news.va.gov/feed/",
    "tried": [
-    "https://news.va.gov/feed/",
-    "https://www.va.gov/opa/pressrel/rss.xml"
+    "https://news.va.gov/feed/"
    ]
   },
   {
@@ -265,9 +264,9 @@
    "kind": "said",
    "u": "https://www.usda.gov/",
    "who": "rollins",
-   "status": "working",
-   "why": "10 items",
-   "feed": "https://www.usda.gov/rss/latest-releases.xml",
+   "status": "blocked",
+   "why": "HTTP 403, bot check page",
+   "feed": "",
    "tried": [
     "https://www.usda.gov/rss/latest-releases.xml"
    ]

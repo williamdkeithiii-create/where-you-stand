@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:07:47Z",
+ "updated": "2026-12-17T22:52:12Z",
  "people": 659,
  "feeds": {
   "https://www.cbsnews.com/latest/rss/face-the-nation": "ok",
@@ -23,6 +23,65 @@
    "note": "Full video on the outlet's own YouTube channel. Captions stop just before the sign-off; confirm the video runs to the end of the interview."
   },
   {
+   "id": "iv:https://www.cbsnews.com/news/howard-lutnick-alice-huang-indictment-todd-blanche/",
+   "t": "Lutnick says he expects Alice Huang indictment \"very soon\"",
+   "u": "https://www.cbsnews.com/news/howard-lutnick-alice-huang-indictment-todd-blanche/",
+   "d": "2026-12-17T19:42:53Z",
+   "outlet": "CBS News",
+   "who": [
+    "Howard Lutnick"
+   ],
+   "office": [
+    "Secretary of Commerce"
+   ],
+   "status": "to be checked"
+  },
+  {
+   "id": "iv:https://www.cbsnews.com/news/blanche-says-justice-department-will-challenge-new-epstein-files-bill-in-court/",
+   "t": "Blanche says DOJ will challenge new Epstein files law in court",
+   "u": "https://www.cbsnews.com/news/blanche-says-justice-department-will-challenge-new-epstein-files-bill-in-court/",
+   "d": "2026-12-17T19:02:30Z",
+   "outlet": "CBS News",
+   "who": [
+    "Todd Blanche"
+   ],
+   "office": [
+    "Attorney General"
+   ],
+   "status": "not a full interview",
+   "note": "News story (judged from its headline and link; not opened this run)."
+  },
+  {
+   "id": "iv:https://www.nbcnews.com/video/warren-says-lutnick-seems-incredibly-ignorant-about-his-agency-s-responsibilities-275460677573",
+   "t": "Warren says Lutnick seems 'incredibly ignorant' about his agency's responsibilities",
+   "u": "https://www.nbcnews.com/video/warren-says-lutnick-seems-incredibly-ignorant-about-his-agency-s-responsibilities-275460677573",
+   "d": "2026-12-17T18:45:32Z",
+   "outlet": "NBC News",
+   "who": [
+    "Howard Lutnick"
+   ],
+   "office": [
+    "Secretary of Commerce"
+   ],
+   "status": "not a full interview",
+   "note": "Short video about the Dec. 17 Senate hearing, not an interview with Lutnick (judged from its headline and link; not opened this run)."
+  },
+  {
+   "id": "iv:https://www.nbcnews.com/business/corporations/lutnick-says-alice-huang-indictment-coming-soon-charges-not-appear-imm-rcna615186",
+   "t": "Lutnick says Alice Huang indictment coming ‘very soon’ but charges do not appear imminent",
+   "u": "https://www.nbcnews.com/business/corporations/lutnick-says-alice-huang-indictment-coming-soon-charges-not-appear-imm-rcna615186",
+   "d": "2026-12-17T17:22:34Z",
+   "outlet": "NBC News",
+   "who": [
+    "Howard Lutnick"
+   ],
+   "office": [
+    "Secretary of Commerce"
+   ],
+   "status": "not a full interview",
+   "note": "News story about the Dec. 17 Senate hearing (judged from its headline and link; not opened this run)."
+  },
+  {
    "id": "iv:https://www.youtube.com/watch?v=6c0G_RZW5Dc",
    "t": "Alex Pretti Was Shot in the Heart & Back: Minnesota Prosecutor Details Killing by Border Agent",
    "u": "https://www.youtube.com/watch?v=6c0G_RZW5Dc",
@@ -33,6 +92,21 @@
    ],
    "status": "to be checked",
    "note": "Full video on the outlet's own YouTube channel. Opens with a reporter's segment; the interview follows."
+  },
+  {
+   "id": "iv:https://www.nbcnews.com/video/sen-warren-delivers-opening-statement-at-hearing-with-howard-lutnick-275437637773",
+   "t": "Warren tells Lutnick Congress will work to 'fix the damage you have caused'",
+   "u": "https://www.nbcnews.com/video/sen-warren-delivers-opening-statement-at-hearing-with-howard-lutnick-275437637773",
+   "d": "2026-12-17T14:20:17Z",
+   "outlet": "NBC News",
+   "who": [
+    "Howard Lutnick"
+   ],
+   "office": [
+    "Secretary of Commerce"
+   ],
+   "status": "not a full interview",
+   "note": "Hearing statement, not an interview (judged from its headline and link; not opened this run)."
   },
   {
    "id": "iv:https://www.youtube.com/watch?v=at8avByzUHo",
@@ -57,6 +131,21 @@
    ],
    "status": "to be checked",
    "note": "Full video on the outlet's own YouTube channel. Captions stop just before the sign-off; confirm the video runs to the end of the interview."
+  },
+  {
+   "id": "iv:https://abcnews.com/Politics/wireStory/trump-midst-lengthy-holiday-stay-florida-white-house-138967850",
+   "t": "Trump is in the midst of a lengthy holiday stay in Florida. The White House says it's no vacation",
+   "u": "https://abcnews.com/Politics/wireStory/trump-midst-lengthy-holiday-stay-florida-white-house-138967850",
+   "d": "2026-12-17T03:49:38Z",
+   "outlet": "ABC News",
+   "who": [
+    "Donald J. Trump"
+   ],
+   "office": [
+    "President"
+   ],
+   "status": "not a full interview",
+   "note": "Wire news story, not an interview."
   },
   {
    "id": "iv:https://www.youtube.com/watch?v=2YCixfTKEWE",
@@ -132,6 +221,38 @@
    "note": "Full video on the outlet's own YouTube channel"
   },
   {
+   "id": "iv:https://www.nbcnews.com/politics/congress/sen-jon-ossoff-says-coward-ron-desantis-must-answer-human-rights-abuse-rcna614987",
+   "t": "Sen. Jon Ossoff says ‘coward’ Ron DeSantis must answer for ‘human rights abuses’ at ‘Alligator Alcatraz’",
+   "u": "https://www.nbcnews.com/politics/congress/sen-jon-ossoff-says-coward-ron-desantis-must-answer-human-rights-abuse-rcna614987",
+   "d": "2026-12-16T18:55:05Z",
+   "outlet": "NBC News",
+   "who": [
+    "Jon Ossoff",
+    "Ron DeSantis"
+   ],
+   "office": [
+    "U.S. Senator, GA",
+    "Governor of Florida"
+   ],
+   "status": "not a full interview",
+   "note": "News story (judged from its headline and link; not opened this run), not a full interview transcript."
+  },
+  {
+   "id": "iv:https://www.foxnews.com/politics/china-says-trump-told-xi-us-willing-export-more-chips",
+   "t": "China says Trump told Xi US is 'willing to export more chips'",
+   "u": "https://www.foxnews.com/politics/china-says-trump-told-xi-us-willing-export-more-chips",
+   "d": "2026-12-16T15:22:37Z",
+   "outlet": "Fox News",
+   "who": [
+    "Donald J. Trump"
+   ],
+   "office": [
+    "President"
+   ],
+   "status": "not a full interview",
+   "note": "News story or short clip about his remarks (judged from its headline and link; not opened this run), not a full interview transcript."
+  },
+  {
    "id": "iv:https://www.youtube.com/watch?v=OJ0DGdLJzvI",
    "t": "Trump TOUTS relationship with Xi, soybean deal with China",
    "u": "https://www.youtube.com/watch?v=OJ0DGdLJzvI",
@@ -156,6 +277,51 @@
    "note": "Full video on the outlet's own YouTube channel. Confirm the outlet qualifies under the interview rule."
   },
   {
+   "id": "iv:https://www.cbsnews.com/video/trump-says-he-xi-talk-things-avoid-problems/",
+   "t": "Trump says he and Xi will \"talk about things in order to avoid problems\"",
+   "u": "https://www.cbsnews.com/video/trump-says-he-xi-talk-things-avoid-problems/",
+   "d": "2026-12-16T00:22:41Z",
+   "outlet": "CBS News",
+   "who": [
+    "Donald J. Trump"
+   ],
+   "office": [
+    "President"
+   ],
+   "status": "not a full interview",
+   "note": "News story or short clip about his remarks (judged from its headline and link; not opened this run), not a full interview transcript."
+  },
+  {
+   "id": "iv:https://www.cbsnews.com/live-updates/trump-g20-press-conference-miami/",
+   "t": "Trump says he thinks Putin wants to make a deal, but not Zelenskyy",
+   "u": "https://www.cbsnews.com/live-updates/trump-g20-press-conference-miami/",
+   "d": "2026-12-15T23:36:33Z",
+   "outlet": "CBS News",
+   "who": [
+    "Donald J. Trump"
+   ],
+   "office": [
+    "President"
+   ],
+   "status": "not a full interview",
+   "note": "Live-updates page about the Dec. 15 G20 press conference (judged from its headline and link), not an interview transcript."
+  },
+  {
+   "id": "iv:https://www.nbcnews.com/now/video/trump-says-his-relationship-with-putin-is-a-positive-for-geopolitics-275332165836",
+   "t": "Trump says his relationship with Putin is a 'positive' for geopolitics",
+   "u": "https://www.nbcnews.com/now/video/trump-says-his-relationship-with-putin-is-a-positive-for-geopolitics-275332165836",
+   "d": "2026-12-15T22:47:44Z",
+   "outlet": "NBC News",
+   "who": [
+    "Donald J. Trump"
+   ],
+   "office": [
+    "President"
+   ],
+   "status": "not a full interview",
+   "note": "News story or short clip about his remarks (judged from its headline and link; not opened this run), not a full interview transcript."
+  },
+  {
    "id": "iv:https://www.youtube.com/watch?v=d4sixToYNtk",
    "t": "Rep. Pat Harrigan on Congressional News of the Day",
    "u": "https://www.youtube.com/watch?v=d4sixToYNtk",
@@ -166,6 +332,21 @@
    ],
    "status": "to be checked",
    "note": "Full video on the outlet's own YouTube channel"
+  },
+  {
+   "id": "iv:https://www.cbsnews.com/news/trump-turkey-f-35-fighter-jets/",
+   "t": "U.S. agrees to sell Turkey F-35s, Trump says",
+   "u": "https://www.cbsnews.com/news/trump-turkey-f-35-fighter-jets/",
+   "d": "2026-12-15T17:30:29Z",
+   "outlet": "CBS News",
+   "who": [
+    "Donald J. Trump"
+   ],
+   "office": [
+    "President"
+   ],
+   "status": "not a full interview",
+   "note": "News story or short clip about his remarks (judged from its headline and link; not opened this run), not a full interview transcript."
   },
   {
    "id": "iv:https://www.youtube.com/watch?v=jKAmauAsEeU",
@@ -190,6 +371,21 @@
    ],
    "status": "to be checked",
    "note": "Full video on the outlet's own YouTube channel. Captions stop just before the sign-off; confirm the video runs to the end of the interview."
+  },
+  {
+   "id": "iv:https://www.nbcnews.com/politics/donald-trump/trump-world-leaders-g20-like-respect-putin-ukraine-lavrov-rubio-vance-rcna614673",
+   "t": "I don’t like or respect some of you, Trump tells world leaders at G20",
+   "u": "https://www.nbcnews.com/politics/donald-trump/trump-world-leaders-g20-like-respect-putin-ukraine-lavrov-rubio-vance-rcna614673",
+   "d": "2026-12-15T11:38:35Z",
+   "outlet": "NBC News",
+   "who": [
+    "Donald J. Trump"
+   ],
+   "office": [
+    "President"
+   ],
+   "status": "not a full interview",
+   "note": "News story or short clip about his remarks (judged from its headline and link; not opened this run), not a full interview transcript."
   },
   {
    "id": "iv:https://www.youtube.com/watch?v=fUW93233iIA",
@@ -240,214 +436,6 @@
    "note": "Full video on the outlet's own YouTube channel"
   },
   {
-   "id": "iv:https://www.youtube.com/watch?v=WAnqRJaXE94",
-   "t": "Rep. Haley Stevens on push to ban book advances for lawmakers, rumors of taking Trump admin. job",
-   "u": "https://www.youtube.com/watch?v=WAnqRJaXE94",
-   "d": "2026-12-14T22:51:19Z",
-   "outlet": "CBS News",
-   "who": [
-    "Haley Stevens"
-   ],
-   "status": "to be checked",
-   "note": "Full video on the outlet's own YouTube channel"
-  },
-  {
-   "id": "iv:https://www.cbsnews.com/news/howard-lutnick-alice-huang-indictment-todd-blanche/",
-   "t": "Lutnick says he expects Alice Huang indictment \"very soon\"",
-   "u": "https://www.cbsnews.com/news/howard-lutnick-alice-huang-indictment-todd-blanche/",
-   "d": "2026-12-17T19:42:53Z",
-   "outlet": "CBS News",
-   "who": [
-    "Howard Lutnick"
-   ],
-   "office": [
-    "Secretary of Commerce"
-   ],
-   "status": "to be checked"
-  },
-  {
-   "id": "iv:https://www.cbsnews.com/news/blanche-says-justice-department-will-challenge-new-epstein-files-bill-in-court/",
-   "t": "Blanche says DOJ will challenge new Epstein files law in court",
-   "u": "https://www.cbsnews.com/news/blanche-says-justice-department-will-challenge-new-epstein-files-bill-in-court/",
-   "d": "2026-12-17T19:02:30Z",
-   "outlet": "CBS News",
-   "who": [
-    "Todd Blanche"
-   ],
-   "office": [
-    "Attorney General"
-   ],
-   "status": "not a full interview",
-   "note": "News story (judged from its headline and link; not opened this run)."
-  },
-  {
-   "id": "iv:https://www.nbcnews.com/video/warren-says-lutnick-seems-incredibly-ignorant-about-his-agency-s-responsibilities-275460677573",
-   "t": "Warren says Lutnick seems 'incredibly ignorant' about his agency's responsibilities",
-   "u": "https://www.nbcnews.com/video/warren-says-lutnick-seems-incredibly-ignorant-about-his-agency-s-responsibilities-275460677573",
-   "d": "2026-12-17T18:45:32Z",
-   "outlet": "NBC News",
-   "who": [
-    "Howard Lutnick"
-   ],
-   "office": [
-    "Secretary of Commerce"
-   ],
-   "status": "not a full interview",
-   "note": "Short video about the Dec. 17 Senate hearing, not an interview with Lutnick (judged from its headline and link; not opened this run)."
-  },
-  {
-   "id": "iv:https://www.nbcnews.com/business/corporations/lutnick-says-alice-huang-indictment-coming-soon-charges-not-appear-imm-rcna615186",
-   "t": "Lutnick says Alice Huang indictment coming ‘very soon’ but charges do not appear imminent",
-   "u": "https://www.nbcnews.com/business/corporations/lutnick-says-alice-huang-indictment-coming-soon-charges-not-appear-imm-rcna615186",
-   "d": "2026-12-17T17:22:34Z",
-   "outlet": "NBC News",
-   "who": [
-    "Howard Lutnick"
-   ],
-   "office": [
-    "Secretary of Commerce"
-   ],
-   "status": "not a full interview",
-   "note": "News story about the Dec. 17 Senate hearing (judged from its headline and link; not opened this run)."
-  },
-  {
-   "id": "iv:https://www.nbcnews.com/video/sen-warren-delivers-opening-statement-at-hearing-with-howard-lutnick-275437637773",
-   "t": "Warren tells Lutnick Congress will work to 'fix the damage you have caused'",
-   "u": "https://www.nbcnews.com/video/sen-warren-delivers-opening-statement-at-hearing-with-howard-lutnick-275437637773",
-   "d": "2026-12-17T14:20:17Z",
-   "outlet": "NBC News",
-   "who": [
-    "Howard Lutnick"
-   ],
-   "office": [
-    "Secretary of Commerce"
-   ],
-   "status": "not a full interview",
-   "note": "Hearing statement, not an interview (judged from its headline and link; not opened this run)."
-  },
-  {
-   "id": "iv:https://abcnews.com/Politics/wireStory/trump-midst-lengthy-holiday-stay-florida-white-house-138967850",
-   "t": "Trump is in the midst of a lengthy holiday stay in Florida. The White House says it's no vacation",
-   "u": "https://abcnews.com/Politics/wireStory/trump-midst-lengthy-holiday-stay-florida-white-house-138967850",
-   "d": "2026-12-17T03:49:38Z",
-   "outlet": "ABC News",
-   "who": [
-    "Donald J. Trump"
-   ],
-   "office": [
-    "President"
-   ],
-   "status": "not a full interview",
-   "note": "Wire news story, not an interview."
-  },
-  {
-   "id": "iv:https://www.nbcnews.com/politics/congress/sen-jon-ossoff-says-coward-ron-desantis-must-answer-human-rights-abuse-rcna614987",
-   "t": "Sen. Jon Ossoff says ‘coward’ Ron DeSantis must answer for ‘human rights abuses’ at ‘Alligator Alcatraz’",
-   "u": "https://www.nbcnews.com/politics/congress/sen-jon-ossoff-says-coward-ron-desantis-must-answer-human-rights-abuse-rcna614987",
-   "d": "2026-12-16T18:55:05Z",
-   "outlet": "NBC News",
-   "who": [
-    "Jon Ossoff",
-    "Ron DeSantis"
-   ],
-   "office": [
-    "U.S. Senator, GA",
-    "Governor of Florida"
-   ],
-   "status": "not a full interview",
-   "note": "News story (judged from its headline and link; not opened this run), not a full interview transcript."
-  },
-  {
-   "id": "iv:https://www.foxnews.com/politics/china-says-trump-told-xi-us-willing-export-more-chips",
-   "t": "China says Trump told Xi US is 'willing to export more chips'",
-   "u": "https://www.foxnews.com/politics/china-says-trump-told-xi-us-willing-export-more-chips",
-   "d": "2026-12-16T15:22:37Z",
-   "outlet": "Fox News",
-   "who": [
-    "Donald J. Trump"
-   ],
-   "office": [
-    "President"
-   ],
-   "status": "not a full interview",
-   "note": "News story or short clip about his remarks (judged from its headline and link; not opened this run), not a full interview transcript."
-  },
-  {
-   "id": "iv:https://www.cbsnews.com/video/trump-says-he-xi-talk-things-avoid-problems/",
-   "t": "Trump says he and Xi will \"talk about things in order to avoid problems\"",
-   "u": "https://www.cbsnews.com/video/trump-says-he-xi-talk-things-avoid-problems/",
-   "d": "2026-12-16T00:22:41Z",
-   "outlet": "CBS News",
-   "who": [
-    "Donald J. Trump"
-   ],
-   "office": [
-    "President"
-   ],
-   "status": "not a full interview",
-   "note": "News story or short clip about his remarks (judged from its headline and link; not opened this run), not a full interview transcript."
-  },
-  {
-   "id": "iv:https://www.cbsnews.com/live-updates/trump-g20-press-conference-miami/",
-   "t": "Trump says he thinks Putin wants to make a deal, but not Zelenskyy",
-   "u": "https://www.cbsnews.com/live-updates/trump-g20-press-conference-miami/",
-   "d": "2026-12-15T23:36:33Z",
-   "outlet": "CBS News",
-   "who": [
-    "Donald J. Trump"
-   ],
-   "office": [
-    "President"
-   ],
-   "status": "not a full interview",
-   "note": "Live-updates page about the Dec. 15 G20 press conference (judged from its headline and link), not an interview transcript."
-  },
-  {
-   "id": "iv:https://www.nbcnews.com/now/video/trump-says-his-relationship-with-putin-is-a-positive-for-geopolitics-275332165836",
-   "t": "Trump says his relationship with Putin is a 'positive' for geopolitics",
-   "u": "https://www.nbcnews.com/now/video/trump-says-his-relationship-with-putin-is-a-positive-for-geopolitics-275332165836",
-   "d": "2026-12-15T22:47:44Z",
-   "outlet": "NBC News",
-   "who": [
-    "Donald J. Trump"
-   ],
-   "office": [
-    "President"
-   ],
-   "status": "not a full interview",
-   "note": "News story or short clip about his remarks (judged from its headline and link; not opened this run), not a full interview transcript."
-  },
-  {
-   "id": "iv:https://www.cbsnews.com/news/trump-turkey-f-35-fighter-jets/",
-   "t": "U.S. agrees to sell Turkey F-35s, Trump says",
-   "u": "https://www.cbsnews.com/news/trump-turkey-f-35-fighter-jets/",
-   "d": "2026-12-15T17:30:29Z",
-   "outlet": "CBS News",
-   "who": [
-    "Donald J. Trump"
-   ],
-   "office": [
-    "President"
-   ],
-   "status": "not a full interview",
-   "note": "News story or short clip about his remarks (judged from its headline and link; not opened this run), not a full interview transcript."
-  },
-  {
-   "id": "iv:https://www.nbcnews.com/politics/donald-trump/trump-world-leaders-g20-like-respect-putin-ukraine-lavrov-rubio-vance-rcna614673",
-   "t": "I don’t like or respect some of you, Trump tells world leaders at G20",
-   "u": "https://www.nbcnews.com/politics/donald-trump/trump-world-leaders-g20-like-respect-putin-ukraine-lavrov-rubio-vance-rcna614673",
-   "d": "2026-12-15T11:38:35Z",
-   "outlet": "NBC News",
-   "who": [
-    "Donald J. Trump"
-   ],
-   "office": [
-    "President"
-   ],
-   "status": "not a full interview",
-   "note": "News story or short clip about his remarks (judged from its headline and link; not opened this run), not a full interview transcript."
-  },
-  {
    "id": "iv:https://www.cnbc.com/video/2026/12/15/watch-cnbcs-full-interview-with-sen-rick-scott.html",
    "t": "Watch CNBC's full interview with Sen. Rick Scott",
    "u": "https://www.cnbc.com/video/2026/12/15/watch-cnbcs-full-interview-with-sen-rick-scott.html",
@@ -458,6 +446,18 @@
    ],
    "status": "transcript not readable automatically",
    "note": "CNBC refused automated reading of its video pages on Dec. 17 (error 403); no CNBC transcript found."
+  },
+  {
+   "id": "iv:https://www.youtube.com/watch?v=WAnqRJaXE94",
+   "t": "Rep. Haley Stevens on push to ban book advances for lawmakers, rumors of taking Trump admin. job",
+   "u": "https://www.youtube.com/watch?v=WAnqRJaXE94",
+   "d": "2026-12-14T22:51:19Z",
+   "outlet": "CBS News",
+   "who": [
+    "Haley Stevens"
+   ],
+   "status": "to be checked",
+   "note": "Full video on the outlet's own YouTube channel"
   },
   {
    "id": "iv:https://www.cbsnews.com/news/trump-would-waive-executive-privilege-howard-lutnick-testimony/",
