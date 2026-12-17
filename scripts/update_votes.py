@@ -10,7 +10,7 @@ A roll is only added if every recorded vote is matched to one member and the cou
 Waits (writes nothing) after a new Congress starts (noon Eastern, Jan 3 of odd years) until scripts/build_roster.py has switched
 the roster; then counts restart. Roll calls that are not yea/nay votes (the Election of the Speaker) are skipped.
 """
-import json, os, re, sys, time, unicodedata, urllib.request
+import json, os, re, sys, time, unicodedata, urllib.request, email.utils
 from datetime import datetime, timezone, date
 
 ROOT = sys.argv[1] if len(sys.argv) > 1 else '.'
@@ -20,10 +20,22 @@ UA = {'User-Agent': 'WhereYouStand/1.0 (nonpartisan voter guide; contact via Git
 MAX_PER_RUN = 25
 
 
+POSTED = {}   # url -> when the official site says it last changed the file (Last-Modified), UTC
+
+
+def posted_at(h):
+    # when the official record went up, so the stress test can tell their delay from ours
+    try:
+        return email.utils.parsedate_to_datetime(h).astimezone(timezone.utc).strftime('%Y-%m-%dT%H:%MZ') if h else None
+    except Exception:
+        return None
+
+
 def get(url, tries=2):
     for i in range(tries):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
+                POSTED[url] = posted_at(getattr(getattr(r, 'headers', None), 'get', lambda k: None)('Last-Modified'))
                 return r.status, r.read().decode('utf-8', 'replace')
         except urllib.error.HTTPError as e:
             if e.code == 404:
@@ -105,7 +117,8 @@ while added < MAX_PER_RUN:
     bill = re.sub(r'^H R ', 'H.R. ', re.sub(r'^H RES ', 'H.Res. ', re.sub(r'^S ', 'S. ', tag(x, 'legis-num'))))
     rec = {'bill': bill, 'date': d, 'question': tag(x, 'vote-question'), 'result': tag(x, 'vote-result'), 'roll': n,
            'time': re.sub(r'<[^>]+>', '', tag(x, 'action-time')), 'title': tag(x, 'vote-desc') or bill, 'tot': T,
-           'url': 'https://clerk.house.gov/Votes/%d%d' % (year, n), 'v': v}
+           'url': 'https://clerk.house.gov/Votes/%d%d' % (year, n), 'v': v,
+           'posted': POSTED.get('https://clerk.house.gov/evs/%d/roll%03d.xml' % (year, n))}
     for b, z in v.items():
         mm = attH['m'].setdefault(b, [0, 0]); mm[1] += 1
         if z == 'NV': mm[0] += 1
@@ -162,7 +175,8 @@ if st == 200 and st2 == 200:
         url = 'https://www.senate.gov/legislative/LIS/roll_call_votes/vote%d%d/vote_%d_%d_%05d.htm' % (cong, sess, cong, sess, vn)
         title = (bill + '; ' if bill else '') + (tag(tag(x, 'document'), 'document_title') or tag(x, 'vote_document_text'))
         q = tag(x, 'question') or re.sub(r'\s+' + re.escape(bill) + r'$', '', tag(x, 'vote_question_text'))
-        rec = {'bill': bill, 'date': d, 'question': q, 'result': res, 'roll': vn, 'time': dm.group(2).lstrip('0') if dm else '', 'title': title, 'tot': T, 'url': url, 'v': v}
+        rec = {'bill': bill, 'date': d, 'question': q, 'result': res, 'roll': vn, 'time': dm.group(2).lstrip('0') if dm else '', 'title': title, 'tot': T, 'url': url, 'v': v,
+               'posted': POSTED.get('https://www.senate.gov/legislative/LIS/roll_call_votes/vote%d%d/vote_%d_%d_%05d.xml' % (cong, sess, cong, sess, vn))}
         for b, z in v.items():
             mm = attS['m'].setdefault(b, [0, 0]); mm[1] += 1
             if z == 'NV': mm[0] += 1
