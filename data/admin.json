@@ -4041,8 +4041,8 @@
    "video_url": "https://www.cbsnews.com/video/president-donald-trumps-extended-november-2026-60-minutes-interview/",
    "skipped_count": 0,
    "status": "held",
-   "held_reason": "Recorded Nov. 6, aired Nov. 8, 2026. 26 statements are rated and both reviewers agree (statements 11 and 13 were settled after the sources were reopened), with words checked against the captions of CBS's own extended video. 49 more statements, listed under pending, still need grading, and the skipped list still has to be written. Statement 19 also needs a search of Netflix's SEC filings.",
-   "checked": "2026-12-15",
+   "held_reason": "Recorded Nov. 6, aired Nov. 8, 2026. 29 statements are rated, with words checked against the captions of CBS's own extended video. The reviewers agree on all but statement 20 (diesel sanctions: partly matches or does not match). 46 more statements, listed under pending, still need grading, and the skipped list still has to be written. Statement 19 also needs a search of Netflix's SEC filings.",
+   "checked": "2026-12-17",
    "pending": [
     "In Iowa, it was $1.85 cents a gallon",
     "I settled eight wars",
@@ -4081,13 +4081,10 @@
     "that war never happened during my four years",
     "a meeting ... on Saturday ... to Tuesday (Abu Dhabi)",
     "anti-tank busters; Obama gave them sheets",
-    "I didn't lift diesel sanctions",
-    "not us, but to the world (Russian diesel)",
     "I give it to Europe, sell it at full price, and they pay us",
     "he turned it back up (Starlink)",
     "I intend to issue tremendous numbers of pardons (promise)",
     "Every group of police endorsed me, the fraternal order",
-    "Now we haven't had a murder in a long time",
     "in the last six months ... we haven't lost one soldier",
     "18 people, and that includes Venezuela",
     "50 times what the war has cost (Venezuela)",
@@ -4440,6 +4437,40 @@
     {
      "n": 20,
      "kind": "claim",
+     "quote": "I didn't lift diesel sanctions.",
+     "rating": "Partly matches",
+     "why": "Treasury issued a license on Oct. 9, 2026 that authorizes otherwise prohibited dealings in Russian diesel through April 7, 2027; the sanctions rules themselves were not repealed.",
+     "sources": [
+      {
+       "t": "OFAC Russia-related General License 135, diesel fuel of Russian Federation origin",
+       "u": "https://ofac.treasury.gov/media/937216/download?inline",
+       "d": "2026-10-09"
+      }
+     ],
+     "second": "Does not match the record",
+     "agree": false,
+     "video_checked": true
+    },
+    {
+     "n": 21,
+     "kind": "claim",
+     "quote": "I made it possible for Russia to give not us, but to the world-- thousands and thousands of barrels of oil, of diesel",
+     "rating": "Does not match the record",
+     "why": "The Oct. 9, 2026 Treasury license expressly covers importation of Russian diesel into the United States; amounts shipped are not graded.",
+     "sources": [
+      {
+       "t": "OFAC Russia-related General License 135, diesel fuel of Russian Federation origin",
+       "u": "https://ofac.treasury.gov/media/937216/download?inline",
+       "d": "2026-10-09"
+      }
+     ],
+     "second": "Does not match the record",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 22,
+     "kind": "claim",
      "quote": "We're supplying the weapons.",
      "rating": "Matches the record",
      "why": "The inspector general reports the United States continued to deliver defense articles to Ukraine, with NATO allies paying through the PURL program.",
@@ -4454,7 +4485,7 @@
      "agree": true
     },
     {
-     "n": 21,
+     "n": 23,
      "kind": "claim",
      "quote": "Biden gave them $350 billion worth of cash and weapons.",
      "rating": "Does not match the record",
@@ -4471,7 +4502,7 @@
      "video_checked": true
     },
     {
-     "n": 22,
+     "n": 24,
      "kind": "claim",
      "quote": "I pardoned the J6ers.",
      "rating": "Matches the record",
@@ -4487,7 +4518,7 @@
      "agree": true
     },
     {
-     "n": 23,
+     "n": 25,
      "kind": "claim",
      "quote": "the crime rate in Washington, D.C. is down 89%.",
      "rating": "Does not match the record",
@@ -4504,7 +4535,7 @@
      "video_checked": true
     },
     {
-     "n": 24,
+     "n": 26,
      "kind": "claim",
      "quote": "when I was here it was a killing field, three murders a week.",
      "rating": "Matches the record",
@@ -4520,7 +4551,24 @@
      "agree": true
     },
     {
-     "n": 25,
+     "n": 27,
+     "kind": "claim",
+     "quote": "Now we haven't had a murder in a long time.",
+     "rating": "Does not match the record",
+     "why": "D.C. police data list 12 homicides reported in October 2026, including two on Oct. 29, eight days before the interview was recorded.",
+     "sources": [
+      {
+       "t": "Metropolitan Police Department homicide reports, 2026 (DC GIS)",
+       "u": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/MPD/MapServer/41/query?where=OFFENSE%3D%27HOMICIDE%27&outFields=REPORT_DAT,CCN,OFFENSE&returnGeometry=false&orderByFields=REPORT_DAT&f=json",
+       "d": "2026-12-17"
+      }
+     ],
+     "second": "Does not match the record",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 28,
      "kind": "claim",
      "quote": "Vietnam, 21 years, 60,000 people killed.",
      "rating": "Partly matches",
@@ -4537,7 +4585,7 @@
      "video_checked": true
     },
     {
-     "n": 26,
+     "n": 29,
      "kind": "claim",
      "quote": "The Korean War, four years, 40,000 people killed.",
      "rating": "Partly matches",
@@ -4552,6 +4600,408 @@
      "second": "Partly matches",
      "agree": true,
      "video_checked": true
+    }
+   ]
+  },
+  {
+   "id": "warner-cbs-2026-12-06",
+   "official": "Mark Warner",
+   "role": "U.S. Senator, Virginia",
+   "outlet": "CBS News",
+   "show": "Face the Nation",
+   "date": "2026-12-06",
+   "transcript_url": "https://www.cbsnews.com/news/mark-warner-virginia-democrat-face-the-nation-transcript-12-06-2026/",
+   "video_url": "https://www.cbsnews.com/video/120626-face-the-nation/",
+   "skipped_count": 30,
+   "skipped": [
+    "I thought it was outrageous: opinion",
+    "there's not been that conclusion: repeat of statement 1",
+    "I think they could have done a better job: opinion",
+    "We only got this information because of ... Section 702: how classified information was collected is not a public record",
+    "We've reviewed some of the basic intelligence: not a public record",
+    "There still remains a number of questions: opinion",
+    "I've known Jensen for years. He's a very sophisticated guy: opinion",
+    "a lot of this may be coming out of hubris ... tech leaders become so arrogant: opinion about motives",
+    "Donald Trump has basically said we need no even safety rules: repeat, graded as statement 12",
+    "We're just going to trust all these guys: opinion",
+    "I found not credible that he didn't realize ... (two points): opinion",
+    "I've got a lot of questions ... what kind of promises or assurances were made: question, not a claim",
+    "Nvidia are still the best chips in the world: opinion",
+    "A lot of this is due to circular financing: claim about cause",
+    "Nvidia has been almost the central bank: opinion",
+    "we don't have appropriate disclosure: opinion",
+    "Many of these companies are using ... special purpose vehicles: 'many' is unmeasurable",
+    "The rating agencies don't know what's going on: opinion",
+    "We're going to look pretty stupid if we have some kind of meltdown: prediction",
+    "well directed but inappropriately executed ... a lot of consternation: opinion",
+    "if we don't sell, a Korean chip company will sell: prediction about others",
+    "if those chips are getting to China ... huge risk: hypothetical and opinion",
+    "all that pride will disappear: prediction",
+    "we need to put some better teeth into: general goal",
+    "On the most advanced chips? Yes: opinion on new laws",
+    "I'm not saying it needs to be banned ... that's craziness: opinion",
+    "That is not credible at all: opinion",
+    "an example of how they were cavalier: opinion",
+    "greeted like a conquering hero: opinion",
+    "this comes back to arrogance ... so far above the law ... national security risk: opinion"
+   ],
+   "status": "held",
+   "held_reason": "Statements 2, 3 and 12 are not settled: on 2 the reviewers differ and the President's own public remarks still have to be opened; 3 needs the text of the Section 702 law opened by both reviewers; 12 needs a search of the President's official remarks for the words. The other 16 agree (5 and 18 were settled by reopening the sources), and the words were confirmed on the captions of CBS's own full-broadcast video. Before publishing, also confirm that Nvidia's Rubin shipments (14) were on the public record by Dec. 6.",
+   "checked": "2026-12-17",
+   "statements": [
+    {
+     "n": 1,
+     "kind": "claim",
+     "quote": "There are ongoing FBI investigations involving Miss Huang",
+     "rating": "Partly matches",
+     "why": "The Justice Department confirmed it leads a criminal investigation of Megaspeed and that agents interviewed then-CEO Alice Huang, but the statement does not mention the FBI or name her as a subject.",
+     "sources": [
+      {
+       "t": "Joint Statement from Department of Commerce and Department of Justice on Megaspeed Investigation",
+       "u": "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
+       "d": "2026-11-17"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 2,
+     "kind": "claim",
+     "quote": "President Trump somehow could give Jensen Huang a clean bill of health",
+     "rating": "Matches the record",
+     "why": "The record shows the company's board received assurances that the government had no evidence Huang broke the law, credited to senior White House staff and an offer from the Vice President; the President's own words have not been opened yet.",
+     "sources": [
+      {
+       "t": "NVIDIA Board Reinstates Jensen Huang (SEC exhibit 99.1)",
+       "u": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm",
+       "d": "2026-11-23"
+      },
+      {
+       "t": "Senate Banking Committee hearing of Dec. 3, 2026, full transcript (published by Tech Policy Press)",
+       "u": "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/",
+       "d": "2026-12-03"
+      },
+      {
+       "t": "NVIDIA Form 10-Q for the quarter ended Oct. 25, 2026 (SEC)",
+       "u": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm",
+       "d": "2026-12-09"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": false
+    },
+    {
+     "n": 3,
+     "kind": "claim",
+     "quote": "something called Section 702 that allows us to listen into foreign individuals abroad.",
+     "rating": "Matches the record",
+     "why": "Section 702 of the Foreign Intelligence Surveillance Act covers foreign persons outside the United States; the text of the law still has to be opened for this check.",
+     "sources": [],
+     "agree": false
+    },
+    {
+     "n": 4,
+     "kind": "claim",
+     "quote": "even after his own company had put Megaspeed on a restricted sale list, continued this affair",
+     "rating": "Matches the record",
+     "why": "The Justice and Commerce statement says Nvidia put Megaspeed on its \"no sell\" list in June 2025, and Huang told the Senate the relationship ran from late 2024 to about early 2026.",
+     "sources": [
+      {
+       "t": "Joint Statement from Department of Commerce and Department of Justice on Megaspeed Investigation",
+       "u": "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
+       "d": "2026-11-17"
+      },
+      {
+       "t": "Senate Banking Committee hearing of Dec. 3, 2026, full transcript (published by Tech Policy Press)",
+       "u": "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/",
+       "d": "2026-12-03"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 5,
+     "kind": "claim",
+     "quote": "the president, his family, and Secretary Lutnick's family were investors at his firm",
+     "rating": "Partly matches",
+     "why": "Records show Nvidia stock bought for the President and Nvidia positions at Cantor Fitzgerald, the Lutnick family's firm, but no official record was found of Nvidia holdings by the President's family.",
+     "sources": [
+      {
+       "t": "Sen. Warren letter to the President on stock trades, citing his OGE Form 278-T",
+       "u": "https://www.warren.senate.gov/wp-content/uploads/2026/08/2026.8.12-Letter-to-Trump-re-Stock-Trades-final.pdf",
+       "d": "2026-08-12"
+      },
+      {
+       "t": "Cantor Fitzgerald, L.P., Form 13F holdings for Sept. 30, 2026 (SEC)",
+       "u": "https://www.sec.gov/Archives/edgar/data/1024896/000092963826004323/infotable.xml",
+       "d": "2026-11-16"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 6,
+     "kind": "claim",
+     "quote": "those 11 or 12 days when he was removed as CEO",
+     "rating": "Matches the record",
+     "why": "Nvidia's board accepted Huang's resignation on Nov. 11, 2026 and reinstated him on Nov. 22, which is 11 days.",
+     "sources": [
+      {
+       "t": "NVIDIA Form 10-Q for the quarter ended Oct. 25, 2026 (SEC)",
+       "u": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm",
+       "d": "2026-12-09"
+      },
+      {
+       "t": "NVIDIA Board Reinstates Jensen Huang (SEC exhibit 99.1)",
+       "u": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm",
+       "d": "2026-11-23"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 7,
+     "kind": "claim",
+     "quote": "70% of all the capital investments being made in our economy are around AI.",
+     "rating": "Does not match the record",
+     "why": "In the third quarter of 2026 all information processing equipment and software, AI or not, was about 36 percent of business fixed investment and 29 percent of all private fixed investment.",
+     "sources": [
+      {
+       "t": "FRED copy of BEA private fixed investment series (A679RC1Q027SBEA, PNFI, FPI)",
+       "u": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=A679RC1Q027SBEA,PNFI,FPI,GPDI&cosd=2025-01-01",
+       "d": "2026-11"
+      }
+     ],
+     "second": "Does not match the record",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 8,
+     "kind": "claim",
+     "quote": "the Federal Reserve, in their minutes, have said, \"hey, we got some issues here.\"",
+     "rating": "Matches the record",
+     "why": "The October 2026 minutes say staff flagged circular financing among AI-related firms, and most participants observed that AI debt grew through complex and opaque financing structures.",
+     "sources": [
+      {
+       "t": "Minutes of the Federal Open Market Committee, October 2026 meeting",
+       "u": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm",
+       "d": "2026-10-28"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 9,
+     "kind": "claim",
+     "quote": "I have a bipartisan bill that would be common sense that says, \"let's put more disclosure in place.\"",
+     "rating": "Matches the record",
+     "why": "Warner introduced S. 5785, an AI investment disclosure bill, on Nov. 19, 2026 with Sens. Kennedy (R), Rounds (R) and Alsobrooks (D).",
+     "sources": [
+      {
+       "t": "Bill status, S. 5785 (119th Congress)",
+       "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5785.xml",
+       "d": "2026-11-19"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 10,
+     "kind": "claim",
+     "quote": "we don't have a safety protocol. That these models are not even tested before they're released.",
+     "rating": "Partly matches",
+     "why": "No federal law requires testing before release, but a federal standards office has had agreements with Anthropic and OpenAI for access to new models before release.",
+     "sources": [
+      {
+       "t": "Congressional Research Service, In Focus IF13268",
+       "u": "https://www.congress.gov/crs_external_products/IF/PDF/IF13268/IF13268.2.pdf",
+       "d": "2026-07-09"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 11,
+     "kind": "claim",
+     "quote": "Many of the more responsible AI companies, Anthropic, OpenAI, said, \"please test us first.\"",
+     "rating": "Matches the record",
+     "why": "The Congressional Research Service reports that Anthropic and OpenAI agreed to give a federal standards office access to new models before and after public release.",
+     "sources": [
+      {
+       "t": "Congressional Research Service, In Focus IF13268",
+       "u": "https://www.congress.gov/crs_external_products/IF/PDF/IF13268/IF13268.2.pdf",
+       "d": "2026-07-09"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 12,
+     "kind": "claim",
+     "quote": "Donald Trump, driven in many ways by Jensen Huang, said, \"we don't need any more rules.\"",
+     "rating": "Partly matches",
+     "why": "The administration rescinded the earlier AI executive order and kept model review voluntary, but it also issued a 2026 order on review before release; no official record of these words has been found so far.",
+     "sources": [
+      {
+       "t": "Congressional Research Service, In Focus IF13268",
+       "u": "https://www.congress.gov/crs_external_products/IF/PDF/IF13268/IF13268.2.pdf",
+       "d": "2026-07-09"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": false,
+     "video_checked": true
+    },
+    {
+     "n": 13,
+     "kind": "claim",
+     "quote": "they tried to put countries into three different buckets",
+     "rating": "Matches the record",
+     "why": "The January 2025 AI Diffusion rule would have divided countries into three tiers, as described in Nvidia's annual report.",
+     "sources": [
+      {
+       "t": "NVIDIA Form 10-K for fiscal year 2026 (SEC)",
+       "u": "https://sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+       "d": "2026-02-25"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 14,
+     "kind": "claim",
+     "quote": "when we're talking about the most advanced chips, Blackwell, which is the most advanced, or even the A800s",
+     "rating": "Does not match the record",
+     "why": "Nvidia began production shipments of its newer Rubin systems in the quarter ended Oct. 25, 2026, so Blackwell was no longer its most advanced chip.",
+     "sources": [
+      {
+       "t": "NVIDIA Form 10-Q for the quarter ended Oct. 25, 2026 (SEC)",
+       "u": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm",
+       "d": "2026-12-09"
+      },
+      {
+       "t": "NVIDIA Form 10-K for fiscal year 2026 (SEC)",
+       "u": "https://sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+       "d": "2026-02-25"
+      }
+     ],
+     "second": "Does not match the record",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 15,
+     "kind": "claim",
+     "quote": "he says President Trump's proud of Nvidia.",
+     "rating": "Matches the record",
+     "why": "Huang told the Senate Banking Committee on Dec. 3, 2026, \"I believe he's proud of our company.\"",
+     "sources": [
+      {
+       "t": "Sen. Warner: questions to Jensen Huang at Senate Banking Committee hearing",
+       "u": "https://www.warner.senate.gov/newsroom/press-releases/warner-questions-nvidia-ceo-jensen-huang-at-senate-banking-committee-hearing/",
+       "d": "2026-12-03"
+      },
+      {
+       "t": "Senate Banking Committee hearing of Dec. 3, 2026, full transcript (published by Tech Policy Press)",
+       "u": "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/",
+       "d": "2026-12-03"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 16,
+     "kind": "claim",
+     "quote": "This company, you know, 42,000 strong",
+     "rating": "Matches the record",
+     "why": "Nvidia reported approximately 42,000 employees at the end of fiscal year 2026.",
+     "sources": [
+      {
+       "t": "NVIDIA Form 10-K for fiscal year 2026 (SEC)",
+       "u": "https://sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+       "d": "2026-02-25"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 17,
+     "kind": "claim",
+     "quote": "was the most valuable company in the world for a while this year.",
+     "rating": "Matches the record",
+     "why": "Global Finance magazine's market value ranking describes Nvidia as the most valuable company in the world, with a value of $4.6 trillion at the end of 2025.",
+     "sources": [
+      {
+       "t": "Global Finance, Biggest Company in the World",
+       "u": "https://gfmag.com/data/biggest-company-in-the-world/",
+       "d": "2026"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 18,
+     "kind": "claim",
+     "quote": "I think they had 26 people total in compliance.",
+     "rating": "Does not match the record",
+     "why": "Under questioning by House committees, Nvidia's general counsel put the trade compliance team at about 53 people and Huang put it at about 50.",
+     "sources": [
+      {
+       "t": "House transcribed interview of NVIDIA general counsel Tim Teter",
+       "u": "https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/12/Teter-TI_Redacted.pdf",
+       "d": "2026-12-02"
+      },
+      {
+       "t": "House transcribed interview of Jensen Huang, Dec. 1, 2026",
+       "u": "https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/12/HFAC-SCC-HUANG-TI-TRANSCRIPT_Redacted.pdf_6029.pdf",
+       "d": "2026-12-01"
+      }
+     ],
+     "second": "Does not match the record",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 19,
+     "kind": "claim",
+     "quote": "when Jensen Huang left the hearing, the first hearing before he came to the second. He went to a Nvidia conference here in D.C.",
+     "rating": "Matches the record",
+     "why": "Huang gave a House interview on Dec. 1, appeared at Nvidia's GTC conference in Washington on Dec. 2 and testified in the Senate on Dec. 3.",
+     "sources": [
+      {
+       "t": "House transcribed interview of Jensen Huang, Dec. 1, 2026",
+       "u": "https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/12/HFAC-SCC-HUANG-TI-TRANSCRIPT_Redacted.pdf_6029.pdf",
+       "d": "2026-12-01"
+      },
+      {
+       "t": "NVIDIA blog, GTC Washington, D.C. 2026 news",
+       "u": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-news/",
+       "d": "2026-12-02"
+      },
+      {
+       "t": "Senate Banking Committee hearing of Dec. 3, 2026, full transcript (published by Tech Policy Press)",
+       "u": "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/",
+       "d": "2026-12-03"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
     }
    ]
   }
