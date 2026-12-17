@@ -22,7 +22,8 @@
    "office": [
     "President"
    ],
-   "status": "to be checked"
+   "status": "not a full interview",
+   "note": "Wire news story, not an interview."
   },
   {
    "id": "iv:https://www.nbcnews.com/politics/congress/sen-jon-ossoff-says-coward-ron-desantis-must-answer-human-rights-abuse-rcna614987",
@@ -430,12 +431,15 @@
    "d": "2026-12-06T15:30:24Z",
    "outlet": "CBS News",
    "who": [
-    "Don Bacon"
+    "Brian Fitzpatrick",
+    "Don Bacon",
+    "Mike Turner"
    ],
    "office": [
     "U.S. Representative, NE"
    ],
-   "status": "to be checked"
+   "status": "to be checked",
+   "note": "Full video of the same Dec. 6 interview; captions readable. Bacon, Fitzpatrick and Turner still to be checked, score 65 each: 25+5+20+5+10. Transcript: https://www.cbsnews.com/news/brian-fitzpatrick-michael-mccaul-don-bacon-mike-turner-face-the-nation-transcript/"
   },
   {
    "id": "iv:https://abcnews.com/Politics/week-transcript-12-6-26-attorney-general-todd/story?id=138693803",
@@ -518,8 +522,8 @@
     "Don Bacon",
     "Mike Turner"
    ],
-   "status": "to be checked",
-   "note": "Scores Dec. 17: Fitzpatrick, McCaul, Bacon and Turner 65 each: 25+5+20+5+10. Next in line after the tie order."
+   "status": "held",
+   "note": "McCaul held (mccaul-cbs-2026-12-06), score 70: 25+5+20+10+10. CBS's page is the full taped interview, longer than the broadcast. Bacon, Fitzpatrick and Turner score 65 each (25+5+20+5+10) and are still to be checked under the full interview video row."
   },
   {
    "id": "iv:https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-with-andrea-mitchell-of-nbc-news",
@@ -613,7 +617,7 @@
     "Brian Fitzpatrick"
    ],
    "status": "to be checked",
-   "note": "Hassett is published and Van Hollen is held. Fitzpatrick still to be checked. Score 65: 25+5+20+5+10."
+   "note": "Hassett is published and Van Hollen is held. Fitzpatrick still to be checked. Score 65: 25+5+20+5+10. Transcript read Dec. 17; not reached this run (web lookup limit)."
   },
   {
    "id": "iv:https://www.cbsnews.com/news/chris-van-hollen-maryland-democrat-face-the-nation-transcript-11-29-2026/",
@@ -625,7 +629,7 @@
     "Chris Van Hollen"
    ],
    "status": "held",
-   "note": "Score 65: 25+5+20+5+10. Held (vanhollen-cbs-2026-11-29): 10 statements agreed; 3 still to grade (campaign contributions, tariff prices, drug prices)."
+   "note": "Score 65: 25+5+20+5+10. Held (vanhollen-cbs-2026-11-29): 10 statements agreed; 3 still to grade (campaign contributions, tariff prices, drug prices). Dec. 17 second try: the Federal Election Commission search hit its hourly limit again."
   }
  ]
 }

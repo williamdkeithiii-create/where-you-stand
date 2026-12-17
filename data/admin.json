@@ -4041,7 +4041,7 @@
    "video_url": "https://www.cbsnews.com/video/president-donald-trumps-extended-november-2026-60-minutes-interview/",
    "skipped_count": 0,
    "status": "held",
-   "held_reason": "Recorded Nov. 6, aired Nov. 8, 2026. 29 statements are rated, with words checked against the captions of CBS's own extended video. The reviewers agree on all but statement 20 (diesel sanctions: partly matches or does not match). 46 more statements, listed under pending, still need grading, and the skipped list still has to be written. Statement 19 also needs a search of Netflix's SEC filings.",
+   "held_reason": "Recorded Nov. 6, aired Nov. 8, 2026. 29 statements are rated, with words checked against the captions of CBS's own extended video. The reviewers agree on all but statement 20 (diesel sanctions: partly matches or does not match). 46 more statements, listed under pending, still need grading, and the skipped list still has to be written. Statement 19 also needs a search of Netflix's SEC filings. Score on Dec. 17: 75 (35+0+20+10+10), the highest waiting; not continued in that run because the pending items could not be settled within its web lookup limit.",
    "checked": "2026-12-17",
    "pending": [
     "In Iowa, it was $1.85 cents a gallon",
@@ -5422,6 +5422,511 @@
        "t": "CRS Report R48887, U.S. Conflict with Iran",
        "u": "https://www.congress.gov/crs_external_products/R/PDF/R48887/R48887.2.pdf",
        "d": "2026-03-26"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "mccaul-cbs-2026-12-06",
+   "official": "Michael McCaul",
+   "role": "U.S. Representative, Texas (TX-10)",
+   "outlet": "CBS News",
+   "show": "Face the Nation",
+   "date": "2026-12-06",
+   "transcript_url": "https://www.cbsnews.com/news/brian-fitzpatrick-michael-mccaul-don-bacon-mike-turner-face-the-nation-transcript/",
+   "video_url": "https://www.cbsnews.com/video/full-interview-reps-brian-fitzpatrick-michael-mccaul-don-bacon-and-mike-turner/",
+   "skipped_count": 30,
+   "skipped": [
+    "There are a lot of China hawks on both sides of the aisle: unmeasurable",
+    "the Enforce Act would have stopped a lot of this: hypothetical",
+    "you're going to see these export control bills passed: prediction",
+    "that is unacceptable: opinion",
+    "Democrats are going to be going after the president, Republicans will want to fix the system: prediction",
+    "the enemy to Putin is NATO itself that he is at war with: claim about motives",
+    "an institution that has prevented a world war for 80 years: claim about cause",
+    "Are you a Chamberlain or a Churchill: opinion",
+    "He has shown no appetite to negotiate: opinion",
+    "He would want those sanctions enforced: opinion about another person's wishes",
+    "we gave him the tools (second time): repeat of statement 9",
+    "He's a murderer, Xi is a dictator, they want the glory of the old empire: opinion and motives",
+    "Russia invaded Ukraine (second time): repeat of statement 7",
+    "They needed an ironclad Article 5 like agreement: opinion",
+    "What Lindsey Graham told me before he passed: private conversation",
+    "They're not as vocal about it: unmeasurable",
+    "It is good versus evil: opinion",
+    "Some people blame Musk, others blame the administration: unmeasurable",
+    "gave them a lifeline that enabled them to innovate: claim about cause",
+    "I think that's a negotiating tactic: opinion",
+    "I don't think Johnson is going to waver: prediction",
+    "$750 million is not going to buy a whole lot: opinion",
+    "every night ballistic missiles are raining down: figure of speech, to be looked at again with the pending items",
+    "They need Patriot interceptors, and that's not going to happen: opinion and prediction",
+    "it takes years to build this stuff: general description",
+    "He's very good politically, no one could have got that bill passed but him: opinion",
+    "Wicker will be probably the strongest voice: prediction",
+    "They used to call us the Three Mikes: unmeasurable",
+    "there's a wing, it's dangerous: opinion",
+    "those institutions have worked: opinion"
+   ],
+   "status": "held",
+   "checked": "2026-12-17",
+   "held_reason": "Taped Dec. 3, aired Dec. 6, 2026. 23 statements are rated and both reviewers agree on 22. Statement 4: the reviewers differ (can't be checked yet or partly matches). Statement 16: his \"Correct\" is in CBS's transcript but not in CBS's video captions. Statement 6: the captions read \"through the Senate\", the transcript \"through to the Senate\". Statement 17 needs an official source for the $60 billion figure, and statement 19 needs a State Department search. Four more statements, listed under pending, still need grading.",
+   "pending": [
+    "I warned him that what he was doing was selling our national security to China",
+    "We were told to hold off until this trilateral meeting took place. Okay, that's over now.",
+    "he talked about Starshield, wanting to go inside deeper Russia",
+    "I said, sir, we are giving you the authorities to put pressure on Putin and China"
+   ],
+   "statements": [
+    {
+     "n": 1,
+     "kind": "claim",
+     "quote": "I was raising the flag back then.",
+     "rating": "Matches the record",
+     "why": "His office's transcript of a Jan. 14, 2026 hearing shows him objecting publicly to Nvidia chip sales to China.",
+     "sources": [
+      {
+       "t": "McCaul Discusses Importance of Keeping American AI Out of the CCP's Hands at HFAC Hearing",
+       "u": "https://mccaul.house.gov/media-center/press-releases/mccaul-discusses-importance-keeping-american-ai-out-ccps-hands-hfac",
+       "d": "2026-01-14"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 2,
+     "kind": "claim",
+     "quote": "I had met with Jensen Huang privately.",
+     "rating": "Matches the record",
+     "why": "He told a Jan. 14, 2026 hearing that \"we met the CEO\" of Nvidia and described what he asked him; the record is his own account and does not say the meeting was private.",
+     "sources": [
+      {
+       "t": "McCaul Discusses Importance of Keeping American AI Out of the CCP's Hands at HFAC Hearing",
+       "u": "https://mccaul.house.gov/media-center/press-releases/mccaul-discusses-importance-keeping-american-ai-out-ccps-hands-hfac",
+       "d": "2026-01-14"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 3,
+     "kind": "claim",
+     "quote": "selling it, in this case, through a shell corporation that didn't exist except on paper",
+     "rating": "Does not match the record",
+     "why": "The description fits Megaspeed, which he does not name. The Commerce and Justice Departments say officials made an in-person check at Megaspeed in June 2025 and interviewed its CEO.",
+     "sources": [
+      {
+       "t": "Joint Statement from Department of Commerce and Department of Justice on Megaspeed Investigation",
+       "u": "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
+       "d": "2026-11-17"
+      },
+      {
+       "t": "Transcribed interview of Jensen Huang, House Foreign Affairs and China Select Committees",
+       "u": "https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/12/HFAC-SCC-HUANG-TI-TRANSCRIPT_Redacted.pdf_6029.pdf",
+       "d": "2026-12"
+      }
+     ],
+     "second": "Does not match the record",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 4,
+     "kind": "claim",
+     "quote": "run by the CEO, now a suspected intelligence asset of the Chinese Communist Party, chip diversion into China itself",
+     "rating": "Can't be checked yet",
+     "why": "Three House chairmen called Megaspeed's CEO a publicly reported Chinese intelligence asset, citing public reporting; the criminal investigation of possible chip diversion is still open.",
+     "sources": [
+      {
+       "t": "Joint Statement from Department of Commerce and Department of Justice on Megaspeed Investigation",
+       "u": "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
+       "d": "2026-11-17"
+      },
+      {
+       "t": "Letter from three House committee chairmen to Nvidia, Nov. 4, 2026",
+       "u": "https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/nvidia-letter-pdf.pdf",
+       "d": "2026-11-04"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": false
+    },
+    {
+     "n": 5,
+     "kind": "claim",
+     "quote": "I had the Enforce Act",
+     "rating": "Matches the record",
+     "why": "He sponsored H.R. 8315, the ENFORCE Act, introduced May 8, 2024.",
+     "sources": [
+      {
+       "t": "Bill status, H.R. 8315, ENFORCE Act (118th Congress)",
+       "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/hr/BILLSTATUS-118hr8315.xml",
+       "d": "2024"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 6,
+     "kind": "claim",
+     "quote": "we couldn't get it through to the Senate on the National Defense Authorization Bill",
+     "rating": "Matches the record",
+     "why": "H.R. 8315 went no further than a May 22, 2024 committee vote, and his export control amendment to the fiscal 2027 defense bill is listed as submitted, not made in order.",
+     "sources": [
+      {
+       "t": "Bill status, H.R. 8315, ENFORCE Act (118th Congress)",
+       "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/hr/BILLSTATUS-118hr8315.xml",
+       "d": "2024"
+      },
+      {
+       "t": "House Rules Committee, H.R. 8800 (fiscal 2027 NDAA) amendment list",
+       "u": "https://rules.house.gov/bill/119/hr-8800",
+       "d": "2026"
+      },
+      {
+       "t": "McCaul Discusses Importance of Keeping American AI Out of the CCP's Hands at HFAC Hearing",
+       "u": "https://mccaul.house.gov/media-center/press-releases/mccaul-discusses-importance-keeping-american-ai-out-ccps-hands-hfac",
+       "d": "2026-01-14"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 7,
+     "kind": "claim",
+     "quote": "Russia invaded Ukraine illegally",
+     "rating": "Matches the record",
+     "why": "A 2022 UN General Assembly resolution calls it aggression in violation of Article 2(4) of the UN Charter.",
+     "sources": [
+      {
+       "t": "UN General Assembly resolution ES-11/1, Aggression against Ukraine",
+       "u": "https://documents.un.org/doc/undoc/gen/n22/293/36/pdf/n2229336.pdf",
+       "d": "2022-03-18"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 8,
+     "kind": "claim",
+     "quote": "we passed it. Tough sanctions on not only Putin, but the oligarchs and Russia itself",
+     "rating": "Matches the record",
+     "why": "The House passed H.R. 5334 on Sept. 16, 2026, 262-159, with McCaul, Bacon, Fitzpatrick and Turner voting yes; it covers Russian officials and oligarchs.",
+     "sources": [
+      {
+       "t": "House Roll Call 308, H.R. 5334",
+       "u": "https://clerk.house.gov/evs/2026/roll308.xml",
+       "d": "2026-09-16"
+      },
+      {
+       "t": "Sen. Britt release on the signing of the Lindsey O. Graham Sanctioning Russia and Iran Act of 2026",
+       "u": "https://www.britt.senate.gov/news/press-releases/u-s-senator-katie-britt-joins-president-trump-in-oval-office-for-signing-of-the-lindsey-o-graham-sanctioning-russia-and-iran-act-of-2026/",
+       "d": "2026-09-18"
+      },
+      {
+       "t": "H.R. 5334 as enrolled",
+       "u": "https://www.govinfo.gov/content/pkg/BILLS-119hr5334enr/html/BILLS-119hr5334enr.htm",
+       "d": "2026"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 9,
+     "kind": "claim",
+     "quote": "we gave him the authorities, we gave him the tools",
+     "rating": "Matches the record",
+     "why": "The White House says the law signed Sept. 18, 2026 authorizes and expands sanctions and tariffs on Russia.",
+     "sources": [
+      {
+       "t": "White House: Congressional Bill H.R. 5334 Signed into Law",
+       "u": "https://www.whitehouse.gov/briefings-statements/2026/09/congressional-bill-h-r-5334-signed-into-law/",
+       "d": "2026-09-18"
+      },
+      {
+       "t": "Executive Order 14436, Implementing the Lindsey O. Graham Sanctioning Russia and Iran Act of 2026",
+       "u": "https://www.whitehouse.gov/presidential-actions/2026/10/implementing-the-lindsey-o-graham-sanctioning-russia-and-iran-act-of-2026/",
+       "d": "2026-10-16"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 10,
+     "kind": "claim",
+     "quote": "I was at the signing ceremony.",
+     "rating": "Matches the record",
+     "why": "A Senate release places McCaul in the Oval Office for the Sept. 18, 2026 signing.",
+     "sources": [
+      {
+       "t": "Sen. Britt release on the signing of the Lindsey O. Graham Sanctioning Russia and Iran Act of 2026",
+       "u": "https://www.britt.senate.gov/news/press-releases/u-s-senator-katie-britt-joins-president-trump-in-oval-office-for-signing-of-the-lindsey-o-graham-sanctioning-russia-and-iran-act-of-2026/",
+       "d": "2026-09-18"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 11,
+     "kind": "claim",
+     "quote": "To this day, he's not exercised one of those authorities",
+     "rating": "Matches the record",
+     "why": "Executive Order 14436 of Oct. 16, 2026 set duties under the law and waived them, along with its sanctions provisions, in the same order; no Russia designations are listed by OFAC from then to the interview.",
+     "sources": [
+      {
+       "t": "Executive Order 14436, Implementing the Lindsey O. Graham Sanctioning Russia and Iran Act of 2026",
+       "u": "https://www.whitehouse.gov/presidential-actions/2026/10/implementing-the-lindsey-o-graham-sanctioning-russia-and-iran-act-of-2026/",
+       "d": "2026-10-16"
+      },
+      {
+       "t": "OFAC Recent Actions, Sanctions List Updates",
+       "u": "https://ofac.treasury.gov/recent-actions/sanctions-list-updates",
+       "d": "2026-12"
+      },
+      {
+       "t": "H.R. 5334 as enrolled",
+       "u": "https://www.govinfo.gov/content/pkg/BILLS-119hr5334enr/html/BILLS-119hr5334enr.htm",
+       "d": "2026"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 12,
+     "kind": "claim",
+     "quote": "all of its nuclear stockpile in return for assurances but no guarantees",
+     "rating": "Matches the record",
+     "why": "A 1996 White House fact sheet says the last warheads had left Ukraine by June 1, 1996, and the Budapest document is titled a memorandum on security assurances.",
+     "sources": [
+      {
+       "t": "White House fact sheet: Removal of Nuclear Warheads from Ukraine",
+       "u": "https://clintonwhitehouse6.archives.gov/1996/06/1996-06-01-fact-sheet-on-ukraine-nuclear-warheads-removal.html",
+       "d": "1996-06-01"
+      },
+      {
+       "t": "UN Treaty Series No. 52241, Memorandum on security assurances (Budapest, Dec. 5, 1994)",
+       "u": "https://treaties.un.org/doc/Publication/UNTS/Volume%203007/Part/volume-3007-I-52241.pdf",
+       "d": "1994-12-05"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 13,
+     "kind": "claim",
+     "quote": "Reagan called them the evil empire",
+     "rating": "Matches the record",
+     "why": "Reagan used the phrase \"evil empire\" in his March 8, 1983 speech.",
+     "sources": [
+      {
+       "t": "Reagan Library: Remarks at the Annual Convention of the National Association of Evangelicals",
+       "u": "https://www.reaganlibrary.gov/archives/speech/remarks-annual-convention-national-association-evangelicals-orlando-fl",
+       "d": "1983-03-08"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 14,
+     "kind": "claim",
+     "quote": "when I met Zelenskyy the last time when Lindsey and I were there",
+     "rating": "Matches the record",
+     "why": "His office's releases confirm he met Zelenskyy in Kyiv and that he and Graham were in Ukraine the same week, on separate trips.",
+     "sources": [
+      {
+       "t": "McCaul remarks to the House Rules Committee on H.R. 5334",
+       "u": "https://mccaul.house.gov/media-center/press-releases/mccaul-speaks-support-lindsey-o-graham-sanctioning-russia-and-iran-act",
+       "d": "2026-09-15"
+      },
+      {
+       "t": "McCaul Returns from Momentous Visit to Ukraine",
+       "u": "https://mccaul.house.gov/media-center/press-releases/mccaul-returns-momentous-visit-ukraine-0",
+       "d": "2026-07"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 15,
+     "kind": "claim",
+     "quote": "That has obviously been pulled back. A decision has been made.",
+     "rating": "Partly matches",
+     "why": "Senators' letters of October 2026 describe limits on Ukraine's Starshield access; one says services appeared to have partially resumed.",
+     "sources": [
+      {
+       "t": "Bipartisan letter to Defense Secretary Hegseth on Starshield",
+       "u": "https://www.kelly.senate.gov/wp-content/uploads/2026/10/Starshield_Letter_to_Secretary_Hegseth_-_Version_2_-_10-22-2026_@_03-54_PM.pdf",
+       "d": "2026-10-22"
+      },
+      {
+       "t": "Senate letter to SpaceX on Ukraine and Starshield",
+       "u": "https://www.blumenthal.senate.gov/imo/media/doc/10192026_letter_to_spacex_re_ukraine_and_starshield_finalpdf.pdf",
+       "d": "2026-10-19"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 16,
+     "kind": "claim",
+     "quote": "Correct.",
+     "rating": "No record found",
+     "why": "No letter from McCaul asking the administration to explain Starshield limits was found. The Oct. 22, 2026 House and Senate letter does not carry his name.",
+     "sources": [
+      {
+       "t": "McCaul press releases",
+       "u": "https://mccaul.house.gov/media-center/press-releases",
+       "d": "2026"
+      },
+      {
+       "t": "Bipartisan letter to Defense Secretary Hegseth on Starshield",
+       "u": "https://www.kelly.senate.gov/wp-content/uploads/2026/10/Starshield_Letter_to_Secretary_Hegseth_-_Version_2_-_10-22-2026_@_03-54_PM.pdf",
+       "d": "2026-10-22"
+      }
+     ],
+     "second": "No record found",
+     "agree": true,
+     "searched": [
+      "mccaul.house.gov press release list, Aug. 14 to Nov. 24, 2026",
+      "Oct. 22, 2026 letter to Secretary Hegseth (signers)"
+     ],
+     "video_checked": false
+    },
+    {
+     "n": 17,
+     "kind": "claim",
+     "quote": "as the one who passed the last funding bill in 2024, the Emergency Wartime Supplemental, $60 billion",
+     "rating": "Partly matches",
+     "why": "H.R. 8035 passed the House April 20, 2024 and became law in Public Law 118-50; its sponsor was Rep. Tom Cole, and McCaul's own releases say he fought to pass it.",
+     "sources": [
+      {
+       "t": "Bill status, H.R. 8035, Ukraine Security Supplemental Appropriations Act, 2024",
+       "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/hr/BILLSTATUS-118hr8035.xml",
+       "d": "2024"
+      },
+      {
+       "t": "McCaul Returns from Momentous Visit to Ukraine",
+       "u": "https://mccaul.house.gov/media-center/press-releases/mccaul-returns-momentous-visit-ukraine-0",
+       "d": "2026-07"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 18,
+     "kind": "claim",
+     "quote": "he was one that had the moral courage to put that bill on the floor",
+     "rating": "Matches the record",
+     "why": "The House took up and passed the Ukraine bill on April 20, 2024. \"Moral courage\" is opinion and is not graded.",
+     "sources": [
+      {
+       "t": "Bill status, H.R. 8035, Ukraine Security Supplemental Appropriations Act, 2024",
+       "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/hr/BILLSTATUS-118hr8035.xml",
+       "d": "2024"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 19,
+     "kind": "claim",
+     "quote": "I stayed overnight in Kyiv in violation of State Department",
+     "rating": "No record found",
+     "why": "His office's release confirms a private trip that included Kyiv but does not mention an overnight stay or a State Department rule.",
+     "sources": [
+      {
+       "t": "McCaul Returns from Momentous Visit to Ukraine",
+       "u": "https://mccaul.house.gov/media-center/press-releases/mccaul-returns-momentous-visit-ukraine-0",
+       "d": "2026-07"
+      }
+     ],
+     "second": "No record found",
+     "agree": true,
+     "searched": [
+      "mccaul.house.gov trip release",
+      "McCaul remarks to the House Rules Committee",
+      "mccaul.house.gov press release list"
+     ]
+    },
+    {
+     "n": 20,
+     "kind": "claim",
+     "quote": "With Lindsey's departure, his death",
+     "rating": "Matches the record",
+     "why": "McCaul's July 16, 2026 op-ed, posted by his office, honors Graham after his death.",
+     "sources": [
+      {
+       "t": "McCaul op-ed honoring Sen. Graham",
+       "u": "https://mccaul.house.gov/media-center/press-releases/icymi-mccaul-pens-op-ed-honoring-senator-grahams-legacy-calling",
+       "d": "2026-07-16"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 21,
+     "kind": "claim",
+     "quote": "Roger Wicker, who's the Senate Chair of the Armed Services",
+     "rating": "Matches the record",
+     "why": "Wicker's office lists him as chairman of the Senate Armed Services Committee.",
+     "sources": [
+      {
+       "t": "Chairman Wicker: The Senate Should Pass the NDAA",
+       "u": "https://www.wicker.senate.gov/2026/12/07/wicker-the-senate-should-pass-the-ndaa/",
+       "d": "2026-12-07"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 22,
+     "kind": "claim",
+     "quote": "Mike Rogers is going to still be around, Chairman of Armed Services",
+     "rating": "Matches the record",
+     "why": "The committee's own release names Rogers as chairman; whether he stays is a prediction and is not graded.",
+     "sources": [
+      {
+       "t": "House Armed Services Committee release on the ROTOR Act",
+       "u": "https://armedservices.house.gov/news/documentsingle.aspx?DocumentID=6768",
+       "d": "2026"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 23,
+     "kind": "claim",
+     "quote": "my father bombed the Nazis",
+     "rating": "Matches the record",
+     "why": "His office's June 2024 release calls him the son of a B-17 bombardier; the record is his own account.",
+     "sources": [
+      {
+       "t": "McCaul Observes 80th Anniversary of D-Day with World War II Veterans",
+       "u": "https://mccaul.house.gov/media-center/press-releases/mccaul-observes-80th-anniversary-d-day-world-war-ii-veterans",
+       "d": "2024-06"
       }
      ],
      "second": "Matches the record",
