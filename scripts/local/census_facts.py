@@ -2,7 +2,7 @@
 Usage: python3 -I scripts/local/census_facts.py sub-est2024.csv 2024_Gaz_place_national.txt cities.json > out.json"""
 import csv, json, sys
 ST = {'AL':'Alabama','AK':'Alaska','AZ':'Arizona','AR':'Arkansas','CA':'California','CO':'Colorado','CT':'Connecticut','DE':'Delaware','DC':'District of Columbia','FL':'Florida','GA':'Georgia','HI':'Hawaii','ID':'Idaho','IL':'Illinois','IN':'Indiana','IA':'Iowa','KS':'Kansas','KY':'Kentucky','LA':'Louisiana','ME':'Maine','MD':'Maryland','MA':'Massachusetts','MI':'Michigan','MN':'Minnesota','MS':'Mississippi','MO':'Missouri','MT':'Montana','NE':'Nebraska','NV':'Nevada','NH':'New Hampshire','NJ':'New Jersey','NM':'New Mexico','NY':'New York','NC':'North Carolina','ND':'North Dakota','OH':'Ohio','OK':'Oklahoma','OR':'Oregon','PA':'Pennsylvania','RI':'Rhode Island','SC':'South Carolina','SD':'South Dakota','TN':'Tennessee','TX':'Texas','UT':'Utah','VT':'Vermont','VA':'Virginia','WA':'Washington','WV':'West Virginia','WI':'Wisconsin','WY':'Wyoming'}
-ALIAS = {'Honolulu|HI': 'Urban Honolulu', 'Lexington|KY': 'Lexington-Fayette', 'Anchorage|AK': 'Anchorage', 'Saint Paul|MN': 'St. Paul', 'Boise|ID': 'Boise City'}
+ALIAS = {'Honolulu|HI': 'Urban Honolulu', 'Lexington|KY': 'Lexington-Fayette', 'Anchorage|AK': 'Anchorage', 'Saint Paul|MN': 'St. Paul', 'Boise|ID': 'Boise City', 'Athens-Clarke County|GA': 'Athens-Clarke County unified government (balance)', 'Augusta-Richmond County|GA': 'Augusta-Richmond County consolidated government (balance)', 'Macon-Bibb County|GA': 'Macon-Bibb County'}
 SUF = (' city', ' town', ' village', ' municipality', ' urban county', ' CDP', ' city and borough', ' metropolitan government (balance)')
 def base(n):
     for s in SUF:

@@ -1,0 +1,41 @@
+name: State lawmaker official links, round 2 (test branch)
+
+on:
+  push:
+    branches: [leg-links-2]
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: leg-links-2
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install a browser
+        run: |
+          mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm i -s playwright@1.49.1 && npx playwright install --with-deps chromium
+      - name: Open the official pages listed for this run (one at a time, 2 s apart)
+        run: |
+          mkdir -p /tmp/out
+          if [ -f scripts/leg_links/targets2.json ]; then PW=/tmp/pw/node_modules/playwright node scripts/leg_links/fetch2.js scripts/leg_links/targets2.json /tmp/out; fi
+      - name: Keep what the pages showed as a run artifact (not committed)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pages
+          path: /tmp/out
+          retention-days: 7
+          if-no-files-found: ignore
+      - name: Check the page's state lawmaker cards (local server on 8765, outside requests blocked, 1280 and 390)
+        if: always()
+        run: PW=/tmp/pw/node_modules/playwright node scripts/test_leg_links.js .
