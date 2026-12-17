@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:12:24Z",
+ "updated": "2026-12-17T22:07:47Z",
  "president": "donald-trump",
  "feeds": {
   "Federal Register": "ok",
@@ -12,47 +12,17 @@
  },
  "items": [
   {
-   "id": "st:https://news.va.gov/151856/genetic-testing-helps-personalize-medications/",
+   "id": "st:https://www.energy.gov/articles/energy-department-awards-70-million-rebuild-americas-critical-minerals-workforce",
    "kind": "Statement",
    "n": "",
-   "t": "Genetic testing helps VA personalize medications",
-   "u": "https://news.va.gov/151856/genetic-testing-helps-personalize-medications/",
-   "d": "2026-12-17T15:30:00Z",
-   "src": "Secretary of Veterans Affairs (official site)",
+   "t": "Energy Department Awards $70 Million to Rebuild America’s Critical Minerals Workforce",
+   "u": "https://www.energy.gov/articles/energy-department-awards-70-million-rebuild-americas-critical-minerals-workforce",
+   "d": "2026-12-17T16:56:28Z",
+   "src": "Secretary of Energy (official site)",
    "note": "",
    "side": "said",
    "who": [
-    "collins"
-   ],
-   "feed": "Department statements"
-  },
-  {
-   "id": "st:https://news.va.gov/151746/brothers-unite-for-emergency-preparedness/",
-   "kind": "Statement",
-   "n": "",
-   "t": "Different paths, shared purpose: Brothers unite for emergency preparedness",
-   "u": "https://news.va.gov/151746/brothers-unite-for-emergency-preparedness/",
-   "d": "2026-12-17T14:30:00Z",
-   "src": "Secretary of Veterans Affairs (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "collins"
-   ],
-   "feed": "Department statements"
-  },
-  {
-   "id": "st:https://news.va.gov/151927/remembering-the-wereth-11-whose-sacrifice-was-nearly-lost-to-history/",
-   "kind": "Statement",
-   "n": "",
-   "t": "Remembering the Wereth 11, whose sacrifice was nearly lost to history",
-   "u": "https://news.va.gov/151927/remembering-the-wereth-11-whose-sacrifice-was-nearly-lost-to-history/",
-   "d": "2026-12-17T13:30:00Z",
-   "src": "Secretary of Veterans Affairs (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "collins"
+    "wright"
    ],
    "feed": "Department statements"
   },
@@ -210,6 +180,156 @@
    "feed": "Department actions"
   },
   {
+   "id": "st:https://www.justice.gov/opa/pr/russian-national-sentenced-over-8-years-federal-prison-cyberattacks-oil-and-gas",
+   "kind": "Statement",
+   "n": "",
+   "t": "Russian National Sentenced to Over 8 Years in Federal Prison for Cyberattacks on Oil and Gas Infrastructure, Fraud and ID Theft",
+   "u": "https://www.justice.gov/opa/pr/russian-national-sentenced-over-8-years-federal-prison-cyberattacks-oil-and-gas",
+   "d": "2026-12-17T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/agreement-reached-addressing-unlawful-detention-louisiana",
+   "kind": "Statement",
+   "n": "",
+   "t": "Agreement Reached Addressing Unlawful Detention in Louisiana",
+   "u": "https://www.justice.gov/opa/pr/agreement-reached-addressing-unlawful-detention-louisiana",
+   "d": "2026-12-17T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/3-illegal-aliens-mexico-sentenced-international-conspiracy-smuggle-aliens-canada-united",
+   "kind": "Statement",
+   "n": "",
+   "t": "3 Illegal Aliens from Mexico Sentenced for International Conspiracy to Smuggle Aliens from Canada into the United States",
+   "u": "https://www.justice.gov/opa/pr/3-illegal-aliens-mexico-sentenced-international-conspiracy-smuggle-aliens-canada-united",
+   "d": "2026-12-17T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/justice-department-and-federal-trade-commission-issue-joint-statement-hsr-reportability",
+   "kind": "Statement",
+   "n": "",
+   "t": "Justice Department and Federal Trade Commission Issue Joint Statement on the HSR Reportability of Reverse Acquihires",
+   "u": "https://www.justice.gov/opa/pr/justice-department-and-federal-trade-commission-issue-joint-statement-hsr-reportability",
+   "d": "2026-12-17T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/north-carolina-man-sentenced-4-years-prison-distributing-videos-depicting-monkey-torture-and",
+   "kind": "Statement",
+   "n": "",
+   "t": "North Carolina Man Sentenced to 4 Years in Prison for Distributing Videos Depicting Monkey Torture and Mutilation",
+   "u": "https://www.justice.gov/opa/pr/north-carolina-man-sentenced-4-years-prison-distributing-videos-depicting-monkey-torture-and",
+   "d": "2026-12-17T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/greek-shipping-company-sentenced-pay-2-million-fine-concealing-discharges-oily-waste-ocean",
+   "kind": "Statement",
+   "n": "",
+   "t": "Greek Shipping Company Sentenced to Pay $2 Million Fine for Concealing Discharges of Oily Waste into Ocean",
+   "u": "https://www.justice.gov/opa/pr/greek-shipping-company-sentenced-pay-2-million-fine-concealing-discharges-oily-waste-ocean",
+   "d": "2026-12-17T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/marathon-pipe-line-agrees-pay-more-7m-penalty-pipeline-ruptures-illinois-and-indiana-and",
+   "kind": "Statement",
+   "n": "",
+   "t": "Marathon Pipe Line Agrees to Pay More Than $7M Penalty for Pipeline Ruptures in Illinois and Indiana and Take Action to Prevent Future Discharges",
+   "u": "https://www.justice.gov/opa/pr/marathon-pipe-line-agrees-pay-more-7m-penalty-pipeline-ruptures-illinois-and-indiana-and",
+   "d": "2026-12-17T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/former-us-marine-corps-pilot-extradited-united-states-face-charges-providing-defense",
+   "kind": "Statement",
+   "n": "",
+   "t": "Former U.S. Marine Corps Pilot Extradited to the United States to Face Charges for Providing Defense Services to the Chinese Military",
+   "u": "https://www.justice.gov/opa/pr/former-us-marine-corps-pilot-extradited-united-states-face-charges-providing-defense",
+   "d": "2026-12-17T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/block-inc-agrees-964m-penalty-following-anti-money-laundering-compliance-failures-resulted",
+   "kind": "Statement",
+   "n": "",
+   "t": "Block Inc. Agrees to $964M Penalty Following Anti-Money Laundering Compliance Failures That Resulted in Widespread Illicit Activity on Cash App",
+   "u": "https://www.justice.gov/opa/pr/block-inc-agrees-964m-penalty-following-anti-money-laundering-compliance-failures-resulted",
+   "d": "2026-12-17T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/former-operator-minnesota-based-money-transmitter-pleads-guilty-laundering-drug-proceeds",
+   "kind": "Statement",
+   "n": "",
+   "t": "Former Operator of Minnesota-Based Money Transmitter Pleads Guilty to Laundering Drug Proceeds for Notorious Mexican Cartel Following Homeland Security Task Force Investigation",
+   "u": "https://www.justice.gov/opa/pr/former-operator-minnesota-based-money-transmitter-pleads-guilty-laundering-drug-proceeds",
+   "d": "2026-12-17T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
+  },
+  {
    "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/",
    "kind": "Vetoed",
    "n": "",
@@ -310,21 +430,6 @@
    ]
   },
   {
-   "id": "st:https://news.va.gov/151777/va-completes-major-data-upgrade-federal-ehr/",
-   "kind": "Statement",
-   "n": "",
-   "t": "VA completes major health data upgrade to Federal EHR",
-   "u": "https://news.va.gov/151777/va-completes-major-data-upgrade-federal-ehr/",
-   "d": "2026-12-16T21:30:00Z",
-   "src": "Secretary of Veterans Affairs (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "collins"
-   ],
-   "feed": "Department statements"
-  },
-  {
    "id": "st:https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/united-states-calls-more-member-driven-world-trade-organization-achieve-meaningful-reform-and-secure",
    "kind": "Statement",
    "n": "",
@@ -340,21 +445,6 @@
    "feed": "Department statements"
   },
   {
-   "id": "st:https://news.va.gov/151845/veterans-health-hackathon-problems-to-solutions/",
-   "kind": "Statement",
-   "n": "",
-   "t": "Veterans Health Hackathon turns problems into solutions",
-   "u": "https://news.va.gov/151845/veterans-health-hackathon-problems-to-solutions/",
-   "d": "2026-12-16T15:30:00Z",
-   "src": "Secretary of Veterans Affairs (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "collins"
-   ],
-   "feed": "Department statements"
-  },
-  {
    "id": "st:https://www.war.gov/News/Releases/Release/Article/4679776/joint-statement-between-secretary-of-war-pete-hegseth-and-republic-of-korea-min/",
    "kind": "Statement",
    "n": "",
@@ -366,21 +456,6 @@
    "side": "said",
    "who": [
     "hegseth"
-   ],
-   "feed": "Department statements"
-  },
-  {
-   "id": "st:https://news.va.gov/151756/beyond-broken-recognizing-patterns-we-carry/",
-   "kind": "Statement",
-   "n": "",
-   "t": "I couldn’t heal what I couldn’t yet see: Recognizing the patterns we carry",
-   "u": "https://news.va.gov/151756/beyond-broken-recognizing-patterns-we-carry/",
-   "d": "2026-12-16T14:30:00Z",
-   "src": "Secretary of Veterans Affairs (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "collins"
    ],
    "feed": "Department statements"
   },
@@ -574,17 +649,32 @@
    "feed": "Department actions"
   },
   {
-   "id": "st:https://news.va.gov/151727/nurse-noah-clamans-exemplify-va-care/",
+   "id": "st:https://www.justice.gov/opa/pr/justice-department-opens-investigations-passaic-and-paterson-police-departments-regarding",
    "kind": "Statement",
    "n": "",
-   "t": "Nurse Noah Claman’s humility, hope and humor exemplify VA care",
-   "u": "https://news.va.gov/151727/nurse-noah-clamans-exemplify-va-care/",
-   "d": "2026-12-15T21:30:00Z",
-   "src": "Secretary of Veterans Affairs (official site)",
+   "t": "Justice Department Opens Investigations of Passaic and Paterson Police Departments Regarding Alleged Unconstitutional Permit Delays",
+   "u": "https://www.justice.gov/opa/pr/justice-department-opens-investigations-passaic-and-paterson-police-departments-regarding",
+   "d": "2026-12-16T12:00:00Z",
+   "src": "Attorney General (official site)",
    "note": "",
    "side": "said",
    "who": [
-    "collins"
+    "blanche"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/mississippi-man-sentenced-prison-tax-evasion",
+   "kind": "Statement",
+   "n": "",
+   "t": "Mississippi Man Sentenced to Prison for Tax Evasion",
+   "u": "https://www.justice.gov/opa/pr/mississippi-man-sentenced-prison-tax-evasion",
+   "d": "2026-12-16T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
    ],
    "feed": "Department statements"
   },
@@ -628,21 +718,6 @@
    "side": "done"
   },
   {
-   "id": "st:https://news.va.gov/151828/va-hiring-pathway-reunites-veteran-psychologist/",
-   "kind": "Statement",
-   "n": "",
-   "t": "VA hiring pathway reunites Veteran with trusted psychologist",
-   "u": "https://news.va.gov/151828/va-hiring-pathway-reunites-veteran-psychologist/",
-   "d": "2026-12-15T19:30:00Z",
-   "src": "Secretary of Veterans Affairs (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "collins"
-   ],
-   "feed": "Department statements"
-  },
-  {
    "id": "st:https://www.war.gov/News/Releases/Release/Article/4678371/department-of-war-releases-new-mypay-mobile-app-for-all-military-retirees-annui/",
    "kind": "Statement",
    "n": "",
@@ -683,36 +758,6 @@
    "note": "",
    "feed": "White House actions",
    "side": "done"
-  },
-  {
-   "id": "st:https://news.va.gov/151822/caregiver-save-veteran-husband-quick-action/",
-   "kind": "Statement",
-   "n": "",
-   "t": "Caregiver helps save Veteran husband through quick action",
-   "u": "https://news.va.gov/151822/caregiver-save-veteran-husband-quick-action/",
-   "d": "2026-12-15T15:30:00Z",
-   "src": "Secretary of Veterans Affairs (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "collins"
-   ],
-   "feed": "Department statements"
-  },
-  {
-   "id": "st:https://news.va.gov/151690/special-education-guidance-veteran-families/",
-   "kind": "Statement",
-   "n": "",
-   "t": "Free special education guidance for military and Veteran families",
-   "u": "https://news.va.gov/151690/special-education-guidance-veteran-families/",
-   "d": "2026-12-15T14:30:00Z",
-   "src": "Secretary of Veterans Affairs (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "collins"
-   ],
-   "feed": "Department statements"
   },
   {
    "id": "fra:2026-25535",
@@ -958,21 +1003,6 @@
    "feed": "Department statements"
   },
   {
-   "id": "st:https://news.va.gov/151810/live-whole-health-347-lighten-the-load-holiday/",
-   "kind": "Statement",
-   "n": "",
-   "t": "Live Whole Health #347: Lighten the load this holiday season",
-   "u": "https://news.va.gov/151810/live-whole-health-347-lighten-the-load-holiday/",
-   "d": "2026-12-14T21:30:00Z",
-   "src": "Secretary of Veterans Affairs (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "collins"
-   ],
-   "feed": "Department statements"
-  },
-  {
    "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-socialist-republic-of-viet-nam-on-reciprocal-fair-and-balanced-trade/",
    "kind": "Joint statement",
    "n": "",
@@ -983,21 +1013,6 @@
    "src": "The White House",
    "note": "",
    "feed": "Bills, summits and agreements"
-  },
-  {
-   "id": "st:https://news.va.gov/151789/veteran-returns-work-after-27-years-va-support/",
-   "kind": "Statement",
-   "n": "",
-   "t": "Veteran returns to work after 27 years with VA support",
-   "u": "https://news.va.gov/151789/veteran-returns-work-after-27-years-va-support/",
-   "d": "2026-12-14T19:30:00Z",
-   "src": "Secretary of Veterans Affairs (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "collins"
-   ],
-   "feed": "Department statements"
   },
   {
    "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/",
@@ -3205,18 +3220,6 @@
    "u": "https://www.whitehouse.gov/briefings-statements/2026/11/congressional-bills-h-r-5284-h-r-8352-and-h-r-10159-signed-into-law/",
    "side": "done",
    "d": "2026-11-21T02:33:50Z",
-   "src": "The White House",
-   "note": "",
-   "feed": "Bills, summits and agreements"
-  },
-  {
-   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/11/h-r-10167-common-cents-act/",
-   "kind": "Statement",
-   "n": "",
-   "t": "H.R. 10167 – Common Cents Act",
-   "u": "https://www.whitehouse.gov/briefings-statements/2026/11/h-r-10167-common-cents-act/",
-   "side": "said",
-   "d": "2026-11-20T19:41:38Z",
    "src": "The White House",
    "note": "",
    "feed": "Bills, summits and agreements"
