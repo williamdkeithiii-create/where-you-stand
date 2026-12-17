@@ -4682,7 +4682,48 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
   var box=document.getElementById('trList');
   function e(s){ return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
   function zip(){ try{ var z=localStorage.getItem('wys_zip')||''; if(!/^\d{5}$/.test(z)){ var P=JSON.parse(localStorage.getItem('wysProfile')||'null'); z=(P&&P.zip)||''; } return /^\d{5}$/.test(z)?z:''; }catch(_){ return ''; } }
-  function mine(s){ var z=zip(); return !!(z&&s.zips&&s.zips.indexOf(z)>=0); }
+  /* Congress stories (s.rolls): the vote behind the story, from the official House and Senate roll calls. Your own
+     members are the ones for your district and state (from your ZIP), the same as the rest of the site. */
+  function prof(){ try{ return (window.WYS_ME&&window.WYS_ME.P)||{}; }catch(_){ return {}; } }
+  function myCong(s){ var P=prof(); if(!s.mem||!P.st) return [];
+    return Object.keys(s.mem).filter(function(b){ var m=s.mem[b]; return (m[3]==='H'&&P.g&&m[4]===P.g)||(m[3]==='S'&&m[2]===P.st); })
+      .sort(function(a,b){ return (s.mem[a][3]==='H'?0:1)-(s.mem[b][3]==='H'?0:1); }); }
+  /* The vote behind the headline is a paid feature (Will, Dec 15: "none of this is free"). Same test flag as the other paid parts. */
+  function paid(){ try{ return localStorage.getItem('wysMember')==='test'; }catch(_){ return false; } }
+  box.addEventListener('click',function(ev){ if(ev.target&&ev.target.closest&&ev.target.closest('.tr-try')){ try{ localStorage.setItem('wysMember','test'); }catch(_){} render(); } });
+  function mine(s){ if(s.rolls) return myCong(s).length>0; var z=zip(); return !!(z&&s.zips&&s.zips.indexOf(z)>=0); }
+  var VW={Y:'Yes',N:'No',P:'Present',NV:'Did not vote'}, PW={R:'Republicans',D:'Democrats',I:'Independents'}, CHW={H:'House',S:'Senate'};
+  function rollName(r,s){ var x=(s.qx&&s.qx[r.id])||''; return CHW[r.ch]+' · '+when(r.date)+' · '+r.q+(x?' ('+x+')':'')+(r.bill?' · '+r.bill:''); }
+  function rollsHTML(s){
+    if(!s.rolls) return s.novote?'<p class="tn-note tr-novote"><span class="tag">No recorded vote</span> '+e(s.novote)+'</p>':'';
+    var you=myCong(s), out='';
+    out+='<ul class="tr-rolls">'+s.rolls.map(function(r,i){ var t=r.tot||{};
+      var by=Object.keys(r.by||{}).map(function(p){ var b=r.by[p]; return e(PW[p]||p)+' '+b[0]+' yes, '+b[1]+' no'+(b[2]?', '+b[2]+' present':'')+(b[3]?', '+b[3]+' did not vote':''); }).join(' · ');
+      return '<li data-roll="'+e(r.id)+'"><strong>'+e(rollName(r,s))+'</strong><br>'+e(r.res)+': '+t.Y+' yes, '+t.N+' no'+(t.P?', '+t.P+' present':'')+(t.V?', '+t.V+' did not vote':'')
+        +' <span class="m"><a href="'+e(r.u)+'" target="_blank" rel="noopener">Official record</a></span>'
+        +'<div class="tn-note" style="margin:2px 0 0">'+by+'</div>'
+        +'<details class="tr-all" data-i="'+i+'"><summary>Every member\u2019s vote</summary><div class="tr-names"></div></details></li>'; }).join('')+'</ul>';
+    function row(b){ var m=s.mem[b];
+        var vs=s.rolls.map(function(r,i){ return r.ch===m[3]&&s.cv[b][i]?when(r.date)+' '+r.q+': <strong>'+VW[s.cv[b][i]]+'</strong>':''; }).filter(Boolean).join('; ');
+        return '<li data-b="'+e(b)+'">'+e(m[0])+' ('+e(m[1])+'-'+e(m[2])+'), '+(m[3]==='S'?'Senator':'Representative')+': '+vs+words(s,b)+'</li>'; }
+    if(you.length) out+='<p class="tn-n" style="margin-top:10px">Your members of Congress</p><ul class="tr-yours">'+you.map(row).join('')+'</ul>';
+    else out+='<p class="tn-note">Add your ZIP code to see how your own members of Congress voted.</p>';
+    var fol=followed(s).filter(function(b){ return you.indexOf(b)<0; });
+    if(fol.length) out+='<p class="tn-n" style="margin-top:10px">How members you follow voted on this</p><ul class="tr-yours tr-fol">'+fol.map(row).join('')+'</ul>';
+    return out;
+  }
+  /* In their own words: the member's statement or video on this story, only from their own official site (scripts/member_statements.py).
+     Marked Said, never graded. Not read yet shows as not checked, never as silent. */
+  function words(s,b){
+    if(!s.said||!(b in s.said)) return '<br><span class="tn-note tr-words" data-w="unchecked">In their own words: their official site hasn\u2019t been checked for this story yet.</span>';
+    var xs=(s.said[b]||[]).filter(function(x){ return ok(x.u); });
+    if(!xs.length) return '<br><span class="tn-note tr-words" data-w="none">In their own words: no statement on this on their official site yet.</span>';
+    return xs.map(function(x){ return '<br><span class="tn-note tr-words" data-w="said">In their own words ('+e(x.k)+', Said, '+e(when(x.d))+'): <a href="'+e(x.u)+'" target="_blank" rel="noopener">'+e(x.t)+'</a> \u00b7 their official site</span>'; }).join(''); }
+  function followed(s){ var F=(prof().follows||[]); return Object.keys(s.mem||{}).filter(function(b){ return F.indexOf(b)>=0; }); }
+  function names(s,i){ var g={Y:[],N:[],P:[],NV:[]}; Object.keys(s.cv).forEach(function(b){ var v=s.cv[b][i]; if(v&&g[v]){ var m=s.mem[b]; g[v].push(m[0]+' ('+m[1]+'-'+m[2]+')'); } });
+    return ['Y','N','P','NV'].filter(function(k){ return g[k].length; }).map(function(k){ g[k].sort(); return '<p class="tn-note" style="margin:6px 0 2px"><strong>'+VW[k]+' ('+g[k].length+')</strong></p><p class="tn-note" style="margin:0">'+e(g[k].join(', '))+'</p>'; }).join(''); }
+  if(box) box.addEventListener('toggle',function(ev){ var d=ev.target; if(!d.classList||!d.classList.contains('tr-all')||!d.open) return; var c=d.querySelector('.tr-names'); if(c.innerHTML) return;
+    var id=d.closest('.tr-s').getAttribute('data-id'), s=(TR&&TR.stories||[]).filter(function(x){ return x.id===id; })[0]; if(s) c.innerHTML=names(s,+d.getAttribute('data-i')); },true);
   function today(){ var d=new Date(); return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); }
   function when(d){ var t=Date.parse(d.length===10?d+'T12:00:00Z':d.replace(/Z$/,':00Z').replace(/:00:00Z$/,':00Z')); if(isNaN(t)) t=Date.parse(d); return isNaN(t)?'':new Date(t).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}); }
   function ok(u){ return /^https:\/\//.test(u||''); }
@@ -4691,20 +4732,21 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
   function paid(){ try{ return localStorage.getItem('wysMember')==='test'; }catch(_){ return false; } }
   box.addEventListener('click',function(ev){ var b=ev.target.closest&&ev.target.closest('.tr-try'); if(!b) return; try{ localStorage.setItem('wysMember','test'); }catch(_){ } render(); });
   function list(){ if(!TR||!TR.stories) return []; var t=today();
-    return TR.stories.filter(function(s){ return s&&s.t&&s.votes&&s.action&&ok(s.action.u)&&(!s.until||s.until>=t); })
+    return TR.stories.filter(function(s){ return s&&s.t&&(s.votes||s.rolls||s.novote)&&s.action&&ok(s.action.u)&&(!s.until||s.until>=t); })
       .sort(function(a,b){ return (mine(b)-mine(a))||String(b.last||b.d).localeCompare(String(a.last||a.d)); }); }
   function story(s){
     var you=mine(s);
     var facts='<ul>'+(s.facts||[]).filter(function(x){return ok(x.u);}).map(function(x){ return '<li>'+e(x.x)+' <span class="m"><a href="'+e(x.u)+'" target="_blank" rel="noopener">'+e(x.s)+'</a></span></li>'; }).join('')+'</ul>';
-    var votes='<ul>'+s.votes.map(function(v){ return '<li>'+(ok(v.u)?'<a href="'+e(v.u)+'" target="_blank" rel="noopener">'+e(v.n)+'</a>':e(v.n))+', '+e(v.o)+': <strong>'+e(v.v)+'</strong></li>'; }).join('')+'</ul>';
+    var votes=(s.votes&&s.votes.length?'<ul>'+s.votes.map(function(v){ return '<li>'+(ok(v.u)?'<a href="'+e(v.u)+'" target="_blank" rel="noopener">'+e(v.n)+'</a>':e(v.n))+', '+e(v.o)+': <strong>'+e(v.v)+'</strong></li>'; }).join('')+'</ul>':'')+rollsHTML(s);
     var news=(s.news||[]).filter(function(n){return ok(n.u);});
     news=news.length?'<p class="tn-n" style="margin-top:10px">Coverage</p><ul>'+news.map(function(n){ return '<li><a href="'+e(n.u)+'" target="_blank" rel="noopener">'+e(n.t)+'</a><span class="m">'+e(n.s)+(window.wysRating?window.wysRating(n.s):'')+(n.d?' · '+e(when(n.d)):'')+'</span></li>'; }).join('')+'</ul>':'';
     return '<div class="tn-i tr-s" data-id="'+e(s.id)+'"><p class="tn-n">'+e(s.t)+'</p>'
-      +'<p class="tn-note" style="margin:0 0 6px">'+e(s.place)+' · '+e(s.level)+' · '+e(when(s.d))+(you?' <span class="tag tr-you">Your officials</span>':'')+'</p>'
+      +'<p class="tn-note" style="margin:0 0 6px">'+e(s.place)+' · '+e(s.level)+' · '+e(when(s.d))+(you?' <span class="tag tr-you">Your officials</span>':'')+(s.auto?' · Added on its own from the official record':'')+'</p>'
       +facts
-      +(paid()?'<div data-paid="vote"><p class="tn-n" style="margin-top:10px">How they voted</p>'+votes
+      +(paid()?'<div data-paid="vote"><p class="tn-n" style="margin-top:10px">The vote behind the headline</p>'+votes
+      +(/^(State|City|County)$/.test(s.level||'')?'<p class="tn-note tr-late" style="margin:4px 0 0">'+e(s.level)+' votes can post days late. They are added here once the official record is posted.</p>':'')
       +'<p class="tn-note" style="margin:4px 0 0">Official record: <a href="'+e(s.action.u)+'" target="_blank" rel="noopener">'+e(s.action.s)+'</a></p></div>'
-      :'<div class="tr-lock" data-paid="lock"><p class="tn-n" style="margin-top:10px">How they voted</p><p class="tn-note">Members see how each official voted on this story, with the official record. <button type="button" class="tr-try">Try it on the test version</button></p></div>')
+      :'<div class="tr-lock" data-paid="lock"><p class="tn-n" style="margin-top:10px">The vote behind the headline</p><p class="tn-note">Members see every official vote behind this story, with how your own officials voted. <button type="button" class="tr-try">Try it on the test version</button></p></div>')
       +news+'</div>';
   }
   function render(){
@@ -4719,10 +4761,15 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
   function addCards(){
     var el=document.getElementById('officials'); if(!el||!TR) return;
     el.querySelectorAll('.tr-add').forEach(function(x){ x.remove(); });
-    if(!paid()) return;
+    if(!paid()) return;   /* paid feature (Will, Dec 15): card lines only for members */
     list().filter(mine).forEach(function(s){
-      s.votes.forEach(function(v){
-        var line='In trending news ('+when(s.action.date||s.d)+'): voted '+v.v+' on '+s.action.what.charAt(0).toLowerCase()+s.action.what.slice(1)+'. Not part of any grade.';
+      if(s.rolls){ myCong(s).forEach(function(b){ var m=s.mem[b], i=-1; s.rolls.forEach(function(r,j){ if(r.ch===m[3]&&s.cv[b][j]) i=j; }); if(i<0) return; var r=s.rolls[i];
+          var v=s.cv[b][i], line='The vote behind the headline ('+when(r.date)+'): '+(v==='NV'?'did not vote':'voted '+VW[v])+' on the '+CHW[r.ch]+' vote "'+r.q+'"'+((s.qx&&s.qx[r.id])?' ('+s.qx[r.id]+')':'')+(r.bill?' on '+r.bill:'')+'. Story: '+s.t+'. Not part of any grade.';
+          var hit=[].slice.call(el.querySelectorAll('.card .cname')).filter(function(c){ return (c.firstChild&&c.firstChild.textContent||'').trim()===m[0]; })[0];
+          if(hit){ var d=document.createElement('div'); d.className='meta tr-add'; d.textContent=line; hit.closest('.card').appendChild(d); } });
+        return; }
+      (s.votes||[]).forEach(function(v){
+        var line='The vote behind the headline ('+when(s.action.date||s.d)+'): voted '+v.v+' on '+s.action.what.charAt(0).toLowerCase()+s.action.what.slice(1)+'. Not part of any grade.';
         var hit=[].slice.call(el.querySelectorAll('.card .cname')).filter(function(c){ return (c.firstChild&&c.firstChild.textContent||'').trim()===v.n; })[0];
         if(hit){ var m=document.createElement('div'); m.className='meta tr-add'; m.textContent=line; hit.closest('.card').appendChild(m); return; }
         if(typeof comingCard!=='function') return;
