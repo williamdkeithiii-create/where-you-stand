@@ -200,6 +200,7 @@ def main():
         MEMBERS.update(json.load(open(P('data', 'app.json')))['members'])
     except Exception as e:
         print('member names missing:', e)
+    TV.load_former(P('data', 'former_members.json'))
     try:
         STATEMENTS.update(json.load(open(P('data', 'member_statements.json'))))
     except Exception as e:

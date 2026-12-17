@@ -16,7 +16,7 @@ official records (clerk.house.gov, senate.gov) and checks member by member. Noth
 
 Trending stories never count toward any grade: nothing here reads or writes a grade.
 """
-import re
+import json, re
 from collections import Counter
 from datetime import datetime, timezone, timedelta
 import os, sys
@@ -72,8 +72,23 @@ NOVOTE = {'court': 'This was a court ruling, not a vote by elected officials.',
           'agency': 'This was a decision by a government agency, not a vote by elected officials.'}
 
 
+# Members who have left office since their votes: id -> [name, party, state, chamber] (data/former_members.json).
+FORMER = {}
+
+
+def load_former(path):
+    try:
+        FORMER.update({k: v for k, v in json.load(open(path))['members'].items()})
+    except Exception:
+        pass
+
+
 def attach(s, docs, members):
-    """Fill s['rolls'], s['cv'] (member -> one code per roll) and s['mem'] from the official record."""
+    """Fill s['rolls'], s['cv'] (member -> one code per roll) and s['mem'] from the official record.
+
+    A member who has since left office (no longer in the roster) keeps the name, party, state and chamber
+    this story already recorded for them, with no grade, because their vote is still part of the record."""
+    before = s.get('mem') or {}
     ids = []
     if s.get('bill'):
         ids = rolls_for(s['bill'], docs)
@@ -95,15 +110,19 @@ def attach(s, docs, members):
         by = Counter()
         for b, v in d['vm'].items():
             cv.setdefault(b, [''] * len(ids))[i] = v
-            p = (members.get(b) or {}).get('p', '?')
+            p = (members.get(b) or {}).get('p') or (before.get(b) or FORMER.get(b) or ['', '?'])[1] or '?'
             by[p + v] += 1
         rolls.append({'id': k, 'ch': d['ch'], 'date': d['date'], 'time': d.get('time', ''), 'bill': d.get('bill', ''),
                       'what': d.get('title', ''), 'q': d.get('q', ''), 'res': d.get('res', ''), 'tot': d['tot'],
                       'by': {p: [by[p + 'Y'], by[p + 'N'], by[p + 'P'], by[p + 'NV']] for p in sorted({x[0] for x in by})},
                       'u': d['url']})
     for b in cv:
-        m = members.get(b) or {}
-        mem[b] = [m.get('n', ''), m.get('p', ''), m.get('st', ''), m.get('c', ''), m.get('g')]
+        m = members.get(b)
+        if m:
+            mem[b] = [m.get('n', ''), m.get('p', ''), m.get('st', ''), m.get('c', ''), m.get('g')]
+        else:
+            old = before.get(b) or FORMER.get(b) or ['', '', '', '']
+            mem[b] = [old[0], old[1], old[2], old[3], None]
     s['rolls'], s['cv'], s['mem'] = rolls, cv, mem
     if s.get('auto'):
         last = rolls[-1]

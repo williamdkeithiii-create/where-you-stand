@@ -5,6 +5,18 @@ import json, os, re, shutil, subprocess, sys, tempfile
 ROOT = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else '.')
 SCRIPT = os.path.join(ROOT, 'scripts', 'trending_refresh.py')
 base = json.load(open(os.path.join(ROOT, 'data', 'trending.json')))
+# The rules are checked on the code, not on today's news: if today's file has no Congress story, a saved one
+# (scripts/fixtures/trending_congress_story.json, dated today for the run) stands in. The saved file itself is
+# checked separately by scripts/check_trending_votes.py.
+if not any(x.get('rolls') for x in base['stories']):
+    from datetime import datetime, timezone
+    _today = datetime.now(timezone.utc).strftime('%Y-%m-%d')
+    _fx = json.load(open(os.path.join(ROOT, 'scripts', 'fixtures', 'trending_congress_story.json')))
+    _fx['d'] = _fx['last'] = _today
+    for _n in _fx.get('news', []):
+        _n['d'] = _today + _n['d'][10:]
+    base['stories'].append(_fx)
+    print('  (no Congress story in today\'s file; using the saved one)')
 bad = n = 0
 
 
@@ -19,7 +31,7 @@ def run(mutate):
     os.makedirs(os.path.join(d, 'data')); os.makedirs(os.path.join(d, 'scripts'))
     for f in ('news_rules.json', 'trending_outlets.json'):
         shutil.copy(os.path.join(ROOT, 'scripts', f), os.path.join(d, 'scripts'))
-    for f in ('rolls.json', 'app.json'):
+    for f in ('rolls.json', 'app.json', 'former_members.json'):
         if os.path.exists(os.path.join(ROOT, 'data', f)):
             shutil.copy(os.path.join(ROOT, 'data', f), os.path.join(d, 'data'))
     D = json.loads(json.dumps(base))
