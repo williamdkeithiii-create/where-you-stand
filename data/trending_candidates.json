@@ -1,50 +1,15 @@
 {
- "checked": "2026-12-17T00:06Z",
- "about": "Not shown on the site. News of government votes in the last day, covered by 3+ outlets. A story is added only after its official record is checked.",
+ "checked": "2026-12-17T09:46Z",
+ "about": "Not shown on the site. Government votes and political news in the last day, covered by 3+ outlets, each with the official roll call it matches. News that matches exactly one official roll call becomes a story on its own; news with no recorded roll call is never given one.",
  "candidates": [
   {
-   "outlets": 42,
+   "outlets": 58,
    "items": [
     {
-     "t": "House passes college sports bill limiting foreign athletes and coaches' buyouts",
-     "s": "Scripps News",
-     "d": "2026-12-16T16:06Z",
-     "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcUk0Y2U0MTNpb2Voa3JaZEJObHFpM3V5MHpsVGhMa29IY0VybDJVLWtvc0dmX0p6dmVXY3JIa2ZZQTJaaTFlSXZjb1U1bFpVQTNTeVBNdGY3NElwR0pWY0pDZzhSVEhfUWl6Qk1kZzZLN2UzOHZqa2I0b3ZuZklWelplVTR3VFlPcEc1bmExbm4wNDBiYTQ1RWFaT0dVWEdla1VaWlJEZnRhU0taUjdkRjBfeUExUkpiNDV3Q1BMa2I4Zw?oc=5"
-    },
-    {
-     "t": "House passes sweeping college sports overhaul on 2nd try, after adding limits on buyouts for coaches",
-     "s": "CBS News",
-     "d": "2026-12-16T01:44Z",
-     "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBlTERWeF9VdXM2UVhYemRpRjBsdTlqbGItQ1ZQYm9vZlFVeGJrTEZUeTFvVElUUk9XN2JPd0dhNHJNdXdFR2xDSGJnejZvV1I5NVBUYzlTNFNvajU2UnVvRUlHN3lQQjM4U2Zydm9Kc0xpanROSzhBVA?oc=5"
-    },
-    {
-     "t": "House passes revised college sports bill with limits on international athletes and coaches’ buyouts",
-     "s": "The Oakland Press",
-     "d": "2026-12-16T19:18Z",
-     "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNkRZWDFnektNV1hQR0lPOG5QZW1QX0VLanVySzhZb2RTNWpMM0xHVG5xbjlZYzF1bnlSMjBMYVB2WC1LRnpJMXBJSXQ1MktLTEc0U0xyWEMzdURzQTEwSUlpNUV0cHVSbkFfMEFxYURmSjlXZ2JZOWRUd1RoaWZwRHF2Ny1ET243LWlJUQ?oc=5"
-    },
-    {
-     "t": "U.S. House passes legislation to limit international NCAA athletes",
-     "s": "USCHO.com",
-     "d": "2026-12-16T18:34Z",
-     "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQM2pXTTlsTnR1TzhENXduYTV1b0lZaDc2aEVCbEFPcmdJdTBKVEROd3BRcGtSZE9SZl9yLTJnREJiOGpxVEZPM2dwQmlUWnp2TnI3UlZYQnp6VTRIcEpUaGI3SEJQQ0ZCdkxDTGpTaU5HaTM3YlpHUng0RFV1d3BhQ3lhaEc1RHI0N0w5YW9lcFFnYllnRW16aWtCeUc3U1E?oc=5"
-    },
-    {
-     "t": "House passes college sports bill capping coach buyouts, eyes Senate",
-     "s": "Quartz",
-     "d": "2026-12-16T22:19Z",
-     "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdTJLd0VCaG9xM0xuRWFPRjVkOG5kTWV5ZzhzeGpTaWhsRXp2VFFTVl8tcmZuNzJTYVdxeWhxUjhINnpsSEstNGVrdktVNVBGeHRDNWZzSDJ3aUJvQkZzcUxMak9oNndXd1RnWVZ4R2tabmpKYlpoUzdXcGpFbW1DXw?oc=5"
-    }
-   ]
-  },
-  {
-   "outlets": 40,
-   "items": [
-    {
-     "t": "House passes amended Protect College Sports Act in bid to 'restore stability'",
-     "s": "ESPN",
-     "d": "2026-12-16T02:09Z",
-     "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM3VnMVJaV3UxLW5WUk96WE9ZaGJOakhxNlV6UWpPUFRqR1pJcFdZeUVuRldoeW9uU1ljeklramI4Q2JKSnRiZjRVTkZMSGtZeUoxLURlWWRwTm0yc0lVdnRwQmRUMDNQNE5Fd2NPOTBLYVdIWEtmYVlBOEY0cFdHbXQtM29FbUpaV3E3NVliVGRGYjA2UkJVMkJVdHFoNVNQclVUWXNSUHhSNlgzSEppN1hBeUtWTFNk?oc=5"
+     "t": "US House passes college sports bill capping international athletes at 20%",
+     "s": "The Guardian",
+     "d": "2026-12-16T15:09Z",
+     "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYW5iWmQ1OWI5c3lZRmNsQl82czJsV0ZUREZWaENPUWt6YkVtb0M5UkpjQjdEc1JBT3NMamp6RDd6STMxOUZ4a2szOElSX1RwYmYzVTYyRTc1RTZLUUtBb2lDTDBsUWcyZnUxVm1JbzBrYy1WRTM1elg2c3RDcVhMTWMyM0VMcUxXUVYySnJ1RGk2ZmlDaktkcFNR?oc=5"
     },
     {
      "t": "House passes Protect College Sports Act: What it could mean for student athletes",
@@ -53,68 +18,42 @@
      "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUXVkcGlLQVpzTGJrREdxTlNfMjJzYTRWa1hxTXR6UkRFQWtBVW0wOVdJWGdLek04ckhOcnFZckxjV1ZJb3hjUmZHQlZBQzlUT1AtMEhMVEdsdWR2cFgzRUFHbTQ4bWgtV1Vidnc0aGFBMDd3NFRfd1F1NGpKSWxlb1V0RGVqWG9vSDRRQzdkN1ZZaU1IdGdVZ01VOA?oc=5"
     },
     {
-     "t": "House passes revised, last minute college sports bill",
-     "s": "Taipei Times",
-     "d": "2026-12-16T16:00Z",
-     "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5jZ2JDQUIzLTJvRnpFc0plM0JzdzBVVUFNbmJkbUVrUnVhRXQ1QVdob1lDMm4wSVdUSEdtWUdBTmJUNGt3NzJ5MDZCTXhJWHI3cm1QcmJoLWN5Q0pwS0JHMGo4VTNQM0lfQTd6LWpkRHlSSWtJSzVadQ?oc=5"
-    },
-    {
      "t": "US House passes Protect College Sports Act",
      "s": "KFYR-TV",
      "d": "2026-12-16T16:07Z",
      "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOVN4UTBfUUdzMFBNeG14a3NGRHlXZkZ4Y2wzVUVMU094NTFLVEFRMU1kYWRYdHZMQWFiRU9rd2lzLUdQWXA2cUt5ZjJ1R2JqUkZzTVRDTGtyZkM5dDFzdmZ4MVE5SDZLYWJrb2lTU1dLWmlVb1FLT2hmRS14UDBuQW1xWdIBlwFBVV95cUxQOWNUZ3NHdXJTWE1FUFduMXRmUUw2elpzeTlmdFpzNVZjbHJSVWF6eFdYeEo5YmVlSktFZ3BrMFFTR0s4V1FyRmJOUlhjOGlNV0U4ZUItSWkyM2wtYlBKZi04cENFbXZuaU5ZWkh1M1g2N0dRY2Fycjl6Qlp3RVFFby1xakZDWG0wVUQzM1UtV1lmZXY2Q29V?oc=5"
     },
     {
-     "t": "House passes sweeping college sports overhaul",
-     "s": "Axios",
-     "d": "2026-12-16T01:31Z",
-     "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMaGVPUWRsQWk4bmtIRVNPSnh6OWNVeDRSbG1aaWJQRE1wNE9vMVZxYTQ4RUNUUGZTQ1g4anJVYlpXdV9SSllhT25wYzUwWVc0Vk9lVURaeUl1eFVBeDFJQlZaVEI2NEYyTjhaUmFIdHNhV2FkTzhla3lB?oc=5"
+     "t": "House passes revised, last minute college sports bill",
+     "s": "Taipei Times",
+     "d": "2026-12-16T16:00Z",
+     "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5jZ2JDQUIzLTJvRnpFc0plM0JzdzBVVUFNbmJkbUVrUnVhRXQ1QVdob1lDMm4wSVdUSEdtWUdBTmJUNGt3NzJ5MDZCTXhJWHI3cm1QcmJoLWN5Q0pwS0JHMGo4VTNQM0lfQTd6LWpkRHlSSWtJSzVadQ?oc=5"
+    },
+    {
+     "t": "House passes college sports bill limiting foreign athletes and coaches' buyouts",
+     "s": "2 News Oklahoma KJRH Tulsa",
+     "d": "2026-12-17T09:05Z",
+     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONy1HVGtka19aSkUzaTI1d2ZVQ2pjVVNPVnJFbjZTWExiTGJxVGlLbjRldXp2dUg1dkhiRDBJMnRacWpwODNkTlptT3VKYXRGaFMzWFpqTjJrOHlON1VmWFdoMU1JR3loeDU1b0tsY3F4bkxPSnlGTnpoQlpGT01tUnVORFgwdHYyM0lRMHRxU2Y0YW5zalI5MFVodHhXQ1lxRDJFWVdDTU5kZG5RejNOcXRMT1p1eFkxdVloSUo0SmJVUDlIV0pUNQ?oc=5"
     }
-   ]
+   ],
+   "roll": "H-2026-364",
+   "record": "https://clerk.house.gov/Votes/2026364",
+   "note": "fewer than 3 straight-news outlets"
   },
   {
-   "outlets": 21,
+   "outlets": 47,
    "items": [
     {
-     "t": "Senate passes bill banning Chinese automakers in U.S.",
-     "s": "CNBC",
-     "d": "2026-12-16T23:54Z",
-     "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRy1MTnNYcXliR1M4Y0hUbTIwOVRDeXl0S2F1RTljOE1BeUhrZTAzZU9JZlQyQm9BeWhtTF9relZINVhPeF9tZ3JoLTVXd1ZGbjR3eEgwTTdXSWtCV2VGcjNRR2tUYk5hVGFRYjlFUEdMTHRjV21qVkN0QnRzb3I3bnowa1rSAYoBQVVfeXFMTnJzeGdSYWwzbVRnVHVwazNEMkJsMzVYdnA5S0RjTko3SXEwaURfalN2MmNsSVUwMnE0Rm5tOE5VR1VzTUNTbkM0QzlLOWNvRVNvQy05ZGFWaTRMX0hfT2hhd0l6a3ZRc1BfcXJJRVEyaHE0Y2dpaFZobGk0Y1JYVUJYYlRlS2pOcnBR?oc=5"
+     "t": "Senate passes bill to fund maintenance projects for national parks",
+     "s": "KCBD",
+     "d": "2026-12-16T17:46Z",
+     "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUUF0TXpzbHVaWUNpbEk4WHNqNy01MmhZdWQwZmtlTFhQTmRUM0Y5eTI2LWpmbXpzNUh0RVVMSXJ1WFFVUEFhdmF0Tld4b2VWbUNocWZ4UVdHOHhxbXVITGNIc3ZiVHhBU29DaFBCcXR1NUpRc3ViNndzUW12UDFLcEJ6QVQwSFZWNW50ZUtGYzVFMjFYcWFuME5SM1c3YWM?oc=5"
     },
     {
-     "t": "US Senate passes Chinese car ban through at least 2042",
-     "s": "Reuters",
-     "d": "2026-12-17T00:05Z",
-     "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmhUZGZpa0ZtZDF5QkNKY04yTW1EWUxPRWVhMGdfYzVZOVMwQ195eU0za2poOVRRSXFSWUg3QmNwd004RkdkZl95dnlsUS14dkRBUVlWN0Y3V2ZvdnZIcGdlZ2ROVzhQTmtXRWhpUkZKWElNNXZzMjQwWjZxLVNjOEw4TmUzSDZaVllESFlJN3V2eDZyRHlkZg?oc=5"
-    },
-    {
-     "t": "US Senate passes Chinese car ban through at least 2042",
-     "s": "South China Morning Post",
-     "d": "2026-12-16T23:32Z",
-     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNd3hMNEh6ckRsNTdKbG9lRWdrdFcxVl9YeHlYQ1I2MFc4MWZua1FqTk1hWTJzcjU0QzlzbXVTTDVOZnVtdnBFelhKLUxlM1U3bDd4c3FDamxhdGpWSUY4X2JNZHdSZ1ZoU3pZeTNrbldoUktVVkV5Y2lkLS1IVFBJa0t0WnZ1M0cyZmRsYVA5eU9UNWFQaVNIeGFTOEVER3ZWNHVXX0FXRVlFa19vUEHSAa4BQVVfeXFMTUhlV3NWdlloLVptQU94WmFSdlZuOXVjR1d4NlZiQkxwaUV6QV9vTktRclFSNU8xdFo3ejU5QThnUHBVTUw4eUJETmFGSDNQdzJULS1sd1VrOVUwb0I5VTBxUlhPT2o3bzVBeFJnZ2FKOEZDVHFNbTZmRk5tUGJxLW84STM5TzVZSWV6SXVEZXdOSy1sc183eFNEcWxNY0d4N2NSM2dlX2dseFVuWnFn?oc=5"
-    },
-    {
-     "t": "US Senate passes Chinese vehicle ban, bill likely headed to Trump",
-     "s": "The Detroit News",
-     "d": "2026-12-16T23:41Z",
-     "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWEVnRVFwdmNzbjZxUllJZ0wycUprXzZLY2cxakFQcy14d1M0bnVnZ0NGU1FKaExCZ2pDUml5N244aU9aZjhJaFYzM3RINlRmZWRta0ZSQzdmUG1LWGdDTUE1bFZuTFlEVnFZOGZxWjdvdEo1azNLMjNES083WE9tak01OWUzaFhYblVENDBRUTczSUVBbjlV?oc=5"
-    },
-    {
-     "t": "Senate Passes Bill to Reauthorize Legacy Restoration Fund",
-     "s": "National Marine Manufacturers Association",
-     "d": "2026-12-16T16:27Z",
-     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zYmlGaW9pb3NYSkpRTjFxTTRZcHFGekp2aF9aUkl0Q3ZsM1dTX0FBTnhtTF9KcUtvVXVyeEdya3Iyc0ZxRkp5RlhzdEpBN0MxMXc?oc=5"
-    }
-   ]
-  },
-  {
-   "outlets": 12,
-   "items": [
-    {
-     "t": "Senate passes America the Beautiful Act to fund national park maintenance",
-     "s": "Valley News Live",
-     "d": "2026-12-16T21:34Z",
-     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZmRlS2ZqTmp2UzFqRmdpMG13RFZyZ0hCR0JJaGF4UEswcjhLTnQ1MEZjVTRTb2Jva2NFTzhKWVBIaV8xTlVFckNCaDI2NGxVZlpXQWV4LUd3b1N3UmFkcnhhcnROSjJyZHR1U3RGS0pKeUJYUXllOTBMdWtFTE90OTVuS2h6RzQxSDRzc09MNTJvQ3JBN0ZLY19nbk5DZkFMQzdYdEFTcWdVQjdzN0E?oc=5"
+     "t": "Senate passes bill to fund maintenance projects for national parks",
+     "s": "FOX5 Vegas",
+     "d": "2026-12-16T17:46Z",
+     "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQY2lrdEN4Q2psRG50QTRfTDk1VzhYcEN3UUNqTWFITXhkeFBOcFBCX20yMVAxMFNWbUdzUUNRZF9JTzRVSFk1N1lSZGpLTFVZbnZQbEtsb1ppYlM4NXBQMS1VTGQ0R0Rray1Rd0pFZ2lFZDlERXZUMXpHcmp2MlVMSldFLXZsWXpLWjRON1dVLTBvWU90cGI1VGZSdFlrbnRweHdjNkhn?oc=5"
     },
     {
      "t": "Senate passes bill to fund maintenance projects for national parks",
@@ -124,26 +63,355 @@
     },
     {
      "t": "Senate passes bill to fund maintenance projects for national parks",
-     "s": "KTTC | Rochester, MN",
-     "d": "2026-12-16T17:46Z",
-     "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTDJLWEVxWnU2T2lzN1VES2NMcTJTTzh3b3NSR01TT2twcnktNGtzTkpyNmJfM21TOGxzZU9OUTBxSjV4eEt5ZzdtRzNxNnVheENPb0FhVkdLZWNxSHh1WXNCRkJQNTZpWnd5NmNJYm50VUN2bUJmeFY4d3NIdjNPbE1TZ3Q0aUktRkRFOTJ0RkcxeWg1WTh3S1RpTVpuLWs?oc=5"
-    },
-    {
-     "t": "Senate passes bill to fund maintenance projects for national parks",
-     "s": "KTIV",
-     "d": "2026-12-16T17:46Z",
-     "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRlZseEVCSjJEdFROMlItZzdUakJNRGlNZTIwN2ZGZUpOYzFtQmFrQzM0OXdtMEdmbFE4bFJNTnRCQWx5aWl1bzJMaWtpT01LS3pNM3A3dXMtYXExZDBLZU1XUXVfc3VwQS05QTRuNXliTWVYWVpwSE95VC1GdVNua3ZpXzlkTi1VaGdRRmplV2lLbUZ4UE9GbmFIekt2ZlE?oc=5"
-    },
-    {
-     "t": "Senate passes bill to fund maintenance projects for national parks",
      "s": "AZ Family",
      "d": "2026-12-16T17:46Z",
      "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNamJjeHVQTG9odE14SWJjcTNGWDVJQXp4d2JWOUp6SVZtTDQtdGllT1ZPeE1tdDFSTFRPQkk1SG5mTW5YMl90VWoyUzNqdWNPM01nU3hIWmdKZEFfTG5nZHF4dWwxM1JEbWJ3c0J5LUFnQWVXXzFYV1oxMjFpWldZaDdocDdmSWRLZUNCUktuNXVRQWgwNzNYVE8xMmNhLWt2dE50VQ?oc=5"
+    },
+    {
+     "t": "Senate passes bill to fund maintenance projects for national parks",
+     "s": "WLOX",
+     "d": "2026-12-16T17:46Z",
+     "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbXNlVk9CLXpNU0VzdnFVM0ZyTWwtaTJVTkdxTEViQzVqTGJKbGpvZmdQV3pPVVlWRlo1X2xnTGN3SzlhMTgzbWZYMThWdFRvVXVocFd4c0c0UWFnTkNqb0NGeHRQdHlDR3l3Y2FubmFfV0hkUjduc2htbVYyY0VtTXhESk1mb29tdnY3c2FyeHZUWWZGNkRIUnMwb3ptZTQ?oc=5"
     }
-   ]
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
+  },
+  {
+   "outlets": 25,
+   "items": [
+    {
+     "t": "Trump Vetoes Epstein Files Bill Minutes Before It Became Law, Defying 419 House Votes and a Unanimous Senate",
+     "s": "Nyakundi Report",
+     "d": "2026-12-17T07:09Z",
+     "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeTU0UjVGdDdURXJHMmFZbnFiaG9oLVFKS2pRS1o1STNwVkRoaW5xNURQUzVfbXk5SWtSSUdrNXdnWWlOSFc0aHpueW9hckkwTFZxTllzaXJSdVBDQ1pRRFNxcGxSQ2RxU2RmTGtBcWoxQ3JqZXpWVTBKZmVQTDFOZEdIalI2VmZ0WUlUUDdOVDRzUi1BMms2ZzlMZkNGcXQwcHk3bGdnSEFubnY4VW5Da1pKbmxPaFJyWWxPeEpHNVN2eFJMeFFTTUliSGxNY3NZb05tNDliczNvT2M?oc=5"
+    },
+    {
+     "t": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
+     "s": "CNBC",
+     "d": "2026-12-17T07:29Z",
+     "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBUdGxISHhnN3dJeVdzTlJrT2dGS1NkU0xGWUNqUVFjZl9xenRsTERYajlKVF92bVl4THluZFNZTjh1XzhQcXlKTmVSYk1kODRtYmhTVUVvNEUzZkJOZUhUNklmaTRpRkdiMzhwOXU5ZW1KLWY2NEx30gF8QVVfeXFMUE5DVUk0T3pSXzUwdk92WmVGTWJiQUt2bUNJdXJsdERSVEFXenpnbmZHTXEzRl9RM1JmTGJrMmsxRElCdHE2MmIyYzBRaG5ERk5WQjZaaWFCLWY2LXlNOXhHNmt4c0VmaEtxMzVBYXNtanIySHV3M2JVY1VGNA?oc=5"
+    },
+    {
+     "t": "Trump vetoes Epstein files bill minutes before deadline",
+     "s": "BBC",
+     "d": "2026-12-17T07:32Z",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zTldQd1FmQVBTU29GOE9nRFRGWlFHYklhNXdiUjJBVENTQUZFVUNRZXpIRHdQbkkxQXZqUWJYcFpqTnNmQTlQaDBFSlNmUHhIcFRzYURWUzhHX0E?oc=5"
+    },
+    {
+     "t": "Trump vetoes bill forcing release of more Epstein files; House set to vote on override Thursday",
+     "s": "i24NEWS",
+     "d": "2026-12-17T05:19Z",
+     "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMVRwYjk3dnhQUlVybHdTNjExTy1aUU9DejVhcmtMVGc5MTYwOHI4NmdrdmJtNXZiVUNLRTNvQUFjLVIzV2RteVhLeXdzOWVKeDJCMmxjaGJyczZaWVdCd3praTIwLVlYazlmTGk0Y1AwWnBVTGJhbm5ZSGI0dl9qT2hKMVBGMXpfNDYzaHltcUVUa0NDZk5weE9KNzNqcE5ENHZfZWhIaXRNeGVNQ04xN1lmeHk0Qk1ROThZb0ViRjhWbFRIbjJRS1h5Q2d6Yk84WHI2alE1MTNtS0ZXcHF1M2xfNC1Yc3lW?oc=5"
+    },
+    {
+     "t": "Trump vetoes new Epstein files measure, risking override by Congress",
+     "s": "The Washington Post",
+     "d": "2026-12-17T09:29Z",
+     "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTlNfQjRjRFE0cDYzX1ZGQU12a2NtZWZ6eVRIMDJDSEZxU01sY0tTV1ZjbFVJb3R2SGY2aFgtV1dwYkhWdzdGZ0daNGtGaEdkWVo1N2tKNHFzU2xCRWdkS284X29HajBnTlljMjRTVEZ3cEtXU05NTFBYRUtiUEI3S0FVeHl4azZLN2RtMFRiVmc1eE5nLVVIblZR?oc=5"
+    }
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
+  },
+  {
+   "outlets": 23,
+   "items": [
+    {
+     "t": "Senate Passes Sweeping Ban On Chinese Cars Ahead Of House Vote",
+     "s": "Yahoo Finance",
+     "d": "2026-12-17T00:58Z",
+     "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT0xia3BZZ0s5V1ByUmlZSmZrRVBvMWRhUnhwOHpFYVNPMmhvbzhXeGQ3ZXFUR0JPQkVLZFJxODk0aldQMHZydjlLVGRiX2JtX0Vld05NY1JQdGJPWmViU1k3a3NFRXVna0JwNFZMUTFIQkR6dnRseHhvLXkzWS1idWEyS1NjR0lRZGxXbnBDNDVPbkh3cWRmdlNsaXplZUF6?oc=5"
+    },
+    {
+     "t": "US Senate passes Chinese car ban through at least 2042",
+     "s": "Reuters",
+     "d": "2026-12-17T08:28Z",
+     "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmhUZGZpa0ZtZDF5QkNKY04yTW1EWUxPRWVhMGdfYzVZOVMwQ195eU0za2poOVRRSXFSWUg3QmNwd004RkdkZl95dnlsUS14dkRBUVlWN0Y3V2ZvdnZIcGdlZ2ROVzhQTmtXRWhpUkZKWElNNXZzMjQwWjZxLVNjOEw4TmUzSDZaVllESFlJN3V2eDZyRHlkZg?oc=5"
+    },
+    {
+     "t": "US Senate passes Chinese car ban until at least 2042",
+     "s": "South China Morning Post",
+     "d": "2026-12-16T23:32Z",
+     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNd3hMNEh6ckRsNTdKbG9lRWdrdFcxVl9YeHlYQ1I2MFc4MWZua1FqTk1hWTJzcjU0QzlzbXVTTDVOZnVtdnBFelhKLUxlM1U3bDd4c3FDamxhdGpWSUY4X2JNZHdSZ1ZoU3pZeTNrbldoUktVVkV5Y2lkLS1IVFBJa0t0WnZ1M0cyZmRsYVA5eU9UNWFQaVNIeGFTOEVER3ZWNHVXX0FXRVlFa19vUEHSAa4BQVVfeXFMTUhlV3NWdlloLVptQU94WmFSdlZuOXVjR1d4NlZiQkxwaUV6QV9vTktRclFSNU8xdFo3ejU5QThnUHBVTUw4eUJETmFGSDNQdzJULS1sd1VrOVUwb0I5VTBxUlhPT2o3bzVBeFJnZ2FKOEZDVHFNbTZmRk5tUGJxLW84STM5TzVZSWV6SXVEZXdOSy1sc183eFNEcWxNY0d4N2NSM2dlX2dseFVuWnFn?oc=5"
+    },
+    {
+     "t": "US Senate passes Chinese car ban through at least 2042",
+     "s": "Tri-City Herald",
+     "d": "2026-12-17T03:13Z",
+     "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNmY5TU9MRkhJLTBGNV9tRjVRcUVnWHdQUjFiNTFKRFc3eWhYaEdsQ1Q5MmUzSHVvVTlpeFVMbXdCUFJ5TGVaYlVUTjB0WDdtLWdQVTdrb05XSU16YkpKLURDUXFtRzUtZjRuQV8zM1VfMnlrc0R6Z1NNamJhYjA5Z29HcXJMQQ?oc=5"
+    },
+    {
+     "t": "Senate passes bill to ban Chinese cars until 2042; House vote next",
+     "s": "Seeking Alpha",
+     "d": "2026-12-17T08:56Z",
+     "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMjM3a2N4VW0yWGFyYnBfNkNlSmhjcGUxa1QxNm45YVhhQWE4d3FHYXJFbHNIYk44dk03M1lHVnpoaEhUeFJrU0tMMFJJNmgyLWVJVFQ5eFNGQVhCSVdmbVFUZmZ1S0pET2Rra0tHcEVEZlR1QnIzRWdjdlJFWXBIYV9n?oc=5"
+    }
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
+  },
+  {
+   "outlets": 20,
+   "items": [
+    {
+     "t": "Philippine Senate votes 14-4 to convict Vice President Sara Duterte",
+     "s": "MLQ.ai",
+     "d": "2026-12-17T09:09Z",
+     "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS0tsUDhMZm5qYm5wNHoxQlRuX05QaHM5LWpUT2puZ3ZuRUFSZEEtUmNta3NFMUxTa292M1VmdHdhdEQzUTd1Rm1pOFZxSS1YWWRpdTdXWjQ4eHNTakpua29QUENtWkxrSS1kT042dHNDclNYTHJ6elVXZGpqWmxwdWw4SU1paWRRWF9JYUg5cTdTZw?oc=5"
+    },
+    {
+     "t": "Philippine Senate votes to impeach VP Sarah Duterte",
+     "s": "Al Jazeera",
+     "d": "2026-12-17T09:14Z",
+     "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbkFyYW5SMklaMHRhWUJYTjlOQUNFVzdwMEc1d3NhRlczaTRCbEN0ZnB0YkNXRHFjTzRZT29ZYUxVOVRyX3A4SW03aHRCSTRXekxkOEVBOXNXRWhlelVjeW9kZ0h4cU5nNDBMb1hLeEJ0bGl1bjlVVW4zVzRvS05kT2x0aWIxdmxTT1ZyR1J0OThFWUZRZVJ5StIBngFBVV95cUxOcUJHM3YxbW5zbUp1d1g0cVlMOGZjMWdqaGdDUTJpOUc3c2QyT2Rxak9aMERzWE9pTFFvVVpWeDhpZnRYdnNmVGgxMzlIV0dWaXByLUhEbndrckFFNXJYamRlSVAwSk92YWdoXzR0VVgwZ2JBOVM2bXhoLXBCeExnNXRUelJrWWZoUk03dDhBaTNUZ09KWGVwZmJIZ1FyZw?oc=5"
+    },
+    {
+     "t": "Philippine Senate Votes in Vice President’s Impeachment Trial",
+     "s": "The New York Times",
+     "d": "2026-12-17T06:47Z",
+     "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcTg1WDE5eWpPQWV4ZGpyVFdKUXlJQVB4Q0RDSmM5TmdoYmJEamhiLUtUeVRrbmNVeHZhTnBnNkJiaHZiZHRmN2VKMnh0eEtuM2UyT0ljSVpUUjV5M2NwWndidkZYdlduaDRCZ3p3REpqMXoxSmFyWHhzRUNMNXJ2T0VkdzdPZEY4c2JneVlJYXdMM0hubnpNRHRQNTFTRHFLa3p0UWFzMWdWdXM?oc=5"
+    },
+    {
+     "t": "Philippine Senate opens voting on impeachment of Vice President Duterte",
+     "s": "Anadolu Ajansı",
+     "d": "2026-12-17T07:51Z",
+     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcG1NZEJSdkM2cVBsaUNLZkhTd1RURUt4UllRdFUzVFY3UnQtdEE3M2RnajVTZmVtWFVyTHhRVXpGS1J2Sy15S01yMDFjOVhDTmFQdlhpcm11T3VKOUE1dk85RDFzeHNmNjJoZVRqUGlVa1Y1ZHQ2VHNuUjhIazJCUWNXeTVhYnpUbTFhOF9xRjRoWnZwOVd3Ml9BSTZ6UUgzdW9QU3Z0Z3cxZjNRdG5HanRQTQ?oc=5"
+    },
+    {
+     "t": "Duterte Poised to Be Ousted as Philippine Vice President, Barred from Politics",
+     "s": "Bloomberg.com",
+     "d": "2026-12-17T08:59Z",
+     "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbW9lZVVRcG5OQl9WQ0JXTUlxaW4tMWswc0pKalBfd2dNNHdoM2czS3M2U3FZdkhPS3BQMVg0RmJQSVVMeXVPVzNWRzNtXzBlLVpUZzdXTHU0MTRWZC1UbzE1ajU2Sms5YmZxa3A4WkJXS01aMDJpYWEtUEZiNlQ5RVJsVkZkU0Y2bkttck11MlpJSHJkbTdhZ1g4eFYwaEJhRmo1MzI5NnJIb0FxSHQwN25ycS1nWGlFbm44Tnd0OUpxZmh6ZUlV?oc=5"
+    }
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
+  },
+  {
+   "outlets": 11,
+   "items": [
+    {
+     "t": "House passes veteran benefit bill that previously divided veterans groups",
+     "s": "The Hill",
+     "d": "2026-12-17T04:29Z",
+     "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTUkyQm1Fc2NIdHZ5Zi0tS01iLWEzUm5NZlR6OFoyZ0w3QzA2dExBaEJiYmpVdkRlRjltSDNKa1g3S3F6ZWJybUhLXzBKTGZQV2pQNmYtWUlTdzVhejcxZDBfTlJwQllMT1ZRZ1A4MWRMY0RvWFpsRm1mMWlPTUI0Smt6RmpSUlMw0gGOAUFVX3lxTFBoQW1EeTZzQm9lR09TVmYtYk1XNjB4YkVTcG1hSTU1NEticzhLRmtXb3BLcUlxM1RmbXIyWFFoNDFCSDYzc2JUY1FMRTNpY19JNTJCa04tSnkxWnpydXk2WjdjTVVISjFJWFUyVmlQT25uV1hFM3cyNkJ0VzNvTk5lYzVPM1U2dEtQdXNPQmc?oc=5"
+    },
+    {
+     "t": "The House passes air safety bill, ROTOR Act",
+     "s": "WUSA9",
+     "d": "2026-12-17T03:54Z",
+     "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTmFyQkFybTZDZm5ZdHVWNW5ZOWM1RWk5TEJXQVYwNy1pNmkzTFBkY051RHV5RDVROUZDeU9NZ3BtMzRMcXd4b1JZanNfeWlDV0ZsamJTYnA5REE4R2l6eVVRWVVfbE4wajIzZXRzSUxYbHp2ZXF2M252dmhYMV9WTnRKZXppbm5mYk91NlUwdHhaRjNBaU9zbl9rZjVEcjBKb2NsU1BxVW1iWk1YajJhVGh3QWZlVFZuSjlRNzFoenFxZUE5Q0Y4?oc=5"
+    },
+    {
+     "t": "House passes amended college sports bill",
+     "s": "WJHL",
+     "d": "2026-12-17T03:50Z",
+     "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRm04WjdaUlY5YVBsd1NCZ0FfSmlOaU5CZTdxemtvZVNIanF1Z1l5R0dtNzRJbEdZSF9WZGc4cmNaVEdiY3hqZUxrdjFqU1c4TVVnQXNnUVVRalJEQWdoYjVtZ2ZsU2ZVQzdmYUUyNWhtUTloaWxQT05GdF9KME15MXhB0gGHAUFVX3lxTE1FSDN4XzVZRmdRck93a0dVWWRFSnlQVjN4ZEdzaGoxckRLSFNsTWJZNGIzMXM2d0VUazNtV2NRYThXS19UVU5OMmVFSHN5MEVoSUt4MkhnMEtyQnI1cGJOcEpGU2NPQ2tBV2h3V3pOeWlIdnZEQjJDbExMcWgxbUxIUGx5TWtHRQ?oc=5"
+    },
+    {
+     "t": "U.S. House passes bill to streamline arms sales to Taiwan",
+     "s": "Focus Taiwan",
+     "d": "2026-12-17T08:31Z",
+     "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9jWTY3M3MzZnFCUUlpN1ZtcUNGLVNtSmRQX1NybVluRDVweTBLVlg4N3lNQWxsdHNzWTNtYkF2S2gzUGd3Ym12S3k3ZGhwMTQyaDE5blpOZw?oc=5"
+    },
+    {
+     "t": "House Passes Bill to Establish National AI Research Resource",
+     "s": "MeriTalk",
+     "d": "2026-12-16T18:35Z",
+     "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc3VzZFJmS1hCNmQxaGQyYVVoWkFjYWhlYmx4ZldMT1pEei1NTkFoOHVEVHRkQU9ha01PaUxSOXFFNzRMdjhhTE96Yy15ZW02VWhhXzF0bkc2YWtFbTBaalpnT0ZVOTR3U2o4Z1hqNjgzeEVyVEdOVUs3UEF5ZTRZMmQ4bGRPT0lhMHRUWnZKZ1BKVW1UVHFTSzhKRQ?oc=5"
+    }
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
+  },
+  {
+   "outlets": 11,
+   "items": [
+    {
+     "t": "The House passes 5-year farm bill with rare buy-in from both parties. Senate action awaits",
+     "s": "Devil's Lake Daily Journal",
+     "d": "2026-12-16T17:00Z",
+     "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYW9oVnoteHBHLVJMcnFNZWN5SmxCZDBpbGxOamh5b0N0cDc3NUZaRHZMRDZScW9pVVBkWlBTbUZyZl9CSldRTURFbmFHSXpqdTRtN3lrV2FMM2U3T1ZMZ0EyblAwMFBjekI5TFgtZ01mWFBMNWMzdVdHWmhaZW9Oa2hCbnVQZkl3dVE1YlB0MUY3M2FIeHdhWlpQdTZJSUdHeWpncVBVSlFzLThhUlN3ZWkya0V0RDZMdHRVWUluT0VvYkJfRmRrT0s5WGdaTktk?oc=5"
+    },
+    {
+     "t": "Senate Passes Bill to Reauthorize Legacy Restoration Fund",
+     "s": "National Marine Manufacturers Association",
+     "d": "2026-12-16T19:12Z",
+     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zYmlGaW9pb3NYSkpRTjFxTTRZcHFGekp2aF9aUkl0Q3ZsM1dTX0FBTnhtTF9KcUtvVXVyeEdya3Iyc0ZxRkp5RlhzdEpBN0MxMXc?oc=5"
+    },
+    {
+     "t": "Pennsylvania Senate Passes Tax Bill",
+     "s": "Legal 500",
+     "d": "2026-12-16T18:23Z",
+     "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNGtiTEdBVHgwcm9nX1FjMVdoOUpOYnllekV3Uy0taFZkOFhXbVl3aVJSRUszNDlsR3d6V29qSXRFd05mcWkwS2JTMVNJeVBScUhxMjJrLUYwNFVmbEV5YWo4Q1VjRDBpQ0dXZ1dtbjl2Yk9tc252Y0hGUG5nbW9VSGQ2X3A3NzdoS0k3SWZOaVBkNmh1MWc?oc=5"
+    },
+    {
+     "t": "Senate Passes Tribal Housing Overhaul, Urges House Action",
+     "s": "Law360",
+     "d": "2026-12-16T19:27Z",
+     "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN24yRnVfbko2bmtxakRPYlVtTTRLZVFPZ3RrYnZOY3NCNGFaU29EX3ZoVG12WU1BbllFRWxUVXRxTVh0X0xObTZ4Tkw1MnYwRUpaeEpaSDNpMUNVZjZIS1M5UkQ2MnZiR3hvYXpQU1F1VnBqRkJKZ25WSkQ2TENyYS03V2xIYWptQVduN1JpSTRqeklLZmkzWTBQTG7SAVZBVV95cUxQOU5BaTZfc2FRWG5SWWEyN01tTDFFNmJzOHJSQmcyOVR4LWZBcVhVeDhkbHphQ25hWl8wRTR5aU16NGQyckV3aUZXdVUxOE9ySW9WVDJZQQ?oc=5"
+    },
+    {
+     "t": "Brazil’s Senate Passes Crypto Customer Protection Bill",
+     "s": "The Defiant",
+     "d": "2026-12-17T04:36Z",
+     "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUEc2MVMxSVhucktjTFplLVFDSnBzZXMyd0Z5RnN3NmtVRXlPcjRVdlh5TjJsV0tVQjl1RlUxTUIxbzdoVUxGa09aZ1loTHplQVkxaWpNb3lvR3ZyU1d0NGlhdThNcEp0UE4yLTAyRXU5QTRENkcteElhaVQ5YlJERGlLZGpabnJ1WG5adFplbmI3Y09jRWdv?oc=5"
+    }
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
+  },
+  {
+   "outlets": 9,
+   "items": [
+    {
+     "t": "House passes aviation safety bill nearly 2 years after deadly midair crash",
+     "s": "CBS News",
+     "d": "2026-12-17T03:47Z",
+     "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMXZ5Ymo5R2hBUlZLMTc2b2tjaUZ0TzV4VmlxbGNnYURqamNzQmpjRzNwZ3dOUHp1ZUZnVzJoeTBWQTJKR3Q3QTRLeWpZVzRhQXZFMlZnUmJiWGNTU3RERm1GaUFpY3REVHlNV050WE5WSjBIcjQyQ2R3VGRnQVNjc0dB?oc=5"
+    },
+    {
+     "t": "House passes aviation safety bill pushed by NTSB and midair collision victims' families",
+     "s": "WJLA",
+     "d": "2026-12-17T04:02Z",
+     "u": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQZVNmd0x5OENWZ1Joalg2LTV3UDdwQnkzeHVrejc4ai04TW1vVEVHUHA1RHhZZUNSZTNVRjRaem54Nm1pU0g2c3RNUTMyUTNZSjdjSGdQbTdWY01NNHp4QTRFbl9Xc0JXMm5fcU91dXRnUlpadmdEZnIzdWNXR1ltaFI1YUREU2VmcHZNX1hKT1ZNTm5BcVJ5UXY0aW9KRzZJZE5maUltTHUyT3ZtZDNLc2tDVHJ4WERVcjZMRDlRNWdGUThxRGF5cTliR3NwUGdxNHYzX1dqYWM1YWRvVWlpMVZtQnY5dnBWMVoySWQ0N0xHaW94aklBN0t3Um5BRHN6dmpKZFRR?oc=5"
+    },
+    {
+     "t": "House passes aviation safety legislation after push from families of DCA plane crash victims",
+     "s": "FOX 5 DC",
+     "d": "2026-12-17T03:45Z",
+     "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaTR1S3dHMlVCcXp2RVc1ZGRYamdpWEZJbVJlb3hnNmdCUVpNa1RLVW9PV21feG9sXzBzVWRPQnJzMkZtZ3pwZ0hHNEc0OEwwc2RWOUwyNkZubTFETVNqX1l5bDZxMTJGS3MtSDNpSVBnUWdocmttRzc3SmY4ejllZHo2SkJYa3BiSi1pZUdTbnI4aHk4NG9qVzZpYi1iWGVWZ0w3QlFfdDZTWXVjQkpvc3FWR1ItcmJs0gG-AUFVX3lxTFBuX1dlUDBJb1NEYy1BS3RKTno4eFdiUU5JMGJwelZVUHo0Mlg1aHNFQlY5dHVQa0pvdEV0T0pnRENWNFg3MWVRdG53Vi1mcFNQSDFzRURMd1JBdEFmZ295b240cEtTMEpMeXhRMlZ1c0RUdndTV0Fib0VLTjFyd2MzdWEtSWFxby1zMnEtWHVvZnM4dzdYMHEwTFlQbm16Z2VJNUdaejRwMkJ6akQwZXFoTG0zaGNyR3NtRUdOUUE?oc=5"
+    },
+    {
+     "t": "US Senate passes bill to ban Chinese car sales for 15 years",
+     "s": "Chosunbiz",
+     "d": "2026-12-17T07:06Z",
+     "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaW83QTNNQUVLMzJubWtCMnNrZGdPZHZPU2NkNWZfLVcyMkZYY3R2dXRQSEo1cUlkRjBDMG02bEtlVy1xanBpam55MFlJYXBuOEo4TkFjX2hrUVo2ZkZBRG1CcE5sSFItY2JLeEhabFlaMk92QzM4bV9pVjhER1FCdjBfNVJwTDZL0gGcAUFVX3lxTE41UndQQlBYMUN6OEFGMDViQm4xeVdUSEl0aHRxQjJWODgtdW1xeUotSkRtenQzaG1TYW9QLTg0Y2FVaV9xcGRUYjgzRjhCdWppd1phZDVscU16ZFJiNjJ3bVgyYWthbGU3eVIyVGdMbXc4MDNSYWJtWDhOcm9abWhyeGZHV2p5YnFwNFVzRWlRMmNpM2RFQjZ2WUZkVA?oc=5"
+    },
+    {
+     "t": "US Senate passes bill to ban Chinese cars for at least 15 years",
+     "s": "CnEVPost",
+     "d": "2026-12-17T00:46Z",
+     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE90ZHBXa2E0VGdKcGJLMEZZUzJYOXNlTjdmaWMxa0Rob0JWeW5pOFFsNFRkYjFoMGRHSkRjdTJ6bk9XV2xnczJ3VGpoS0pVVFhYdlJmOHZ6REZWMmtwVHl3eXlXNjFnUmJxbUNoWFNQZW90a2M?oc=5"
+    }
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
   },
   {
    "outlets": 6,
+   "items": [
+    {
+     "t": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
+     "s": "CNBC",
+     "d": "2026-12-16T23:54Z",
+     "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRy1MTnNYcXliR1M4Y0hUbTIwOVRDeXl0S2F1RTljOE1BeUhrZTAzZU9JZlQyQm9BeWhtTF9relZINVhPeF9tZ3JoLTVXd1ZGbjR3eEgwTTdXSWtCV2VGcjNRR2tUYk5hVGFRYjlFUEdMTHRjV21qVkN0QnRzb3I3bnowa1rSAYoBQVVfeXFMTnJzeGdSYWwzbVRnVHVwazNEMkJsMzVYdnA5S0RjTko3SXEwaURfalN2MmNsSVUwMnE0Rm5tOE5VR1VzTUNTbkM0QzlLOWNvRVNvQy05ZGFWaTRMX0hfT2hhd0l6a3ZRc1BfcXJJRVEyaHE0Y2dpaFZobGk0Y1JYVUJYYlRlS2pOcnBR?oc=5"
+    },
+    {
+     "t": "US Senate passes Chinese vehicle ban, bill likely headed to Trump",
+     "s": "The Detroit News",
+     "d": "2026-12-17T00:32Z",
+     "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWEVnRVFwdmNzbjZxUllJZ0wycUprXzZLY2cxakFQcy14d1M0bnVnZ0NGU1FKaExCZ2pDUml5N244aU9aZjhJaFYzM3RINlRmZWRta0ZSQzdmUG1LWGdDTUE1bFZuTFlEVnFZOGZxWjdvdEo1azNLMjNES083WE9tak01OWUzaFhYblVENDBRUTczSUVBbjlV?oc=5"
+    },
+    {
+     "t": "U.S. Senate Passes Bill Banning Chinese Vehicles Through At Least 2042: 8 outlets compared",
+     "s": "NewsCord",
+     "d": "2026-12-17T02:20Z",
+     "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVjM4MC1SWmV0cXc0VjNYUlZZc1RNRnRZWHVQbVRvaWYwY3JDRW1reUU3T015U0d0SmVVVi1VM2NqMXhEUzJyX1FQemtINXRmMmVYRVNvbVpFcEZlSDY3OU5tRkRZSE5idi0xYV9PTU1RWTZjX3lXbDBGRHRnWW4zczloTUt0VFlIamlNZUYwTFN4ZWNMU1BjMkVaeUN4aEw4V2FTMHFiTGROYTlydEl6UF9KTUVvSEMwOXZfQUZDT1VPVE5qLVdqUmtKX2V2aVdETDBMZXZ3VHQzQQ?oc=5"
+    },
+    {
+     "t": "US Senate passes Chinese vehicle ban, bill likely headed to Trump",
+     "s": "The Derrick",
+     "d": "2026-12-16T23:58Z",
+     "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNRTdzLURFWFlGa2dfbVhQbHlDZjNrN1d0U2xQajd0V1hhRVJNNEFrMmNMbFpCZm5KUUNSaWFuVDE2NmNodFlUcWdXU3VkWWtmTmFYRTBub2FXQ29fWFk1eXZVZlhEbUZXTy14UGxzV1lHRUg3OHphRGZ5X2hFVl84MlVCbVMtR2drM1B0TTZJeWhiSnhoV3NZSl8yVFZ1LUpyTXNNMWJwR2MyQ3BOMzB3SnRRYUs5OW9CdlYxMmtiZVNpdzJUTnhfbS1KeTdWUFZXTlphNjZzWDN6QkJuRlp0bzFiX3ZYX0NDeVdsZmRidmFQQQ?oc=5"
+    },
+    {
+     "t": "US Senate Passes Bill to Shut Chinese Automakers Out Of American Market Until 2042",
+     "s": "Times Now",
+     "d": "2026-12-17T08:48Z",
+     "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNXzU0dm82RmlnTS1sYWVuRmxBRzNCczQzUVU0Wm9CcjRvZmRRdVVYVjhuaVFRTFhDUTFPWk55Tk9uOFdMeXZfUW9LdDd5d0pYZjlxN0NieTRveE9pUC1yaDIxOWxfVjljOEFwYWVSem01NlJEbXhRRHJtaE56Z3hxVlFERWVqUEhsRVpDQy1XcnFTa3V5S1lQNl96UkltSGkycF9vZnFIRlQ4SE41LU9vWFlpaHRlbkNQQlhJVUpPU1pMOWl2aWVjb3ZJT3NEMzhIWVRkdkpla19JTVnSAeABQVVfeXFMTmdpdHZDY180VlRleVFuXzA1bTdwUHF4bFY5TDkwYmtCT0k3WUVBallWb1NVRzJqZVlPRDVoRE5aOG55UG80a2JoZmlXMG9pRWZDNk1CNlM3OTZEU3VSRGtaNngwemtHY3ZhejBCQUNTbnR6c1ZjX2pXVElOWHRXSlNZdEtybWhwZXhhMUZKbTFsank0X0RoeElrZnlSR1dhZXFwR016VWhaYnI3N3lSNXAwRU5nR3BuWFdRYmQ1VXQ5UXNLTVhGMXI3Tkd1REdBenZmT2VnSUVMamxzdHpTenc?oc=5"
+    }
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
+  },
+  {
+   "outlets": 5,
+   "items": [
+    {
+     "t": "House passes bill to extend key FISA program through June",
+     "s": "Nextgov/FCW",
+     "d": "2026-12-17T04:39Z",
+     "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWmoxNTQ4d3NjUUZ1SXlTSy1meVQyMWl0NUZxamd2d3VZRzl6MTZDWmV1bV9YVzVvLXZuSldFWEVENEM3ejhURHh2Wk91bWR1ZEg5UW9EcEJlcXdfMHFrMzJJTl9zMERMLVJBUEFIRVdrYlpmeG14WGZOTHVYdG44dXJhNHJlZmpaMmhwVEpZVF9wckw3MFE1bVZqemdmemhmMlN6S0tQZnVNVlJxQS1ydWRVaGF3a3BTSmdCSElEanZqdw?oc=5"
+    },
+    {
+     "t": "Senate passes bill banning Chinese cars in US through 2042",
+     "s": "TVP World",
+     "d": "2026-12-17T06:30Z",
+     "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZVJ1bHlnWkwyeUJrQ1VYajdqV2hMUGx5dVNlM3J4ZFhXSmJWc2dSMUNsUjF5c3dyWWFRLThlMHR5Yy1uM2RESjl3OTh6QXNBZlh4VmdvSXVtUG1WUjZZTlY1OVVnLU5IZmRmWklTRnN4d3hWeGk4aUMxUHdHQThGaU82alZGeFc2NnJrUg?oc=5"
+    },
+    {
+     "t": "House votes 333-88 to revive FISA 702 through June 2027 in Johnson deal",
+     "s": "MLQ.ai",
+     "d": "2026-12-17T07:04Z",
+     "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVkR5cW9vVXVVc0dzcTBlZXkwWWhFSkxoUF92Wk9TOFBvQU1iRXlHSF9HMG5VQUhyQjFEbGlNS2IxbmhUb3F2QjNNNzB5Ylh3T0ZFNmFPVXFsaTZrREtrQmdnQjkta1FrTWJqS0VtWklzLXF5VmI3QUYtVkdOaXdNenc4WmtMYmtTYklCWTY1dW9ZT09idkYw?oc=5"
+    },
+    {
+     "t": "House votes 333-88 to extend FISA Section 702 through June 17, 2027",
+     "s": "Tippah News",
+     "d": "2026-12-17T06:33Z",
+     "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOb0dWNjJ4elllNzNUejJGQWVQTGJHR00zeVpBNEpmT3JHdzNzVHR0b2xtdktSTVdhWXJPaTR5a1UyQkNQOWhTaTlIeUVqQVl6ME5oNXl2WTFocUVUTVBicFhVVGV2eGFobXBkRTM4VFNFVVVWMFIyNDdvdDlBczhfNHBMb2QyVHFDX3J6a2Nib3FEVlZlZ1FfQ0FNTDN6UnMyck50bTNiMA?oc=5"
+    },
+    {
+     "t": "House votes 333-88 to extend Section 702 surveillance until June 2027",
+     "s": "Inquisitr",
+     "d": "2026-12-17T04:17Z",
+     "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE01QjFnZmtQS3JFakVjcWNZNm5aMktLUUpKbHk2el82cU9YSlRXNEhvZHltRDNocFI0bFc3S0lTTWQySHppT19pWFZib29QZ3FPeUNOdy1GQWszTzlTWkFPNXVVcXNpd0xxV0g3VUxkdFNfUQ?oc=5"
+    }
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
+  },
+  {
+   "outlets": 5,
+   "items": [
+    {
+     "t": "US House rejects defense policy bill, raising concern it may fail for the first time",
+     "s": "Bilyonaryo Business",
+     "d": "2026-12-17T04:45Z",
+     "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYlJZN0xsdktoeER1d1M3YmIxTTVhek9FQkRPNk9kNWYyakppZnpUS0FkMGEzRkY3NWdpNmJVV2l3aEdPUld6Z3hBcmpkc05yR1FkUjkwX0dBM2w3YU5tczNrS2lxRmJTRkVmOTFVZjJIaElDWS1RTlllTzM2RlV1V2pwY3lxYXlNbUZKZWxma0dzTTN3UHBoMm0yRTBQNVRNdVBCOHYtWFoyVWxpaXE0WjhCNDAtNHJL?oc=5"
+    },
+    {
+     "t": "US House rejects defense policy bill, raising concern it may fail for the first time",
+     "s": "Reuters",
+     "d": "2026-12-17T04:30Z",
+     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcUhxUVB0Snd2S2FWYk9wYTBnS1BrTWhRQkNhbW94OUN2NGJDWkwwWGdHRm9NV3U2YkhSeWg4ZWlleTMyRHJOOV9WclVZN1RNZkx0Ym9zakNJOEthY3d1Mng5U2V1NUE2QlRSZktXNzBwQ2o5LTg2ZFkwaUtOSUZISktVR3NkV0NGQWNjWmxZX0VHZ2hybFBWTUMwUzJhSGhwQ0NsRmpoWTJUQjgxczBPQ3ROSXU?oc=5"
+    },
+    {
+     "t": "House fails to advance defense policy bill named after Rogers",
+     "s": "Alabama Daily News",
+     "d": "2026-12-16T13:52Z",
+     "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWEFCdTV0SjFUakRldXZMR2h1dDNPVXdwM1pFd0FYN2RfZHNYa3NzODRobFR2QmF3cEMyVXhKRkJvRDRzeV9RRGR5QnFtRWlQRUVSYk9HbnZRZFNERlVQVzhIOHpCN1RabXFjRi0weXNfODlWenY1a09uYW5Icm5lNjllZ3JoeVQzc29WUWFKbw?oc=5"
+    },
+    {
+     "t": "US House rejects defense policy bill, raising concern it may fail for the first time",
+     "s": "Al Arabiya English",
+     "d": "2026-12-17T05:58Z",
+     "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcHpfMVA0SVFyckJfOUdYNm9OczdyWHV3UEVwQUQ3T05ieUJXRm1ySWU2QWJTQUhSYmJfNDRNN1dLcThsVEdYSHpqdzFuTXNxZGRjelY3cTdlOXdsV2dnZHhqY1hjZ29rbWZMWnFPdWlXd3hYSWRlLXhtaGdnSUdsRzZnVWlpUTNzdzE3Xy1KSDFoN0xuYjFkOUxUMDhsN2VhRFI3Q2RLTnZQa3FVZmJ2UTJkVHIwc3ppcVJsNmFxZVpxclhhWHZKSnJldlVUMDV0WXpmRHplZHl3TFXSAeABQVVfeXFMTVlhUEFhM0JGNnJuMHgtSjNoMnRaWnBIVEhOT0JTLUU3MW1fTXpFNVFCcnduQ0U4ZEpreXNxc0c3X3BvQWlpenVUZUN2NG5qSW1xR0l3cmZBelNrdW1GcDRIdFJSZmgzcU5LeDJBWjhaWE04ZHZlZ2JGTjlGWF9TbFJyaHFzbW9QT1RPMXBJU3FqV3FMa25mRUpBMWhkbUlDdUJTdG52R2dnYjFDVnhTRnhibnpyaTF2WFVLUnlYUG9ESVZLRFJ2b21qRU5OWHhnaHF0WHNURzlHdkVwNTZuZUY?oc=5"
+    },
+    {
+     "t": "US defence policy bill could fail for first time in history",
+     "s": "Sowetan",
+     "d": "2026-12-17T06:01Z",
+     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMERIekJaNVZGd0RWYkRta1FiRlpDV0ZZZTF0cU1rekQ4Y2ExMGZBeGJWSy02QW9LZFQyUFhoZkxwVVh0LUZNNE1pLVhWcHl6QzVfVTRnbENJMHY0T0NrNjd4X2ZPcWRiS2xXY004Y3JBblI0VWVDdzUyWXoya1FuODNkdGhtQVFTd1VEWWluQlJwcGQxM3dLZUkyQS1lalcxSTNUOWtuVFZFWXFK?oc=5"
+    }
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
+  },
+  {
+   "outlets": 4,
    "items": [
     {
      "t": "Pima County supervisors approve new data center rules",
@@ -168,87 +436,75 @@
      "s": "Northwest Iowa Now",
      "d": "2026-12-16T16:12Z",
      "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONEUxZjBoX0cxRldZajBndWs3VURnX2FFUU9SODRrOUFhaFRlM2o3cWRIWTlzdjZ1Z0ZDUnQ5SDQ4TGdfVzdCZFE0Yjc1Vnd3QkFjUXJhWmhObHRHSXpGVGl4dnVYUHFBeWVibDZWTUkydDhZeU1OZmttMHVVVDUzN21LaEFsX0RrUkMydHNDYVl6SEpkdklFRmY5MFRnWnRsRVE?oc=5"
+    }
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
+  },
+  {
+   "outlets": 4,
+   "items": [
+    {
+     "t": "Heinrich Sworn In as Senate Energy Committee Chair as House Passes Albuquerque Indian School Act",
+     "s": "Forth.News",
+     "d": "2026-12-17T08:48Z",
+     "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5KdFBtNU5lQ1RleldYWll1N3FQVF9hMWZsYXdVM0N2MlBhTFFBblp4RFdHdjRHYm5od1J0QVBmdms0YkVPWU1XM1hlTE4yWVBOeWEwS2V1Sm9oVUxvNGxmdTdR?oc=5"
     },
     {
-     "t": "Pima County Board of Supervisors tightens data center regulations",
+     "t": "Senate passes Chinese vehicle ban, sends it back to the House",
+     "s": "Automotive News",
+     "d": "2026-12-17T00:46Z",
+     "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc2NwblE1cHo1TW1CamlfeHY3R2NrTkFhVDcwa0RvOG9VQWZ2WWtlYU9wSlo2OV9USXozdU5nMTY5RHExUFJ5czZLekg2d2xEZ05OYVB2bVZkU2FWTllUTWtFTEdKcERJeTRFd29uQzdfSzMwSW1zSGgzN296b3NyVmdjcUxDV3FSdGhFZ3hoWlh1NE9jMWU4?oc=5"
+    },
+    {
+     "t": "Senate Passes Chinese Car Ban, Setting Up Final House Vote",
+     "s": "Bloomberg",
+     "d": "2026-12-17T00:07Z",
+     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaTNBb1ZjMUpVSEx6d2YwTXNPVGNTVFlmY29nMENQaWhNbTQxVWZkTk96Z0xla1hQWThXejlHa0ZEdjVJejFOZlhxdV82Zm5MNFF1cU1mMzdPdDF6RG00Qnh4b3BMMHNvTkpyeHpUcUZzWFNiUGtGeU5tMXk2TTBvY1NuRkVvX2tKV2dZaHFTUlM4NUg3UFdEWm5uWnRSRnVmdVhPamRGLXVBb2FmNkpzVg?oc=5"
+    },
+    {
+     "t": "US Senate passes Chinese car ban, setting up final house vote",
+     "s": "The Business Times",
+     "d": "2026-12-17T03:24Z",
+     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY0liMGpUMm9aWGZGWTVDbUluMk1DTHo0OTFGZkViUWNrWWlqLVgteFJsbVRiNGx0andUY205VlhVN1hWUTJjSF8xX3dxNlpqa1k5eHJZaVZOSG5Qa2lMNXF0RDVCdUJnb3c2UUh2UHlrUU85ZlFLVVQzSDdCRlFHdGJZaS1Cb25LYmF1bjBsd0Z4SWlGRDdkS25pNXR1WWtiMzJJ?oc=5"
+    }
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
+  },
+  {
+   "outlets": 4,
+   "items": [
+    {
+     "t": "Governor DeWine Signs House Bill 532",
+     "s": "Ohio House of Representatives (.gov)",
+     "d": "2026-12-17T07:17Z",
+     "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYmFEN0ozMThLQi1hVUVBR3h4RkVIckV1R0s3TkUtU1lVanVzRk9FOXk1bjVTOVNlY3R1a0s0UmNjMXNJbnRnUU1GX19QQnlfcF9RUTBZOEdzZ3ZFc1djYk1GdzI5SXlLOFhCdjhiblV4NGpHaXZrQzVteXUwdTF0SjIyaHJrN1pU?oc=5"
+    },
+    {
+     "t": "Governor Pritzker Signs Bears Stadium Bill",
+     "s": "Effingham Radio",
+     "d": "2026-12-17T06:12Z",
+     "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdGhOY2tJMmE1LWpIdTM2RkhVTHF6MExmZmdFYy1zMGRQQ051SHJaUE9uZFFnYU9RYUs5dTRMSmR0SDgxVVA5QXBPMmp1RVlQeTVFbjZmOXlZRHRGV1FuWVZNZ1h6NDU5TmtZeUtDc2dTSVJLNm5WQnc4Q0NYWURhZDdPRXRkN05jVU5VbXV3?oc=5"
+    },
+    {
+     "t": "Governor Mike DeWine signs 'Charlie Kirk Act' into law",
+     "s": "FOX 8 News",
+     "d": "2026-12-16T22:44Z",
+     "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR3l2WDlmb2Q5Vm5LWEp4QWdIWkpKNmR4X2lGR1RvMjA0bS1YMlpPRDRscWV3bHJtbjhPaU8zRHJFSzRWcXlRTUFBME0xTWFtSWRfMG5LRm03ZkRaV1h6RmlwZ252WVFCZ0Q3LTU0aHlTbzVXYXlDOWpORTYtcWI0TTlOZnM0aGljOEJvOERn?oc=5"
+    },
+    {
+     "t": "Governor Mike DeWine signs 'Charlie Kirk Act' into law",
      "s": "Yahoo",
-     "d": "2026-12-16T06:09Z",
-     "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ3hocUFwbEpzRjAwdkZJTHZpMUVGcWFxcHFjdEF6RXlVSkJUMlBINlRXMDJ2WGt1RXNRbTF3Nl90d1EzektYcFZibkNxdXE4OWFMaV9XTGx1YmllQy00UzdhVXNCNWFzMk9EanNwQ3lSZzhzS1BqMkdDYXdVdWxXNF9fNGk2T0xrSXVfdE9BVWY?oc=5"
+     "d": "2026-12-16T22:35Z",
+     "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONEl5bWI2ZERmYkZIdmdqQ2tQblh3YS14eDF0RmRIY0R2YkI3QmE1NXo3OTQ3dWNhZXhQVXRmSW1ZalptU2tmczk0cW1OWHZMcThnYTNqa0FaaThmWG93R2JOSFo5SUhCNWFBZ0RUQmJaaVRrTDZvYkR0UUpWeHZrNzdXbG8zbkZwRHpR?oc=5"
     }
-   ]
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
   },
   {
-   "outlets": 6,
-   "items": [
-    {
-     "t": "Pasadena City Council approves 4% raise hike for employees after disruption at previous meeting",
-     "s": "ABC13 Houston",
-     "d": "2026-12-16T14:58Z",
-     "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWms1VFRXS21XUmgtNl9kVE42VURlRTRqbmlBZWg3MkpDS1kyRS1KbEhLOWl5UnhQNmxVdmxqYXVUM2JNU092b2J4YzBYSGthbnRnREN1T3loOG9WMVZpV0pXdnZteE0xcGI4ZEc2M1hQU0s3MGxBb29rY28xLTV5ckxaVFZPbXJ6ZDlNa3YyWnlrVmdLY1BGLWdRVUEyT1g3dW5Cdkt3STdCREdMM3FjMWVENUR4NmdZeGFmRDRnZ2RBeU0?oc=5"
-    },
-    {
-     "t": "St. Marys City Council approves 19.57% tax hike",
-     "s": "Tribune & Georgian",
-     "d": "2026-12-16T21:18Z",
-     "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTjBjZ2ItaEZ5Sm1pODBTYjlKWmV6eWFLSFc4NkZ6bWtPa0pwaEtSaHNNUUJHQWQwNnE2ZGg4YjlrVktaR0xOaWIyR3R5MUU0SDdOaktkeXNYSkUyd1RlYzhFNW9IOGkyeldqaFRWblV1M2pnb3N6dTBCWkxNUThuSE9WcVZyNFpUTWY3b0JEeV9hbEdQNHpaQlpGNGhRMVJG?oc=5"
-    },
-    {
-     "t": "Chesapeake council approves 1,500+ homes for city",
-     "s": "WAVY.com",
-     "d": "2026-12-16T05:27Z",
-     "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYVk2WklDQVVuaGZ3dklfSkdiVmdGeC0tMUhjUTd1R1FKOTg2Sl8zYXFfczVNV0M4UjllNUM4Ym5ueW5TWUdXYUpBejN0T19BVVJtNzhTYlR3R1NCaDBHeDlzX3VGMzZ6RnZ1b21iLWRWZXpGSHlfRldybGRobnFyRGZodmZGZFI1VnItYzBSOXJQaFAyT2RuU0dZZEzSAaIBQVVfeXFMTnQtd3NXY1EtVVJEbjRFTk1DV1FyZHl3d2djRXZHVUNMZlE2Z1lJUVJUT2xzd1RhWmZDOTBNMElkQUtCN1IyTEp5NGtPNTNSLXcxVzYyRkg5cDhYQVlmcF85M0c3bGtIYkRicVAwVE5pSnRTb2JacUlpR3loV0p2bGhyM0pTSjBmcldDanBNdFFKWHBDckdKY2Z6cng1LWNic2Zn?oc=5"
-    },
-    {
-     "t": "Gillette City Council approves $636K upgrade to 911 dispatch system",
-     "s": "County 17",
-     "d": "2026-12-16T20:19Z",
-     "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQzlJTmdmZXJEN1hUWFZBd0tYd3ZPbWhCRk83djItM2F2czlRT1RUZUtEZ0t3SVhEUmppZFBrN21BU25keldiQm41NnMySFJ4eW1JRHJLYlNzRF90cGF3Wmpxd2tWN25Cbk5MdHZkcFpJNlp2dG95cW5NR1hRSnBaZlNHOGp3eTNackVnaWpnQUFScUNiNkFpV0VxX3BhOHNS?oc=5"
-    },
-    {
-     "t": "Council approves $13k raise for city manager",
-     "s": "Wilcox Newspapers",
-     "d": "2026-12-16T16:27Z",
-     "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vU1Y5TFRVVEFKQTBWMmVhV25HTGtVSEpOelc4cE9OY0VGendhSXpxNjdlNEEzd2RXM0tydkdPQUZSV0ZtbjFzbG5YWlJ1QlN6NzQxazFxblhjZmEydVNqSGI2VFpodkRJZzFBcFZkeC1TUnVJTW8yQzU4UzRpQQ?oc=5"
-    }
-   ]
-  },
-  {
-   "outlets": 6,
-   "items": [
-    {
-     "t": "Major projects bill becomes law after passage in Senate without amendments",
-     "s": "CBC",
-     "d": "2026-12-16T21:05Z",
-     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4YjdFVXN5WVB6Mm1wNHk4bEgtbm5VclBCRFVuNEw4UVFiTGc2RTVVZmFmUGNGaEhTaDMwMTFtUlBMT1dpVHEybUppXzhZSk01VjZCSU51U1FBck9IemdpVjhOSWJUQ0xINXF5bW5NMTZLQ1k?oc=5"
-    },
-    {
-     "t": "Senate passes major projects legislation C-39",
-     "s": "Winnipeg Sun",
-     "d": "2026-12-16T17:43Z",
-     "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdXBpeFZ6Q1BUZGxSejhfV1duLVl2NkEteHlUOHN4b2h3MlJTT2p4ZHMwUHdjbi13ZHE1UHp5b0tRRmF6ZWlfd05zTS00R0Z1UExadGpGcF9aMEk3MXJpekVVbjR3MGRMNnZLN1FpWDFhTTRULWFNSHRMcGxyYlhHcHJscHlITC16d29QN0JfcVRjNDBSbWI0QnY1dlNJOFhJY1plSEpYdkFqV3ZKems2SGk4UTdrVHY0NlY4VWg5MHphLTE1Z3N2REJidS1KaDFHbk5n?oc=5"
-    },
-    {
-     "t": "Senate passes Carney's major projects bill without amendments",
-     "s": "https://unpublished.ca/",
-     "d": "2026-12-16T18:03Z",
-     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObVoyZmlEZHhVaHpfSFd4Wm9XQm44TkhwWUd2ZExmNFdDdGZCLWFnaDBrM1I5Yi1sUjlsWmVRMkJxdkdqSGdzYWJmSTJGMHNrdFYzUEZfTVZjQVhZRm9Ra19DS19tcVZDbnNfRGpUaHZlVlZqTVRSaXJYRmo3S1dWdWRMem5fYklBeHBZbW1mNncySEZ0aXlaMXNDbzVBNUNVRW9OUElCd0pLN3UxcHc?oc=5"
-    },
-    {
-     "t": "Senate passes major projects legislation C-39",
-     "s": "Castanet",
-     "d": "2026-12-16T18:11Z",
-     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96aTM3c0hpQ1hmSjlLVTdkcW1mWGFPS3NHakgzYlpvR2pZdU5oZlJYc0hMV2R4N08wYzllcnFJcTdQSXBXVWJISnZOTzZnQm1hS3BveFpVZXBuU0hWQVVKQ2ZYSU5pN29H?oc=5"
-    },
-    {
-     "t": "Major projects bill becomes law after Senate approval",
-     "s": "The Globe and Mail",
-     "d": "2026-12-16T16:57Z",
-     "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQTNURVNSUkJSZnRYMlR5QkNOQlpNbWd3VVlqOUxZMkFZemZJLUVkN3k0cEp4M1drMFJOTTRiTXZ1dkFrRjVLTmI2S1Q0b3F3TXRtUlA5aUkwNV9mODZGczRMNGFmeFRLaEhYV1NxcEloNUVwb3hmOG10bHZYelNSbjZhcnFtOG5BYWo5Tm5yZURxQS1PNmRuX1EyZWpWWmdmbjNfaTdrSQ?oc=5"
-    }
-   ]
-  },
-  {
-   "outlets": 6,
+   "outlets": 4,
    "items": [
     {
      "t": "Illinois governor signs bill creating pathway to keep Chicago Bears in Illinois",
@@ -263,366 +519,151 @@
      "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOenZvdy05NVNkRFBwQU9xSVFGX0JBS1pEX256aGdKZFJSZWVnN0VZbmlPUTlCNGtJYmNLalZiLVV4TEtvcDNhOV8tWkYzcWxLdDRQSjhfVW44ZWJpVnJuRlNlVWhvSUstWVNJUUxNUVhla2NrcWgzZEdYLU1pSmVYazhwUl96VE5WZHgxcHFRbG1DNHVCb0JEUlRidkRnT2ctTmN6Q2paa2N3TnM0TFJaU1U0Zw?oc=5"
     },
     {
-     "t": "Governor signs legislation aimed to create path for Bears to stay in Illinois",
-     "s": "ABC7 Chicago",
-     "d": "2026-12-16T06:00Z",
-     "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZDZyR0lVUUNYY2NhUVdsUUFUdkMyS2lqRHZFQkhMOWw2bS01MlJuS2pKelFIdGdaUmhvTi1ZNmI5YlVzbENBWDV5bDJERkYzSkJOSXRvZTkzOEFNSEVNNnhxa25YRFEyN1RWTUhtLTJoSG1DZnlrbHRCbHFjQnBNeEpmbmxvWjRNdmJIb1JaaURjbnJRMGhmMkxRQVFtZGVpTHNTNjV3?oc=5"
-    },
-    {
      "t": "Illinois governor signs bill to provide framework for new Bears stadium | Pro Football Talk",
      "s": "BVM Sports",
      "d": "2026-12-16T14:57Z",
      "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaHY2RXRabGlVMS1aLVhUdHBpT1Nld1VkbHlaek1NODJnbEJMM3RiY0VZZ2tEUU82cXBtVnYwaE1Gb3ZYRENsTHBwa19uU3J6elJCREc1UlhNRkhlUnZ3ZUpGRU1uOThIXzlTZUdQdkNmSlZBbkNORFNCQ0RDYjFGQXhYNi1qY3JlTk42dWJEQ2pvbUhmLTdnaFFQT1RRLXFXZ0Z5Y2FlSDBMX2xmcDZjUkdpV0NHOVRCcHlIRTVZNm4?oc=5"
     },
     {
-     "t": "“Illinois Taxpayers Should Not Pay”: State Governor Signs New Act; Hopes Bears Remain in Chicago",
-     "s": "AOL.com",
-     "d": "2026-12-16T02:30Z",
-     "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSVVBUzh1SlJLa21aWTRIa3ZnbUlMbWhSRmxNcGREWTJxS2E2ZkdqanE0V3JVX2syQ0o5MmMzMnRFdVVSajBKaU1zZXNkcU5fUG5PNE9tanJsay00TkZLQXF4NWR4XzYtN2VMNWpPZDVkRnl1TnFvUjVMemNtMWpWT25B?oc=5"
+     "t": "Illinois Governor Signs Stadium Authority Law Giving Chicago Bears A Path To Build In Illinois",
+     "s": "The Daily Scrum News",
+     "d": "2026-12-16T15:08Z",
+     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVUwydzJyclNYSHc3bzNIOGVOU3Mta3psTXhleFRFNVJxWjdkYTJUU08yVmZ0bFllaHNFd3ZoOHBZMm1ZU2tzLVVzYnBKU3FSWTF0aFUtVHcwLVc1VFhtM09neXJyRE4zQ0dPb3FJWnQyVzlaMG11U2lCRUsweGhlMEI2a2V2clRrODBOamFnUGIzZGZ5eWdLMjE5SjRvTHo4LXNOU1FFNlZ1TlUwd2ZFMGIzSUNLNmQ1d2dQcmt3WWg1WEg4Qm1tdg?oc=5"
     }
-   ]
-  },
-  {
-   "outlets": 5,
-   "items": [
-    {
-     "t": "Pittsburgh City Council nears crucial budget vote as warnings grow about the city’s financial state",
-     "s": "Pittsburgh Post-Gazette",
-     "d": "2026-12-16T20:39Z",
-     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONzNUMEhBUlJUOHYzZGFpWVFpZ0JLaVZ6NnBkMm5DMGFxVXRuaGRlY09VdTBYMGhDR3BZX2UxTnhBSTg4amlfQWtsYVFXamxuaS1aZENJc0trWUpmYTlVRFFlUVV2OXUyV2NLdW9md25ONlR0cUFycjl2Y0JYclIzYlA2QWJYUWpzbERhU29ESXBPN2NPN1Q2cHBxMHdmbkt1dlVNa09PMzFSb2ltS1gwX0tB?oc=5"
-    },
-    {
-     "t": "Hazleton City Council votes to pass 2027 city budget",
-     "s": "The Standard-Speaker",
-     "d": "2026-12-16T18:20Z",
-     "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPM05kdjhPRFpwQWE3SjRXNlhrQnRjVVZ4TmlEUENkUlBJcWhqTDdadUVkUFdZc2l5UklZWnhnRkZwZFo1eTdCUkZxcUhjS1lldGZQZ19BYjFVSXJPbnZUaGFiR080X05fUFplS1BXM0hVT1EzMUE3Q0NDYm9LMlllU0c2aFprSG1Wdk1VN1J3TXI5eW8wUjZqUzlUQXQ?oc=5"
-    },
-    {
-     "t": "York City Council delays vote on 2027 budget amid salary scrutiny",
-     "s": "York Daily Record",
-     "d": "2026-12-16T14:42Z",
-     "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcWZySmFNUTRqWkJxWlhpMHUwbGZZN1d1eHo2aVlsWERWV25tYnp4VWJleVlabDdyV2lhaXRUTGJJZ3RoOF96YTYxTUlqOEJZc1BRU09MUHRVdkFIUHpITG5qTW1Wa3Z2b0UwaFh1bG1hRW04OEJicU1TVkhaZE4zM0ItU1BRa0dROFhzVC12b3BXV29ja2wteHNnNjMtOXoxVlhLVGYwTjVzNVdCYm9LSjBRUHpGQmVzWGs5Yw?oc=5"
-    },
-    {
-     "t": "2027 Pittsburgh budget set for final vote, following 11th-hour debates",
-     "s": "90.5 WESA",
-     "d": "2026-12-16T21:03Z",
-     "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVFBpcVBuQjNrT04wbk5Da1Zrc2g2eUdVaGRva0FpTHc1RlE1ZjRZaXpPUFJNblVGVWFHaEVYWnhqQlRFR1hLMWtBT3UtZURGcE8tTFo4cWRtdkJJUE1kdkVoYnU5Unc1alZ3a2dNdUpfSUlDa01Kd1FVOUtNQ2puNy13Uks?oc=5"
-    },
-    {
-     "t": "City Council To Vote On Donation Of Festivus Pole",
-     "s": "WRFA-LP 107.9 FM",
-     "d": "2026-12-16T11:40Z",
-     "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBWaW1HVXFELURnVWp1bFZrLWdjRG9qdnlvbHExV1hYWFp3bGtmSlVueGwxbG90cDFTY29RQlJPLWdfZzFmUUJaWEhwZU5sRDVlZC1QWEd0QV9rWTFfLTBja3VBcElGY3FrTXgyWFNsdmZEc1BKZy1UTkYzQVYtUQ?oc=5"
-    }
-   ]
-  },
-  {
-   "outlets": 5,
-   "items": [
-    {
-     "t": "Portsmouth recount underway after City Council race comes down to 21 votes",
-     "s": "WTKR",
-     "d": "2026-12-16T23:52Z",
-     "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOa0hORDBfWVE0RHNMTDBkQzVKZi1NcmxQd09TaEl2SzcyNzFVeUh5bzBnMUY5bjBDU0M2NHdVMGFmcnQtUXg4czV2a0l5NjFoYjVqeV85Rll0YVRKc1hCUGxmLXhuN0xlTkFvV2ZiaUhickRaQ2kydXVMakxNeTdwRnhUOEFrbmpGOFhCSW1XbkcxOTgxQXk2NGhXZlMzRHp6Y3U2eHN4Sm0weW9UbURLQ2IySEFqVTkwSWItWmViZmNmR2Rldm5v?oc=5"
-    },
-    {
-     "t": "Stockton council votes to limit ICE access in city",
-     "s": "Sacramento Bee",
-     "d": "2026-12-16T22:42Z",
-     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wU1NzbGNNazROajNVM2FSdW01dHVtaXI4cWxqcHNKNG9ieW9RUWpJa3JvdU5VSVJ2U290a1lFc3JIWnlxWmVjTWU5QTFlUEVMclY5NUlBRXZUUlNudS01WFZWNXNtcUdWSFBLeQ?oc=5"
-    },
-    {
-     "t": "Stockton council votes to limit ICE access in city",
-     "s": "The Stockton Record",
-     "d": "2026-12-16T22:01Z",
-     "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcE84aU9ORklVV1NVUUZlRlZwUk4wUnZ0UDB3N3JBeWVkOWR0X1NoR0JoQVUxTHJHZ1ZHWWhFekFJV2JOVTVlU3g2bzZ4T0k3OUFwekczZENvSXIxNHlRNUpHR1JPdVdmcVNOTFdnSkhYc0FXcy1ieHVpbGtpcjN6SE5VWi11SWVCOFk3M0xyUHh5a2NKZmd1c3dQWE0yTnJHbHg5V205M1N4ak1zTHYxRDNfQ2VobGhPWEFZck5uVnMxSDEtelBQOFZKUWlYRmpsMkNna0hZZVMtT3FwRE5oY29B?oc=5"
-    },
-    {
-     "t": "Bossier City Council votes to increase sewer rates",
-     "s": "KTALnews.com",
-     "d": "2026-12-16T13:28Z",
-     "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMHVLRVNFeWZfaVZEMXpDYmJqLVQ2M2Nhd3ZGc2hkYTNPbkI0eURkM1NJQ3B4WFl0UU5fNjk0S3RXWEFMMDJRVjRuWlJvQmNVQXB1aWNNM2hKUkhIWm02eUtmMVIxcTQ5Q2ZJdWk4Snhud2ZOZUx1YVNzbUc4NzZGTFByc2JPYU9TWnNLS1FWVmU1X012MXc?oc=5"
-    },
-    {
-     "t": "Knoxville City Council votes to expand winter shelters",
-     "s": "WBIR",
-     "d": "2026-12-16T04:07Z",
-     "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcjFBbUUtRy10WldjdzMwZFRiZHlTT05CMUstbmhsWnhDZmIwLXJSUU1KTzRWNk9RcnZXZ2RXb2dvS3d1bDJLZlZrTjlHbHZTQ3ZMNDRYYWRoZi0tdU9tS25pVWtUQjl4LVgzaVBCTzBHS25veE93ZzR6ZXdpVXJzaEJwZXFUaF9zZ1hvMWVSZm9ZNjhMRWxsSGd0UDY5eUNzRldMT3hyY3RUNEQwU0pvZk50dTQ5VmVfbGlmSHRhVmc3RF9SMGM4UlkzRks5RzBIQWJ6Q3ZOZnhCQQ?oc=5"
-    }
-   ]
-  },
-  {
-   "outlets": 5,
-   "items": [
-    {
-     "t": "Dutch Senate Passes Tax on Unrealized Crypto Gains From 2029",
-     "s": "Bitcoin Magazine",
-     "d": "2026-12-16T14:16Z",
-     "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13TUxUcjR4Q1pySzRwWWNZQ1ZmdDlidWphNHlEeXBRaEV5cGYwU3ljUk9Vcl9uVkpMSUV3dGI2SHYyenJmMnB2bXFiQWNqUXQtdTUyS1pqbllLNkRSYkNHeHlDUjdLTUFtSExpQkN4OGgzVDR6?oc=5"
-    },
-    {
-     "t": "Dutch Senate passes startup option law, cutting tax to about 32%",
-     "s": "Dealroom",
-     "d": "2026-12-16T17:50Z",
-     "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMV9xZXEyUVJCQUZieVdfN3RLUW1CeHhWNkpRUWVuOF96aDhtWTdkbjJmRmRoRE9Vay12SE5IZkxuU25pWWppV2VkLW1TeVRaMEhwd2xvaVc2YUM5RHdxQUFQdFQ0QzZxdGYxdGpwS2R2LTcxcl9ubFJkejNlMDhkc19iVGtzQk5rcDJUcHppODV6MUZmdHZ4dFpObnM?oc=5"
-    },
-    {
-     "t": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
-     "s": "TradingView",
-     "d": "2026-12-16T18:17Z",
-     "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObmUwVC15aFFhUUp3M29kNGN2aWQtQ1g4cHJMTTIycThhSkR2YW1DbnVrWEl1V1IzSGpuZUVhYUJiejF2OVh2RHpUTzBZWG5RcDZnWjdRUDBGaFRBWWtnT1pXQ2pHamhOZkk5VklPdUtQVlZFS3B4ZXloVU1uUVZpTHlyUEUya1oySHpCblhJYXNEQmxvQVR4bURocXBIQnJETWVKS1N6UXp1UFN4bktIMFpaTW5fUjk4YUJRbkQ4bGJTYlc1SnNvWF9ZSk0ta0t1UVplSzl3?oc=5"
-    },
-    {
-     "t": "Dutch Senate Passes Tax on Unrealized Crypto Gains From 2029",
-     "s": "PrimeXBT",
-     "d": "2026-12-16T15:01Z",
-     "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNanpnSGkxblRwYWUxQUlQc1FpLTJPbExZeVV5MzBza2pfbFU2VjRXVktVbkI4dExJM1RxZTFFTERVWXdTclBBc2VHeklVOU9wdUY4NC1aVnFDSEJxZGJ5dWVjd256TVkzWm5iaExpRHRHS0g0UkFJVkRfbjNUQTI2dkc1R0w4TW52dEFBdG9hM2Q?oc=5"
-    },
-    {
-     "t": "Dutch Senate Passes Capital Gains Tax, Leaves Direct Crypto Until 2030",
-     "s": "The Crypto Times",
-     "d": "2026-12-16T16:00Z",
-     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPblZSM0lqY0VrUkJGczNGWkVkVmNDX2NWODFpb1JhdXNhLVp2N2NLSVZLVkFsSHBaa19uWnBnZmZrRG1UUzdTTEluNHdyV0tjbE1KVzBxUXFWTnJNTDdKSWUyRGZGZlFzNEJUb0MyaDJqdF9hRXFkNUpXc2p0RHA4VkQtYjRIUGtjM3F1NnZmaU01eE9JZnk4T3pGYUswZ3Z0UXFzQjdCR2lSMDNU?oc=5"
-    }
-   ]
-  },
-  {
-   "outlets": 5,
-   "items": [
-    {
-     "t": "Oyebanji signs N490.7bn 2027 budget into law",
-     "s": "Galaxy Television",
-     "d": "2026-12-16T17:24Z",
-     "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQam1XbmFhNlFVVzlQZ3JkRTdIb3htcl9GejRETllUSHVCWHBLcXhUd04tVzlDamEzS1hDekZ1RGI1T0l3Y2FnalhVTWhveW1lT0xESElZNncyc2hFUFctNzhHWXBNLXhmV2NVODhGRUt1SGFTTWVYMjRQV1ZtcXcxMFg1ZG15bVlQMXNtUmZ3c0JZaHM?oc=5"
-    },
-    {
-     "t": "Diri signs Bayelsa’s ₦1.24tn 2027 budget into law",
-     "s": "Punch Newspapers",
-     "d": "2026-12-16T15:33Z",
-     "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTnFBLUhBZnJIMG1PMTdDbmVQczJHdmoxYXdkYm5hRFJUTUo0d2ZZcmEya2Z0ZklqYk1SMmZud3oxMVdvamZMNDdrMGhkOU1wWWdDNk1lSmpPd3QzLXU1TDBBZWdqdlFFd2lfTi1HYUZzVEJkQXk2YkxYUVQ5eldybWtscw?oc=5"
-    },
-    {
-     "t": "Oyebanji signs N490.7bn 2027 Ekiti budget",
-     "s": "Vanguard News",
-     "d": "2026-12-16T16:35Z",
-     "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcncwa0xNYmE5dVNZSUJSTUFrb2JOcnlWU3poLW9FdHBYNnphb1RCOF9Sd2JRdFVHMzBvNk01S0hDNW1EazJzckt4bmRlejk4TnBxb3YtZmhQNnlvMFhHcXVpclVJektZWEFNdEw3SXNVU0htT1FnbXdhNm00NWlsNEd0RnbSAYoBQVVfeXFMTlVCenNuRFV2NTh6OXc2dGdRSVRkb09QbEFCemVQci03aVlWYUNHRF8zejNHcjVjSXFMLXBtdVJURnA3UXZrTk05eGpFaEVtalJQS2N4c2ZRTVFLaEhveWVxMENVVk1zb09DUUNzSkptbzlHUGF3Z2NJLUFQZTNZLXlFbzVyRW5CQlh3?oc=5"
-    },
-    {
-     "t": "Oyebanji signs N490.7bn 2027 Ekiti budget into law",
-     "s": "Daily Trust",
-     "d": "2026-12-16T16:36Z",
-     "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95b2F4enpHNVhXWmltTVJNSDgyVVk2ZjVIaWh2TV92S3BtODBLUllVMFotWWxRcUtaOXJaZlZBYTBQTHNXbG9Za2JoYVJMTEVvQXVET29sQnlBc2hhNGtjN2pfX0t4TkFwWHAwWmxJMVk4cGhQUVQ2U0tfSWplXzA?oc=5"
-    },
-    {
-     "t": "Oyebanji signs N490.7bn 2027 budget",
-     "s": "The Nation Newspaper",
-     "d": "2026-12-16T18:01Z",
-     "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBONFVNUDB3NVdOazY0aWg4bmxWOTMxZVNscGJoUnRmSHczNEpkVGVTejJUVVprS2swc0tZV3JpSnJwM0NuTjZFdnpFZ3pTY2liU25CaEhyN016UFRTbl9YR1E0dVc2aW5GVWoxQ0wxNVJ3LWxv0gF6QVVfeXFMTUhfV1l0Qkd4QmZ6UzBqS2FEQ2x2c2JtVEU4V1dJc0pycVJQR2Vfb1FnWEFudFpqbS0wb0hiWUJQREg5dVVDNlYwNjRENEUxZ0hENUhrUDB4TGtSU0Q2RlRTbk9rVlpjOWg4UmVEQ3pJQ052aXduUWFCelE?oc=5"
-    }
-   ]
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
   },
   {
    "outlets": 4,
    "items": [
     {
-     "t": "Minneapolis City Council passes 2027 budget, Mayor Jacob Frey threatens veto",
-     "s": "MPR News",
-     "d": "2026-12-16T08:10Z",
-     "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb3VNRTNERUFjeFJBOGhGNDdranp3a3RNakJQWEJKNHV5emlZU2FaaDR1a1hNQVRYM2VsWklzUHFFcGV5c0NWWTJGMkI1T1lhdDNJYkRoUVdhQ1J6aTN2RHZiSWdhd043Y2JaQ2NLai1CdUpzdWlzUVFsNVlUTXRPMEVvS3FvS0FUSmpIdEVFX3ZRRDVaaWRyOEpjZGFQM09oeWszY0wtREw4ajBUOUl3MlRuNW5Wcms?oc=5"
+     "t": "Ohio House fails to override veto on gun rights bill: Ohio lame duck session update",
+     "s": "Dayton Daily News",
+     "d": "2026-12-17T03:46Z",
+     "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQRkRpdmdpajNQZVZEMWdPdmdVWTNEb2UwN0NQaHBVMGdBSjZSeGIzQVV5NTdXZnF3NGlvaDVFOVFiZWhnMVJnbVBoRjhOMk1fZEhQd19qcTVkNjM1cEkwS3ZhQUJGNm52VEc4dGk5OTRxZlg1b1hBWm85YmhkN1pJYTR1V1IwYjN6NE5IbTcxLVNfZ1NyUE4wSkZwbTlrMTJxRGhNYjI2N041VWEwdzhyaGxEMVdIVVlMUGpPNUJWUHVJVWNCZE5zeExJSk9ZSkd2US1xaGJhS1JhTU1NQkQyV2M3V0VVZ19NYkFVZlduVV84MHlhM2tZbURB?oc=5"
     },
     {
-     "t": "Pueblo mayor to veto Project Falcon MOU after 6-1 city council vote",
-     "s": "Pueblo Chieftain",
-     "d": "2026-12-16T17:37Z",
-     "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRkpPbTlsQUZGUmVtaTdubmxUWTJIMWhZMTV4S2xsdTZBdFh1OUFNTE1aSXVlTEo5M21Gcm1ramg2ZEl2V05JMEZHSllaNXY3ekw5RG1FbndLeE9xTl83cV85Y0I3WWo2UTlXN0tPZGM4NnRtR2hxYnk3QktaeWNRX0tObjgyOG1JWWVnRE84YUZoeTN5R2hZNzNLR2ZHWEVEWVh1cmtWbi1EOVZmWlVBMHVzcEp3XzctQ05qdXZWRDhDOExRVGlTSjBPSE03UQ?oc=5"
+     "t": "DeWine veto of conceal carry bill stands after Ohio House vote fails",
+     "s": "The Statehouse News Bureau",
+     "d": "2026-12-17T05:05Z",
+     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWUZRam55bXJLb1hvSHJtdW5rdnhsOXhQRWZHam9ScUR3S2gyUU1TVFdkcnl2UDkxNWM5MnowbTZtR2NIU2F0VTZTVlJIOUxSZHNfT0NHaXhjbGxNWUdEWG51ZUFVQ3dJU0pyRFMzaWRvbnVRckhJbWs3ejRJd295QjY3ZXpyVmxaOTQwLTluU0FXc2lvWDE0Q3BHMXB0eWR4dkVtNjh4TW5Cd2FMT21ZalR2N2RFWjl5TFZUeHlDZnhnbHEyMkN6Tw?oc=5"
     },
     {
-     "t": "Minneapolis City Council approves $2.2B budget, lowers proposed property tax increase",
-     "s": "FOX 9 Minneapolis-St. Paul",
-     "d": "2026-12-16T14:50Z",
-     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbmZBRDJUa1ZKNlowVWJqNHl1YzdvRGM1dnduWVhFNGRHNllpREhKYW1XR0taZDNfNjhvYVZHNDF1OUcwUmVXQVRweHdDNG9ETDBUc3FsbGlodThFd2xGSmxRWjlsYjNMbHBHc2FmTkhXTl9RbUpjU3FvdlV5TEhfWVNoZ0syYzlPamNJeG9HT2VobGRKck1GckNYVi00ZzNCc2RXNjdYS2ZMYnZGeEHSAbMBQVVfeXFMUFVLZC1LR2lrc25HUXFFQWlOQzcxOXlFeWVSdVBDbWppbml5Tnh6ejFFUm5CLThXR25oUXE1OGVEWDJKdk5ORzcxdEhlNWlXcDlGWlVLU3lTU3E1UVk1R3Jpc3hPMUlsSndtbC1lS0ljYVlyXzNRdkg0czhscGRFTzNIMmFhUmdOVWJtUnJqTm0yX1haeEh2WGtJeVRrZm04UTFyOC1HT2tybWF4MmJxWE5lM2M?oc=5"
+     "t": "House Democrats unveil an ‘AI Bill of Rights’",
+     "s": "The Washington Post",
+     "d": "2026-12-17T02:14Z",
+     "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQelZ5cXNFbDlCRWFVbXBOY3hFSzdDMm5WTDRvUkswSGwxdUVRa2JpdFl0ZWh1ZkpBNVh6OEM2YlhSSk9HeTBVaC1IMnE1WXJKYXQ5ZWs2LWN0RlF1bWltc2xnUzN3MC1JVXFIT0lhSVZDZkxRVTBXTzJiT3hIRlVKOFZEV0wzMzNIOG1vME5PRDUtbEV3cDBB?oc=5"
     },
     {
-     "t": "Scranton council adopts mayor’s no-tax-hike budget for 2027",
-     "s": "Scranton Times-Tribune",
-     "d": "2026-12-16T22:03Z",
-     "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVWtaX2Z6UUc1T2dZRjhETUUyMWxneEotWVdMSDltdkNyamtleE5HenBqd2E0VlRJMWR4ZE0tY0ptSWhmME4xcFJZNmJYYkhLREtNRExPN25sVm5aeVhnZ2VhRGxxR0RLMVVKRWFaeHZSejFuRDlIWkdxbl8yS19nal93MmU3VHZOSHRBSG83WVFxenBvOEFha3V6eWxKZEJpVzlZd1ln?oc=5"
+     "t": "Gottheimer helps unveil House Democrats’ AI Bill of Rights",
+     "s": "New Jersey Globe",
+     "d": "2026-12-16T21:17Z",
+     "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObHF0WEVULXlxUHJtZEVlSnpFZVh6ZkNSRmdVSjlrclNOMTQ1RGtaNjlDMWJNbkY4SV9pa004V0ZNTlc3Zm5iRHR1b0dUSmdCU0U5bzBZQ05ra29ZMGdLMUYwSzlEWkxZd1d0WEo3eXlhMUpSZk9fWHRrTGt3T0J2UGI3akVhT2JwZWR3OGduMk9JV0E1ZXluZm9B?oc=5"
     }
-   ]
-  },
-  {
-   "outlets": 4,
-   "items": [
-    {
-     "t": "Lufkin City Council votes against zoning change for 47-home affordable housing proposal",
-     "s": "KLTV.com",
-     "d": "2026-12-16T04:47Z",
-     "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeXlhQ2ZNWWFoSlN2cXUwcUNuZTFQZUtvdGpNZjZtcTV4OWoxd3RBMERmMF9BTDlfZGstS05HcGlQdGdsM0tlNGVTaG8weUJNNmszV2N0MVM5SVVleGhNSnV5dWRZeG8wSmE0MEhScFRvbk1nUTZTLWxQTHhraXVlejg2RVJZYWRfVmhZUE9USUs1RkxpYzJ4NHgtbUtTV044SXFFQWVkWFZqOUhPbW8wVGhlZEh1eFHSAcsBQVVfeXFMT3NWN2tfeEpnR0JPQVNJQVNRajlPRE1YTmljN1FrSHg2emN6akNCNWxmTUdPY2dMQjhSRmF2SGRHdmRtOVVveXVMNkthZFktMHAzX3JlVmJwRF9seENSNHBkMTVsNzZ5N2w2clBTMXVfcjRsZ1VyVUVBTDNRcC1GQmtfSEJXR2MzLVZzU3BZTHJsU2FSUzZZN0hNZU1NU1hDTGQyazBUd1pOWGZuUEkxMm1keFpXVkY1T0lmTmlpSkdQRUJRbFptRlBScFE?oc=5"
-    },
-    {
-     "t": "Lufkin City Council votes against zoning change for 47-home affordable housing proposal",
-     "s": "KTRE",
-     "d": "2026-12-16T02:23Z",
-     "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSkhKRFR1SERTeUVyWGNRN2YxaHM3aFVWRG1SYTliRTA0c3VSVFQ1cUZxd3FuaHVLNFRvQi1TLUlLYzdkREc2dkMwVHFyNGlKdnRzODNJRUJaYnlvWGxvMEVXNy14LXUyTlhVd3F2c3B1T0pCeGlNcGx3bDNfd0hBdXc5S2lWOUJ1QmJOVUdOQkU2RkJVZWJ2cl8yRXlaTWpXaUxVRGJ4X19fQUJSdlRlNEpVRHlVX3JsSTY3TWhUVQ?oc=5"
-    },
-    {
-     "t": "Connellsville City Council votes against entering into agreement with ICE",
-     "s": "CBS News",
-     "d": "2026-12-16T03:49Z",
-     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYlNXVVZHdWxnNnI4Q1dHSW9QcTVYTWpndVlQU000TXZfZEtZTFpUdHl2dlZQZExkNC1kZDhqaWZ4YkxESzNpbTdsejJRS2JwbkhfMGxDQ09WbWpmbzk2MFBBbXNOeHVIZzJNbnZiaTR3anR6X1BlWmVmNFJCMFI2U29Cdm0yZl8yZ2o1VGRSLUZTVk1zU1l4RmpHdDFyT2g0S3AwMk0xUWY3dTlLZ2dydnBDR2w0Zw?oc=5"
-    },
-    {
-     "t": "Supportive housing for Steinbach homeless denied by city council",
-     "s": "Yahoo News Canada",
-     "d": "2026-12-16T21:30Z",
-     "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdEtXMjFFemRUc01MUkF4VHB1dzFQcUUxUXNFRm9uWThnc2pjX3RHdXU1RG9HTHl0b0VTcG1ybVpyQkJ3NGNRb2JwS3J3S3JDQ0lkVGVHcUQ0c2lTZ3NfbTJ5RHVVdUxrT0xOMGN2QUhHd3VTVHFVbGtVUE9OTkdUTUdBLXNHWndfdXVLWnpR?oc=5"
-    }
-   ]
-  },
-  {
-   "outlets": 4,
-   "items": [
-    {
-     "t": "Major projects legislation C-39 passes Senate, receives royal assent",
-     "s": "Toronto Star",
-     "d": "2026-12-16T17:20Z",
-     "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVWt5c0FyRUxjSGItMUlZbC1wLXVRclJtS2VaZ1FxejVubVp2SkxLYS12bmw2NFZoUWFZWjZuWmliUWpfbGhPTk1nM1I5dldFT3Vsa3lqNWdNSE44RzRXTHJ4bmRhV3dKRElHZkxadXc3bE5RRjQ5TXowaHRlUllnZ2g3MWJmNGRjX0pyd09nNm53MmRBX0hmbHktSHFhcGl6QTNNcTFIQUJlR1JQOU81eEFBVmZtd0M3XzNYQm8xaUJfRUxYYVZTMjVSblA0UFZ4Z3h1TW1hYV9hdw?oc=5"
-    },
-    {
-     "t": "Major projects legislation C-39 passes Senate, receives royal assent",
-     "s": "The Spec",
-     "d": "2026-12-16T17:25Z",
-     "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNDhBblJFTjJMcV9KZjdFU0pWZmxhZFB2clpZYUJGdldfd0ZTajJ3bWp3WnRNWmFYUFYtMFlXNVNpck9nbVVjeE5mS0J6Wmw4b2xMbzk3a0pGbnJUelJ3TEFnQjlhbm1yZW1OVm55ZVFTRVFMRU43U3cya2RETXJkTjNRa1pjc1h2VjZLWHJOV3puZUdOTEkybl90YWpuVVgxM19FbklFQ2ZLOUVEdXVUX2VyVG1adS1OSmZ3MWRuUkRHanpLOXJVaUlBYkVveXdQekFj?oc=5"
-    },
-    {
-     "t": "PM Carney’s major projects legislation Bill C-39 receives royal assent",
-     "s": "CHCH",
-     "d": "2026-12-16T18:31Z",
-     "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSG1yeDNrVUxGWjFEcmtxcUI2RHFoNktDRE1kSDBURldIc0FOX1ZmSTVfazBQSmtsZnNzdGNzSFFvZmYwRXpIZFowaE14MGtZeGRUUUM4ajlXYlFUM2V6c3Jxc0JPVG1SMzFkUWYzMHdSNXR3N1duQ0tROGRlcWhJMDhEUjRMQ3FpTFFMM1ZxTkNjTGdyUktrbXZ4N083UU0?oc=5"
-    },
-    {
-     "t": "Bill C-39 passes through Senate with no amendments, awaits royal assent",
-     "s": "Global News",
-     "d": "2026-12-16T18:26Z",
-     "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRVlKSThzNjBGX0NTRGxrUjN4bEFhb042UlEzWmZjLUhYR3BvclBKS1VRX0N2OUtFVFBqN21xY3h2amZ6RGl6ZlN1ZVNneWg0aElYd192UjJpNzBhdlZhZ2VjSUlnRmppYUlqLVVGM3A0ZnlndTRJdlhTVTlPMVA5RlRzYVgwZw?oc=5"
-    }
-   ]
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
   },
   {
    "outlets": 3,
    "items": [
     {
-     "t": "Orange County doubles down on decision to rename John Wayne Airport",
-     "s": "NBC Los Angeles",
-     "d": "2026-12-16T01:21Z",
-     "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQc3NFYVljMjlhbmQ0UllVQS1aMjNoZHhYN3ozN252Z0lIN2lWbnQtZ2NMc2Zwd3dqbkYtTUlKSmMzRUtiOHF2ei1jYmFEemx6VldNNTE4M043WU0tZ1c1MzFVVHBuMEdoMEFvbDZ6YWhfX3NQZU1NdzEzZjRoZGkxaWxENHIxUXBjZ1hrQnlfamczdU84MUlmWjRqN3c0Rm5fcnhXc213?oc=5"
+     "t": "House Passes Spy Powers Renewal With Last-Minute Leadership Deal",
+     "s": "Bloomberg Government News",
+     "d": "2026-12-17T03:33Z",
+     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORFFSSjYwUWliOWpVQ25KUzR2dkVJRnVVWC1TOW1odExKZ1BIVGtjamh4WkhfRGxjcU5LeWFmeDIxSzNTb1cwWWJfelRMU3YyR0ZrM1hpaVFIT254aWVfRUJCR05ob2ZqTHZic3BnQ19vZDJMRU84R1FISjhXMmJBMWo0X2NjNXdMZ3pHNGNSSUdyXzdhWlRVMWd5LXlvbDFBS2F0ek82YkFNLXNpVHJxVjd3?oc=5"
     },
     {
-     "t": "Petition Seeks to Put John Wayne Airport’s Name to a Vote",
-     "s": "Wide Open Country",
-     "d": "2026-12-16T13:37Z",
-     "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOODlSSHlOSGJveVFrNGQwOVV3clRMdkJHOUNxLW9neDN2WUplS2hoTml2SW5VbWIwYzhKbEpRek9SdUp2TFZrZG14bWRfNzZTaExuTXhtc3VySGFsdko1LXJzbVBzQlJVSU5JYjVIRHlyQ2lSaFBLNXBQdE9SOTFkWVZlTlUtWU1weU16ZUF1UUFQdFk?oc=5"
+     "t": "House passes shorter extension of government spy program after last-minute bipartisan deal",
+     "s": "Washington Examiner",
+     "d": "2026-12-17T03:43Z",
+     "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaU1EUDhhS2JpZzdmeUxQYkhfOWxiLU1hbUNyZXFtN25fRk9TS1FKSXRONU03ZDk5MW9MR3JDWW4yVXFEcGZFamtUeTZwOXEyX3V1Ry03V2tFZDZBMFhPcDdpUnpiSUZpRW5Ncm9ucGxtRkduTUxZbEItbjVuUGlFNVNrLTQ4YVZiR3VvbkczWkdpdV84YURlMThR?oc=5"
     },
     {
-     "t": "John Wayne Airport renaming dispute in Orange County",
-     "s": "KarloBag.eu",
-     "d": "2026-12-16T02:33Z",
-     "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSUNFcDVZVnowdWJzajFKSVcxdUJsU05sZXpzR0dvUW9RM3BQM1ZRMmtDXzJCdXA1a0lER19tTWdDTGZKU2EzMUcyZGZ6cTM5YTcxaXYzTklhWlpDQlZKcWFMOEp0Q2d2a0lkeE13V3hLR3JybGU5MzhvaVJIdlNLRkpOR0J5TGdqOWxkVnducXN3Si1MdC1jOHpTRGthVlJyZlc5Z0twRkU0bWd5TWk1ZC1pVG5uVHZCdm5nYzd1V19yQQ?oc=5"
+     "t": "House Passes Bipartisan Deal On Spy Powers",
+     "s": "Yahoo News New Zealand",
+     "d": "2026-12-17T03:37Z",
+     "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVWkdGV3F3bl9uVXpDMFVWMjNOdE1jVGlUNUdEOGo4R093TW9wZkRrYmVGaVN6WFpaMURZdTQ5UTVCNEVDS2pEaUhKWjJJMF95aXlOcWhhdTlKVTBDQ1dNdE40VmVCRUJwZXk2di1qWWR2MjAyM01VcUlZYzl3Zw?oc=5"
     }
-   ]
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
   },
   {
    "outlets": 3,
    "items": [
     {
-     "t": "Sacramento County picks $3 billion overhaul and closure of the Downtown Main Jail",
-     "s": "Abridged by PBS KVIE",
-     "d": "2026-12-16T03:44Z",
-     "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83STVQd2Nwdmo0VVdRTk5CQ3pNTURibGp4bTB6eGdSMUNIQXl0ejJHTXZIaFBSMU12X2ZzNWJGem9NQzF4MjV3UEhUU015RnllVDJuTFpYWGlqRmhVX2NyTVRvNjFsNlFWWmxCV29pRm1XNV8wX29OamZPcG1Qdjg?oc=5"
+     "t": "After House passage, will 'Protect College Sports Act' make it through Senate? Here are the hurdles left",
+     "s": "Yahoo Sports",
+     "d": "2026-12-17T00:42Z",
+     "u": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPN25TWUJjT0hkMDJ5MmxGd1VqMEFHU1JRcXROY0lxdFNnb191dS0yNG96N19FZ3dtMzd2OVRyTXB4ekowcDZxZU1HSTRYTjVoWXhaYi1JLW9CYXhxVUtFVjlZaWtUaEE4QnhXV01HdjRQRC1fVlpXVUlqQTY4ZE9CRVdBN2ZlRUk5Q0VoTGVzRGFZQXNjanBsUFhZUUYwSEVybnpVaUU1SXZFLVd1T04zZ1gwZTNLczM4Wk5LOGcxSjh3c0VmcXp5SUtERHVRN1o3YTJodEpEMEV5Ni1wWDl5Q3RSMk14ZlMzems3U0N5WHBMRGJHcThBQXNIalFPdnl0cV9EcnhoM1hKcWs?oc=5"
     },
     {
-     "t": "Sacramento County leaders take step toward plan for new, $3 billion jail",
-     "s": "Sacramento Bee",
-     "d": "2026-12-16T03:30Z",
-     "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5GVWtrQU1WcG9XWkwwcUQ0NzZYM2NSRVlIeXhIZ3lsbnhOaW0yaWtkbXpWbi1YM2EyVnprbW5zdTBhemt1U0cwVDZscFVlTE5IeVVfcVk1eXBrM2t4NXVFZzVvSzN3d9IBZkFVX3lxTE5SQTcyOVNTX1Y4eVVfOUNSMW9ZaGdhQTlVTXdncVFZT1pBeVVDanplcWNIbk1pc2FCVXZvbE9GNVhCOGRDVXkyT2NQVzlZamN4emdqVGhlcXJlQkpleWxGb21zTk55QQ?oc=5"
+     "t": "What Is the Protect College Sports Act? What to Know After the House Vote | National News | U.S. News",
+     "s": "U.S. News & World Report",
+     "d": "2026-12-16T21:56Z",
+     "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaEJ5VVdONEdEcy1rX0hac2hzT3FKUzRzY0h0UE9ZWVhQSkRfSG1Zck9jTmJ1QWpQeUJ2Vi11ZC12NkgtRTRLUjBVNUNJbW1wWkRDNy0wZHBURHd0amRPTXctUzVMTW9RQngwRXdudVRDaWJPX2UySmE0TmFRX3ktaUM3ZkI4c1RFdmliSzRKTzc1MThacUxtX0lDMXgtcVlYU3RwNVJ5ZDh0alcyb0dIZUxxUWNuZERVUXMwYUtaVVBaMnFPenVPQlFOMm90QTA?oc=5"
     },
     {
-     "t": "Sacramento County approves nearly $3 billion plan for new jail",
-     "s": "KCRA",
-     "d": "2026-12-16T07:22Z",
-     "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5aaS1SZE1KMFM0TWNSNDkyNU0yZzFaUS1rcjYzY0dfai1jTXNhRTh0SlYtVjBYSmx0djNfbUJJaDFTa0VOWGxHaFloMFdKTWVPdzFRblJlZFVtNDM4NVdBeDdNVjBORTNNY3lVSGR0ZXFxN2l5NGprTQ?oc=5"
+     "t": "House vote narrowly sends revised ‘Protect College Sports’ Act to Senate; is it enough? | Sunrise",
+     "s": "The Hill",
+     "d": "2026-12-16T14:06Z",
+     "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZThONWNzS1YzQUt4V0pVTUVfT1pMbC1nZ0NFODlBRUE4S0hzXzFnT2VEa3ZrRk9QRVB6eElqdGVqUVlQSFV5cnprbmFla01JQmdvYVhhb2xRNi01VTZCVl93ZllRN2R5ekpvSnlfaFNNNzNVcE01eVdvbTEzd1pzNy1vZHNlRHJMRDBIUXBwc3dGM21PTi11c2xFZk9sOXdxOVVYLUpNb2RBcUdYUHBfY25aUXl3MExmM0N3dkxPOUlTalY2a19VYTBTdUFvYzh2cVHSAdcBQVVfeXFMTWx2d0t2M1hYbTBhMGhBRFhrcWtNZF9malB6UzlYLV9uZm94aW4xUGhJTU1KNU50Ym5DVmhnXzZXTmdoSVRSQW1GNXB5ZTRJTFdvV2hnakxZQmRXQ0p5VklrLWk0RUVjWmRhT18zTnV3V0NsUFpSR1hkczQ2TVlwblVwa0lkcGltNURJanBJcTBvMFpRMjAxWW94cTF3UHhURlRuaWdULUZUVERhTjRoeTlqbnRRX3ZZMUY2OXQyMDd2akUyTnpNTFVkbFhQeWhid09famZzM0k?oc=5"
     }
-   ]
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
   },
   {
    "outlets": 3,
    "items": [
     {
-     "t": "The Divvy/Lyft contract extension caught another flat tire as City Council voted to send it back to a joint committee",
-     "s": "Streetsblog Chicago",
-     "d": "2026-12-16T21:35Z",
-     "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVG9QUjQ4OVlnajlXckUxZFZhU2h4NEx4ckl2TWJDTUxfRWNKNmVocDdxM2R2bTRoUE1DR3o3RGxUOXNibFBzTTlYNlM3dUx2bU55S2VSamh0LXF0ekNSZ0duYy1hb1FudXNoc2UxeU1SZzZPc1Mwc1hKLU4wTmtoY3pmWjBObmFtQlhUOTFGdm1ldmZDeGFhTkdHN0VvbWdEWDBYQ2RYb3RjbjUyYWp4SEV0dlZqalJueWRQOFluVm1BWjV4c0JVazZMbE1JMHpRQnp3Z0QzaGxhSzlNUDVRekZBRmJCUQ?oc=5"
+     "t": "Senate Passes Chip Manufacturing Bill in Final Days of Congress",
+     "s": "Bloomberg Government News",
+     "d": "2026-12-17T02:34Z",
+     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTm53ZEpNY0x0Wjl4MzJaS2dWVTlVM2FUMGpFbUtBcXVYTzctclBJYlM0NjloYXZEUGc4ZmYyczhZUlJuVVR0SjhtTjVDOTVyNnNrczBwQ2pqeEpCTmFvSVhUa1I4bkd0ZmRxeDZHUU5CYjBGQjZ3YjNaS3ppTVdUYnNqR1JLcGhsN0I1U3pOU3RYZEI3eXgwaHF3QmctSXFmOF9taElQRkp3cnROZUsxRw?oc=5"
     },
     {
-     "t": "Midland council unanimously amends city manager’s contract",
-     "s": "CBS7",
-     "d": "2026-12-16T20:34Z",
-     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQME9xeDZNSl9Zc19yWDdGSk5wbTIyWVIyUDQ3REdnOGZOaXV1UE1Bd3FrR0lJU0xsNGNVUnZDX0VjWnVQdnRfcGU4Z3ZXdi1yUnNEeDlJa1dkZ0c4OXA0NWZkTkxZbDgyOEkxQlFnTnhrLXhHRE0xNDFqRFVkcE9Fb0xqNjlTNDZWMllmWkkzNWtwX0Ntd1pnVk5od01JZ9IBsgFBVV95cUxOWHJOOHEyaGVCUjlKUkdTenctYW14SzdLb2ZsOEFNM2lpNUF6VHgzd1BMTXJ4RFhOVTZGYTQ4Mi1KR0V1UmlqRk9nSnBub3B1QVVlNUJ2SDV6RktVY3liUk9JQVZaZWJEb2VHN2JjU3RxSk1ZdUdlOFpCcms4UGs5ODNPTVphdTdxZjVBWHZ1WEY2QVZiZzAwNm5jYmZfR0RjellGWVBYMU1qNmV0S0ZVNXNB?oc=5"
+     "t": "Congress Passes Bill To End Ban on Supersonic Flight",
+     "s": "Aviation International News",
+     "d": "2026-12-16T17:11Z",
+     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUk5IeGUwak9iNElwSXhQX2NwSEpyNWkyQ051X1pjLU9fQzN1RlJhaFhaQ2dacS1McGljSms4Q2ZtMlBYNUdVY0xseFRqSjZYNmRGYURpNVFydjBNUkp5aGRMMnk5RXY0X0VrVVpMVVdiSEo3eERMQ1hUT2FzbFRmYXRaVGx4OFo4NDV5ZldfVUNHRkpmMG9nZjNhVGVIS0dXQ3dYLVVZcFAyNlNmM1ZsTg?oc=5"
     },
     {
-     "t": "Vote expected at Chicago City Council meeting on Divvy contract extension with Lyft",
-     "s": "CBS News",
-     "d": "2026-12-16T15:57Z",
-     "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWERYNE1HcE5RNWJkWUZxdUlXclhyeW1OTmFQWWpNSjhsLVp2YnBTbEQwUTRiTGpkSi1lU1A4NnlIbE53RkkwcXRxcW13anROTFM5c0VwaXF0ZTEzTzMxUkJPdUpwZWV5SHFrSzVNaHNCdnJrNG1Ca2N3MkhYckdKWHdsTEctbmduZ1F4bVUtMFI4WUdNOEhHSGdFejRmSklDQVhSRXlyYlJQcUZkaWk4OVE1TmU3YktObDl0ZU9hUQ?oc=5"
+     "t": "Congress passes funding bill, preventing government shutdown",
+     "s": "Watermark Out News",
+     "d": "2026-12-16T14:58Z",
+     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeW1xeHlPMllxSG43djhSWFh3TnBsd3E1b1VNUXdyYWx0bWNVV1hvSXozNnZNM05JMGxvbDlnMDRaOUdWcEw2X0NzZzlBMGJCcmdnaHJKblB6ODl4OVgyVENjR0Z6SVZGUHN3eU9GLTJCUW9CaV9xbW1ITVlUY2RHVEtxSlhGU21sLWU1LURiZkFlcUtUMWFSckxRMy1GaFlNY3c?oc=5"
     }
-   ]
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
   },
   {
    "outlets": 3,
    "items": [
     {
-     "t": "House passes Health Care Extenders and Improvement Act, seeks Senate approval",
-     "s": "WBIR",
-     "d": "2026-12-16T12:18Z",
-     "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNQ3hoZm9IeTQzYlgxZTU3OXVnSjVPODVGQkhwNU5TT2lEaTNnVnZDQk5fOXN2NmZOLU54X1BfNEVMVXdkS0JIbGRXeHQ5WkZmM1Utb0Y4MC1NT3VhNzREUnlXZ1BxdWhfMWhjNEM4NV80NGlzbmNISXB4bThNLVVhNjByQ20wcW91bEhSYzRuZ0NhandMcUItVFdiWkZ6dmJlbjkxRnpyZS1kNWZHZXYxYXExMnNmSGl6N2pWQXYwOTJ2Sl9Bajc1ckxaSHNLMEtibklSS0VfMUNiYWUwdkhYek5oZmhxNXV5LUw5ckJ3?oc=5"
+     "t": "US Senate passes bill barring China-linked vehicles for 15 years",
+     "s": "A News",
+     "d": "2026-12-17T09:03Z",
+     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMnFkdlF6NTlSQm5IbEtadkU1aUkzT3R6WlhoN3ViQ3lrOUg5d1Fubl9Ta1dVNGJ4NkxNeHFRVkRyUkZxb0kydWxSMXdGMjdEM2JLdi1SOUU3Y19xZ1h4TFJhcUJBS1dTWkRRVFo4WnVkcGh4ZmZXSHpXcDlBQkxNSVVWUVFRXzd4MldvTFFtX2VyTzF3SjJJbXNWampVUnFrcTRBc0lyamtTQdIBrwFBVV95cUxPbWxnNXhibVRWSkVHZEUzYm1SUWpqSkFwaGs2anUtZGpoNWtEZGhveHVid2dXMUNuSXZjQk1DVGk1X3Ywd0ZtLWJ5bE9aSHJpd19iOTliMFdPMWNkTkp2VFlGeER2eWpUZ1pNbUlrbWwyVDJydFI2ZHRHdndzY0ZiUHlsWkEyMHdua1ZhTVFoNWdfVHR1M2hRdUFId2RTRHJyS3lnMVByS193TFNGUTZr?oc=5"
     },
     {
-     "t": "Senate Passes Chinese Car Ban, Setting Up Final Vote in House",
-     "s": "Bloomberg",
-     "d": "2026-12-16T23:16Z",
-     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaTNBb1ZjMUpVSEx6d2YwTXNPVGNTVFlmY29nMENQaWhNbTQxVWZkTk96Z0xla1hQWThXejlHa0ZEdjVJejFOZlhxdV82Zm5MNFF1cU1mMzdPdDF6RG00Qnh4b3BMMHNvTkpyeHpUcUZzWFNiUGtGeU5tMXk2TTBvY1NuRkVvX2tKV2dZaHFTUlM4NUg3UFdEWm5uWnRSRnVmdVhPamRGLXVBb2FmNkpzVg?oc=5"
+     "t": "US Senate passes bill banning vehicles from Iran, China, Russia and North Korea",
+     "s": "Iran International",
+     "d": "2026-12-17T04:53Z",
+     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxbVBrS0dGNEJlemVRcmpxRm5ra3R4dFc5MlhCQXhxa2lEZnJvZ2VDQTViLTdCdmVLbl9WeUozd1FiQV9neGZOa05zZUpfVkNyR3c?oc=5"
     },
     {
-     "t": "Paris Hilton DEFIANCE Act PR: Senate Passes, House Next",
-     "s": "Everything-PR",
-     "d": "2026-12-16T00:17Z",
-     "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PV3VhZDRHRVVOUHhBeDVjS2dRVVlVaTIya1JlSHROYWYwUGhRQy1aZm10UkVvSFhvdEZjZVBFdHlfc005Y09aVjBFb01rMWZwemJ2Ul9rSHdaNXpiMm12OGJSdkI?oc=5"
+     "t": "US Senate passes bill barring China-linked vehicles for 15 years",
+     "s": "Anadolu Ajansı",
+     "d": "2026-12-17T08:20Z",
+     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRkt4aDFwbHZKY2RheGFuMmFyT3Q5NHVkLS11MXFtdWtyR3VBZ09peVRuZkNKRlFMZlowMG5GQTVhV2dSQ2tLLVUyN0RoaGY0LUt6Rk5oSmFMeVJiMzU2elo1Qnp3eVoyVTdsY2YxQURJRlJ5Ul9UVGI5bHVGei13UHRzOFlSRzN0RUZZeHRBNEQ2TE9BVmgwNEthMGp3MnMwaVROdg?oc=5"
     }
-   ]
-  },
-  {
-   "outlets": 3,
-   "items": [
-    {
-     "t": "Governor Hochul signs Cannabis Supply Chain Integrity and Anti-Inversion Act into law",
-     "s": "Flack Broadcasting",
-     "d": "2026-12-16T16:04Z",
-     "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSTFFTFhjZkJEVy1DU3AtVVBqYTdUVTBfMXZxc3U4V1dGRUhmZEdJZkVTVWtYTXFPT3lIcnk5V0FseHZoQ1EwTmZQNDlMUE5uLVc3MFBBZGdXWmJpeG9QMnBrVHZZa3BUdGNDLWs2RHJDbDEteUJoYkdfejBaXzlMcUJvMzBZd2p4UlZsR3NadDhRZjZfWXVEbDFoa1ZzeGtseTZPZW1fSVFCQ0hvU1ZqN2paZ3dlSU5CUTRQeg?oc=5"
-    },
-    {
-     "t": "US (NY): Governor Hochul signs the Cannabis Supply Chain Integrity",
-     "s": "MMJDaily",
-     "d": "2026-12-16T13:34Z",
-     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPejdrajBqbjNUN3U2M25ZRWJlV09rWExQSVRWRm1ldi10bUU3WXMzc0FwX2lSWU1yUnBDV0s5VDF1bko4cDRFa0tlc0pWZ0VBY3JmMWVFbGVKRVVhX2NUUTBFSXAyUldEd1JmWkJfeDJZYk9wblQ5QUM0ZzlWQUEyUkY5Mm9Gbm43QUJ6T1NtTWtic3RkU1dQWDF0RG5RSXZ5NWRJMXR6NEU?oc=5"
-    },
-    {
-     "t": "Governor Hochul Signs Bills Strengthening Protections for Homeowners",
-     "s": "Greek News USA",
-     "d": "2026-12-16T01:05Z",
-     "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQc2JLUGtzLXoxQkpuc1d6VVJFb3dKNWdLTjJIZlF1OGRHTHdTa0QtbDNWd3RFc3Zoc05wdExjS3hFZXZqT2xQMU8wSzNWR3FtUGxLMlFqdVZJNUptdTlLTVhXNnBFbXBmamJVQ05XQ2oya2ZnLUpjcFZISTJ6b09IdDdHNVBwZGJ6NzJLQllsM3IwOWhhUkFsZVZEMl93M1k?oc=5"
-    }
-   ]
+   ],
+   "roll": "",
+   "record": "no recorded roll call matched"
   }
  ]
 }
