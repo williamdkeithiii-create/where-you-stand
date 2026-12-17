@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T03:20:31Z",
+ "updated": "2026-12-17T04:15:42Z",
  "people": 659,
  "feeds": {
   "https://www.cbsnews.com/latest/rss/face-the-nation": "ok",
@@ -10,6 +10,20 @@
   "https://www.whitehouse.gov/releases/feed/": "ok"
  },
  "items": [
+  {
+   "id": "iv:https://abcnews.com/Politics/wireStory/trump-midst-lengthy-holiday-stay-florida-white-house-138967850",
+   "t": "Trump is in the midst of a lengthy holiday stay in Florida. The White House says it's no vacation",
+   "u": "https://abcnews.com/Politics/wireStory/trump-midst-lengthy-holiday-stay-florida-white-house-138967850",
+   "d": "2026-12-17T03:49:38Z",
+   "outlet": "ABC News",
+   "who": [
+    "Donald J. Trump"
+   ],
+   "office": [
+    "President"
+   ],
+   "status": "to be checked"
+  },
   {
    "id": "iv:https://www.nbcnews.com/politics/congress/sen-jon-ossoff-says-coward-ron-desantis-must-answer-human-rights-abuse-rcna614987",
    "t": "Sen. Jon Ossoff says ‘coward’ Ron DeSantis must answer for ‘human rights abuses’ at ‘Alligator Alcatraz’",
@@ -148,6 +162,18 @@
    ],
    "status": "not a full interview",
    "note": "News story about a committee letter, not an interview."
+  },
+  {
+   "id": "iv:https://www.npr.org/2026/12/14/nx-s1-6073174/sen-tim-kaine-d-va-on-congress-to-do-list",
+   "t": "Sen. Tim Kaine, D-Va. on Congress to-do list",
+   "u": "https://www.npr.org/2026/12/14/nx-s1-6073174/sen-tim-kaine-d-va-on-congress-to-do-list",
+   "d": "2026-12-14",
+   "outlet": "NPR",
+   "who": [
+    "Tim Kaine"
+   ],
+   "status": "transcript not readable automatically",
+   "note": "npr.org robots.txt bars Anthropic's reader from the whole site."
   },
   {
    "id": "iv:https://www.cbsnews.com/news/dan-crenshaw-texas-republican-face-the-nation-transcript-12-13-2026/",
@@ -409,8 +435,7 @@
    "office": [
     "U.S. Representative, NE"
    ],
-   "status": "to be checked",
-   "note": "CBS video of the four-member interview; use it for the video check. The transcript row carries the scores (65 each)."
+   "status": "to be checked"
   },
   {
    "id": "iv:https://abcnews.com/Politics/week-transcript-12-6-26-attorney-general-todd/story?id=138693803",
@@ -497,6 +522,18 @@
    "note": "Scores Dec. 17: Fitzpatrick, McCaul, Bacon and Turner 65 each: 25+5+20+5+10. Next in line after the tie order."
   },
   {
+   "id": "iv:https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-with-andrea-mitchell-of-nbc-news",
+   "t": "Secretary of State Marco Rubio with Andrea Mitchell of NBC News",
+   "u": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-with-andrea-mitchell-of-nbc-news",
+   "d": "2026-12",
+   "outlet": "NBC News",
+   "who": [
+    "Marco Rubio"
+   ],
+   "status": "transcript not readable automatically",
+   "note": "State Department page found by search; it could not be opened on Dec. 17, and nbcnews.com bars Anthropic's reader, so the outlet's own transcript is not available. Exact date not confirmed."
+  },
+  {
    "id": "iv:https://www.cbsnews.com/video/kevin-hassett-says-ai-boom-is-a-much-much-different-situation-than-dotcom-bubble/",
    "t": "Kevin Hassett says AI boom is a \"much, much different situation\" than dotcom bubble",
    "u": "https://www.cbsnews.com/video/kevin-hassett-says-ai-boom-is-a-much-much-different-situation-than-dotcom-bubble/",
@@ -579,19 +616,6 @@
    "note": "Hassett is published and Van Hollen is held. Fitzpatrick still to be checked. Score 65: 25+5+20+5+10."
   },
   {
-   "id": "iv:https://www.cbsnews.com/news/full-transcript-of-face-the-nation-with-margaret-brennan-nov-22-2026/",
-   "t": "Full transcript of \"Face the Nation with Margaret Brennan,\" Nov. 22, 2026",
-   "u": "https://www.cbsnews.com/news/full-transcript-of-face-the-nation-with-margaret-brennan-nov-22-2026/",
-   "d": "2026-11-22",
-   "outlet": "CBS News",
-   "who": [
-    "Scott Bessent",
-    "Hakeem Jeffries"
-   ],
-   "status": "graded",
-   "note": "Score 65: 25+5+20+5+10. Jeffries published Dec. 17 (jeffries-cbs-2026-11-22): 10 statements, both checks agree, words confirmed on CBS full-broadcast video captions. Bessent was already published."
-  },
-  {
    "id": "iv:https://www.cbsnews.com/news/chris-van-hollen-maryland-democrat-face-the-nation-transcript-11-29-2026/",
    "t": "Transcript: Sen. Chris Van Hollen on \"Face the Nation with Margaret Brennan,\" Nov. 29, 2026",
    "u": "https://www.cbsnews.com/news/chris-van-hollen-maryland-democrat-face-the-nation-transcript-11-29-2026/",
@@ -602,70 +626,6 @@
    ],
    "status": "held",
    "note": "Score 65: 25+5+20+5+10. Held (vanhollen-cbs-2026-11-29): 10 statements agreed; 3 still to grade (campaign contributions, tariff prices, drug prices)."
-  },
-  {
-   "id": "iv:https://www.cbsnews.com/news/face-the-nation-full-transcript-11-15-2026/",
-   "t": "Full transcript of \"Face the Nation with Margaret Brennan,\" Nov. 15, 2026",
-   "u": "https://www.cbsnews.com/news/face-the-nation-full-transcript-11-15-2026/",
-   "d": "2026-11-15",
-   "outlet": "CBS News",
-   "who": [
-    "Sean Duffy",
-    "Jim Himes",
-    "John Moolenaar",
-    "Bill Cassidy"
-   ],
-   "status": "to be checked",
-   "note": "Duffy is already published. Scores Dec. 17: Moolenaar and Cassidy 60: 25+0+20+5+10; Himes 40: 25+0+0+5+10."
-  },
-  {
-   "id": "iv:https://www.cbsnews.com/news/full-transcript-face-the-nation-with-margaret-brennan-11-08-2026/",
-   "t": "Full transcript of \"Face the Nation with Margaret Brennan,\" Nov. 8, 2026",
-   "u": "https://www.cbsnews.com/news/full-transcript-face-the-nation-with-margaret-brennan-11-08-2026/",
-   "d": "2026-11-08",
-   "outlet": "CBS News",
-   "who": [
-    "Elizabeth Warren",
-    "French Hill"
-   ],
-   "status": "to be checked",
-   "note": "Scores Dec. 17: Warren and Hill 60: 25+0+20+5+10. Calley Means no longer holds office."
-  },
-  {
-   "id": "iv:https://www.cbsnews.com/news/read-the-full-transcript-of-ross-douthats-interview-with-president-trump/",
-   "t": "60 Minutes extended interview with President Trump (full transcript), Nov. 8, 2026",
-   "u": "https://www.cbsnews.com/news/read-the-full-transcript-of-ross-douthats-interview-with-president-trump/",
-   "d": "2026-11-08",
-   "outlet": "CBS News",
-   "who": [
-    "Donald J. Trump"
-   ],
-   "status": "held",
-   "note": "Score 75: 35+0+20+10+10, the highest waiting. Held (trump-cbs-2026-11-08): about 45 statements still to grade, more than one run can source and check twice, so it was not advanced on Dec. 17."
-  },
-  {
-   "id": "iv:https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-with-andrea-mitchell-of-nbc-news",
-   "t": "Secretary of State Marco Rubio with Andrea Mitchell of NBC News",
-   "u": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-with-andrea-mitchell-of-nbc-news",
-   "d": "2026-12",
-   "outlet": "NBC News",
-   "who": [
-    "Marco Rubio"
-   ],
-   "status": "transcript not readable automatically",
-   "note": "State Department page found by search; it could not be opened on Dec. 17, and nbcnews.com bars Anthropic's reader, so the outlet's own transcript is not available. Exact date not confirmed."
-  },
-  {
-   "id": "iv:https://www.npr.org/2026/12/14/nx-s1-6073174/sen-tim-kaine-d-va-on-congress-to-do-list",
-   "t": "Sen. Tim Kaine, D-Va. on Congress to-do list",
-   "u": "https://www.npr.org/2026/12/14/nx-s1-6073174/sen-tim-kaine-d-va-on-congress-to-do-list",
-   "d": "2026-12-14",
-   "outlet": "NPR",
-   "who": [
-    "Tim Kaine"
-   ],
-   "status": "transcript not readable automatically",
-   "note": "npr.org robots.txt bars Anthropic's reader from the whole site."
   }
  ]
 }

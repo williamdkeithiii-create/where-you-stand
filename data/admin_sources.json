@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-17T03:20:31Z",
+ "checked": "2026-12-17T04:15:42Z",
  "counts": {
   "working": 11,
-  "blocked": 4,
-  "not reachable": 12
+  "blocked": 5,
+  "not reachable": 11
  },
  "sources": [
   {
@@ -89,9 +89,9 @@
    "kind": "said",
    "u": "https://www.justice.gov/",
    "who": "blanche",
-   "status": "working",
-   "why": "25 items",
-   "feed": "https://www.justice.gov/news/rss?type=press_release&m=1",
+   "status": "blocked",
+   "why": "HTTP 401",
+   "feed": "",
    "tried": [
     "https://www.justice.gov/news/rss?type=press_release&m=1"
    ]
@@ -130,12 +130,11 @@
    "kind": "said",
    "u": "https://news.va.gov/",
    "who": "collins",
-   "status": "not reachable",
-   "why": "HTTP 200, no feed items",
-   "feed": "",
+   "status": "working",
+   "why": "30 items",
+   "feed": "https://news.va.gov/feed/",
    "tried": [
-    "https://news.va.gov/feed/",
-    "https://www.va.gov/opa/pressrel/rss.xml"
+    "https://news.va.gov/feed/"
    ]
   },
   {
