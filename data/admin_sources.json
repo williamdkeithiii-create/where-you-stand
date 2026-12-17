@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-17T16:07:13Z",
+ "checked": "2026-12-17T17:15:48Z",
  "counts": {
-  "working": 11,
-  "blocked": 4,
-  "not reachable": 12
+  "working": 12,
+  "blocked": 5,
+  "not reachable": 10
  },
  "sources": [
   {
@@ -44,8 +44,8 @@
    "name": "U.S. Senate confirmations",
    "kind": "done",
    "u": "https://www.senate.gov/legislative/LIS/nominations/NomCivilianConfirmed.xml",
-   "status": "not reachable",
-   "why": "HTTP 200, no feed items",
+   "status": "blocked",
+   "why": "HTTP 403, bot check page",
    "feed": "",
    "tried": [
     "https://www.senate.gov/legislative/LIS/nominations/NomCivilianConfirmed.xml"
@@ -116,13 +116,12 @@
    "kind": "said",
    "u": "https://www.dni.gov/",
    "who": "clayton",
-   "status": "not reachable",
-   "why": "HTTP 200, no feed items",
-   "feed": "",
+   "status": "working",
+   "why": "441 items (feed the homepage lists)",
+   "feed": "https://www.odni.gov/feed/",
    "tried": [
     "https://www.dni.gov/index.php/newsroom/press-releases?format=feed&type=rss",
-    "https://www.odni.gov/feed/",
-    "https://www.odni.gov/comments/feed/"
+    "https://www.odni.gov/feed/"
    ]
   },
   {
