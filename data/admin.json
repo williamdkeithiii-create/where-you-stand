@@ -875,8 +875,8 @@
     "brokers, many of whom we've charged, to lie and falsify records: repeat of statements 2 and 3"
    ],
    "status": "held",
-   "held_reason": "Statement 6: both reviewers rate it Partly matches, but Blanche's words 'Yes, that was -- that he admitted to' (spoken over crosstalk) do not appear in either of ABC's own YouTube caption tracks (full interview HwNOKkwNGk0, full broadcast DBI4F3XP03A near 15:03), so the video check is not done. Statements 2 and 3 (Partly matches) were confirmed on ABC's video. All 8 ratings agree. Dec. 14 recheck: YouTube refused automated reading from the checking environment and no full-interview video was found on abcnews.com, so statement 6 is still not video-checked.",
-   "checked": "2026-12-14",
+   "held_reason": "Statement 6: both reviewers rate it Partly matches, but Blanche's words 'Yes, that was -- that he admitted to' (spoken over crosstalk) do not appear in ABC's own YouTube captions, so the video check is not done. Dec. 17 recheck of the full interview (HwNOKkwNGk0): at 7:55 to 8:17 the captions carry only the host's words ('We know from the hearings he admitted that he left her alone in the room with the devices'). An earlier check of ABC's full broadcast (DBI4F3XP03A, near 15:03) found the same. Someone needs to listen to that moment. Statements 2 and 3 (Partly matches) were confirmed on ABC's video. All 8 ratings agree.",
+   "checked": "2026-12-17",
    "statements": [
     {
      "n": 1,
@@ -3118,9 +3118,8 @@
     "the worst environments for Republicans since the Watergate era: opinion",
     "I'll just spend more time with my grandchildren and in business: personal plan"
    ],
-   "status": "held",
-   "held_reason": "Statement 2: both reviewers found no official transcript of the Vice President saying he is not running on 'Bush-ism', but the White House posted video of his Dec. 1 Birmingham, AL remarks with no transcript, and YouTube refused automated reading, so that official record could not be checked. All 6 ratings agree; statements 3 and 5 were confirmed against NBC's own full-episode captions.",
-   "checked": "2026-12-15",
+   "status": "published",
+   "checked": "2026-12-17",
    "statements": [
     {
      "n": 1,
@@ -3157,7 +3156,8 @@
       }
      ],
      "searched": [
-      "whitehouse.gov remarks, videos and releases (video pages have no transcript)"
+      "whitehouse.gov remarks, videos and releases (video pages have no transcript)",
+      "White House video of the Vice President's Dec. 1, 2026 Birmingham, AL remarks (youtube.com/watch?v=lA46ZAj4pRk): its full captions, 0:06 to 47:17, read Dec. 17; the word \"Bush\" does not appear"
      ],
      "second": "No record found",
      "agree": true
@@ -5807,7 +5807,7 @@
    ],
    "status": "held",
    "checked": "2026-12-17",
-   "held_reason": "Taped Dec. 3, aired Dec. 6, 2026. 23 statements are rated and both reviewers agree on 22. Statement 4: the reviewers differ (can't be checked yet or partly matches). Statement 16: his \"Correct\" is in CBS's transcript but not in CBS's video captions. Statement 6: the captions read \"through the Senate\", the transcript \"through to the Senate\". Statement 17 needs an official source for the $60 billion figure, and statement 19 needs a State Department search. Four more statements, listed under pending, still need grading.",
+   "held_reason": "Taped Dec. 3, aired Dec. 6, 2026. 23 statements are rated and both reviewers agree on 22. Statement 4: the reviewers differ (can't be checked yet or partly matches). Statement 16: his \"Correct\" is in CBS's transcript but not in CBS's video captions, including CBS's YouTube copy (_dLWzbyPTHA, near 26:32), rechecked Dec. 17. Statement 6: the captions read \"through the Senate\", the transcript \"through to the Senate\". Statement 17 needs an official source for the $60 billion figure, and statement 19 needs a State Department search. Four more statements, listed under pending, still need grading.",
    "pending": [
     "I warned him that what he was doing was selling our national security to China",
     "We were told to hold off until this trilateral meeting took place. Okay, that's over now.",
