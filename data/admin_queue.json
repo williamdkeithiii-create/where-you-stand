@@ -614,7 +614,7 @@
     "Brian Fitzpatrick"
    ],
    "status": "to be checked",
-   "note": "Hassett is published and Van Hollen is held. Fitzpatrick still to be checked. Score 65: 25+5+20+5+10. Transcript read Dec. 17; not reached this run (web lookup limit)."
+   "note": "Hassett and Van Hollen are published. Fitzpatrick still to be checked. Score 65: 25+5+20+5+10. Not reached on Dec. 17 (web lookup limit)."
   },
   {
    "id": "iv:https://www.cbsnews.com/news/chris-van-hollen-maryland-democrat-face-the-nation-transcript-11-29-2026/",
@@ -625,8 +625,20 @@
    "who": [
     "Chris Van Hollen"
    ],
+   "status": "graded",
+   "note": "Score 65: 25+5+20+5+10. Published Dec. 17 (vanhollen-cbs-2026-11-29): 13 statements, both checks agree, words confirmed on CBS full-broadcast video captions."
+  },
+  {
+   "id": "iv:https://www.cbsnews.com/news/read-the-full-transcript-of-ross-douthats-interview-with-president-trump/",
+   "t": "Read the full transcript of Ross Douthat's interview with President Trump",
+   "u": "https://www.cbsnews.com/news/read-the-full-transcript-of-ross-douthats-interview-with-president-trump/",
+   "d": "2026-11-08",
+   "outlet": "CBS News",
+   "who": [
+    "Donald J. Trump"
+   ],
    "status": "held",
-   "note": "Score 65: 25+5+20+5+10. Held (vanhollen-cbs-2026-11-29): 10 statements agreed; 3 still to grade (campaign contributions, tariff prices, drug prices). Dec. 17 second try: the Federal Election Commission search hit its hourly limit again."
+   "note": "Score 75: 35+0+20+10+10. Held (trump-cbs-2026-11-08): 44 statements agreed, 33 still to grade."
   }
  ]
 }

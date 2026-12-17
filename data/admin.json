@@ -4041,7 +4041,7 @@
    "video_url": "https://www.cbsnews.com/video/president-donald-trumps-extended-november-2026-60-minutes-interview/",
    "skipped_count": 0,
    "status": "held",
-   "held_reason": "Recorded Nov. 6, aired Nov. 8, 2026. 29 statements are rated, with words checked against the captions of CBS's own extended video. The reviewers agree on all but statement 20 (diesel sanctions: partly matches or does not match). 46 more statements, listed under pending, still need grading, and the skipped list still has to be written. Statement 19 also needs a search of Netflix's SEC filings. Score on Dec. 17: 75 (35+0+20+10+10), the highest waiting; not continued in that run because the pending items could not be settled within its web lookup limit.",
+   "held_reason": "Recorded Nov. 6, aired Nov. 8, 2026. 44 statements are rated and both reviewers agree on all of them, with words checked against the captions of CBS's own extended video (the diesel sanctions statement was settled on Dec. 17 after the Treasury license was reopened). 33 more, listed under pending, still need grading, and the skipped list still has to be written. Statement 29 also needs a search of Netflix's SEC filings.",
    "checked": "2026-12-17",
    "pending": [
     "In Iowa, it was $1.85 cents a gallon",
@@ -4051,45 +4051,32 @@
     "Husted was 15 down; he ended up losing by a point, maybe less",
     "30 rallies in, like, 28 days",
     "we lost yesterday ... $3 trillion",
-    "We picked up $25 trillion in worth",
     "way beyond anybody's expectations ... by over 125,000, 130,000",
     "401(k)s are at their all-time high",
-    "Space Force, which I created",
     "the three [sites] that we blew up",
-    "The strait is open",
     "more oil going through the Hormuz Strait than at the beginning of the war",
     "those countries ... are going to pay us back any and all costs (promise)",
-    "They were two weeks away from having a nuclear weapon",
     "atomic energy went in and they said it was the most accurate imaginable",
     "many of those people ... were from prisons ... mental institutions",
-    "11,888 murderers ... We've gotten most of 'em out",
-    "Audi just announced $4 billion",
+    "We've gotten most of 'em out (people convicted of homicide)",
     "Eli Lilly, Merck, Pfizer ... hundreds of billions",
-    "Every one of those centers that goes up now ... is building their own electric",
     "They're building 'em in Finland",
-    "China has no guardrails",
     "the DOJ ... we called them (AI company)",
     "We won that [Venezuela] war in less than one hour",
     "nobody was killed",
     "billions of dollars already (Venezuela)",
     "we had 201; left the aircraft carriers at 1:00 in the morning",
     "they're right now awaiting trial",
-    "Their navy's gone. Their air force is gone",
-    "I don't take a salary; every other president took their salary",
+    "Their air force is gone",
     "most of my money ... given to the biggest firms on Wall Street; 40,000 / 50,000 stocks",
-    "it was rigged (2020 election)",
     "that war never happened during my four years",
     "a meeting ... on Saturday ... to Tuesday (Abu Dhabi)",
     "anti-tank busters; Obama gave them sheets",
-    "I give it to Europe, sell it at full price, and they pay us",
     "he turned it back up (Starlink)",
-    "I intend to issue tremendous numbers of pardons (promise)",
     "Every group of police endorsed me, the fraternal order",
-    "in the last six months ... we haven't lost one soldier",
     "18 people, and that includes Venezuela",
     "50 times what the war has cost (Venezuela)",
-    "Afghanistan, 20 years, thousands; Iraq War, nine years, 5,000",
-    "I got indicted"
+    "Afghanistan, 20 years, thousands; Iraq War, nine years, 5,000"
    ],
    "statements": [
     {
@@ -4208,6 +4195,23 @@
     {
      "n": 7,
      "kind": "claim",
+     "quote": "We picked up $25 trillion in worth, in the worth of our-- in value. Nobody's ever done that before.",
+     "rating": "Partly matches",
+     "why": "Federal Reserve data put corporate equities about $32.6 trillion higher in mid-2026 than at the end of 2024, but the same measure also rose about $28.2 trillion from the end of 2020 to the end of 2024.",
+     "sources": [
+      {
+       "t": "Federal Reserve Z.1 Financial Accounts via FRED: corporate equities market value (BOGZ1LM893064105Q) and household net worth",
+       "u": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=TNWBSHNO,BOGZ1LM893064105Q&cosd=2024-01-01",
+       "d": "2026-07-01"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 8,
+     "kind": "claim",
      "quote": "you've just seen job numbers that came out the day after the election",
      "rating": "Does not match the record",
      "why": "The election was Nov. 3, 2026 and the October jobs report was released Nov. 6, three days later.",
@@ -4223,7 +4227,7 @@
      "video_checked": true
     },
     {
-     "n": 8,
+     "n": 9,
      "kind": "claim",
      "quote": "We had 165,000 jobs--",
      "rating": "Matches the record",
@@ -4239,7 +4243,7 @@
      "agree": true
     },
     {
-     "n": 9,
+     "n": 10,
      "kind": "claim",
      "quote": "So we have trillions of dollars right now being built in factories and everything else.",
      "rating": "Partly matches",
@@ -4256,7 +4260,57 @@
      "video_checked": true
     },
     {
-     "n": 10,
+     "n": 11,
+     "kind": "claim",
+     "quote": "through Space Force, which I created",
+     "rating": "Matches the record",
+     "why": "The United States Space Force Act, part of Public Law 116-92, became law on Dec. 20, 2019, during his first term.",
+     "sources": [
+      {
+       "t": "Public Law 116-92, National Defense Authorization Act for Fiscal Year 2020, Title IX, Subtitle D",
+       "u": "https://www.govinfo.gov/content/pkg/PLAW-116publ92/html/PLAW-116publ92.htm",
+       "d": "2019-12-20"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 12,
+     "kind": "claim",
+     "quote": "The strait is open, Ross.",
+     "rating": "Partly matches",
+     "why": "The Energy Information Administration's November 2026 outlook says oil was still moving through the strait by ship-to-ship transfers, while closure-related disruptions kept about 2.5 million barrels a day of output offline in October.",
+     "sources": [
+      {
+       "t": "U.S. Energy Information Administration, Short-Term Energy Outlook, November 2026",
+       "u": "https://www.eia.gov/outlooks/steo/archives/nov26.pdf",
+       "d": "2026-11"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 13,
+     "kind": "claim",
+     "quote": "They were two weeks away from having a nuclear weapon.",
+     "rating": "Does not match the record",
+     "why": "A 2025 U.S. intelligence assessment said Iran was not building a nuclear weapon. Officials estimated it could make enough material for one in about a week, but that building the weapon itself would take several months to a year.",
+     "sources": [
+      {
+       "t": "Congressional Research Service, Iran and Nuclear Weapons Production (IF12106)",
+       "u": "https://www.everycrsreport.com/reports/IF12106.html",
+       "d": "2026-10-13"
+      }
+     ],
+     "second": "Does not match the record",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 14,
      "kind": "claim",
      "quote": "we had 25 million people come in through Biden over a four-year period",
      "rating": "Does not match the record",
@@ -4278,7 +4332,24 @@
      "video_checked": true
     },
     {
-     "n": 11,
+     "n": 15,
+     "kind": "claim",
+     "quote": "you had 11,888 murderers, most of whom, more than half of whom, committed more than one murder.",
+     "rating": "Partly matches",
+     "why": "Immigration and Customs Enforcement listed 13,099 noncitizens convicted of homicide and not in its custody as of July 21, 2024; its data do not say how many had more than one conviction.",
+     "sources": [
+      {
+       "t": "Immigration and Customs Enforcement, letter to Rep. Tony Gonzales with national docket data",
+       "u": "https://homeland.house.gov/wp-content/uploads/2024/09/24-01143-ICEs-Signed-Response-to-Representative-Tony-Gonzales.pdf",
+       "d": "2024-09-25"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 16,
      "kind": "claim",
      "quote": "in the last 17 months, just came out, zero people came in through our southern border",
      "rating": "Partly matches",
@@ -4295,7 +4366,7 @@
      "video_checked": true
     },
     {
-     "n": 12,
+     "n": 17,
      "kind": "claim",
      "quote": "They impeached me twice.",
      "rating": "Matches the record",
@@ -4311,7 +4382,7 @@
      "agree": true
     },
     {
-     "n": 13,
+     "n": 18,
      "kind": "claim",
      "quote": "we have for 91 days, the highest stock market in history.",
      "rating": "Partly matches",
@@ -4328,7 +4399,7 @@
      "video_checked": true
     },
     {
-     "n": 14,
+     "n": 19,
      "kind": "claim",
      "quote": "We have more jobs created than ever before in history.",
      "rating": "Does not match the record",
@@ -4345,7 +4416,7 @@
      "video_checked": true
     },
     {
-     "n": 15,
+     "n": 20,
      "kind": "claim",
      "quote": "We have the highest amount of exporting.",
      "rating": "Matches the record",
@@ -4361,7 +4432,23 @@
      "agree": true
     },
     {
-     "n": 16,
+     "n": 21,
+     "kind": "claim",
+     "quote": "Audi just announced-- --$4 billion--",
+     "rating": "Matches the record",
+     "why": "Audi announced on Oct. 25, 2026 that it plans to invest about $4 billion in its first U.S. plant, in Georgia.",
+     "sources": [
+      {
+       "t": "Audi, Audi to establish first U.S. production site in Georgia",
+       "u": "https://www.audi.com/en/media-releases/audi-to-establish-first-us-production-site-in-georgia-investing-4-billion-and-creating-4500-jobs-18420",
+       "d": "2026-10-25"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 22,
      "kind": "claim",
      "quote": "President Xi left here two weeks ago.",
      "rating": "Does not match the record",
@@ -4378,7 +4465,63 @@
      "video_checked": true
     },
     {
-     "n": 17,
+     "n": 23,
+     "kind": "claim",
+     "quote": "Every one of those centers that goes up now, under me, is building their own electric.",
+     "rating": "Does not match the record",
+     "why": "The White House pledge asks companies to build, bring or buy the power their data centers need, so centers may use purchased power; a Berkeley Lab review cites a June 2026 study finding grid connection is still the preferred choice for large loads.",
+     "sources": [
+      {
+       "t": "White House, Ratepayer Protection Pledge (signed copy)",
+       "u": "https://www.whitehouse.gov/wp-content/uploads/2026/07/Ratepayer-Protection-Pledge-Signed.pdf",
+       "d": "2026-07"
+      },
+      {
+       "t": "Lawrence Berkeley National Laboratory, large load literature review, September 2026",
+       "u": "https://eta-publications.lbl.gov/sites/default/files/2026-08/lbnl_lllreview_september_2026.pdf",
+       "d": "2026-09"
+      }
+     ],
+     "second": "Does not match the record",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 24,
+     "kind": "claim",
+     "quote": "China has no guardrails, by the way.",
+     "rating": "Does not match the record",
+     "why": "China's Interim Measures for the Management of Generative AI Services, issued by seven agencies, have been in force since Aug. 15, 2023.",
+     "sources": [
+      {
+       "t": "Cyberspace Administration of China, Interim Measures for the Management of Generative Artificial Intelligence Services (in Chinese)",
+       "u": "https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm",
+       "d": "2023-07-13"
+      }
+     ],
+     "second": "Does not match the record",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 25,
+     "kind": "claim",
+     "quote": "Their navy's gone.",
+     "rating": "Partly matches",
+     "why": "The Congressional Research Service reports that most of Iran's conventional navy has apparently been destroyed, but that the Revolutionary Guard navy keeps smaller vessels and mine-laying ships.",
+     "sources": [
+      {
+       "t": "Congressional Research Service, report R48887 on the Iran conflict (Sept. 18, 2026; casualty counts from the Defense Casualty Analysis System)",
+       "u": "https://www.everycrsreport.com/reports/R48887.html",
+       "d": "2026-09-18"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 26,
      "kind": "claim",
      "quote": "the problem with interest rates is we have a board that was largely composed of Obama and Biden people.",
      "rating": "Matches the record",
@@ -4399,7 +4542,24 @@
      "agree": true
     },
     {
-     "n": 18,
+     "n": 27,
+     "kind": "claim",
+     "quote": "--I am the only president-- --that didn't take-- every other president took their salary.",
+     "rating": "Does not match the record",
+     "why": "The Hoover Presidential Library says Herbert Hoover and John F. Kennedy also gave up their presidential salaries.",
+     "sources": [
+      {
+       "t": "Herbert Hoover Presidential Library (National Archives), I've never accepted compensation for federal service",
+       "u": "https://hoover.blogs.archives.gov/2016/11/15/ive-never-accepted-compensationfor-federal-service/",
+       "d": "2016-11-15"
+      }
+     ],
+     "second": "Does not match the record",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 28,
      "kind": "claim",
      "quote": "He made the deal during his presidency--",
      "rating": "Does not match the record",
@@ -4416,7 +4576,7 @@
      "video_checked": true
     },
     {
-     "n": 19,
+     "n": 29,
      "kind": "claim",
      "quote": "Obama got $100 million from Netflix--",
      "rating": "No record found",
@@ -4435,11 +4595,33 @@
      "agree": true
     },
     {
-     "n": 20,
+     "n": 30,
+     "kind": "claim",
+     "quote": "it was rigged. That's why I did it a third time, because it was rigged.",
+     "rating": "Does not match the record",
+     "why": "Congress counted 306 electoral votes for Joe Biden and 232 for Donald Trump in the 2020 election, and a federal appeals court said the Trump campaign's Pennsylvania suit had neither specific allegations nor proof.",
+     "sources": [
+      {
+       "t": "National Archives, 2020 Electoral College Results",
+       "u": "https://www.archives.gov/electoral-college/2020",
+       "d": "2021-01"
+      },
+      {
+       "t": "U.S. Court of Appeals for the Third Circuit, Donald J. Trump for President v. Secretary of Pennsylvania, No. 20-3371",
+       "u": "https://www2.ca3.uscourts.gov/opinarch/203371np.pdf",
+       "d": "2020-11-27"
+      }
+     ],
+     "second": "Does not match the record",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 31,
      "kind": "claim",
      "quote": "I didn't lift diesel sanctions.",
-     "rating": "Partly matches",
-     "why": "Treasury issued a license on Oct. 9, 2026 that authorizes otherwise prohibited dealings in Russian diesel through April 7, 2027; the sanctions rules themselves were not repealed.",
+     "rating": "Does not match the record",
+     "why": "A Treasury license of Oct. 9, 2026 authorizes all otherwise prohibited sales, deliveries and imports of Russian diesel through April 7, 2027; the underlying sanctions rules were not repealed.",
      "sources": [
       {
        "t": "OFAC Russia-related General License 135, diesel fuel of Russian Federation origin",
@@ -4448,11 +4630,11 @@
       }
      ],
      "second": "Does not match the record",
-     "agree": false,
+     "agree": true,
      "video_checked": true
     },
     {
-     "n": 21,
+     "n": 32,
      "kind": "claim",
      "quote": "I made it possible for Russia to give not us, but to the world-- thousands and thousands of barrels of oil, of diesel",
      "rating": "Does not match the record",
@@ -4469,7 +4651,7 @@
      "video_checked": true
     },
     {
-     "n": 22,
+     "n": 33,
      "kind": "claim",
      "quote": "We're supplying the weapons.",
      "rating": "Matches the record",
@@ -4485,7 +4667,7 @@
      "agree": true
     },
     {
-     "n": 23,
+     "n": 34,
      "kind": "claim",
      "quote": "Biden gave them $350 billion worth of cash and weapons.",
      "rating": "Does not match the record",
@@ -4502,7 +4684,40 @@
      "video_checked": true
     },
     {
-     "n": 24,
+     "n": 35,
+     "kind": "claim",
+     "quote": "I gave them-- nothing. I give it to Europe, sell it at full price, and they pay us.",
+     "rating": "Partly matches",
+     "why": "NATO allies have paid for U.S. weapons for Ukraine since July 2025, but the administration has also kept delivering earlier U.S.-funded aid and set aside $400 million in fiscal 2026 funds for Ukraine.",
+     "sources": [
+      {
+       "t": "Congressional Research Service, U.S. Security Assistance to Ukraine (IF12040)",
+       "u": "https://www.everycrsreport.com/reports/IF12040.html",
+       "d": "2026-12-11"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 36,
+     "kind": "promise",
+     "quote": "I intend to issue tremendous numbers of pardons",
+     "rating": "Not testable yet",
+     "why": "He was asked about pardons when he leaves office; his term ends Jan. 20, 2029.",
+     "sources": [
+      {
+       "t": "National Archives, Constitution amendments 11-27 (Twentieth Amendment)",
+       "u": "https://www.archives.gov/founding-docs/amendments-11-27",
+       "d": "1933"
+      }
+     ],
+     "second": "Not testable yet",
+     "agree": true
+    },
+    {
+     "n": 37,
      "kind": "claim",
      "quote": "I pardoned the J6ers.",
      "rating": "Matches the record",
@@ -4518,7 +4733,7 @@
      "agree": true
     },
     {
-     "n": 25,
+     "n": 38,
      "kind": "claim",
      "quote": "the crime rate in Washington, D.C. is down 89%.",
      "rating": "Does not match the record",
@@ -4535,7 +4750,7 @@
      "video_checked": true
     },
     {
-     "n": 26,
+     "n": 39,
      "kind": "claim",
      "quote": "when I was here it was a killing field, three murders a week.",
      "rating": "Matches the record",
@@ -4551,7 +4766,7 @@
      "agree": true
     },
     {
-     "n": 27,
+     "n": 40,
      "kind": "claim",
      "quote": "Now we haven't had a murder in a long time.",
      "rating": "Does not match the record",
@@ -4568,7 +4783,24 @@
      "video_checked": true
     },
     {
-     "n": 28,
+     "n": 41,
+     "kind": "claim",
+     "quote": "in the last six months, five months, six months we haven't lost one soldier.",
+     "rating": "Does not match the record",
+     "why": "Defense Department casualty data cited by the Congressional Research Service list four U.S. deaths in overseas operations counted from July 7, 2026, within the six months before the interview.",
+     "sources": [
+      {
+       "t": "Congressional Research Service, report R48887 on the Iran conflict (Sept. 18, 2026; casualty counts from the Defense Casualty Analysis System)",
+       "u": "https://www.everycrsreport.com/reports/R48887.html",
+       "d": "2026-09-18"
+      }
+     ],
+     "second": "Does not match the record",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 42,
      "kind": "claim",
      "quote": "Vietnam, 21 years, 60,000 people killed.",
      "rating": "Partly matches",
@@ -4585,7 +4817,7 @@
      "video_checked": true
     },
     {
-     "n": 29,
+     "n": 43,
      "kind": "claim",
      "quote": "The Korean War, four years, 40,000 people killed.",
      "rating": "Partly matches",
@@ -4600,6 +4832,22 @@
      "second": "Partly matches",
      "agree": true,
      "video_checked": true
+    },
+    {
+     "n": 44,
+     "kind": "claim",
+     "quote": "I got indicted--",
+     "rating": "Matches the record",
+     "why": "A federal grand jury in Washington, D.C. indicted him on Aug. 1, 2023.",
+     "sources": [
+      {
+       "t": "United States v. Donald J. Trump, No. 23-cr-257, indictment",
+       "u": "https://www.justice.gov/storage/US_v_Trump_23_cr_257.pdf",
+       "d": "2023-08-01"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
     }
    ]
   },
@@ -5249,14 +5497,8 @@
    "date": "2026-11-29",
    "transcript_url": "https://www.cbsnews.com/news/chris-van-hollen-maryland-democrat-face-the-nation-transcript-11-29-2026/",
    "video_url": "https://www.cbsnews.com/video/112926-face-the-nation/",
-   "skipped_count": 0,
-   "status": "held",
-   "held_reason": "10 statements are rated and both reviewers agree on all of them. Three more, listed under pending, still need grading: the Federal Election Commission records search on campaign contributions hit its hourly limit before it was finished, and the tariff-price and prescription drug price claims still need official price figures. The skipped list still has to be written.",
-   "pending": [
-    "You've got other contributions made to campaigns",
-    "He has tariffs that are pushing up prices",
-    "if he really wants to work on reducing the price of prescription drugs, like he says he is but isn't"
-   ],
+   "skipped_count": 35,
+   "status": "published",
    "checked": "2026-12-17",
    "statements": [
     {
@@ -5283,6 +5525,28 @@
     {
      "n": 2,
      "kind": "claim",
+     "quote": "You've got other contributions made to campaigns",
+     "rating": "Partly matches",
+     "why": "Federal Election Commission data for 2025-26 show gifts by Nvidia employees to campaigns, but none from Jensen Huang, and Nvidia's own lobbying filings for the same period list no campaign gifts by the company.",
+     "sources": [
+      {
+       "t": "Federal Election Commission, individual contributions 2025-26 (bulk data)",
+       "u": "https://www.fec.gov/files/bulk-downloads/2026/indiv26.zip",
+       "d": "2026-12-13"
+      },
+      {
+       "t": "Lobbying Disclosure Act contribution reports filed for Nvidia and its lobbyists",
+       "u": "https://lda.gov/api/v1/contributions/?registrant_name=NVIDIA&ordering=-dt_posted&page_size=25",
+       "d": "2026-07"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 3,
+     "kind": "claim",
      "quote": "this apparent spy, and who's smuggling chips to China",
      "rating": "Can't be checked yet",
      "why": "The Justice Department says a criminal investigation of Alice Huang's company, Megaspeed, is under way; no official finding on smuggling or spying had been made public.",
@@ -5297,7 +5561,7 @@
      "agree": true
     },
     {
-     "n": 3,
+     "n": 4,
      "kind": "claim",
      "quote": "already pushing the administration to reduce the export controls",
      "rating": "Matches the record",
@@ -5313,7 +5577,7 @@
      "agree": true
     },
     {
-     "n": 4,
+     "n": 5,
      "kind": "promise",
      "quote": "there will be hearings",
      "rating": "Not testable yet",
@@ -5329,7 +5593,7 @@
      "agree": true
     },
     {
-     "n": 5,
+     "n": 6,
      "kind": "claim",
      "quote": "we're now back in the majority. We were obviously in the minority for the last couple years.",
      "rating": "Matches the record",
@@ -5344,7 +5608,7 @@
      "agree": true
     },
     {
-     "n": 6,
+     "n": 7,
      "kind": "claim",
      "quote": "their tax cuts for billionaires while cutting health care for other people",
      "rating": "Matches the record",
@@ -5360,7 +5624,7 @@
      "agree": true
     },
     {
-     "n": 7,
+     "n": 8,
      "kind": "claim",
      "quote": "it's the next 631 days",
      "rating": "Matches the record",
@@ -5376,7 +5640,7 @@
      "agree": true
     },
     {
-     "n": 8,
+     "n": 9,
      "kind": "claim",
      "quote": "the filibuster allows 41 senators to block the will of the majority",
      "rating": "Matches the record",
@@ -5391,7 +5655,7 @@
      "agree": true
     },
     {
-     "n": 9,
+     "n": 10,
      "kind": "claim",
      "quote": "this is a guy who said he was going to focus day one on bringing down prices",
      "rating": "Matches the record",
@@ -5407,7 +5671,7 @@
      "agree": true
     },
     {
-     "n": 10,
+     "n": 11,
      "kind": "claim",
      "quote": "He got us in a war he said he wouldn't get into.",
      "rating": "Matches the record",
@@ -5426,7 +5690,77 @@
      ],
      "second": "Matches the record",
      "agree": true
+    },
+    {
+     "n": 12,
+     "kind": "claim",
+     "quote": "He has tariffs that are pushing up prices",
+     "rating": "Matches the record",
+     "why": "Federal Reserve staff attributed part of the rise in inflation over the past year to earlier tariff increases; several officials noted the effect appeared to be waning.",
+     "sources": [
+      {
+       "t": "Federal Reserve, Minutes of the Federal Open Market Committee, October 27-28, 2026",
+       "u": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm",
+       "d": "2026-11"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 13,
+     "kind": "claim",
+     "quote": "if he really wants to work on reducing the price of prescription drugs, like he says he is but isn't",
+     "rating": "Does not match the record",
+     "why": "The White House lists pricing agreements with 17 drugmakers and the launch of the TrumpRx.gov price site, which show work under way; how much prices have changed is not graded here.",
+     "sources": [
+      {
+       "t": "White House, release on prescription drug prices",
+       "u": "https://www.whitehouse.gov/releases/2026/08/president-trump-delivers-largest-prescription-drug-price-drop-in-over-60-years/",
+       "d": "2026-08"
+      }
+     ],
+     "second": "Does not match the record",
+     "agree": true,
+     "video_checked": true
     }
+   ],
+   "skipped": [
+    "this is a case of corruption in the Trump administration impacting our national security: opinion",
+    "he's been running essentially our AI policy: opinion, not measurable",
+    "is this a case where corruption is undermining our national security: question, not a claim",
+    "I think this was about Huang driving U.S. chips policy for China: claim about motives",
+    "part of what could be a scheme ... these are questions to be asked of diverting the highest end chips to China: a question he says still has to be answered",
+    "this is an administration saying we've got to put the pedal to the metal on AI ... and then they're helping China get ahead: general description and opinion",
+    "the president is known for saying lots of untrue things: opinion, not measurable",
+    "the Justice Department obviously should look into this: opinion",
+    "the Congress is going to have to shine a very bright light on this: general goal that names no action",
+    "You've had a rubber-stamp Congress for Trump's first term: opinion",
+    "you're going to have a Congress that's going to really look out for corruption: prediction",
+    "how their economic circumstances are worse because of it: claim about a cause",
+    "there's a hunger for change in two places ... people all over the country are asking for change: opinion, not measurable",
+    "it was an indictment of Trump's policies, but they haven't fully hired the Democrats: opinion",
+    "He ran on a populist agenda. That's what all our candidates ran on: describing word that can't be measured",
+    "you need somebody who has a history of taking on powerful special interests: opinion",
+    "There's also an appetite for just changing the way we do business in the Senate Democratic Caucus: opinion",
+    "we're north of 15: private pledges in a closed-door vote; he says 'I think', and no public record counts them",
+    "people are going to listen to both of us and just make a decision: prediction",
+    "it's going to be very important that we all come together: opinion",
+    "we see the president continuing to attack our democracy and our constitution: opinion",
+    "we need to hold him and this administration accountable: general goal that names no action",
+    "I don't think you're going to get a big disagreement on the first 100 days: prediction",
+    "It's going to be largely rolling back the damage that the Trump administration has done: general goal and opinion",
+    "I think there will be clear differences: prediction",
+    "we have to take on a completely broken healthcare system: opinion",
+    "at the end of the day we should get to Medicare for all ... we're not going to get there all in one step: goal and prediction",
+    "I also believe we have to consider ... reforming the filibuster: opinion",
+    "there are lots of things that we will probably want to do ... that we won't be able to do unless we consider reforms: prediction",
+    "I'm a supporter of working with the president if he's serious: conditional, opinion",
+    "it's pretty clear that he said one thing and does another: opinion",
+    "If President Trump wants to work on increasing the minimum wage ... we would look for opportunities: conditional, names no action",
+    "you don't also hold them accountable on all the law breaking and the attacks on our democracy: opinion",
+    "you'll get an answer on, on Tuesday, December 1: prediction about others' vote",
+    "whatever the outcome, we all need to move forward together: opinion"
    ]
   },
   {
