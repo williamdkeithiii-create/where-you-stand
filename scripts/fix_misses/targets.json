@@ -1,0 +1,11 @@
+[
+ {"id":"in_house","url":"https://iga.in.gov/legislative/2026/legislators","json":true,"log":4000,"linkre":"legislator","jsonlog":3000,"idle":30000,"wait":5000},
+ {"id":"in_house2","url":"https://iga.in.gov/legislators","json":true,"log":3000,"linkre":"legislator","jsonlog":3000,"idle":30000,"wait":5000},
+ {"id":"hi_house","url":"https://www.capitol.hawaii.gov/legislature/legislators.aspx?chamber=H","log":4000,"linkre":"member|legislator","wait":3000},
+ {"id":"hi_senate","url":"https://www.capitol.hawaii.gov/legislature/legislators.aspx?chamber=S","log":4000,"linkre":"member|legislator","wait":3000},
+ {"id":"hi_home","url":"https://www.capitol.hawaii.gov/","log":1500,"linkre":"member|legislator|senat|house","wait":3000},
+ {"id":"omaha","url":"https://citycouncil.cityofomaha.org/","log":6000,"linkre":"district|council|member","wait":3000},
+ {"id":"laredo","url":"https://www.cityoflaredo.com/government/city-council","log":6000,"linkre":"district|council|mayor","wait":3000},
+ {"id":"ontario","url":"https://www.ontarioca.gov/government/city-council","log":6000,"linkre":"council|district|mayor","wait":3000},
+ {"id":"killeen","url":"https://www.killeentexas.gov/153","log":6000,"linkre":"council|district|mayor","wait":3000}
+]

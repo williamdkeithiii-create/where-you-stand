@@ -1,0 +1,29 @@
+name: Open official pages for the 4 live misses (test branch, changes nothing)
+
+on:
+  push:
+    branches: [fix-misses]
+    paths: [scripts/fix_misses/**, .github/workflows/fix_misses.yml]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: fix-misses
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - name: Install a browser
+        run: mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm i -s playwright@1.49.1 && npx playwright install --with-deps chromium
+      - name: Open the official pages (one at a time, 2 s apart; stops at a block or a bot check)
+        run: PW=/tmp/pw/node_modules/playwright node scripts/leg_links/fetch2.js scripts/fix_misses/targets.json /tmp/out
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: pages, path: /tmp/out, retention-days: 7, if-no-files-found: ignore }
