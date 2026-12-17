@@ -28,9 +28,11 @@ ch = J('data/leg_roster_changes.json').get('changes', []) if os.path.exists(os.p
 leg = app.get('leg') or {}
 def names(v):
     return [x[0] if isinstance(x, list) else x for x in (v if isinstance(v, list) else [v])] if v else []
-miss = [c['seat'] for c in ch if c['new'] not in [n for x in names(leg.get(c['seat'])) for n in ([x] if isinstance(x, str) else x)] or c['old'] in str(leg.get(c['seat']))]
-ck('lubbock_and_37_lawmakers', lub == ['Tim Green'] and len(ch) == 37 and not miss,
-   f'Lubbock D4 {lub}; {len(ch)} corrections listed; {len(miss)} not in the app file' + (f', e.g. {miss[:3]}' if miss else ''))
+miss = [c['seat'] for c in ch if c['new'] not in [n for x in names(leg.get(c['seat'])) for n in ([x] if isinstance(x, str) else x)] or (c['old'] and c['old'] in str(leg.get(c['seat'])))]
+# The 37 Alabama and Delaware corrections Will approved (Dec 15) must stay; later corrections (e.g. Hawaii, Dec 17) may be added.
+ald = [c for c in ch if c['state'] in ('AL', 'DE')]
+ck('lubbock_and_37_lawmakers', lub == ['Tim Green'] and len(ald) == 37 and not miss,
+   f'Lubbock D4 {lub}; {len(ald)} Alabama and Delaware corrections of {len(ch)} listed; {len(miss)} not in the app file' + (f', e.g. {miss[:3]}' if miss else ''))
 
 # 4. City council names show as lists for every listed city (194+ cities, no blank seats shown).
 cit = [k for k, v in r.items() if v.get('council')]
