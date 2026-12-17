@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:07:57Z",
+ "updated": "2026-12-17T15:06:00Z",
  "president": "donald-trump",
  "feeds": {
   "Federal Register": "ok",
@@ -11,6 +11,21 @@
   "World leaders at summits": "ok"
  },
  "items": [
+  {
+   "id": "st:https://news.va.gov/151746/brothers-unite-for-emergency-preparedness/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Different paths, shared purpose: Brothers unite for emergency preparedness",
+   "u": "https://news.va.gov/151746/brothers-unite-for-emergency-preparedness/",
+   "d": "2026-12-17T14:30:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
+   ],
+   "feed": "Department statements"
+  },
   {
    "id": "st:https://news.va.gov/151927/remembering-the-wereth-11-whose-sacrifice-was-nearly-lost-to-history/",
    "kind": "Statement",
@@ -178,6 +193,21 @@
     "kennedy"
    ],
    "feed": "Department actions"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/former-operator-minnesota-based-money-transmitter-pleads-guilty-laundering-drug-proceeds",
+   "kind": "Statement",
+   "n": "",
+   "t": "Former Operator of Minnesota-Based Money Transmitter Pleads Guilty to Laundering Drug Proceeds for Notorious Mexican Cartel Following Homeland Security Task Force Investigation",
+   "u": "https://www.justice.gov/opa/pr/former-operator-minnesota-based-money-transmitter-pleads-guilty-laundering-drug-proceeds",
+   "d": "2026-12-17T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
   },
   {
    "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/",
@@ -1078,21 +1108,6 @@
    "feed": "Department statements"
   },
   {
-   "id": "st:https://www.justice.gov/opa/pr/justice-department-seeks-shut-down-louisiana-based-return-preparer",
-   "kind": "Statement",
-   "n": "",
-   "t": "Justice Department Seeks to Shut Down Louisiana-Based Return Preparer",
-   "u": "https://www.justice.gov/opa/pr/justice-department-seeks-shut-down-louisiana-based-return-preparer",
-   "d": "2026-12-15T12:00:00Z",
-   "src": "Attorney General (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "blanche"
-   ],
-   "feed": "Department statements"
-  },
-  {
    "id": "st:https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-issues-statement-us-india-bilateral-trade-agreement",
    "kind": "Statement",
    "n": "",
@@ -1173,21 +1188,6 @@
    "side": "said",
    "who": [
     "greer"
-   ],
-   "feed": "Department statements"
-  },
-  {
-   "id": "st:https://news.va.gov/151774/va-reentry-support-helps-veteran-rebuild-life/",
-   "kind": "Statement",
-   "n": "",
-   "t": "VA reentry support helps Veteran rebuild his life",
-   "u": "https://news.va.gov/151774/va-reentry-support-helps-veteran-rebuild-life/",
-   "d": "2026-12-14T15:30:00Z",
-   "src": "Secretary of Veterans Affairs (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "collins"
    ],
    "feed": "Department statements"
   },

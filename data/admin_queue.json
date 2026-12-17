@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:07:57Z",
+ "updated": "2026-12-17T15:06:00Z",
  "people": 659,
  "feeds": {
   "https://www.cbsnews.com/latest/rss/face-the-nation": "ok",
@@ -10,6 +10,20 @@
   "https://www.whitehouse.gov/releases/feed/": "ok"
  },
  "items": [
+  {
+   "id": "iv:https://www.nbcnews.com/video/sen-warren-delivers-opening-statement-at-hearing-with-howard-lutnick-275437637773",
+   "t": "Warren tells Lutnick Congress will work to 'fix the damage you have caused'",
+   "u": "https://www.nbcnews.com/video/sen-warren-delivers-opening-statement-at-hearing-with-howard-lutnick-275437637773",
+   "d": "2026-12-17T14:20:17Z",
+   "outlet": "NBC News",
+   "who": [
+    "Howard Lutnick"
+   ],
+   "office": [
+    "Secretary of Commerce"
+   ],
+   "status": "to be checked"
+  },
   {
    "id": "iv:https://abcnews.com/Politics/wireStory/trump-midst-lengthy-holiday-stay-florida-white-house-138967850",
    "t": "Trump is in the midst of a lengthy holiday stay in Florida. The White House says it's no vacation",
@@ -627,18 +641,6 @@
    ],
    "status": "graded",
    "note": "Score 65: 25+5+20+5+10. Published Dec. 17 (vanhollen-cbs-2026-11-29): 13 statements, both checks agree, words confirmed on CBS full-broadcast video captions."
-  },
-  {
-   "id": "iv:https://www.cbsnews.com/news/read-the-full-transcript-of-ross-douthats-interview-with-president-trump/",
-   "t": "Read the full transcript of Ross Douthat's interview with President Trump",
-   "u": "https://www.cbsnews.com/news/read-the-full-transcript-of-ross-douthats-interview-with-president-trump/",
-   "d": "2026-11-08",
-   "outlet": "CBS News",
-   "who": [
-    "Donald J. Trump"
-   ],
-   "status": "held",
-   "note": "Score 75: 35+0+20+10+10. Held (trump-cbs-2026-11-08): 44 statements agreed, 33 still to grade."
   }
  ]
 }
