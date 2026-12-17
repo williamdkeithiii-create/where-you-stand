@@ -78,6 +78,11 @@ jobs:
           [ -f scripts/test_rep_media.py ] && t reps_own_words_official python3 -I scripts/test_rep_media.py .
           [ -f scripts/test_member_statements.py ] && t member_statements python3 -I scripts/test_member_statements.py
           [ -f scripts/test_state_money.js ] && t state_money env PW=/tmp/pw/node_modules/playwright node scripts/test_state_money.js
+          t decisions_still_hold python3 -I ../runner/scripts/check_decisions.py . $([ "${{ inputs.site_ref || 'main' }}" != main ] && echo test)
+          [ -f scripts/test_ticker_motion.js ] && t ticker_scrolls_and_taps env PW=/tmp/pw/node_modules/playwright node scripts/test_ticker_motion.js
+          [ -f scripts/test_local_roster.js ] && t council_lists_on_page env PW=/tmp/pw/node_modules/playwright node scripts/test_local_roster.js
+          [ -f scripts/test_mayors.js ] && t mayors_and_local_cards env PW=/tmp/pw/node_modules/playwright node scripts/test_mayors.js
+          [ -f scripts/test_leg_links.js ] && t lawmaker_cards_links env PW=/tmp/pw/node_modules/playwright node scripts/test_leg_links.js
           [ "${{ inputs.site_ref || 'main' }}" != main ] && t sync_with_live_site python3 -I ../runner/scripts/check_sync.py . ../live
           for x in leg_links local_roster mayors; do [ -f scripts/test_$x.js ] && t $x env PW=/tmp/pw/node_modules/playwright node scripts/test_$x.js; done
           if [ -f scripts/test_gov_switch.js ]; then [ -f data/gov_next.json ] && python3 -I scripts/gov_next_apply.py . >/dev/null; t governor_switch env PW=/tmp/pw/node_modules/playwright node scripts/test_gov_switch.js .; fi
