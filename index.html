@@ -73,9 +73,10 @@ window.WYS_ONE=(function(){
     var w=has.reduce(function(a,k){ return a+W[k]; },0), s=has.reduce(function(a,k){ return a+c[k]*W[k]; },0);
     var pct=Math.round(s/w); return {g:letter(pct),pct:pct,has:has,miss:ORDER.filter(function(k){ return has.indexOf(k)<0; })}; }
   function line(c){ c=c||{}; return ORDER.map(function(k){ return NAME[k]+(num(c[k])?' '+Math.round(c[k]):': not checked yet'); }).join(' · '); }
-  var RULE='One grade for every official, from Congress to city council, on the same four checks: Said vs. Done (40%), shows up (20%), lawmaking (20%) and who funds them (20%). Graded on the checks that have data; the rest say "not checked yet". Funding alone never makes a grade. A 90+, B 80+, C 70+, D 60+.';
+  var RULE='One grade for every official, from Congress to city council, on the same four checks: Said vs. Done (40%), shows up (20%), lawmaking (20%) and who funds them (20%). A check counts only once there is enough record: 5 testable promises for Said vs. Done and 50 recorded votes for shows up. Until then it says "not enough record yet", and an official with no check that counts shows "Grade coming". Funding alone never makes a grade. A 90+, B 80+, C 70+, D 60+.';
+  var MIN_VOTES=50, MIN_PROMISES=5;
   var SHORT='Same 4 checks as every official: Said vs. Done, shows up, lawmaking, who funds them';
-  return {ORDER:ORDER,W:W,NAME:NAME,letter:letter,grade:grade,line:line,RULE:RULE,SHORT:SHORT};
+  return {ORDER:ORDER,W:W,NAME:NAME,letter:letter,grade:grade,line:line,RULE:RULE,SHORT:SHORT,MIN_VOTES:MIN_VOTES,MIN_PROMISES:MIN_PROMISES};
 })();
 </script>
 <script>
@@ -3762,15 +3763,16 @@ const HOME=(()=>{
     const rows=ks.map(k=>{ const v=pos[k]; const has=typeof v==='number'&&v!==0; return {k,has,ok:has&&Math.sign(v)===S[k]}; });
     const rec=rows.filter(r=>r.has); if(rec.length<2) return {none:true,rows};
     const n=rec.filter(r=>r.ok).length, pct=Math.round(100*n/rec.length); return {g:letter(pct),n,of:rec.length,pct,rows}; }
-  function recGrade(o){ const m=miss(o), lg=gOf(o); const att=m==null?null:Math.max(0,Math.min(100,100-4*m)); const law={Above:100,Meets:75,Below:40}[lg];
+  function recGrade(o){ const m=miss(o), lg=gOf(o), A=aOf(o), nv=A?A[1]:0; const att=(m==null||nv<WYS_ONE.MIN_VOTES)?null:Math.max(0,Math.min(100,100-4*m)); /* shows up counts from 50 recorded votes */ const law={Above:100,Meets:75,Below:40}[lg];
     const F=(window.WYS_FUND&&o&&o.key)?window.WYS_FUND[o.key]:null; const fund=F?F[0]:null;
     /* one grade for every official (window.WYS_ONE): Said vs. Done isn't checked for Congress yet, so it's left out until it is */
-    const O=WYS_ONE.grade({show:att,law,fund}); if(!O) return null; /* funding alone doesn't make a grade */
-    return {g:O.g,pct:O.pct,m,lg,F,one:{show:att,law,fund}}; }
+    const O=WYS_ONE.grade({show:att,law,fund}); if(!O) return null; /* funding alone doesn't make a grade; a check without enough record doesn't count */
+    return {g:O.g,pct:O.pct,m:att==null?null:m,lg,F,one:{show:att,law,fund}}; }
   function fundTip(F){ if(!F) return ''; const p=v=>v==null?'n/a':v+'%'; return ` · Funding ${F[0]}/100 (vs. their chamber): PAC money ${p(F[1])} of funds · small donors ${p(F[2])} · from home state ${p(F[3])} · lobby money tied to their committees ${p(F[4])}. Shows whether money and work line up, not that money changed a vote.`; }
+  function recWait(o){ const A=aOf(o), nv=A?A[1]:0; return 'Grade coming · not enough record yet'+(nv&&nv<WYS_ONE.MIN_VOTES?' ('+nv+' of '+WYS_ONE.MIN_VOTES+' votes so far)':''); }
   function recBox(o,extra){ const R=recGrade(o); const ask=(Object.keys(ME.stance).length||myAns().length)?'':`<span class="wh-gm" data-act="sharpen" role="button" tabindex="0">Get my personal grade →</span>`;
-    const why=R?'Grade: '+[R.m!=null?'shows up':'',R.lg?'lawmaking':'',R.F?'funding':''].filter(Boolean).join(' + ')+' · Said vs. Done not checked yet':'Not enough record yet';
-    return {c:R?`<span class="wh-my rec" style="--gc:${GC[R.g]}" title="${esc('Where You Stand grade '+R.pct+'/100. '+WYS_ONE.line(R.one)+'.'+fundTip(R.F))}">${R.g}</span>`:`<span class="wh-my rec none" title="Not enough record yet">?</span>`,d:`<span class="wh-agree">${esc(why)}</span>${extra||''}${ask}`}; }
+    const why=R?'Grade: '+[R.m!=null?'shows up':'',R.lg?'lawmaking':'',R.F?'funding':''].filter(Boolean).join(' + ')+' · Said vs. Done not checked yet':recWait(o);
+    return {c:R?`<span class="wh-my rec" style="--gc:${GC[R.g]}" title="${esc('Where You Stand grade '+R.pct+'/100. '+WYS_ONE.line(R.one)+'.'+fundTip(R.F))}">${R.g}</span>`:`<span class="wh-my rec none" title="${esc(recWait(o))}">?</span>`,d:`<span class="wh-agree">${esc(why)}</span>${extra||''}${ask}`}; }
   function gradeBox(o){ const G=myGrade(o); if(!G) return recBox(o); const nm=k=>(ISSUES.find(i=>i.k===k)||{n:k}).n;
     const RR=G.rows.slice().sort((a,b)=>(b.has?1:0)-(a.has?1:0)); const ic=RR.slice(0,6).map(r=>`<span class="wh-ii ${r.has?(r.ok?'ok':'no'):'na'}" title="${esc(nm(r.k))}: ${r.has?(r.ok?'agrees with you':'disagrees with you'):'no vote on record'}">${r.has?(r.ok?'✓':'✗'):'–'} ${esc(nm(r.k))}</span>`).join('')+(RR.length>6?`<span class="wh-ii na">+${RR.length-6} more</span>`:'');
     if(G.none) return recBox(o,`<span class="wh-why">${ic}</span><span class="wh-agree">Not enough votes on your issues for a personal grade</span>`);

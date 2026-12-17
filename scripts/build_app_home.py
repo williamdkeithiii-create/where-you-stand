@@ -92,7 +92,10 @@ def letter(pct):
 ONE_W = {'said': 2, 'show': 1, 'law': 1, 'fund': 1}
 ONE_RULE = ('One grade for every official, from Congress to city council, on the same four checks: Said vs. Done (40%), '
             'shows up (20%), lawmaking (20%) and who funds them (20%). Graded on the checks that have data; the rest say '
-            '"not checked yet". Funding alone never makes a grade. A 90+, B 80+, C 70+, D 60+.')
+            '"not checked yet". A check counts only once there is enough record: 5 testable promises for Said vs. Done and '
+            '50 recorded votes for shows up; until then it says "not enough record yet", and an official with no check '
+            'that counts shows "Grade coming". Funding alone never makes a grade. A 90+, B 80+, C 70+, D 60+.')
+MIN_VOTES = 50  # shows up counts only from 50 recorded votes (agency, Dec 16, 2026)
 
 
 def one_grade(checks):
@@ -113,13 +116,14 @@ def rec_grade(att_pair, law_label, fund=None):
     m = None
     if att_pair and att_pair[1]:
         m = round(1000 * att_pair[0] / att_pair[1]) / 10
-    att = None if m is None else max(0, min(100, 100 - 4 * m))
+    nv = att_pair[1] if att_pair else 0
+    att = None if (m is None or nv < MIN_VOTES) else max(0, min(100, 100 - 4 * m))
     lg = law_label.split(' ')[0] if law_label else None
     law = {'Above': 100, 'Meets': 75, 'Below': 40}.get(lg)
     o = one_grade({'show': att, 'law': law, 'fund': fund})   # funding: data/funding.json
     if not o:
         return None
-    out = {'g': o['g'], 'pct': o['pct'], 'm': m, 'lg': lg}
+    out = {'g': o['g'], 'pct': o['pct'], 'm': None if att is None else m, 'lg': lg}
     if isinstance(fund, (int, float)): out['f'] = fund
     return out
 
