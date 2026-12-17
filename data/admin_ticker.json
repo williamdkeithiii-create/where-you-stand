@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:04:16Z",
+ "updated": "2026-12-17T00:07:20Z",
  "president": "donald-trump",
  "feeds": {
   "Federal Register": "ok",
@@ -23,7 +23,26 @@
    "note": "",
    "feed": "Bills, summits and agreements",
    "matched": [
+    "st:https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-issues-statement-framework-agreement-reciprocal-trade-colombia",
     "st:https://ustr.gov/about/policy-offices/press-office/fact-sheets/2026/december/fact-sheet-united-states-and-colombia-reach-framework-agreement-reciprocal-trade"
+   ]
+  },
+  {
+   "id": "st:https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-issues-statement-framework-agreement-reciprocal-trade-colombia",
+   "kind": "Statement",
+   "n": "",
+   "t": "Ambassador Greer Issues a Statement on Framework for Agreement on Reciprocal Trade with Colombia",
+   "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-issues-statement-framework-agreement-reciprocal-trade-colombia",
+   "d": "2026-12-16T22:02:05Z",
+   "src": "U.S. Trade Representative (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "greer"
+   ],
+   "feed": "Department statements",
+   "matched": [
+    "wh:https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-framework-for-united-states-colombia-agreement-on-reciprocal-trade/"
    ]
   },
   {
@@ -3230,18 +3249,6 @@
    "t": "Granting Pardon to Joe Louis",
    "u": "https://www.federalregister.gov/documents/2026/12/08/2026-24997/granting-pardon-to-joe-louis",
    "d": "2026-12-02T12:00:00Z",
-   "src": "Federal Register",
-   "note": "Published 2026-12-08",
-   "feed": "Federal Register",
-   "side": "done"
-  },
-  {
-   "id": "fr:2026-24970",
-   "kind": "Determination",
-   "n": "",
-   "t": "Presidential Determination Pursuant to Section 907 of the FREEDOM Support Act",
-   "u": "https://www.federalregister.gov/documents/2026/12/08/2026-24970/presidential-determination-pursuant-to-section-907-of-the-freedom-support-act",
-   "d": "2026-12-01T12:00:00Z",
    "src": "Federal Register",
    "note": "Published 2026-12-08",
    "feed": "Federal Register",

@@ -1,6 +1,6 @@
 {
  "_about": "Trending stories on Where You Stand. Same file for every visitor, in every ZIP. Each story shows what officials did and how each one voted, linked to the official record. Trending stories never count toward any grade. Hand-checked fields: t, d, place, facts, action, votes. scripts/trending_refresh.py adds the newest coverage, the ZIP list and the end date every hour, and refuses to save a file that fails its checks.",
- "updated": "2026-12-16T23:03Z",
+ "updated": "2026-12-17T00:06Z",
  "keep_days": 14,
  "stories": [
   {
@@ -95,7 +95,7 @@
      "t": "Orange County doubles down on decision to rename John Wayne Airport",
      "s": "NBC Los Angeles",
      "d": "2026-12-16T01:21Z",
-     "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQc3NFYVljMjlhbmQ0UllVQS1aMjNoZHhYN3ozN252Z0lIN2lWbnQtZ2NMc2Zwd3dqbkYtTUlKSmMzRUtiOHF2ei1jYmFEemx6VldNNTE4M043WU0tZ1c1MzFVVHBuMEdoMEFvbDZ6YWhfX3NQZU1NdzEzZjRoZGkxaWxENHIxUXBjZ1hrQnlfamczdU84MUlmWjRqN3c0Rm5fcnhXc2130gGuAUFVX3lxTE0tUzZnY2xzeHBXOXNiUE10eWRLZVZERXZGMUJVTFpMSGtHc1pia1JaRFNrSllXYVdZZ0FRcTN2ZzFNTmJOY0E4VzlKNG5yQ1NiNm9LRnBmVDVHMTdNVkxaR1prZkNjY1gtNGJINHpFUUlpZzhnYmdRV25rZTdJVzV5NmRzX1B4NXlmcWdkVTdGdl8zNXRUTUhxSDV5S3hnUVhsNG9ORGE4ckJSYmZTUQ?oc=5"
+     "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQc3NFYVljMjlhbmQ0UllVQS1aMjNoZHhYN3ozN252Z0lIN2lWbnQtZ2NMc2Zwd3dqbkYtTUlKSmMzRUtiOHF2ei1jYmFEemx6VldNNTE4M043WU0tZ1c1MzFVVHBuMEdoMEFvbDZ6YWhfX3NQZU1NdzEzZjRoZGkxaWxENHIxUXBjZ1hrQnlfamczdU84MUlmWjRqN3c0Rm5fcnhXc213?oc=5"
     },
     {
      "t": "Orange County Airport name change moves forward despite John Wayne protest",
