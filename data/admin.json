@@ -5772,7 +5772,7 @@
    "date": "2026-12-06",
    "transcript_url": "https://www.cbsnews.com/news/brian-fitzpatrick-michael-mccaul-don-bacon-mike-turner-face-the-nation-transcript/",
    "video_url": "https://www.cbsnews.com/video/full-interview-reps-brian-fitzpatrick-michael-mccaul-don-bacon-and-mike-turner/",
-   "skipped_count": 30,
+   "skipped_count": 34,
    "skipped": [
     "There are a lot of China hawks on both sides of the aisle: unmeasurable",
     "the Enforce Act would have stopped a lot of this: hypothetical",
@@ -5803,17 +5803,15 @@
     "Wicker will be probably the strongest voice: prediction",
     "They used to call us the Three Mikes: unmeasurable",
     "there's a wing, it's dangerous: opinion",
-    "those institutions have worked: opinion"
+    "those institutions have worked: opinion",
+    "I warned him that what he was doing was selling our national security to China: private conversation, not a public record",
+    "We were told to hold off: private conversation, not a public record (the meeting itself is graded in statement 12)",
+    "he talked about Starshield, wanting to go inside deeper Russia: private conversation, not a public record",
+    "I said, sir, we are giving you the authorities to put pressure on Putin and China: his own words to the president, not a public record; the authorities are graded in statement 9"
    ],
    "status": "held",
    "checked": "2026-12-17",
-   "held_reason": "Taped Dec. 3, aired Dec. 6, 2026. 23 statements are rated and both reviewers agree on 22. Statement 4: the reviewers differ (can't be checked yet or partly matches). Statement 16: his \"Correct\" is in CBS's transcript but not in CBS's video captions, including CBS's YouTube copy (_dLWzbyPTHA, near 26:32), rechecked Dec. 17. Statement 6: the captions read \"through the Senate\", the transcript \"through to the Senate\". Statement 17 needs an official source for the $60 billion figure, and statement 19 needs a State Department search. Four more statements, listed under pending, still need grading.",
-   "pending": [
-    "I warned him that what he was doing was selling our national security to China",
-    "We were told to hold off until this trilateral meeting took place. Okay, that's over now.",
-    "he talked about Starshield, wanting to go inside deeper Russia",
-    "I said, sir, we are giving you the authorities to put pressure on Putin and China"
-   ],
+   "held_reason": "Taped Dec. 3, aired Dec. 6, 2026. All 24 statements are rated and both reviewers agree on every one; statement 4 was settled by a third, separate review on Dec. 17. Still to do: statements 4 and 20 (Partly matches) need their words confirmed on CBS's video. Statement 17: his \"Correct\" is in CBS's transcript but not in CBS's video captions, including CBS's YouTube copy (_dLWzbyPTHA, near 26:32), rechecked Dec. 17, so someone needs to listen to that moment. Statement 6: the captions read \"through the Senate\", the transcript \"through to the Senate\".",
    "statements": [
     {
      "n": 1,
@@ -5873,8 +5871,8 @@
      "n": 4,
      "kind": "claim",
      "quote": "run by the CEO, now a suspected intelligence asset of the Chinese Communist Party, chip diversion into China itself",
-     "rating": "Can't be checked yet",
-     "why": "Three House chairmen called Megaspeed's CEO a publicly reported Chinese intelligence asset, citing public reporting; the criminal investigation of possible chip diversion is still open.",
+     "rating": "Partly matches",
+     "why": "Three House chairmen called Megaspeed's CEO a publicly reported Chinese intelligence asset, but the Justice and Commerce Departments describe chip diversion as possible and still under investigation.",
      "sources": [
       {
        "t": "Joint Statement from Department of Commerce and Department of Justice on Megaspeed Investigation",
@@ -5888,7 +5886,8 @@
       }
      ],
      "second": "Partly matches",
-     "agree": false
+     "agree": true,
+     "video_checked": false
     },
     {
      "n": 5,
@@ -6040,6 +6039,27 @@
     {
      "n": 12,
      "kind": "claim",
+     "quote": "this trilateral meeting took place. Okay, that's over now.",
+     "rating": "Matches the record",
+     "why": "The leaders of the United States, Russia and China met in Shenzhen on Nov. 19, 2026, two weeks before the interview was taped; he does not name the meeting, and the record does not mention sanctions.",
+     "sources": [
+      {
+       "t": "White House: U.S.-Russia-China Heads of State Declaration toward Peace",
+       "u": "https://www.whitehouse.gov/briefings-statements/2026/11/u-s-russia-china-heads-of-state-declaration-toward-peace/",
+       "d": "2026-11-19"
+      },
+      {
+       "t": "Ministry of Foreign Affairs of China: China-Russia-U.S. Heads of State Declaration toward Peace",
+       "u": "https://www.mfa.gov.cn/eng/xw/zyxw/202611/t20261119_12063224.html",
+       "d": "2026-11-19"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 13,
+     "kind": "claim",
      "quote": "all of its nuclear stockpile in return for assurances but no guarantees",
      "rating": "Matches the record",
      "why": "A 1996 White House fact sheet says the last warheads had left Ukraine by June 1, 1996, and the Budapest document is titled a memorandum on security assurances.",
@@ -6059,7 +6079,7 @@
      "agree": true
     },
     {
-     "n": 13,
+     "n": 14,
      "kind": "claim",
      "quote": "Reagan called them the evil empire",
      "rating": "Matches the record",
@@ -6075,7 +6095,7 @@
      "agree": true
     },
     {
-     "n": 14,
+     "n": 15,
      "kind": "claim",
      "quote": "when I met Zelenskyy the last time when Lindsey and I were there",
      "rating": "Matches the record",
@@ -6096,7 +6116,7 @@
      "agree": true
     },
     {
-     "n": 15,
+     "n": 16,
      "kind": "claim",
      "quote": "That has obviously been pulled back. A decision has been made.",
      "rating": "Partly matches",
@@ -6118,7 +6138,7 @@
      "video_checked": true
     },
     {
-     "n": 16,
+     "n": 17,
      "kind": "claim",
      "quote": "Correct.",
      "rating": "No record found",
@@ -6144,11 +6164,11 @@
      "video_checked": false
     },
     {
-     "n": 17,
+     "n": 18,
      "kind": "claim",
      "quote": "as the one who passed the last funding bill in 2024, the Emergency Wartime Supplemental, $60 billion",
      "rating": "Partly matches",
-     "why": "H.R. 8035 passed the House April 20, 2024 and became law in Public Law 118-50; its sponsor was Rep. Tom Cole, and McCaul's own releases say he fought to pass it.",
+     "why": "H.R. 8035 passed the House April 20, 2024 and became law in Public Law 118-50, and the Congressional Budget Office put it at $60.8 billion for 2024; its sponsor was Rep. Tom Cole, and McCaul's own releases say he fought to pass it.",
      "sources": [
       {
        "t": "Bill status, H.R. 8035, Ukraine Security Supplemental Appropriations Act, 2024",
@@ -6159,6 +6179,11 @@
        "t": "McCaul Returns from Momentous Visit to Ukraine",
        "u": "https://mccaul.house.gov/media-center/press-releases/mccaul-returns-momentous-visit-ukraine-0",
        "d": "2026-07"
+      },
+      {
+       "t": "CBO estimate for H.R. 8035, Ukraine Security Supplemental Appropriations Act, 2024",
+       "u": "https://www.cbo.gov/system/files/2024-04/hr8035_Ukraine_Security_Supplemental_Appropriations_Act_2024.pdf",
+       "d": "2024-04"
       }
      ],
      "second": "Partly matches",
@@ -6166,7 +6191,7 @@
      "video_checked": true
     },
     {
-     "n": 18,
+     "n": 19,
      "kind": "claim",
      "quote": "he was one that had the moral courage to put that bill on the floor",
      "rating": "Matches the record",
@@ -6182,28 +6207,35 @@
      "agree": true
     },
     {
-     "n": 19,
+     "n": 20,
      "kind": "claim",
      "quote": "I stayed overnight in Kyiv in violation of State Department",
-     "rating": "No record found",
-     "why": "His office's release confirms a private trip that included Kyiv but does not mention an overnight stay or a State Department rule.",
+     "rating": "Partly matches",
+     "why": "His office's July 13, 2026 release quotes him describing several nights in Kyiv; no official State Department rule that the stay violated was found, and his office calls the trip private travel.",
      "sources": [
       {
        "t": "McCaul Returns from Momentous Visit to Ukraine",
        "u": "https://mccaul.house.gov/media-center/press-releases/mccaul-returns-momentous-visit-ukraine-0",
        "d": "2026-07"
+      },
+      {
+       "t": "ICYMI: Chairman Emeritus McCaul on ABC's This Week",
+       "u": "https://mccaul.house.gov/media-center/press-releases/icymi-chairman-emeritus-mccaul-abcs-week-1",
+       "d": "2026-07-13"
       }
      ],
-     "second": "No record found",
+     "second": "Partly matches",
      "agree": true,
      "searched": [
       "mccaul.house.gov trip release",
       "McCaul remarks to the House Rules Committee",
-      "mccaul.house.gov press release list"
-     ]
+      "mccaul.house.gov press release list",
+      "state.gov and travel.state.gov, by web search (no rule on overnight stays by members of Congress found)"
+     ],
+     "video_checked": false
     },
     {
-     "n": 20,
+     "n": 21,
      "kind": "claim",
      "quote": "With Lindsey's departure, his death",
      "rating": "Matches the record",
@@ -6219,7 +6251,7 @@
      "agree": true
     },
     {
-     "n": 21,
+     "n": 22,
      "kind": "claim",
      "quote": "Roger Wicker, who's the Senate Chair of the Armed Services",
      "rating": "Matches the record",
@@ -6235,7 +6267,7 @@
      "agree": true
     },
     {
-     "n": 22,
+     "n": 23,
      "kind": "claim",
      "quote": "Mike Rogers is going to still be around, Chairman of Armed Services",
      "rating": "Matches the record",
@@ -6251,7 +6283,7 @@
      "agree": true
     },
     {
-     "n": 23,
+     "n": 24,
      "kind": "claim",
      "quote": "my father bombed the Nazis",
      "rating": "Matches the record",
