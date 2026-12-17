@@ -22,7 +22,8 @@
    "office": [
     "Attorney General"
    ],
-   "status": "to be checked"
+   "status": "not a full interview",
+   "note": "News story (judged from its headline and link; not opened this run)."
   },
   {
    "id": "iv:https://www.nbcnews.com/video/warren-says-lutnick-seems-incredibly-ignorant-about-his-agency-s-responsibilities-275460677573",
@@ -36,7 +37,8 @@
    "office": [
     "Secretary of Commerce"
    ],
-   "status": "to be checked"
+   "status": "not a full interview",
+   "note": "Short video about the Dec. 17 Senate hearing, not an interview with Lutnick (judged from its headline and link; not opened this run)."
   },
   {
    "id": "iv:https://www.nbcnews.com/business/corporations/lutnick-says-alice-huang-indictment-coming-soon-charges-not-appear-imm-rcna615186",
@@ -50,7 +52,8 @@
    "office": [
     "Secretary of Commerce"
    ],
-   "status": "to be checked"
+   "status": "not a full interview",
+   "note": "News story about the Dec. 17 Senate hearing (judged from its headline and link; not opened this run)."
   },
   {
    "id": "iv:https://www.nbcnews.com/video/sen-warren-delivers-opening-statement-at-hearing-with-howard-lutnick-275437637773",
@@ -64,7 +67,8 @@
    "office": [
     "Secretary of Commerce"
    ],
-   "status": "to be checked"
+   "status": "not a full interview",
+   "note": "Hearing statement, not an interview (judged from its headline and link; not opened this run)."
   },
   {
    "id": "iv:https://abcnews.com/Politics/wireStory/trump-midst-lengthy-holiday-stay-florida-white-house-138967850",
@@ -670,7 +674,7 @@
     "Brian Fitzpatrick"
    ],
    "status": "to be checked",
-   "note": "Hassett and Van Hollen are published. Fitzpatrick still to be checked. Score 65: 25+5+20+5+10. Not reached on Dec. 17 (web lookup limit)."
+   "note": "Hassett and Van Hollen are published. Fitzpatrick still to be checked. Score 65: 25+5+20+5+10. Not reached in either Dec. 17 run (web lookup limit)."
   },
   {
    "id": "iv:https://www.cbsnews.com/news/chris-van-hollen-maryland-democrat-face-the-nation-transcript-11-29-2026/",
@@ -683,6 +687,126 @@
    ],
    "status": "graded",
    "note": "Score 65: 25+5+20+5+10. Published Dec. 17 (vanhollen-cbs-2026-11-29): 13 statements, both checks agree, words confirmed on CBS full-broadcast video captions."
+  },
+  {
+   "id": "iv:https://www.pbs.org/newshour/show/congressman-criticizes-trump-administrations-oversight-of-huang-and-nvidia",
+   "t": "Congressman criticizes Trump administration's oversight of Huang and Nvidia",
+   "u": "https://www.pbs.org/newshour/show/congressman-criticizes-trump-administrations-oversight-of-huang-and-nvidia",
+   "d": "2026-12-10",
+   "outlet": "PBS News",
+   "who": [
+    "Raja Krishnamoorthi"
+   ],
+   "status": "to be checked",
+   "note": "Full PBS transcript read. Score 75 on Dec. 17: 25+15+20+5+10. First in line (tie with the Trump 60 Minutes interview goes to the party with fewer interviews checked). Not graded Dec. 17: this run reached its web lookup limit."
+  },
+  {
+   "id": "iv:https://www.cbsnews.com/news/read-the-full-transcript-of-ross-douthats-interview-with-president-trump/",
+   "t": "60 Minutes extended interview with President Trump (recorded Nov. 6, aired Nov. 8, 2026)",
+   "u": "https://www.cbsnews.com/news/read-the-full-transcript-of-ross-douthats-interview-with-president-trump/",
+   "d": "2026-11-08",
+   "outlet": "CBS News",
+   "who": [
+    "Donald J. Trump"
+   ],
+   "status": "held",
+   "note": "Held (trump-cbs-2026-11-08). Score 75 on Dec. 17: 35+0+20+10+10. 33 statements still need grading. Not graded Dec. 17: this run reached its web lookup limit."
+  },
+  {
+   "id": "iv:https://www.pbs.org/newshour/show/gop-sen-capito-on-shutdown-talks-and-benefits-of-permitting-reform",
+   "t": "GOP Sen. Capito on shutdown talks and benefits of permitting reform",
+   "u": "https://www.pbs.org/newshour/show/gop-sen-capito-on-shutdown-talks-and-benefits-of-permitting-reform",
+   "d": "2026-12-09",
+   "outlet": "PBS News",
+   "who": [
+    "Shelley Moore Capito"
+   ],
+   "status": "to be checked",
+   "note": "Full PBS transcript read. Score 65 on Dec. 17: 25+5+20+5+10. Not graded Dec. 17: this run reached its web lookup limit."
+  },
+  {
+   "id": "iv:https://www.pbs.org/newshour/show/huang-knew-chips-went-to-china-and-wants-to-sell-more-says-gop-sen-banks",
+   "t": "Huang knew chips went to China and wants to sell more, says GOP Sen. Banks",
+   "u": "https://www.pbs.org/newshour/show/huang-knew-chips-went-to-china-and-wants-to-sell-more-says-gop-sen-banks",
+   "d": "2026-12-03",
+   "outlet": "PBS News",
+   "who": [
+    "Jim Banks"
+   ],
+   "status": "to be checked",
+   "note": "Full PBS transcript read. Score 65 on Dec. 17: 25+5+20+5+10. Not graded Dec. 17: this run reached its web lookup limit."
+  },
+  {
+   "id": "iv:https://www.pbs.org/newshour/show/rep-chip-roy-pushes-for-stock-trading-ban-across-all-3-branches",
+   "t": "Rep. Chip Roy pushes for stock trading ban across all 3 branches",
+   "u": "https://www.pbs.org/newshour/show/rep-chip-roy-pushes-for-stock-trading-ban-across-all-3-branches",
+   "d": "2026-12-02",
+   "outlet": "PBS News",
+   "who": [
+    "Chip Roy"
+   ],
+   "status": "to be checked",
+   "note": "Full PBS transcript read. Score 65 on Dec. 17: 25+5+20+5+10. Not graded Dec. 17: this run reached its web lookup limit."
+  },
+  {
+   "id": "iv:https://www.cbsnews.com/news/josh-shapiro-pennsylvania-governor-11-01-2026/",
+   "t": "Transcript: Pennsylvania Gov. Josh Shapiro on \"Face the Nation with Margaret Brennan,\" Nov. 1, 2026",
+   "u": "https://www.cbsnews.com/news/josh-shapiro-pennsylvania-governor-11-01-2026/",
+   "d": "2026-11-01",
+   "outlet": "CBS News",
+   "who": [
+    "Josh Shapiro"
+   ],
+   "status": "to be checked",
+   "note": "Found by search; not opened or scored yet (web lookup limit reached on Dec. 17)."
+  },
+  {
+   "id": "iv:https://www.cnbc.com/video/2026/12/15/watch-cnbcs-full-interview-with-sen-rick-scott.html",
+   "t": "Watch CNBC's full interview with Sen. Rick Scott",
+   "u": "https://www.cnbc.com/video/2026/12/15/watch-cnbcs-full-interview-with-sen-rick-scott.html",
+   "d": "2026-12-15",
+   "outlet": "CNBC",
+   "who": [
+    "Rick Scott"
+   ],
+   "status": "transcript not readable automatically",
+   "note": "CNBC refused automated reading of its video pages on Dec. 17 (error 403); no CNBC transcript found."
+  },
+  {
+   "id": "iv:https://www.cnbc.com/video/2026/12/08/watch-cnbcs-full-interview-with-sen-dave-mccormick.html",
+   "t": "Watch CNBC's full interview with Sen. Dave McCormick",
+   "u": "https://www.cnbc.com/video/2026/12/08/watch-cnbcs-full-interview-with-sen-dave-mccormick.html",
+   "d": "2026-12-08",
+   "outlet": "CNBC",
+   "who": [
+    "Dave McCormick"
+   ],
+   "status": "transcript not readable automatically",
+   "note": "CNBC refused automated reading of its video pages on Dec. 17 (error 403); no CNBC transcript found."
+  },
+  {
+   "id": "iv:https://www.cnbc.com/video/2026/11/16/watch-cnbcs-full-interview-with-sen-dave-mccormick.html",
+   "t": "Watch CNBC's full interview with Sen. Dave McCormick",
+   "u": "https://www.cnbc.com/video/2026/11/16/watch-cnbcs-full-interview-with-sen-dave-mccormick.html",
+   "d": "2026-11-16",
+   "outlet": "CNBC",
+   "who": [
+    "Dave McCormick"
+   ],
+   "status": "transcript not readable automatically",
+   "note": "CNBC refused automated reading of its video pages on Dec. 17 (error 403); no CNBC transcript found."
+  },
+  {
+   "id": "iv:https://www.cnbc.com/video/2026/11/12/watch-cnbcs-full-interview-with-senator-kevin-cramer.html",
+   "t": "Watch CNBC's full interview with Senator Kevin Cramer",
+   "u": "https://www.cnbc.com/video/2026/11/12/watch-cnbcs-full-interview-with-senator-kevin-cramer.html",
+   "d": "2026-11-12",
+   "outlet": "CNBC",
+   "who": [
+    "Kevin Cramer"
+   ],
+   "status": "transcript not readable automatically",
+   "note": "CNBC refused automated reading of its video pages on Dec. 17 (error 403); no CNBC transcript found."
   }
  ]
 }
