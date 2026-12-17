@@ -358,9 +358,15 @@ async function openPage(browser, base, opts = {}) {
     return out; });
   const mRule = ((rj('data/local/mayors.json') || {}).rule) || '';
   for (const k in MAYORS) if (MAYORS[k].status === 'graded') { const kk = /said\s*vs\.?\s*done/i.test(mRule) ? 'Said vs. Done' : 'unlabeled'; kinds.mayor[kk] = (kinds.mayor[kk] || 0) + 1; }
-  // Will, Dec 11, 2026: one method for every official, Said vs. Done
-  const lvOk = Object.keys(kinds).every(l => Object.keys(kinds[l]).length === 1 && kinds[l]['Said vs. Done'] > 0);
-  ok('R3', 'Same rules', lvOk, 'Every level is graded by one method, Said vs. Done (your pick, Dec 11)', Object.keys(kinds).map(l => l + ': ' + (Object.entries(kinds[l]).map(([k, n]) => n + ' ' + k).join(', ') || 'no grades yet')).join('; '));
+  // Will, Dec 14, 2026 (11:38 PM): one grade for every official, the same four checks (Said vs. Done, shows up,
+  // lawmaking, who funds them), graded on the checks that have data. A governor or mayor graded on Said vs. Done alone is
+  // on the one grade (it is the first of the four checks); Congress must show the one grade, not the old Record grade.
+  // Levels with no grades yet are R2's miss, not R3's.
+  const one = await V.p.evaluate(() => !!(window.WYS_ONE && window.WYS_ONE.RULE));
+  const ONEK = { 'Where You Stand grade': 1, 'Said vs. Done': 1 };
+  const graded = Object.keys(kinds).filter(l => Object.keys(kinds[l]).length);
+  const lvOk = one && /four checks/.test(sc.app) && graded.length > 0 && graded.every(l => Object.keys(kinds[l]).every(k => ONEK[k]));
+  ok('R3', 'Same rules', lvOk, 'Every graded official is on the one grade: the same four checks (your pick, Dec 14)', (one ? '' : 'one grade not on this page; ') + Object.keys(kinds).map(l => l + ': ' + (Object.entries(kinds[l]).map(([k, n]) => n + ' ' + k).join(', ') || 'no grades yet')).join('; '));
   ok('R4', 'Same rules', /Every rule on this page is applied the same way to every official/.test(about), 'About page states that its rules apply the same way to every official');
   await V.ctx.close();
   });
