@@ -58,6 +58,27 @@
 <style>#rcOut .rcp{border-top:1px solid rgba(128,128,128,.3);padding-top:6px;margin-top:6px}#rcState{max-width:100%}</style>
 <style>.card.mrc{grid-column:1/-1;display:block;padding:12px 14px}.mrc .mnum{font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.7;overflow-wrap:anywhere}.mrc h3{margin:4px 0 6px;font-size:18px;overflow-wrap:anywhere}.mrc p{margin:4px 0}.mrc .msrc{font-size:13px;opacity:.85;overflow-wrap:anywhere}.mrc .msrc a{color:inherit}.mrc summary{cursor:pointer;margin:6px 0}.mrc .rcp{border-top:1px solid rgba(128,128,128,.3);padding-top:6px;margin-top:6px}</style>
 <script>
+/* One grade for every elected official (Will, Dec 15, 2026: "it all needs to run through the same checks and balances").
+   Congress, governors, state lawmakers, mayors, city council and county board: the same four checks, the same weights,
+   the same A-to-F scale. Weights set by the Current Hue agency: Said vs. Done counts double (40%), the other three 20% each.
+   A grade counts the checks that have data; the card names the ones not checked yet. Funding alone never makes a grade.
+   scripts/build_app_home.py one_grade() must match this. */
+window.WYS_ONE=(function(){
+  var ORDER=['said','show','law','fund'], W={said:2,show:1,law:1,fund:1};
+  var NAME={said:'Said vs. Done',show:'Shows up',law:'Lawmaking',fund:'Who funds them'};
+  function letter(p){ return p>=90?'A':p>=80?'B':p>=70?'C':p>=60?'D':'F'; }
+  function num(x){ return typeof x==='number'&&isFinite(x); }
+  function grade(c){ c=c||{}; if(!num(c.said)&&!num(c.show)&&!num(c.law)) return null;
+    var has=ORDER.filter(function(k){ return num(c[k]); });
+    var w=has.reduce(function(a,k){ return a+W[k]; },0), s=has.reduce(function(a,k){ return a+c[k]*W[k]; },0);
+    var pct=Math.round(s/w); return {g:letter(pct),pct:pct,has:has,miss:ORDER.filter(function(k){ return has.indexOf(k)<0; })}; }
+  function line(c){ c=c||{}; return ORDER.map(function(k){ return NAME[k]+(num(c[k])?' '+Math.round(c[k]):': not checked yet'); }).join(' · '); }
+  var RULE='One grade for every official, from Congress to city council, on the same four checks: Said vs. Done (40%), shows up (20%), lawmaking (20%) and who funds them (20%). Graded on the checks that have data; the rest say "not checked yet". Funding alone never makes a grade. A 90+, B 80+, C 70+, D 60+.';
+  var SHORT='Same 4 checks as every official: Said vs. Done, shows up, lawmaking, who funds them';
+  return {ORDER:ORDER,W:W,NAME:NAME,letter:letter,grade:grade,line:line,RULE:RULE,SHORT:SHORT};
+})();
+</script>
+<script>
 /* Public data layer: signed-in Claude viewers read the live page database; everyone else reads the same data from public files
    (data/<collection>.json), exported from the database every hour. Read-only. */
 (function(){
@@ -1054,6 +1075,7 @@ html.wh-on .wys-me{top:8px;bottom:auto;right:12px;padding:7px 12px;font-size:12p
 </section>
 <section class="panel" aria-labelledby="grade-h"><h2 id="grade-h">How Said vs. Done grades work</h2>
 <p>Grades now cover 46 sitting governors. The other states are still being checked and show “Grade coming.” These are the rules, and they are the same for every party.</p>
+<p><strong>One grade for everyone:</strong> every elected official, from Congress to city council, is graded on the same four checks: Said vs. Done (40%), shows up (20%), lawmaking (20%) and who funds them (20%). Said vs. Done is the biggest part. A grade counts the checks that have data, and each card names the ones not checked yet. <a href="about.html#grades">How it works</a></p>
 <p><strong>Who is graded:</strong> current officeholders, because they have a record in office to check.</p>
 <p><strong>Said:</strong> the first 10 specific, checkable promises in the official's first major official address of their current term (for governors, the State of the State or the equivalent address), taken in order from top to bottom. Each promise has a date and a source. Promises are chosen the same way for everyone. Every promise picked is rated; none are dropped.</p>
 <p><strong>Said source:</strong> the official text of the address, or the governor’s official release summarizing it.</p>
@@ -1540,7 +1562,7 @@ function stMoneyWire(wrap,st,pick){
 }
 function legCard(key,n,lbl,extra){
   let p=(typeof LEGP!=='undefined')?LEGP[key]:null; if(Array.isArray(p)) p=p.find(x=>x.n===n)||null; const ok=p&&p.n===n;
-  const d=comingCard(n,lbl,(ok?'Grade coming · votes and funding later':'Grade coming')+extra);
+  const d=comingCard(n,lbl,'Grade coming · '+WYS_ONE.SHORT+extra);
   if(ok){ const t=d.querySelector('.tag'); if(t&&p.p) t.textContent=partyWord(p.p);
     if(/^https:/.test(p.u||'')){ const a=document.createElement('a'); a.href=p.u; a.target='_blank'; a.rel='noopener'; a.textContent=p.r?'Official member list ↗':'Official page ↗'; const m=d.querySelector('.meta'); m.prepend(document.createTextNode(' · ')); m.prepend(a); } }
   const stm=STM_F[String(key).slice(1,3)]; if(stm) d.appendChild(stMoneyWire(document.createElement('div'),stm,D=>D.by&&D.by[key]&&D.by[key][n]));
@@ -1573,7 +1595,7 @@ function localListCard(title,people,seats,src,checked,exec,key){
   const ex=exec&&exec.n?`<p class="note" style="margin:4px 0">${esc(exec.title||'County executive')}: ${esc(exec.n)}</p>`:'';
   const gap=seats&&people.length<seats?`<p class="note" style="margin:4px 0">${people.length} of ${seats} seats listed. The rest aren't confirmed on an official page yet.</p>`:'';
   const ck=checked?(' · checked '+new Date(checked+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})):'';
-  d.innerHTML=`<div class="ctop"><div class="who"><div style="min-width:0"><div class="cname">${esc(title)} <span class="tag">Records coming</span></div><div class="coffice">${people.length} members serving now</div></div></div><div class="pct">—</div></div><div class="meta">${ex}<ul class="lmc-grid">${people.slice(0,8).map(localMember).join('')}</ul><div class="lmore" style="display:none"><ul class="lmc-grid">${people.slice(8).map(localMember).join('')}</ul></div>${people.length>8?`<button class="expand lmb" type="button">Show all ${people.length}</button>`:''}${gap}<p class="note" style="margin:4px 0">Record grade = attendance + votes and lawmaking + funding, the same as Congress. Records for city and county members are being collected; no grade is shown until they're in. ${/^https:/.test(src||'')?`<a href="${esc(src)}" target="_blank" rel="noopener" style="color:var(--accent)">Official list</a>`:'Official list'}${ck}</p></div>`;
+  d.innerHTML=`<div class="ctop"><div class="who"><div style="min-width:0"><div class="cname">${esc(title)} <span class="tag">Records coming</span></div><div class="coffice">${people.length} members serving now</div></div></div><div class="pct">—</div></div><div class="meta">${ex}<ul class="lmc-grid">${people.slice(0,8).map(localMember).join('')}</ul><div class="lmore" style="display:none"><ul class="lmc-grid">${people.slice(8).map(localMember).join('')}</ul></div>${people.length>8?`<button class="expand lmb" type="button">Show all ${people.length}</button>`:''}${gap}<p class="note" style="margin:4px 0">Grades are coming. ${esc(WYS_ONE.SHORT)}. ${/^https:/.test(src||'')?`<a href="${esc(src)}" target="_blank" rel="noopener" style="color:var(--accent)">Official list</a>`:'Official list'}${ck}</p></div>`;
   const b=d.querySelector('.lmb'); if(b) b.addEventListener('click',()=>{const m=d.querySelector('.lmore'); const open=m.style.display==='none'; m.style.display=open?'block':'none'; b.textContent=open?'Show fewer':'Show all '+people.length;});
   if(key) localPhotos().then(P=>{ const ph=(P.p||{})[key]||{}, miss=(P.missing||{})[key]||{};
     d.querySelectorAll('.lmc').forEach(li=>{ const n=li.dataset.n, x=ph[n], av=li.querySelector('.lmc-av'), cap=li.querySelector('.lmc-ph');
@@ -1617,6 +1639,7 @@ function mayorRC(c){
     }
     const g=mayGradeOf(m.pct);
     const big=E('p'); big.className='mgr'; big.appendChild(E('strong','Grade '+g+' · '+m.pct+'%')); d.appendChild(big);
+    d.appendChild(E('p',WYS_ONE.line({said:m.pct}),'msrc mone'));
     const cnt={}; m.p.forEach(x=>{cnt[x.r]=(cnt[x.r]||0)+1;});
     d.appendChild(E('p',Object.keys(MAY_LAB).filter(k=>cnt[k]).map(k=>cnt[k]+' '+MAY_LAB[k].toLowerCase()).join(' · '),'msrc'));
     const det=E('details'); det.appendChild(E('summary','See every promise'));
@@ -2378,6 +2401,7 @@ sel.addEventListener('change',function(){
   card.appendChild(el('div',st+' governor','mnum'));
   var h=el('h3',g.name+(g.party?' ('+g.party+')':'')); card.appendChild(h);
   var big=el('p'); big.appendChild(el('strong','Grade '+g.grade+' · '+g.pct+'%')); card.appendChild(big);
+  card.appendChild(el('p',WYS_ONE.line({said:g.pct}),'msrc mone'));
   var cnt={}; g.p.forEach(function(x){cnt[x.r]=(cnt[x.r]||0)+1;});
   card.appendChild(el('p',Object.keys(LAB).filter(function(k){return cnt[k];}).map(function(k){return cnt[k]+' '+LAB[k].toLowerCase();}).join(' · '),'msrc'));
   var det=el('details'); det.appendChild(el('summary','See every promise'));
@@ -3728,9 +3752,9 @@ const HOME=(()=>{
   /* Owner hold: Kansas shows "Grade coming" until re-checked */ const GOV_HOLD=['Kansas']; try{ if(Array.isArray(window.WYS_GOV)) window.WYS_GOV=window.WYS_GOV.filter(g=>!GOV_HOLD.includes(g.st)); }catch(e){}
   function gov(ab){ ab=ab||ME.P.st; const st=STN[ab]; if(!st) return null; return (window.WYS_GOV||[]).find(g=>g.st===st)||{st,none:true,name:(()=>{ try{ const s=GOV_NOW[ab]; return s&&!s.same?s.name:''; }catch(e){ return ''; } })()}; }
   function govHTML(ab){ const g=gov(ab); if(!g) return '';
-    if(g.none) return `<button type="button" class="wh-rep wh-gov" data-act="gov"><span class="wh-grade none">?</span><b>${esc(g.name||(g.st+' governor'))}</b><em>${g.name?'Governor · '+esc(g.st)+' · ':''}Said vs. Done grade coming</em></button>`;
+    if(g.none) return `<button type="button" class="wh-rep wh-gov" data-act="gov"><span class="wh-grade none">?</span><b>${esc(g.name||(g.st+' governor'))}</b><em>${g.name?'Governor · '+esc(g.st)+' · ':''}Grade coming · same 4 checks as every official</em></button>`;
     const P=(g.p||[]).filter(x=>x&&x.r&&x.r!=='not_testable'), cnt=r=>P.filter(x=>x.r===r).length, k=cnt('kept')+cnt('blocked'), pt=cnt('partly'), bk=cnt('broken')+cnt('no_action_found');
-    return `<button type="button" class="wh-rep wh-gov" data-act="gov"><span class="wh-my gov" style="--gc:${GC[g.grade]||'#8a94a3'}" title="Said vs. Done score ${esc(String(g.pct))} of 100">${esc(g.grade)}</span><span class="wh-avw"><span class="av">${avIn({name:g.name},80)}</span></span><b>${esc(g.name)}</b><em>Governor · ${esc(g.st)}</em><span class="wh-agree">Score ${esc(String(g.pct))}/100 on ${P.length} promises</span><span class="wh-why"><span class="wh-ii ok">✓ ${k} kept</span>${pt?`<span class="wh-ii na">½ ${pt} partly</span>`:''}${bk?`<span class="wh-ii no">✗ ${bk} not kept</span>`:''}</span><span class="wh-miss">Said vs. Done grade · partly kept counts half</span></button>`; }
+    return `<button type="button" class="wh-rep wh-gov" data-act="gov"><span class="wh-my gov" style="--gc:${GC[g.grade]||'#8a94a3'}" title="Said vs. Done score ${esc(String(g.pct))} of 100">${esc(g.grade)}</span><span class="wh-avw"><span class="av">${avIn({name:g.name},80)}</span></span><b>${esc(g.name)}</b><em>Governor · ${esc(g.st)}</em><span class="wh-agree">Score ${esc(String(g.pct))}/100 on ${P.length} promises</span><span class="wh-why"><span class="wh-ii ok">✓ ${k} kept</span>${pt?`<span class="wh-ii na">½ ${pt} partly</span>`:''}${bk?`<span class="wh-ii no">✗ ${bk} not kept</span>`:''}</span><span class="wh-miss" title="${esc(WYS_ONE.line({said:g.pct}))}">Said vs. Done ${esc(String(g.pct))} · shows up, lawmaking, who funds them: not checked yet</span></button>`; }
   const POS={}; try{ (typeof CONG!=='undefined'?CONG:[]).forEach(c=>{ if(c&&c.b) POS[c.b]=c.p||{}; }); }catch(e){}
   const letter=pct=>pct>=90?'A':pct>=80?'B':pct>=70?'C':pct>=60?'D':'F';
   function myAns(){ try{ if(typeof isSample!=='undefined'&&isSample) return []; const A=(typeof answers!=='undefined'&&answers)||{}; return ISSUES.map(i=>i.k).filter(k=>typeof A[k]==='number'&&A[k]!==0).map(k=>[k,Math.sign(A[k])]); }catch(e){ return []; } }
@@ -3740,12 +3764,13 @@ const HOME=(()=>{
     const n=rec.filter(r=>r.ok).length, pct=Math.round(100*n/rec.length); return {g:letter(pct),n,of:rec.length,pct,rows}; }
   function recGrade(o){ const m=miss(o), lg=gOf(o); const att=m==null?null:Math.max(0,Math.min(100,100-4*m)); const law={Above:100,Meets:75,Below:40}[lg];
     const F=(window.WYS_FUND&&o&&o.key)?window.WYS_FUND[o.key]:null; const fund=F?F[0]:null;
-    const parts=[att,law,fund].filter(x=>typeof x==='number'); if(typeof att!=='number'&&typeof law!=='number') return null; /* funding alone doesn't make a grade */ const pct=Math.round(parts.reduce((a,b)=>a+b,0)/parts.length);
-    return {g:letter(pct),pct,m,lg,F}; }
+    /* one grade for every official (window.WYS_ONE): Said vs. Done isn't checked for Congress yet, so it's left out until it is */
+    const O=WYS_ONE.grade({show:att,law,fund}); if(!O) return null; /* funding alone doesn't make a grade */
+    return {g:O.g,pct:O.pct,m,lg,F,one:{show:att,law,fund}}; }
   function fundTip(F){ if(!F) return ''; const p=v=>v==null?'n/a':v+'%'; return ` · Funding ${F[0]}/100 (vs. their chamber): PAC money ${p(F[1])} of funds · small donors ${p(F[2])} · from home state ${p(F[3])} · lobby money tied to their committees ${p(F[4])}. Shows whether money and work line up, not that money changed a vote.`; }
   function recBox(o,extra){ const R=recGrade(o); const ask=(Object.keys(ME.stance).length||myAns().length)?'':`<span class="wh-gm" data-act="sharpen" role="button" tabindex="0">Get my personal grade →</span>`;
-    const why=R?'Record grade: '+[R.m!=null?'attendance':'',R.lg?'lawmaking':'',R.F?'funding':''].filter(Boolean).join(' + '):'Not enough record yet';
-    return {c:R?`<span class="wh-my rec" style="--gc:${GC[R.g]}" title="${esc('Record grade: '+(R.F?'attendance, lawmaking and funding':'attendance and lawmaking')+' ('+R.pct+'/100)'+fundTip(R.F))}">${R.g}</span>`:`<span class="wh-my rec none" title="Not enough record yet">?</span>`,d:`<span class="wh-agree">${esc(why)}</span>${extra||''}${ask}`}; }
+    const why=R?'Grade: '+[R.m!=null?'shows up':'',R.lg?'lawmaking':'',R.F?'funding':''].filter(Boolean).join(' + ')+' · Said vs. Done not checked yet':'Not enough record yet';
+    return {c:R?`<span class="wh-my rec" style="--gc:${GC[R.g]}" title="${esc('Where You Stand grade '+R.pct+'/100. '+WYS_ONE.line(R.one)+'.'+fundTip(R.F))}">${R.g}</span>`:`<span class="wh-my rec none" title="Not enough record yet">?</span>`,d:`<span class="wh-agree">${esc(why)}</span>${extra||''}${ask}`}; }
   function gradeBox(o){ const G=myGrade(o); if(!G) return recBox(o); const nm=k=>(ISSUES.find(i=>i.k===k)||{n:k}).n;
     const RR=G.rows.slice().sort((a,b)=>(b.has?1:0)-(a.has?1:0)); const ic=RR.slice(0,6).map(r=>`<span class="wh-ii ${r.has?(r.ok?'ok':'no'):'na'}" title="${esc(nm(r.k))}: ${r.has?(r.ok?'agrees with you':'disagrees with you'):'no vote on record'}">${r.has?(r.ok?'✓':'✗'):'–'} ${esc(nm(r.k))}</span>`).join('')+(RR.length>6?`<span class="wh-ii na">+${RR.length-6} more</span>`:'');
     if(G.none) return recBox(o,`<span class="wh-why">${ic}</span><span class="wh-agree">Not enough votes on your issues for a personal grade</span>`);
@@ -3779,9 +3804,9 @@ const HOME=(()=>{
     let big=''; try{ const c=(typeof CITIES!=='undefined'?CITIES:[]).find(x=>cs.includes(x.city+'|'+x.st)); if(c) big=c.city+'|'+c.st; }catch(_){ }
     const k=cs.includes(CITYK)?CITYK:(big||cs[0]), R=LR[k]||{}, M=(MY||{})[k];
     const opts=cs.map(c=>`<option value="${esc(c)}"${c===k?' selected':''}>${esc(c.split('|')[0])}</option>`).join('');
-    const mc=M?`<div class="wh-rep wh-loc">${M.status==='graded'&&M.grade?`<span class="wh-my gov" style="--gc:${GC[M.grade]||'#8a94a3'}">${esc(M.grade)}</span>`:'<span class="wh-grade none">?</span>'}<span class="wh-avw"><span class="av">${avIn({name:M.name},80)}</span></span><b>${esc(M.name)}</b><em>Mayor · ${esc(M.city)}</em><span class="wh-miss">${M.status==='graded'?'Said vs. Done score '+esc(String(M.pct))+'/100':'Said vs. Done grade coming'}</span></div>`:'';
+    const mc=M?`<div class="wh-rep wh-loc">${M.status==='graded'&&M.grade?`<span class="wh-my gov" style="--gc:${GC[M.grade]||'#8a94a3'}">${esc(M.grade)}</span>`:'<span class="wh-grade none">?</span>'}<span class="wh-avw"><span class="av">${avIn({name:M.name},80)}</span></span><b>${esc(M.name)}</b><em>Mayor · ${esc(M.city)}</em><span class="wh-miss">${M.status==='graded'?'Said vs. Done '+esc(String(M.pct))+' · shows up, lawmaking, who funds them: not checked yet':'Grade coming · same 4 checks as every official'}</span></div>`:'';
     const li=x=>`<li>${/^https:/.test(x.u||'')?`<a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.n)}</a>`:esc(x.n)}${x.s?` <span>· ${esc(x.s)}</span>`:''}${x.r?` <span>· ${esc(x.r)}</span>`:''}</li>`;
-    const grp=(t,a)=>a&&a.length?`<div class="wh-rep wh-loc"><b>${esc(t)}</b><ul class="wh-ll">${a.map(li).join('')}</ul><span class="wh-miss">Grades coming</span></div>`:'';
+    const grp=(t,a)=>a&&a.length?`<div class="wh-rep wh-loc"><b>${esc(t)}</b><ul class="wh-ll">${a.map(li).join('')}</ul><span class="wh-miss">Grades coming · same 4 checks as every official</span></div>`:'';
     const C=R.county||{};
     return `<div class="wh-lochead"><h2>City &amp; county</h2><label class="wh-pick"><span>Your city</span><select data-city>${opts}</select></label></div><div class="wh-reps">${mc}${grp('City council',R.council)}${grp(C.name||'County board',C.board)}</div>`; }
   function render(){ const P=ME.P, reps=myReps(), f=fan(), r=f.r;
@@ -3790,7 +3815,7 @@ const HOME=(()=>{
       :`<button type="button" class="wh-rep wh-find" data-act="setup"><span class="wh-plus">+</span><b>Find your reps</b><em>Enter your ZIP · 10 seconds</em></button>`;
     const V=SCOPE==='state'?stateHTML():SCOPE==='national'?natHTML():null;
     H.innerHTML=`${scopeBar()}<div class="wh-hello"><h1>${V?esc(V.t):reps.length?'Your reps':'See who represents you'}</h1>${!V&&P.zip?`<button type="button" class="wh-zip" data-act="setup">${esc(P.zip)} · change</button>`:''}${V?V.bar:''}</div>
-      <div class="wh-reps">${V?V.cards:repHTML+(reps.length?govHTML():'')}</div>${V?'':localExtra()}${(V?V.n:reps.length)?`<p class="wh-key">${Object.keys(ME.stance).length?'<b>Your grade</b> = how often their votes match your For/Against picks · <b>Record grade</b> = shows up to vote + lawmaking + funding (who pays them, and if the money lines up with their committee work; <a href="about.html#funding">how</a>) (until you have a personal grade) · ':'<button type="button" class="wh-sharp" data-act="sharpen">Get your personal grades →</button> · <b>Record grade</b> = shows up to vote + lawmaking + funding (who pays them, and if the money lines up with their committee work; <a href="about.html#funding">how</a>) · '}<b>Governor A–F</b> = promises kept (Said vs. Done) · <b>Above / Meets / Below</b> = lawmaking (Center for Effective Lawmaking)</p>`:''}
+      <div class="wh-reps">${V?V.cards:repHTML+(reps.length?govHTML():'')}</div>${V?'':localExtra()}${(V?V.n:reps.length)?`<p class="wh-key">${Object.keys(ME.stance).length?'<b>Your grade</b> = how often their votes match your For/Against picks · <b>Grade</b> (until you have a personal grade) = ':'<button type="button" class="wh-sharp" data-act="sharpen">Get your personal grades →</button> · <b>Grade</b> = '}the same 4 checks for every official, Congress to city council: Said vs. Done, shows up, lawmaking and who funds them (<a href="about.html#grades">how</a>) · <b>Above / Meets / Below</b> = lawmaking (Center for Effective Lawmaking)</p>`:''}
       <button type="button" class="wh-quiz" data-act="sharpen"><b>${Object.values(answers).some(v=>v!=null)?'Update your views':'Where do you stand?'}</b><em>10 quick questions · see who matches you · saved as you go</em><span aria-hidden="true">›</span></button>
       <button type="button" class="wh-live" data-act="tally"><div class="wh-lh"><span class="wh-dot"></span>Live · Tally<span class="wh-open">Open ›</span></div>${f.svg}<div class="wh-score"><b>${f.Y}</b><i>–</i><b>${f.N}</b></div><div class="wh-bill">${r?esc((r.bill?r.bill+' · ':'')+r.res):'Latest House vote'}</div></button>
       <div class="wh-tiles">
@@ -3825,7 +3850,7 @@ const HOME=(()=>{
   function gradeOf(o){ const P=myGrade(o); const nm=k=>(ISSUES.find(i=>i.k===k)||{n:k}).n;
     const chips=P?P.rows.map(r=>`<i class="${r.has?(r.ok?'ok':'no'):'na'}">${r.has?(r.ok?'✓':'✗'):'–'} ${esc(nm(r.k))}</i>`).join(''):'';
     if(P&&!P.none) return {g:P.g,c:GC[P.g],k:'Your grade',why:`Agrees with you ${P.n} of ${P.of}`,chips};
-    const R=recGrade(o); return R?{g:R.g,c:GC[R.g],k:'Record grade',why:P&&P.none?'Attendance + lawmaking (too few votes on your issues)':'Attendance + lawmaking',chips}:null; }
+    const R=recGrade(o); return R?{g:R.g,c:GC[R.g],k:'Where You Stand grade',why:(P&&P.none?'Too few votes on your issues · ':'')+WYS_ONE.line(R.one),chips}:null; }
   document.addEventListener('click',e=>{ if(e.target.closest('.cm-gme')){ e.preventDefault(); e.stopPropagation(); go('sharpen'); } },true);
   document.addEventListener('wys:profile',()=>{ try{ if(st.sel) select(st.sel); }catch(e){} });
   return {render,go,gradeOf};
@@ -5129,7 +5154,7 @@ var VT={ok:'✓ Verified',mt:'Matched: 2 sources',chk:'Being checked',no:'Not ch
      test version). Each rides at the front of the ticker with their grade; a tap opens their card. The administration stays free. */
   function repTick(){ if(!member()) return []; if(!RM) loadReps(); var out=[]; repsF().forEach(function(k){ var o=repO(k); if(!o) return; var g=repG(o); var p=((RM&&RM.m)||{})[k]||[]; var x=p[0];
       out.push({rep:1,kind:'Your rep',g:g,gl:g?'':'Grade coming',gt:' '+o.name+'\'s Where You Stand grade',t:o.name+(x?': '+x.t.slice(0,140):' · '+(o.office||'')),d:x?x.d:'',src:x?x.src:'',side:x?'said':'',v:x?'no':'',
-        full:o.name+', '+(o.office||'')+'. '+(g?'Grade '+g+(repPct(o)!=null?' ('+repPct(o)+' of 100)':'')+' on attendance, lawmaking and funding.':'Grade coming.')+(x?' Latest official post (Said, not checked yet, never graded): '+x.t:''),
+        full:o.name+', '+(o.office||'')+'. '+(g?'Grade '+g+(repPct(o)!=null?' ('+repPct(o)+' of 100)':'')+' on the same 4 checks as every official (Said vs. Done not checked yet for Congress).':'Grade coming.')+(x?' Latest official post (Said, not checked yet, never graded): '+x.t:''),
         links:(x&&ok(x.u)?[['Official post',x.u]]:[])}); }); return out; }
   document.addEventListener('wys:profile',function(){ try{ barRender(); }catch(_){} });
   function repAlerts(){ if(!member()||!RM) return []; var out=[]; repsF().forEach(function(k){ var o=repO(k); if(!o) return; ((RM.m||{})[k]||[]).forEach(function(it){ var live=(it.ev||[]).length;
