@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-17T15:06:00Z",
+ "checked": "2026-12-17T16:07:13Z",
  "counts": {
-  "working": 12,
+  "working": 11,
   "blocked": 4,
-  "not reachable": 11
+  "not reachable": 12
  },
  "sources": [
   {
@@ -116,12 +116,13 @@
    "kind": "said",
    "u": "https://www.dni.gov/",
    "who": "clayton",
-   "status": "working",
-   "why": "441 items (feed the homepage lists)",
-   "feed": "https://www.odni.gov/feed/",
+   "status": "not reachable",
+   "why": "HTTP 200, no feed items",
+   "feed": "",
    "tried": [
     "https://www.dni.gov/index.php/newsroom/press-releases?format=feed&type=rss",
-    "https://www.odni.gov/feed/"
+    "https://www.odni.gov/feed/",
+    "https://www.odni.gov/comments/feed/"
    ]
   },
   {

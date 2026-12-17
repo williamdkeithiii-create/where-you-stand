@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:06:00Z",
+ "updated": "2026-12-17T16:07:13Z",
  "president": "donald-trump",
  "feeds": {
   "Federal Register": "ok",
@@ -11,6 +11,33 @@
   "World leaders at summits": "ok"
  },
  "items": [
+  {
+   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-calls-on-congress-to-pass-the-epstein-victims-bill-of-rights/",
+   "kind": "Statement",
+   "n": "",
+   "t": "President Trump Calls on Congress to Pass The Epstein Victims Bill of Rights",
+   "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-calls-on-congress-to-pass-the-epstein-victims-bill-of-rights/",
+   "side": "said",
+   "d": "2026-12-17T16:02:05Z",
+   "src": "The White House",
+   "note": "",
+   "feed": "Bills, summits and agreements"
+  },
+  {
+   "id": "st:https://news.va.gov/151856/genetic-testing-helps-personalize-medications/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Genetic testing helps VA personalize medications",
+   "u": "https://news.va.gov/151856/genetic-testing-helps-personalize-medications/",
+   "d": "2026-12-17T15:30:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
+   ],
+   "feed": "Department statements"
+  },
   {
    "id": "st:https://news.va.gov/151746/brothers-unite-for-emergency-preparedness/",
    "kind": "Statement",
@@ -1188,21 +1215,6 @@
    "side": "said",
    "who": [
     "greer"
-   ],
-   "feed": "Department statements"
-  },
-  {
-   "id": "st:https://news.va.gov/151785/hiring-veterans-jobs-week-dec-14-2026/",
-   "kind": "Statement",
-   "n": "",
-   "t": "Hiring Veterans: Jobs of the week for Dec. 14, 2026",
-   "u": "https://news.va.gov/151785/hiring-veterans-jobs-week-dec-14-2026/",
-   "d": "2026-12-14T14:30:00Z",
-   "src": "Secretary of Veterans Affairs (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "collins"
    ],
    "feed": "Department statements"
   },
@@ -3244,18 +3256,6 @@
    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-honors-the-spirit-of-blair-house-and-the-enduring-pursuit-of-world-peace/",
    "side": "said",
    "d": "2026-12-03T00:08:18Z",
-   "src": "The White House",
-   "note": "",
-   "feed": "Bills, summits and agreements"
-  },
-  {
-   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-todays-acts-of-generosity-can-inspire-tomorrows-innovators/",
-   "kind": "Statement",
-   "n": "",
-   "t": "First Lady Melania Trump: Today’s Acts of Generosity Can Inspire Tomorrow’s Innovators",
-   "u": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-todays-acts-of-generosity-can-inspire-tomorrows-innovators/",
-   "side": "said",
-   "d": "2026-12-02T17:15:43Z",
    "src": "The White House",
    "note": "",
    "feed": "Bills, summits and agreements"
