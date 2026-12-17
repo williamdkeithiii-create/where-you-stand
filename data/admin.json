@@ -5010,6 +5010,424 @@
      "agree": true
     }
    ]
+  },
+  {
+   "id": "jeffries-cbs-2026-11-22",
+   "official": "Hakeem Jeffries",
+   "role": "U.S. Representative, New York",
+   "outlet": "CBS News",
+   "show": "Face the Nation",
+   "date": "2026-11-22",
+   "transcript_url": "https://www.cbsnews.com/news/full-transcript-of-face-the-nation-with-margaret-brennan-nov-22-2026/",
+   "video_url": "https://www.cbsnews.com/video/112226-face-the-nation/",
+   "skipped_count": 24,
+   "skipped": [
+    "work incredibly hard to deliver on our promises: general goal",
+    "drive down the high cost of living ... life is way too expensive: general goal and opinion",
+    "people ... can't thrive, and they can barely survive: opinion",
+    "reckless and costly war of choice: opinion (the plan to end the war is graded as statement 1)",
+    "deal with the Trump tariffs: goal that names no action",
+    "committed to delivering ... bold, dramatic, and meaningful change: general goal",
+    "That's unacceptable: opinion",
+    "Reversing the Medicaid cuts will help out people: prediction",
+    "three areas that we need to work on ... broken health care system ... broken immigration system: opinion and general goals",
+    "unprecedented corruption: opinion",
+    "no one is going to get a pass: general goal",
+    "there's a cost to corruption that adversely impacts everyday Americans: opinion and cause",
+    "clean up the mess in Washington: general goal",
+    "In my view, we should lower the age of Medicare eligibility ... expand coverage: opinion on what should be done, not a promise",
+    "strong support amongst Democrats in the House and the Senate: 'strong' is unmeasurable",
+    "how angry the American people will be: prediction about others",
+    "how to pay for it: question not answered with a specific",
+    "The economy is broken ... Life is not working: opinion",
+    "The only commitments that I have made: private talks, no public record",
+    "we have plans to make sure that we aggressively engage: general goal",
+    "open-door policy and talk to everyone: general goal",
+    "hold the crooks accountable: general goal and opinion",
+    "We haven't ruled anything in, and we haven't ruled anything out: declined to answer on impeachment",
+    "investigations ... going to follow the facts: expectation about others"
+   ],
+   "status": "published",
+   "checked": "2026-12-17",
+   "statements": [
+    {
+     "n": 1,
+     "kind": "promise",
+     "quote": "We need to end this reckless and costly war of choice in Iran",
+     "rating": "Not testable yet",
+     "why": "He listed this among things Democrats plan to do very early in the new Congress, which begins Jan. 3, 2027; opinion words are not graded.",
+     "sources": [
+      {
+       "t": "National Archives, 20th Amendment",
+       "u": "https://www.archives.gov/founding-docs/amendments-11-27",
+       "d": "1933-01-23"
+      }
+     ],
+     "second": "Not testable yet",
+     "agree": true
+    },
+    {
+     "n": 2,
+     "kind": "claim",
+     "quote": "that has skyrocketed gas prices, food prices, and diesel prices",
+     "rating": "Partly matches",
+     "why": "From Feb. 23, five days before the war began, to Nov. 16, 2026, gasoline rose from $2.94 to $3.81 a gallon and diesel from $3.81 to $5.94, but food prices rose only 1.6% from February to October. The cause is not graded.",
+     "sources": [
+      {
+       "t": "FRED copy of EIA weekly U.S. retail gasoline and diesel prices",
+       "u": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GASREGW,GASDESW&cosd=2026-01-01&coed=2026-11-23",
+       "d": "2026-11-16"
+      },
+      {
+       "t": "FRED copy of BLS Consumer Price Index, food (CPIUFDSL)",
+       "u": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIUFDSL,CPIAUCSL&cosd=2025-10-01",
+       "d": "2026-11-10"
+      },
+      {
+       "t": "CRS Report R48887, U.S. Conflict with Iran",
+       "u": "https://www.congress.gov/crs_external_products/R/PDF/R48887/R48887.2.pdf",
+       "d": "2026-03-26"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 3,
+     "kind": "promise",
+     "quote": "We need to reverse the Medicaid cuts.",
+     "rating": "Not testable yet",
+     "why": "He listed this among things Democrats plan to do very early in the new Congress, which begins Jan. 3, 2027.",
+     "sources": [
+      {
+       "t": "National Archives, 20th Amendment",
+       "u": "https://www.archives.gov/founding-docs/amendments-11-27",
+       "d": "1933-01-23"
+      }
+     ],
+     "second": "Not testable yet",
+     "agree": true
+    },
+    {
+     "n": 4,
+     "kind": "promise",
+     "quote": "We need to restore SNAP benefits.",
+     "rating": "Not testable yet",
+     "why": "He listed this among things Democrats plan to do very early in the new Congress, which begins Jan. 3, 2027.",
+     "sources": [
+      {
+       "t": "National Archives, 20th Amendment",
+       "u": "https://www.archives.gov/founding-docs/amendments-11-27",
+       "d": "1933-01-23"
+      }
+     ],
+     "second": "Not testable yet",
+     "agree": true
+    },
+    {
+     "n": 5,
+     "kind": "claim",
+     "quote": "the Trump tariffs, which have also increased costs on everyday Americans by thousands of dollars per year",
+     "rating": "Partly matches",
+     "why": "The Joint Economic Committee's Democratic staff put the cost at $1,745 per household for the first year and projected $2,511 for 2026 if January collections held; Treasury data show monthly collections have since been lower.",
+     "sources": [
+      {
+       "t": "Joint Economic Committee Minority, tariff costs for families fact sheet",
+       "u": "https://www.jec.senate.gov/public/_cache/files/4836e257-91a5-426b-95bb-3e575a855f5b/jec-fact-sheet-on-cost-of-tariffs-for-families-2026.pdf",
+       "d": "2026-03-11"
+      },
+      {
+       "t": "Treasury Monthly Treasury Statement, customs duties, Fiscal Data",
+       "u": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/mts/mts_table_4?filter=classification_desc:eq:Customs%20Duties,record_date:gte:2025-09-30&fields=record_date,classification_desc,current_month_gross_rcpt_amt,current_month_refund_amt,current_month_net_rcpt_amt,current_fytd_net_rcpt_amt&page%5Bsize%5D=50",
+       "d": "2026-10-31"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 6,
+     "kind": "promise",
+     "quote": "we need to extend the Affordable Care Act tax credits",
+     "rating": "Not testable yet",
+     "why": "He listed this among things Democrats plan to do very early in the new Congress, which begins Jan. 3, 2027.",
+     "sources": [
+      {
+       "t": "National Archives, 20th Amendment",
+       "u": "https://www.archives.gov/founding-docs/amendments-11-27",
+       "d": "1933-01-23"
+      }
+     ],
+     "second": "Not testable yet",
+     "agree": true
+    },
+    {
+     "n": 7,
+     "kind": "claim",
+     "quote": "When we moved earlier this year to extend the Affordable Care Act tax credits, that was bipartisan in the House of Representatives",
+     "rating": "Matches the record",
+     "why": "The House passed H.R. 1834 on Jan. 8, 2026, by 230 to 196, with 213 Democrats and 17 Republicans voting yes.",
+     "sources": [
+      {
+       "t": "House Clerk, Roll Call 11, H.R. 1834",
+       "u": "https://clerk.house.gov/Votes/202611",
+       "d": "2026-01-08"
+      },
+      {
+       "t": "H.R. 1834, text as passed by the House (Section 1, extension of enhanced premium tax credit)",
+       "u": "https://www.govinfo.gov/content/pkg/BILLS-119hr1834eh/html/BILLS-119hr1834eh.htm",
+       "d": "2026-01-08"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 8,
+     "kind": "claim",
+     "quote": "tens of millions of people in this country, hardworking, working-class, middle-class folks, those who aspire to be part of the middle class, have experienced dramatically increased health insurance premiums",
+     "rating": "Partly matches",
+     "why": "CMS reports the average marketplace premium after tax credits rose from $113 to $178 a month in 2026 among 23.1 million plan selections, but 29% of HealthCare.gov selections had a $0 premium and no official count shows how many people paid more. 'Dramatically' is not graded.",
+     "sources": [
+      {
+       "t": "CMS, Health Insurance Exchanges 2026 Open Enrollment Report",
+       "u": "https://www.cms.gov/files/document/health-insurance-exchanges-2026-open-enrollment-report.pdf",
+       "d": "2026-03-27"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 9,
+     "kind": "claim",
+     "quote": "in some cases, more than $1,000 per month",
+     "rating": "Matches the record",
+     "why": "A Congressional Research Service example shows a family benchmark premium in Monroe County, Fla., up $1,104 a month before tax credits, and KFF calculates increases of more than $1,800 a month for some 60-year-olds in Wyoming and West Virginia.",
+     "sources": [
+      {
+       "t": "CRS Report R48290, Enhanced Premium Tax Credit and 2026 Exchange Premiums",
+       "u": "https://www.congress.gov/crs_external_products/R/PDF/R48290/R48290.7.pdf",
+       "d": "2025-12-10"
+      },
+      {
+       "t": "KFF, How Will the Loss of Enhanced Premium Tax Credits Affect Older Adults?",
+       "u": "https://www.kff.org/affordable-care-act/how-will-the-loss-of-enhanced-premium-tax-credits-affect-older-adults/",
+       "d": "2026-02-26"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 10,
+     "kind": "promise",
+     "quote": "very early on in the new Congress, House Democrats are going to move to ban members of Congress from trading stock",
+     "rating": "Not testable yet",
+     "why": "The new Congress begins Jan. 3, 2027.",
+     "sources": [
+      {
+       "t": "National Archives, 20th Amendment",
+       "u": "https://www.archives.gov/founding-docs/amendments-11-27",
+       "d": "1933-01-23"
+      }
+     ],
+     "second": "Not testable yet",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "vanhollen-cbs-2026-11-29",
+   "official": "Chris Van Hollen",
+   "role": "U.S. Senator, Maryland",
+   "outlet": "CBS News",
+   "show": "Face the Nation",
+   "date": "2026-11-29",
+   "transcript_url": "https://www.cbsnews.com/news/chris-van-hollen-maryland-democrat-face-the-nation-transcript-11-29-2026/",
+   "video_url": "https://www.cbsnews.com/video/112926-face-the-nation/",
+   "skipped_count": 0,
+   "status": "held",
+   "held_reason": "10 statements are rated and both reviewers agree on all of them. Three more, listed under pending, still need grading: the Federal Election Commission records search on campaign contributions hit its hourly limit before it was finished, and the tariff-price and prescription drug price claims still need official price figures. The skipped list still has to be written.",
+   "pending": [
+    "You've got other contributions made to campaigns",
+    "He has tariffs that are pushing up prices",
+    "if he really wants to work on reducing the price of prescription drugs, like he says he is but isn't"
+   ],
+   "checked": "2026-12-17",
+   "statements": [
+    {
+     "n": 1,
+     "kind": "claim",
+     "quote": "You've got Jensen Huang and Nvidia, who have contributed $25 million to the Trump gold ballroom.",
+     "rating": "Matches the record",
+     "why": "Huang told House investigators that Nvidia's board approved a $25 million donation to the White House ballroom project; a Senate letter citing company records dates the payments to fall 2025.",
+     "sources": [
+      {
+       "t": "House Foreign Affairs and China Select Committees, transcribed interview of Jensen Huang",
+       "u": "https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/12/HFAC-SCC-HUANG-TI-TRANSCRIPT_Redacted.pdf_6029.pdf",
+       "d": "2026-12-01"
+      },
+      {
+       "t": "Sen. Blumenthal letter to Jensen Huang on records obtained by the Permanent Subcommittee on Investigations",
+       "u": "https://www.blumenthal.senate.gov/imo/media/doc/2026-12-07_letter_from_senator_blumenthal_to_jensen_huang.pdf",
+       "d": "2026-12-07"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 2,
+     "kind": "claim",
+     "quote": "this apparent spy, and who's smuggling chips to China",
+     "rating": "Can't be checked yet",
+     "why": "The Justice Department says a criminal investigation of Alice Huang's company, Megaspeed, is under way; no official finding on smuggling or spying had been made public.",
+     "sources": [
+      {
+       "t": "Joint Statement from Department of Commerce and Department of Justice on Megaspeed Investigation",
+       "u": "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
+       "d": "2026-11-17"
+      }
+     ],
+     "second": "Can't be checked yet",
+     "agree": true
+    },
+    {
+     "n": 3,
+     "kind": "claim",
+     "quote": "already pushing the administration to reduce the export controls",
+     "rating": "Matches the record",
+     "why": "Huang told House investigators he had conversations with the administration about licensing H20 and H200 chip sales to China and expressed his views on chip policy when given the opportunity.",
+     "sources": [
+      {
+       "t": "House Foreign Affairs and China Select Committees, transcribed interview of Jensen Huang",
+       "u": "https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/12/HFAC-SCC-HUANG-TI-TRANSCRIPT_Redacted.pdf_6029.pdf",
+       "d": "2026-12-01"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 4,
+     "kind": "promise",
+     "quote": "there will be hearings",
+     "rating": "Not testable yet",
+     "why": "Democrats take control of Senate committees when the new Congress begins Jan. 3, 2027.",
+     "sources": [
+      {
+       "t": "National Archives, 20th Amendment",
+       "u": "https://www.archives.gov/founding-docs/amendments-11-27",
+       "d": "1933-01-23"
+      }
+     ],
+     "second": "Not testable yet",
+     "agree": true
+    },
+    {
+     "n": 5,
+     "kind": "claim",
+     "quote": "we're now back in the majority. We were obviously in the minority for the last couple years.",
+     "rating": "Matches the record",
+     "why": "A senator's post-election statement says the November 2026 results delivered Democrats the Senate majority; control formally begins Jan. 3, 2027. Democrats have been in the minority since January 2025.",
+     "sources": [
+      {
+       "t": "Sen. Welch statement on the midterm results",
+       "u": "https://www.welch.senate.gov/welch-statement-on-senate-and-house-democrats-victory-in-the-midterms/"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 6,
+     "kind": "claim",
+     "quote": "their tax cuts for billionaires while cutting health care for other people",
+     "rating": "Matches the record",
+     "why": "CBO estimates Public Law 119-21 lowers spending on Medicaid and food aid and leaves middle- and upper-income households with more resources and lower-income households with fewer. CBO does not single out billionaires.",
+     "sources": [
+      {
+       "t": "CBO, Distributional Effects of Public Law 119-21",
+       "u": "https://www.cbo.gov/publication/61367",
+       "d": "2025-08-11"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 7,
+     "kind": "claim",
+     "quote": "it's the next 631 days",
+     "rating": "Matches the record",
+     "why": "The new Congress runs from Jan. 3, 2027 to Jan. 3, 2029, which is 731 days, or 631 after the first 100.",
+     "sources": [
+      {
+       "t": "National Archives, 20th Amendment",
+       "u": "https://www.archives.gov/founding-docs/amendments-11-27",
+       "d": "1933-01-23"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 8,
+     "kind": "claim",
+     "quote": "the filibuster allows 41 senators to block the will of the majority",
+     "rating": "Matches the record",
+     "why": "Senate rules require 60 of 100 senators to end debate on a bill, so 41 senators can prevent it.",
+     "sources": [
+      {
+       "t": "U.S. Senate, About Filibusters and Cloture",
+       "u": "https://www.senate.gov/about/powers-procedures/filibusters-cloture.htm"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 9,
+     "kind": "claim",
+     "quote": "this is a guy who said he was going to focus day one on bringing down prices",
+     "rating": "Matches the record",
+     "why": "On Aug. 17, 2024, Trump said, \"Starting the day I take the Oath of Office, I will rapidly drive prices down.\"",
+     "sources": [
+      {
+       "t": "Trump remarks at campaign rally in Wilkes-Barre, Pa. (American Presidency Project)",
+       "u": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-wilkes-barre-pennsylvania",
+       "d": "2024-08-17"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 10,
+     "kind": "claim",
+     "quote": "He got us in a war he said he wouldn't get into.",
+     "rating": "Matches the record",
+     "why": "Trump said on Nov. 6, 2024, \"I'm not going to start a war. I'm going to stop wars\"; U.S. and Israeli strikes on Iran began Feb. 28, 2026.",
+     "sources": [
+      {
+       "t": "Trump remarks accepting election, Palm Beach, Fla. (American Presidency Project)",
+       "u": "https://www.presidency.ucsb.edu/documents/remarks-accepting-election-the-47th-president-the-united-states-palm-beach-florida",
+       "d": "2024-11-06"
+      },
+      {
+       "t": "CRS Report R48887, U.S. Conflict with Iran",
+       "u": "https://www.congress.gov/crs_external_products/R/PDF/R48887/R48887.2.pdf",
+       "d": "2026-03-26"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    }
+   ]
   }
  ],
  "roster": [
