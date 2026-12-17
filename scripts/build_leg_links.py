@@ -42,6 +42,9 @@ def apply_roster_changes(legn, legp):
         names = [x.strip() for x in legn.get(key, '').split(';') if x.strip()]
         if new in names:
             already += 1
+        elif not old and not names:
+            legn[key] = new
+            applied += 1
         elif old in names:
             names[names.index(old)] = new
             legn[key] = ';'.join(names)
