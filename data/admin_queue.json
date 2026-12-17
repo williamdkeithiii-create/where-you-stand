@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:29:50Z",
+ "updated": "2026-12-17T19:11:32Z",
  "people": 659,
  "feeds": {
   "https://www.cbsnews.com/latest/rss/face-the-nation": "ok",
@@ -10,6 +10,34 @@
   "https://www.whitehouse.gov/releases/feed/": "ok"
  },
  "items": [
+  {
+   "id": "iv:https://www.cbsnews.com/news/blanche-says-justice-department-will-challenge-new-epstein-files-bill-in-court/",
+   "t": "Blanche says DOJ will challenge new Epstein files law in court",
+   "u": "https://www.cbsnews.com/news/blanche-says-justice-department-will-challenge-new-epstein-files-bill-in-court/",
+   "d": "2026-12-17T19:02:30Z",
+   "outlet": "CBS News",
+   "who": [
+    "Todd Blanche"
+   ],
+   "office": [
+    "Attorney General"
+   ],
+   "status": "to be checked"
+  },
+  {
+   "id": "iv:https://www.nbcnews.com/video/warren-says-lutnick-seems-incredibly-ignorant-about-his-agency-s-responsibilities-275460677573",
+   "t": "Warren says Lutnick seems 'incredibly ignorant' about his agency's responsibilities",
+   "u": "https://www.nbcnews.com/video/warren-says-lutnick-seems-incredibly-ignorant-about-his-agency-s-responsibilities-275460677573",
+   "d": "2026-12-17T18:45:32Z",
+   "outlet": "NBC News",
+   "who": [
+    "Howard Lutnick"
+   ],
+   "office": [
+    "Secretary of Commerce"
+   ],
+   "status": "to be checked"
+  },
   {
    "id": "iv:https://www.nbcnews.com/business/corporations/lutnick-says-alice-huang-indictment-coming-soon-charges-not-appear-imm-rcna615186",
    "t": "Lutnick says Alice Huang indictment coming ‘very soon’ but charges do not appear imminent",
