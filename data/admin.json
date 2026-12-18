@@ -6308,7 +6308,7 @@
    "show": "PBS NewsHour",
    "date": "2026-12-10",
    "transcript_url": "https://www.pbs.org/newshour/show/congressman-criticizes-trump-administrations-oversight-of-huang-and-nvidia",
-   "video_url": "https://www.pbs.org/newshour/show/congressman-criticizes-trump-administrations-oversight-of-huang-and-nvidia",
+   "video_url": "https://www.youtube.com/watch?v=1SQhIc7Oj_4",
    "skipped_count": 20,
    "skipped": [
     "he wasn't as candid as I would like: opinion",
@@ -6332,9 +6332,8 @@
     "We would never export nuclear submarines or aircraft carriers to the People's Republic: opinion",
     "We should not do that with regard to high-end semiconductor chips either: opinion"
    ],
-   "status": "held",
-   "checked": "2026-12-17",
-   "held_reason": "All 16 statements are rated and both reviewers agree. On Dec. 17 the words of statements 4, 10, 13, 14, 15 and 16 were confirmed on PBS's video captions, the statement order and skipped list were read against PBS's page, and the U.S.-China Commission's 2026 report was checked for statement 16. One thing is left: statement 11 needs NBC's Dec. 6, 2026 interview with Attorney General Blanche searched for the words, and NBC does not allow automated reading.",
+   "status": "published",
+   "checked": "2026-12-18",
    "statements": [
     {
      "n": 1,
@@ -6533,7 +6532,7 @@
      "kind": "claim",
      "quote": "is the investigation continuing into Jensen Huang, he says, what investigation?",
      "rating": "No record found",
-     "why": "No record was found of Attorney General Blanche giving that answer. On Dec. 6, 2026 he told CBS he would not talk about investigations and told ABC that investigations into companies are ongoing.",
+     "why": "No record was found of Attorney General Blanche giving that answer in his Dec. 6, 2026 interviews with ABC, CBS or NBC; he said investigations into companies are ongoing and declined to discuss details.",
      "sources": [
       {
        "t": "ABC News transcript, This Week, Dec. 6, 2026",
@@ -6544,12 +6543,17 @@
        "t": "CBS News transcript, Face the Nation, Dec. 6, 2026 (posted by Yahoo News)",
        "u": "https://www.yahoo.com/news/politics/articles/transcript-attorney-general-todd-blanche-160748734.html",
        "d": "2026-12-06"
+      },
+      {
+       "t": "NBC News: Todd Blanche full interview, Meet the Press (video captions)",
+       "u": "https://www.youtube.com/watch?v=bJ31Kufpykw",
+       "d": "2026-12-06"
       }
      ],
      "second": "No record found",
      "agree": true,
      "searched": [
-      "Blanche interview transcripts of Dec. 6, 2026, ABC News and CBS News",
+      "Blanche interviews of Dec. 6, 2026 on ABC News, CBS News and NBC News",
       "web search for the quoted words"
      ]
     },
@@ -6657,7 +6661,7 @@
    "show": "PBS NewsHour",
    "date": "2026-12-09",
    "transcript_url": "https://www.pbs.org/newshour/show/gop-sen-capito-on-shutdown-talks-and-benefits-of-permitting-reform",
-   "video_url": "https://www.pbs.org/newshour/show/gop-sen-capito-on-shutdown-talks-and-benefits-of-permitting-reform",
+   "video_url": "https://www.youtube.com/watch?v=W81Hv5WZVQg",
    "skipped_count": 22,
    "skipped": [
     "I don't think that we're going to head towards the shutdown: prediction",
@@ -6675,7 +6679,7 @@
     "this matters a lot to regular Americans: opinion",
     "we believe 100,000 jobs could be created: prediction",
     "this bill will help enable that: prediction",
-    "None of the standards have been lowered here: repeat of statement 8",
+    "None of the standards have been lowered here: repeat of statement 7",
     "it's not an energy industry-aimed bill: opinion",
     "it's a very protective bill: opinion",
     "we had the support of so many groups: unmeasurable",
@@ -6685,7 +6689,7 @@
    ],
    "status": "held",
    "checked": "2026-12-17",
-   "held_reason": "12 statements are rated and the two reviewers agree on 11. They differ on statement 5 ($2 trillion): no record found or partly matches. Statements 5 and 8 need their words confirmed on PBS's video. Statement 7: the law's text should be searched for space, manufacturing and housing. Statement 8: part of the law, including its wildfire emissions section, has not been read, so clean air is not settled. Statement order and the skipped list also need a read against PBS's page.",
+   "held_reason": "All 12 statements are rated and both reviewers agree; statement 5 was settled by a third review. The quotes were confirmed on Dec. 17 on PBS's video captions and the order was corrected. Still to do: two lines need ratings, \"here are deadlines that the agencies have to meet\" and \"The unions were big on this, the laborers, the building and construction.\" Statement 6: the law does not name space as a sector and mentions manufacturing and housing only in passing, so the rating should be looked at again. Statement 7: the law's wildfire emissions section amends the Clean Air Act and needs to be read.",
    "statements": [
     {
      "n": 1,
@@ -6766,7 +6770,7 @@
      "kind": "claim",
      "quote": "There's estimates that there's $2 trillion that have been sitting on the sidelines waiting to be deployed.",
      "rating": "No record found",
-     "why": "No official estimate of $2 trillion in waiting investment was found; a 2025 McKinsey report put capital tied up in federal permitting at $1.1 trillion to $1.5 trillion.",
+     "why": "No published estimate of about $2 trillion in waiting investment was found; a 2025 McKinsey report put capital tied up in federal permitting at $1.1 trillion to $1.5 trillion.",
      "sources": [
       {
        "t": "McKinsey: Unlocking US federal permitting",
@@ -6779,33 +6783,17 @@
        "d": "2026-10-28"
       }
      ],
-     "second": "Partly matches",
-     "agree": false,
+     "second": "No record found",
+     "agree": true,
      "searched": [
       "White House Council of Economic Advisers paper, Oct. 28, 2026",
       "Senate EPW Committee release on the bill, Sept. 30, 2026",
-      "web search for the $2 trillion figure"
-     ],
-     "video_checked": false
+      "web search for the $2 trillion figure",
+      "Sen. Capito's own statements on permitting, by web search"
+     ]
     },
     {
      "n": 6,
-     "kind": "claim",
-     "quote": "Here are a judicial window of being able to sue that's much shorter than it has been.",
-     "rating": "Matches the record",
-     "why": "The law sets 150-day limits for several kinds of permit lawsuits, including a cut from two years for projects in the federal fast-track program.",
-     "sources": [
-      {
-       "t": "H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026, as enrolled",
-       "u": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
-       "d": "2026"
-      }
-     ],
-     "second": "Matches the record",
-     "agree": true
-    },
-    {
-     "n": 7,
      "kind": "claim",
      "quote": "It's transportation, communications, space, manufacturing, housing.",
      "rating": "Matches the record",
@@ -6821,7 +6809,7 @@
      "agree": true
     },
     {
-     "n": 8,
+     "n": 7,
      "kind": "claim",
      "quote": "we did not loosen any standards, whether it was clean water, clean air, historic preservation, fish and wildlife",
      "rating": "Partly matches",
@@ -6835,7 +6823,23 @@
      ],
      "second": "Partly matches",
      "agree": true,
-     "video_checked": false
+     "video_checked": true
+    },
+    {
+     "n": 8,
+     "kind": "claim",
+     "quote": "Here are a judicial window of being able to sue that's much shorter than it has been.",
+     "rating": "Matches the record",
+     "why": "The law sets 150-day limits for several kinds of permit lawsuits, including a cut from two years for projects in the federal fast-track program.",
+     "sources": [
+      {
+       "t": "H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026, as enrolled",
+       "u": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+       "d": "2026"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
     },
     {
      "n": 9,
@@ -6911,7 +6915,7 @@
    "show": "PBS NewsHour",
    "date": "2026-12-03",
    "transcript_url": "https://www.pbs.org/newshour/show/huang-knew-chips-went-to-china-and-wants-to-sell-more-says-gop-sen-banks",
-   "video_url": "https://www.pbs.org/newshour/show/huang-knew-chips-went-to-china-and-wants-to-sell-more-says-gop-sen-banks",
+   "video_url": "https://www.youtube.com/watch?v=FRqvP5Ubbxw",
    "skipped_count": 13,
    "skipped": [
     "Nvidia has a long track record of being cozy with communist China: opinion",
@@ -6930,7 +6934,7 @@
    ],
    "status": "held",
    "checked": "2026-12-17",
-   "held_reason": "12 statements are rated and the two reviewers agree on 7. They differ on statements 2, 4, 6, 8 and 10. They also differ on whether his line that Secretary Lutnick would testify within 10 days should be graded; it is skipped for now. Statements 1 and 3 (Partly matches) need their words confirmed on PBS's video. Statement 10: the Senate defense bill's text should be searched for the act. Statement 12: the Entity List and senators' letters should be searched. Statement order and the skipped list also need a read against PBS's page.",
+   "held_reason": "All 12 statements are rated; five splits went to a third review on Dec. 17. The quotes were confirmed on PBS's video captions. Still to do: statement 10, the third reviewer leaned to no record found, and the Senate manager's amendment should be read. Statement 12: a Nov. 17, 2026 letter from House Democrats says administration officials named Secretary Lutnick as the main obstacle to listing Megaspeed, so the no record found rating should be looked at again. The order and the skipped list also need a read against PBS's page.",
    "statements": [
     {
      "n": 1,
@@ -6947,7 +6951,7 @@
      ],
      "second": "Partly matches",
      "agree": true,
-     "video_checked": false
+     "video_checked": true
     },
     {
      "n": 2,
@@ -6962,13 +6966,9 @@
        "d": "2026-12-03"
       }
      ],
-     "second": "No record found",
-     "agree": false,
-     "searched": [
-      "Senate Banking Committee hearing transcript, Dec. 3, 2026",
-      "web search for official statements on the report"
-     ],
-     "video_checked": false
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
     },
     {
      "n": 3,
@@ -6985,14 +6985,14 @@
      ],
      "second": "Partly matches",
      "agree": true,
-     "video_checked": false
+     "video_checked": true
     },
     {
      "n": 4,
      "kind": "claim",
      "quote": "he knew long ago that his chips were being smuggled",
-     "rating": "No record found",
-     "why": "Huang testified that Nvidia started building detection tools in 2024 as it learned about diversion, but said he did not recall when he first learned of evidence of it.",
+     "rating": "Partly matches",
+     "why": "Huang testified that he had heard of diversion for the last couple of years and had evidence of it by early 2026, but did not recall when he first learned of it; \"long ago\" is not graded.",
      "sources": [
       {
        "t": "Transcribed interview of Jensen Huang, House Foreign Affairs and China Select Committees, held Dec. 1, 2026",
@@ -7006,17 +7006,13 @@
       }
      ],
      "second": "Partly matches",
-     "agree": false,
-     "searched": [
-      "Huang House interview transcript, Dec. 1, 2026",
-      "Senate Banking Committee hearing transcript, Dec. 3, 2026"
-     ],
-     "video_checked": false
+     "agree": true,
+     "video_checked": true
     },
     {
      "n": 5,
      "kind": "claim",
-     "quote": "I pushed for chip tracking legislation.",
+     "quote": "Senator Dave McCormick from Pennsylvania and I have pushed for chip tracking legislation",
      "rating": "Matches the record",
      "why": "Banks is a cosponsor of the Chip Security Act, which Sen. Cotton introduced in May 2025.",
      "sources": [
@@ -7033,8 +7029,8 @@
      "n": 6,
      "kind": "claim",
      "quote": "Nvidia has opposed that legislation",
-     "rating": "Matches the record",
-     "why": "Nvidia's filings show it lobbied on the Chip Security Act without stating a position; a company post in August 2025 argued against building such controls into chips.",
+     "rating": "Partly matches",
+     "why": "Nvidia publicly opposed mandated hardware controls in chips and lobbied on the Chip Security Act, but its filings state no position and Huang denied lobbying against it.",
      "sources": [
       {
        "t": "Nvidia lobbying filings for 2025",
@@ -7053,8 +7049,8 @@
       }
      ],
      "second": "Partly matches",
-     "agree": false,
-     "video_checked": false
+     "agree": true,
+     "video_checked": true
     },
     {
      "n": 7,
@@ -7076,8 +7072,8 @@
      "n": 8,
      "kind": "claim",
      "quote": "Jensen Huang told us that they counted every chip, no chips were going to China.",
-     "rating": "Matches the record",
-     "why": "At the hearing Sen. Warren read back Huang's earlier remark that he had studied every deployment of Nvidia's chips and saw no evidence of diversion; the exact words were not found.",
+     "rating": "Partly matches",
+     "why": "At the hearing Sen. Warren quoted Huang saying he had counted the chips, and he did not dispute it, but the exchange was about chips sold to Megaspeed, not all Nvidia chips.",
      "sources": [
       {
        "t": "Transcript of the Dec. 3, 2026 Senate Banking Committee hearing (Tech Policy Press; machine-made, not official)",
@@ -7086,8 +7082,8 @@
       }
      ],
      "second": "Partly matches",
-     "agree": false,
-     "video_checked": false
+     "agree": true,
+     "video_checked": true
     },
     {
      "n": 9,
@@ -7109,8 +7105,8 @@
      "n": 10,
      "kind": "claim",
      "quote": "It's in the Senate version of the defense bill, the NDAA.",
-     "rating": "Matches the record",
-     "why": "Banks's July 14, 2026 release says the act was included in the Senate defense bill; the committee's June bill was filed without a record found of the act in its text.",
+     "rating": "Partly matches",
+     "why": "Banks's July 14, 2026 release says the act was included in the Senate defense bill, but the bill the committee reported in June does not list it and no adopted amendment adding it was found.",
      "sources": [
       {
        "t": "Sen. Banks: Banks Secures AI OVERWATCH Act in Senate NDAA",
@@ -7121,11 +7117,16 @@
        "t": "Senate Armed Services Committee: fiscal 2027 NDAA filing",
        "u": "https://www.armed-services.senate.gov/press-releases/sasc-chairman-roger-wicker-and-ranking-member-jack-reed-announce-fy27-ndaa-filing",
        "d": "2026-06-16"
+      },
+      {
+       "t": "S. 4784, National Defense Authorization Act for Fiscal Year 2027, as reported in the Senate",
+       "u": "https://www.govinfo.gov/content/pkg/BILLS-119s4784rs/xhtml/BILLS-119s4784rs.html",
+       "d": "2026-06-15"
       }
      ],
      "second": "Partly matches",
-     "agree": false,
-     "video_checked": false
+     "agree": true,
+     "video_checked": true
     },
     {
      "n": 11,
@@ -7178,7 +7179,7 @@
    "show": "PBS NewsHour",
    "date": "2026-12-02",
    "transcript_url": "https://www.pbs.org/newshour/show/rep-chip-roy-pushes-for-stock-trading-ban-across-all-3-branches",
-   "video_url": "https://www.pbs.org/newshour/show/rep-chip-roy-pushes-for-stock-trading-ban-across-all-3-branches",
+   "video_url": "https://www.youtube.com/watch?v=JB5FJ4OAgCA",
    "skipped_count": 23,
    "skipped": [
     "try to work through the complexities of people who have different arrangements: opinion",
@@ -7205,9 +7206,8 @@
     "I would like to force more of a conversation to my tax-cutting Republican friends: general goal",
     "you can't have your cake and eat it too: opinion"
    ],
-   "status": "held",
-   "checked": "2026-12-17",
-   "held_reason": "11 statements are rated and the two reviewers agree on 10. They differ on statement 11 (Iran war cost): matches or partly matches; the Pentagon's $48.3 billion figure given to the Senate on Nov. 19, 2026 needs an official source. Statement 8: the House foreign travel reports for 2019 to 2026 should all be searched, because a clean search would support his claim. Statements 1, 4 and 7 need their words confirmed on PBS's video. Statement 7: it should be confirmed that he means his own fundraising. Statement order and the skipped list also need a read against PBS's page.",
+   "status": "published",
+   "checked": "2026-12-18",
    "statements": [
     {
      "n": 1,
@@ -7234,7 +7234,7 @@
      ],
      "second": "Partly matches",
      "agree": true,
-     "video_checked": false
+     "video_checked": true
     },
     {
      "n": 2,
@@ -7288,7 +7288,7 @@
      ],
      "second": "Does not match the record",
      "agree": true,
-     "video_checked": false
+     "video_checked": true
     },
     {
      "n": 5,
@@ -7347,27 +7347,23 @@
      ],
      "second": "Does not match the record",
      "agree": true,
-     "video_checked": false
+     "video_checked": true
     },
     {
      "n": 8,
      "kind": "claim",
      "quote": "I never took any CODELs.",
-     "rating": "No record found",
-     "why": "No official record was found that confirms or contradicts this; the House travel reports have not all been searched.",
+     "rating": "Matches the record",
+     "why": "His name is not in any of the 134 House foreign travel reports for 2019 to 2026 that were searched.",
      "sources": [
       {
-       "t": "House Clerk: foreign travel report, fourth quarter 2024",
-       "u": "https://disclosures-clerk.house.gov/foreign-reports/2024q4nov14.txt",
-       "d": "2024"
+       "t": "House Clerk: Foreign Travel Reports, 2019 to 2026",
+       "u": "https://disclosures-clerk.house.gov/ForeignTravel",
+       "d": "2026"
       }
      ],
-     "second": "No record found",
-     "agree": true,
-     "searched": [
-      "House Clerk foreign travel report, fourth quarter 2024",
-      "web search of Congressional Record foreign travel reports"
-     ]
+     "second": "Matches the record",
+     "agree": true
     },
     {
      "n": 9,
@@ -7410,8 +7406,8 @@
      "n": 11,
      "kind": "claim",
      "quote": "We're now at what, $50 billion, $60 billion in Iran?",
-     "rating": "Matches the record",
-     "why": "CBO estimated $38 billion through Aug. 1, 2026 plus $2 billion to $3 billion a month, or about $46 billion to $50 billion by the interview, at the low end of his range.",
+     "rating": "Partly matches",
+     "why": "CBO's estimate works out to about $46 billion to $50 billion by the interview, which reaches the low end of his range but not $60 billion.",
      "sources": [
       {
        "t": "CBO: cost of the war with Iran",
@@ -7420,8 +7416,8 @@
       }
      ],
      "second": "Partly matches",
-     "agree": false,
-     "video_checked": false
+     "agree": true,
+     "video_checked": true
     }
    ]
   },
