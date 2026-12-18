@@ -4817,8 +4817,8 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
    +'#wysAdminBar .ab-top{display:flex;align-items:center;gap:10px;width:100%;min-height:44px;padding:6px 12px;background:none;border:0;border-bottom:1px solid var(--line);color:var(--ink);font:inherit;text-align:left;cursor:pointer}'
    +'#wysAdminBar .ab-t{flex:1;font-weight:800;font-size:14px}#wysAdminBar .ab-more{font-size:12px;color:var(--muted)}'
    +'#wysAdminBar .ab-g{font-weight:800;font-size:15px;line-height:1;padding:5px 10px;border-radius:999px;background:var(--panel2);border:1px solid var(--line2)}'
-   +'#wysAdminBar .ab-i{display:inline-flex;align-items:baseline;gap:6px;flex:none;max-width:340px;padding:6px 12px;border:0;border-radius:999px;background:var(--panel2);color:var(--ink);font:inherit;font-size:12.5px;white-space:nowrap;cursor:pointer}'
-   +'#wysAdminBar .ab-i b{font-size:10.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}#wysAdminBar .ab-i span{overflow:hidden;text-overflow:ellipsis}#wysAdminBar .ab-i em{font-style:normal;font-size:11px;color:var(--muted)}';
+   +'#wysAdminBar .ab-i{display:inline-flex;align-items:baseline;gap:6px;flex:none;padding:6px 12px;border:0;border-radius:999px;background:var(--panel2);color:var(--ink);font:inherit;font-size:12.5px;white-space:nowrap;cursor:pointer}'
+   +'#wysAdminBar .ab-i b{font-size:10.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}#wysAdminBar .ab-i span{flex:none;max-width:min(340px,70vw);overflow:hidden;text-overflow:ellipsis}#wysAdminBar .ab-i em{font-style:normal;font-size:11px;color:var(--muted)}';
   document.head.appendChild(css);
   var bar=document.createElement('div'); bar.id='wysAdminBar'; bar.className='cg-tick'; bar.setAttribute('role','region'); bar.setAttribute('aria-label','The administration, live');
   bar.innerHTML='<button type="button" class="ab-top" aria-expanded="false" aria-controls="wysAdmin"><span class="cg-live"><i></i>Live</span><span class="ab-t">The administration</span><i class="ab-free">Free</i><span class="ab-g" id="abG">…</span><span class="ab-more">Details</span></button>'
@@ -4947,7 +4947,7 @@ var VT={ok:'✓ Verified',mt:'Matched: 2 sources',chk:'Being checked',no:'Not ch
     function it(i,k,d){ return '<button type="button" class="ab-i'+(i.rep?' ab-rep':'')+(d?' ab-dup" aria-hidden="true" tabindex="-1"':'"')+' data-k="'+k+'">'+(i.side?'<i class="ab-s '+i.side+'">'+(i.side==='said'?'Said':'Done')+'</i>':'')+'<b>'+e(i.kind)+'</b>'+(i.g?'<i class="ab-ig" style="background:'+gc(i.g)+'" title="Said vs. Done grade">'+e(i.g)+'</i>':i.gl?'<i class="ab-ig ab-gl">'+e(i.gl)+'</i>':'')+(i.v?'<i class="ab-v '+i.v+'">'+e(VT[i.v])+'</i>':'')+'<span>'+e(i.t)+'</span><em>'+e((i.kind==='Cabinet'&&i.d?'Checked ':i.kind==='Graded'&&i.d?'Interview ':'')+when(i.d))+'</em></button>'; }
     ABVX=VX;
     run.innerHTML=L.map(function(i,k){ return it(i,k,0); }).join('')+(still?'':L.map(function(i,k){ return it(i,k,1); }).join(''));
-    run.style.animationDuration=Math.max(40,L.length*5)+'s'; tm.classList.toggle('still',still);
+    run.style.animationDuration=Math.max(40,L.length*8)+'s'; tm.classList.toggle('still',still);
   }
   var box=document.getElementById('adBox');
   function e(s){ return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }

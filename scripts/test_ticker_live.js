@@ -21,6 +21,8 @@ const iso = t => new Date(t).toISOString().slice(0, 19) + 'Z';
     const now = Date.parse(T0.items[0].d) + 3600e3; const p = await open(now, T0); let s = await see(p);
     const day = T0.items.filter(i => now - Date.parse(i.d) < 864e5).length; ok(s.items.findIndex(x => /^(Graded|Cabinet)\|/.test(x)) === Math.min(40, day), `opens with the ${Math.min(40, day)} posts from the last 24 hours` + w);
     ok(!s.items.slice(0, Math.min(40, day)).some(x => /G20/.test(x)), 'no G20 item among them' + w);
+    ok(await p.evaluate(() => [...document.querySelectorAll('#abRun .ab-i:not(.ab-dup) > span')].every(x => x.getBoundingClientRect().width >= 40)), 'every item shows its headline, not just its labels' + w);
+    if (process.env.SHOT) await p.locator('#wysAdminBar').screenshot({ path: process.env.SHOT + vp.width + '.png' });
     const fresh = Object.assign({}, T0.items[0], { id: 'x:test', t: 'TEST brand new official post', who: [], d: iso(now) }); p.T = Object.assign({}, T0, { items: [fresh].concat(T0.items) });
     await p.clock.runFor(61000); await p.waitForTimeout(800); s = await see(p); ok(/TEST brand new/.test(s.items[0]), 'a new post shows first on an open page within about a minute, no reload' + w);
     // a reader's open card is not pulled away
