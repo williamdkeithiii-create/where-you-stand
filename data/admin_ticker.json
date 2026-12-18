@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:16:35Z",
+ "updated": "2026-12-18T09:48:05Z",
  "president": "donald-trump",
  "feeds": {
   "Federal Register": "ok",
@@ -227,6 +227,21 @@
    "n": "",
    "t": "Energy Department Awards $70 Million to Rebuild America’s Critical Minerals Workforce",
    "u": "https://www.energy.gov/articles/energy-department-awards-70-million-rebuild-americas-critical-minerals-workforce",
+   "d": "2026-12-17T16:56:28Z",
+   "src": "Secretary of Energy (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "wright"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.energy.gov/articles/energy-department-moves-strengthen-radiation-safety-standards",
+   "kind": "Statement",
+   "n": "",
+   "t": "Energy Department Moves to Strengthen Radiation Safety Standards",
+   "u": "https://www.energy.gov/articles/energy-department-moves-strengthen-radiation-safety-standards",
    "d": "2026-12-17T16:56:28Z",
    "src": "Secretary of Energy (official site)",
    "note": "",
@@ -3247,18 +3262,6 @@
    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-2302-h-r-2400-h-r-5254-h-r-7834-and-h-r-8454-signed-into-law/",
    "side": "done",
    "d": "2026-12-03T00:10:30Z",
-   "src": "The White House",
-   "note": "",
-   "feed": "Bills, summits and agreements"
-  },
-  {
-   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-honors-the-spirit-of-blair-house-and-the-enduring-pursuit-of-world-peace/",
-   "kind": "Statement",
-   "n": "",
-   "t": "First Lady Melania Trump Honors the Spirit of Blair House and the Enduring Pursuit of World Peace",
-   "u": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-honors-the-spirit-of-blair-house-and-the-enduring-pursuit-of-world-peace/",
-   "side": "said",
-   "d": "2026-12-03T00:08:18Z",
    "src": "The White House",
    "note": "",
    "feed": "Bills, summits and agreements"
