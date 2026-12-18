@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-18T19:15:34Z",
+ "checked": "2026-12-18T20:35:51Z",
  "counts": {
-  "working": 12,
-  "blocked": 5,
-  "not reachable": 10
+  "working": 11,
+  "blocked": 4,
+  "not reachable": 12
  },
  "sources": [
   {
@@ -44,8 +44,8 @@
    "name": "U.S. Senate confirmations",
    "kind": "done",
    "u": "https://www.senate.gov/legislative/LIS/nominations/NomCivilianConfirmed.xml",
-   "status": "blocked",
-   "why": "HTTP 403, bot check page",
+   "status": "not reachable",
+   "why": "HTTP 200, no feed items",
    "feed": "",
    "tried": [
     "https://www.senate.gov/legislative/LIS/nominations/NomCivilianConfirmed.xml"
@@ -130,11 +130,12 @@
    "kind": "said",
    "u": "https://news.va.gov/",
    "who": "collins",
-   "status": "working",
-   "why": "30 items",
-   "feed": "https://news.va.gov/feed/",
+   "status": "not reachable",
+   "why": "HTTP 200, no feed items",
+   "feed": "",
    "tried": [
-    "https://news.va.gov/feed/"
+    "https://news.va.gov/feed/",
+    "https://www.va.gov/opa/pressrel/rss.xml"
    ]
   },
   {
