@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:11:00Z",
+ "updated": "2026-12-18T22:00:18Z",
  "president": "donald-trump",
  "feeds": {
   "Federal Register": "ok",
@@ -11,6 +11,21 @@
   "World leaders at summits": "ok"
  },
  "items": [
+  {
+   "id": "st:https://news.va.gov/151731/applications-open-specialty-education-loan-repayment-program/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Applications now open: VA’s Specialty Education Loan Repayment Program (SELRP)",
+   "u": "https://news.va.gov/151731/applications-open-specialty-education-loan-repayment-program/",
+   "d": "2026-12-18T21:30:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
+   ],
+   "feed": "Department statements"
+  },
   {
    "id": "st:https://news.va.gov/151878/veteran-home-creativity-after-homelessness/",
    "kind": "Statement",
@@ -250,6 +265,21 @@
     "rollins"
    ],
    "feed": "Department actions"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/los-angeles-woman-pleads-guilty-9m-laboratory-testing-fraud-targeting-medicare",
+   "kind": "Statement",
+   "n": "",
+   "t": "Los Angeles Woman Pleads Guilty to $9M Laboratory Testing Fraud Targeting Medicare",
+   "u": "https://www.justice.gov/opa/pr/los-angeles-woman-pleads-guilty-9m-laboratory-testing-fraud-targeting-medicare",
+   "d": "2026-12-18T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
   },
   {
    "id": "st:https://www.justice.gov/opa/pr/two-charged-21m-tax-refund-fraud-scheme",
@@ -662,21 +692,6 @@
    "n": "",
    "t": "North Carolina Man Sentenced to 4 Years in Prison for Distributing Videos Depicting Monkey Torture and Mutilation",
    "u": "https://www.justice.gov/opa/pr/north-carolina-man-sentenced-4-years-prison-distributing-videos-depicting-monkey-torture-and",
-   "d": "2026-12-17T12:00:00Z",
-   "src": "Attorney General (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "blanche"
-   ],
-   "feed": "Department statements"
-  },
-  {
-   "id": "st:https://www.justice.gov/opa/pr/greek-shipping-company-sentenced-pay-2-million-fine-concealing-discharges-oily-waste-ocean",
-   "kind": "Statement",
-   "n": "",
-   "t": "Greek Shipping Company Sentenced to Pay $2 Million Fine for Concealing Discharges of Oily Waste into Ocean",
-   "u": "https://www.justice.gov/opa/pr/greek-shipping-company-sentenced-pay-2-million-fine-concealing-discharges-oily-waste-ocean",
    "d": "2026-12-17T12:00:00Z",
    "src": "Attorney General (official site)",
    "note": "",
@@ -1145,21 +1160,6 @@
    "note": "",
    "feed": "White House actions",
    "side": "done"
-  },
-  {
-   "id": "st:https://news.va.gov/151822/caregiver-save-veteran-husband-quick-action/",
-   "kind": "Statement",
-   "n": "",
-   "t": "Caregiver helps save Veteran husband through quick action",
-   "u": "https://news.va.gov/151822/caregiver-save-veteran-husband-quick-action/",
-   "d": "2026-12-15T15:30:00Z",
-   "src": "Secretary of Veterans Affairs (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "collins"
-   ],
-   "feed": "Department statements"
   },
   {
    "id": "fra:2026-25535",
