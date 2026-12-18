@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18T16:18:15Z",
+ "checked": "2026-12-18T17:14:25Z",
  "counts": {
   "working": 12,
   "blocked": 4,
@@ -291,7 +291,7 @@
    "u": "https://www.hud.gov/",
    "who": "turner",
    "status": "not reachable",
-   "why": "HTTP 404, no feed items",
+   "why": "TimeoutError: The read operation timed out",
    "feed": "",
    "tried": [
     "https://www.hud.gov/rss/news.xml",

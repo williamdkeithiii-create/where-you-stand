@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:18:16Z",
+ "updated": "2026-12-18T17:14:25Z",
  "president": "donald-trump",
  "feeds": {
   "Federal Register": "ok",
@@ -250,6 +250,21 @@
     "rollins"
    ],
    "feed": "Department actions"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/virginia-man-pleads-guilty-helping-steal-kuwaiti-government-health-care-funds",
+   "kind": "Statement",
+   "n": "",
+   "t": "Virginia Man Pleads Guilty to Helping Steal Kuwaiti Government Health Care Funds",
+   "u": "https://www.justice.gov/opa/pr/virginia-man-pleads-guilty-helping-steal-kuwaiti-government-health-care-funds",
+   "d": "2026-12-18T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
   },
   {
    "id": "st:https://www.justice.gov/opa/pr/washington-state-man-sentenced-receipt-and-distribution-child-sexual-abuse-material",
@@ -662,21 +677,6 @@
    "n": "",
    "t": "Block Inc. Agrees to $964M Penalty Following Anti-Money Laundering Compliance Failures That Resulted in Widespread Illicit Activity on Cash App",
    "u": "https://www.justice.gov/opa/pr/block-inc-agrees-964m-penalty-following-anti-money-laundering-compliance-failures-resulted",
-   "d": "2026-12-17T12:00:00Z",
-   "src": "Attorney General (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "blanche"
-   ],
-   "feed": "Department statements"
-  },
-  {
-   "id": "st:https://www.justice.gov/opa/pr/former-operator-minnesota-based-money-transmitter-pleads-guilty-laundering-drug-proceeds",
-   "kind": "Statement",
-   "n": "",
-   "t": "Former Operator of Minnesota-Based Money Transmitter Pleads Guilty to Laundering Drug Proceeds for Notorious Mexican Cartel Following Homeland Security Task Force Investigation",
-   "u": "https://www.justice.gov/opa/pr/former-operator-minnesota-based-money-transmitter-pleads-guilty-laundering-drug-proceeds",
    "d": "2026-12-17T12:00:00Z",
    "src": "Attorney General (official site)",
    "note": "",
