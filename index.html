@@ -3321,7 +3321,7 @@ function memHTML(o){
     `<div class="cm-c"><span>Lawmaking</span>${gl?`<b class="cg-pill" style="background:${gc}">${esc(gl)}</b><em>2023–24</em>`:'<b class="note">No rating yet</b>'}</div>`,
     `<div class="cm-c"><span>Missed votes</span>${pctM!=null?`<b>${pctM}%</b><i class="cm-meter"><i data-w="${Math.min(100,pctM*2)}%" style="width:0"></i></i><em>${a[0]} of ${a[1]}</em>`:'<b class="note">—</b>'}</div>`,
     `<div class="cm-c"><span>Raised</span><b>${o.funds&&typeof o.funds.raised==='number'?fmtM(o.funds.raised):'—'}</b><em>FEC</em></div>`
-  ].concat(quizN()>=3?[`<div class="cm-c"><span>Match</span><b>${h==null?'—':h+'%'}</b><em>with you</em></div>`]:[]).join('');
+  ].concat((()=>{ const i=(window.WYS_IV||{})[o.key]; return i?[`<div class="cm-c"><span>In interviews</span><b>${i.g?esc(i.g):'Not enough record'}</b><em>${i.g?i.pct+'/100 on ':''}${i.n} checked statements</em></div>`]:[]; })()).concat(quizN()>=3?[`<div class="cm-c"><span>Match</span><b>${h==null?'—':h+'%'}</b><em>with you</em></div>`]:[]).join('');
   // last 20 big votes strip
   const ks=RL[o.chamber].filter(isKey).slice(0,20).reverse();
   const strip=ks.map((r,i)=>{ const x=vmOf(r)[o.key]; const c=x?VC[x]:null;
@@ -3755,13 +3755,16 @@ const HOME=(()=>{
   function status(o){ const r=leadRoll(o.chamber); if(!r) return null; const v=vmOf(r)[o.key];
     return {r, v, cls:v==='Y'?'y':v==='N'?'n':v==='NV'?'miss':'none', t:v?word[v]||v:'No vote recorded'}; }
   const STN={AL:'Alabama',AK:'Alaska',AZ:'Arizona',AR:'Arkansas',CA:'California',CO:'Colorado',CT:'Connecticut',DE:'Delaware',FL:'Florida',GA:'Georgia',HI:'Hawaii',ID:'Idaho',IL:'Illinois',IN:'Indiana',IA:'Iowa',KS:'Kansas',KY:'Kentucky',LA:'Louisiana',ME:'Maine',MD:'Maryland',MA:'Massachusetts',MI:'Michigan',MN:'Minnesota',MS:'Mississippi',MO:'Missouri',MT:'Montana',NE:'Nebraska',NV:'Nevada',NH:'New Hampshire',NJ:'New Jersey',NM:'New Mexico',NY:'New York',NC:'North Carolina',ND:'North Dakota',OH:'Ohio',OK:'Oklahoma',OR:'Oregon',PA:'Pennsylvania',RI:'Rhode Island',SC:'South Carolina',SD:'South Dakota',TN:'Tennessee',TX:'Texas',UT:'Utah',VT:'Vermont',VA:'Virginia',WA:'Washington',WV:'West Virginia',WI:'Wisconsin',WY:'Wyoming'};
+  try{ window.WYS_STN=STN; }catch(e){}
+  const ivLine=n=>{ const v=(window.WYS_IV||{})[n]; return v?`<span class="wh-miss">In interviews: ${v.g?`<b style="display:inline;font-size:inherit">${esc(v.g)}</b> (${v.pct}/100)`:'not enough record yet'}</span>`:''; };
+  document.addEventListener('wys:iv',()=>{ try{ if(document.documentElement.classList.contains('wh-on')) render(); else if(st.sel) select(st.sel); }catch(e){} });
   const GC={A:'#1f9d6b',B:'#5aa832',C:'#d9a400',D:'#e07b24',F:'#d64541'};
   /* Owner hold: Kansas shows "Grade coming" until re-checked */ const GOV_HOLD=['Kansas']; try{ if(Array.isArray(window.WYS_GOV)) window.WYS_GOV=window.WYS_GOV.filter(g=>!GOV_HOLD.includes(g.st)); }catch(e){}
   function gov(ab){ ab=ab||ME.P.st; const st=STN[ab]; if(!st) return null; return (window.WYS_GOV||[]).find(g=>g.st===st)||{st,none:true,name:(()=>{ try{ const s=GOV_NOW[ab]; return s&&!s.same?s.name:''; }catch(e){ return ''; } })()}; }
   function govHTML(ab){ const g=gov(ab); if(!g) return '';
     if(g.none) return `<button type="button" class="wh-rep wh-gov" data-act="gov"><span class="wh-grade none">?</span><b>${esc(g.name||(g.st+' governor'))}</b><em>${g.name?'Governor · '+esc(g.st)+' · ':''}Said vs. Done grade coming</em></button>`;
     const P=(g.p||[]).filter(x=>x&&x.r&&x.r!=='not_testable'), cnt=r=>P.filter(x=>x.r===r).length, k=cnt('kept')+cnt('blocked'), pt=cnt('partly'), bk=cnt('broken')+cnt('no_action_found');
-    return `<button type="button" class="wh-rep wh-gov" data-act="gov"><span class="wh-my gov" style="--gc:${GC[g.grade]||'#8a94a3'}" title="Said vs. Done score ${esc(String(g.pct))} of 100">${esc(g.grade)}</span><span class="wh-avw"><span class="av">${avIn({name:g.name},80)}</span></span><b>${esc(g.name)}</b><em>Governor · ${esc(g.st)}</em><span class="wh-agree">Score ${esc(String(g.pct))}/100 on ${P.length} promises</span><span class="wh-why"><span class="wh-ii ok">✓ ${k} kept</span>${pt?`<span class="wh-ii na">½ ${pt} partly</span>`:''}${bk?`<span class="wh-ii no">✗ ${bk} not kept</span>`:''}</span><span class="wh-miss">Said vs. Done grade · partly kept counts half</span></button>`; }
+    return `<button type="button" class="wh-rep wh-gov" data-act="gov"><span class="wh-my gov" style="--gc:${GC[g.grade]||'#8a94a3'}" title="Said vs. Done score ${esc(String(g.pct))} of 100">${esc(g.grade)}</span><span class="wh-avw"><span class="av">${avIn({name:g.name},80)}</span></span><b>${esc(g.name)}</b><em>Governor · ${esc(g.st)}</em><span class="wh-agree">Score ${esc(String(g.pct))}/100 on ${P.length} promises</span><span class="wh-why"><span class="wh-ii ok">✓ ${k} kept</span>${pt?`<span class="wh-ii na">½ ${pt} partly</span>`:''}${bk?`<span class="wh-ii no">✗ ${bk} not kept</span>`:''}</span><span class="wh-miss">Said vs. Done grade · partly kept counts half</span>${ivLine(g.name)}</button>`; }
   const POS={}; try{ (typeof CONG!=='undefined'?CONG:[]).forEach(c=>{ if(c&&c.b) POS[c.b]=c.p||{}; }); }catch(e){}
   const letter=pct=>pct>=90?'A':pct>=80?'B':pct>=70?'C':pct>=60?'D':'F';
   function myAns(){ try{ if(typeof isSample!=='undefined'&&isSample) return []; const A=(typeof answers!=='undefined'&&answers)||{}; return ISSUES.map(i=>i.k).filter(k=>typeof A[k]==='number'&&A[k]!==0).map(k=>[k,Math.sign(A[k])]); }catch(e){ return []; } }
@@ -3794,7 +3797,7 @@ const HOME=(()=>{
   let SCST='', NCH='H', NMORE=24, CITYK=''; try{ CITYK=localStorage.getItem('wysCity')||''; }catch(_){ }
   let LR=null, MY=null; function loadLocal(){ if(LR!==null) return; LR=false; Promise.all([localRoster(),fetch('data/local/mayors.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([a,b])=>{ LR=a||{}; MY=(b&&b.cities)||{}; if(SCOPE==='local') render(); }); }
   function card(o,loc){ const P=ME.P, s=status(o), m=miss(o), p=pOf(o), gb=gradeBox(o);
-      return `<button type="button" class="wh-rep${loc?'':' wh-folx'}" data-rep="${esc(o.key)}" data-local="${loc?1:0}">${gb.c}<span class="wh-avw"><span class="av">${avIn(o,80)}</span>${lawBadge(o)}</span><b>${esc(o.name)}</b><em>${o.chamber==='S'?'Senator · '+esc(o.st):'House · '+esc(distLabel(o.g))}${p?' · '+esc(PARTY[p]||p):''}${clsOf(o)?'<br>'+esc(clsTxt(o)):''}</em>${loc?'':'<span class="wh-folt">★ Following</span>'}${GONE[o.key]?`<span class="wh-gone">${esc(GONE[o.key].t)}</span>`:''}${gb.d}${s?`<span class="wh-chip ${s.cls}">${esc(s.t)}${s.r?' · '+esc(isVeto(s.r)?'Veto override':voteName(s.r)):''}</span>`:''}${m!=null?`<span class="wh-miss">Missed ${m}% of votes</span>`:''}</button>`; }
+      return `<button type="button" class="wh-rep${loc?'':' wh-folx'}" data-rep="${esc(o.key)}" data-local="${loc?1:0}">${gb.c}<span class="wh-avw"><span class="av">${avIn(o,80)}</span>${lawBadge(o)}</span><b>${esc(o.name)}</b><em>${o.chamber==='S'?'Senator · '+esc(o.st):'House · '+esc(distLabel(o.g))}${p?' · '+esc(PARTY[p]||p):''}${clsOf(o)?'<br>'+esc(clsTxt(o)):''}</em>${loc?'':'<span class="wh-folt">★ Following</span>'}${GONE[o.key]?`<span class="wh-gone">${esc(GONE[o.key].t)}</span>`:''}${gb.d}${s?`<span class="wh-chip ${s.cls}">${esc(s.t)}${s.r?' · '+esc(isVeto(s.r)?'Veto override':voteName(s.r)):''}</span>`:''}${m!=null?`<span class="wh-miss">Missed ${m}% of votes</span>`:''}${ivLine(o.key)}</button>`; }
   const GORD={A:0,B:1,C:2,D:3,F:4};
   function scopeBar(){ const b=(k,t)=>`<button type="button" data-scope="${k}" aria-pressed="${SCOPE===k}">${t}</button>`; return `<div class="wh-scope" role="group" aria-label="Show">${b('local','Local')}${b('state','State')}${b('national','National')}</div>`; }
   function stateHTML(){ const P=ME.P; const SL={...STN,DC:'District of Columbia'}; const ab=SCST||P.st||'CA'; const L=CONGO.filter(o=>o.st===ab).sort((a,b)=>(a.chamber==='S'?0:1)-(b.chamber==='S'?0:1)||String(a.g||'').localeCompare(String(b.g||'')));
@@ -3810,7 +3813,7 @@ const HOME=(()=>{
     let big=''; try{ const c=(typeof CITIES!=='undefined'?CITIES:[]).find(x=>cs.includes(x.city+'|'+x.st)); if(c) big=c.city+'|'+c.st; }catch(_){ }
     const k=cs.includes(CITYK)?CITYK:(big||cs[0]), R=LR[k]||{}, M=(MY||{})[k];
     const opts=cs.map(c=>`<option value="${esc(c)}"${c===k?' selected':''}>${esc(c.split('|')[0])}</option>`).join('');
-    const mc=M?`<div class="wh-rep wh-loc">${M.status==='graded'&&M.grade?`<span class="wh-my gov" style="--gc:${GC[M.grade]||'#8a94a3'}">${esc(M.grade)}</span>`:'<span class="wh-grade none">?</span>'}<span class="wh-avw"><span class="av">${avIn({name:M.name},80)}</span></span><b>${esc(M.name)}</b><em>Mayor · ${esc(M.city)}</em><span class="wh-miss">${M.status==='graded'?'Said vs. Done score '+esc(String(M.pct))+'/100':'Said vs. Done grade coming'}</span></div>`:'';
+    const mc=M?`<div class="wh-rep wh-loc">${M.status==='graded'&&M.grade?`<span class="wh-my gov" style="--gc:${GC[M.grade]||'#8a94a3'}">${esc(M.grade)}</span>`:'<span class="wh-grade none">?</span>'}<span class="wh-avw"><span class="av">${avIn({name:M.name},80)}</span></span><b>${esc(M.name)}</b><em>Mayor · ${esc(M.city)}</em><span class="wh-miss">${M.status==='graded'?'Said vs. Done score '+esc(String(M.pct))+'/100':'Said vs. Done grade coming'}</span>${ivLine(M.name)}</div>`:'';
     const li=x=>`<li>${/^https:/.test(x.u||'')?`<a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.n)}</a>`:esc(x.n)}${x.s?` <span>· ${esc(x.s)}</span>`:''}${x.r?` <span>· ${esc(x.r)}</span>`:''}</li>`;
     const grp=(t,a)=>a&&a.length?`<div class="wh-rep wh-loc"><b>${esc(t)}</b><ul class="wh-ll">${a.map(li).join('')}</ul><span class="wh-miss">Grades coming</span></div>`:'';
     const C=R.county||{};
@@ -4912,7 +4915,7 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
     if(!T||!T.items||!T.items.length){ run.innerHTML='<span class="note" style="padding:8px">The ticker could not load. Try again in a minute.</span>'; tm.classList.add('still'); return; }
 var VT={ok:'✓ Verified',mt:'Matched: 2 sources',chk:'Being checked',no:'Not checked yet'}, VX={ok:'Verified: checked against the official record and counted in the grade.',mt:'Matched: the same thing shows in at least two separate official sources (for example the department site and the White House). That shows it was said or done; it is not yet counted in a grade.',chk:'Being checked: it may bear on one of the promises. It does not count until a reviewer checks it.',no:'Not checked yet: shown as the official source posted it. It does not touch any grade.'};
     var DONE={}; try{ A.president.promises.forEach(function(p){ (p.done||[]).forEach(function(d){ if(d&&d.u) DONE[d.u]=1; }); }); }catch(_){}
-    var G=[]; try{ people().forEach(function(p){ var i=p.list[0]; if(i.status==='published') G.push({kind:'Graded',v:'ok',t:p.name+' · '+(p.s?p.s.grade+' ('+p.s.pct+')':'Not enough record yet')+' · '+i.outlet+(i.show?' '+i.show:''),d:i.date,src:i.outlet+(i.show?' · '+i.show:''),
+    var G=[]; try{ var MF=member()?repsF():[]; people().forEach(function(p){ if(!isAdm(p.name)&&MF.indexOf(ivKey(p))<0) return; var i=p.list.filter(function(x){ return x.status==='published'; })[0]; if(i) G.push({kind:'Graded',v:'ok',t:p.name+' · '+(p.s?p.s.grade+' ('+p.s.pct+')':'Not enough record yet')+' · '+i.outlet+(i.show?' '+i.show:''),d:i.date,src:i.outlet+(i.show?' · '+i.show:''),
       g:p.s?p.s.grade:'', gt:p.s?' '+p.s.pct+' of 100 on '+p.s.n+' checked statements':'', full:p.name+(p.role?', '+p.role:'')+'. '+(p.s?'Said vs. Done interview grade: '+p.s.grade+'.':'Not enough record yet for a grade ('+p.n+' of 5 checked statements).')+' Graded from '+p.list.filter(function(x){return x.status==='published';}).length+' interview(s), latest on '+i.outlet+(i.show?' '+i.show:'')+'.',
       links:[['Transcript',i.transcript_url],['Video',i.video_url]]}); }); }catch(_){}
     var HN={}; (A.heads||[]).forEach(function(h){ HN[h.slug]=h; });
@@ -4975,6 +4978,15 @@ var VT={ok:'✓ Verified',mt:'Matched: 2 sources',chk:'Being checked',no:'Not ch
   }
   /* One grade per official (Will, Dec 14, 2026): every elected official and every administration official, White House
      staff included, is checked the same way. Only published interviews count; the same score() rule as every grade. */
+  /* Interview grades (Will, Dec 18, 2026): the live ticker carries only the current administration's. A member of Congress, governor
+     or mayor shows theirs on their own card, and joins the ticker only for a person who picked that rep (same gate as repTick). */
+  function isAdm(n){ return (A.roster||[]).concat(A.staff||[]).some(function(r){ return r.name===n; }); }
+  function ivKey(p){ var R=p.role||'', ch=/^U\.S\. Senator/.test(R)?'S':/^U\.S\. Representative/.test(R)?'H':''; if(!ch) return '';
+    var ln=function(n){ return n.toLowerCase().replace(/,?\s+(jr|sr|ii|iii|iv)\.?$/,'').split(' ').pop(); }, SN={}; try{ SN=window.WYS_STN||{}; }catch(_){}
+    var L=repList().filter(function(o){ return o.chamber===ch&&ln(o.name)===ln(p.name)&&SN[o.st]&&new RegExp('U\\.S\\. \\w+, '+SN[o.st]+'\\b').test(R); });
+    if(L.length>1) L=L.filter(function(o){ return o.name.split(' ')[0]===p.name.split(' ')[0]; }); return L.length===1?L[0].key:''; }
+  function ivShare(){ var m={}; people().forEach(function(p){ if(!p.list.some(function(i){ return i.status==='published'; })) return; var v={g:p.s?p.s.grade:'',pct:p.s?p.s.pct:null,n:p.n}; m[p.name]=v; var k=ivKey(p); if(k) m[k]=v; });
+    window.WYS_IV=m; document.dispatchEvent(new CustomEvent('wys:iv')); }
   function people(){
     var by={}, order=[];
     (A.interviews||[]).forEach(function(i){
@@ -5132,7 +5144,7 @@ var VT={ok:'✓ Verified',mt:'Matched: 2 sources',chk:'Being checked',no:'Not ch
   box.addEventListener('input',function(ev){ if(ev.target.id==='abRq'){ RQ=ev.target.value; var hits=RQ.length>1?repList().filter(function(o){ return o.name.toLowerCase().indexOf(RQ.toLowerCase())>=0; }).slice(0,8):[]; document.getElementById('abRres').innerHTML=repHits(hits); return; } if(ev.target.id==='abHq'){ HQ=ev.target.value; document.getElementById('abHres').innerHTML=histList(); } });
   box.addEventListener('change',function(ev){ if(ev.target.id==='abHw'){ HW=ev.target.value; document.getElementById('abHres').innerHTML=histList(); } });
   function load(u){ return fetch(u,{cache:'no-cache'}).then(function(r){ return r.ok?r.json():null; },function(){ return null; }); }
-  try{ Promise.all([load('data/admin.json'),load('data/admin_ticker.json'),load('data/admin_moments.json')]).then(function(r){ A=r[0]; T=r[1]; M=r[2];
+  try{ Promise.all([load('data/admin.json'),load('data/admin_ticker.json'),load('data/admin_moments.json')]).then(function(r){ A=r[0]; T=r[1]; M=r[2]; try{ ivShare(); }catch(_){}
     if(!A||!A.president){ box.innerHTML='<p class="tn-note">This section could not load. Try again in a minute.</p>'; document.getElementById('abRun').innerHTML='<span class="note" style="padding:8px">The administration could not load. Try again in a minute.</span>'; document.getElementById('abTm').classList.add('still'); document.getElementById('abG').textContent='–'; return; } render(); }); }catch(_){}
 })();
 </script>
