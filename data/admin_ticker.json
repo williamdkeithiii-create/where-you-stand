@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T18:07:16Z",
+ "updated": "2026-12-18T19:15:34Z",
  "president": "donald-trump",
  "feeds": {
   "Federal Register": "ok",
   "White House actions": "ok",
   "Bills, summits and agreements": "ok",
-  "Senate confirmations": "ok",
+  "Senate confirmations": "kept last good items (HTTPError)",
   "Department actions": "ok",
   "Department statements": "ok",
   "World leaders at summits": "ok"
@@ -250,6 +250,36 @@
     "rollins"
    ],
    "feed": "Department actions"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/two-charged-21m-tax-refund-fraud-scheme",
+   "kind": "Statement",
+   "n": "",
+   "t": "Two Charged in $21M Tax Refund Fraud Scheme",
+   "u": "https://www.justice.gov/opa/pr/two-charged-21m-tax-refund-fraud-scheme",
+   "d": "2026-12-18T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/justice-department-and-education-department-secure-agreement-reforming-special-school",
+   "kind": "Statement",
+   "n": "",
+   "t": "Justice Department and Education Department Secure Agreement Reforming Special School District of St. Louis’s Seclusion and Restraint Practices",
+   "u": "https://www.justice.gov/opa/pr/justice-department-and-education-department-secure-agreement-reforming-special-school",
+   "d": "2026-12-18T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
   },
   {
    "id": "st:https://www.justice.gov/opa/pr/senegalese-businessman-pleads-guilty-bribing-foreign-government-official-lucrative-land",
@@ -647,36 +677,6 @@
    "n": "",
    "t": "Greek Shipping Company Sentenced to Pay $2 Million Fine for Concealing Discharges of Oily Waste into Ocean",
    "u": "https://www.justice.gov/opa/pr/greek-shipping-company-sentenced-pay-2-million-fine-concealing-discharges-oily-waste-ocean",
-   "d": "2026-12-17T12:00:00Z",
-   "src": "Attorney General (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "blanche"
-   ],
-   "feed": "Department statements"
-  },
-  {
-   "id": "st:https://www.justice.gov/opa/pr/marathon-pipe-line-agrees-pay-more-7m-penalty-pipeline-ruptures-illinois-and-indiana-and",
-   "kind": "Statement",
-   "n": "",
-   "t": "Marathon Pipe Line Agrees to Pay More Than $7M Penalty for Pipeline Ruptures in Illinois and Indiana and Take Action to Prevent Future Discharges",
-   "u": "https://www.justice.gov/opa/pr/marathon-pipe-line-agrees-pay-more-7m-penalty-pipeline-ruptures-illinois-and-indiana-and",
-   "d": "2026-12-17T12:00:00Z",
-   "src": "Attorney General (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "blanche"
-   ],
-   "feed": "Department statements"
-  },
-  {
-   "id": "st:https://www.justice.gov/opa/pr/former-us-marine-corps-pilot-extradited-united-states-face-charges-providing-defense",
-   "kind": "Statement",
-   "n": "",
-   "t": "Former U.S. Marine Corps Pilot Extradited to the United States to Face Charges for Providing Defense Services to the Chinese Military",
-   "u": "https://www.justice.gov/opa/pr/former-us-marine-corps-pilot-extradited-united-states-face-charges-providing-defense",
    "d": "2026-12-17T12:00:00Z",
    "src": "Attorney General (official site)",
    "note": "",
