@@ -36,7 +36,8 @@ ROOT = sys.argv[1] if len(sys.argv) > 1 else '.'
 FIX = sys.argv[sys.argv.index('--offline') + 1] if '--offline' in sys.argv else None
 P = lambda *a: os.path.join(ROOT, *a)
 NOW = datetime.fromisoformat(os.environ['ADMIN_NOW']) if os.environ.get('ADMIN_NOW') else datetime.now(timezone.utc)
-UA = {'User-Agent': 'WhereYouStand-admin/1.0 (nonpartisan voter guide; whereyoustand.app)'}
+UA = {'User-Agent': 'WhereYouStand-admin/1.0 (nonpartisan voter guide; whereyoustand.app)',
+      'Accept': 'application/rss+xml, application/atom+xml, application/xml, text/xml, application/json, text/html;q=0.5'}   # same request as admin_sources.py
 ADMIN = json.load(open(P('data', 'admin.json')))
 LABELS = ADMIN['labels']['ticker']
 LOADED = re.compile(r'\b(' + '|'.join(map(re.escape, ADMIN['labels'].get('avoid_words', []))) + r')\b', re.I)
@@ -216,7 +217,14 @@ def statements():
         try:
             raw = get(r['feed']).decode('utf-8', 'replace')
         except Exception as e:
-            print('statements', h['slug'], 'failed:', e)
+            print('statements', h['slug'], 'failed, keeping last good items:', e)
+            try:
+                old = json.load(open(P('data', 'admin_ticker.json')))['items']
+            except Exception:
+                old = []
+            for i in old:
+                if i['id'].startswith('st:') and i.get('who') == [h['slug']] and i['d'] >= z(NOW - timedelta(days=10)):
+                    out.append({k: i[k] for k in ('id', 'kind', 'n', 't', 'u', 'd', 'src', 'note', 'side', 'who') if k in i})
             continue
         n = 0
         for it in atom_or_rss(raw):
