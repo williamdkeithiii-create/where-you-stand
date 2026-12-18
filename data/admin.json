@@ -3119,27 +3119,22 @@
     "I'll just spend more time with my grandchildren and in business: personal plan"
    ],
    "status": "published",
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "statements": [
     {
      "n": 1,
      "kind": "claim",
      "quote": "I had a colleague, I think it was Senator Moreno from Ohio, suggest that I have some sort of vendetta against Lutnick.",
-     "rating": "No record found",
-     "why": "No official record was found of Sen. Moreno saying Tillis has a vendetta against Secretary Lutnick.",
+     "rating": "Matches the record",
+     "why": "At the Dec. 3, 2026 Banking Committee hearing, as Tillis moved to authorize a subpoena for Secretary Lutnick, Sen. Moreno questioned whether \"personal grievances\" should be the subject of a hearing. \"Vendetta\" is Tillis's word, not Moreno's.",
      "sources": [
       {
-       "t": "Congressional Record, Senate, Dec. 10, 2026 (Vol. 172, No. 188)",
-       "u": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/pdf/CREC-2026-12-10-senate.pdf",
-       "d": "2026-12-10"
+       "t": "Transcript of the Senate Banking Committee hearing with Jensen Huang (Tech Policy Press)",
+       "u": "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/",
+       "d": "2026-12-03"
       }
      ],
-     "searched": [
-      "Congressional Record (govinfo.gov), Senate, Dec. 10, 2026",
-      "moreno.senate.gov press releases",
-      "senate.gov and congress.gov search"
-     ],
-     "second": "No record found",
+     "second": "Matches the record",
      "agree": true
     },
     {
@@ -6662,7 +6657,7 @@
    "date": "2026-12-09",
    "transcript_url": "https://www.pbs.org/newshour/show/gop-sen-capito-on-shutdown-talks-and-benefits-of-permitting-reform",
    "video_url": "https://www.youtube.com/watch?v=W81Hv5WZVQg",
-   "skipped_count": 22,
+   "skipped_count": 21,
    "skipped": [
     "I don't think that we're going to head towards the shutdown: prediction",
     "It hurts too many people: opinion",
@@ -6679,17 +6674,15 @@
     "this matters a lot to regular Americans: opinion",
     "we believe 100,000 jobs could be created: prediction",
     "this bill will help enable that: prediction",
-    "None of the standards have been lowered here: repeat of statement 7",
+    "None of the standards have been lowered here: repeat of statement 8",
     "it's not an energy industry-aimed bill: opinion",
     "it's a very protective bill: opinion",
     "we had the support of so many groups: unmeasurable",
-    "The unions were big on this: unmeasurable",
     "we're going to have to strike a compromise here: prediction",
     "I'm not going to get steamrolled either: opinion"
    ],
-   "status": "held",
-   "checked": "2026-12-17",
-   "held_reason": "All 12 statements are rated and both reviewers agree; statement 5 was settled by a third review. The quotes were confirmed on Dec. 17 on PBS's video captions and the order was corrected. Still to do: two lines need ratings, \"here are deadlines that the agencies have to meet\" and \"The unions were big on this, the laborers, the building and construction.\" Statement 6: the law does not name space as a sector and mentions manufacturing and housing only in passing, so the rating should be looked at again. Statement 7: the law's wildfire emissions section amends the Clean Air Act and needs to be read.",
+   "status": "published",
+   "checked": "2026-12-18",
    "statements": [
     {
      "n": 1,
@@ -6768,6 +6761,22 @@
     {
      "n": 5,
      "kind": "claim",
+     "quote": "The unions were big on this, the laborers, the building and construction.",
+     "rating": "Matches the record",
+     "why": "The presidents of the Laborers' International Union and North America's Building Trades Unions both publicly backed the bill.",
+     "sources": [
+      {
+       "t": "Senate Environment and Public Works Committee release with union support statements",
+       "u": "https://www.epw.senate.gov/public/index.cfm/press-releases-republican?ID=CCD27C16-CBA8-4E56-BFAE-C30D16E0AE61",
+       "d": "2026-11-09"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 6,
+     "kind": "claim",
      "quote": "There's estimates that there's $2 trillion that have been sitting on the sidelines waiting to be deployed.",
      "rating": "No record found",
      "why": "No published estimate of about $2 trillion in waiting investment was found; a 2025 McKinsey report put capital tied up in federal permitting at $1.1 trillion to $1.5 trillion.",
@@ -6793,11 +6802,11 @@
      ]
     },
     {
-     "n": 6,
+     "n": 7,
      "kind": "claim",
      "quote": "It's transportation, communications, space, manufacturing, housing.",
      "rating": "Matches the record",
-     "why": "The law's environmental review changes apply to federal approvals generally rather than to one industry.",
+     "why": "The law's environmental review changes apply to federal leases, permits and similar approvals generally, not to named industries. It does not list space as a sector.",
      "sources": [
       {
        "t": "H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026, as enrolled",
@@ -6809,11 +6818,11 @@
      "agree": true
     },
     {
-     "n": 7,
+     "n": 8,
      "kind": "claim",
      "quote": "we did not loosen any standards, whether it was clean water, clean air, historic preservation, fish and wildlife",
      "rating": "Partly matches",
-     "why": "The parts of the law that were read leave pollution limits alone, but it narrows some water, wildlife and historic preservation rules, such as exempting some projects in existing rights-of-way from endangered species consultation.",
+     "why": "The parts of the law that were read do not change any pollution limit, but it exempts some projects in existing rights-of-way from endangered species consultation and heritage preservation review.",
      "sources": [
       {
        "t": "H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026, as enrolled",
@@ -6826,7 +6835,23 @@
      "video_checked": true
     },
     {
-     "n": 8,
+     "n": 9,
+     "kind": "claim",
+     "quote": "here are deadlines that the agencies have to meet",
+     "rating": "Matches the record",
+     "why": "The law gives agencies one year to finish an environmental assessment and two years to finish an environmental impact statement.",
+     "sources": [
+      {
+       "t": "H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026, as enrolled",
+       "u": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+       "d": "2026"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 10,
      "kind": "claim",
      "quote": "Here are a judicial window of being able to sue that's much shorter than it has been.",
      "rating": "Matches the record",
@@ -6842,7 +6867,7 @@
      "agree": true
     },
     {
-     "n": 9,
+     "n": 11,
      "kind": "claim",
      "quote": "not only Mike Lee and I, but also Sheldon Whitehouse and Martin Heinrich",
      "rating": "Matches the record",
@@ -6858,7 +6883,7 @@
      "agree": true
     },
     {
-     "n": 10,
+     "n": 12,
      "kind": "claim",
      "quote": "I'm going to be ranking member on a major committee. That's Environment and Public Works.",
      "rating": "Can't be checked yet",
@@ -6874,7 +6899,7 @@
      "agree": true
     },
     {
-     "n": 11,
+     "n": 13,
      "kind": "claim",
      "quote": "in order to get that 60-vote threshold",
      "rating": "Matches the record",
@@ -6890,7 +6915,7 @@
      "agree": true
     },
     {
-     "n": 12,
+     "n": 14,
      "kind": "claim",
      "quote": "I worked in the Biden administration on the bipartisan infrastructure bill.",
      "rating": "Matches the record",
@@ -6916,7 +6941,7 @@
    "date": "2026-12-03",
    "transcript_url": "https://www.pbs.org/newshour/show/huang-knew-chips-went-to-china-and-wants-to-sell-more-says-gop-sen-banks",
    "video_url": "https://www.youtube.com/watch?v=FRqvP5Ubbxw",
-   "skipped_count": 13,
+   "skipped_count": 14,
    "skipped": [
     "Nvidia has a long track record of being cozy with communist China: opinion",
     "illicit relationships: opinion",
@@ -6930,11 +6955,11 @@
     "Howard Lutnick refused to close loopholes: names no specific action that can be looked up",
     "when he testifies before our committee here in the next 10 days: prediction about a scheduled hearing",
     "I give a lot of credit to Chairman Tim Scott: opinion",
-    "Why did he defy President Trump's order on banning Blackwell chips: opinion, asked as a question"
+    "Why did he defy President Trump's order on banning Blackwell chips: opinion, asked as a question",
+    "They have lobbied against it, and my AI OVERWATCH Act: the first part repeats statement 6; PBS's transcript and captions punctuate the rest differently, so it is not clear he said Nvidia lobbied against that act"
    ],
-   "status": "held",
-   "checked": "2026-12-17",
-   "held_reason": "All 12 statements are rated; five splits went to a third review on Dec. 17. The quotes were confirmed on PBS's video captions. Still to do: statement 10, the third reviewer leaned to no record found, and the Senate manager's amendment should be read. Statement 12: a Nov. 17, 2026 letter from House Democrats says administration officials named Secretary Lutnick as the main obstacle to listing Megaspeed, so the no record found rating should be looked at again. The order and the skipped list also need a read against PBS's page.",
+   "status": "published",
+   "checked": "2026-12-18",
    "statements": [
     {
      "n": 1,
@@ -7106,7 +7131,7 @@
      "kind": "claim",
      "quote": "It's in the Senate version of the defense bill, the NDAA.",
      "rating": "Partly matches",
-     "why": "Banks's July 14, 2026 release says the act was included in the Senate defense bill, but the bill the committee reported in June does not list it and no adopted amendment adding it was found.",
+     "why": "Banks's July 14, 2026 release says the act was included in the Senate defense bill, and a Sept. 3 industry letter places it in the Senate manager's package, but the bill the committee reported in June does not list it and no record was found that the Senate had adopted the package.",
      "sources": [
       {
        "t": "Sen. Banks: Banks Secures AI OVERWATCH Act in Senate NDAA",
@@ -7122,6 +7147,11 @@
        "t": "S. 4784, National Defense Authorization Act for Fiscal Year 2027, as reported in the Senate",
        "u": "https://www.govinfo.gov/content/pkg/BILLS-119s4784rs/xhtml/BILLS-119s4784rs.html",
        "d": "2026-06-15"
+      },
+      {
+       "t": "Information Technology Industry Council letter on defense bill export control amendments",
+       "u": "https://portal.itic.org/documents/NDAAExportControlsLetter.pdf",
+       "d": "2026-09-03"
       }
      ],
      "second": "Partly matches",
@@ -7153,21 +7183,23 @@
      "n": 12,
      "kind": "claim",
      "quote": "to be placed on the entity list, and Secretary Lutnick refused to do that",
-     "rating": "No record found",
-     "why": "No official record as of the interview was found showing that Secretary Lutnick refused to put Megaspeed on the Entity List.",
+     "rating": "Partly matches",
+     "why": "A Nov. 17, 2026 House letter says administration officials named Secretary Lutnick as the main obstacle to listing Megaspeed, but Commerce listed it on Nov. 23, ten days before the interview, and no official record was found of him refusing.",
      "sources": [
       {
-       "t": "Justice and Commerce joint statement on the Megaspeed investigation",
-       "u": "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
+       "t": "House Judiciary and Foreign Affairs Democrats' letter to Secretary Lutnick",
+       "u": "https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-11-17-raskin-meeks-kamlager-dove-to-lutnick-cantor-fitzgerald-re-nvidia.pdf",
        "d": "2026-11-17"
+      },
+      {
+       "t": "Commerce Department rule adding Megaspeed to the Entity List",
+       "u": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/pdf/2026-23999.pdf",
+       "d": "2026-11-25"
       }
      ],
-     "second": "No record found",
+     "second": "Partly matches",
      "agree": true,
-     "searched": [
-      "Justice and Commerce joint statement, Nov. 17, 2026",
-      "Senate Banking Committee hearing transcript, Dec. 3, 2026"
-     ]
+     "video_checked": true
     }
    ]
   },
