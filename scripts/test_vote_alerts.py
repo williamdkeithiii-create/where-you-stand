@@ -28,7 +28,21 @@ ok = [len(sent) == len(cur['vm']), len(set(topics)) == len(topics), all(m['messa
       any('+1 more new vote' in m['message']['notification']['body'] for m in sent),
       json.load(open(A.STATE))['S'] == cur['date'] + '#' + str(cur['roll'])]
 sent.clear(); A.main(); ok.append(len(sent) == 0)   # a second run with nothing new sends nothing
+# a veto override followed by another vote: the alert and the Tally lead with the override
+from datetime import datetime, timezone
+L = sorted([r for r in R['docs'].values() if r.get('ch') == 'H' and r.get('vm')], key=lambda r: (r['date'], r['roll']))
+vet = {**L[-2], 'q': 'Passage, Objections of the President To The Contrary Notwithstanding', 'res': 'Passed'}
+RR = {'old': L[-3], 'vet': vet, 'new': {**L[-1], 'q': 'On Motion to Suspend the Rules and Pass', 'res': 'Passed'}}
+json.dump({'docs': RR}, open(os.path.join(tmp, 'data', 'rolls.json'), 'w'))
+st = json.load(open(A.STATE)); st['H'] = L[-3]['date'] + '#' + str(L[-3]['roll']); json.dump(st, open(A.STATE, 'w'))
+A.names = lambda: {b: ('Member ' + b, 'Rep.') for b in vet['vm']}
+sent.clear(); A.main()
+ok.append(len(sent) == len(vet['vm']) and all(m['message']['data']['roll'] == str(vet['roll']) and 'overrid' in m['message']['notification']['title'] for m in sent))
+at = lambda d: datetime.fromisoformat(vet['date'] + 'T18:00:00+00:00').replace(tzinfo=timezone.utc) + __import__('datetime').timedelta(days=d)
+ok.append(A.lead(RR, 'H', at(0)) is vet and A.lead(RR, 'H', at(3)) is vet and A.lead(RR, 'H', at(4)) is RR['new'])
+ok.append(A.lead({'a': {**L[-2], 'q': 'On Passage'}, 'b': {**L[-1], 'q': 'On the Cloture Motion', 'res': ''}}, 'H', at(0))['q'] == 'On Passage')
 names = ['one alert per member', 'no duplicate topics', 'alerts name the newest vote', 'earlier new vote is mentioned',
-         'state moves to the newest vote', 'no repeat alerts on the next run']
+         'state moves to the newest vote', 'no repeat alerts on the next run',
+         'a veto override leads the alert even when a later vote landed', 'override leads the Tally for 3 days, then stops', 'a procedural vote does not lead']
 for n, o in zip(names, ok): print('PASS' if o else 'FAIL', n)
 shutil.rmtree(tmp); sys.exit(0 if all(ok) else 1)

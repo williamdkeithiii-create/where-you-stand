@@ -1,4 +1,4 @@
-name: Votes (every 20 minutes) and freshness watchdog
+name: Votes (every 5 minutes) and freshness watchdog
 
 # Votes and attendance run on their own, so a slow headline search can never hold them back.
 # GitHub sometimes skips scheduled runs; three tries an hour means votes are rarely more than 40 minutes old.
@@ -45,6 +45,8 @@ jobs:
           git config user.name "where-you-stand-bot"
           git config user.email "actions@users.noreply.github.com"
           git add data index.html
+          # no new vote: save only if the last save is 18+ minutes old, so the site is not rebuilt every 5 minutes
+          if git diff --cached --quiet -- index.html && python3 -I scripts/votes_unchanged.py; then echo "no new votes"; git reset -q --hard; exit 0; fi
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
           git commit -q -m "Votes update $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3 4 5; do git pull -q --rebase --autostash && git push -q && exit 0; sleep $((i*7)); done

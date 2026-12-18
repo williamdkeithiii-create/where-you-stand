@@ -56,7 +56,7 @@
     get:function(){ return load(col).then(colSnap); },
     onSnapshot:function(next,err){ var dead=false; load(col).then(function(d){ if(!dead) next(colSnap(d)); }); var t=setInterval(function(){ delete cache[col]; load(col).then(function(d){ if(!dead) next(colSnap(d)); }); },600000); return function(){ dead=true; clearInterval(t); }; },
     doc:function(id){ return docRef(col,id); }, where:function(){ return this; }, orderBy:function(){ return this; }, limit:function(){ return this; } }; }
-  var FILEDB={ _public:true, collection:function(c){ if(/^data\/users/.test(c)) throw new Error('private'); return colRef(c); }, doc:function(path){ var i=path.indexOf('/'); return docRef(path.slice(0,i),path.slice(i+1)); } };
+  var FILEDB={ _public:true, reload:function(cols){ cols.forEach(function(c){ delete cache[c]; }); }, collection:function(c){ if(/^data\/users/.test(c)) throw new Error('private'); return colRef(c); }, doc:function(path){ var i=path.indexOf('/'); return docRef(path.slice(0,i),path.slice(i+1)); } };
   var p=null; window.WYS_FILEDB=FILEDB;
   window.WYS_DB=function(){ if(p) return p; p=new Promise(function(res){ var tries=0; (function wait(){ var c=window.claude; if(c&&typeof c.use==='function'){ c.use('db').then(function(db){ res(db||FILEDB); },function(){ res(FILEDB); }); } else if(!/claude\.ai|claudeusercontent|claude\.site/.test(location.hostname)||++tries>12){ res(FILEDB); } else setTimeout(wait,250); })(); }); return p; };
 })();
@@ -741,6 +741,27 @@ path.cd.sel{stroke:var(--you);stroke-width:1.6}
 .cg-min .cg-minch{display:flex;justify-content:center;gap:0;margin:6px auto 2px;width:max-content;border:1px solid var(--line,#ccc);border-radius:999px;padding:3px;background:var(--panel2)}
 .cg-minch button{font:inherit;font-size:13px;font-weight:700;border:0;background:none;color:var(--muted);padding:6px 18px;border-radius:999px;cursor:pointer;transition:background .2s,color .2s}
 .cg-minch button[aria-checked=true]{background:var(--ink);color:var(--panel)}
+/* veto override banner + how your reps voted */
+.wys-veto{display:block;margin:10px auto;max-width:560px;padding:12px 16px;border-radius:14px;text-align:center;color:#1a1404;background:#f5c542;animation:vetoIn .7s cubic-bezier(.2,1.3,.4,1) both}
+.wys-veto[hidden]{display:none}.wys-veto b,.wys-veto span,.wys-veto em{display:block;font-style:normal;letter-spacing:normal;text-transform:none}
+.wys-veto b{font-family:"Barlow Condensed","Oswald","Arial Narrow",Impact,sans-serif;font-size:30px;font-weight:900;line-height:1.05;text-transform:uppercase}
+.wys-veto span{font-size:15px;font-weight:800}.wys-veto em{font-size:12.5px;font-weight:600}
+.wys-veto.won{animation:vetoIn .7s cubic-bezier(.2,1.3,.4,1) both,vetoGlow 2.4s ease-in-out .7s 4}
+@keyframes vetoIn{from{opacity:0;transform:scale(.85)}}
+@keyframes vetoGlow{50%{box-shadow:0 0 0 6px rgba(245,197,66,.28),0 0 34px rgba(245,197,66,.6)}}
+.cg-mine{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:12px auto 4px}
+.cg-mine .mv-h{flex:1 0 100%;text-align:center;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#c9d0dc}
+.mv{font:inherit;display:inline-flex;align-items:center;gap:9px;min-height:56px;padding:5px 12px 5px 6px;border-radius:999px;border:1px solid #33405a;background:rgba(255,255,255,.07);color:#f2f4f8;text-align:left;animation:mvIn .5s cubic-bezier(.2,1.2,.4,1) calc(var(--i)*.14s + .25s) both}
+button.mv{cursor:pointer}.mv .av{width:44px;height:44px;flex:none}.mv-t b,.mv-t em{display:block;font-style:normal;letter-spacing:normal;text-transform:none}.mv-t b{font-size:14px;line-height:1.2}.mv-t em{font-size:11.5px;color:#b4bccb}
+.mv-v{display:inline-flex;align-items:center;gap:5px;padding:5px 10px;border-radius:999px;font-size:13px;font-weight:900;background:#3b4558;color:#fff;animation:mvPop .45s cubic-bezier(.2,1.6,.4,1) calc(var(--i)*.14s + .75s) both}
+.mv-v i{font-style:normal}.mv.y .mv-v{background:#2f6fe4}.mv.n .mv-v{background:#c92d33}.mv.miss .mv-v{background:#f0a63a;color:#1a1404}
+.mv-add{font:inherit;font-size:13px;font-weight:800;min-height:44px;padding:0 18px;border-radius:999px;border:1px dashed #4b5972;background:none;color:#2ee6a6;cursor:pointer}
+@keyframes mvIn{from{opacity:0;transform:translateY(14px)}}
+@keyframes mvPop{from{opacity:0;transform:scale(.2) rotate(-12deg)}}
+#cgMineG{pointer-events:none}#cgMineG .mr{fill:none;stroke:#f5c542;stroke-width:3}
+#cgMineG .mr2{transform-box:fill-box;transform-origin:center;animation:mrPing 1.8s ease-out infinite}
+@keyframes mrPing{from{transform:scale(1);opacity:.9}to{transform:scale(2.6);opacity:0}}
+@media (prefers-reduced-motion:reduce){.wys-veto,.wys-veto.won,.mv,.mv-v{animation:none}#cgMineG .mr2{display:none}}
 /* v13 tap a live post -> card */
 @keyframes cgPing{0%{stroke-width:0;stroke-opacity:1}60%{stroke-width:14;stroke-opacity:.35}100%{stroke-width:4;stroke-opacity:1}}
 #cgSvg .cg-ping{stroke:var(--ink);animation:cgPing .9s ease-out 2}
@@ -2689,10 +2710,27 @@ function vmOf(r){ if(!r) return {}; if(r.vm) return r.vm; if(vmCache[r.id]) retu
   const m={}, conv={Y:'Y',N:'N',P:'P',V:'NV'}; for(let i=0;i<r.v.length;i++){ const c=r.v[i]; if(c!=='-') m[r.order[i]]=conv[c]; } return vmCache[r.id]=m; }
 function curRoll(ch){ ch=ch||st.ch; const L=RL[ch]; if(!L.length) return null;
   if(st.roll&&st.roll!=='latest'){ const r=L.find(x=>x.id===st.roll); if(r&&r.ch===ch) return r; }
-  return L[0]; }
+  return leadRoll(ch)||L[0]; }
 const KEYQ=/pass|nomination|conference report|concur|override|veto|joint resolution|agreeing to the resolution|on the resolution|treaty|impeach|convict/i;
 const PROC=/recommit|previous question|table|adjourn|quorum|motion to proceed|cloture|waive|point of order|motion to refer|discharge|consideration of the resolution|instruct|journal/i;
 const isKey=r=>KEYQ.test(r.q||'')&&!PROC.test(r.q||'');
+/* Which vote Tally and the home screen open on (Will, Dec 18, 2026): a veto override for 3 days after the vote, won or lost;
+   otherwise the newest big vote (passage, confirmation, override); otherwise the newest vote. Same rule in scripts/send_vote_alerts.py. */
+const VETOQ=/overrid|objections of the president/i, VETODAYS=3;
+const isVeto=r=>!!r&&VETOQ.test((r.q||'')+' '+(r.res||''))&&!/postpone/i.test(r.q||'')&&!PROC.test(r.q||'');
+const vetoWon=r=>/^(passed|agreed)|veto overridden/i.test(r.res||'');
+const vetoPinned=r=>isVeto(r)&&Date.now()-Date.parse(r.date+'T05:00:00Z')<(VETODAYS+1)*864e5;
+function leadRoll(ch){ const L=RL[ch]||[]; return L.find(vetoPinned)||L.find(isKey)||L[0]||null; }
+function vetoInfo(r){ if(!isVeto(r)) return null; const oth=RL[r.ch==='H'?'S':'H'].find(x=>isVeto(x)&&x.bill===r.bill&&Math.abs(Date.parse(x.date)-Date.parse(r.date))<730*864e5)||null;
+  const H=r.ch==='H'?r:oth, S=r.ch==='S'?r:oth, both=!!(H&&S&&vetoWon(H)&&vetoWon(S)); const sc=(n,x)=>x?n+' '+(x.tot||{}).Y+'–'+(x.tot||{}).N:'';
+  return {both, t:both?'Veto overridden':vetoWon(r)?(r.ch==='H'?'House':'Senate')+' votes to override veto':'Override failed · veto stands',
+    d:(r.bill||'')+(both?' is now law':''), s:[sc('House',H),sc('Senate',S)].filter(Boolean).join(' · ')+' · two-thirds needed'}; }
+const voteName=r=>!r?'':/^PN/.test(r.bill||'')?'Nomination':(r.bill||short(r.q,24));
+/* your reps in this chamber: the House member for your district, the senators for your state */
+function mineIn(ch){ try{ const P=ME.P; return CONGO.filter(o=>o.chamber===ch&&(ch==='H'?(P.g&&o.g===P.g):(P.st&&o.st===P.st))); }catch(e){ return []; } }
+const VB={Y:['y','Yea','✓'],N:['n','Nay','✗'],P:['p','Present','•'],NV:['miss','Missed','–']};
+function mineHTML(o,r,i,tag){ const v=r?vmOf(r)[o.key]:null, b=VB[v]||(GONE[o.key]?['none','Seat vacant','–']:['none','No vote','–']);
+  return `<${tag} class="mv ${b[0]}"${tag==='button'?` type="button" data-k="${esc(o.key)}"`:''} style="--i:${i}"><span class="av">${avIn(o,48)}</span><span class="mv-t"><b>${esc(o.name)}</b><em>${o.chamber==='S'?'Senator · '+esc(o.st):'House · '+esc(distLabel(o.g))}</em></span><span class="mv-v"><i aria-hidden="true">${b[2]}</i>${b[1]}</span></${tag}>`; }
 
 /* ---------- per-member values ---------- */
 function vOf(o){ const r=curRoll(o.chamber); return r?vmOf(r)[o.key]||null:null; }
@@ -2781,11 +2819,11 @@ function tipTxt(o){ const p=pOf(o); return o.name+(p?' ('+p+')':'')+' · '+(o.ch
 
 /* ---------- draw ---------- */
 function draw(){
-  const svg=$('cgSvg');
+  const svg=$('cgSvg'); { const g=svg.querySelector('#cgMineG'); if(g) g.remove(); }
   svg.setAttribute('aria-label',(st.ch==='H'?'House':'Senate')+(st.view==='map'?' map':' seating chart')+', colored by '+COLORS[st.color].label.toLowerCase());
   $('cgSides').hidden=st.view==='map'; svg.setAttribute('viewBox',st.view==='map'?'0 0 975 610':'0 100 975 495');
   if(st.view==='map'){ drawMap(svg); zoomTo(svg); } else drawSeats(svg);
-  bar(); legend(); head(); list(); foot(); ticker(); markSel(); save(); animate();
+  bar(); legend(); head(); list(); foot(); ticker(); markSel(); save(); animate(); mineRings(); navUI();
 }
 function ticker(){ const T=$('cgTick'); if(!T) return; if(st.fut||!paidX()){ T.hidden=true; return; }
   const ms=members(st.ch).filter(pass); const rows=[]; const have={};
@@ -2908,7 +2946,7 @@ const stName=ab=>{ const s=GEO.states.find(x=>ABBR_BY_FIPS[x.id]===ab); return s
 function rollLabel(r){ return dtS(r.date)+(r.yr&&String(r.date).slice(0,4)!==String(new Date().getFullYear())?' '+String(r.date).slice(0,4):'')+' · '+(r.bill?r.bill+' · ':'')+short(r.title||r.q,60)+' — '+short(r.res,28); }
 function rollOptions(){ const L=RL[st.ch].filter(r=>!st.key||isKey(r)); const cur=curRoll();
   if(cur&&!L.includes(cur)) L.unshift(cur);
-  let out='<option value="latest"'+(st.roll==='latest'?' selected':'')+'>Latest vote'+(RL[st.ch][0]?' ('+esc(dtS(RL[st.ch][0].date))+')':'')+'</option>', mo='';
+  let out='<option value="latest"'+(st.roll==='latest'?' selected':'')+'>Latest big vote'+(leadRoll(st.ch)?' ('+esc(dtS(leadRoll(st.ch).date))+')':'')+'</option>', mo='';
   L.forEach(r=>{ const m=String(r.date).slice(0,7); if(m!==mo){ if(mo) out+='</optgroup>'; mo=m; const [y,mm]=m.split('-'); out+=`<optgroup label="${mons[+mm-1]} ${y}">`; }
     out+=`<option value="${esc(r.id)}"${st.roll===r.id?' selected':''}>${esc(rollLabel(r))}</option>`; });
   return out+(mo?'</optgroup>':''); }
@@ -2976,12 +3014,18 @@ function setVal(k,v){
 }
 let playT=null;
 function stopPlay(){ if(playT){ clearInterval(playT); playT=null; } }
-function navList(){ const A=RL[st.ch]||[]; if(!A.length) return []; const K=A.filter(isKey).slice(0,24); if(K[0]!==A[0]) K.unshift(A[0]); return K; }   // newest first
+function navList(){ const A=RL[st.ch]||[]; if(!A.length) return []; const K=A.filter(r=>isKey(r)||isVeto(r)).slice(0,24); if(K[0]!==A[0]) K.unshift(A[0]); const r=curRoll(); if(r&&!K.includes(r)){ K.push(r); K.sort((a,b)=>A.indexOf(a)-A.indexOf(b)); } return K; }   // newest first
 function navUI(){ const n=$('cgMNav'); if(!n) return; const L=navList(), r=curRoll(), i=Math.max(0,L.indexOf(r));
   const d=r&&r.date?new Date(r.date+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric'}):'';
-  n.innerHTML=`<button type="button" data-nav="1" aria-label="Older vote" ${i>=L.length-1?'disabled':''}>◀</button><span>${i===0?'Latest vote':'Earlier vote'}${d?' · '+esc(d):''}<em>${i+1} of ${L.length}</em></span><button type="button" data-nav="-1" aria-label="Newer vote" ${i<=0?'disabled':''}>▶</button>`; }
+  n.innerHTML=`<button type="button" data-nav="1" aria-label="Older vote" ${i>=L.length-1?'disabled':''}>◀</button><span>${isVeto(r)?'Veto override':i===0?'Latest vote':r===leadRoll(st.ch)?'Latest big vote':'Earlier vote'}${d?' · '+esc(d):''}<em>${i+1} of ${L.length}</em></span><button type="button" data-nav="-1" aria-label="Newer vote" ${i<=0?'disabled':''}>▶</button>`;
+  const vb=$('cgVeto'), V=vetoInfo(r); if(vb){ const h=V?`<b>${esc(V.t)}</b><span>${esc(V.d)}</span><em>${esc(V.s)}</em>`:''; if(vb._h!==h){ vb._h=h; vb.innerHTML=h; vb.hidden=!V; vb.classList.toggle('won',!!(V&&V.both)); } }
+  const mb=$('cgMine'); if(mb){ const M=mineIn(st.ch); const h=M.length?'<span class="mv-h">Your '+(st.ch==='H'?'rep':'senators')+' on this vote</span>'+M.map((o,j)=>mineHTML(o,r,j,'button')).join(''):'<button type="button" class="mv-add">+ Add your reps</button>'; if(mb._h!==h){ mb._h=h; mb.innerHTML=h; } } }
+/* a pulsing ring around your reps' seats */
+function mineRings(){ const svg=$('cgSvg'); const old=svg.querySelector('#cgMineG'); if(old) old.remove(); if(!MIN||st.fut||st.view==='map') return; const M=mineIn(st.ch); if(!M.length) return;
+  const g=el('g',{id:'cgMineG'}); M.forEach(o=>{ const c=svg.querySelector('circle[data-k="'+o.key+'"]'); if(!c) return; const k=el('g',{}); k.style.transform=c.style.transform; const R=(+c.getAttribute('r')||8)+4;
+    k.appendChild(el('circle',{r:R,class:'mr'})); k.appendChild(el('circle',{r:R,class:'mr mr2'})); g.appendChild(k); }); svg.appendChild(g); }
 function navGo(step){ const L=navList(); if(!L.length) return; let i=Math.max(0,L.indexOf(curRoll()))+step; i=Math.min(L.length-1,Math.max(0,i));
-  st.roll=i===0?'latest':L[i].id; draw(); if(st.sel) select(st.sel); navUI(); }
+  st.roll=L[i]===leadRoll(st.ch)?'latest':L[i].id; draw(); if(st.sel) select(st.sel); }
 function play(){ if(playT){ stopPlay(); draw(); return; }
   const L=RL[st.ch].filter(isKey).slice(0,40).reverse(); const cur=L.indexOf(curRoll()); if(!L.length) return; let i=cur>=0&&cur<L.length-1?cur+1:0;
   const go=()=>{ st.roll=L[i].id; draw(); if(st.sel) select(st.sel); i=(i+1)%L.length; };
@@ -3249,14 +3293,14 @@ function newsHTML(o){ const L=((DS.members||{})[o.key]||[]).filter(x=>/^https:\/
   if(!L.length) return '<span class="note">No named-author reporting on this member found yet in the outlets we check.</span>';
   return '<ul class="cg-news">'+L.slice().sort((a,b)=>String(b.d).localeCompare(String(a.d))).map(x=>`<li><span class="by">${esc(x.a)}</span><a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.t)}</a><span class="meta">${esc(dt(x.d).toUpperCase())} · ${esc((x.o||'Drop Site News').toUpperCase())}${x.n?' · '+esc(x.n):''}</span></li>`).join('')+'</ul>'; }
 function memHTML(o){
-  const p=pOf(o), v=vOf(o), a=aOf(o), L=curRoll(o.chamber)||{}, A=CG['att_'+o.chamber]||{}, h=hOf(o), latest=L===RL[o.chamber][0];
+  const p=pOf(o), v=vOf(o), a=aOf(o), L=curRoll(o.chamber)||{}, A=CG['att_'+o.chamber]||{}, h=hOf(o), latest=L===leadRoll(o.chamber);
   const M=o.funds&&o.funds.fid&&typeof moneyOf==='function'?moneyOf(o.funds.fid):null;
   const G=(window.CG_GRADES||{})[o.key], gl=G?G.label.split(' ')[0]:null, gc=gl?(GRB.find(x=>x[0]===gl)||[])[1]:null;
   const pctM=a&&a[1]?Math.round(1000*a[0]/a[1])/10:null;
   let YG=null; try{ YG=HOME.gradeOf(o); }catch(e){}
   const gHead=YG?`<div class="cm-hg"><b style="background:${YG.c}">${esc(YG.g)}</b><span>${esc(YG.k)}</span><em>${esc(YG.why)}</em>${YG.chips?`<span class="cm-hgi">${YG.chips}</span>`:''}<button type="button" class="cm-gme${YG.chips?' alt':''}">${YG.chips?'Change my issues':'Get my personal grade →'}</button></div>`:`<div class="cm-hg none"><b>?</b><span>No grade yet</span><em>Not enough record</em></div>`;
   const chips=[
-    `<div class="cm-c"><span>${latest?'Latest vote':'This vote'}</span>${v?`<b class="cg-pill" style="background:${VC[v]||'var(--bg)'};${VC[v]?'':'color:var(--ink);border:1px solid var(--muted)'}">${esc(VL[v])}</b>`:'<b class="note">—</b>'}<em>${esc(L.bill||'')}</em></div>`,
+    `<div class="cm-c"><span>${isVeto(L)?'Veto override':latest?'Latest big vote':'This vote'}</span>${v?`<b class="cg-pill" style="background:${VC[v]||'var(--bg)'};${VC[v]?'':'color:var(--ink);border:1px solid var(--muted)'}">${esc(VL[v])}</b>`:'<b class="note">—</b>'}<em>${esc(L.bill||'')}</em></div>`,
     `<div class="cm-c"><span>Lawmaking</span>${gl?`<b class="cg-pill" style="background:${gc}">${esc(gl)}</b><em>2023–24</em>`:'<b class="note">No rating yet</b>'}</div>`,
     `<div class="cm-c"><span>Missed votes</span>${pctM!=null?`<b>${pctM}%</b><i class="cm-meter"><i data-w="${Math.min(100,pctM*2)}%" style="width:0"></i></i><em>${a[0]} of ${a[1]}</em>`:'<b class="note">—</b>'}</div>`,
     `<div class="cm-c"><span>Raised</span><b>${o.funds&&typeof o.funds.raised==='number'?fmtM(o.funds.raised):'—'}</b><em>FEC</em></div>`
@@ -3479,6 +3523,7 @@ function showCong(on){ sec.hidden=!on; if(on&&!drawn){ drawn=true; fillNames();
     const stg=sec.querySelector('.cg-stage'); if(stg&&!$('cgMinCh')){ const t=document.createElement('div'); t.id='cgMinCh'; t.className='cg-minch'; t.setAttribute('role','radiogroup'); t.setAttribute('aria-label','Chamber');
       t.innerHTML='<span class="cg-mseg"><button type="button" role="radio" data-mch="H">House</button><button type="button" role="radio" data-mch="S">Senate</button></span><span class="cg-mseg" aria-label="Color dots by"><button type="button" role="radio" data-mc="party">By party</button><button type="button" role="radio" data-mc="vote">By vote</button></span><span class="cg-mseg cg-mcls" role="radiogroup" aria-label="Class year"><button type="button" role="radio" data-mcls="" title="All members">All</button><button type="button" role="radio" data-mcls="Freshman" title="Freshman: 1st term">Fr</button><button type="button" role="radio" data-mcls="Sophomore" title="Sophomore: 2nd term">So</button><button type="button" role="radio" data-mcls="Junior" title="Junior: 3rd term">Jr</button><button type="button" role="radio" data-mcls="Senior" title="Senior: 4th term or more">Sr</button></span>';
       const ti=document.createElement('div'); ti.className='cg-mtitle'; ti.id='cgMTitle'; stg.parentNode.insertBefore(ti,stg);
+      const vb=document.createElement('div'); vb.id='cgVeto'; vb.className='wys-veto'; vb.hidden=true; vb.setAttribute('role','status'); stg.parentNode.insertBefore(vb,stg);
       stg.parentNode.insertBefore(t,stg);
       if(!$('cgGlowDefs')){ const d=document.createElementNS('http://www.w3.org/2000/svg','svg'); d.id='cgGlowDefs'; d.setAttribute('width','0'); d.setAttribute('height','0'); d.setAttribute('aria-hidden','true'); d.style.position='absolute';
         d.innerHTML='<defs><filter id="cgGlow" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur in="SourceGraphic" stdDeviation="3.2" result="b"/><feColorMatrix in="b" type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 1.6 0" result="g"/><feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>'; sec.appendChild(d); }
@@ -3486,6 +3531,9 @@ function showCong(on){ sec.hidden=!on; if(on&&!drawn){ drawn=true; fillNames();
         const k=$('cgMKey'); if(k) k.innerHTML=st.mc==='vote'?'<span><i style="background:'+MVC.Y+'"></i>Yea</span><span><i style="background:'+MVC.N+'"></i>Nay</span><span><i class="nv"></i>Didn\'t vote</span>':'<span><i style="background:'+PC.D+'"></i>Democrat</span><span><i style="background:'+PC.R+'"></i>Republican</span><span><i style="background:'+PC.I+'"></i>Independent</span><span class="sep"></span><span><i style="background:#cfd6e2"></i>Yea</span><span><i class="ring"></i>Nay</span><span><i class="nv"></i>Didn\'t vote</span>'; ti.innerHTML='<span class="cgf-live"><i></i>Live</span><b>U.S. '+(st.ch==='H'?'House':'Senate')+'</b>'; navUI(); };
       const key=document.createElement('div'); key.className='cg-mkey'; key.id='cgMKey'; stg.parentNode.insertBefore(key,stg);
       const nav=document.createElement('div'); nav.className='cg-mnav'; nav.id='cgMNav'; stg.parentNode.insertBefore(nav,stg.nextSibling);
+      const mn=document.createElement('div'); mn.className='cg-mine'; mn.id='cgMine'; nav.parentNode.insertBefore(mn,nav.nextSibling);
+      mn.addEventListener('click',e=>{ if(e.target.closest('.mv-add')){ ME.open(1); return; } const b=e.target.closest('[data-k]'); if(b) select([b.dataset.k],true); });
+      document.addEventListener('wys:profile',()=>{ if(!sec.hidden&&!bs) { mineRings(); navUI(); } });
       nav.addEventListener('click',e=>{ const b=e.target.closest('[data-nav]'); if(b&&!b.disabled) navGo(+b.dataset.nav); });
       let sx=null,sy=0; stg.addEventListener('touchstart',e=>{ const p=e.touches[0]; sx=p.clientX; sy=p.clientY; },{passive:true});
       stg.addEventListener('touchend',e=>{ if(sx==null) return; const p=e.changedTouches[0], dx=p.clientX-sx, dy=p.clientY-sy; sx=null; if(Math.abs(dx)>60&&Math.abs(dx)>2*Math.abs(dy)) navGo(dx>0?1:-1); },{passive:true});
@@ -3518,11 +3566,16 @@ if(/#congress/.test(location.hash)){ decodeView(decodeURIComponent(location.hash
     const once=()=>SC.get().then(s=>{ const n=(s&&s.docs||[]).length; take(s&&s.docs); if(!Object.keys(XP.m).length) note('read ok, '+n+' docs, 0 posts'); }).catch(e=>note(e&&e.message||'read refused'));
     if(typeof SC.onSnapshot==='function'){ try{ SC.onSnapshot(s=>take(s&&s.docs),()=>{ once(); }); }catch(e){ once(); } setTimeout(()=>{ if(!Object.keys(XP.m).length) once(); },4000); } else await once(); }catch(e){}
   // roll calls added after this page was published (one document per vote, map of member id to vote)
-  try{ const R=db.collection('rolls'); const s=await R.get(); let n=0;
+  const takeRolls=async()=>{ const R=db.collection('rolls'); const s=await R.get(); let n=0;
     (s.docs||[]).forEach(d=>{ let x=d.data&&d.data(); if(!x||!x.vm||!['H','S'].includes(x.ch)) return; try{ x=JSON.parse(JSON.stringify(x)); }catch(e){ return; }
       if(addRoll({id:d.id,ch:x.ch,roll:+x.roll,yr:+x.yr,date:x.date,time:x.time||'',bill:x.bill||'',title:x.title||'',q:x.q||'',res:x.res||'',tot:x.tot||{},url:x.url||'',vm:x.vm})) n++; });
-    if(n){ sortRolls(); refresh(); } }catch(e){}
+    if(n){ sortRolls(); refresh(); try{ if(window.HOME&&document.documentElement.classList.contains('wh-on')) window.HOME.render(); }catch(e){} } };
+  try{ await takeRolls(); }catch(e){}
   ME.rollsReady();
+  /* while the page is open, look once a minute for a new roll call (data/tally.json is tiny) and load the votes only when there is one */
+  if(db._public){ let busy=false; const look=async()=>{ if(busy||document.hidden) return; busy=true; try{ const t=await fetch('data/tally.json',{cache:'no-cache'}).then(r=>r.json()); const nw=t.newest||{};
+      if(['H','S'].some(c=>nw[c]&&!RL[c].some(x=>x.id===nw[c]))){ db.reload(['congress','rolls']); apply((await q.get()).docs||[]); await takeRolls(); } }catch(e){} busy=false; };
+    setInterval(look,60000); document.addEventListener('visibilitychange',look); }
 }catch(e){} })();
 /* ---------- profile + 3-tap onboarding ----------
    Profile is saved privately per person in the page database (data/users/<id>/profile, unreadable even by the page owner),
@@ -3658,7 +3711,7 @@ const ME=(()=>{
   function tryAlerts(){ if(alertsShown||!readyRolls||!P.done||!P.alerts||!P.follows.length) return; alertsShown=true;
     const lines=[]; const next={...P.seen};
     ['H','S'].forEach(ch=>{ const L=RL[ch]; if(!L.length) return; const fol=P.follows.map(k=>BYKEY[k]).filter(o=>o&&o.chamber===ch); next[ch]=L[0].id;
-      const seen=P.seen&&P.seen[ch]; if(!seen||!fol.length) return; const stop=L.findIndex(r=>r.id===seen); const fresh=(stop<0?L.slice(0,8):L.slice(0,stop)).slice(0,8);
+      const seen=P.seen&&P.seen[ch]; if(!seen||!fol.length) return; const stop=L.findIndex(r=>r.id===seen); const fresh=(stop<0?L.slice(0,8):L.slice(0,stop)).slice().sort((a,b)=>isVeto(b)-isVeto(a)).slice(0,8);
       fresh.forEach(r=>{ const vm=vmOf(r); fol.forEach(o=>{ const v=vm[o.key]; lines.push({o,r,v}); }); }); });
     P.seen=next; save();
     if(!lines.length) return;
@@ -3680,7 +3733,7 @@ const HOME=(()=>{
   const word={Y:'Voted Yea',N:'Voted Nay',P:'Voted Present',NV:'Missed the vote'};
   function myReps(){ const P=ME.P; let L=[]; if(P.g) L=CONGO.filter(o=>(o.chamber==='H'&&o.g===P.g)||(o.chamber==='S'&&o.st===P.st));
     L.sort((a,b)=>(a.chamber==='H'?0:1)-(b.chamber==='H'?0:1)); (P.follows||[]).forEach(k=>{ const o=BYKEY[k]; if(o&&!L.includes(o)) L.push(o); }); return L; }
-  function status(o){ const L=RL[o.chamber]||[]; const r=L[0]; if(!r) return null; const v=vmOf(r)[o.key];
+  function status(o){ const r=leadRoll(o.chamber); if(!r) return null; const v=vmOf(r)[o.key];
     return {r, v, cls:v==='Y'?'y':v==='N'?'n':v==='NV'?'miss':'none', t:v?word[v]||v:'No vote recorded'}; }
   const STN={AL:'Alabama',AK:'Alaska',AZ:'Arizona',AR:'Arkansas',CA:'California',CO:'Colorado',CT:'Connecticut',DE:'Delaware',FL:'Florida',GA:'Georgia',HI:'Hawaii',ID:'Idaho',IL:'Illinois',IN:'Indiana',IA:'Iowa',KS:'Kansas',KY:'Kentucky',LA:'Louisiana',ME:'Maine',MD:'Maryland',MA:'Massachusetts',MI:'Michigan',MN:'Minnesota',MS:'Mississippi',MO:'Missouri',MT:'Montana',NE:'Nebraska',NV:'Nevada',NH:'New Hampshire',NJ:'New Jersey',NM:'New Mexico',NY:'New York',NC:'North Carolina',ND:'North Dakota',OH:'Ohio',OK:'Oklahoma',OR:'Oregon',PA:'Pennsylvania',RI:'Rhode Island',SC:'South Carolina',SD:'South Dakota',TN:'Tennessee',TX:'Texas',UT:'Utah',VT:'Vermont',VA:'Virginia',WA:'Washington',WV:'West Virginia',WI:'Wisconsin',WY:'Wyoming'};
   const GC={A:'#1f9d6b',B:'#5aa832',C:'#d9a400',D:'#e07b24',F:'#d64541'};
@@ -3711,7 +3764,7 @@ const HOME=(()=>{
     return {c:`<span class="wh-my" style="--gc:${GC[G.g]}" title="Your grade: agrees with you on ${G.n} of ${G.of} of your issues">${G.g}</span>`,d:`<span class="wh-agree">Agrees with you ${G.n} of ${G.of}</span><span class="wh-why">${ic}</span>`}; }
   function lawBadge(o){ const g=gOf(o); if(!g) return '<span class="wh-lg none" title="No Center for Effective Lawmaking rating yet">New</span>'; const c=(GRB.find(x=>x[0]===g)||[])[1]; return `<span class="wh-lg" style="--gc:${c}" title="Lawmaking grade, Center for Effective Lawmaking 2023–24: ${esc(g)} expectations">${esc(g)}</span>`; }
   function miss(o){ const a=aOf(o); return a&&a[1]?Math.round(1000*a[0]/a[1])/10:null; }
-  function fan(){ const ms=CONGO.filter(o=>o.chamber==='H'); const r=RL.H[0]; const vm=r?vmOf(r):{};
+  function fan(){ const ms=CONGO.filter(o=>o.chamber==='H'); const r=leadRoll('H'); const vm=r?vmOf(r):{};
     const grp=o=>{ const p=pOf(o); return p==='D'?0:p==='I'?1:2; }; const S=ms.slice().sort((a,b)=>grp(a)-grp(b));
     const pts=seatPos(S.length,12,487.5,575,150,455); let Y=0,N=0;
     const dots=S.map((o,i)=>{ const p=pts[i], c=PC[pOf(o)]||PC.I, v=vm[o.key]; if(v==='Y')Y++; else if(v==='N')N++;
@@ -3722,7 +3775,7 @@ const HOME=(()=>{
   let SCST='', NCH='H', NMORE=24, CITYK=''; try{ CITYK=localStorage.getItem('wysCity')||''; }catch(_){ }
   let LR=null, MY=null; function loadLocal(){ if(LR!==null) return; LR=false; Promise.all([localRoster(),fetch('data/local/mayors.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([a,b])=>{ LR=a||{}; MY=(b&&b.cities)||{}; if(SCOPE==='local') render(); }); }
   function card(o,loc){ const P=ME.P, s=status(o), m=miss(o), p=pOf(o), gb=gradeBox(o);
-      return `<button type="button" class="wh-rep${loc?'':' wh-folx'}" data-rep="${esc(o.key)}" data-local="${loc?1:0}">${gb.c}<span class="wh-avw"><span class="av">${avIn(o,80)}</span>${lawBadge(o)}</span><b>${esc(o.name)}</b><em>${o.chamber==='S'?'Senator · '+esc(o.st):'House · '+esc(distLabel(o.g))}${p?' · '+esc(PARTY[p]||p):''}${clsOf(o)?'<br>'+esc(clsTxt(o)):''}</em>${loc?'':'<span class="wh-folt">★ Following</span>'}${GONE[o.key]?`<span class="wh-gone">${esc(GONE[o.key].t)}</span>`:''}${gb.d}${s?`<span class="wh-chip ${s.cls}">${esc(s.t)}</span>`:''}${m!=null?`<span class="wh-miss">Missed ${m}% of votes</span>`:''}</button>`; }
+      return `<button type="button" class="wh-rep${loc?'':' wh-folx'}" data-rep="${esc(o.key)}" data-local="${loc?1:0}">${gb.c}<span class="wh-avw"><span class="av">${avIn(o,80)}</span>${lawBadge(o)}</span><b>${esc(o.name)}</b><em>${o.chamber==='S'?'Senator · '+esc(o.st):'House · '+esc(distLabel(o.g))}${p?' · '+esc(PARTY[p]||p):''}${clsOf(o)?'<br>'+esc(clsTxt(o)):''}</em>${loc?'':'<span class="wh-folt">★ Following</span>'}${GONE[o.key]?`<span class="wh-gone">${esc(GONE[o.key].t)}</span>`:''}${gb.d}${s?`<span class="wh-chip ${s.cls}">${esc(s.t)}${s.r?' · '+esc(isVeto(s.r)?'Veto override':voteName(s.r)):''}</span>`:''}${m!=null?`<span class="wh-miss">Missed ${m}% of votes</span>`:''}</button>`; }
   const GORD={A:0,B:1,C:2,D:3,F:4};
   function scopeBar(){ const b=(k,t)=>`<button type="button" data-scope="${k}" aria-pressed="${SCOPE===k}">${t}</button>`; return `<div class="wh-scope" role="group" aria-label="Show">${b('local','Local')}${b('state','State')}${b('national','National')}</div>`; }
   function stateHTML(){ const P=ME.P; const SL={...STN,DC:'District of Columbia'}; const ab=SCST||P.st||'CA'; const L=CONGO.filter(o=>o.st===ab).sort((a,b)=>(a.chamber==='S'?0:1)-(b.chamber==='S'?0:1)||String(a.g||'').localeCompare(String(b.g||'')));
@@ -3743,6 +3796,7 @@ const HOME=(()=>{
     const grp=(t,a)=>a&&a.length?`<div class="wh-rep wh-loc"><b>${esc(t)}</b><ul class="wh-ll">${a.map(li).join('')}</ul><span class="wh-miss">Grades coming</span></div>`:'';
     const C=R.county||{};
     return `<div class="wh-lochead"><h2>City &amp; county</h2><label class="wh-pick"><span>Your city</span><select data-city>${opts}</select></label></div><div class="wh-reps">${mc}${grp('City council',R.council)}${grp(C.name||'County board',C.board)}</div>`; }
+  function vetoRib(){ const L=['H','S'].map(c=>RL[c].find(vetoPinned)).filter(Boolean).sort((a,b)=>b.date.localeCompare(a.date)||(a.ch==='S'?-1:1)); const V=L.length?vetoInfo(L[0]):null; return V?`<span class="wys-veto${V.both?' won':''}"><b>${esc(V.t)}</b><span>${esc(V.d)}</span><em>${esc(V.s)}</em></span>`:''; }
   function render(){ const P=ME.P, reps=myReps(), f=fan(), r=f.r;
     const repHTML=reps.length?reps.map(o=>{ const loc=(o.chamber==='H'&&o.g===P.g)||(o.chamber==='S'&&o.st===P.st); return card(o,loc); }).join('')
       +(P.g&&VACANT[P.g]?`<div class="wh-rep"><b>Your House seat is vacant</b><em>${esc(VACANT[P.g])}</em></div>`:'')
@@ -3751,7 +3805,7 @@ const HOME=(()=>{
     H.innerHTML=`${scopeBar()}<div class="wh-hello"><h1>${V?esc(V.t):reps.length?'Your reps':'See who represents you'}</h1>${!V&&P.zip?`<button type="button" class="wh-zip" data-act="setup">${esc(P.zip)} · change</button>`:''}${V?V.bar:''}</div>
       <div class="wh-reps">${V?V.cards:repHTML+(reps.length?govHTML():'')}</div>${V?'':localExtra()}${(V?V.n:reps.length)?`<p class="wh-key">${Object.keys(ME.stance).length?'<b>Your grade</b> = how often their votes match your For/Against picks · <b>Record grade</b> = shows up to vote + lawmaking + funding (who pays them, and if the money lines up with their committee work; <a href="about.html#funding">how</a>) (until you have a personal grade) · ':'<button type="button" class="wh-sharp" data-act="sharpen">Get your personal grades →</button> · <b>Record grade</b> = shows up to vote + lawmaking + funding (who pays them, and if the money lines up with their committee work; <a href="about.html#funding">how</a>) · '}<b>Governor A–F</b> = promises kept (Said vs. Done) · <b>Above / Meets / Below</b> = lawmaking (Center for Effective Lawmaking)</p>`:''}
       <button type="button" class="wh-quiz" data-act="sharpen"><b>${Object.values(answers).some(v=>v!=null)?'Update your views':'Where do you stand?'}</b><em>10 quick questions · see who matches you · saved as you go</em><span aria-hidden="true">›</span></button>
-      <button type="button" class="wh-live" data-act="tally"><div class="wh-lh"><span class="wh-dot"></span>Live · Tally<span class="wh-open">Open ›</span></div>${f.svg}<div class="wh-score"><b>${f.Y}</b><i>–</i><b>${f.N}</b></div><div class="wh-bill">${r?esc((r.bill?r.bill+' · ':'')+r.res):'Latest House vote'}</div></button>
+      <button type="button" class="wh-live" data-act="tally"><div class="wh-lh"><span class="wh-dot"></span>Live · Tally<span class="wh-open">Open ›</span></div>${vetoRib()}${f.svg}<div class="wh-score"><b>${f.Y}</b><i>–</i><b>${f.N}</b></div><div class="wh-bill">${r?esc((r.bill?r.bill+' · ':'')+r.res):'Latest House vote'}</div>${(()=>{ const M=[...mineIn('H'),...mineIn('S')]; return M.length?`<div class="cg-mine wh-mine"><span class="mv-h">How your reps voted</span>${M.map((o,i)=>{ const x=leadRoll(o.chamber); return mineHTML(o,x,i,'span').replace('</em>',' · '+esc(voteName(x))+'</em>'); }).join('')}</div>`:''; })()}</button>
       <div class="wh-tiles">
         <button type="button" data-act="tally"><span class="wh-ic">◉</span>Tally<em>Congress live</em></button>
         <button type="button" data-act="map"><span class="wh-ic">▦</span>Map<em>Every district</em></button>
