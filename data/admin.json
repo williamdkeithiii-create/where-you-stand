@@ -7164,6 +7164,261 @@
      ]
     }
    ]
+  },
+  {
+   "id": "roy-pbs-2026-12-02",
+   "official": "Chip Roy",
+   "role": "U.S. Representative, Texas (TX-21)",
+   "outlet": "PBS News",
+   "show": "PBS NewsHour",
+   "date": "2026-12-02",
+   "transcript_url": "https://www.pbs.org/newshour/show/rep-chip-roy-pushes-for-stock-trading-ban-across-all-3-branches",
+   "video_url": "https://www.pbs.org/newshour/show/rep-chip-roy-pushes-for-stock-trading-ban-across-all-3-branches",
+   "skipped_count": 23,
+   "skipped": [
+    "try to work through the complexities of people who have different arrangements: opinion",
+    "if we can move the ball forward and get a bill done next week: conditional, names no action he will take",
+    "that would be a giant step forward: opinion",
+    "I think the president is interested in trying to make sure that we clean up Washington: claim about motives",
+    "there's been positive conversations in the White House on this topic: private conversations, not a public record",
+    "I would vote for a complete and total divestiture: hypothetical, names no bill",
+    "in order to get 218 votes and to get it through the Senate: opinion on strategy",
+    "require that you only hold for the president, vice president, members of the Supreme Court: describes a proposal",
+    "we will have to go look and see what we do about adult children: declined question",
+    "It's really hard to say that you're going to limit adult children: opinion",
+    "what it ought to be is the equal rules for Congress, the executive branch: opinion",
+    "I think we go as far as we could go: opinion",
+    "I obviously support going as far as we can go on it: opinion",
+    "I never went to any of the NRCC events: attendance is not a public record",
+    "I would go home to Texas just to spend the weekend with my family: personal detail",
+    "there are things we could do to try to clean up that process: opinion",
+    "it's way too much of the percentage of our time: opinion",
+    "I'm proud that we made some changes: opinion",
+    "we haven't gone far enough, and, frankly, we regressed over the last year: opinion",
+    "How much have we spent in Ukraine, Russia: a question, no claim",
+    "we have got to modernize our military: opinion",
+    "I would like to force more of a conversation to my tax-cutting Republican friends: general goal",
+    "you can't have your cake and eat it too: opinion"
+   ],
+   "status": "held",
+   "checked": "2026-12-17",
+   "held_reason": "11 statements are rated and the two reviewers agree on 10. They differ on statement 11 (Iran war cost): matches or partly matches; the Pentagon's $48.3 billion figure given to the Senate on Nov. 19, 2026 needs an official source. Statement 8: the House foreign travel reports for 2019 to 2026 should all be searched, because a clean search would support his claim. Statements 1, 4 and 7 need their words confirmed on PBS's video. Statement 7: it should be confirmed that he means his own fundraising. Statement order and the skipped list also need a read against PBS's page.",
+   "statements": [
+    {
+     "n": 1,
+     "kind": "claim",
+     "quote": "she and I got together to put together a bipartisan bill, the first significant bill to ban congressional stock trading",
+     "rating": "Partly matches",
+     "why": "Roy and Rep. Spanberger announced their bipartisan bill in June 2020, but the Ban Conflicted Trading Act had already been introduced in the Senate in 2018 and 2019 and in the House in March 2020; \"significant\" is not graded.",
+     "sources": [
+      {
+       "t": "Rep. Roy: Rep. Chip Roy On TRUST In Congress Act",
+       "u": "https://roy.house.gov/media/press-releases/rep-chip-roy-trust-congress-act",
+       "d": "2020-06-15"
+      },
+      {
+       "t": "Rep. Neguse: Neguse, Krishnamoorthi, and Ocasio-Cortez introduce legislation",
+       "u": "https://neguse.house.gov/media/press-releases/representatives-neguse-krishnamoorthi-and-ocasio-cortez-introduce-legislation",
+       "d": "2020-03-24"
+      },
+      {
+       "t": "Sen. Merkley: Merkley, Brown Introduce Legislation to Stop Government Officials From Profiting Off of Their Positions",
+       "u": "https://www.merkley.senate.gov/merkley-brown-introduce-legislation-to-stop-government-officials-from-profiting-off-of-their-positions/",
+       "d": "2018-12"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": false
+    },
+    {
+     "n": 2,
+     "kind": "claim",
+     "quote": "It would maintain the ban on the purchasing of stocks and equities, but it would allow you to hold what you have.",
+     "rating": "Matches the record",
+     "why": "H.R. 7008 bars members, spouses and dependent children from buying covered stocks and does not require them to sell what they hold.",
+     "sources": [
+      {
+       "t": "H.R. 7008, Stop Insider Trading Act, as passed by the House",
+       "u": "https://www.govinfo.gov/content/pkg/BILLS-119hr7008eh/html/BILLS-119hr7008eh.htm",
+       "d": "2026-07-22"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 3,
+     "kind": "claim",
+     "quote": "it would provide for mandatory transparency pregame seven days out on the sale",
+     "rating": "Matches the record",
+     "why": "H.R. 7008 requires a public notice 7 to 14 days before a sale.",
+     "sources": [
+      {
+       "t": "H.R. 7008, Stop Insider Trading Act, as passed by the House",
+       "u": "https://www.govinfo.gov/content/pkg/BILLS-119hr7008eh/html/BILLS-119hr7008eh.htm",
+       "d": "2026-07-22"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 4,
+     "kind": "claim",
+     "quote": "That's the same rules that the SEC has for publicly traded companies.",
+     "rating": "Does not match the record",
+     "why": "SEC rules have company insiders file a sale notice when the sell order is placed and report most trades within two business days afterward; they set no seven-day advance public notice.",
+     "sources": [
+      {
+       "t": "17 CFR 230.144 (SEC Rule 144)",
+       "u": "https://www.law.cornell.edu/cfr/text/17/230.144",
+       "d": ""
+      },
+      {
+       "t": "SEC Investor Bulletin: Insider Transactions and Forms 3, 4, and 5",
+       "u": "https://www.investor.gov/news-alerts/investor-bulletins/investor-bulletin-insider-transactions-forms-3-4-5",
+       "d": ""
+      }
+     ],
+     "second": "Does not match the record",
+     "agree": true,
+     "video_checked": false
+    },
+    {
+     "n": 5,
+     "kind": "claim",
+     "quote": "So that's what the Republicans passed, but it does not apply to the president and the Supreme Court.",
+     "rating": "Matches the record",
+     "why": "The bill the House passed on July 22, 2026 covers only members of Congress, their spouses and dependent children.",
+     "sources": [
+      {
+       "t": "H.R. 7008, Stop Insider Trading Act, as passed by the House",
+       "u": "https://www.govinfo.gov/content/pkg/BILLS-119hr7008eh/html/BILLS-119hr7008eh.htm",
+       "d": "2026-07-22"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 6,
+     "kind": "claim",
+     "quote": "that was a $30 million race between my opponent and myself for one single congressional seat",
+     "rating": "Matches the record",
+     "why": "The two campaigns spent about $15.1 million and outside groups about $13.2 million, for a total of about $28 million.",
+     "sources": [
+      {
+       "t": "FEC: Chip Roy, 2019-2020",
+       "u": "https://www.fec.gov/data/candidate/H8TX21307/?cycle=2020&election_full=true",
+       "d": "2020"
+      },
+      {
+       "t": "FEC: Wendy Davis, 2019-2020",
+       "u": "https://www.fec.gov/data/candidate/H0TX21148/?cycle=2020&election_full=true",
+       "d": "2020"
+      },
+      {
+       "t": "ProPublica Itemizer (FEC data): Texas 21st District, 2020 outside spending",
+       "u": "https://projects.propublica.org/itemizer/races/2020/states/tx/house/21",
+       "d": "2020"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 7,
+     "kind": "claim",
+     "quote": "it was about $6 million or $7 million of hard money in that race",
+     "rating": "Does not match the record",
+     "why": "Roy's campaign reported $5.1 million in receipts for 2019-2020.",
+     "sources": [
+      {
+       "t": "FEC: Chip Roy, 2019-2020",
+       "u": "https://www.fec.gov/data/candidate/H8TX21307/?cycle=2020&election_full=true",
+       "d": "2020"
+      }
+     ],
+     "second": "Does not match the record",
+     "agree": true,
+     "video_checked": false
+    },
+    {
+     "n": 8,
+     "kind": "claim",
+     "quote": "I never took any CODELs.",
+     "rating": "No record found",
+     "why": "No official record was found that confirms or contradicts this; the House travel reports have not all been searched.",
+     "sources": [
+      {
+       "t": "House Clerk: foreign travel report, fourth quarter 2024",
+       "u": "https://disclosures-clerk.house.gov/foreign-reports/2024q4nov14.txt",
+       "d": "2024"
+      }
+     ],
+     "second": "No record found",
+     "agree": true,
+     "searched": [
+      "House Clerk foreign travel report, fourth quarter 2024",
+      "web search of Congressional Record foreign travel reports"
+     ]
+    },
+    {
+     "n": 9,
+     "kind": "claim",
+     "quote": "We're almost $41 trillion in debt.",
+     "rating": "Matches the record",
+     "why": "Treasury put total public debt at $40.85 trillion on Dec. 2, 2026.",
+     "sources": [
+      {
+       "t": "Treasury: Debt to the Penny",
+       "u": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/debt_to_penny?filter=record_date:gte:2026-11-25,record_date:lte:2026-12-04&sort=-record_date",
+       "d": "2026-12-02"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 10,
+     "kind": "claim",
+     "quote": "It's piling up at $2 trillion a year.",
+     "rating": "Matches the record",
+     "why": "The federal deficit for fiscal 2026 was about $2.0 trillion.",
+     "sources": [
+      {
+       "t": "CBO: Monthly Budget Review",
+       "u": "https://www.cbo.gov/publication/61986",
+       "d": "2026-11-09"
+      },
+      {
+       "t": "GAO: FY 2026 and FY 2025 Schedules of Federal Debt",
+       "u": "https://files.gao.gov/reports/GAO-27-108795/index.html",
+       "d": "2026"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 11,
+     "kind": "claim",
+     "quote": "We're now at what, $50 billion, $60 billion in Iran?",
+     "rating": "Matches the record",
+     "why": "CBO estimated $38 billion through Aug. 1, 2026 plus $2 billion to $3 billion a month, or about $46 billion to $50 billion by the interview, at the low end of his range.",
+     "sources": [
+      {
+       "t": "CBO: cost of the war with Iran",
+       "u": "https://www.cbo.gov/publication/62756",
+       "d": "2026-09-15"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": false,
+     "video_checked": false
+    }
+   ]
   }
  ],
  "roster": [
