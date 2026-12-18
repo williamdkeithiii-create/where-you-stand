@@ -44,6 +44,7 @@ def newest_news(col):
 # kind, time of last update, limit in hours (what the site promises plus slack for a skipped GitHub run)
 CHECKS = [
     ('Votes and attendance', ts(j('data/congress.json').get('exported')), 2),
+    ('Administration ticker', ts(j('data/admin_ticker.json').get('updated')), 2),
     ('Congress and governor headlines', newest_news('news'), 2),
     ('Officials headlines feed', ts(j('data/official.json').get('exported')), 2),
     ('State news', ts(j('data/state.json').get('exported')), 2),
@@ -81,6 +82,9 @@ if ACT:
                   '[.[] | select(.status=="queued" or .status=="in_progress" or .status=="waiting" or .status=="pending")] | length')
         if (busy or '0') == '0':
             gh('workflow', 'run', 'update.yml', '--ref', 'main'); print('started a headline update (headlines were %d minutes old)' % head_age)
+    tick_age = next(((NOW - t).total_seconds() / 60 for n, t, _ in CHECKS if n == 'Administration ticker' and t), 999)
+    if tick_age > 70:
+        gh('workflow', 'run', 'ticker.yml', '--ref', 'main'); print('started a ticker check (ticker was %d minutes old)' % tick_age)
     title = 'Data is behind'
     num = gh('issue', 'list', '--state', 'open', '--search', 'in:title "%s"' % title, '--json', 'number', '-q', '.[0].number')
     if late and not num:

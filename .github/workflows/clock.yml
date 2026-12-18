@@ -1,4 +1,4 @@
-name: Clock (starts vote checks every 5 minutes and the hourly update)
+name: Clock (starts vote and ticker checks every 5 minutes and the hourly update)
 
 # GitHub skips most scheduled runs for this repo, and a run started by the repo's own token does not
 # trigger "workflow_run" chains. So one long job keeps time itself: it starts a vote check every
@@ -35,6 +35,8 @@ jobs:
             m=$(date -u +%M); h=$(date -u +%H)
             # vote check at about :04, :09, :14 and so on
             if [ "$(busy votes.yml)" = "0" ]; then gh workflow run votes.yml --ref main && echo "$(date -u +%H:%M) vote check started"; fi
+            # administration ticker, same pace (saves only when something new was posted, or once an hour to show it is alive)
+            if [ "$(busy ticker.yml)" = "0" ]; then gh workflow run ticker.yml --ref main && echo "$(date -u +%H:%M) ticker check started"; fi
             # hourly update once per clock hour, in the first 20 minutes of the hour
             if [ "$h" != "$last_hour" ] && [ "$((10#$m))" -lt 20 ] && [ "$(busy update.yml)" = "0" ]; then
               gh workflow run update.yml --ref main && echo "$(date -u +%H:%M) hourly update started"; last_hour=$h

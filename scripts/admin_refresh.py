@@ -25,7 +25,8 @@ Rules:
   - The president is read from the newest Federal Register document. If it differs from data/admin.json,
     the ticker shows the new administration's actions and the page shows "Grade coming" for the new president.
 
-Usage: python3 -I scripts/admin_refresh.py REPO_DIR [--offline FIXTURE_DIR]
+Usage: python3 -I scripts/admin_refresh.py REPO_DIR [--offline FIXTURE_DIR] [--ticker-only]
+  --ticker-only   write data/admin_ticker.json and nothing else (ticker.yml runs this about every 5 minutes)
 """
 import html, json, os, re, sys, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
@@ -517,6 +518,12 @@ def main():
               'events': sorted(evs.values(), key=lambda e: e.get('last', ''), reverse=True)}
     switched = bool(pres and pres != ADMIN['president']['slug'])
     ticker['new_administration'] = switched
+    if '--ticker-only' in sys.argv:
+        tmp = P('data', 'admin_ticker.json.tmp')
+        json.dump(ticker, open(tmp, 'w'), indent=1, ensure_ascii=False)
+        os.replace(tmp, P('data', 'admin_ticker.json'))
+        print('ticker only', len(items), status, '| newest', items[0]['d'], items[0]['t'][:80])
+        return
 
     key = os.environ.get('YOUTUBE_API_KEY', '')
     old_m = json.load(open(P('data', 'admin_moments.json'))) if os.path.exists(P('data', 'admin_moments.json')) else {'items': []}

@@ -42,7 +42,9 @@ const RMV = Object.keys(RM.m).find(k => APPM[k] && RM.m[k].slice(0, 5).some(x =>
     let p = await page(vp); let r = await info(p);
     ok(r.bar && r.barTop < 320, `live bar shows near the top of the front page (${Math.round(r.barTop)}px down)` + w);
     ok(r.barH > 0 && r.barH < 140, `bar is slim (${Math.round(r.barH)}px tall)` + w);
-    ok(r.barTick >= Math.min(40, T.items.length), `bar crawl shows ${r.barTick} items (grades first, then official actions)` + w);
+    const day = T.items.filter(i => Date.now() - Date.parse(i.d) < 864e5), wantN = day.length ? Math.min(40, day.length) : Math.min(12, T.items.length);
+    const lead = await p.evaluate(() => [...document.querySelectorAll('#abRun .ab-i:not(.ab-dup)')].map(x => x.querySelector('b').textContent.trim()));
+    ok(lead.findIndex(k => k === 'Graded' || k === 'Cabinet') === wantN && r.barTick > wantN, `crawl opens with the ${wantN} newest official posts (${day.length ? 'last 24 hours' : 'quiet day'}), then grades` + w);
     const vm = await p.evaluate(() => [...document.querySelectorAll('#abRun .ab-i:not(.ab-dup)')].map(x => { const v = x.querySelectorAll('.ab-v'); return v.length === 1 ? v[0].textContent : 'x' + v.length; }));
     const MK = ['✓ Verified', 'Matched: 2 sources', 'Being checked', 'Not checked yet'];
     ok(vm.length > 0 && vm.every(v => MK.includes(v)), `every ticker item shows one check mark (${MK.map(k => k + ' ' + vm.filter(v => v === k).length).join(', ')})` + w);
@@ -52,7 +54,7 @@ const RMV = Object.keys(RM.m).find(k => APPM[k] && RM.m[k].slice(0, 5).some(x =>
     ok(feed.length > 0 && feed.every(c => c.s === 'Said' || c.s === 'Done'), `every action and statement says Said or Done (${feed.filter(c => c.s === 'Said').length} said, ${feed.filter(c => c.s === 'Done').length} done)` + w);
     ok(!feed.some(c => c.s === 'Said' && /\bok\b|\bchk\b/.test(c.v)), 'no statement is ever marked Verified or Being checked (said is never counted as done)' + w);
     const actOk = feed.filter(c => /\bok\b/.test(c.v)).length;
-    ok(actOk === T.items.slice(0, 40).filter(i => doneU.has(i.u)).length, `only actions counted in the grade say Verified (${actOk})` + w);
+    ok(actOk === T.items.slice(0, wantN).filter(i => doneU.has(i.u)).length, `only actions counted in the grade say Verified (${actOk})` + w);
     // Department heads, one by one
     await p.click('#wysAdminBar [data-abf="cab"]'); await p.waitForTimeout(300);
     const cab = await p.evaluate(() => [...document.querySelectorAll('#abRun .ab-i:not(.ab-dup)')].filter(x => x.querySelector('b').textContent.trim() === 'Cabinet').map(x => ({ t: x.querySelector('span').textContent, g: (x.querySelector('.ab-ig') || {}).textContent || '' })));
@@ -74,7 +76,8 @@ const RMV = Object.keys(RM.m).find(k => APPM[k] && RM.m[k].slice(0, 5).some(x =>
     ok(tg.chips.length > 0 && tg.chips.every(c => /^[ABCDF]$|^Grade coming$|^Not enough record$/.test(c)), `ticker items show the official's grade (${tg.chips.length} chips: ${[...new Set(tg.chips)].join(', ')})` + w);
 
     await p.screenshot({ path: `test-shots/admin-alerts-${vp.width}.png` });
-    const liveEv = (T.events || []).filter(v => { const end = Date.parse((v.end || v.start || '') + 'T23:59:59Z'), last = Date.parse(v.last || ''); return (end && end >= Date.now() - 864e5) || (last && last >= Date.now() - 2 * 864e5); });
+    const evOn = v => v.start && Date.now() >= Date.parse(v.start + 'T05:00:00Z') && Date.now() < Date.parse((v.end || v.start) + 'T05:00:00Z') + 864e5;
+    const liveEv = (T.events || []).filter(evOn);
     ok(await p.evaluate(n => document.querySelectorAll('#abEv .ab-ev').length === Math.min(2, n), liveEv.length), `live summits show as a chip in the bar (${liveEv.map(v => v.name).join(', ') || 'none live'})` + w);
     await p.evaluate(() => { localStorage.removeItem('wysFollow'); localStorage.removeItem('wysAlertSeen'); });
     // Paid side, test version only: locked until "Try the test version"; grades, ticker and basic alerts stay free

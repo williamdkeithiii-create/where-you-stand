@@ -1,0 +1,40 @@
+name: Administration ticker (every 5 minutes)
+
+# Will, Dec 18, 2026: the ticker updates in close to real time. clock.yml starts this every 5 minutes; the schedule below and
+# the watchdog in votes.yml are backups. This is the only job that saves data/admin_ticker.json. It saves when an official
+# source posted something new, or once an hour to show it is alive, so the site is not rebuilt every 5 minutes.
+
+on:
+  schedule:
+    - cron: '12,42 * * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ticker
+  cancel-in-progress: false
+
+jobs:
+  ticker:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: New official posts (Federal Register, White House, Senate, departments)
+        timeout-minutes: 4
+        run: python3 -I scripts/admin_refresh.py . --ticker-only
+      - name: Save changes
+        run: |
+          if python3 -I scripts/ticker_unchanged.py; then echo "nothing new"; exit 0; fi
+          git config user.name "where-you-stand-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/admin_ticker.json
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -q -m "Ticker update $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3 4 5; do git pull -q --rebase --autostash && git push -q && exit 0; sleep $((i*7)); done
+          exit 1

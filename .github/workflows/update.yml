@@ -82,6 +82,7 @@ jobs:
         run: |
           git config user.name "where-you-stand-bot"
           git config user.email "actions@users.noreply.github.com"
+          git checkout -q HEAD -- data/admin_ticker.json   # ticker.yml is the only job that saves this file, so the two never collide
           git add data news newsleg index.html scripts/people.json
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
           git commit -m "Hourly update $(date -u +%Y-%m-%dT%H:%MZ)"

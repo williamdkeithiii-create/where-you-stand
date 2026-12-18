@@ -4777,7 +4777,7 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
 })();
 /* The administration (data/admin.json, data/admin_ticker.json, data/admin_moments.json).
    1. Ticker: official actions of the sitting administration, from the Federal Register, the White House and the
-      Senate, refreshed every hour. Titles are shown as the issuing office wrote them.
+      Senate, refreshed about every 5 minutes; an open page looks for new posts every minute. Titles are shown as the issuing office wrote them.
    2. Said vs. Done: the president's grade, same rules as every official. Interview checks are a separate score on
       the same scale and are never blended into it. Held interviews show no letter.
    3. Moments: clips from the outlets' own channels. Never part of any grade.
@@ -4877,8 +4877,11 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
       return {slug:h.slug,name:h.name,title:h.title,s:s,n:n,gaps:gaps,review:h.review,checked:h.checked,said_source:h.said_source,promises:h.promises}; });
     (A.heads_missing||[]).forEach(function(m){ out.push({name:m.name,title:m.title,missing:true,why:m.name+', '+m.title+'. '+m.why,n:0}); });
     return out; }
-  function evChips(){ var box=document.getElementById('abEv'); if(!box) return; var now=Date.now();
-    var L=((T&&T.events)||[]).filter(function(v){ var end=Date.parse((v.end||v.start||'')+'T23:59:59Z'), last=Date.parse(v.last||''); return (end&&end>=now-86400000)||(last&&last>=now-2*86400000); }).slice(0,2);
+  /* "Live" means live (Will, Dec 18, 2026): an event carries the word only from the day it starts to the end of its last day,
+     Washington time. Later posts about it never bring the label back. */
+  function evOn(v){ if(!v||!v.start) return false; var s=Date.parse(v.start+'T05:00:00Z'), x=Date.parse((v.end||v.start)+'T05:00:00Z')+86400000, now=Date.now(); return now>=s&&now<x; }
+  function evChips(){ var box=document.getElementById('abEv'); if(!box) return;
+    var L=((T&&T.events)||[]).filter(evOn).slice(0,2);
     box.innerHTML=L.map(function(v){ return '<button type="button" class="ab-f ab-ev" data-abf="ev:'+e(v.id)+'" aria-pressed="'+(ABF==='ev:'+v.id)+'">Live: '+e(v.name)+(v.where?' · '+e(v.where):'')+'</button>'; }).join(''); }
   function seenAl(){ try{ return JSON.parse(localStorage.getItem('wysAlertSeen')||'{}')||{}; }catch(_){ return {}; } }
   function alerts(){
@@ -4908,7 +4911,12 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
       +(window.Notification?'<button type="button" id="abPush">'+(Notification.permission==='granted'?'Phone alerts on':'Turn on phone alerts')+'</button> <span class="tn-note">Sends a phone alert when you open Where You Stand and something new came in.</span>':'')+'</div>';
     c.hidden=false; ABSEL=-2; setPause(true);
     ABAL.forEach(function(x){ seen[x.id]=1; }); try{ localStorage.setItem('wysAlertSeen',JSON.stringify(seen)); }catch(_){} var bn=document.getElementById('abBn'); if(bn) bn.hidden=true; }
+  /* The crawl opens with the last 24 hours of official posts, newest first, then the grades (Will, Dec 18, 2026). On a day with
+     no official posts (a weekend or holiday) it shows the newest 12, each with its own date. Older posts stay under the filters and Details. */
+  function newsNow(L){ var now=Date.now(), F=L.filter(function(x){ return now-Date.parse(x.d)<86400000; }); return F.length?F.slice(0,40):L.slice(0,12); }
   function barRender(){
+    if(ABF.indexOf('ev:')===0&&!((T&&T.events)||[]).some(function(v){ return 'ev:'+v.id===ABF&&evOn(v); })){ ABF='all'; [].forEach.call(bar.querySelectorAll('[data-abf]'),function(x){ x.setAttribute('aria-pressed',String(x.dataset.abf==='all')); }); }
+    BARAT=Date.now();
     var g=document.getElementById('abG'), run=document.getElementById('abRun'), tm=document.getElementById('abTm');
     if(T&&T.new_administration){ g.textContent='Grade coming'; g.style.color=''; }
     else { try{ var s=oneS('president',score(A.president.promises)); g.textContent=s?s.grade:'–'; g.style.color=s?gc(s.grade):''; g.title=s?'Said vs. Done: '+s.pct+' of 100':''; }catch(_){ g.textContent='–'; } }
@@ -4932,11 +4940,11 @@ var VT={ok:'✓ Verified',mt:'Matched: 2 sources',chk:'Being checked',no:'Not ch
       gt:s?' '+s.pct+' of 100 on '+s.n+' checked promises':'',full:h.missing?h.why:(h.name+', '+h.title+'. '+(s?'Said vs. Done grade '+s.grade+' ('+s.pct+' of 100) on '+s.n+' promises from '+(h.said_source.t||'their hearing')+'.':'Not enough record yet: '+h.n+' of 5 graded promises.')+(h.gaps?' Said but not done: '+h.gaps+'.':'')+(h.review==='hold'?' One rating is held for a second check.':' Quotes and links checked by our editor.')),
       links:h.said_source?[['What they said (official record)',h.said_source.u]]:[]}; });
     var EV=ABF.indexOf('ev:')===0?ALL.filter(function(x){ return x.ev.indexOf(ABF.slice(3))>=0; }):null;
-    var L=EV?EV:ABF==='Graded'?G.concat(CB):ABF==='cab'?CB.concat(ALL.filter(function(x){return x.who.length;}).slice(0,30)):ABF==='said'?SD:ABF==='act'?AC:repTick().concat(G.slice(0,15),CB.slice(0,8),ALL.slice(0,40)); ABL=L; ABSEL=-1;
+    var L=EV?EV:ABF==='Graded'?G.concat(CB):ABF==='cab'?CB.concat(ALL.filter(function(x){return x.who.length;}).slice(0,30)):ABF==='said'?SD:ABF==='act'?AC:repTick().concat(newsNow(ALL),G.slice(0,15),CB.slice(0,8)); ABL=L; ABSEL=-1;
     evChips(); alerts();
     var still=(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)||L.length<2;
     if(!L.length){ run.innerHTML='<span class="note" style="padding:8px">'+(ABF==='Graded'?'No interview grades yet.':'Nothing yet.')+'</span>'; tm.classList.add('still'); return; }
-    function it(i,k,d){ return '<button type="button" class="ab-i'+(i.rep?' ab-rep':'')+(d?' ab-dup" aria-hidden="true" tabindex="-1"':'"')+' data-k="'+k+'">'+(i.side?'<i class="ab-s '+i.side+'">'+(i.side==='said'?'Said':'Done')+'</i>':'')+'<b>'+e(i.kind)+'</b>'+(i.g?'<i class="ab-ig" style="background:'+gc(i.g)+'" title="Said vs. Done grade">'+e(i.g)+'</i>':i.gl?'<i class="ab-ig ab-gl">'+e(i.gl)+'</i>':'')+(i.v?'<i class="ab-v '+i.v+'">'+e(VT[i.v])+'</i>':'')+'<span>'+e(i.t)+'</span><em>'+e(when(i.d))+'</em></button>'; }
+    function it(i,k,d){ return '<button type="button" class="ab-i'+(i.rep?' ab-rep':'')+(d?' ab-dup" aria-hidden="true" tabindex="-1"':'"')+' data-k="'+k+'">'+(i.side?'<i class="ab-s '+i.side+'">'+(i.side==='said'?'Said':'Done')+'</i>':'')+'<b>'+e(i.kind)+'</b>'+(i.g?'<i class="ab-ig" style="background:'+gc(i.g)+'" title="Said vs. Done grade">'+e(i.g)+'</i>':i.gl?'<i class="ab-ig ab-gl">'+e(i.gl)+'</i>':'')+(i.v?'<i class="ab-v '+i.v+'">'+e(VT[i.v])+'</i>':'')+'<span>'+e(i.t)+'</span><em>'+e((i.kind==='Cabinet'&&i.d?'Checked ':i.kind==='Graded'&&i.d?'Interview ':'')+when(i.d))+'</em></button>'; }
     ABVX=VX;
     run.innerHTML=L.map(function(i,k){ return it(i,k,0); }).join('')+(still?'':L.map(function(i,k){ return it(i,k,1); }).join(''));
     run.style.animationDuration=Math.max(40,L.length*5)+'s'; tm.classList.toggle('still',still);
@@ -4965,7 +4973,7 @@ var VT={ok:'✓ Verified',mt:'Matched: 2 sources',chk:'Being checked',no:'Not ch
     var list=L.slice(0,12).map(function(i){ return '<li><strong>'+e(i.kind)+(i.n?' '+e(i.n):'')+':</strong> '+a(i.u,i.t)+' <span class="tn-note">'+e(i.src)+' · '+e(when(i.d))+(i.related?' · related to promise '+i.related.join(', ')+' (being checked; the grade changes only after review)':'')+'</span></li>'; }).join('');
     return '<div class="tn-i"><p class="tn-n">Latest official actions</p>'
       +'<details open><summary>All recent actions ('+T.items.length+')</summary><ul>'+list+'</ul></details>'
-      +'<p class="tn-note">Official actions from the Federal Register, the White House and the U.S. Senate, checked every hour'+(T.updated?' (last '+e(when(T.updated))+')':'')+'. Titles are shown as the issuing office wrote them.</p></div>';
+      +'<p class="tn-note">Official actions from the Federal Register, the White House and the U.S. Senate, checked about every 5 minutes'+'. Titles are shown as the issuing office wrote them.</p></div>';
   }
   function said(){
     var p=A.president;
@@ -5108,14 +5116,14 @@ var VT={ok:'✓ Verified',mt:'Matched: 2 sources',chk:'Being checked',no:'Not ch
   function evName(id){ var L=(RM&&RM.events)||[]; for(var i=0;i<L.length;i++) if(L[i].id===id) return L[i].name; return id; }
   function repItem(it){
     var vote=it.bills?(it.votes&&it.votes.length?'<p class="ab-rv"><strong>'+e(RC.VOTE_LABEL)+':</strong> '+it.votes.map(function(v){ return '<b>'+e(vword(v.vote))+'</b> on '+e(v.bill)+(v.q?', '+e(v.q):'')+' ('+e(when(v.date))+(v.res?', '+e(v.res):'')+')'+(ok(v.url)?' · '+a(v.url,'Roll call record'):''); }).join('<br>')+'</p>':'<p class="ab-rv"><strong>'+e(RC.VOTE_LABEL)+':</strong> '+e(RC.NO_VOTE)+'</p>'):'<p class="ab-rv tn-note">'+e(RC.NO_BILL)+'</p>';
-    return '<li class="ab-rm" data-rid="'+e(it.id)+'">'+((it.ev||[]).length?'<i class="ab-lv">'+e(RC.LIVE_LABEL)+': '+e(evName(it.ev[0]))+'</i>':'')+'<i class="ab-s said">Said</i> <i class="ab-v no">Not checked yet</i> <b>'+e(it.kind)+'</b><br>'+a(it.u,it.t)+' <span class="tn-note">'+e(it.src)+' · '+e(when(it.d))+'</span>'
+    return '<li class="ab-rm" data-rid="'+e(it.id)+'">'+((it.ev||[]).length?'<i class="ab-lv">'+e(repLive(it)?RC.LIVE_LABEL:'Event')+': '+e(evName(it.ev[0]))+'</i>':'')+'<i class="ab-s said">Said</i> <i class="ab-v no">Not checked yet</i> <b>'+e(it.kind)+'</b><br>'+a(it.u,it.t)+' <span class="tn-note">'+e(it.src)+' · '+e(when(it.d))+'</span>'
       +(it.yt&&/^[\w-]{11}$/.test(it.yt)?'<div class="ab-ytw"><button type="button" class="ab-play" data-yt="'+e(it.yt)+'">'+e(RC.PLAY_BUTTON)+'</button></div>':'')+vote+'</li>'; }
   function repsSec(){
     var F=repsF().filter(function(k){ return repO(k); });
     var h='<div class="tn-i" data-paid="reps"><p class="tn-n">'+e(RC.REPS_TITLE)+'</p>';
     if(!RM) h+='<p class="tn-note">Loading…</p>';
     else if(!F.length) h+='<p class="tn-note">'+e(RC.REPS_EMPTY)+'</p>';
-    else F.forEach(function(k){ var o=repO(k), L=((RM.m||{})[k]||[]).slice().sort(function(x,y){ var a1=(x.ev||[]).length?1:0, b1=(y.ev||[]).length?1:0; return b1-a1||String(y.d).localeCompare(String(x.d)); }), g=repG(o);
+    else F.forEach(function(k){ var o=repO(k), L=((RM.m||{})[k]||[]).slice().sort(function(x,y){ var a1=repLive(x)?1:0, b1=repLive(y)?1:0; return b1-a1||String(y.d).localeCompare(String(x.d)); }), g=repG(o);
       h+='<div class="ab-rh"><b>'+e(o.name)+'</b><span class="tn-note">'+e(o.office||'')+'</span>'+(g?'<i class="ab-ig" style="font-style:normal;color:#fff;background:'+gc(g)+'">'+e(g)+'</i>':'')+'<button type="button" class="ab-fo" aria-pressed="true" data-rk="'+e(k)+'">Following</button></div>'
         +(L.length?'<ul style="padding:0;margin:0">'+L.slice(0,5).map(repItem).join('')+'</ul>':'<p class="tn-note">No posts from their official accounts in the last 30 days.</p>'); });
     var hits=RQ.length>1?repList().filter(function(o){ return o.name.toLowerCase().indexOf(RQ.toLowerCase())>=0; }).slice(0,8):[];
@@ -5126,12 +5134,13 @@ var VT={ok:'✓ Verified',mt:'Matched: 2 sources',chk:'Being checked',no:'Not ch
   function loadReps(){ if(RM||!member()) return; load('data/rep_media.json').then(function(r){ RM=r||{m:{},events:[]}; paidRender(); alerts(); try{ barRender(); }catch(_){} }); }
   /* Reps picked in the quiz or My Standpoint (Will, Dec 15, 2026): chosen reps are PAID, same gate as followed reps (wysMember=test on the
      test version). Each rides at the front of the ticker with their grade; a tap opens their card. The administration stays free. */
+  function repLive(it){ return (it.ev||[]).some(function(id){ return ((RM&&RM.events)||[]).some(function(v){ return v.id===id&&evOn(v); }); }); }
   function repTick(){ if(!member()) return []; if(!RM) loadReps(); var out=[]; repsF().forEach(function(k){ var o=repO(k); if(!o) return; var g=repG(o); var p=((RM&&RM.m)||{})[k]||[]; var x=p[0];
       out.push({rep:1,kind:'Your rep',g:g,gl:g?'':'Grade coming',gt:' '+o.name+'\'s Where You Stand grade',t:o.name+(x?': '+x.t.slice(0,140):' · '+(o.office||'')),d:x?x.d:'',src:x?x.src:'',side:x?'said':'',v:x?'no':'',
         full:o.name+', '+(o.office||'')+'. '+(g?'Grade '+g+(repPct(o)!=null?' ('+repPct(o)+' of 100)':'')+' on attendance, lawmaking and funding.':'Grade coming.')+(x?' Latest official post (Said, not checked yet, never graded): '+x.t:''),
         links:(x&&ok(x.u)?[['Official post',x.u]]:[])}); }); return out; }
   document.addEventListener('wys:profile',function(){ try{ barRender(); }catch(_){} });
-  function repAlerts(){ if(!member()||!RM) return []; var out=[]; repsF().forEach(function(k){ var o=repO(k); if(!o) return; ((RM.m||{})[k]||[]).forEach(function(it){ var live=(it.ev||[]).length;
+  function repAlerts(){ if(!member()||!RM) return []; var out=[]; repsF().forEach(function(k){ var o=repO(k); if(!o) return; ((RM.m||{})[k]||[]).forEach(function(it){ var live=repLive(it);
       if(!live&&Date.now()-Date.parse(it.d)>3*86400000) return; out.push({id:'rm:'+it.id,k:live?'Said at '+evName(it.ev[0]):'Said',t:o.name+': '+it.t.slice(0,160),u:it.u,d:it.d}); }); }); return out; }
   function paidRender(){ var el=document.getElementById('abPaid'); if(el) el.innerHTML=paidSec(); }
   function loadHist(){ loadReps(); if(H||!member()) return; load('data/admin_history.json').then(function(h){ H=h||{items:[]}; paidRender(); alerts(); }); }
@@ -5144,6 +5153,18 @@ var VT={ok:'✓ Verified',mt:'Matched: 2 sources',chk:'Being checked',no:'Not ch
   box.addEventListener('input',function(ev){ if(ev.target.id==='abRq'){ RQ=ev.target.value; var hits=RQ.length>1?repList().filter(function(o){ return o.name.toLowerCase().indexOf(RQ.toLowerCase())>=0; }).slice(0,8):[]; document.getElementById('abRres').innerHTML=repHits(hits); return; } if(ev.target.id==='abHq'){ HQ=ev.target.value; document.getElementById('abHres').innerHTML=histList(); } });
   box.addEventListener('change',function(ev){ if(ev.target.id==='abHw'){ HW=ev.target.value; document.getElementById('abHres').innerHTML=histList(); } });
   function load(u){ return fetch(u,{cache:'no-cache'}).then(function(r){ return r.ok?r.json():null; },function(){ return null; }); }
+  /* While the page is open: look for new ticker posts every minute and new grades or interviews every 5 minutes. Nothing is
+     redrawn under a reader: it waits while a card is open, a finger is on the ticker, or the details list is open. */
+  var BARAT=0, POLLN=0, POLLB=false, DIRTY=false;
+  function poll(){ if(POLLB||document.hidden||!A||!A.president) return; POLLB=true; var full=(POLLN++%5)===4;
+    Promise.all([load('data/admin_ticker.json'),full?load('data/admin.json'):null,full?load('data/admin_moments.json'):null]).then(function(r){ POLLB=false;
+      if(r[0]&&r[0].items&&r[0].items.length&&(!T||JSON.stringify(r[0])!==JSON.stringify(T))){ T=r[0]; DIRTY=true; }
+      if(r[1]&&r[1].president&&JSON.stringify(r[1])!==JSON.stringify(A)){ A=r[1]; DIRTY=true; try{ ivShare(); }catch(_){} }
+      if(r[2]&&JSON.stringify(r[2])!==JSON.stringify(M)){ M=r[2]; DIRTY=true; }
+      if(ABSEL!==-1||ABT) return;
+      if(DIRTY&&sec.hidden){ DIRTY=false; render(); } else if(DIRTY||Date.now()-BARAT>600000) barRender();
+    },function(){ POLLB=false; }); }
+  setInterval(poll,60000); document.addEventListener('visibilitychange',poll);
   try{ Promise.all([load('data/admin.json'),load('data/admin_ticker.json'),load('data/admin_moments.json')]).then(function(r){ A=r[0]; T=r[1]; M=r[2]; try{ ivShare(); }catch(_){}
     if(!A||!A.president){ box.innerHTML='<p class="tn-note">This section could not load. Try again in a minute.</p>'; document.getElementById('abRun').innerHTML='<span class="note" style="padding:8px">The administration could not load. Try again in a minute.</span>'; document.getElementById('abTm').classList.add('still'); document.getElementById('abG').textContent='–'; return; } render(); }); }catch(_){}
 })();
