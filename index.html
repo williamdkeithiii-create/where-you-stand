@@ -747,6 +747,14 @@ path.cd.sel{stroke:var(--you);stroke-width:1.6}
 .wys-veto b{font-family:"Barlow Condensed","Oswald","Arial Narrow",Impact,sans-serif;font-size:30px;font-weight:900;line-height:1.05;text-transform:uppercase}
 .wys-veto span{font-size:15px;font-weight:800}.wys-veto em{font-size:12.5px;font-weight:600}
 .wys-veto.won{animation:vetoIn .7s cubic-bezier(.2,1.3,.4,1) both,vetoGlow 2.4s ease-in-out .7s 4}
+.rv{margin:0 0 16px;display:grid;gap:8px}.rv h3{margin:4px 2px 2px;font-size:18px;font-weight:900;color:#14181f}
+.rv-row{font:inherit;display:block;width:100%;text-align:left;padding:12px 14px;border:1px solid #e6e2d8;border-radius:14px;background:#fff;color:#14181f;cursor:pointer}
+.rv-row>span{display:block}.rv-top{font-size:12.5px;color:#5b6472}.rv .rv-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 10px}.rv-top b{color:#17714f;font-size:13.5px}.rv-top b.no{color:#a92c2c}
+.rv-t{font-size:15px;font-weight:700;line-height:1.35;margin:3px 0}.rv-k{font-size:12.5px;color:#5b6472}
+.rv-me{font-style:normal;font-weight:800;margin-left:8px}.rv-me.y{color:#1d4fae}.rv-me.n{color:#a92c2c}.rv-me.miss{color:#8a4f06}
+.rv-all{font:inherit;font-size:14px;font-weight:800;min-height:44px;border:0;background:none;color:#1c6b4f;cursor:pointer}
+.rv.dark{max-width:640px;margin:18px auto 8px}.rv.dark h3{color:#f2f4f8}.rv.dark .rv-all{color:#2ee6a6}.rv.dark .rv-row{background:rgba(255,255,255,.06);border-color:#2b3548;color:#f2f4f8}.rv.dark .rv-row[aria-current=true]{border-color:#f5c542}
+.rv.dark .rv-top,.rv.dark .rv-k{color:#b4bccb}.rv.dark .rv-top b{color:#2ee6a6}.rv.dark .rv-top b.no{color:#ff8a8a}.rv.dark .rv-me.y{color:#8db8ff}.rv.dark .rv-me.n{color:#ff8a8a}.rv.dark .rv-me.miss{color:#f0b65a}
 @keyframes vetoIn{from{opacity:0;transform:scale(.85)}}
 @keyframes vetoGlow{50%{box-shadow:0 0 0 6px rgba(245,197,66,.28),0 0 34px rgba(245,197,66,.6)}}
 .cg-mine{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:12px auto 4px}
@@ -2726,6 +2734,14 @@ function vetoInfo(r){ if(!isVeto(r)) return null; const oth=RL[r.ch==='H'?'S':'H
   return {both, t:both?'Veto overridden':vetoWon(r)?(r.ch==='H'?'House':'Senate')+' votes to override veto':'Override failed · veto stands',
     d:(r.bill||'')+(both?' is now law':''), s:[sc('House',H),sc('Senate',S)].filter(Boolean).join(' · ')+' · two-thirds needed'}; }
 const voteName=r=>!r?'':/^PN/.test(r.bill||'')?'Nomination':(r.bill||short(r.q,24));
+/* Recent votes: the newest votes of every kind, procedural ones too, in plain words (Will, Dec 18, 2026) */
+function voteKind(r){ const q=r.q||''; return isVeto(r)?'Veto override':/cloture/i.test(q)?'Vote to end debate':/^on the nomination/i.test(q)?'Confirmation':/previous question/i.test(q)?'Vote to move ahead':/recommit/i.test(q)?'Motion to send back':/amendment/i.test(q)&&!/concur/i.test(q)?'Amendment':/pass|concur|conference report/i.test(q)?'Final passage':/resolution|rules and agree/i.test(q)?'Resolution':/motion to proceed/i.test(q)?'Vote to start debate':short(q,40)||'Vote'; }
+function voteRes(r){ const x=(r.res||'').replace(/\s*\(.*$/,''); return isVeto(r)?(vetoWon(r)?'Override passed':'Failed'):/reject|fail|not (agreed|passed|confirmed|invoked)|defeated|sustained/i.test(x)?'Failed':/confirmed/i.test(x)?'Confirmed':/pass/i.test(x)?'Passed':/agreed|invoked/i.test(x)?'Agreed to':short(x,24); }
+const whenKey=r=>{ const m=/(\d+):(\d+)\s*([AP])/i.exec(r.time||''); return (r.date||'')+' '+(m?String((+m[1]%12+(m[3].toUpperCase()==='P'?12:0))*60+ +m[2]).padStart(4,'0'):'0000')+' '+String(r.roll).padStart(4,'0'); };
+function recentHTML(L){ return '<h3>Recent votes</h3>'+L.map(r=>{ let t=(r.title||'').replace(/^(PN[\d-]+|[HS]\.[A-Za-z. ]*\d+);\s*/,''); if(/^(A bill|An act|To )/i.test(t)){ const y=[...RL.H,...RL.S].find(z=>z.bill===r.bill&&z.title&&z.title!==z.bill&&!/^(A bill|An act|To |[HS]\.)/i.test(z.title)); if(y) t=y.title; } const b=/^PN/.test(r.bill||'')?'':r.bill||'', x=voteRes(r), me=mineIn(r.ch).map(o=>{ const v=VB[vmOf(r)[o.key]]; return v?`<i class="rv-me ${v[0]}">${esc(o.name.split(' ').pop())}: ${v[1]}</i>`:''; }).join('');
+  return `<button type="button" class="rv-row" data-rv="${esc(r.id)}"><span class="rv-top">${r.ch==='H'?'House':'Senate'} · ${esc(dtS(r.date))}${r.time?' · '+esc(r.time):''} ET<b class="${x==='Failed'?'no':''}">${esc(x)} ${(r.tot||{}).Y}–${(r.tot||{}).N}</b></span><span class="rv-t">${esc((b&&t!==b?b+' · ':'')+short(t||r.q,110))}</span><span class="rv-k">${esc(voteKind(r))}${me?' '+me:''}</span></button>`; }).join(''); }
+function openRoll(id){ const r=[...RL.H,...RL.S].find(x=>x.id===id); if(!r) return; const b=sec.querySelector('[data-mch="'+r.ch+'"]'); if(b&&st.ch!==r.ch) b.click(); st.ch=r.ch; st.sel=null; st.roll=r===leadRoll(r.ch)?'latest':id; draw();
+  const m=document.getElementById('cgMTitle'); if(m) m.scrollIntoView({behavior:RM?'auto':'smooth',block:'center'}); }
 /* your reps in this chamber: the House member for your district, the senators for your state */
 function mineIn(ch){ try{ const P=ME.P; return CONGO.filter(o=>o.chamber===ch&&(ch==='H'?(P.g&&o.g===P.g):(P.st&&o.st===P.st))); }catch(e){ return []; } }
 const VB={Y:['y','Yea','✓'],N:['n','Nay','✗'],P:['p','Present','•'],NV:['miss','Missed','–']};
@@ -3019,7 +3035,8 @@ function navUI(){ const n=$('cgMNav'); if(!n) return; const L=navList(), r=curRo
   const d=r&&r.date?new Date(r.date+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric'}):'';
   n.innerHTML=`<button type="button" data-nav="1" aria-label="Older vote" ${i>=L.length-1?'disabled':''}>◀</button><span>${isVeto(r)?'Veto override':i===0?'Latest vote':r===leadRoll(st.ch)?'Latest big vote':'Earlier vote'}${d?' · '+esc(d):''}<em>${i+1} of ${L.length}</em></span><button type="button" data-nav="-1" aria-label="Newer vote" ${i<=0?'disabled':''}>▶</button>`;
   const vb=$('cgVeto'), V=vetoInfo(r); if(vb){ const h=V?`<b>${esc(V.t)}</b><span>${esc(V.d)}</span><em>${esc(V.s)}</em>`:''; if(vb._h!==h){ vb._h=h; vb.innerHTML=h; vb.hidden=!V; vb.classList.toggle('won',!!(V&&V.both)); } }
-  const mb=$('cgMine'); if(mb){ const M=mineIn(st.ch); const h=M.length?'<span class="mv-h">Your '+(st.ch==='H'?'rep':'senators')+' on this vote</span>'+M.map((o,j)=>mineHTML(o,r,j,'button')).join(''):'<button type="button" class="mv-add">+ Add your reps</button>'; if(mb._h!==h){ mb._h=h; mb.innerHTML=h; } } }
+  const mb=$('cgMine'); if(mb){ const M=mineIn(st.ch); const h=M.length?'<span class="mv-h">Your '+(st.ch==='H'?'rep':'senators')+' on this vote</span>'+M.map((o,j)=>mineHTML(o,r,j,'button')).join(''):'<button type="button" class="mv-add">+ Add your reps</button>'; if(mb._h!==h){ mb._h=h; mb.innerHTML=h; } }
+  const rv=$('cgRecent'); if(rv){ const h=recentHTML(RL[st.ch].slice(0,6)); if(rv._h!==h){ rv._h=h; rv.innerHTML=h; } rv.querySelectorAll('[data-rv]').forEach(b=>b.setAttribute('aria-current',String(!!r&&b.dataset.rv===r.id))); } }
 /* a pulsing ring around your reps' seats */
 function mineRings(){ const svg=$('cgSvg'); const old=svg.querySelector('#cgMineG'); if(old) old.remove(); if(!MIN||st.fut||st.view==='map') return; const M=mineIn(st.ch); if(!M.length) return;
   const g=el('g',{id:'cgMineG'}); M.forEach(o=>{ const c=svg.querySelector('circle[data-k="'+o.key+'"]'); if(!c) return; const k=el('g',{}); k.style.transform=c.style.transform; const R=(+c.getAttribute('r')||8)+4;
@@ -3532,6 +3549,8 @@ function showCong(on){ sec.hidden=!on; if(on&&!drawn){ drawn=true; fillNames();
       const key=document.createElement('div'); key.className='cg-mkey'; key.id='cgMKey'; stg.parentNode.insertBefore(key,stg);
       const nav=document.createElement('div'); nav.className='cg-mnav'; nav.id='cgMNav'; stg.parentNode.insertBefore(nav,stg.nextSibling);
       const mn=document.createElement('div'); mn.className='cg-mine'; mn.id='cgMine'; nav.parentNode.insertBefore(mn,nav.nextSibling);
+      const rv=document.createElement('div'); rv.className='rv dark'; rv.id='cgRecent'; mn.parentNode.insertBefore(rv,mn.nextSibling);
+      rv.addEventListener('click',e=>{ const b=e.target.closest('[data-rv]'); if(b) openRoll(b.dataset.rv); });
       mn.addEventListener('click',e=>{ if(e.target.closest('.mv-add')){ ME.open(1); return; } const b=e.target.closest('[data-k]'); if(b) select([b.dataset.k],true); });
       document.addEventListener('wys:profile',()=>{ if(!sec.hidden&&!bs) { mineRings(); navUI(); } });
       nav.addEventListener('click',e=>{ const b=e.target.closest('[data-nav]'); if(b&&!b.disabled) navGo(+b.dataset.nav); });
@@ -3806,6 +3825,7 @@ const HOME=(()=>{
       <div class="wh-reps">${V?V.cards:repHTML+(reps.length?govHTML():'')}</div>${V?'':localExtra()}${(V?V.n:reps.length)?`<p class="wh-key">${Object.keys(ME.stance).length?'<b>Your grade</b> = how often their votes match your For/Against picks · <b>Record grade</b> = shows up to vote + lawmaking + funding (who pays them, and if the money lines up with their committee work; <a href="about.html#funding">how</a>) (until you have a personal grade) · ':'<button type="button" class="wh-sharp" data-act="sharpen">Get your personal grades →</button> · <b>Record grade</b> = shows up to vote + lawmaking + funding (who pays them, and if the money lines up with their committee work; <a href="about.html#funding">how</a>) · '}<b>Governor A–F</b> = promises kept (Said vs. Done) · <b>Above / Meets / Below</b> = lawmaking (Center for Effective Lawmaking)</p>`:''}
       <button type="button" class="wh-quiz" data-act="sharpen"><b>${Object.values(answers).some(v=>v!=null)?'Update your views':'Where do you stand?'}</b><em>10 quick questions · see who matches you · saved as you go</em><span aria-hidden="true">›</span></button>
       <button type="button" class="wh-live" data-act="tally"><div class="wh-lh"><span class="wh-dot"></span>Live · Tally<span class="wh-open">Open ›</span></div>${vetoRib()}${f.svg}<div class="wh-score"><b>${f.Y}</b><i>–</i><b>${f.N}</b></div><div class="wh-bill">${r?esc((r.bill?r.bill+' · ':'')+r.res):'Latest House vote'}</div>${(()=>{ const M=[...mineIn('H'),...mineIn('S')]; return M.length?`<div class="cg-mine wh-mine"><span class="mv-h">How your reps voted</span>${M.map((o,i)=>{ const x=leadRoll(o.chamber); return mineHTML(o,x,i,'span').replace('</em>',' · '+esc(voteName(x))+'</em>'); }).join('')}</div>`:''; })()}</button>
+      <div class="rv dark">${recentHTML([...RL.H.slice(0,3),...RL.S.slice(0,3)].sort((a,b)=>whenKey(b).localeCompare(whenKey(a))))}<button type="button" class="rv-all" data-act="tally">All votes ›</button></div>
       <div class="wh-tiles">
         <button type="button" data-act="tally"><span class="wh-ic">◉</span>Tally<em>Congress live</em></button>
         <button type="button" data-act="map"><span class="wh-ic">▦</span>Map<em>Every district</em></button>
@@ -3830,7 +3850,7 @@ const HOME=(()=>{
     else if(b.dataset.nch){ NCH=b.dataset.nch; NMORE=24; } else if(b.dataset.nmore){ NMORE+=24; } render(); },true);
   H.addEventListener('change',e=>{ const t=e.target; if(t.matches('[data-scst]')){ SCST=t.value; render(); } else if(t.matches('[data-city]')){ CITYK=t.value; try{ localStorage.setItem('wysCity',CITYK); }catch(_){ } render(); } });
   H.addEventListener('keydown',e=>{ const a=e.target.closest('.wh-gm'); if(a&&(e.key==='Enter'||e.key===' ')){ e.preventDefault(); e.stopPropagation(); go('sharpen'); } });
-  H.addEventListener('click',e=>{ const g=e.target.closest('.wh-gm'); if(g){ e.stopPropagation(); go('sharpen'); return; } const b=e.target.closest('button'); if(!b) return; if(b.dataset.rep){ go('rep',b.dataset.rep); return; } if(b.dataset.act) go(b.dataset.act); });
+  H.addEventListener('click',e=>{ const g=e.target.closest('.wh-gm'); if(g){ e.stopPropagation(); go('sharpen'); return; } const b=e.target.closest('button'); if(!b) return; if(b.dataset.rv){ go('tally'); setTimeout(()=>openRoll(b.dataset.rv),700); return; } if(b.dataset.rep){ go('rep',b.dataset.rep); return; } if(b.dataset.act) go(b.dataset.act); });
   document.addEventListener('wys:profile',()=>{ if(document.documentElement.classList.contains('wh-on')) render(); });
   document.documentElement.classList.add('wh-on'); render();
   /* a link straight to Tally (#congress..., e.g. from the phone app) opens Tally, not the home screen */
