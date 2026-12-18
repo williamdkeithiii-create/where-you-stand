@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:11:00Z",
+ "updated": "2026-12-18T22:11:34Z",
  "people": 659,
  "feeds": {
   "https://www.cbsnews.com/latest/rss/face-the-nation": "ok",
@@ -10,6 +10,20 @@
   "https://www.whitehouse.gov/releases/feed/": "ok"
  },
  "items": [
+  {
+   "id": "iv:https://www.cbsnews.com/news/house-speaker-mike-johnson-epstein-files-vote-interview/",
+   "t": "Mike Johnson says he doubts there's a smoking gun in Epstein files",
+   "u": "https://www.cbsnews.com/news/house-speaker-mike-johnson-epstein-files-vote-interview/",
+   "d": "2026-12-18T20:12:00Z",
+   "outlet": "CBS News",
+   "who": [
+    "Mike Johnson"
+   ],
+   "office": [
+    "U.S. Representative, LA"
+   ],
+   "status": "to be checked"
+  },
   {
    "id": "iv:https://www.youtube.com/watch?v=C3C0c89Tjrc",
    "t": "Cruz DEMANDS ‘vigorous’ export controls on AI chips",
@@ -81,32 +95,6 @@
    ],
    "status": "to be checked",
    "note": "Full video on the outlet's own YouTube channel. Captions stop just before the sign-off; confirm the video runs to the end of the interview. Opens with hearing footage; the interview follows."
-  },
-  {
-   "id": "iv:https://www.youtube.com/watch?v=5QbByHYDZAE",
-   "t": "Sen. Peter Welch on NVIDIA latest and Trump admin sending troops to Cuba",
-   "u": "https://www.youtube.com/watch?v=5QbByHYDZAE",
-   "d": "2026-12-17T02:51:05Z",
-   "outlet": "ABC News",
-   "who": [
-    "Peter Welch"
-   ],
-   "status": "to be checked",
-   "note": "Full video on the outlet's own YouTube channel."
-  },
-  {
-   "id": "iv:https://www.cbsnews.com/news/house-speaker-mike-johnson-epstein-files-vote-interview/",
-   "t": "Mike Johnson says he doubts there's a smoking gun in Epstein files",
-   "u": "https://www.cbsnews.com/news/house-speaker-mike-johnson-epstein-files-vote-interview/",
-   "d": "2026-12-18T20:12:00Z",
-   "outlet": "CBS News",
-   "who": [
-    "Mike Johnson"
-   ],
-   "office": [
-    "U.S. Representative, LA"
-   ],
-   "status": "to be checked"
   },
   {
    "id": "iv:https://www.pbs.org/newshour/show/u-s-can-no-longer-trust-corporations-to-keep-ai-chips-out-of-china-gop-sen-banks-says",
@@ -281,6 +269,18 @@
    ],
    "status": "to be checked",
    "note": "Read Dec. 18 from ABC's own video captions. Only 4 checkable statements (the relief sought, Anthropic's S-1, the Chinese firms sued, four states in federal court), under the minimum of 5, so it is not picked. Stays listed."
+  },
+  {
+   "id": "iv:https://www.youtube.com/watch?v=5QbByHYDZAE",
+   "t": "Sen. Peter Welch on NVIDIA latest and Trump admin sending troops to Cuba",
+   "u": "https://www.youtube.com/watch?v=5QbByHYDZAE",
+   "d": "2026-12-17T02:51:05Z",
+   "outlet": "ABC News",
+   "who": [
+    "Peter Welch"
+   ],
+   "status": "to be checked",
+   "note": "Full video on the outlet's own YouTube channel."
   },
   {
    "id": "iv:https://www.youtube.com/watch?v=3gMOKesQiwQ",
