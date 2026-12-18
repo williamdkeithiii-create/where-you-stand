@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T14:07:38Z",
+ "updated": "2026-12-18T15:10:20Z",
  "president": "donald-trump",
  "feeds": {
   "Federal Register": "ok",
@@ -11,6 +11,21 @@
   "World leaders at summits": "ok"
  },
  "items": [
+  {
+   "id": "st:https://news.va.gov/151776/va-research-opioid-use-osteoporosis-hepatitis-c/",
+   "kind": "Statement",
+   "n": "",
+   "t": "VA Research Wrap Up: New findings on opioid use disorder, osteoporosis and hepatitis C",
+   "u": "https://news.va.gov/151776/va-research-opioid-use-osteoporosis-hepatitis-c/",
+   "d": "2026-12-18T14:30:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
+   ],
+   "feed": "Department statements"
+  },
   {
    "id": "fra:2026-25927",
    "kind": "Proposed rule",
@@ -207,6 +222,21 @@
    "feed": "Department actions"
   },
   {
+   "id": "st:https://www.justice.gov/opa/pr/minnesota-man-pleads-guilty-receipt-and-possession-child-sexual-abuse-material",
+   "kind": "Statement",
+   "n": "",
+   "t": "Minnesota Man Pleads Guilty to Receipt and Possession of Child Sexual Abuse Material",
+   "u": "https://www.justice.gov/opa/pr/minnesota-man-pleads-guilty-receipt-and-possession-child-sexual-abuse-material",
+   "d": "2026-12-18T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
+  },
+  {
    "id": "st:https://news.va.gov/151906/acquisition-outcomes-oalc-supports-veterans/",
    "kind": "Statement",
    "n": "",
@@ -220,6 +250,18 @@
     "collins"
    ],
    "feed": "Department statements"
+  },
+  {
+   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-wright-brothers-day-cae2/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Presidential Message on Wright Brothers Day",
+   "u": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-wright-brothers-day-cae2/",
+   "side": "said",
+   "d": "2026-12-17T17:00:00Z",
+   "src": "The White House",
+   "note": "",
+   "feed": "Bills, summits and agreements"
   },
   {
    "id": "st:https://www.energy.gov/articles/energy-department-awards-70-million-rebuild-americas-critical-minerals-workforce",
@@ -964,21 +1006,6 @@
    "feed": "Department statements"
   },
   {
-   "id": "st:https://www.justice.gov/opa/pr/mississippi-man-sentenced-prison-tax-evasion",
-   "kind": "Statement",
-   "n": "",
-   "t": "Mississippi Man Sentenced to Prison for Tax Evasion",
-   "u": "https://www.justice.gov/opa/pr/mississippi-man-sentenced-prison-tax-evasion",
-   "d": "2026-12-16T12:00:00Z",
-   "src": "Attorney General (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "blanche"
-   ],
-   "feed": "Department statements"
-  },
-  {
    "id": "st:https://news.va.gov/151727/nurse-noah-clamans-exemplify-va-care/",
    "kind": "Statement",
    "n": "",
@@ -1359,21 +1386,6 @@
    "side": "said",
    "who": [
     "greer"
-   ],
-   "feed": "Department statements"
-  },
-  {
-   "id": "st:https://news.va.gov/151810/live-whole-health-347-lighten-the-load-holiday/",
-   "kind": "Statement",
-   "n": "",
-   "t": "Live Whole Health #347: Lighten the load this holiday season",
-   "u": "https://news.va.gov/151810/live-whole-health-347-lighten-the-load-holiday/",
-   "d": "2026-12-14T21:30:00Z",
-   "src": "Secretary of Veterans Affairs (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "collins"
    ],
    "feed": "Department statements"
   },
@@ -3250,18 +3262,6 @@
    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-203rd-anniversary-of-the-monroe-doctrine/",
    "side": "said",
    "d": "2026-12-03T00:13:52Z",
-   "src": "The White House",
-   "note": "",
-   "feed": "Bills, summits and agreements"
-  },
-  {
-   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-2302-h-r-2400-h-r-5254-h-r-7834-and-h-r-8454-signed-into-law/",
-   "kind": "Signed into law",
-   "n": "",
-   "t": "Congressional Bills H.R. 2302, H.R. 2400, H.R. 5254, H.R. 7834, and H.R. 8454 Signed into Law",
-   "u": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-2302-h-r-2400-h-r-5254-h-r-7834-and-h-r-8454-signed-into-law/",
-   "side": "done",
-   "d": "2026-12-03T00:10:30Z",
    "src": "The White House",
    "note": "",
    "feed": "Bills, summits and agreements"

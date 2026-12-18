@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-18T14:07:38Z",
+ "updated": "2026-12-18T15:10:20Z",
  "since": "2026-11-17T12:43:27Z",
  "items": [
+  {
+   "id": "st:https://news.va.gov/151776/va-research-opioid-use-osteoporosis-hepatitis-c/",
+   "t": "VA Research Wrap Up: New findings on opioid use disorder, osteoporosis and hepatitis C",
+   "u": "https://news.va.gov/151776/va-research-opioid-use-osteoporosis-hepatitis-c/",
+   "d": "2026-12-18T14:30:00Z",
+   "kind": "Statement",
+   "side": "said",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "feed": "Department statements",
+   "who": [
+    "collins"
+   ]
+  },
   {
    "id": "fra:2026-25927",
    "t": "Trump Accounts",
@@ -172,6 +185,19 @@
    ]
   },
   {
+   "id": "st:https://www.justice.gov/opa/pr/minnesota-man-pleads-guilty-receipt-and-possession-child-sexual-abuse-material",
+   "t": "Minnesota Man Pleads Guilty to Receipt and Possession of Child Sexual Abuse Material",
+   "u": "https://www.justice.gov/opa/pr/minnesota-man-pleads-guilty-receipt-and-possession-child-sexual-abuse-material",
+   "d": "2026-12-18T12:00:00Z",
+   "kind": "Statement",
+   "side": "said",
+   "src": "Attorney General (official site)",
+   "feed": "Department statements",
+   "who": [
+    "blanche"
+   ]
+  },
+  {
    "id": "st:https://news.va.gov/151906/acquisition-outcomes-oalc-supports-veterans/",
    "t": "Stronger acquisition, better outcomes: How OALC’s transformation supports Veterans",
    "u": "https://news.va.gov/151906/acquisition-outcomes-oalc-supports-veterans/",
@@ -183,6 +209,16 @@
    "who": [
     "collins"
    ]
+  },
+  {
+   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-wright-brothers-day-cae2/",
+   "t": "Presidential Message on Wright Brothers Day",
+   "u": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-wright-brothers-day-cae2/",
+   "d": "2026-12-17T17:00:00Z",
+   "kind": "Statement",
+   "side": "said",
+   "src": "The White House",
+   "feed": "Bills, summits and agreements"
   },
   {
    "id": "st:https://www.energy.gov/articles/energy-department-awards-70-million-rebuild-americas-critical-minerals-workforce",
