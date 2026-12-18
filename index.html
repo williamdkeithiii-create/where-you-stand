@@ -4975,8 +4975,9 @@ var VT={ok:'✓ Verified',mt:'Matched: 2 sources',chk:'Being checked',no:'Not ch
         var held=i.status!=='published', sc=held?null:score(i.statements);
         var st=i.statements.map(function(x){ return '<li><strong>'+e(held?'Being checked':x.rating)+':</strong> “'+e(x.quote)+'”'+(held?'':'<br><span class="tn-note">'+e(x.why)+' '+x.sources.map(function(d){ return a(d.u,d.t); }).join(' · ')+'</span>')+'</li>'; }).join('');
         return '<li>'+e(i.outlet)+(i.show?' '+e(i.show):'')+' · '+e(when(i.date))+' · '+(held?'Held for a second check':(sc?sc.grade+' ('+sc.pct+')':i.statements.length+' checked'))
-          +'<br><span class="tn-note">'+a(i.transcript_url,'Transcript')+(i.video_url?' · '+a(i.video_url,'Video on '+i.outlet):'')+(held&&i.held_reason?' · '+e(i.held_reason):'')+'</span>'
-          +'<details><summary>Statements ('+i.statements.length+')</summary><ul>'+st+'</ul></details></li>';
+          +'<br><span class="tn-note">'+a(i.transcript_url,'Transcript')+(i.video_url?' · '+a(i.video_url,'Video on '+i.outlet):'')+(held?' · At least one statement still needs checking. There is no grade until that is done.':'')+'</span>'
+          +'<details><summary>Statements ('+i.statements.length+')</summary><ul>'+st+'</ul></details>'
+          +(!held&&(i.skipped||[]).length?'<details><summary>Skipped statements ('+i.skipped.length+')</summary><p class="tn-note">Not graded. Each one is listed with the reason.</p><ul>'+i.skipped.map(function(x){ return '<li class="tn-note">'+e(x)+'</li>'; }).join('')+'</ul></details>':'')+'</li>';
       }).join('');
       return '<li class="ad-p"><p>'+g+'<strong>'+e(p.name)+'</strong>, '+e(p.role)+'<br><span class="tn-note">'+sub+'</span></p><ul>'+ivs+'</ul></li>';
     }).join('');
