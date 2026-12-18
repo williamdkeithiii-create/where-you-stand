@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:10:20Z",
+ "updated": "2026-12-18T16:07:19Z",
  "president": "donald-trump",
  "feeds": {
   "Federal Register": "ok",
@@ -11,6 +11,36 @@
   "World leaders at summits": "ok"
  },
  "items": [
+  {
+   "id": "st:https://news.va.gov/151878/veteran-home-creativity-after-homelessness/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Navy Veteran finds home, community and creativity after homelessness",
+   "u": "https://news.va.gov/151878/veteran-home-creativity-after-homelessness/",
+   "d": "2026-12-18T15:30:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
+   ],
+   "feed": "Department statements"
+  },
+  {
+   "id": "st:https://www.war.gov/News/Releases/Release/Article/4681605/teaching-victory-the-full-report-of-americas-senior-service-college-task-force/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Teaching Victory: The Full Report of America's Senior Service College Task Force",
+   "u": "https://www.war.gov/News/Releases/Release/Article/4681605/teaching-victory-the-full-report-of-americas-senior-service-college-task-force/",
+   "d": "2026-12-18T15:15:30Z",
+   "src": "Secretary of Defense (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "hegseth"
+   ],
+   "feed": "Department statements"
+  },
   {
    "id": "st:https://news.va.gov/151776/va-research-opioid-use-osteoporosis-hepatitis-c/",
    "kind": "Statement",
@@ -220,6 +250,21 @@
     "rollins"
    ],
    "feed": "Department actions"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/washington-state-man-sentenced-receipt-and-distribution-child-sexual-abuse-material",
+   "kind": "Statement",
+   "n": "",
+   "t": "Washington State Man Sentenced for Receipt and Distribution of Child Sexual Abuse Material",
+   "u": "https://www.justice.gov/opa/pr/washington-state-man-sentenced-receipt-and-distribution-child-sexual-abuse-material",
+   "d": "2026-12-18T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
   },
   {
    "id": "st:https://www.justice.gov/opa/pr/minnesota-man-pleads-guilty-receipt-and-possession-child-sexual-abuse-material",
@@ -991,21 +1036,6 @@
    "feed": "Department actions"
   },
   {
-   "id": "st:https://www.justice.gov/opa/pr/justice-department-opens-investigations-passaic-and-paterson-police-departments-regarding",
-   "kind": "Statement",
-   "n": "",
-   "t": "Justice Department Opens Investigations of Passaic and Paterson Police Departments Regarding Alleged Unconstitutional Permit Delays",
-   "u": "https://www.justice.gov/opa/pr/justice-department-opens-investigations-passaic-and-paterson-police-departments-regarding",
-   "d": "2026-12-16T12:00:00Z",
-   "src": "Attorney General (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "blanche"
-   ],
-   "feed": "Department statements"
-  },
-  {
    "id": "st:https://news.va.gov/151727/nurse-noah-clamans-exemplify-va-care/",
    "kind": "Statement",
    "n": "",
@@ -1123,21 +1153,6 @@
    "t": "Caregiver helps save Veteran husband through quick action",
    "u": "https://news.va.gov/151822/caregiver-save-veteran-husband-quick-action/",
    "d": "2026-12-15T15:30:00Z",
-   "src": "Secretary of Veterans Affairs (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "collins"
-   ],
-   "feed": "Department statements"
-  },
-  {
-   "id": "st:https://news.va.gov/151690/special-education-guidance-veteran-families/",
-   "kind": "Statement",
-   "n": "",
-   "t": "Free special education guidance for military and Veteran families",
-   "u": "https://news.va.gov/151690/special-education-guidance-veteran-families/",
-   "d": "2026-12-15T14:30:00Z",
    "src": "Secretary of Veterans Affairs (official site)",
    "note": "",
    "side": "said",
@@ -2377,21 +2392,6 @@
     "duffy"
    ],
    "feed": "Department actions"
-  },
-  {
-   "id": "st:https://www.war.gov/News/Releases/Release/Article/4672468/joint-press-statement-on-the-seventh-us-rok-nuclear-consultative-group-meeting/",
-   "kind": "Statement",
-   "n": "",
-   "t": "Joint Press Statement on the Seventh U.S.-ROK Nuclear Consultative Group Meeting",
-   "u": "https://www.war.gov/News/Releases/Release/Article/4672468/joint-press-statement-on-the-seventh-us-rok-nuclear-consultative-group-meeting/",
-   "d": "2026-12-09T23:00:08Z",
-   "src": "Secretary of Defense (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "hegseth"
-   ],
-   "feed": "Department statements"
   },
   {
    "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-973-h-r-1190-h-r-2478-h-r-5235-h-r-9496-and-h-r-1155-signed-into-law/",
