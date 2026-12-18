@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-18T16:06Z",
+ "checked": "2026-12-18T16:17Z",
  "about": "Not shown on the site. News of government votes in the last day, covered by 3+ outlets. A story is added only after its official record is checked.",
  "candidates": [
   {
-   "outlets": 17,
+   "outlets": 18,
    "items": [
     {
      "t": "House passes aviation safety bill",
@@ -38,25 +38,19 @@
    ]
   },
   {
-   "outlets": 13,
+   "outlets": 17,
    "items": [
+    {
+     "t": "Senate passes 5-year farm bill to shore up food and agriculture support, sending it to Trump",
+     "s": "PBS",
+     "d": "2026-12-18T16:09Z",
+     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObi1SRk4xWVJXbGtnZExzUDhYSnFsU1pzRG9QNldudkhaMEJ2V1puSDlSVHlZQ1RrbDJLMXZGVEpMV29ad1ZCTkdTSnhxU19aNDJ1T0JFeFNKbVI2YlZJNklKSkZpRE5aeHpTZ25fVGtsQ2hld0RFcWNtUThzNEdZcXdnLWJ1MjVVTl90OFNCclVmU2dCaHR1Y2VjeEJlTW1TeEhmaExZRDNGTnRrdFUwcVBsc0tYczZrRmFYZHBBR0FBa0NUNXdqUg?oc=5"
+    },
     {
      "t": "Senate passes farm bill that delays some SNAP cuts, sending measure to Trump",
      "s": "NBC News",
      "d": "2026-12-18T15:48Z",
      "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM0w3d1I4aVFOQWUyeTlRay1Kcm1SUEJnUEFJMUhrNWVia0hrREdWd2RuMlRJV2ZFYWwyWG9mdThnMlpRMGFZSVVDWXNMYmFoZGR2NUFHNjgyMzFWX25Fbk56MFFuazNybF83RGxkbkp4YWgtUVFHUUVvS1JSb2pyNTgtcm5ScDBIakpGSUlsbGVtQXZCQVF4M2dDaWF1RVV2c0xLbjM2b0JkZHI0R3F3TDU0S2I4QQ?oc=5"
-    },
-    {
-     "t": "Senate passes $1.4 trillion farm bill delaying SNAP cuts until 2030",
-     "s": "The Hill",
-     "d": "2026-12-18T15:48Z",
-     "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWFpYVy1hZGRDTHZQTjRxVHRZaGFpLV9fQW1xazNqS25OZFdpTDVudmhZQmQyRWFyOTZQU1kyVUtNSDY4QV9mcUJ3clNydzRJZUtEWTV6UllOM0xmNmFUb3dUeTFES0VkOFd4VlQwUlRBalpBXzVIY1dGTTR3bk9NMFhHZmZfMVQ2SEsyZNIBkgFBVV95cUxQQ190eGJ1cWc5WnJQV3VwekNBSUZOa1I3cmdVQU53clhuU3FCd3hLdHRNUEpaQnNjNVVsb3FURUN4Ymo3LWVGVEFvXzlyZS11c1NuaTcwVXpnSWlXNko4eGVrdGN3eEZwbFk0Znd1eFBmejhBOHQ2bUsyV1NoeEluMS1vdXk4WlI0allVZ2xWcDR1QQ?oc=5"
-    },
-    {
-     "t": "Senate passes 5-year farm bill to shore up food and agriculture support, sending to Trump for his signature",
-     "s": "5 EYEWITNESS NEWS",
-     "d": "2026-12-18T15:52Z",
-     "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOXFVcFVKRDRiMjdtdUJ3dmFRRnBwczZIZUJRV2d3U2tBcW83SjN0Y0R4SFVVWTA1VTllMzI3WHM2enhEc3pvZk5xVWNRN1duQm0wd3E0dFZQZEZ1c3FfT3MtQzZSZ1BFMXcxcjBXVk8wZk04UHdxc3U0RkdVcjBQUXFYY1dZNlBtNXlRZ0JybHU0SXc1Y3c3dUxJSHI5RVprb05iamhlMzZKT056NFF0enN0ZkFseGZweG5zc0c2blNnRlNVeWtDUjdPR0RzUEdfVVl4MzRaWE1wbDB4Vy1TbWE2b3hod3I3MmhlaGtR?oc=5"
     },
     {
      "t": "Senate passes first new farm bill since 2018, sending it to Trump",
@@ -65,15 +59,21 @@
      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1cVN3YUR6X3JXQ0l4bFlnUlJwaUd1Y0ExYV83NlVyQ0hibWZMV0lqMUthV1c3aWdacVJLTXpITkRMQ0JJZ2hMRzRwWWNlSDY5QklHMENabW96QzNiY1dCbExyTDBkUFlu?oc=5"
     },
     {
-     "t": "Senate passes 5-year farm bill to shore up food and agriculture support, sending it to Trump",
-     "s": "Oskaloosa Herald",
-     "d": "2026-12-18T15:50Z",
-     "u": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOMVZlaFdERGwycEtMN1hZSk1Mbk0xN3F6NjRkMklNeTJSemVVblRLNER0cUh6QXVicU1BS0hQbVBzeGNxWWNlMEQ4a3ZNWUFCSWNkcHhvNTNYRWlsQTdncDFZM1RZUEpPUHA0UVZYTFBMTTl4Zmk1cElWRTVmZllnSDBBX084SFV0OV9NTVhITElhRG5QUWZ1cy0zZ0JWLWRGcFJVV3ZNeTV4bFNGLVlJRy1jaU0tYW1oMDQ3V0pGSEpEYk1UTFUyTnliOWVZVU50NW9ObkVYZU1yQUs0WmVrMVppdzRqV0ljSEVMZ2xBSGZNSUU5eTN2QTFBb2E0UG9fTGc?oc=5"
+     "t": "US Senate passes farm bill, sending bipartisan legislation to Trump's desk",
+     "s": "Reuters",
+     "d": "2026-12-18T16:05Z",
+     "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeEpxejRqaC1lRVRHOXNCd1ZRdGNjMmxKTDRyYi1fSHRPQzZrSHBuSnRCUlFDV2hrWjNzaERWMWR4V2swNnJZLWR3VjRIN0ZWT0NlRzR4NS1rYVJ4ODR4eG5aOU5HeUxrbU11bWdyUHBDNkowVmhfMFBDZWhyWXBjN0ozSzNxdGxNQld1VDBBYWdXWjFweHBrNmdfTGVuYkRjMk80ZVczbVFZTnVpdjJOSW1XTFVWbGZxaF9LYUUtYw?oc=5"
+    },
+    {
+     "t": "Senate passes $1.4 trillion farm bill delaying SNAP cuts until 2030",
+     "s": "The Hill",
+     "d": "2026-12-18T15:48Z",
+     "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWFpYVy1hZGRDTHZQTjRxVHRZaGFpLV9fQW1xazNqS25OZFdpTDVudmhZQmQyRWFyOTZQU1kyVUtNSDY4QV9mcUJ3clNydzRJZUtEWTV6UllOM0xmNmFUb3dUeTFES0VkOFd4VlQwUlRBalpBXzVIY1dGTTR3bk9NMFhHZmZfMVQ2SEsyZNIBkgFBVV95cUxQQ190eGJ1cWc5WnJQV3VwekNBSUZOa1I3cmdVQU53clhuU3FCd3hLdHRNUEpaQnNjNVVsb3FURUN4Ymo3LWVGVEFvXzlyZS11c1NuaTcwVXpnSWlXNko4eGVrdGN3eEZwbFk0Znd1eFBmejhBOHQ2bUsyV1NoeEluMS1vdXk4WlI0allVZ2xWcDR1QQ?oc=5"
     }
    ]
   },
   {
-   "outlets": 12,
+   "outlets": 13,
    "items": [
     {
      "t": "US House Passes Chinese Car Ban Until 2042 As Senate Fight Looms",
@@ -108,7 +108,7 @@
    ]
   },
   {
-   "outlets": 10,
+   "outlets": 9,
    "items": [
     {
      "t": "‘No Chinese Cars In U.S’: House Passes Historic Bill Banning Chinese Cars Till 2042 | Explained",
@@ -283,41 +283,6 @@
    ]
   },
   {
-   "outlets": 6,
-   "items": [
-    {
-     "t": "Senate passes bill to bar Chinese cars through at least 2042. Mind the ownership math.",
-     "s": "Digg",
-     "d": "2026-12-17T17:18Z",
-     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjeVpWTklDOXY4YnkzNnQxNXQ3Z1dfMElSUlo3enlKTGg1NnFLLXNSUFdydWE3QzFNTXlTYmFMSm9WeHhOSFp3TU9TQ1draUQwZ3c?oc=5"
-    },
-    {
-     "t": "NJ State Senate passes bill reforming homeschool rules",
-     "s": "6abc Philadelphia",
-     "d": "2026-12-18T11:14Z",
-     "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5GaUdmczJlX1lzeEYxV18xZjg0Ym53cHlUX1FOMVFMbUFZVG94RlNQY3FXTnBwRUxlSi0zd0N2RlhIQXY4Vnc4X19SZlU?oc=5"
-    },
-    {
-     "t": "U.S. Senate passes Wintergreen Resort emergency route bill",
-     "s": "Lynchburg News and Advance",
-     "d": "2026-12-17T21:15Z",
-     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNck5NaWxiMy14dGV1cE5xZ0ltT2EzNFZRSzNOdEpBbjVWN1EzN3Zjd0tYb0xhdktNbnIta2lzSFNKX2Z2dkZ2ZDF5dWdBd1Vwa1lkOHJNTDZCYURkRzRWRlg2NS1yYmNNVVowSjVSN3BuS2lCcUd0aGh1ZkRDU2JDclFIMWVoWTZ2MEZEdVBQWk9tNzZTdjdYd1Y4QS11MlFVbkhxaC03SFdVQWpT?oc=5"
-    },
-    {
-     "t": "Senate passes Bill to end uncertainty over public participation",
-     "s": "The Standard",
-     "d": "2026-12-17T21:00Z",
-     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLXNUWlptcDYtT1pEM1JDWjZJVEI4TEhIcTdyVk5INGpQTkluSXdhUXNzWWw4TUN2eWtnTFJlMzJDM2VhU0IzeEZoenZqbmJPbDRLU1VyNDhFVmEyQ2VYRVQ0UXQ0SjZ5cjlYb1pWZjNzNjBYSWVhRnRrXzNBTG5ISGlYQTZNekc4OTZwSXFCVDR4QmFrWHRGcDI0LU9MN3EwMFRvZ3RvRUpRVzIzQ1NDR1VraGh6clR6b0J1S2NmQlQ?oc=5"
-    },
-    {
-     "t": "Senate passes Pakistan general cosmetics bill, 2026",
-     "s": "Abb Takk News",
-     "d": "2026-12-18T10:58Z",
-     "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5LdjlwbnpkQ01KVDlkdHIxeFJEYl9rYWYyMm14TmNlM0g5WnBRcF9oU3otdnZYNVU0blQ3TGpTVm5vVm9oVnEwbE85TENRdDYtODJ3MjROeUppejhsV2RYVWZMVy1wMTE5R1ctSXJHRTNJaVRfUlQxZnd3?oc=5"
-    }
-   ]
-  },
-  {
    "outlets": 5,
    "items": [
     {
@@ -356,76 +321,6 @@
    "outlets": 5,
    "items": [
     {
-     "t": "House passes spy program extension, leaving fight over Americans' privacy unresolved",
-     "s": "WXLV",
-     "d": "2026-12-18T05:27Z",
-     "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZTdaMTYyVklqTVFNaUJPS054cW1zeHd1c0NVWjRYbmZaUnRrOHlXSFJpekFETlJTWV9jOWhvUVQ3YXNwWmlCc2ZPTUhqVWhkbGhpVGFwOV9FM2xlZlVtUlYtSW9JcFlNYThrMzV2aUNqQ0taTm1kSk4yR25US1g0TmxqV1BYZDEtUU9PYWJCWlZCSDhxejF5bWU1TU5VLVdiN2xISWEwVWl6WXlxVGJiRFhDQnQwcGpfZ1h1SW5GQzdMSF9jcXRFMVRMa1c0NEU?oc=5"
-    },
-    {
-     "t": "House passes spy program extension, leaving fight over Americans' privacy unresolved",
-     "s": "WJLA",
-     "d": "2026-12-17T18:35Z",
-     "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPN1pqV1JUdFdoY3hmOUs5V3JCTmRTRkdLMHpFcXlCYncwelVBSUtITXJnMjVfdXBUTmc5NWkzOHhSNG5nZFZfSElkTWFidHpkbUZUVlVZb21janFyeXBVQk1TQjV3blFMeVc4SHh0NU9laEU4YXFjN0hIMlhudHlaY0YtaHZTYVVjbkZKTkZjRHpnSk5LbzQ1TmdxZFp2LU9SQ09LemN3QTFDZEJyT0REcFVYRU5BOEpEWkVFcGJjUGFVOTJZVnlKb0E2Zk9VQQ?oc=5"
-    },
-    {
-     "t": "House passes spy program extension, leaving fight over Americans' privacy unresolved",
-     "s": "WLOS",
-     "d": "2026-12-17T17:31Z",
-     "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSFR1NzI4REtpeUdKZGV0aVZEOWFEM0FVeFlOZ0JkVTRwRUNybkMzd1d2ZmpiTVNtemF4eG9NSXBaMzdjeHpUSlI5dTJWQXg1N3cxU3IzNmoxUHZUSU9JdXlZV09rNmFzRWZZaDNnZzNpaTdzMldXeDRMTTIySk52WEhiQ0tKOHdXeUlPZjdtampwdmRhajRGTmxIZzJtbThoQkFzbXJrWTU5clV0Q2dQTGJBeDd4Wldja2RtaHJWSkZMS08xcjB6X0FlYW11Zw?oc=5"
-    },
-    {
-     "t": "House passes spy program extension, leaving fight over Americans' privacy unresolved",
-     "s": "WSET",
-     "d": "2026-12-17T17:10Z",
-     "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVzkyR2MzVWZtS3ROSS1aMWE2NlZoMHkyRi1tVXh2OEFqY1VxVF8wdHZrb2xFdXpIcXBSOGJNTlc4aXpTdG81VHVsMjJZeXV5a0hibC1qenR0ZkV1UVdzMjNXVzJlNDhPaUJnTzl4RXFfcFR5V0MydFpVRVlRbE5YenpuS2J5LWpvX3Zna0ptdXRQd0FhUW1TNVBrbVpTM3loNTlmTWttRW1TZnlpcEctVm9mdGJxbGthekZkOTNrUG5iSFk?oc=5"
-    },
-    {
-     "t": "House passes spy program extension, leaving fight over Americans' privacy unresolved",
-     "s": "KVAL",
-     "d": "2026-12-17T17:11Z",
-     "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQllEZjA3bEJTVUdKdGZyOUUyeml1QW45a0pTVkcybm9nQjZFeFU3aVRhU2w4dzlSVU5wNUhPa1VpRmxheHd5X2Nnb0lwSmgtUGt6T1JUWnVtMU8zeldXamQ4Q1lweUNteWY3Smo4NkMzbzJDQ3dNNURMeDVKVVNVQ2pTQzdwNDUxb2dFMl90YmVuVVVQOC1TQjlnN0d1eDhvbDBtbzZxR2t1RXpCdGVjak9ocVN0bkJqM1pKUWh5RW12WVU?oc=5"
-    }
-   ]
-  },
-  {
-   "outlets": 5,
-   "items": [
-    {
-     "t": "Who are the 5 Republicans who voted against the veto override? Epstein Files Transparency Act II passes House",
-     "s": "WHAS11",
-     "d": "2026-12-17T16:35Z",
-     "u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNS0gtd1Z3WE9YUzFQQXNXNEJLejljUXRIek5HX2NvbUE0eEZBV2pmSnN0Rkc1RUYxcTNQdzQwN244aFdTcWxSSUtBZEMwX1c1ZWZfbTdfRXZIa1dGaG4tbkFWNmxKTW5hR3NHR0ZuTTdTQmN3TWxDMjNpZ0RyeFIxNUNmdU1kVHBhTk50WGJ1cUt4U19fQ3JFYlFJZTF4VGtmcC01Qlp5RTg0azJ5OXRsWmZVWjBqLWFzWGFqRUcxSlBPOC1IOGZxb3pzVkhFRERVRjR6cWljOTRRVVR4amYxVU5QM0VGd1U0a0VwYUdWRF9jeTBrRVVTQQ?oc=5"
-    },
-    {
-     "t": "Epstein files bill becomes law after Senate and House swiftly override Trump’s veto",
-     "s": "PBS",
-     "d": "2026-12-17T19:22Z",
-     "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONjZCcHpmRHl0NE5OODQwbzkyaFBOd2dic3FyZ0laWGM4dlIwOElxWFF6ZUNQYUcxcFhNOVl0Y0NFcjBzakFENHktWE8tTVRzajVZNDdhQS1TOWV5NzZqdER2RmhPaWhaWVVuOEdIQ1JxRWlQcE9VejRJc0E5M0JLUG5xRjV4d2lpYjU1WFJ1MmJsbm5OUEtud3c2a3Z0VXZiNGd2dHhFTzhyaUl4WndJQk5XX2tEUWRFbWl2dA?oc=5"
-    },
-    {
-     "t": "In rare move, House and Senate override Trump Epstein veto",
-     "s": "BBC",
-     "d": "2026-12-17T16:10Z",
-     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zTldQd1FmQVBTU29GOE9nRFRGWlFHYklhNXdiUjJBVENTQUZFVUNRZXpIRHdQbkkxQXZqUWJYcFpqTnNmQTlQaDBFSlNmUHhIcFRzYURWUzhHX0E?oc=5"
-    },
-    {
-     "t": "Congress overrides Trump veto of 2nd Epstein Files Transparency Act",
-     "s": "ABC News - Breaking News, Latest News and Videos",
-     "d": "2026-12-17T19:27Z",
-     "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQX0I5NkZsYnlIZXhvZXZ5WklQcktjTHhvNGVWaDU0QmtUcWhWSEdBYmZWbm1ZbFpPdGZyWElwYUpyM01TMElPVWpRQTc3OGJoX3FUSjB1ZEhWekdWU3hWYWczVElxNkUxQUliaHNnMEhmQmh4WUNBT1ZoMnhhSkRRUmRrMkk2YUwwejNLclRBTDQxTkxfdVB0ak43d9IBoAFBVV95cUxPR2VTdFA2QV8zaG50V0ZJU2NfRWVmN1RMSGNCdnZ3QktBT0x1SVl0TEdTM0d0TmRSbmRuMGlxVElxT1NzOE15V25TX18yWXJIQzdQZWt5alI2MHpELURZU1FSQUdQNXFNSUROMDdIYkluSXFselMzWF93T2J5elEtSjdnYUg5VjJwOGtCTVhwWDZBX3pKQTRTNnZ6bnk3R2xI?oc=5"
-    },
-    {
-     "t": "Senate votes to override Trump’s veto of Epstein files bill",
-     "s": "NBC News",
-     "d": "2026-12-17T20:04Z",
-     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdXl0UkcxcWNXMkJ0TkNvQTBWMjQ0NjVCd09NbEJfTllFYVY0NXFsNkhtb0dHSFJWZE5PdWVPcFlfSG9EYk9xVEFPYm1lRXNSMWtqdkEwcnlIRGRuNzBrcl91QUR2VERvdXU0UThBNFlKS0JFa2F5ZlVnREFFM2N1eFcxWUNNNS11bTM3ZHUwaVBFR0JpNnhKMHVPeEREYU9pTkU2WDZaSTJXakpQbVE?oc=5"
-    }
-   ]
-  },
-  {
-   "outlets": 5,
-   "items": [
-    {
      "t": "US Senate clears final hurdle before moving to farm bill passage vote",
      "s": "AOL.com",
      "d": "2026-12-17T17:09Z",
@@ -441,7 +336,7 @@
      "t": "US Senate Passes Long-Delayed Farm Bill in Win for Biofuels",
      "s": "Bloomberg.com",
      "d": "2026-12-18T15:50Z",
-     "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUHVUaDdfSVJpcWFFSVFhaXdsX3IzeXd0Zl9XYlpWbm8ySjl1SGp1SUR0c2U1RGFOcXR1bTJWMklVdTJYOTBoVi1UemZIblZ5cFVWUzFIZUJmQ1lUd3Q1UUR4UXVJNEZsanIxel90TmVMc1RoM2pRS0F4RVB0ejA1QTBkOGFsVE1qbW9zRDZhWHFaQk1VXzhTRVpoSGdGZTJ0R1FsT0h3Y2VUbjJ3TURjcmF1NXB3MjQtSjVCQjJVQ3R5bWs?oc=5"
+     "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYXJrRHlJRklPckxqUHhFNVRQTFRiNWdtaGF1TTYycVluY0QxMzEtZXZYdFUtQnB3cTJGMWRLNzdnR1EzMHh4am1UUHZvQzVGMDB6SE9YQ1JhZnlRdVJBeDdDeWdmOS1sQUwwZko2TUdrZzFlX2ZyXzhob0Vyd1IwcF8yb2cyZnJlNHR5eFVLWXUza2tCY0RBQVB6VElPUDVMeXExUDYzQWRrVVdyT1RR?oc=5"
     },
     {
      "t": "Farm bill advances to final Senate vote after 92-7 tally",
@@ -454,6 +349,35 @@
      "s": "Union of Taxation Employees",
      "d": "2026-12-18T01:30Z",
      "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMHh4TUxDT0VQclBpaXVwakVIejRVSW5DRkJmdWlBRWZsOE1LME5xSTlaLWhnb1FTRFVMaHZaYUFhbEdiN0hPQV9OVUtLNjQ5SW1Da2R6cmViYmI5dmMyZ2FpTlhqQVdsLXo2UWh3TUpfT2ZLMUdaREpmN2RYWUl2VUZscWIwd05iU1dB?oc=5"
+    }
+   ]
+  },
+  {
+   "outlets": 4,
+   "items": [
+    {
+     "t": "House passes spy program extension, leaving fight over Americans' privacy unresolved",
+     "s": "WXLV",
+     "d": "2026-12-18T05:27Z",
+     "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZTdaMTYyVklqTVFNaUJPS054cW1zeHd1c0NVWjRYbmZaUnRrOHlXSFJpekFETlJTWV9jOWhvUVQ3YXNwWmlCc2ZPTUhqVWhkbGhpVGFwOV9FM2xlZlVtUlYtSW9JcFlNYThrMzV2aUNqQ0taTm1kSk4yR25US1g0TmxqV1BYZDEtUU9PYWJCWlZCSDhxejF5bWU1TU5VLVdiN2xISWEwVWl6WXlxVGJiRFhDQnQwcGpfZ1h1SW5GQzdMSF9jcXRFMVRMa1c0NEU?oc=5"
+    },
+    {
+     "t": "House passes spy program extension, leaving fight over Americans' privacy unresolved",
+     "s": "WJLA",
+     "d": "2026-12-17T18:35Z",
+     "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPN1pqV1JUdFdoY3hmOUs5V3JCTmRTRkdLMHpFcXlCYncwelVBSUtITXJnMjVfdXBUTmc5NWkzOHhSNG5nZFZfSElkTWFidHpkbUZUVlVZb21janFyeXBVQk1TQjV3blFMeVc4SHh0NU9laEU4YXFjN0hIMlhudHlaY0YtaHZTYVVjbkZKTkZjRHpnSk5LbzQ1TmdxZFp2LU9SQ09LemN3QTFDZEJyT0REcFVYRU5BOEpEWkVFcGJjUGFVOTJZVnlKb0E2Zk9VQQ?oc=5"
+    },
+    {
+     "t": "House passes spy program extension, leaving fight over Americans' privacy unresolved",
+     "s": "WSET",
+     "d": "2026-12-17T17:10Z",
+     "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVzkyR2MzVWZtS3ROSS1aMWE2NlZoMHkyRi1tVXh2OEFqY1VxVF8wdHZrb2xFdXpIcXBSOGJNTlc4aXpTdG81VHVsMjJZeXV5a0hibC1qenR0ZkV1UVdzMjNXVzJlNDhPaUJnTzl4RXFfcFR5V0MydFpVRVlRbE5YenpuS2J5LWpvX3Zna0ptdXRQd0FhUW1TNVBrbVpTM3loNTlmTWttRW1TZnlpcEctVm9mdGJxbGthekZkOTNrUG5iSFk?oc=5"
+    },
+    {
+     "t": "House passes spy program extension, leaving fight over Americans' privacy unresolved",
+     "s": "KVAL",
+     "d": "2026-12-17T17:11Z",
+     "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQllEZjA3bEJTVUdKdGZyOUUyeml1QW45a0pTVkcybm9nQjZFeFU3aVRhU2w4dzlSVU5wNUhPa1VpRmxheHd5X2Nnb0lwSmgtUGt6T1JUWnVtMU8zeldXamQ4Q1lweUNteWY3Smo4NkMzbzJDQ3dNNURMeDVKVVNVQ2pTQzdwNDUxb2dFMl90YmVuVVVQOC1TQjlnN0d1eDhvbDBtbzZxR2t1RXpCdGVjak9ocVN0bkJqM1pKUWh5RW12WVU?oc=5"
     }
    ]
   },
@@ -483,6 +407,35 @@
      "s": "The Washington Post",
      "d": "2026-12-18T05:38Z",
      "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVlc1YS15T1U5Z0w2dGZPaGg4cFpaWExtWmhuU3hqMzR2dzl1UnVwWTEzNThEZ3JPZHBjNHF0OGlYelNZbkdTYm1sV29CSDc4akpnUXlrLWFNelZ1dDZjUmhSN211LXlVS0NwLXVidDZDclZWNDBKalpMYi1WdEV4RndBV2w2MmxpenozMkYzOEpkUDcwZV9iYXlnc3c0ZHpPX2s2ZE56ZHVvZDI0WDVVcklNZw?oc=5"
+    }
+   ]
+  },
+  {
+   "outlets": 4,
+   "items": [
+    {
+     "t": "Senate passes bill to bar Chinese cars through at least 2042. Mind the ownership math.",
+     "s": "Digg",
+     "d": "2026-12-17T17:18Z",
+     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjeVpWTklDOXY4YnkzNnQxNXQ3Z1dfMElSUlo3enlKTGg1NnFLLXNSUFdydWE3QzFNTXlTYmFMSm9WeHhOSFp3TU9TQ1draUQwZ3c?oc=5"
+    },
+    {
+     "t": "NJ State Senate passes bill reforming homeschool rules",
+     "s": "6abc Philadelphia",
+     "d": "2026-12-18T11:14Z",
+     "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5GaUdmczJlX1lzeEYxV18xZjg0Ym53cHlUX1FOMVFMbUFZVG94RlNQY3FXTnBwRUxlSi0zd0N2RlhIQXY4Vnc4X19SZlU?oc=5"
+    },
+    {
+     "t": "U.S. Senate passes Wintergreen Resort emergency route bill",
+     "s": "Lynchburg News and Advance",
+     "d": "2026-12-17T21:15Z",
+     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNck5NaWxiMy14dGV1cE5xZ0ltT2EzNFZRSzNOdEpBbjVWN1EzN3Zjd0tYb0xhdktNbnIta2lzSFNKX2Z2dkZ2ZDF5dWdBd1Vwa1lkOHJNTDZCYURkRzRWRlg2NS1yYmNNVVowSjVSN3BuS2lCcUd0aGh1ZkRDU2JDclFIMWVoWTZ2MEZEdVBQWk9tNzZTdjdYd1Y4QS11MlFVbkhxaC03SFdVQWpT?oc=5"
+    },
+    {
+     "t": "Senate passes Bill to end uncertainty over public participation",
+     "s": "The Standard",
+     "d": "2026-12-17T21:00Z",
+     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLXNUWlptcDYtT1pEM1JDWjZJVEI4TEhIcTdyVk5INGpQTkluSXdhUXNzWWw4TUN2eWtnTFJlMzJDM2VhU0IzeEZoenZqbmJPbDRLU1VyNDhFVmEyQ2VYRVQ0UXQ0SjZ5cjlYb1pWZjNzNjBYSWVhRnRrXzNBTG5ISGlYQTZNekc4OTZwSXFCVDR4QmFrWHRGcDI0LU9MN3EwMFRvZ3RvRUpRVzIzQ1NDR1VraGh6clR6b0J1S2NmQlQ?oc=5"
     }
    ]
   },
@@ -575,6 +528,29 @@
      "s": "Aviation Week",
      "d": "2026-12-17T17:19Z",
      "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbW50NHlzZlZKNHktc190cFJOelVnejVSQW1LWXR2RXBtZWZRWkVlQm53NnVGNVA3UnpnMXdQeXVoNWYweUl0c211Y1FjYjdoUWt1WWZHNG1IektybHFKa0hEajU4dy1ZRERkaFVJVzNuQVM3LWRoZFVlVGxkU2JlZ1lpZjlIM0M4SlNucGozSThaU2tLM0lnUmM2WlFZTENiZ2xTZ0F4NA?oc=5"
+    }
+   ]
+  },
+  {
+   "outlets": 3,
+   "items": [
+    {
+     "t": "Who are the 5 Republicans who voted against the veto override? Epstein Files Transparency Act II passes House",
+     "s": "WHAS11",
+     "d": "2026-12-17T16:35Z",
+     "u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNS0gtd1Z3WE9YUzFQQXNXNEJLejljUXRIek5HX2NvbUE0eEZBV2pmSnN0Rkc1RUYxcTNQdzQwN244aFdTcWxSSUtBZEMwX1c1ZWZfbTdfRXZIa1dGaG4tbkFWNmxKTW5hR3NHR0ZuTTdTQmN3TWxDMjNpZ0RyeFIxNUNmdU1kVHBhTk50WGJ1cUt4U19fQ3JFYlFJZTF4VGtmcC01Qlp5RTg0azJ5OXRsWmZVWjBqLWFzWGFqRUcxSlBPOC1IOGZxb3pzVkhFRERVRjR6cWljOTRRVVR4amYxVU5QM0VGd1U0a0VwYUdWRF9jeTBrRVVTQQ?oc=5"
+    },
+    {
+     "t": "Epstein files bill becomes law after Senate and House swiftly override Trump’s veto",
+     "s": "PBS",
+     "d": "2026-12-17T19:22Z",
+     "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONjZCcHpmRHl0NE5OODQwbzkyaFBOd2dic3FyZ0laWGM4dlIwOElxWFF6ZUNQYUcxcFhNOVl0Y0NFcjBzakFENHktWE8tTVRzajVZNDdhQS1TOWV5NzZqdER2RmhPaWhaWVVuOEdIQ1JxRWlQcE9VejRJc0E5M0JLUG5xRjV4d2lpYjU1WFJ1MmJsbm5OUEtud3c2a3Z0VXZiNGd2dHhFTzhyaUl4WndJQk5XX2tEUWRFbWl2dA?oc=5"
+    },
+    {
+     "t": "Congress overrides Trump veto of 2nd Epstein Files Transparency Act",
+     "s": "ABC News - Breaking News, Latest News and Videos",
+     "d": "2026-12-17T19:27Z",
+     "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQX0I5NkZsYnlIZXhvZXZ5WklQcktjTHhvNGVWaDU0QmtUcWhWSEdBYmZWbm1ZbFpPdGZyWElwYUpyM01TMElPVWpRQTc3OGJoX3FUSjB1ZEhWekdWU3hWYWczVElxNkUxQUliaHNnMEhmQmh4WUNBT1ZoMnhhSkRRUmRrMkk2YUwwejNLclRBTDQxTkxfdVB0ak43d9IBoAFBVV95cUxPR2VTdFA2QV8zaG50V0ZJU2NfRWVmN1RMSGNCdnZ3QktBT0x1SVl0TEdTM0d0TmRSbmRuMGlxVElxT1NzOE15V25TX18yWXJIQzdQZWt5alI2MHpELURZU1FSQUdQNXFNSUROMDdIYkluSXFselMzWF93T2J5elEtSjdnYUg5VjJwOGtCTVhwWDZBX3pKQTRTNnZ6bnk3R2xI?oc=5"
     }
    ]
   },
