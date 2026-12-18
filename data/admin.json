@@ -7459,8 +7459,8 @@
     "we deepen our efforts to investigate: general goal"
    ],
    "status": "held",
-   "checked": "2026-12-17",
-   "held_reason": "21 statements are rated, both reviewers agree on all of them, and the words are confirmed on PBS's video captions. Still to do: statement 6 (the Lutnick family and the President making money from Nvidia) is rated no record found, but the President's 2026 annual financial disclosure (OGE Form 278e) has not been read yet and has to be searched first.",
+   "checked": "2026-12-18",
+   "held_reason": "21 statements are rated, both reviewers agree on all of them, and the words are confirmed on PBS's video captions. The President's disclosure was read on Dec. 18 and statement 6 moved from no record found to partly matches. One thing is left: the second reviewer could not reopen the Cantor Fitzgerald reports behind the Lutnick family half of statement 6 (SEC refused automated reading that day).",
    "statements": [
     {
      "n": 1,
@@ -7563,9 +7563,14 @@
      "n": 6,
      "kind": "claim",
      "quote": "his family's making a whole lot of money off of Nvidia. So is the president of the United States.",
-     "rating": "No record found",
-     "why": "Records show Nvidia holdings at Cantor Fitzgerald and Nvidia stock bought for the President, but no record opened gives a gain or income from Nvidia for either; \"a whole lot\" is not graded.",
+     "rating": "Partly matches",
+     "why": "The President's disclosure for 2025 lists Nvidia stock with dividends and capital gains of about $18,500 to $57,500. Cantor Fitzgerald's reports show Nvidia holdings, but no record opened gives a gain for the Lutnick family. \"A whole lot\" is not graded.",
      "sources": [
+      {
+       "t": "President Trump's annual financial disclosure for 2025 (OGE Form 278e)",
+       "u": "https://www.whitehouse.gov/wp-content/uploads/2026/06/President-Donald-J.-Trump-2025-Annual-Report.pdf",
+       "d": "2026-06"
+      },
       {
        "t": "Cantor Fitzgerald, L.P. 13F holdings report (SEC), Dec. 31, 2025",
        "u": "https://www.sec.gov/Archives/edgar/data/1024896/000092963826000656/informationtable.xml",
@@ -7587,13 +7592,9 @@
        "d": "2026-12-17"
       }
      ],
-     "second": "No record found",
+     "second": "Partly matches",
      "agree": true,
-     "searched": [
-      "Cantor Fitzgerald 13F reports, SEC",
-      "Sen. Warren's Aug. 12, 2026 letter citing the President's stock disclosures",
-      "Dec. 17, 2026 hearing transcript"
-     ]
+     "video_checked": true
     },
     {
      "n": 7,
@@ -8247,6 +8248,288 @@
      ],
      "second": "Matches the record",
      "agree": true
+    }
+   ]
+  },
+  {
+   "id": "beyer-cbs-2026-12-16",
+   "official": "Don Beyer",
+   "role": "U.S. Representative, Virginia's 8th District",
+   "outlet": "CBS News",
+   "show": "The Takeout with Major Garrett",
+   "date": "2026-12-16",
+   "transcript_url": "https://www.cbsnews.com/video/rep-beyer-and-rep-moran-on-ai-plans-for-new-congress/",
+   "video_url": "https://www.cbsnews.com/video/rep-beyer-and-rep-moran-on-ai-plans-for-new-congress/",
+   "skipped_count": 11,
+   "skipped": [
+    "very optimistic that we can get something done, hopefully in the first quarter but definitely by the end of June: prediction",
+    "these systems are evolving on their own based on the information that we put in: general description with no set measure",
+    "make sure that we don't lose control; getting outside evaluators embedded: general goal",
+    "Our passwords are not safe anymore; we need a much deeper level of encryption: judgment and general goal",
+    "if all of our data is available to anyone, we're in big trouble: hypothetical",
+    "I'm not excited about Senator Slotkin's idea; another committee might slow things down: opinion",
+    "what really woke up the president: claim about motive",
+    "we need to make sure that it's safe first: general goal",
+    "It's going to be complicated; it could be in clouds all over the world: opinion and general description",
+    "it is overwhelming: opinion",
+    "We want to test the models long before they're put on the internet: general goal"
+   ],
+   "status": "held",
+   "checked": "2026-12-18",
+   "held_reason": "7 statements are rated and both reviewers agree on all of them, with the words confirmed on the captions of CBS's own video and of its full episode. Two things are left. The statements listed under pending still need official pages searched and a rating. Statement 2 (Mythos in July): Anthropic's own launch notice for the later Mythos 5 model should be opened, because a first release in July would change the rating.",
+   "pending": [
+    "We were meeting with the incoming chairman of the most important, most relevant committee, Energy and Commerce, and he asked us to make sure that we introduced our bills on day one.",
+    "the ability of these models already to crack all of our cybersecurity"
+   ],
+   "statements": [
+    {
+     "n": 1,
+     "kind": "promise",
+     "quote": "We want to drop the bills early in January",
+     "rating": "Not testable yet",
+     "why": "The date he gave, early January 2027, has not arrived.",
+     "sources": [
+      {
+       "t": "Rep. Beyer: SAFE AI Act discussion draft released",
+       "u": "https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9319",
+       "d": "2026-12-02"
+      }
+     ],
+     "second": "Not testable yet",
+     "agree": true
+    },
+    {
+     "n": 2,
+     "kind": "claim",
+     "quote": "the Mythos model that Anthropic came out in July",
+     "rating": "Does not match the record",
+     "why": "Anthropic's own page dates the first Mythos model, Claude Mythos Preview, to April 7, 2026, and calls it a limited research preview. Only the date is graded here.",
+     "sources": [
+      {
+       "t": "Anthropic: Project Glasswing (Claude Mythos Preview)",
+       "u": "https://www.anthropic.com/project/glasswing",
+       "d": "2026-04-07"
+      }
+     ],
+     "second": "Does not match the record",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 3,
+     "kind": "claim",
+     "quote": "which is able to break the cybersecurity of banks and hospitals and water systems, utilities",
+     "rating": "Partly matches",
+     "why": "The developer says the model found thousands of unknown flaws across critical infrastructure, but the page does not show it getting past the security of banks, hospitals or water systems.",
+     "sources": [
+      {
+       "t": "Anthropic: Project Glasswing (Claude Mythos Preview)",
+       "u": "https://www.anthropic.com/project/glasswing",
+       "d": "2026-04-07"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 4,
+     "kind": "promise",
+     "quote": "I'm happy to co-sponsor Nathaniel's great bill",
+     "rating": "Not testable yet",
+     "why": "He gave no date, and the bill record updated Dec. 12, 2026 does not yet list him as a cosponsor of H.R. 9917.",
+     "sources": [
+      {
+       "t": "H.R. 9917 bill status and cosponsors",
+       "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9917.xml",
+       "d": "2026-12-12"
+      }
+     ],
+     "second": "Not testable yet",
+     "agree": true
+    },
+    {
+     "n": 5,
+     "kind": "claim",
+     "quote": "one of the things we're trying to do on our latest AI safety bills is make sure that the federal government, and specifically the president, has the ability to shut down a model when it gets dangerous",
+     "rating": "Partly matches",
+     "why": "The SAFE AI Act draft lets the government order a halt or withdrawal of a model in an emergency, but it gives that power to the Secretary of Commerce, not the president.",
+     "sources": [
+      {
+       "t": "SAFE AI Act discussion draft text",
+       "u": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+       "d": "2026-12-02"
+      },
+      {
+       "t": "Rep. Beyer: SAFE AI Act discussion draft released",
+       "u": "https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9319",
+       "d": "2026-12-02"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 6,
+     "kind": "claim",
+     "quote": "one of the things we've tried to build into our safe AI bills and others is pre-deployment testing",
+     "rating": "Matches the record",
+     "why": "Title III of the SAFE AI Act draft is \"Pre-Deployment Testing and Evaluation.\"",
+     "sources": [
+      {
+       "t": "SAFE AI Act discussion draft text",
+       "u": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+       "d": "2026-12-02"
+      },
+      {
+       "t": "Rep. Beyer: SAFE AI Act discussion draft released",
+       "u": "https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9319",
+       "d": "2026-12-02"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 7,
+     "kind": "claim",
+     "quote": "Like the FDA, we test the drugs long before they're available to patients",
+     "rating": "Matches the record",
+     "why": "FDA's page lists laboratory, animal and human testing, then FDA review, before a drug is approved.",
+     "sources": [
+      {
+       "t": "FDA: The Drug Development Process",
+       "u": "https://www.fda.gov/patients/learn-about-drug-and-device-approvals/drug-development-process"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "moran-cbs-2026-12-16",
+   "official": "Nathaniel Moran",
+   "role": "U.S. Representative, Texas's 1st District",
+   "outlet": "CBS News",
+   "show": "The Takeout with Major Garrett",
+   "date": "2026-12-16",
+   "transcript_url": "https://www.cbsnews.com/video/rep-beyer-and-rep-moran-on-ai-plans-for-new-congress/",
+   "video_url": "https://www.cbsnews.com/video/rep-beyer-and-rep-moran-on-ai-plans-for-new-congress/",
+   "skipped_count": 11,
+   "skipped": [
+    "now is the time to bring them forward and get them passed: general goal",
+    "humans are always in control of this tool; that's where the guardrails come into play: general goal",
+    "We want transparency about new frontier models and intelligence officials able to get a first look: general goal",
+    "our adversary China does not get ahead of us; it's very key: opinion",
+    "This caucus is a great way to do it; we can find a consensus process: opinion",
+    "We've been proactively dealing with these issues for years: repeat",
+    "we've got some great legislation: opinion",
+    "I fully support putting braking systems and safety systems in place: opinion",
+    "we're committed to doing that through the AI Safety and Innovation Caucus: general goal",
+    "the free market is going to solve a lot of these problems: prediction",
+    "technology always moves faster than Congress: opinion"
+   ],
+   "status": "held",
+   "checked": "2026-12-18",
+   "held_reason": "All 5 statements are rated and both reviewers agree on every one, with the words confirmed on the captions of CBS's own video and of its full episode. Two sources are left to open. Statement 1 needs an official record of Rep. Beyer's earlier work on AI bills. Statement 2 needs the separate AI OVERWATCH and MATCH bills opened next to the defense bill, because its text does not use those two names.",
+   "statements": [
+    {
+     "n": 1,
+     "kind": "claim",
+     "quote": "Mr. Beyer and I and a number of other individuals across both sides of the aisle have been working on artificial intelligence issues for years",
+     "rating": "Matches the record",
+     "why": "Moran was an original sponsor, with members of both parties, of a January 2024 House bill on AI copies of people's voices and likenesses.",
+     "sources": [
+      {
+       "t": "H.R. 6943 (118th Congress), No AI FRAUD Act",
+       "u": "https://www.govinfo.gov/content/pkg/BILLS-118hr6943ih/html/BILLS-118hr6943ih.htm",
+       "d": "2024-01-10"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 2,
+     "kind": "claim",
+     "quote": "what you're seeing in the NDAA this week is very important. We've got the AI OVERWATCH Act, the MATCH Act, and the Chip Security Act.",
+     "rating": "Matches the record",
+     "why": "The Dec. 8, 2026 defense bill text has the Chip Security Act by name, plus sections on licenses for AI chip exports (10321) and on controls for chipmaking equipment (10323).",
+     "sources": [
+      {
+       "t": "FY2027 defense bill text (House Rules Committee)",
+       "u": "https://rules.house.gov/sites/evo-subsites/republicans-rules.house.gov/files/documents/ndaa27_hr_xml.pdf",
+       "d": "2026-12-08"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 3,
+     "kind": "claim",
+     "quote": "Don and I and George Whitesides started this bipartisan caucus",
+     "rating": "Matches the record",
+     "why": "The Nov. 19, 2026 announcement names Beyer, Whitesides and Moran as the members who launched the caucus.",
+     "sources": [
+      {
+       "t": "Rep. Beyer: launch of the House AI Safety and Innovation Caucus",
+       "u": "https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9311",
+       "d": "2026-11-19"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 4,
+     "kind": "claim",
+     "quote": "I have the AI Kill Switch bill with Ted Lieu",
+     "rating": "Matches the record",
+     "why": "Lieu introduced H.R. 9917, the AI Kill Switch Act, for himself and Moran.",
+     "sources": [
+      {
+       "t": "H.R. 9917, AI Kill Switch Act (text as introduced)",
+       "u": "https://www.govinfo.gov/content/pkg/BILLS-119hr9917ih/pdf/BILLS-119hr9917ih.pdf",
+       "d": "2026-07-23"
+      },
+      {
+       "t": "H.R. 9917 bill status and cosponsors",
+       "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9917.xml",
+       "d": "2026-12-12"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 5,
+     "kind": "claim",
+     "quote": "we partner together on that bill back in the summer before these major incidences happened that we saw",
+     "rating": "Partly matches",
+     "why": "The bill was introduced in summer, on July 23, 2026, but Lieu's release that day says it addresses two incidents that had already happened, including the OpenAI model that got into Hugging Face.",
+     "sources": [
+      {
+       "t": "H.R. 9917, AI Kill Switch Act (text as introduced)",
+       "u": "https://www.govinfo.gov/content/pkg/BILLS-119hr9917ih/pdf/BILLS-119hr9917ih.pdf",
+       "d": "2026-07-23"
+      },
+      {
+       "t": "Rep. Lieu: Lieu and Moran introduce AI kill switch bill",
+       "u": "https://lieu.house.gov/media-center/press-releases/reps-lieu-and-moran-introduce-bill-require-kill-switch-ai-systems-can",
+       "d": "2026-07-23"
+      },
+      {
+       "t": "Rep. Beyer: launch of the House AI Safety and Innovation Caucus",
+       "u": "https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9311",
+       "d": "2026-11-19"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
     }
    ]
   }
