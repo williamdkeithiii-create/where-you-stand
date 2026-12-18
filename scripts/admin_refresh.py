@@ -162,7 +162,7 @@ def agencies():
     since = (NOW - timedelta(days=14)).strftime('%Y-%m-%d')
     q = [('conditions[type][]', 'RULE'), ('conditions[type][]', 'PRORULE'), ('conditions[publication_date][gte]', since),
          ('order', 'newest'), ('per_page', '150')] + [('conditions[agencies][]', a) for a in slugs]
-    for f in ['title', 'document_number', 'html_url', 'publication_date', 'type', 'agencies']:
+    for f in ['title', 'document_number', 'html_url', 'publication_date', 'type', 'agencies', 'significant']:
         q.append(('fields[]', f))
     x = json.loads(get('https://www.federalregister.gov/api/v1/documents.json?' + urllib.parse.urlencode(q)))
     out = []
@@ -177,6 +177,8 @@ def agencies():
         k = 'rule' if r.get('type') == 'Rule' else 'proposed_rule'
         out.append({'id': 'fra:' + r['document_number'], 'kind': LABELS[k], 'n': '', 't': r['title'], 'u': r['html_url'],
                     'd': z(day(r['publication_date'])), 'src': 'Federal Register', 'note': '', 'side': 'done', 'who': who[:1]})
+        if r.get('significant') is True:
+            out[-1]['significant'] = True
     return out
 
 
@@ -454,6 +456,22 @@ def world():
     return out
 
 
+# What leads the ticker (Will, Dec 18, 2026: big actions first, routine notices after). Set by the type of official document
+# only, the same for every party; titles, topics and grades play no part. Within a level, newest first.
+#   1  presidential documents, signed or vetoed bills, agreements, nominations and confirmations, and rules the
+#      Federal Register itself marks "significant" (Executive Order 12866)
+#   2  statements   3  every other rule and proposed rule
+STATEMENTS = {LABELS.get(k) for k in ('statement', 'remarks', 'briefing', 'readout')} - {None}
+
+
+def lead(i):
+    if i.get('foreign') or i['kind'] in STATEMENTS:
+        return 2
+    if i['id'].startswith('fra:') and not i.get('significant'):
+        return 3
+    return 1
+
+
 def main():
     old_t = {'items': []}
     if os.path.exists(P('data', 'admin_ticker.json')):
@@ -484,6 +502,7 @@ def main():
                 continue
             seen.add(i['id']); seen.add(key)
             i['feed'] = name
+            i['lead'] = lead(i)
             i.setdefault('side', 'done')
             h = promise_hits(i['t'])
             if h and pres in (None, ADMIN['president']['slug']) and i['side'] == 'done':

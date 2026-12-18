@@ -4911,9 +4911,11 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
       +(window.Notification?'<button type="button" id="abPush">'+(Notification.permission==='granted'?'Phone alerts on':'Turn on phone alerts')+'</button> <span class="tn-note">Sends a phone alert when you open Where You Stand and something new came in.</span>':'')+'</div>';
     c.hidden=false; ABSEL=-2; setPause(true);
     ABAL.forEach(function(x){ seen[x.id]=1; }); try{ localStorage.setItem('wysAlertSeen',JSON.stringify(seen)); }catch(_){} var bn=document.getElementById('abBn'); if(bn) bn.hidden=true; }
-  /* The crawl opens with the last 24 hours of official posts, newest first, then the grades (Will, Dec 18, 2026). On a day with
+  /* The crawl opens with the last 24 hours of official posts, big actions first, then the grades (Will, Dec 18, 2026). On a day with
      no official posts (a weekend or holiday) it shows the newest 12, each with its own date. Older posts stay under the filters and Details. */
-  function newsNow(L){ var now=Date.now(), F=L.filter(function(x){ return now-Date.parse(x.d)<86400000; }); return F.length?F.slice(0,40):L.slice(0,12); }
+  function newsNow(L){ var now=Date.now(), F=L.filter(function(x){ return now-Date.parse(x.d)<86400000; }); return bigFirst(F.length?F:L.slice(0,12)).slice(0,40); }
+  /* Big actions first (Will, Dec 18, 2026): the level comes from the type of official document (lead() in scripts/admin_refresh.py). */
+  function bigFirst(L){ return L.map(function(x,n){ return [x.ld||2,n,x]; }).sort(function(p,q){ return p[0]-q[0]||p[1]-q[1]; }).map(function(p){ return p[2]; }); }
   function barRender(){
     if(ABF.indexOf('ev:')===0&&!((T&&T.events)||[]).some(function(v){ return 'ev:'+v.id===ABF&&evOn(v); })){ ABF='all'; [].forEach.call(bar.querySelectorAll('[data-abf]'),function(x){ x.setAttribute('aria-pressed',String(x.dataset.abf==='all')); }); }
     BARAT=Date.now();
@@ -4932,7 +4934,7 @@ var VT={ok:'✓ Verified',mt:'Matched: 2 sources',chk:'Being checked',no:'Not ch
     function ogr(i,who){ if(who.length) return HG[who[0]]||{gl:'Grade coming'}; if(i.foreign) return {}; return /White House|Federal Register|President/i.test((i.src||'')+' '+(i.feed||''))?PG:{}; }
     var ALL=T.items.map(function(i){ var sd=i.side==='said', hr=(i.head_related||[]).length, who=(i.who||[]).filter(function(w){return HN[w];});
       var og=ogr(i,who);
-      return {g:og.g||'',gl:og.gl||'',gt:(og.g||og.gl)?' '+(who.length?HN[who[0]].name:'The president')+'\'s Said vs. Done grade':'',kind:i.kind,side:sd?'said':'done',u:i.u,v:sd?(i.matched?'mt':'no'):(DONE[i.u]?'ok':((i.related&&i.related.length)||hr?'chk':(i.matched?'mt':'no'))),t:(who.length?HN[who[0]].name.split(' ').slice(-1)[0]+': ':'')+i.t,d:i.d,src:i.src,ev:i.event||[],who:who,
+      return {g:og.g||'',gl:og.gl||'',gt:(og.g||og.gl)?' '+(who.length?HN[who[0]].name:'The president')+'\'s Said vs. Done grade':'',kind:i.kind,side:sd?'said':'done',u:i.u,v:sd?(i.matched?'mt':'no'):(DONE[i.u]?'ok':((i.related&&i.related.length)||hr?'chk':(i.matched?'mt':'no'))),t:(who.length?HN[who[0]].name.split(' ').slice(-1)[0]+': ':'')+i.t,d:i.d,ld:i.lead,src:i.src,ev:i.event||[],who:who,
         fo:who.length?'who:'+who[0]:((i.event||[])[0]?'ev:'+i.event[0]:''),fon:who.length?HN[who[0]].name:'this event',
         full:(sd?'Said (a statement, not an action). ':'Done (an official action). ')+i.t+(i.foreign?' '+(i.country?i.country+'\'s':'Another country\'s')+' leader, not a US official: shown here and never graded. Source: their government\'s own page.':'')+(i.related?' Related to promise '+i.related.join(', ')+'; being checked, and the grade changes only after review.':'')+(hr?' May bear on '+(i.head_related||[]).map(function(x){ var p=x.split(':'); return (HN[p[0]]?HN[p[0]].name:p[0])+'\'s promise '+p[1]; }).join(', ')+'; being checked.':'')+(i.matched?' Also shows in '+i.matched.length+' other official source'+(i.matched.length>1?'s':'')+'.':''),links:[['Official source',i.u]]}; });
     var AC=ALL.filter(function(x){return x.side==='done';}).slice(0,40), SD=ALL.filter(function(x){return x.side==='said';}).slice(0,40);
@@ -4973,7 +4975,7 @@ var VT={ok:'✓ Verified',mt:'Matched: 2 sources',chk:'Being checked',no:'Not ch
     var list=L.slice(0,12).map(function(i){ return '<li><strong>'+e(i.kind)+(i.n?' '+e(i.n):'')+':</strong> '+a(i.u,i.t)+' <span class="tn-note">'+e(i.src)+' · '+e(when(i.d))+(i.related?' · related to promise '+i.related.join(', ')+' (being checked; the grade changes only after review)':'')+'</span></li>'; }).join('');
     return '<div class="tn-i"><p class="tn-n">Latest official actions</p>'
       +'<details open><summary>All recent actions ('+T.items.length+')</summary><ul>'+list+'</ul></details>'
-      +'<p class="tn-note">Official actions from the Federal Register, the White House and the U.S. Senate, checked about every 5 minutes'+'. Titles are shown as the issuing office wrote them.</p></div>';
+      +'<p class="tn-note">Official actions from the Federal Register, the White House and the U.S. Senate, checked about every 5 minutes. The ticker leads with presidential documents, signed or vetoed bills, agreements, nominations and the rules the Federal Register marks significant, then statements, then routine rules. Same order for every party'+'. Titles are shown as the issuing office wrote them.</p></div>';
   }
   function said(){
     var p=A.president;

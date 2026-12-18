@@ -54,7 +54,7 @@ const RMV = Object.keys(RM.m).find(k => APPM[k] && RM.m[k].slice(0, 5).some(x =>
     ok(feed.length > 0 && feed.every(c => c.s === 'Said' || c.s === 'Done'), `every action and statement says Said or Done (${feed.filter(c => c.s === 'Said').length} said, ${feed.filter(c => c.s === 'Done').length} done)` + w);
     ok(!feed.some(c => c.s === 'Said' && /\bok\b|\bchk\b/.test(c.v)), 'no statement is ever marked Verified or Being checked (said is never counted as done)' + w);
     const actOk = feed.filter(c => /\bok\b/.test(c.v)).length;
-    ok(actOk === T.items.slice(0, wantN).filter(i => doneU.has(i.u)).length, `only actions counted in the grade say Verified (${actOk})` + w);
+    ok(actOk === (day.length ? day : T.items.slice(0, 12)).slice().sort((x, y) => (x.lead || 2) - (y.lead || 2)).slice(0, 40).filter(i => doneU.has(i.u)).length, `only actions counted in the grade say Verified (${actOk})` + w);
     // Department heads, one by one
     await p.click('#wysAdminBar [data-abf="cab"]'); await p.waitForTimeout(300);
     const cab = await p.evaluate(() => [...document.querySelectorAll('#abRun .ab-i:not(.ab-dup)')].filter(x => x.querySelector('b').textContent.trim() === 'Cabinet').map(x => ({ t: x.querySelector('span').textContent, g: (x.querySelector('.ab-ig') || {}).textContent || '' })));

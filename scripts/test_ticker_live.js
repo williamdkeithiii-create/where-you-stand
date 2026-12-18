@@ -23,8 +23,10 @@ const iso = t => new Date(t).toISOString().slice(0, 19) + 'Z';
     ok(!s.items.slice(0, Math.min(40, day)).some(x => /G20/.test(x)), 'no G20 item among them' + w);
     ok(await p.evaluate(() => [...document.querySelectorAll('#abRun .ab-i:not(.ab-dup) > span')].every(x => x.getBoundingClientRect().width >= 40)), 'every item shows its headline, not just its labels' + w);
     if (process.env.SHOT) await p.locator('#wysAdminBar').screenshot({ path: process.env.SHOT + vp.width + '.png' });
-    const fresh = Object.assign({}, T0.items[0], { id: 'x:test', t: 'TEST brand new official post', who: [], d: iso(now) }); p.T = Object.assign({}, T0, { items: [fresh].concat(T0.items) });
+    const fresh = Object.assign({}, T0.items[0], { id: 'x:test', t: 'TEST brand new official post', lead: 1, who: [], d: iso(now) }); p.T = Object.assign({}, T0, { items: [fresh].concat(T0.items) });
     await p.clock.runFor(61000); await p.waitForTimeout(800); s = await see(p); ok(/TEST brand new/.test(s.items[0]), 'a new post shows first on an open page within about a minute, no reload' + w);
+    const want = p.T.items.filter(i => now + 61e3 - Date.parse(i.d) < 864e5).map((i, k) => [i.lead || 2, k, i.t]).sort((a, c) => a[0] - c[0] || a[1] - c[1]).slice(0, 40);
+    ok(want.every((x, k) => s.items[k].includes(x[2].slice(0, 30))), `big actions lead, then statements, then routine rules (${[1, 2, 3].map(l => want.filter(x => x[0] === l).length).join(', ')})` + w);
     // a reader's open card is not pulled away
     await p.evaluate(() => document.querySelector('#abRun .ab-i').click()); p.T = Object.assign({}, T0, { items: [Object.assign({}, fresh, { id: 'x:2', t: 'TEST second post' })].concat(p.T.items) });
     await p.clock.runFor(61000); await p.waitForTimeout(600); ok(await p.evaluate(() => /brand new/.test(document.getElementById('abCard').textContent) && !document.getElementById('abCard').hidden), 'an open card stays open when new posts arrive' + w);
