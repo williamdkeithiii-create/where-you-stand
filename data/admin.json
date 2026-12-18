@@ -6334,7 +6334,7 @@
    ],
    "status": "held",
    "checked": "2026-12-17",
-   "held_reason": "16 statements are rated and the two reviewers agree on 11. They differ on statements 4, 7, 10, 14 and 16. Statement 11: NBC's Dec. 6, 2026 interview with Attorney General Blanche does not allow automated reading, so someone needs to check it for the words. Statements 13 and 15 (Partly matches) need their words confirmed on PBS's video. Statement order and the skipped list also need a read against PBS's page.",
+   "held_reason": "All 16 statements are rated and both reviewers agree; statements 4, 7, 10, 14 and 16 were settled by a third, separate review on Dec. 17. Still to do: statements 4, 10, 13, 14, 15 and 16 (Partly matches) need their words confirmed on PBS's video. Statement 11: NBC's Dec. 6, 2026 interview with Attorney General Blanche does not allow automated reading, so someone needs to check it for the words. Statement 16: the U.S.-China Commission's 2026 report and the Pentagon's China report should be checked. Statement order and the skipped list also need a read against PBS's page.",
    "statements": [
     {
      "n": 1,
@@ -6393,8 +6393,8 @@
      "n": 4,
      "kind": "claim",
      "quote": "He gave $25 million to Trump's golden ballroom",
-     "rating": "Matches the record",
-     "why": "Huang told House investigators that Nvidia's board approved the $25 million donation to the White House ballroom project, so the money came from the company.",
+     "rating": "Partly matches",
+     "why": "Nvidia, not Huang himself, gave $25 million to the White House ballroom project; Huang told House investigators that its board decided the amount.",
      "sources": [
       {
        "t": "Transcribed interview of Jensen Huang, House Foreign Affairs and China Select Committees, held Dec. 1, 2026",
@@ -6408,7 +6408,7 @@
       }
      ],
      "second": "Partly matches",
-     "agree": false,
+     "agree": true,
      "video_checked": false
     },
     {
@@ -6453,7 +6453,7 @@
      "kind": "claim",
      "quote": "he did not come forward and update his security clearance form",
      "rating": "Matches the record",
-     "why": "Huang testified that he did not report Alice Huang on his clearance form and that his attorneys told him he did not have to; the form is not public.",
+     "why": "Huang testified that he did not recall telling the government about Alice Huang and understood from his attorneys that he did not have to list her; the form itself is not public.",
      "sources": [
       {
        "t": "Transcript of the Dec. 3, 2026 Senate Banking Committee hearing (Tech Policy Press; machine-made, not official)",
@@ -6466,9 +6466,8 @@
        "d": "2026-12"
       }
      ],
-     "second": "Partly matches",
-     "agree": false,
-     "video_checked": false
+     "second": "Matches the record",
+     "agree": true
     },
     {
      "n": 8,
@@ -6512,7 +6511,7 @@
      "kind": "claim",
      "quote": "had he spoken with anyone from the Justice Department or the FBI, he said no",
      "rating": "Partly matches",
-     "why": "Asked by senators whether the Justice Department or the FBI had questioned him, Huang said he did not recall it; he told House investigators no agency had reviewed his devices.",
+     "why": "Asked by senators whether the Justice Department or the FBI had questioned him about chip smuggling, Huang said he did not recall it, which is not a flat no.",
      "sources": [
       {
        "t": "Transcript of the Dec. 3, 2026 Senate Banking Committee hearing (Tech Policy Press; machine-made, not official)",
@@ -6525,8 +6524,8 @@
        "d": "2026-12"
       }
      ],
-     "second": "Matches the record",
-     "agree": false,
+     "second": "Partly matches",
+     "agree": true,
      "video_checked": false
     },
     {
@@ -6591,21 +6590,22 @@
      "n": 14,
      "kind": "claim",
      "quote": "they no longer claim that they are going to be immune from liability",
-     "rating": "No record found",
-     "why": "The report says export violations could bring fines and criminal penalties; no earlier Nvidia claim to be immune from liability was found.",
+     "rating": "Partly matches",
+     "why": "The new quarterly report says export control fines and penalties are reasonably possible, but no earlier Nvidia claim to be immune was found, and its annual report already warned of penalties.",
      "sources": [
       {
        "t": "Nvidia Form 10-Q for the quarter ended Oct. 25, 2026",
        "u": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm",
        "d": "2026-12-09"
+      },
+      {
+       "t": "Nvidia Form 10-K for the year ended Jan. 25, 2026",
+       "u": "https://sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+       "d": "2026"
       }
      ],
      "second": "Partly matches",
-     "agree": false,
-     "searched": [
-      "Nvidia 10-Q dated Dec. 9, 2026",
-      "Huang House interview transcript, Dec. 1, 2026"
-     ],
+     "agree": true,
      "video_checked": false
     },
     {
@@ -6629,8 +6629,8 @@
      "n": 16,
      "kind": "claim",
      "quote": "these high-end semiconductor chips end up in their military modernization program",
-     "rating": "No record found",
-     "why": "A Dec. 8, 2025 Justice Department release describes Nvidia chips smuggled to China and says they have military uses, but does not say China's military received them.",
+     "rating": "Partly matches",
+     "why": "The Justice Department says restricted Nvidia chips were illegally shipped to China and have military uses, but no official record opened says China's military received them.",
      "sources": [
       {
        "t": "Justice Department: U.S. Authorities Shut Down Major China-Linked AI Tech Smuggling Network",
@@ -6639,11 +6639,262 @@
       }
      ],
      "second": "Partly matches",
+     "agree": true,
+     "video_checked": false
+    }
+   ]
+  },
+  {
+   "id": "capito-pbs-2026-12-09",
+   "official": "Shelley Moore Capito",
+   "role": "U.S. Senator, West Virginia",
+   "outlet": "PBS News",
+   "show": "PBS NewsHour",
+   "date": "2026-12-09",
+   "transcript_url": "https://www.pbs.org/newshour/show/gop-sen-capito-on-shutdown-talks-and-benefits-of-permitting-reform",
+   "video_url": "https://www.pbs.org/newshour/show/gop-sen-capito-on-shutdown-talks-and-benefits-of-permitting-reform",
+   "skipped_count": 22,
+   "skipped": [
+    "I don't think that we're going to head towards the shutdown: prediction",
+    "It hurts too many people: opinion",
+    "I don't think there's any appetite here: opinion",
+    "what I prefer and what the Senate may be able to push: opinion",
+    "I don't know the answer yet: no claim",
+    "Oh, we are running out of time: opinion",
+    "We have demonstrated that time and time again: unmeasurable",
+    "I'm sorry that we always wait to the last minute: opinion",
+    "cut off people that aren't eligible, cut off people that are not here legally: relays what Secretary Rollins told senators at a private lunch, not a public record",
+    "because they were being improperly used: claim about cause",
+    "I'm great with that: opinion",
+    "I suppose I could live with that: opinion",
+    "this matters a lot to regular Americans: opinion",
+    "we believe 100,000 jobs could be created: prediction",
+    "this bill will help enable that: prediction",
+    "None of the standards have been lowered here: repeat of statement 8",
+    "it's not an energy industry-aimed bill: opinion",
+    "it's a very protective bill: opinion",
+    "we had the support of so many groups: unmeasurable",
+    "The unions were big on this: unmeasurable",
+    "we're going to have to strike a compromise here: prediction",
+    "I'm not going to get steamrolled either: opinion"
+   ],
+   "status": "held",
+   "checked": "2026-12-17",
+   "held_reason": "12 statements are rated and the two reviewers agree on 11. They differ on statement 5 ($2 trillion): no record found or partly matches. Statements 5 and 8 need their words confirmed on PBS's video. Statement 7: the law's text should be searched for space, manufacturing and housing. Statement 8: part of the law, including its wildfire emissions section, has not been read, so clean air is not settled. Statement order and the skipped list also need a read against PBS's page.",
+   "statements": [
+    {
+     "n": 1,
+     "kind": "claim",
+     "quote": "a very short-term, very straightforward, simple continuing resolution",
+     "rating": "Matches the record",
+     "why": "The House passed H.R. 1520 on Dec. 9, 2026, extending most agencies' funding through March 19, 2027; only its passage is graded, not her description of it.",
+     "sources": [
+      {
+       "t": "CBO cost estimate: H.R. 1520, as passed by the House on Dec. 9, 2026",
+       "u": "https://www.cbo.gov/publication/63017",
+       "d": "2026-12-10"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 2,
+     "kind": "claim",
+     "quote": "we're at another 48 hours where we're going to have to do something",
+     "rating": "Matches the record",
+     "why": "The funding law in force ran through Dec. 11, 2026, two days after the interview.",
+     "sources": [
+      {
+       "t": "White House: Congressional Bill H.R. 6500 Signed into Law",
+       "u": "https://www.whitehouse.gov/briefings-statements/2026/09/congressional-bill-h-r-6500-signed-into-law/",
+       "d": "2026-09-02"
+      },
+      {
+       "t": "CBO cost estimate: H.R. 1520, as passed by the House on Dec. 9, 2026",
+       "u": "https://www.cbo.gov/publication/63017",
+       "d": "2026-12-10"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 3,
+     "kind": "claim",
+     "quote": "significantly less SNAP benefits going out",
+     "rating": "Matches the record",
+     "why": "USDA's table shows monthly SNAP benefits fell from $7.79 billion in August 2025 to $6.70 billion in August 2026; the cause she gives is not graded.",
+     "sources": [
+      {
+       "t": "USDA: SNAP monthly participation and benefits, data as of Nov. 13, 2026",
+       "u": "https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-4fymonthly-11.pdf",
+       "d": "2026-11-13"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 4,
+     "kind": "claim",
+     "quote": "working very diligently to get our error rate down below the 6 percent",
+     "rating": "Matches the record",
+     "why": "West Virginia's SNAP payment error rate for fiscal 2025 was 6.69%, above the 6% level at which states start to share benefit costs; how hard the state is working is not graded.",
+     "sources": [
+      {
+       "t": "USDA: SNAP payment error rates, fiscal year 2025",
+       "u": "https://www.fna.usda.gov/sites/default/files/resource-files/snap-qcfy25-per.pdf",
+       "d": "2026-06-24"
+      },
+      {
+       "t": "USDA Announces FY 2025 State Payment Error Rates in SNAP",
+       "u": "https://www.fna.usda.gov/newsroom/usda-0082.26",
+       "d": "2026-06-24"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 5,
+     "kind": "claim",
+     "quote": "There's estimates that there's $2 trillion that have been sitting on the sidelines waiting to be deployed.",
+     "rating": "No record found",
+     "why": "No official estimate of $2 trillion in waiting investment was found; a 2025 McKinsey report put capital tied up in federal permitting at $1.1 trillion to $1.5 trillion.",
+     "sources": [
+      {
+       "t": "McKinsey: Unlocking US federal permitting",
+       "u": "https://www.mckinsey.com/industries/public-sector/our-insights/unlocking-us-federal-permitting-a-sustainable-growth-imperative",
+       "d": "2025-07-28"
+      },
+      {
+       "t": "White House Council of Economic Advisers: The Economic Benefits of Permitting Reform",
+       "u": "https://www.whitehouse.gov/research/2026/10/the-economic-benefits-of-permitting-reform/",
+       "d": "2026-10-28"
+      }
+     ],
+     "second": "Partly matches",
      "agree": false,
      "searched": [
-      "justice.gov releases on chip smuggling, by web search"
+      "White House Council of Economic Advisers paper, Oct. 28, 2026",
+      "Senate EPW Committee release on the bill, Sept. 30, 2026",
+      "web search for the $2 trillion figure"
      ],
      "video_checked": false
+    },
+    {
+     "n": 6,
+     "kind": "claim",
+     "quote": "Here are a judicial window of being able to sue that's much shorter than it has been.",
+     "rating": "Matches the record",
+     "why": "The law sets 150-day limits for several kinds of permit lawsuits, including a cut from two years for projects in the federal fast-track program.",
+     "sources": [
+      {
+       "t": "H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026, as enrolled",
+       "u": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+       "d": "2026"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 7,
+     "kind": "claim",
+     "quote": "It's transportation, communications, space, manufacturing, housing.",
+     "rating": "Matches the record",
+     "why": "The law's environmental review changes apply to federal approvals generally rather than to one industry.",
+     "sources": [
+      {
+       "t": "H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026, as enrolled",
+       "u": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+       "d": "2026"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 8,
+     "kind": "claim",
+     "quote": "we did not loosen any standards, whether it was clean water, clean air, historic preservation, fish and wildlife",
+     "rating": "Partly matches",
+     "why": "The parts of the law that were read leave pollution limits alone, but it narrows some water, wildlife and historic preservation rules, such as exempting some projects in existing rights-of-way from endangered species consultation.",
+     "sources": [
+      {
+       "t": "H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026, as enrolled",
+       "u": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+       "d": "2026"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": false
+    },
+    {
+     "n": 9,
+     "kind": "claim",
+     "quote": "not only Mike Lee and I, but also Sheldon Whitehouse and Martin Heinrich",
+     "rating": "Matches the record",
+     "why": "The Senate committee's release says Capito, Lee, Whitehouse and Heinrich introduced the bill together on Sept. 30, 2026.",
+     "sources": [
+      {
+       "t": "Senate EPW Committee: Capito, Lee, Whitehouse, and Heinrich Introduce Bipartisan American Affordability and Jobs Act of 2026",
+       "u": "https://www.epw.senate.gov/public/index.cfm/2026/9/capito-lee-whitehouse-and-heinrich-introduce-bipartisan-american-affordability-and-jobs-act-of-2026",
+       "d": "2026-09-30"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 10,
+     "kind": "claim",
+     "quote": "I'm going to be ranking member on a major committee. That's Environment and Public Works.",
+     "rating": "Can't be checked yet",
+     "why": "Committee posts for the new Congress, which starts Jan. 3, 2027, were not set when she spoke.",
+     "sources": [
+      {
+       "t": "PBS News transcript, Dec. 9, 2026",
+       "u": "https://www.pbs.org/newshour/show/gop-sen-capito-on-shutdown-talks-and-benefits-of-permitting-reform",
+       "d": "2026-12-09"
+      }
+     ],
+     "second": "Can't be checked yet",
+     "agree": true
+    },
+    {
+     "n": 11,
+     "kind": "claim",
+     "quote": "in order to get that 60-vote threshold",
+     "rating": "Matches the record",
+     "why": "Ending debate on most Senate bills takes three-fifths of senators, or 60 votes.",
+     "sources": [
+      {
+       "t": "Congressional Research Service: Invoking Cloture in the Senate",
+       "u": "https://digital.library.unt.edu/ark:/67531/metadc815746/m2/1/high_res_d/98-425_2015Apr24.pdf",
+       "d": "2015-04-24"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 12,
+     "kind": "claim",
+     "quote": "I worked in the Biden administration on the bipartisan infrastructure bill.",
+     "rating": "Matches the record",
+     "why": "Read as \"during the Biden administration\": the Senate committee's page says she helped lead the bills that became the base of the 2021 infrastructure law. She was a senator, not an administration official.",
+     "sources": [
+      {
+       "t": "Senate EPW Committee: Bipartisan Infrastructure Law",
+       "u": "https://www.epw.senate.gov/public/index.cfm/bipartisan-infrastructure-law?page=6",
+       "d": "2021"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
     }
    ]
   }
