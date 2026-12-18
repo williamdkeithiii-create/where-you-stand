@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:56:46Z",
+ "updated": "2026-12-18T22:59:59Z",
  "president": "donald-trump",
  "feeds": {
   "Federal Register": "ok",
@@ -12,6 +12,22 @@
  },
  "items": [
   {
+   "id": "st:https://www.odni.gov/download/14473/?tmstv=1797634789",
+   "kind": "Statement",
+   "n": "",
+   "t": "IC IG Semiannual Report April 2026 – September 2026",
+   "u": "https://www.odni.gov/download/14473/?tmstv=1797634789",
+   "d": "2026-12-18T21:41:33Z",
+   "src": "Director of National Intelligence (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "clayton"
+   ],
+   "feed": "Department statements",
+   "lead": 2
+  },
+  {
    "id": "st:https://news.va.gov/151731/applications-open-specialty-education-loan-repayment-program/",
    "kind": "Statement",
    "n": "",
@@ -23,6 +39,70 @@
    "side": "said",
    "who": [
     "collins"
+   ],
+   "feed": "Department statements",
+   "lead": 2
+  },
+  {
+   "id": "st:https://www.odni.gov/download/14456/?tmstv=1797634789",
+   "kind": "Statement",
+   "n": "",
+   "t": "186s – (U) Mitigating Violent Extremist Plotting Against Defense Facilities",
+   "u": "https://www.odni.gov/download/14456/?tmstv=1797634789",
+   "d": "2026-12-18T19:25:16Z",
+   "src": "Director of National Intelligence (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "clayton"
+   ],
+   "feed": "Department statements",
+   "lead": 2
+  },
+  {
+   "id": "st:https://www.hhs.gov/press-room/fda-proposes-first-major-clinical-trial-regulatory-overhaul-in-40-years-operation-trialblazer.html",
+   "kind": "Statement",
+   "n": "",
+   "t": "FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer",
+   "u": "https://www.hhs.gov/press-room/fda-proposes-first-major-clinical-trial-regulatory-overhaul-in-40-years-operation-trialblazer.html",
+   "d": "2026-12-18T18:06:37Z",
+   "src": "Secretary of Health and Human Services (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "kennedy"
+   ],
+   "feed": "Department statements",
+   "lead": 2
+  },
+  {
+   "id": "st:https://www.usda.gov/about-usda/news/press-releases/2026/12/18/usda-announces-rule-build-domestic-pipeline-ag-scientists",
+   "kind": "Statement",
+   "n": "",
+   "t": "USDA Announces Rule to Build Domestic Pipeline of Ag Scientists",
+   "u": "https://www.usda.gov/about-usda/news/press-releases/2026/12/18/usda-announces-rule-build-domestic-pipeline-ag-scientists",
+   "d": "2026-12-18T17:40:00Z",
+   "src": "Secretary of Agriculture (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "rollins"
+   ],
+   "feed": "Department statements",
+   "lead": 2
+  },
+  {
+   "id": "st:https://www.usda.gov/about-usda/news/press-releases/2026/12/18/secretary-rollins-celebrates-passage-farm-food-and-national-security-act-2026-delivers-certainty",
+   "kind": "Statement",
+   "n": "",
+   "t": "Secretary Rollins Celebrates Passage of the Farm, Food, and National Security Act of 2026 that Delivers Certainty for America’s Farmers and Ranchers",
+   "u": "https://www.usda.gov/about-usda/news/press-releases/2026/12/18/secretary-rollins-celebrates-passage-farm-food-and-national-security-act-2026-delivers-certainty",
+   "d": "2026-12-18T16:15:00Z",
+   "src": "Secretary of Agriculture (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "rollins"
    ],
    "feed": "Department statements",
    "lead": 2
@@ -71,6 +151,22 @@
    "side": "said",
    "who": [
     "collins"
+   ],
+   "feed": "Department statements",
+   "lead": 2
+  },
+  {
+   "id": "st:https://www.hhs.gov/press-room/hhs-reports-42-billion-medicare-savings-improper-payments.html",
+   "kind": "Statement",
+   "n": "",
+   "t": "HHS Reports $42 Billion in Medicare Savings from Recovering Funds and Stopping Improper Payments",
+   "u": "https://www.hhs.gov/press-room/hhs-reports-42-billion-medicare-savings-improper-payments.html",
+   "d": "2026-12-18T13:00:00Z",
+   "src": "Secretary of Health and Human Services (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "kennedy"
    ],
    "feed": "Department statements",
    "lead": 2
@@ -397,6 +493,22 @@
    "lead": 2
   },
   {
+   "id": "st:https://www.usda.gov/about-usda/news/press-releases/2026/12/17/usda-releases-investigative-report-european-unions-unjustified-trade-barrier-american-agriculture",
+   "kind": "Statement",
+   "n": "",
+   "t": "USDA Releases Investigative Report on the European Union’s Unjustified Trade Barrier to American Agriculture",
+   "u": "https://www.usda.gov/about-usda/news/press-releases/2026/12/17/usda-releases-investigative-report-european-unions-unjustified-trade-barrier-american-agriculture",
+   "d": "2026-12-18T01:35:00Z",
+   "src": "Secretary of Agriculture (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "rollins"
+   ],
+   "feed": "Department statements",
+   "lead": 2
+  },
+  {
    "id": "st:https://news.va.gov/151906/acquisition-outcomes-oalc-supports-veterans/",
    "kind": "Statement",
    "n": "",
@@ -458,6 +570,22 @@
    "lead": 2
   },
   {
+   "id": "st:https://www.hhs.gov/press-room/hhs-cracks-down-fraud-waste-abuse-340b-drug-pricing-program.html",
+   "kind": "Statement",
+   "n": "",
+   "t": "HHS Cracks Down on Fraud, Waste, and Abuse in the 340B Drug Pricing Program",
+   "u": "https://www.hhs.gov/press-room/hhs-cracks-down-fraud-waste-abuse-340b-drug-pricing-program.html",
+   "d": "2026-12-17T16:00:00Z",
+   "src": "Secretary of Health and Human Services (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "kennedy"
+   ],
+   "feed": "Department statements",
+   "lead": 2
+  },
+  {
    "id": "st:https://news.va.gov/151856/genetic-testing-helps-personalize-medications/",
    "kind": "Statement",
    "n": "",
@@ -485,6 +613,22 @@
    "side": "said",
    "who": [
     "collins"
+   ],
+   "feed": "Department statements",
+   "lead": 2
+  },
+  {
+   "id": "st:https://www.hhs.gov/press-room/hhs-ocr-settles-ransomware-investigation-of-central-kentucky-radiology-pllc.html",
+   "kind": "Statement",
+   "n": "",
+   "t": "HHS Office for Civil Rights Settles Ransomware Investigation of Central Kentucky Radiology, PLLC",
+   "u": "https://www.hhs.gov/press-room/hhs-ocr-settles-ransomware-investigation-of-central-kentucky-radiology-pllc.html",
+   "d": "2026-12-17T14:00:00Z",
+   "src": "Secretary of Health and Human Services (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "kennedy"
    ],
    "feed": "Department statements",
    "lead": 2
@@ -871,6 +1015,22 @@
    "lead": 2
   },
   {
+   "id": "st:https://www.hhs.gov/press-room/usha-vance-kathryn-burgum-strong-families-healthy-futures-addiction-prevention.html",
+   "kind": "Statement",
+   "n": "",
+   "t": "White House Senior Advisor for Addiction Recovery Kathryn Burgum Introduces ‘Strong Families. Healthy Futures.’ at White House Roundtable",
+   "u": "https://www.hhs.gov/press-room/usha-vance-kathryn-burgum-strong-families-healthy-futures-addiction-prevention.html",
+   "d": "2026-12-16T17:00:00Z",
+   "src": "Secretary of Health and Human Services (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "kennedy"
+   ],
+   "feed": "Department statements",
+   "lead": 2
+  },
+  {
    "id": "st:https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/united-states-calls-more-member-driven-world-trade-organization-achieve-meaningful-reform-and-secure",
    "kind": "Statement",
    "n": "",
@@ -1211,6 +1371,22 @@
    "lead": 2
   },
   {
+   "id": "st:https://www.hhs.gov/press-room/hhs-announces-prize-competition-modernize-organ-transplant-technology.html",
+   "kind": "Statement",
+   "n": "",
+   "t": "HHS Announces Prize Competition to Bring Innovation, Expertise, and Accountability to U.S. Transplant Technology",
+   "u": "https://www.hhs.gov/press-room/hhs-announces-prize-competition-modernize-organ-transplant-technology.html",
+   "d": "2026-12-15T17:00:00Z",
+   "src": "Secretary of Health and Human Services (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "kennedy"
+   ],
+   "feed": "Department statements",
+   "lead": 2
+  },
+  {
    "id": "st:https://www.energy.gov/articles/energy-department-keeps-tennessee-coal-plant-online-prevent-blackouts",
    "kind": "Statement",
    "n": "",
@@ -1513,6 +1689,54 @@
    "lead": 1
   },
   {
+   "id": "st:https://www.hhs.gov/press-room/samhsa-awards-funding-expand-certified-community-behavioral-health-clinics.html",
+   "kind": "Statement",
+   "n": "",
+   "t": "SAMHSA to Award $218.5 Million to Strengthen and Expand Certified Community Behavioral Health Clinics",
+   "u": "https://www.hhs.gov/press-room/samhsa-awards-funding-expand-certified-community-behavioral-health-clinics.html",
+   "d": "2026-12-14T20:00:00Z",
+   "src": "Secretary of Health and Human Services (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "kennedy"
+   ],
+   "feed": "Department statements",
+   "lead": 2
+  },
+  {
+   "id": "st:https://www.usda.gov/about-usda/news/press-releases/2026/12/14/usda-seeks-public-input-potential-changes-agricultural-report-release-schedules",
+   "kind": "Statement",
+   "n": "",
+   "t": "USDA Seeks Public Input on Potential Changes to Agricultural Report Release Schedules",
+   "u": "https://www.usda.gov/about-usda/news/press-releases/2026/12/14/usda-seeks-public-input-potential-changes-agricultural-report-release-schedules",
+   "d": "2026-12-14T19:00:00Z",
+   "src": "Secretary of Agriculture (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "rollins"
+   ],
+   "feed": "Department statements",
+   "lead": 2
+  },
+  {
+   "id": "st:https://www.usda.gov/about-usda/news/press-releases/2026/12/14/usda-nsf-provide-update-coyote-monogamy-research-project",
+   "kind": "Statement",
+   "n": "",
+   "t": "USDA, NSF Provide Update on Coyote Monogamy Research Project",
+   "u": "https://www.usda.gov/about-usda/news/press-releases/2026/12/14/usda-nsf-provide-update-coyote-monogamy-research-project",
+   "d": "2026-12-14T18:30:00Z",
+   "src": "Secretary of Agriculture (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "rollins"
+   ],
+   "feed": "Department statements",
+   "lead": 2
+  },
+  {
    "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/",
    "kind": "Statement",
    "n": "",
@@ -1523,6 +1747,22 @@
    "src": "The White House",
    "note": "",
    "feed": "Bills, summits and agreements",
+   "lead": 2
+  },
+  {
+   "id": "st:https://www.hhs.gov/press-room/hhs-launches-federal-program-explorer-low-income-programs-tax-benefits.html",
+   "kind": "Statement",
+   "n": "",
+   "t": "HHS Launches Interactive Tool Mapping $1.3 Trillion in Federal Programs and Tax Benefits for Low-Income Americans",
+   "u": "https://www.hhs.gov/press-room/hhs-launches-federal-program-explorer-low-income-programs-tax-benefits.html",
+   "d": "2026-12-14T18:00:00Z",
+   "src": "Secretary of Health and Human Services (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "kennedy"
+   ],
+   "feed": "Department statements",
    "lead": 2
   },
   {
@@ -1537,6 +1777,22 @@
    "side": "said",
    "who": [
     "greer"
+   ],
+   "feed": "Department statements",
+   "lead": 2
+  },
+  {
+   "id": "st:https://www.hhs.gov/press-room/lowell-schiller-sworn-in-hhs-principal-deputy-general-counsel.html",
+   "kind": "Statement",
+   "n": "",
+   "t": "Secretary Kennedy Swears in Lowell Schiller as HHS Principal Deputy General Counsel",
+   "u": "https://www.hhs.gov/press-room/lowell-schiller-sworn-in-hhs-principal-deputy-general-counsel.html",
+   "d": "2026-12-14T16:39:22Z",
+   "src": "Secretary of Health and Human Services (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "kennedy"
    ],
    "feed": "Department statements",
    "lead": 2
@@ -2211,6 +2467,22 @@
    "lead": 3
   },
   {
+   "id": "st:https://www.hhs.gov/press-room/secretary-kennedy-hawaii-students-presidential-fitness-test.html",
+   "kind": "Statement",
+   "n": "",
+   "t": "HHS Secretary Kennedy, CDC Director Dr. Schwartz Rallies Hawaiʻi Students to Take on the Presidential Fitness Test",
+   "u": "https://www.hhs.gov/press-room/secretary-kennedy-hawaii-students-presidential-fitness-test.html",
+   "d": "2026-12-10T22:10:22Z",
+   "src": "Secretary of Health and Human Services (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "kennedy"
+   ],
+   "feed": "Department statements",
+   "lead": 2
+  },
+  {
    "id": "st:https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/united-states-seeks-mexicos-review-alleged-denial-workers-rights-hansuh-automotive-mexico",
    "kind": "Statement",
    "n": "",
@@ -2559,6 +2831,22 @@
    ],
    "feed": "Department actions",
    "lead": 3
+  },
+  {
+   "id": "st:https://www.usda.gov/about-usda/news/press-releases/2026/12/09/secretary-rollins-announces-full-scale-compliance-review-jbs-and-national-beef-upcoming-oversight",
+   "kind": "Statement",
+   "n": "",
+   "t": "Secretary Rollins Announces Full Scale Compliance Review of JBS and National Beef, Upcoming Oversight Actions of Lab Grown Meat Products",
+   "u": "https://www.usda.gov/about-usda/news/press-releases/2026/12/09/secretary-rollins-announces-full-scale-compliance-review-jbs-and-national-beef-upcoming-oversight",
+   "d": "2026-12-10T02:40:00Z",
+   "src": "Secretary of Agriculture (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "rollins"
+   ],
+   "feed": "Department statements",
+   "lead": 2
   },
   {
    "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-973-h-r-1190-h-r-2478-h-r-5235-h-r-9496-and-h-r-1155-signed-into-law/",
@@ -3225,276 +3513,6 @@
    ],
    "feed": "Department actions",
    "lead": 3
-  },
-  {
-   "id": "fra:2026-24768",
-   "kind": "Final rule",
-   "n": "",
-   "t": "Update to Notification of Travel Authorization Validity Period Changes Under the Visa Waiver Program",
-   "u": "https://www.federalregister.gov/documents/2026/12/07/2026-24768/update-to-notification-of-travel-authorization-validity-period-changes-under-the-visa-waiver-program",
-   "d": "2026-12-07T12:00:00Z",
-   "src": "Federal Register",
-   "note": "",
-   "side": "done",
-   "who": [
-    "mullin"
-   ],
-   "feed": "Department actions",
-   "lead": 3
-  },
-  {
-   "id": "fra:2026-24738",
-   "kind": "Final rule",
-   "n": "",
-   "t": "Establishment of the Conneaut Creek Viticultural Area",
-   "u": "https://www.federalregister.gov/documents/2026/12/07/2026-24738/establishment-of-the-conneaut-creek-viticultural-area",
-   "d": "2026-12-07T12:00:00Z",
-   "src": "Federal Register",
-   "note": "",
-   "side": "done",
-   "who": [
-    "bessent"
-   ],
-   "feed": "Department actions",
-   "lead": 3
-  },
-  {
-   "id": "fra:2026-24737",
-   "kind": "Final rule",
-   "n": "",
-   "t": "Renaming of the Mendocino Ridge Viticultural Area",
-   "u": "https://www.federalregister.gov/documents/2026/12/07/2026-24737/renaming-of-the-mendocino-ridge-viticultural-area",
-   "d": "2026-12-07T12:00:00Z",
-   "src": "Federal Register",
-   "note": "",
-   "side": "done",
-   "who": [
-    "bessent"
-   ],
-   "feed": "Department actions",
-   "lead": 3
-  },
-  {
-   "id": "fra:2026-24735",
-   "kind": "Final rule",
-   "n": "",
-   "t": "Safety Zone; Downed Aircraft, San Juan Harbor; San Juan, PR",
-   "u": "https://www.federalregister.gov/documents/2026/12/07/2026-24735/safety-zone-downed-aircraft-san-juan-harbor-san-juan-pr",
-   "d": "2026-12-07T12:00:00Z",
-   "src": "Federal Register",
-   "note": "",
-   "side": "done",
-   "who": [
-    "mullin"
-   ],
-   "feed": "Department actions",
-   "lead": 3
-  },
-  {
-   "id": "fra:2026-24733",
-   "kind": "Final rule",
-   "n": "",
-   "t": "2026 Quarterly Listings; Third Quarter; Safety Zones, Security Zones, and Special Local Regulations",
-   "u": "https://www.federalregister.gov/documents/2026/12/07/2026-24733/2026-quarterly-listings-third-quarter-safety-zones-security-zones-and-special-local-regulations",
-   "d": "2026-12-07T12:00:00Z",
-   "src": "Federal Register",
-   "note": "",
-   "side": "done",
-   "who": [
-    "mullin"
-   ],
-   "feed": "Department actions",
-   "lead": 3
-  },
-  {
-   "id": "fra:2026-24732",
-   "kind": "Final rule",
-   "n": "",
-   "t": "Establishment of Class E Airspace Over Lexington, VA",
-   "u": "https://www.federalregister.gov/documents/2026/12/07/2026-24732/establishment-of-class-e-airspace-over-lexington-va",
-   "d": "2026-12-07T12:00:00Z",
-   "src": "Federal Register",
-   "note": "",
-   "side": "done",
-   "who": [
-    "duffy"
-   ],
-   "feed": "Department actions",
-   "lead": 3
-  },
-  {
-   "id": "fra:2026-24731",
-   "kind": "Final rule",
-   "n": "",
-   "t": "Kentucky; Approval of State Plans for Designated Facilities and Pollutants; Control of Emissions From Existing Municipal Solid Waste Landfills",
-   "u": "https://www.federalregister.gov/documents/2026/12/07/2026-24731/kentucky-approval-of-state-plans-for-designated-facilities-and-pollutants-control-of-emissions-from",
-   "d": "2026-12-07T12:00:00Z",
-   "src": "Federal Register",
-   "note": "",
-   "side": "done",
-   "who": [
-    "zeldin"
-   ],
-   "feed": "Department actions",
-   "lead": 3
-  },
-  {
-   "id": "fra:2026-24726",
-   "kind": "Proposed rule",
-   "n": "",
-   "t": "Certain Existing Chemicals; Request To Submit Unpublished Health and Safety Data Under the Toxic Substances Control ACT (TSCA); Revision to Regulation",
-   "u": "https://www.federalregister.gov/documents/2026/12/07/2026-24726/certain-existing-chemicals-request-to-submit-unpublished-health-and-safety-data-under-the-toxic",
-   "d": "2026-12-07T12:00:00Z",
-   "src": "Federal Register",
-   "note": "",
-   "side": "done",
-   "who": [
-    "zeldin"
-   ],
-   "feed": "Department actions",
-   "lead": 3
-  },
-  {
-   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-hanukkah-4304/",
-   "kind": "Statement",
-   "n": "",
-   "t": "Presidential Message on Hanukkah",
-   "u": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-hanukkah-4304/",
-   "side": "said",
-   "d": "2026-12-04T20:00:00Z",
-   "src": "The White House",
-   "note": "",
-   "feed": "Bills, summits and agreements",
-   "lead": 2
-  },
-  {
-   "id": "fr:2026-25042",
-   "kind": "Executive order",
-   "n": "14440",
-   "t": "Renaming Geographic Features in the State of California To Preserve the Legacy of American Icon John Wayne",
-   "u": "https://www.federalregister.gov/documents/2026/12/09/2026-25042/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john",
-   "d": "2026-12-04T12:00:00Z",
-   "src": "Federal Register",
-   "note": "Published 2026-12-09",
-   "feed": "Federal Register",
-   "lead": 1,
-   "side": "done"
-  },
-  {
-   "id": "fr:2026-25041",
-   "kind": "Proclamation",
-   "n": "11085",
-   "t": "National Pearl Harbor Remembrance Day, 2026",
-   "u": "https://www.federalregister.gov/documents/2026/12/09/2026-25041/national-pearl-harbor-remembrance-day-2026",
-   "d": "2026-12-04T12:00:00Z",
-   "src": "Federal Register",
-   "note": "Published 2026-12-09",
-   "feed": "Federal Register",
-   "lead": 1,
-   "side": "done"
-  },
-  {
-   "id": "fra:2026-24693",
-   "kind": "Final rule",
-   "n": "",
-   "t": "New Source Performance Standards Review for Stationary Combustion Turbines and Stationary Gas Turbines: Final Action",
-   "u": "https://www.federalregister.gov/documents/2026/12/04/2026-24693/new-source-performance-standards-review-for-stationary-combustion-turbines-and-stationary-gas",
-   "d": "2026-12-04T12:00:00Z",
-   "src": "Federal Register",
-   "note": "",
-   "side": "done",
-   "who": [
-    "zeldin"
-   ],
-   "feed": "Department actions",
-   "lead": 3
-  },
-  {
-   "id": "fra:2026-24692",
-   "kind": "Proposed rule",
-   "n": "",
-   "t": "Air Plan Approval; District of Columbia; Enhanced Vehicle Emission Inspection and Maintenance (I/M) Program Revision and Basic I/M Program Certification for Moderate Nonattainment Areas Under the 2015 Ozone NAAQS; Extension of Comment Period; Correction",
-   "u": "https://www.federalregister.gov/documents/2026/12/04/2026-24692/air-plan-approval-district-of-columbia-enhanced-vehicle-emission-inspection-and-maintenance-im",
-   "d": "2026-12-04T12:00:00Z",
-   "src": "Federal Register",
-   "note": "",
-   "side": "done",
-   "who": [
-    "zeldin"
-   ],
-   "feed": "Department actions",
-   "lead": 3,
-   "related": [
-    8
-   ]
-  },
-  {
-   "id": "fra:2026-24691",
-   "kind": "Proposed rule",
-   "n": "",
-   "t": "Air Quality Plan; California; Mojave Desert Air Quality Management District; Graphic Arts and Paper, Film, Foil, and Fabric Coatings",
-   "u": "https://www.federalregister.gov/documents/2026/12/04/2026-24691/air-quality-plan-california-mojave-desert-air-quality-management-district-graphic-arts-and-paper",
-   "d": "2026-12-04T12:00:00Z",
-   "src": "Federal Register",
-   "note": "",
-   "side": "done",
-   "who": [
-    "zeldin"
-   ],
-   "feed": "Department actions",
-   "lead": 3
-  },
-  {
-   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-national-impaired-driving-prevention-month-dd44/",
-   "kind": "Statement",
-   "n": "",
-   "t": "Presidential Message on National Impaired Driving Prevention Month",
-   "u": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-national-impaired-driving-prevention-month-dd44/",
-   "side": "said",
-   "d": "2026-12-03T22:45:13Z",
-   "src": "The White House",
-   "note": "",
-   "feed": "Bills, summits and agreements",
-   "lead": 2
-  },
-  {
-   "id": "wh:https://www.whitehouse.gov/presidential-actions/2026/12/nominations-sent-to-the-senate-d0e6/",
-   "kind": "Nominated",
-   "n": "",
-   "t": "Nominations Sent to the Senate",
-   "u": "https://www.whitehouse.gov/presidential-actions/2026/12/nominations-sent-to-the-senate-d0e6/",
-   "d": "2026-12-03T20:24:00Z",
-   "src": "The White House",
-   "note": "",
-   "feed": "White House actions",
-   "lead": 1,
-   "side": "done"
-  },
-  {
-   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
-   "kind": "Signed into law",
-   "n": "",
-   "t": "Congressional Bill H.R. 2347 Signed into Law",
-   "u": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
-   "side": "done",
-   "d": "2026-12-03T20:09:01Z",
-   "src": "The White House",
-   "note": "",
-   "feed": "Bills, summits and agreements",
-   "lead": 1
-  },
-  {
-   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-203rd-anniversary-of-the-monroe-doctrine/",
-   "kind": "Statement",
-   "n": "",
-   "t": "Presidential Message on the 203rd Anniversary of the Monroe Doctrine",
-   "u": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-203rd-anniversary-of-the-monroe-doctrine/",
-   "side": "said",
-   "d": "2026-12-03T00:13:52Z",
-   "src": "The White House",
-   "note": "",
-   "feed": "Bills, summits and agreements",
-   "lead": 2
   }
  ],
  "events": [
