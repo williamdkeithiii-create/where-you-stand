@@ -6299,6 +6299,353 @@
      "agree": true
     }
    ]
+  },
+  {
+   "id": "krishnamoorthi-pbs-2026-12-10",
+   "official": "Raja Krishnamoorthi",
+   "role": "U.S. Representative, Illinois (IL-08)",
+   "outlet": "PBS News",
+   "show": "PBS NewsHour",
+   "date": "2026-12-10",
+   "transcript_url": "https://www.pbs.org/newshour/show/congressman-criticizes-trump-administrations-oversight-of-huang-and-nvidia",
+   "video_url": "https://www.pbs.org/newshour/show/congressman-criticizes-trump-administrations-oversight-of-huang-and-nvidia",
+   "skipped_count": 20,
+   "skipped": [
+    "he wasn't as candid as I would like: opinion",
+    "he is incredibly naive, bordering on idiotic: opinion",
+    "We're going to have to review more documents: repeat of statement 3",
+    "Yes (the main question is still unanswered): opinion",
+    "I was able to infer that certain information was shared, but there's still gaps: inference about a closed session, not a public record",
+    "we have to continue with the investigation: general goal",
+    "bring before Congress other witnesses, including the Nvidia board: repeat of statement 1",
+    "what I'm most concerned about is just lax oversight: opinion",
+    "billionaire capture of this White House: opinion",
+    "in return, Nvidia got lax oversight: claim about motive and cause",
+    "in this case, it endangers national security: opinion",
+    "they absolutely should have done something: opinion",
+    "It could be that they thought that he was too suspect: speculation about motives",
+    "Yes, I can't get into it: declined question",
+    "I don't think Todd Blanche and the Justice Department really did any kind of thorough investigation: opinion",
+    "that's all you need to know about the type of oversight: opinion",
+    "they're going to pay big fines: prediction",
+    "potentially billions of dollars of high-end semiconductor chips are in the hands of our adversaries: speculation, with no measurable figure",
+    "We would never export nuclear submarines or aircraft carriers to the People's Republic: opinion",
+    "We should not do that with regard to high-end semiconductor chips either: opinion"
+   ],
+   "status": "held",
+   "checked": "2026-12-17",
+   "held_reason": "16 statements are rated and the two reviewers agree on 11. They differ on statements 4, 7, 10, 14 and 16. Statement 11: NBC's Dec. 6, 2026 interview with Attorney General Blanche does not allow automated reading, so someone needs to check it for the words. Statements 13 and 15 (Partly matches) need their words confirmed on PBS's video. Statement order and the skipped list also need a read against PBS's page.",
+   "statements": [
+    {
+     "n": 1,
+     "kind": "promise",
+     "quote": "we're just going to have to call in more witnesses",
+     "rating": "Not testable yet",
+     "why": "The interview was on Dec. 10, 2026 and no deadline was given, so it is too soon to check.",
+     "sources": [
+      {
+       "t": "PBS News transcript, Dec. 10, 2026",
+       "u": "https://www.pbs.org/newshour/show/congressman-criticizes-trump-administrations-oversight-of-huang-and-nvidia",
+       "d": "2026-12-10"
+      }
+     ],
+     "second": "Not testable yet",
+     "agree": true
+    },
+    {
+     "n": 2,
+     "kind": "claim",
+     "quote": "there have been more documents that have come out in the last few days",
+     "rating": "Matches the record",
+     "why": "The House committees released Huang's interview transcript on Dec. 4, 2026, and Nvidia's quarterly report is dated Dec. 9.",
+     "sources": [
+      {
+       "t": "Select Committee: Chairmen Moolenaar and Mast Release Complete Transcript of Jensen Huang Transcribed Interview",
+       "u": "https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-jensen-huang-transcribed-interview",
+       "d": "2026-12-04"
+      },
+      {
+       "t": "Nvidia Form 10-Q for the quarter ended Oct. 25, 2026",
+       "u": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm",
+       "d": "2026-12-09"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 3,
+     "kind": "promise",
+     "quote": "We have to get more documents, especially from Nvidia",
+     "rating": "Not testable yet",
+     "why": "The interview was on Dec. 10, 2026 and no deadline was given, so it is too soon to check.",
+     "sources": [
+      {
+       "t": "PBS News transcript, Dec. 10, 2026",
+       "u": "https://www.pbs.org/newshour/show/congressman-criticizes-trump-administrations-oversight-of-huang-and-nvidia",
+       "d": "2026-12-10"
+      }
+     ],
+     "second": "Not testable yet",
+     "agree": true
+    },
+    {
+     "n": 4,
+     "kind": "claim",
+     "quote": "He gave $25 million to Trump's golden ballroom",
+     "rating": "Matches the record",
+     "why": "Huang told House investigators that Nvidia's board approved the $25 million donation to the White House ballroom project, so the money came from the company.",
+     "sources": [
+      {
+       "t": "Transcribed interview of Jensen Huang, House Foreign Affairs and China Select Committees, held Dec. 1, 2026",
+       "u": "https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/12/HFAC-SCC-HUANG-TI-TRANSCRIPT_Redacted.pdf_6029.pdf",
+       "d": "2026-12"
+      },
+      {
+       "t": "Sen. Blumenthal letter to Jensen Huang",
+       "u": "https://www.blumenthal.senate.gov/imo/media/doc/2026-12-07_letter_from_senator_blumenthal_to_jensen_huang.pdf",
+       "d": "2026-12-07"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": false,
+     "video_checked": false
+    },
+    {
+     "n": 5,
+     "kind": "claim",
+     "quote": "We don't know why they didn't do that defensive briefing.",
+     "rating": "Matches the record",
+     "why": "Huang testified that he never received a defensive intelligence briefing about Alice Huang from the U.S. government; only the missing briefing is graded.",
+     "sources": [
+      {
+       "t": "Transcribed interview of Jensen Huang, House Foreign Affairs and China Select Committees, held Dec. 1, 2026",
+       "u": "https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/12/HFAC-SCC-HUANG-TI-TRANSCRIPT_Redacted.pdf_6029.pdf",
+       "d": "2026-12"
+      },
+      {
+       "t": "Transcript of the Dec. 3, 2026 Senate Banking Committee hearing (Tech Policy Press; machine-made, not official)",
+       "u": "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/",
+       "d": "2026-12-03"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 6,
+     "kind": "promise",
+     "quote": "that will be among the questions that we ask them",
+     "rating": "Not testable yet",
+     "why": "The interview was on Dec. 10, 2026 and no deadline was given, so it is too soon to check.",
+     "sources": [
+      {
+       "t": "PBS News transcript, Dec. 10, 2026",
+       "u": "https://www.pbs.org/newshour/show/congressman-criticizes-trump-administrations-oversight-of-huang-and-nvidia",
+       "d": "2026-12-10"
+      }
+     ],
+     "second": "Not testable yet",
+     "agree": true
+    },
+    {
+     "n": 7,
+     "kind": "claim",
+     "quote": "he did not come forward and update his security clearance form",
+     "rating": "Matches the record",
+     "why": "Huang testified that he did not report Alice Huang on his clearance form and that his attorneys told him he did not have to; the form is not public.",
+     "sources": [
+      {
+       "t": "Transcript of the Dec. 3, 2026 Senate Banking Committee hearing (Tech Policy Press; machine-made, not official)",
+       "u": "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/",
+       "d": "2026-12-03"
+      },
+      {
+       "t": "Transcribed interview of Jensen Huang, House Foreign Affairs and China Select Committees, held Dec. 1, 2026",
+       "u": "https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/12/HFAC-SCC-HUANG-TI-TRANSCRIPT_Redacted.pdf_6029.pdf",
+       "d": "2026-12"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": false,
+     "video_checked": false
+    },
+    {
+     "n": 8,
+     "kind": "claim",
+     "quote": "It's called the SF-86 form, which requires you and it requires me and anybody with security clearance",
+     "rating": "Matches the record",
+     "why": "The SF-86 asks people seeking a clearance about close or continuing contact with foreign nationals.",
+     "sources": [
+      {
+       "t": "SF-86, Questionnaire for National Security Positions (OPM)",
+       "u": "https://www.opm.gov/forms/pdf_fill/sf86",
+       "d": ""
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 9,
+     "kind": "claim",
+     "quote": "despite clearly having an extremely close and continuing contact with Alice Huang",
+     "rating": "Matches the record",
+     "why": "Huang testified to a physical relationship and to contact with Alice Huang from 2023 to 2026; \"extremely\" is not graded.",
+     "sources": [
+      {
+       "t": "Transcribed interview of Jensen Huang, House Foreign Affairs and China Select Committees, held Dec. 1, 2026",
+       "u": "https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/12/HFAC-SCC-HUANG-TI-TRANSCRIPT_Redacted.pdf_6029.pdf",
+       "d": "2026-12"
+      },
+      {
+       "t": "Transcript of the Dec. 3, 2026 Senate Banking Committee hearing (Tech Policy Press; machine-made, not official)",
+       "u": "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/",
+       "d": "2026-12-03"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 10,
+     "kind": "claim",
+     "quote": "had he spoken with anyone from the Justice Department or the FBI, he said no",
+     "rating": "Partly matches",
+     "why": "Asked by senators whether the Justice Department or the FBI had questioned him, Huang said he did not recall it; he told House investigators no agency had reviewed his devices.",
+     "sources": [
+      {
+       "t": "Transcript of the Dec. 3, 2026 Senate Banking Committee hearing (Tech Policy Press; machine-made, not official)",
+       "u": "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/",
+       "d": "2026-12-03"
+      },
+      {
+       "t": "Transcribed interview of Jensen Huang, House Foreign Affairs and China Select Committees, held Dec. 1, 2026",
+       "u": "https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/12/HFAC-SCC-HUANG-TI-TRANSCRIPT_Redacted.pdf_6029.pdf",
+       "d": "2026-12"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": false,
+     "video_checked": false
+    },
+    {
+     "n": 11,
+     "kind": "claim",
+     "quote": "is the investigation continuing into Jensen Huang, he says, what investigation?",
+     "rating": "No record found",
+     "why": "No record was found of Attorney General Blanche giving that answer. On Dec. 6, 2026 he told CBS he would not talk about investigations and told ABC that investigations into companies are ongoing.",
+     "sources": [
+      {
+       "t": "ABC News transcript, This Week, Dec. 6, 2026",
+       "u": "https://abcnews.com/Politics/week-transcript-12-6-26-attorney-general-todd/story?id=138693803",
+       "d": "2026-12-06"
+      },
+      {
+       "t": "CBS News transcript, Face the Nation, Dec. 6, 2026 (posted by Yahoo News)",
+       "u": "https://www.yahoo.com/news/politics/articles/transcript-attorney-general-todd-blanche-160748734.html",
+       "d": "2026-12-06"
+      }
+     ],
+     "second": "No record found",
+     "agree": true,
+     "searched": [
+      "Blanche interview transcripts of Dec. 6, 2026, ABC News and CBS News",
+      "web search for the quoted words"
+     ]
+    },
+    {
+     "n": 12,
+     "kind": "claim",
+     "quote": "last night's 10-Q, their quarterly report which they filed late last night",
+     "rating": "Matches the record",
+     "why": "Nvidia's quarterly report is dated Dec. 9, 2026, the day before the interview; the hour it was filed was not checked.",
+     "sources": [
+      {
+       "t": "Nvidia Form 10-Q for the quarter ended Oct. 25, 2026",
+       "u": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm",
+       "d": "2026-12-09"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 13,
+     "kind": "claim",
+     "quote": "The auditors themselves say that the controls in the company are not proper",
+     "rating": "Partly matches",
+     "why": "The report says Nvidia's control over financial reporting has material weaknesses and cites tone at the top, but that finding is management's, not the auditors'.",
+     "sources": [
+      {
+       "t": "Nvidia Form 10-Q for the quarter ended Oct. 25, 2026",
+       "u": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm",
+       "d": "2026-12-09"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": false
+    },
+    {
+     "n": 14,
+     "kind": "claim",
+     "quote": "they no longer claim that they are going to be immune from liability",
+     "rating": "No record found",
+     "why": "The report says export violations could bring fines and criminal penalties; no earlier Nvidia claim to be immune from liability was found.",
+     "sources": [
+      {
+       "t": "Nvidia Form 10-Q for the quarter ended Oct. 25, 2026",
+       "u": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm",
+       "d": "2026-12-09"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": false,
+     "searched": [
+      "Nvidia 10-Q dated Dec. 9, 2026",
+      "Huang House interview transcript, Dec. 1, 2026"
+     ],
+     "video_checked": false
+    },
+    {
+     "n": 15,
+     "kind": "claim",
+     "quote": "They say there's a reasonable possibility that they have violated those export control laws",
+     "rating": "Partly matches",
+     "why": "The report calls fines and penalties over certain Taiwan deliveries reasonably possible, but only if Nvidia has violated the rules, which it says it is still reviewing.",
+     "sources": [
+      {
+       "t": "Nvidia Form 10-Q for the quarter ended Oct. 25, 2026",
+       "u": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm",
+       "d": "2026-12-09"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": false
+    },
+    {
+     "n": 16,
+     "kind": "claim",
+     "quote": "these high-end semiconductor chips end up in their military modernization program",
+     "rating": "No record found",
+     "why": "A Dec. 8, 2025 Justice Department release describes Nvidia chips smuggled to China and says they have military uses, but does not say China's military received them.",
+     "sources": [
+      {
+       "t": "Justice Department: U.S. Authorities Shut Down Major China-Linked AI Tech Smuggling Network",
+       "u": "https://www.justice.gov/opa/pr/us-authorities-shut-down-major-china-linked-ai-tech-smuggling-network",
+       "d": "2025-12-08"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": false,
+     "searched": [
+      "justice.gov releases on chip smuggling, by web search"
+     ],
+     "video_checked": false
+    }
+   ]
   }
  ],
  "roster": [
