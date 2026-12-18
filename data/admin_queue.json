@@ -11,6 +11,30 @@
  },
  "items": [
   {
+   "id": "iv:https://www.pbs.org/newshour/show/u-s-can-no-longer-trust-corporations-to-keep-ai-chips-out-of-china-gop-sen-banks-says",
+   "t": "U.S. can no longer trust corporations to keep AI chips out of China, GOP Sen. Banks says",
+   "u": "https://www.pbs.org/newshour/show/u-s-can-no-longer-trust-corporations-to-keep-ai-chips-out-of-china-gop-sen-banks-says",
+   "d": "2026-12-17T23:40:52Z",
+   "outlet": "PBS News",
+   "who": [
+    "Jim Banks"
+   ],
+   "status": "graded",
+   "note": "Score 90: 25+25+20+10+10 (his Dec. 3 interview is held, so he had no published check). Published (banks-pbs-2026-12-17): 17 statements, both checks agree; words confirmed on PBS's video captions."
+  },
+  {
+   "id": "iv:https://www.pbs.org/newshour/show/sen-kim-alleges-lutnick-slow-played-nvidia-probes-for-financial-gain",
+   "t": "Sen. Kim alleges Lutnick slow-played Nvidia probes for financial gain",
+   "u": "https://www.pbs.org/newshour/show/sen-kim-alleges-lutnick-slow-played-nvidia-probes-for-financial-gain",
+   "d": "2026-12-17T23:35:52Z",
+   "outlet": "PBS News",
+   "who": [
+    "Andy Kim"
+   ],
+   "status": "held",
+   "note": "Score 90: 25+25+20+10+10. Kim held (kim-pbs-2026-12-17): 21 statements rated, reviewers agree on all. See the hold reason for what is left."
+  },
+  {
    "id": "iv:https://www.youtube.com/watch?v=HxLMITmqirU",
    "t": "Sen John Kennedy: This is just NOT GOOD ENOUGH",
    "u": "https://www.youtube.com/watch?v=HxLMITmqirU",
@@ -34,7 +58,8 @@
    "office": [
     "Secretary of Commerce"
    ],
-   "status": "to be checked"
+   "status": "not a full interview",
+   "note": "News story about the Dec. 17 Senate hearing (judged from its headline and link; the page could not be opened this run)."
   },
   {
    "id": "iv:https://www.cbsnews.com/news/blanche-says-justice-department-will-challenge-new-epstein-files-bill-in-court/",
@@ -722,7 +747,7 @@
     "Raja Krishnamoorthi"
    ],
    "status": "held",
-   "note": "Krishnamoorthi held (krishnamoorthi-pbs-2026-12-10), score 75: 25+15+20+5+10. 16 statements rated Dec. 17; a third review settled 5 splits, so reviewers agree on all 16. See the hold reason for what is left."
+   "note": "Krishnamoorthi held (krishnamoorthi-pbs-2026-12-10), score 75: 25+15+20+5+10. 16 statements rated and agreed; words confirmed on PBS's captions Dec. 17. One item left; see the hold reason."
   },
   {
    "id": "iv:https://www.pbs.org/newshour/show/gop-sen-capito-on-shutdown-talks-and-benefits-of-permitting-reform",
@@ -799,7 +824,8 @@
    "office": [
     "U.S. Representative, NE"
    ],
-   "status": "to be checked"
+   "status": "to be checked",
+   "note": "Bacon still to be checked. Score 65: 25+5+20+5+10. Not reached on Dec. 17 (web lookup limit). CBS's transcript and captions are both readable."
   },
   {
    "id": "iv:https://abcnews.com/Politics/week-transcript-12-6-26-attorney-general-todd/story?id=138693803",

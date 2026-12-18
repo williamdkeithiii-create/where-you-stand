@@ -5811,7 +5811,7 @@
    ],
    "status": "held",
    "checked": "2026-12-17",
-   "held_reason": "Taped Dec. 3, aired Dec. 6, 2026. All 24 statements are rated and both reviewers agree on every one; statement 4 was settled by a third, separate review on Dec. 17. Still to do: statements 4 and 20 (Partly matches) need their words confirmed on CBS's video. Statement 17: his \"Correct\" is in CBS's transcript but not in CBS's video captions, including CBS's YouTube copy (_dLWzbyPTHA, near 26:32), rechecked Dec. 17, so someone needs to listen to that moment. Statement 6: the captions read \"through the Senate\", the transcript \"through to the Senate\".",
+   "held_reason": "Taped Dec. 3, aired Dec. 6, 2026. All 24 statements are rated and both reviewers agree on every one. The words of statements 4 and 20 were confirmed on CBS's video captions on Dec. 17. One thing is left: statement 17, his \"Correct,\" is in CBS's transcript but not in CBS's video captions, so someone needs to listen to that moment (near 26:32).",
    "statements": [
     {
      "n": 1,
@@ -5887,7 +5887,7 @@
      ],
      "second": "Partly matches",
      "agree": true,
-     "video_checked": false
+     "video_checked": true
     },
     {
      "n": 5,
@@ -6232,7 +6232,7 @@
       "mccaul.house.gov press release list",
       "state.gov and travel.state.gov, by web search (no rule on overnight stays by members of Congress found)"
      ],
-     "video_checked": false
+     "video_checked": true
     },
     {
      "n": 21,
@@ -6334,7 +6334,7 @@
    ],
    "status": "held",
    "checked": "2026-12-17",
-   "held_reason": "All 16 statements are rated and both reviewers agree; statements 4, 7, 10, 14 and 16 were settled by a third, separate review on Dec. 17. Still to do: statements 4, 10, 13, 14, 15 and 16 (Partly matches) need their words confirmed on PBS's video. Statement 11: NBC's Dec. 6, 2026 interview with Attorney General Blanche does not allow automated reading, so someone needs to check it for the words. Statement 16: the U.S.-China Commission's 2026 report and the Pentagon's China report should be checked. Statement order and the skipped list also need a read against PBS's page.",
+   "held_reason": "All 16 statements are rated and both reviewers agree. On Dec. 17 the words of statements 4, 10, 13, 14, 15 and 16 were confirmed on PBS's video captions, the statement order and skipped list were read against PBS's page, and the U.S.-China Commission's 2026 report was checked for statement 16. One thing is left: statement 11 needs NBC's Dec. 6, 2026 interview with Attorney General Blanche searched for the words, and NBC does not allow automated reading.",
    "statements": [
     {
      "n": 1,
@@ -6409,7 +6409,7 @@
      ],
      "second": "Partly matches",
      "agree": true,
-     "video_checked": false
+     "video_checked": true
     },
     {
      "n": 5,
@@ -6526,7 +6526,7 @@
      ],
      "second": "Partly matches",
      "agree": true,
-     "video_checked": false
+     "video_checked": true
     },
     {
      "n": 11,
@@ -6584,7 +6584,7 @@
      ],
      "second": "Partly matches",
      "agree": true,
-     "video_checked": false
+     "video_checked": true
     },
     {
      "n": 14,
@@ -6606,7 +6606,7 @@
      ],
      "second": "Partly matches",
      "agree": true,
-     "video_checked": false
+     "video_checked": true
     },
     {
      "n": 15,
@@ -6623,24 +6623,29 @@
      ],
      "second": "Partly matches",
      "agree": true,
-     "video_checked": false
+     "video_checked": true
     },
     {
      "n": 16,
      "kind": "claim",
      "quote": "these high-end semiconductor chips end up in their military modernization program",
      "rating": "Partly matches",
-     "why": "The Justice Department says restricted Nvidia chips were illegally shipped to China and have military uses, but no official record opened says China's military received them.",
+     "why": "The Justice Department says restricted Nvidia chips were illegally shipped to China and have military uses, and a 2026 congressional commission report cites research that China's military is seeking them, but no official record opened says it received them.",
      "sources": [
       {
        "t": "Justice Department: U.S. Authorities Shut Down Major China-Linked AI Tech Smuggling Network",
        "u": "https://www.justice.gov/opa/pr/us-authorities-shut-down-major-china-linked-ai-tech-smuggling-network",
        "d": "2025-12-08"
+      },
+      {
+       "t": "U.S.-China Economic and Security Review Commission, 2026 Annual Report",
+       "u": "https://www.uscc.gov/sites/default/files/2026-11/2026_Annual_Report_to_Congress.pdf",
+       "d": "2026-11"
       }
      ],
      "second": "Partly matches",
      "agree": true,
-     "video_checked": false
+     "video_checked": true
     }
    ]
   },
@@ -7417,6 +7422,831 @@
      "second": "Partly matches",
      "agree": false,
      "video_checked": false
+    }
+   ]
+  },
+  {
+   "id": "kim-pbs-2026-12-17",
+   "official": "Andy Kim",
+   "role": "U.S. Senator, New Jersey",
+   "outlet": "PBS News",
+   "show": "PBS NewsHour",
+   "date": "2026-12-17",
+   "transcript_url": "https://www.pbs.org/newshour/show/sen-kim-alleges-lutnick-slow-played-nvidia-probes-for-financial-gain",
+   "video_url": "https://www.pbs.org/newshour/show/sen-kim-alleges-lutnick-slow-played-nvidia-probes-for-financial-gain",
+   "skipped_count": 21,
+   "skipped": [
+    "No, I mean, I really don't (believe him): opinion",
+    "why we need to hear from Secretary Bessent, Secretary Rubio, and others: opinion",
+    "he chose not to (start investigations): claim about motive; the fact is graded with the statement that he did not start them",
+    "We're seeing this confluence between the corruption and the power: opinion",
+    "there are other actions that I have real strong disagreement with: opinion",
+    "this leaves us very open to national security concerns: opinion",
+    "it wasn't just Secretary Lutnick that stood by: repeat of the statement about the entire administration",
+    "they chose not to: claim about motive",
+    "we need to make sure that we are doing the investigation: general goal",
+    "we have strong bipartisanship on that: repeat",
+    "I appreciate Chairman Scott: opinion",
+    "we need to show that Congress is acting; legislation we have to get across the line: general goal",
+    "we will see a lot more that will show this doesn't fall just on Secretary Lutnick: prediction",
+    "these issues are deep to the bone: opinion",
+    "we continue on with the investigations: general goal",
+    "not for profits in the stock market: claim about motives",
+    "shows how out of touch he is; he just doesn't care: opinion",
+    "the people in this country overwhelmingly want to see transparency: no official measure, and \"overwhelmingly\" has no set figure",
+    "we need to hold him accountable: general goal",
+    "we had a strong showing in Congress: \"strong\" can't be measured",
+    "we deepen our efforts to investigate: general goal"
+   ],
+   "status": "held",
+   "checked": "2026-12-17",
+   "held_reason": "21 statements are rated, both reviewers agree on all of them, and the words are confirmed on PBS's video captions. Still to do: statement 6 (the Lutnick family and the President making money from Nvidia) is rated no record found, but the President's 2026 annual financial disclosure (OGE Form 278e) has not been read yet and has to be searched first.",
+   "statements": [
+    {
+     "n": 1,
+     "kind": "claim",
+     "quote": "Secretary Lutnick not only slow-played this, but got in the way, was obstructionist about this",
+     "rating": "Partly matches",
+     "why": "Senators read into the hearing Treasury Secretary Bessent's Nov. 13 remark that four departments had favored listing Megaspeed for months but \"commerce has the pen\"; no record was found of an administration official saying Lutnick obstructed it, and Lutnick disputes Bessent's account.",
+     "sources": [
+      {
+       "t": "Transcript of Secretary Lutnick's Dec. 17, 2026 Senate Banking Committee testimony (Tech Policy Press; machine-made, not official)",
+       "u": "https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/",
+       "d": "2026-12-17"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 2,
+     "kind": "claim",
+     "quote": "he's claiming that he didn't stop or slow down investigations",
+     "rating": "Matches the record",
+     "why": "Lutnick testified that day, \"I have never stopped any investigation,\" and that he never slow played one. This grades only whether he said it.",
+     "sources": [
+      {
+       "t": "Transcript of Secretary Lutnick's Dec. 17, 2026 Senate Banking Committee testimony (Tech Policy Press; machine-made, not official)",
+       "u": "https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/",
+       "d": "2026-12-17"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 3,
+     "kind": "claim",
+     "quote": "he also clearly didn't start investigations",
+     "rating": "Matches the record",
+     "why": "Commerce opened its Megaspeed investigation in 2024, before Lutnick took office, and he testified that he had never been involved in an investigation. His department did continue the case, with a May 2025 records request and a June 2025 on-site check.",
+     "sources": [
+      {
+       "t": "Joint Statement from Department of Commerce and Department of Justice on Megaspeed Investigation",
+       "u": "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
+       "d": "2026-11-17"
+      },
+      {
+       "t": "Transcript of Secretary Lutnick's Dec. 17, 2026 Senate Banking Committee testimony (Tech Policy Press; machine-made, not official)",
+       "u": "https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/",
+       "d": "2026-12-17"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 4,
+     "kind": "claim",
+     "quote": "that was something I really tried to push on",
+     "rating": "Partly matches",
+     "why": "Kim pressed Lutnick at the hearing on why Commerce did not act first, but about the Entity List and the remote access rule, not about opening investigations.",
+     "sources": [
+      {
+       "t": "Transcript of Secretary Lutnick's Dec. 17, 2026 Senate Banking Committee testimony (Tech Policy Press; machine-made, not official)",
+       "u": "https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/",
+       "d": "2026-12-17"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 5,
+     "kind": "claim",
+     "quote": "as the secretary of commerce, he had every bit as much power as anybody else, in fact more, to be able to start these investigations into Megaspeed, into Nvidia",
+     "rating": "Matches the record",
+     "why": "Commerce's own agents investigated Megaspeed, and Commerce chairs the committee that decides Entity List additions.",
+     "sources": [
+      {
+       "t": "Joint Statement from Department of Commerce and Department of Justice on Megaspeed Investigation",
+       "u": "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
+       "d": "2026-11-17"
+      },
+      {
+       "t": "Commerce Department: Additions to the Entity List (Federal Register)",
+       "u": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/pdf/2026-23999.pdf",
+       "d": "2026-11-25"
+      },
+      {
+       "t": "Transcript of Secretary Lutnick's Dec. 17, 2026 Senate Banking Committee testimony (Tech Policy Press; machine-made, not official)",
+       "u": "https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/",
+       "d": "2026-12-17"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 6,
+     "kind": "claim",
+     "quote": "his family's making a whole lot of money off of Nvidia. So is the president of the United States.",
+     "rating": "No record found",
+     "why": "Records show Nvidia holdings at Cantor Fitzgerald and Nvidia stock bought for the President, but no record opened gives a gain or income from Nvidia for either; \"a whole lot\" is not graded.",
+     "sources": [
+      {
+       "t": "Cantor Fitzgerald, L.P. 13F holdings report (SEC), Dec. 31, 2025",
+       "u": "https://www.sec.gov/Archives/edgar/data/1024896/000092963826000656/informationtable.xml",
+       "d": "2026-02-17"
+      },
+      {
+       "t": "Cantor Fitzgerald, L.P. 13F holdings report (SEC), latest",
+       "u": "https://www.sec.gov/Archives/edgar/data/1024896/000092963826004323/infotable.xml",
+       "d": "2026"
+      },
+      {
+       "t": "Sen. Warren letter to President Trump on stock trades",
+       "u": "https://www.warren.senate.gov/wp-content/uploads/2026/08/2026.8.12-Letter-to-Trump-re-Stock-Trades-final.pdf",
+       "d": "2026-08-12"
+      },
+      {
+       "t": "Transcript of Secretary Lutnick's Dec. 17, 2026 Senate Banking Committee testimony (Tech Policy Press; machine-made, not official)",
+       "u": "https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/",
+       "d": "2026-12-17"
+      }
+     ],
+     "second": "No record found",
+     "agree": true,
+     "searched": [
+      "Cantor Fitzgerald 13F reports, SEC",
+      "Sen. Warren's Aug. 12, 2026 letter citing the President's stock disclosures",
+      "Dec. 17, 2026 hearing transcript"
+     ]
+    },
+    {
+     "n": 7,
+     "kind": "claim",
+     "quote": "there is something called the affiliates rule that allows the -- China and Megaspeed to basically have affiliates, not called Megaspeed, but affiliates of Megaspeed, be able to purchase Nvidia chips",
+     "rating": "Partly matches",
+     "why": "The affiliates rule does the reverse: it extends Entity List limits to companies at least 50 percent owned by listed ones. It is the suspension of that rule, in effect since Nov. 10, 2025, that leaves unlisted affiliates outside the limits.",
+     "sources": [
+      {
+       "t": "Commerce Department: One Year Suspension of Expansion of End-User Controls for Affiliates (Federal Register)",
+       "u": "https://www.govinfo.gov/content/pkg/FR-2025-11-12/pdf/2025-19846.pdf",
+       "d": "2025-11-12"
+      },
+      {
+       "t": "Commerce Department: Extension of the Suspension of Expansion of End-User Controls for Affiliates (Federal Register)",
+       "u": "https://www.federalregister.gov/documents/2026/11/09/2026-22793/extension-of-the-suspension-of-expansion-of-end-user-controls-for-affiliates-of-certain-listed",
+       "d": "2026-11-09"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 8,
+     "kind": "claim",
+     "quote": "This is a loophole that everyone knows is a loophole that's being exploited by others.",
+     "rating": "Partly matches",
+     "why": "Commerce wrote the affiliates rule to address diversion by companies tied to listed ones, but no official finding was found of a specific listed company using an unlisted affiliate to get chips; \"everyone knows\" is opinion.",
+     "sources": [
+      {
+       "t": "Commerce Department: One Year Suspension of Expansion of End-User Controls for Affiliates (Federal Register)",
+       "u": "https://www.govinfo.gov/content/pkg/FR-2025-11-12/pdf/2025-19846.pdf",
+       "d": "2025-11-12"
+      },
+      {
+       "t": "Transcript of Secretary Lutnick's Dec. 17, 2026 Senate Banking Committee testimony (Tech Policy Press; machine-made, not official)",
+       "u": "https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/",
+       "d": "2026-12-17"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 9,
+     "kind": "claim",
+     "quote": "this is something that was agreed to because of the relationship between President Trump and President Xi",
+     "rating": "Matches the record",
+     "why": "The White House lists a one-year suspension of the affiliates rule among the terms of the Trump-Xi trade deal; the reason for the deal is not graded.",
+     "sources": [
+      {
+       "t": "White House fact sheet: deal on economic and trade relations with China",
+       "u": "https://www.whitehouse.gov/fact-sheets/2025/11/fact-sheet-president-donald-j-trump-strikes-deal-on-economic-and-trade-relations-with-china/",
+       "d": "2025-11-01"
+      },
+      {
+       "t": "Transcript of Secretary Lutnick's Dec. 17, 2026 Senate Banking Committee testimony (Tech Policy Press; machine-made, not official)",
+       "u": "https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/",
+       "d": "2026-12-17"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 10,
+     "kind": "claim",
+     "quote": "even if China doesn't have the chips directly, they can access those chips in data centers in Southeast Asia",
+     "rating": "Matches the record",
+     "why": "A Nov. 19, 2026 Commerce rule was written to address overseas data centers that remotely supply computing power to companies based in China.",
+     "sources": [
+      {
+       "t": "Commerce Department: Addressing Remote Access to Advanced Semiconductors (Federal Register)",
+       "u": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/pdf/2026-23529.pdf",
+       "d": "2026-11-19"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 11,
+     "kind": "claim",
+     "quote": "This is something that we have known for years as a problem.",
+     "rating": "Matches the record",
+     "why": "The House passed the Remote Access Security Act, on remote use of controlled chips, in September 2024.",
+     "sources": [
+      {
+       "t": "Bill status, H.R. 8152, Remote Access Security Act (118th Congress)",
+       "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/hr/BILLSTATUS-118hr8152.xml",
+       "d": "2024"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 12,
+     "kind": "claim",
+     "quote": "It's this entire administration that stood by until they got caught, until Jensen Huang got caught, and then, all of a sudden, they're taking action now.",
+     "rating": "Partly matches",
+     "why": "The remote access rule and the Megaspeed listing both came in November 2026, but Commerce sought Nvidia's records in May 2025, checked Megaspeed on site in June 2025, and charges in a related case were filed in March 2026.",
+     "sources": [
+      {
+       "t": "Commerce Department: Addressing Remote Access to Advanced Semiconductors (Federal Register)",
+       "u": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/pdf/2026-23529.pdf",
+       "d": "2026-11-19"
+      },
+      {
+       "t": "Commerce Department: Additions to the Entity List (Federal Register)",
+       "u": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/pdf/2026-23999.pdf",
+       "d": "2026-11-25"
+      },
+      {
+       "t": "Joint Statement from Department of Commerce and Department of Justice on Megaspeed Investigation",
+       "u": "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
+       "d": "2026-11-17"
+      },
+      {
+       "t": "Justice Department: Three Defendants Charged in Superseding Indictment for Conspiring to Divert U.S. Technology to China",
+       "u": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+       "d": "2026-12-08"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 13,
+     "kind": "claim",
+     "quote": "They had two years to do this before",
+     "rating": "Matches the record",
+     "why": "The administration took office on Jan. 20, 2025, about 22 months before the November 2026 rules.",
+     "sources": [
+      {
+       "t": "Commerce Department: Addressing Remote Access to Advanced Semiconductors (Federal Register)",
+       "u": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/pdf/2026-23529.pdf",
+       "d": "2026-11-19"
+      },
+      {
+       "t": "Commerce Department: Additions to the Entity List (Federal Register)",
+       "u": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/pdf/2026-23999.pdf",
+       "d": "2026-11-25"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 14,
+     "kind": "claim",
+     "quote": "I have worked hand in hand with Senator Jim Banks on these different issues.",
+     "rating": "Matches the record",
+     "why": "Kim and Banks both signed a Dec. 14, 2026 letter asking Lutnick to act on diverted chips.",
+     "sources": [
+      {
+       "t": "Letter from Senators Warren, Kennedy, Banks and Kim to Secretary Lutnick",
+       "u": "https://www.banking.senate.gov/wp-content/uploads/2026/12/2026.12.14-Letter-to-Commerce-re-Export-Control-Actions.pdf",
+       "d": "2026-12-14"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 15,
+     "kind": "claim",
+     "quote": "legislation like the legislation I have called the match MATCH Act that would put export controls on the equipment that China would need to manufacture chips on their own",
+     "rating": "Matches the record",
+     "why": "Kim is an original sponsor, with Sen. Ricketts, of S. 4281, which would apply controls to chipmaking equipment.",
+     "sources": [
+      {
+       "t": "S. 4281, MATCH Act, as introduced",
+       "u": "https://www.govinfo.gov/content/pkg/BILLS-119s4281is/html/BILLS-119s4281is.htm",
+       "d": "2026"
+      },
+      {
+       "t": "Sen. Kim: Senators Kim and Ricketts Introduce MATCH Act",
+       "u": "https://www.kim.senate.gov/press_release/senators-kim-and-ricketts-introduce-match-act-to-level-the-global-playing-field-for-u-s-tech/",
+       "d": "2026"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 16,
+     "kind": "claim",
+     "quote": "there is bipartisan support right now for deeper investigations",
+     "rating": "Matches the record",
+     "why": "At the Dec. 17 hearing the Republican chairman said he would join the ranking Democrat in calling more officials to testify, and two Republicans signed the Dec. 14 letter.",
+     "sources": [
+      {
+       "t": "Transcript of Secretary Lutnick's Dec. 17, 2026 Senate Banking Committee testimony (Tech Policy Press; machine-made, not official)",
+       "u": "https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/",
+       "d": "2026-12-17"
+      },
+      {
+       "t": "Letter from Senators Warren, Kennedy, Banks and Kim to Secretary Lutnick",
+       "u": "https://www.banking.senate.gov/wp-content/uploads/2026/12/2026.12.14-Letter-to-Commerce-re-Export-Control-Actions.pdf",
+       "d": "2026-12-14"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 17,
+     "kind": "claim",
+     "quote": "I'm somebody that worked in national security before",
+     "rating": "Matches the record",
+     "why": "His official biography lists work at the Pentagon, the State Department and the National Security Council.",
+     "sources": [
+      {
+       "t": "Sen. Kim: About",
+       "u": "https://www.kim.senate.gov/about/",
+       "d": ""
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 18,
+     "kind": "claim",
+     "quote": "Donald Trump, who's been invested in Nvidia",
+     "rating": "Matches the record",
+     "why": "A Senate letter citing the President's disclosures lists purchases of Nvidia stock in January and February 2026.",
+     "sources": [
+      {
+       "t": "Sen. Warren letter to President Trump on stock trades",
+       "u": "https://www.warren.senate.gov/wp-content/uploads/2026/08/2026.8.12-Letter-to-Trump-re-Stock-Trades-final.pdf",
+       "d": "2026-08-12"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 19,
+     "kind": "claim",
+     "quote": "Secretary Lutnick's children, who run his old company, Cantor Fitzgerald",
+     "rating": "Matches the record",
+     "why": "An October 2025 SEC filing says trusts controlled by Brandon Lutnick bought the company that is Cantor Fitzgerald's managing general partner.",
+     "sources": [
+      {
+       "t": "BGC Group Form 8-K, Oct. 6, 2025 (SEC)",
+       "u": "https://www.sec.gov/Archives/edgar/data/1094831/000121390025096611/ea0260087-8k_bgcgroup.htm",
+       "d": "2025-10-06"
+      },
+      {
+       "t": "Transcript of Secretary Lutnick's Dec. 17, 2026 Senate Banking Committee testimony (Tech Policy Press; machine-made, not official)",
+       "u": "https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/",
+       "d": "2026-12-17"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 20,
+     "kind": "claim",
+     "quote": "that had tens of millions of dollars -- tens of billions -- tens of millions of dollars invested in Nvidia",
+     "rating": "Partly matches",
+     "why": "Cantor Fitzgerald's SEC reports do list Nvidia stock, but the amounts are larger: about $560 million at the end of 2025 and about $228 million in its latest report, not counting options.",
+     "sources": [
+      {
+       "t": "Cantor Fitzgerald, L.P. 13F holdings report (SEC), Dec. 31, 2025",
+       "u": "https://www.sec.gov/Archives/edgar/data/1024896/000092963826000656/informationtable.xml",
+       "d": "2026-02-17"
+      },
+      {
+       "t": "Cantor Fitzgerald, L.P. 13F holdings report (SEC), latest",
+       "u": "https://www.sec.gov/Archives/edgar/data/1024896/000092963826004323/infotable.xml",
+       "d": "2026"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 21,
+     "kind": "claim",
+     "quote": "the president vetoed this again",
+     "rating": "Partly matches",
+     "why": "The President vetoed H.R. 185 on Dec. 16, 2026, but it was his first veto on the subject; his message says he signed the earlier Epstein Files Transparency Act.",
+     "sources": [
+      {
+       "t": "White House: Congressional Bill H.R. 185 Vetoed",
+       "u": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/",
+       "d": "2026-12-16"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    }
+   ]
+  },
+  {
+   "id": "banks-pbs-2026-12-17",
+   "official": "Jim Banks",
+   "role": "U.S. Senator, Indiana",
+   "outlet": "PBS News",
+   "show": "PBS NewsHour",
+   "date": "2026-12-17",
+   "transcript_url": "https://www.pbs.org/newshour/show/u-s-can-no-longer-trust-corporations-to-keep-ai-chips-out-of-china-gop-sen-banks-says",
+   "video_url": "https://www.pbs.org/newshour/show/u-s-can-no-longer-trust-corporations-to-keep-ai-chips-out-of-china-gop-sen-banks-says",
+   "skipped_count": 14,
+   "skipped": [
+    "He's totally wrong about that: opinion",
+    "it totally confirms why we need to pass stronger export control laws: opinion",
+    "we can no longer trust powerful corporations: opinion",
+    "we need to pass the bills and pass them now: general goal",
+    "I was confused that he would pretend those are the same: opinion",
+    "that could have stopped these chips from going to our biggest adversary: hypothetical",
+    "If he would have put Megaspeed on the entity list, it could have stopped a lot of the smuggling: hypothetical",
+    "He kept saying it doesn't matter because Megaspeed is already on the no-sell list: repeat",
+    "Secretary Bessent, Secretary Rubio, they all agree: other people's opinions",
+    "The buck stops with the secretary of commerce; he should have acted more quickly: opinion",
+    "Congress needs to pass tougher and stronger laws: general goal",
+    "if they win it, they're going to use it to dominate America: prediction",
+    "in a war, you don't give your adversaries your best weapons: opinion",
+    "I think that's the right thing to do; these victims deserve opportunity: opinion"
+   ],
+   "status": "published",
+   "checked": "2026-12-17",
+   "statements": [
+    {
+     "n": 1,
+     "kind": "claim",
+     "quote": "Secretary Lutnick kept equating throughout the entire hearing the entity list, which is a federally mandated, federally controlled process in his office, with internal processes, a no-sell -- and a no-sell list at the corporation of Nvidia.",
+     "rating": "Matches the record",
+     "why": "Lutnick said repeatedly at the Dec. 17 hearing that the two lists are the same; the Entity List is a federal list run through a committee that Commerce chairs.",
+     "sources": [
+      {
+       "t": "Transcript of Secretary Lutnick's Dec. 17, 2026 Senate Banking Committee testimony (Tech Policy Press; machine-made, not official)",
+       "u": "https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/",
+       "d": "2026-12-17"
+      },
+      {
+       "t": "Commerce Department: Additions to the Entity List (Federal Register)",
+       "u": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/pdf/2026-23999.pdf",
+       "d": "2026-11-25"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 2,
+     "kind": "claim",
+     "quote": "those are two separate things",
+     "rating": "Matches the record",
+     "why": "The Entity List is a federal regulation that requires licenses and is decided by a committee Commerce chairs; the no-sell list is Nvidia's own.",
+     "sources": [
+      {
+       "t": "Commerce Department: Additions to the Entity List (Federal Register)",
+       "u": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/pdf/2026-23999.pdf",
+       "d": "2026-11-25"
+      },
+      {
+       "t": "Joint Statement from Department of Commerce and Department of Justice on Megaspeed Investigation",
+       "u": "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
+       "d": "2026-11-17"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 3,
+     "kind": "claim",
+     "quote": "he said they're exactly the same in weight and in and how they -- and how they are policed",
+     "rating": "Matches the record",
+     "why": "Lutnick testified that the no-sell list is \"identical in effect\" to the Entity List and carries the same civil and criminal liability.",
+     "sources": [
+      {
+       "t": "Transcript of Secretary Lutnick's Dec. 17, 2026 Senate Banking Committee testimony (Tech Policy Press; machine-made, not official)",
+       "u": "https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/",
+       "d": "2026-12-17"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 4,
+     "kind": "claim",
+     "quote": "throughout the whole hearing, he kept talk talking about how he didn't need to put Megaspeed on the entity list because it was already on Nvidia's no-sell list",
+     "rating": "Matches the record",
+     "why": "Lutnick testified that Megaspeed had been on Nvidia's no-sell list since June 2025 and that the two lists have the same effect. \"Didn't need to\" is Banks's paraphrase; Lutnick also said the first listing request came on Sept. 9, 2026.",
+     "sources": [
+      {
+       "t": "Transcript of Secretary Lutnick's Dec. 17, 2026 Senate Banking Committee testimony (Tech Policy Press; machine-made, not official)",
+       "u": "https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/",
+       "d": "2026-12-17"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 5,
+     "kind": "claim",
+     "quote": "my OVERWATCH bill",
+     "rating": "Matches the record",
+     "why": "Banks introduced the AI OVERWATCH Act.",
+     "sources": [
+      {
+       "t": "Senate Banking Committee: Banks, Warren Introduce AI OVERWATCH Act",
+       "u": "https://www.banking.senate.gov/newsroom/minority/banks-warren-introduce-ai-overwatch-act",
+       "d": "2026-05-04"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 6,
+     "kind": "claim",
+     "quote": "his office has a lot of power and a lot of control that they didn't use over the past year-and-a-half",
+     "rating": "Partly matches",
+     "why": "Lutnick agreed Commerce could have started the listing process before Sept. 9, 2026, and Megaspeed was listed on Nov. 23, but Commerce did use other powers, including a May 2025 records request and a June 2025 on-site check.",
+     "sources": [
+      {
+       "t": "Transcript of Secretary Lutnick's Dec. 17, 2026 Senate Banking Committee testimony (Tech Policy Press; machine-made, not official)",
+       "u": "https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/",
+       "d": "2026-12-17"
+      },
+      {
+       "t": "Commerce Department: Additions to the Entity List (Federal Register)",
+       "u": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/pdf/2026-23999.pdf",
+       "d": "2026-11-25"
+      },
+      {
+       "t": "Joint Statement from Department of Commerce and Department of Justice on Megaspeed Investigation",
+       "u": "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
+       "d": "2026-11-17"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 7,
+     "kind": "claim",
+     "quote": "Secretary Bessent was the one saying several months ago to Secretary Lutnick, put Megaspeed on the entity list",
+     "rating": "Partly matches",
+     "why": "Bessent said on Nov. 13 that Treasury and three other departments had favored the listing for months, but Lutnick testified that the first request came from the State Department on Sept. 9 and that Treasury agreed only in November.",
+     "sources": [
+      {
+       "t": "Transcript of Secretary Lutnick's Dec. 17, 2026 Senate Banking Committee testimony (Tech Policy Press; machine-made, not official)",
+       "u": "https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/",
+       "d": "2026-12-17"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 8,
+     "kind": "claim",
+     "quote": "Secretary Rubio the same, told Secretary Lutnick and the Commerce Department Megaspeed should be on the entity list",
+     "rating": "Matches the record",
+     "why": "Lutnick testified that the State Department asked Commerce on Sept. 9, 2026 to put Megaspeed on the list.",
+     "sources": [
+      {
+       "t": "Transcript of Secretary Lutnick's Dec. 17, 2026 Senate Banking Committee testimony (Tech Policy Press; machine-made, not official)",
+       "u": "https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/",
+       "d": "2026-12-17"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 9,
+     "kind": "claim",
+     "quote": "Secretary Hegseth, Jamieson Greer, the U.S. trade representative, they were all pushing Howard Lutnick to do what it took him way too long to do",
+     "rating": "Partly matches",
+     "why": "Bessent's Nov. 13 remark lists the Defense Department and the trade representative as in favor, but Lutnick testified that Greer's trade team did not agree until November; no record was found of Hegseth or Greer pressing him.",
+     "sources": [
+      {
+       "t": "Transcript of Secretary Lutnick's Dec. 17, 2026 Senate Banking Committee testimony (Tech Policy Press; machine-made, not official)",
+       "u": "https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/",
+       "d": "2026-12-17"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 10,
+     "kind": "claim",
+     "quote": "He didn't do that until just three weeks ago.",
+     "rating": "Matches the record",
+     "why": "The rule adding Megaspeed took effect Nov. 23, 2026, 24 days before the interview.",
+     "sources": [
+      {
+       "t": "Commerce Department: Additions to the Entity List (Federal Register)",
+       "u": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/pdf/2026-23999.pdf",
+       "d": "2026-11-25"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 11,
+     "kind": "claim",
+     "quote": "It took the Jensen Huang hearing, pressure, oversight from the Banking Committee led by Chairman Tim Scott.",
+     "rating": "Partly matches",
+     "why": "Banks and Warren had written to Lutnick about Nvidia chips on March 23, 2026, but the committee's hearing with Huang was on Dec. 3, 2026, after Megaspeed was listed on Nov. 23; whether pressure caused the listing is not graded.",
+     "sources": [
+      {
+       "t": "Letter from Senators Warren, Kennedy, Banks and Kim to Secretary Lutnick",
+       "u": "https://www.banking.senate.gov/wp-content/uploads/2026/12/2026.12.14-Letter-to-Commerce-re-Export-Control-Actions.pdf",
+       "d": "2026-12-14"
+      },
+      {
+       "t": "Commerce Department: Additions to the Entity List (Federal Register)",
+       "u": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/pdf/2026-23999.pdf",
+       "d": "2026-11-25"
+      },
+      {
+       "t": "Transcript of Secretary Lutnick's Dec. 17, 2026 Senate Banking Committee testimony (Tech Policy Press; machine-made, not official)",
+       "u": "https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/",
+       "d": "2026-12-17"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 12,
+     "kind": "claim",
+     "quote": "that obviously didn't protect our chips from being smuggled to China",
+     "rating": "Partly matches",
+     "why": "Lutnick testified that Megaspeed diverted some chips to China, but the official records do not show whether that happened before or after Nvidia put it on the no-sell list, and the charges have not been tried.",
+     "sources": [
+      {
+       "t": "Transcript of Secretary Lutnick's Dec. 17, 2026 Senate Banking Committee testimony (Tech Policy Press; machine-made, not official)",
+       "u": "https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/",
+       "d": "2026-12-17"
+      },
+      {
+       "t": "Joint Statement from Department of Commerce and Department of Justice on Megaspeed Investigation",
+       "u": "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
+       "d": "2026-11-17"
+      },
+      {
+       "t": "Justice Department: Three Defendants Charged in Superseding Indictment for Conspiring to Divert U.S. Technology to China",
+       "u": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+       "d": "2026-12-08"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 13,
+     "kind": "claim",
+     "quote": "President Trump has said no Blackwells, our best chips shouldn't go to China.",
+     "rating": "Matches the record",
+     "why": "Asked in a CBS interview aired Nov. 2, 2025 about selling Nvidia's most advanced chips to China, the President said, \"No, we won't do that.\" He did not name Blackwell there.",
+     "sources": [
+      {
+       "t": "CBS News: full transcript, Norah O'Donnell's interview with President Trump",
+       "u": "https://www.cbsnews.com/news/read-full-transcript-norah-odonnell-60-minutes-interview-with-president-trump/",
+       "d": "2025-11-02"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 14,
+     "kind": "claim",
+     "quote": "I served in a war",
+     "rating": "Matches the record",
+     "why": "His official biography says he deployed to Afghanistan in 2014 and 2015.",
+     "sources": [
+      {
+       "t": "Sen. Banks: About",
+       "u": "https://www.banks.senate.gov/about/",
+       "d": ""
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 15,
+     "kind": "claim",
+     "quote": "The president vetoed it. He explained why he vetoed it.",
+     "rating": "Matches the record",
+     "why": "The President vetoed H.R. 185 on Dec. 16, 2026 with a message giving his reasons.",
+     "sources": [
+      {
+       "t": "White House: Congressional Bill H.R. 185 Vetoed",
+       "u": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/",
+       "d": "2026-12-16"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 16,
+     "kind": "claim",
+     "quote": "But Congress quickly acted. And now this Epstein Transparency Act becomes law.",
+     "rating": "Matches the record",
+     "why": "The Senate voted 98-1 on Dec. 17, 2026, the day after the veto, to override it, which completed the override.",
+     "sources": [
+      {
+       "t": "Senate Roll Call 316, H.R. 185, veto override",
+       "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00316.xml",
+       "d": "2026-12-17"
+      },
+      {
+       "t": "White House: Congressional Bill H.R. 185 Vetoed",
+       "u": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/",
+       "d": "2026-12-16"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 17,
+     "kind": "claim",
+     "quote": "I voted to override the veto",
+     "rating": "Matches the record",
+     "why": "Senate Roll Call 316 records Banks voting yes.",
+     "sources": [
+      {
+       "t": "Senate Roll Call 316, H.R. 185, veto override",
+       "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00316.xml",
+       "d": "2026-12-17"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
     }
    ]
   }
