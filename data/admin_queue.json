@@ -32,7 +32,7 @@
     "Andy Kim"
    ],
    "status": "held",
-   "note": "Score 90: 25+25+20+10+10. Kim held (kim-pbs-2026-12-17): 21 statements rated, reviewers agree on all. The President's disclosure was read Dec. 18; one source is left to reopen. See the hold reason."
+   "note": "Score 90: 25+25+20+10+10. Kim held (kim-pbs-2026-12-17): the SEC reports were reopened Dec. 18. Statements 1, 2 and 4 still need the Senate committee's own video or an official transcript. See the hold reason."
   },
   {
    "id": "iv:https://www.youtube.com/watch?v=HxLMITmqirU",
@@ -206,8 +206,8 @@
     "Don Beyer",
     "Nathaniel Moran"
    ],
-   "status": "held",
-   "note": "Beyer score 85: 25+25+20+5+10. Moran score 85: 25+25+20+5+10. Both held (beyer-cbs-2026-12-16, moran-cbs-2026-12-16); both reviewers agree on all 12 ratings. See the hold reasons. Read from CBS's own video page, which carries the full transcript: https://www.cbsnews.com/video/rep-beyer-and-rep-moran-on-ai-plans-for-new-congress/"
+   "status": "graded",
+   "note": "Beyer score 85: 25+25+20+5+10. Moran score 85: 25+25+20+5+10. Both published Dec. 18 (beyer-cbs-2026-12-16, moran-cbs-2026-12-16); both checks agree, words confirmed on CBS's video captions. Read from CBS's own video page: https://www.cbsnews.com/video/rep-beyer-and-rep-moran-on-ai-plans-for-new-congress/"
   },
   {
    "id": "iv:https://www.youtube.com/watch?v=orFq_tYo4RE",
@@ -218,8 +218,8 @@
    "who": [
     "Martin Heinrich"
    ],
-   "status": "to be checked",
-   "note": "Score 85: 25+25+20+5+10. Picked Dec. 18 but not graded (web lookup limit); first in line next. Full transcript is on CBS's own video page: https://www.cbsnews.com/video/sen-martin-heinrich-on-his-longtime-ai-concerns-permitting-reform-markwayne-mullin/"
+   "status": "graded",
+   "note": "Score 85: 25+25+20+5+10. Published Dec. 18 (heinrich-cbs-2026-12-16): 10 statements, both checks agree, words confirmed on CBS's video captions. Read from CBS's own video page: https://www.cbsnews.com/video/sen-martin-heinrich-on-his-longtime-ai-concerns-permitting-reform-markwayne-mullin/"
   },
   {
    "id": "iv:https://www.youtube.com/watch?v=UUyODY0GEM8",
@@ -738,6 +738,18 @@
    "note": "News story about a court ruling, not an interview."
   },
   {
+   "id": "iv:https://www.cbsnews.com/video/121126-the-takeout-with-major-garrett/",
+   "t": "The Takeout with Major Garrett: Gov. Patrick Morrisey on data centers, food banks and gun permits",
+   "u": "https://www.cbsnews.com/video/121126-the-takeout-with-major-garrett/",
+   "d": "2026-12-11",
+   "outlet": "CBS News",
+   "who": [
+    "Patrick Morrisey"
+   ],
+   "status": "to be checked",
+   "note": "Score 75: 25+15+20+5+10. Found Dec. 18; the segment is in CBS's own full-episode transcript on this page. Not picked this run (higher scores came first)."
+  },
+  {
    "id": "iv:https://www.pbs.org/newshour/show/congressman-criticizes-trump-administrations-oversight-of-huang-and-nvidia",
    "t": "Congressman criticizes Trump administration's oversight of Huang and Nvidia",
    "u": "https://www.pbs.org/newshour/show/congressman-criticizes-trump-administrations-oversight-of-huang-and-nvidia",
@@ -748,6 +760,18 @@
    ],
    "status": "held",
    "note": "Krishnamoorthi held (krishnamoorthi-pbs-2026-12-10), score 75: 25+15+20+5+10. 16 statements rated and agreed; words confirmed on PBS's captions Dec. 17. One item left; see the hold reason."
+  },
+  {
+   "id": "iv:https://www.cbsnews.com/video/121026-the-takeout-with-major-garrett/",
+   "t": "The Takeout with Major Garrett: Sen. Ted Budd on the hemp THC ban",
+   "u": "https://www.cbsnews.com/video/121026-the-takeout-with-major-garrett/",
+   "d": "2026-12-10",
+   "outlet": "CBS News",
+   "who": [
+    "Ted Budd"
+   ],
+   "status": "to be checked",
+   "note": "Score 65: 25+5+20+5+10. Found Dec. 18; the segment is in CBS's own full-episode transcript on this page. Not picked this run (higher scores came first)."
   },
   {
    "id": "iv:https://www.pbs.org/newshour/show/gop-sen-capito-on-shutdown-talks-and-benefits-of-permitting-reform",
@@ -772,6 +796,30 @@
    ],
    "status": "transcript not readable automatically",
    "note": "CNBC refused automated reading of its video pages on Dec. 17 (error 403); no CNBC transcript found."
+  },
+  {
+   "id": "iv:https://www.cbsnews.com/video/120826-the-takeout-with-major-garrett/",
+   "t": "The Takeout with Major Garrett: Rep. Delia Ramirez on 2028 and the funding bill",
+   "u": "https://www.cbsnews.com/video/120826-the-takeout-with-major-garrett/",
+   "d": "2026-12-08",
+   "outlet": "CBS News",
+   "who": [
+    "Delia Ramirez"
+   ],
+   "status": "to be checked",
+   "note": "Score 60: 25+5+20+5+5. Found Dec. 18; the segment is in CBS's own full-episode transcript on this page. Not picked this run (higher scores came first)."
+  },
+  {
+   "id": "iv:https://www.cbsnews.com/video/120726-the-takeout-with-major-garrett/",
+   "t": "The Takeout with Major Garrett: Rep. Chellie Pingree on the TikTok settlement money",
+   "u": "https://www.cbsnews.com/video/120726-the-takeout-with-major-garrett/",
+   "d": "2026-12-07",
+   "outlet": "CBS News",
+   "who": [
+    "Chellie Pingree"
+   ],
+   "status": "to be checked",
+   "note": "Score 65: 25+5+20+5+10. Found Dec. 18; the segment is in CBS's own full-episode transcript on this page. Not picked this run (higher scores came first)."
   },
   {
    "t": "Ambassador Waltz, Attorney General Blanche Take President Trump’s Winning Record to the Sunday Shows",

@@ -7460,7 +7460,7 @@
    ],
    "status": "held",
    "checked": "2026-12-18",
-   "held_reason": "21 statements are rated, both reviewers agree on all of them, and the words are confirmed on PBS's video captions. The President's disclosure was read on Dec. 18 and statement 6 moved from no record found to partly matches. One thing is left: the second reviewer could not reopen the Cantor Fitzgerald reports behind the Lutnick family half of statement 6 (SEC refused automated reading that day).",
+   "held_reason": "21 statements are rated, both reviewers agree on all of them, and the words are confirmed on PBS's video captions. The Cantor Fitzgerald reports behind statement 6 were reopened on Dec. 18, and the rating stands. One thing is left: statements 1, 2 and 4 rest only on a machine-made transcript of the Dec. 17 Senate hearing. They need the committee's own video or an official transcript, because nothing made by AI counts as proof.",
    "statements": [
     {
      "n": 1,
@@ -8260,8 +8260,9 @@
    "date": "2026-12-16",
    "transcript_url": "https://www.cbsnews.com/video/rep-beyer-and-rep-moran-on-ai-plans-for-new-congress/",
    "video_url": "https://www.cbsnews.com/video/rep-beyer-and-rep-moran-on-ai-plans-for-new-congress/",
-   "skipped_count": 11,
+   "skipped_count": 12,
    "skipped": [
+    "We were meeting with the incoming chairman of Energy and Commerce, and he asked us to introduce our bills on day one: private meeting, not a public record",
     "very optimistic that we can get something done, hopefully in the first quarter but definitely by the end of June: prediction",
     "these systems are evolving on their own based on the information that we put in: general description with no set measure",
     "make sure that we don't lose control; getting outside evaluators embedded: general goal",
@@ -8274,16 +8275,28 @@
     "it is overwhelming: opinion",
     "We want to test the models long before they're put on the internet: general goal"
    ],
-   "status": "held",
+   "status": "published",
    "checked": "2026-12-18",
-   "held_reason": "7 statements are rated and both reviewers agree on all of them, with the words confirmed on the captions of CBS's own video and of its full episode. Two things are left. The statements listed under pending still need official pages searched and a rating. Statement 2 (Mythos in July): Anthropic's own launch notice for the later Mythos 5 model should be opened, because a first release in July would change the rating.",
-   "pending": [
-    "We were meeting with the incoming chairman of the most important, most relevant committee, Energy and Commerce, and he asked us to make sure that we introduced our bills on day one.",
-    "the ability of these models already to crack all of our cybersecurity"
-   ],
    "statements": [
     {
      "n": 1,
+     "kind": "claim",
+     "quote": "the ability of these models already to crack all of our cybersecurity",
+     "rating": "Partly matches",
+     "why": "The developer of one model says it has found thousands of unknown flaws across critical infrastructure. Nothing on its pages shows that models can get past all cybersecurity.",
+     "sources": [
+      {
+       "t": "Anthropic: Project Glasswing (Claude Mythos Preview)",
+       "u": "https://www.anthropic.com/project/glasswing",
+       "d": "2026-04-07"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 2,
      "kind": "promise",
      "quote": "We want to drop the bills early in January",
      "rating": "Not testable yet",
@@ -8299,16 +8312,26 @@
      "agree": true
     },
     {
-     "n": 2,
+     "n": 3,
      "kind": "claim",
      "quote": "the Mythos model that Anthropic came out in July",
      "rating": "Does not match the record",
-     "why": "Anthropic's own page dates the first Mythos model, Claude Mythos Preview, to April 7, 2026, and calls it a limited research preview. Only the date is graded here.",
+     "why": "Anthropic's own pages date the first Mythos model to April 7, 2026, and show the later Mythos 5 was already out by June 12. Access to Mythos 5, paused in June, was restored around July 1. Only the date is graded here.",
      "sources": [
       {
        "t": "Anthropic: Project Glasswing (Claude Mythos Preview)",
        "u": "https://www.anthropic.com/project/glasswing",
        "d": "2026-04-07"
+      },
+      {
+       "t": "Anthropic: statement on the directive to suspend Fable 5 and Mythos 5",
+       "u": "https://www.anthropic.com/news/fable-mythos-access",
+       "d": "2026-06-12"
+      },
+      {
+       "t": "Anthropic: Redeploying Fable 5",
+       "u": "https://www.anthropic.com/news/redeploying-fable-5",
+       "d": "2026-06-30"
       }
      ],
      "second": "Does not match the record",
@@ -8316,7 +8339,7 @@
      "video_checked": true
     },
     {
-     "n": 3,
+     "n": 4,
      "kind": "claim",
      "quote": "which is able to break the cybersecurity of banks and hospitals and water systems, utilities",
      "rating": "Partly matches",
@@ -8333,7 +8356,7 @@
      "video_checked": true
     },
     {
-     "n": 4,
+     "n": 5,
      "kind": "promise",
      "quote": "I'm happy to co-sponsor Nathaniel's great bill",
      "rating": "Not testable yet",
@@ -8349,7 +8372,7 @@
      "agree": true
     },
     {
-     "n": 5,
+     "n": 6,
      "kind": "claim",
      "quote": "one of the things we're trying to do on our latest AI safety bills is make sure that the federal government, and specifically the president, has the ability to shut down a model when it gets dangerous",
      "rating": "Partly matches",
@@ -8371,7 +8394,7 @@
      "video_checked": true
     },
     {
-     "n": 6,
+     "n": 7,
      "kind": "claim",
      "quote": "one of the things we've tried to build into our safe AI bills and others is pre-deployment testing",
      "rating": "Matches the record",
@@ -8392,7 +8415,7 @@
      "agree": true
     },
     {
-     "n": 7,
+     "n": 8,
      "kind": "claim",
      "quote": "Like the FDA, we test the drugs long before they're available to patients",
      "rating": "Matches the record",
@@ -8431,21 +8454,25 @@
     "the free market is going to solve a lot of these problems: prediction",
     "technology always moves faster than Congress: opinion"
    ],
-   "status": "held",
+   "status": "published",
    "checked": "2026-12-18",
-   "held_reason": "All 5 statements are rated and both reviewers agree on every one, with the words confirmed on the captions of CBS's own video and of its full episode. Two sources are left to open. Statement 1 needs an official record of Rep. Beyer's earlier work on AI bills. Statement 2 needs the separate AI OVERWATCH and MATCH bills opened next to the defense bill, because its text does not use those two names.",
    "statements": [
     {
      "n": 1,
      "kind": "claim",
      "quote": "Mr. Beyer and I and a number of other individuals across both sides of the aisle have been working on artificial intelligence issues for years",
      "rating": "Matches the record",
-     "why": "Moran was an original sponsor, with members of both parties, of a January 2024 House bill on AI copies of people's voices and likenesses.",
+     "why": "Rep. Beyer introduced an AI bill in December 2023, and Moran was an original sponsor, with members of both parties, of another in January 2024. They are separate bills.",
      "sources": [
       {
        "t": "H.R. 6943 (118th Congress), No AI FRAUD Act",
        "u": "https://www.govinfo.gov/content/pkg/BILLS-118hr6943ih/html/BILLS-118hr6943ih.htm",
        "d": "2024-01-10"
+      },
+      {
+       "t": "H.R. 6881 (118th Congress), AI Foundation Model Transparency Act of 2023",
+       "u": "https://www.govinfo.gov/content/pkg/BILLS-118hr6881ih/html/BILLS-118hr6881ih.htm",
+       "d": "2023-12-22"
       }
      ],
      "second": "Matches the record",
@@ -8456,12 +8483,22 @@
      "kind": "claim",
      "quote": "what you're seeing in the NDAA this week is very important. We've got the AI OVERWATCH Act, the MATCH Act, and the Chip Security Act.",
      "rating": "Matches the record",
-     "why": "The Dec. 8, 2026 defense bill text has the Chip Security Act by name, plus sections on licenses for AI chip exports (10321) and on controls for chipmaking equipment (10323).",
+     "why": "The Dec. 8, 2026 House text of the defense bill has the Chip Security Act by name. Sections 10321 and 10323 cover the same ground as the AI OVERWATCH and MATCH bills, though the text does not use those two names.",
      "sources": [
       {
        "t": "FY2027 defense bill text (House Rules Committee)",
        "u": "https://rules.house.gov/sites/evo-subsites/republicans-rules.house.gov/files/documents/ndaa27_hr_xml.pdf",
        "d": "2026-12-08"
+      },
+      {
+       "t": "AI OVERWATCH Act, bill text (House Foreign Affairs Committee)",
+       "u": "https://foreignaffairs.house.gov/sites/evo-subsites/republicans-foreignaffairs.house.gov/files/evo-media-document/ai-overwatch.pdf",
+       "d": "2025-12-17"
+      },
+      {
+       "t": "H.R. 8170, MATCH Act (text as introduced)",
+       "u": "https://www.govinfo.gov/content/pkg/BILLS-119hr8170ih/html/BILLS-119hr8170ih.htm",
+       "d": "2026-04-02"
       }
      ],
      "second": "Matches the record",
@@ -8530,6 +8567,245 @@
      "second": "Partly matches",
      "agree": true,
      "video_checked": true
+    }
+   ]
+  },
+  {
+   "id": "heinrich-cbs-2026-12-16",
+   "official": "Martin Heinrich",
+   "role": "U.S. Senator, New Mexico",
+   "outlet": "CBS News",
+   "show": "The Takeout with Major Garrett",
+   "date": "2026-12-16",
+   "transcript_url": "https://www.cbsnews.com/video/sen-martin-heinrich-on-his-longtime-ai-concerns-permitting-reform-markwayne-mullin/",
+   "video_url": "https://www.cbsnews.com/video/sen-martin-heinrich-on-his-longtime-ai-concerns-permitting-reform-markwayne-mullin/",
+   "skipped_count": 22,
+   "skipped": [
+    "they won't be successful: prediction",
+    "they are coloring outside the lines on a regular basis: opinion",
+    "It should take four or five: opinion",
+    "we'll see some of those results later this year when the rules of the road kick in: prediction",
+    "it levels the playing field; those are going to be on an even playing field now: no set measure",
+    "it takes a couple decades to build a big power line: repeat of the 20 years statement",
+    "you're going to see things move in a matter of years; they'll now be faster to permit: prediction",
+    "I think he takes his orders from the president: opinion",
+    "he's always honest with me; I call him up, and oftentimes we can come to an agreement: private calls, not a public record",
+    "a lot of those folks work in my state: can't be measured",
+    "I couldn't get a phone call returned from Kristi Noem: private calls, not a public record",
+    "she was utterly incompetent; in my view, on the take: opinion",
+    "we'd done a lot of work together; a level of trust: can't be measured",
+    "absolutely appropriate; in my view, was murder: opinion",
+    "I think it will (a clash between federal and state government): prediction",
+    "the current healthcare system is utterly broken; time to look at a universal system: opinion",
+    "how little we got done in this last Congress: can't be measured",
+    "we want to move fast and put real regulations in place, like mandatory testing: general goal",
+    "We have geniuses at our national labs; a new model ought to go through testing: opinion",
+    "we need the same level of urgency and the same sort of international approach: general goal",
+    "we're going to be dealing with Chinese AI: prediction",
+    "a complete and utter lack of self-awareness; I suspect; should have seen this coming: opinion"
+   ],
+   "status": "published",
+   "checked": "2026-12-18",
+   "statements": [
+    {
+     "n": 1,
+     "kind": "claim",
+     "quote": "they violated the Administrative Procedures Act, and the judge has been pretty clear about that",
+     "rating": "Matches the record",
+     "why": "In a Nov. 14, 2026 order the federal judge wrote that the Park Service \"acted arbitrarily and capriciously in violation of the APA\" in closing the park for the golf course work. The order is temporary, not a final judgment.",
+     "sources": [
+      {
+       "t": "Temporary restraining order, DC Preservation League v. Department of Interior, No. 26-cv-477 (court document, copy hosted by WJLA)",
+       "u": "https://wjla.com/resources/pdf/eb6efbf5-e22f-442e-a939-b036cb1c2b56-show_temp2.pdf",
+       "d": "2026-11-14"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 2,
+     "kind": "claim",
+     "quote": "it takes 20 years to build a power line in this country",
+     "rating": "Partly matches",
+     "why": "A 2024 Energy Department review of more than 30 projects found about 10 years on average and 15 or more for some. It says one, the SunZia line in New Mexico and Arizona, will have taken nearly 20.",
+     "sources": [
+      {
+       "t": "Department of Energy: Transmission Impact Assessment",
+       "u": "https://www.energy.gov/sites/default/files/2024-10/DOE_OP_2024_Report-Transmission_Impact_Assessment.pdf",
+       "d": "2024-10"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 3,
+     "kind": "claim",
+     "quote": "you can build a natural gas pipeline in New Mexico in three years",
+     "rating": "Matches the record",
+     "why": "The Double E pipeline, which starts in Eddy County, New Mexico, applied for federal approval on July 31, 2019 and entered service on Nov. 18, 2021, apart from two meter stations.",
+     "sources": [
+      {
+       "t": "Federal Register: Double E Pipeline, notice of application",
+       "u": "https://www.govinfo.gov/content/pkg/FR-2019-08-20/html/2019-17898.htm",
+       "d": "2019-08-20"
+      },
+      {
+       "t": "FERC notice: Double E Pipeline, request for extension of time",
+       "u": "https://public-inspection.federalregister.gov/2022-22475.pdf",
+       "d": "2022-10"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 4,
+     "kind": "claim",
+     "quote": "the cheapest electrons much faster, wind, solar, and batteries",
+     "rating": "Partly matches",
+     "why": "EIA's 2026 cost estimates put onshore wind ($57 per megawatt-hour) and solar ($58) below standard gas plants ($77), but geothermal ($40) is lowest and battery storage ($153) is among the highest. Only cost is graded here.",
+     "sources": [
+      {
+       "t": "EIA: Levelized Costs of New Generation Resources, Annual Energy Outlook 2026",
+       "u": "https://www.eia.gov/outlooks/aeo/electricity_generation/pdf/LCOE_report.pdf",
+       "d": "2026-04"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 5,
+     "kind": "claim",
+     "quote": "wind, solar, and batteries, faster to build",
+     "rating": "Partly matches",
+     "why": "EIA's assumed lead times are 1 year for batteries, 2 for solar and 3 for onshore wind, against 2 to 3 for gas plants and 6 for nuclear. Batteries are fastest, but wind is not faster than gas.",
+     "sources": [
+      {
+       "t": "EIA: Assumptions to the Annual Energy Outlook 2026, Electricity Market Module (Table 3)",
+       "u": "https://www.eia.gov/outlooks/aeo/assumptions/pdf/EMM_Assumptions.pdf",
+       "d": "2026"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 6,
+     "kind": "claim",
+     "quote": "I'm an engineer",
+     "rating": "Matches the record",
+     "why": "His official biography lists a Bachelor of Science in Mechanical Engineering from the University of Missouri and early work on directed energy technology.",
+     "sources": [
+      {
+       "t": "Sen. Heinrich: official biography",
+       "u": "https://www.heinrich.senate.gov/about"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 7,
+     "kind": "claim",
+     "quote": "we dealt with those former two by having international agreements of sorts",
+     "rating": "Matches the record",
+     "why": "The Chemical Weapons Convention bans chemical weapons, and the Treaty on the Non-Proliferation of Nuclear Weapons took effect on March 5, 1970. Only the existence of the agreements is graded.",
+     "sources": [
+      {
+       "t": "Senate Executive Report 104-33: The Chemical Weapons Convention",
+       "u": "https://www.congress.gov/104/crpt/erpt33/CRPT-104erpt33.pdf",
+       "d": "1996-09-11"
+      },
+      {
+       "t": "United Nations Treaty Series: Treaty on the Non-Proliferation of Nuclear Weapons",
+       "u": "https://treaties.un.org/doc/publication/unts/volume%20729/volume-729-i-10485-english.pdf",
+       "d": "1970"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 8,
+     "kind": "claim",
+     "quote": "You have a woman 20 years his junior",
+     "rating": "No record found",
+     "why": "Nvidia's 2026 proxy statement gives Jensen Huang's age as 63, but no official record found gives an age or birth year for Alice Huang, so the gap can't be confirmed.",
+     "sources": [
+      {
+       "t": "NVIDIA 2026 proxy statement (SEC)",
+       "u": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000036/nvda-20260512.htm",
+       "d": "2026-05-12"
+      },
+      {
+       "t": "House Foreign Affairs and China committees: interview of Jensen Huang, transcript",
+       "u": "https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/12/HFAC-SCC-HUANG-TI-TRANSCRIPT_Redacted.pdf_6029.pdf",
+       "d": "2026-12-01"
+      },
+      {
+       "t": "House committee chairmen: joint letter to Jensen Huang",
+       "u": "https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/nvidia-letter-pdf.pdf",
+       "d": "2026-11-04"
+      },
+      {
+       "t": "Rep. Raskin letter to the Justice Department and FBI on Nvidia",
+       "u": "https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-12-16-raskin-to-blanche-doj-patel-fbi-re-nvidia.pdf",
+       "d": "2026-12-16"
+      }
+     ],
+     "second": "No record found",
+     "agree": true,
+     "searched": [
+      "NVIDIA's 2026 proxy statement (sec.gov)",
+      "House interview transcript of Jensen Huang, Dec. 1, 2026",
+      "House committee chairmen's joint letter, Nov. 4, 2026",
+      "Rep. Raskin's letter, Dec. 16, 2026",
+      "Senate Banking Committee letter, June 4, 2026",
+      "search of senate.gov, house.gov, justice.gov, sec.gov, fec.gov and courtlistener.com"
+     ]
+    },
+    {
+     "n": 9,
+     "kind": "claim",
+     "quote": "You have access to these chips. You have big business deals being done.",
+     "rating": "Matches the record",
+     "why": "Jensen Huang told House investigators that Megaspeed, the company Alice Huang helped run, was a customer and put its purchases at \"roughly a few billion dollars,\" his own estimate. \"Big\" is not graded, and he said sales later stopped.",
+     "sources": [
+      {
+       "t": "House Foreign Affairs and China committees: interview of Jensen Huang, transcript",
+       "u": "https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/12/HFAC-SCC-HUANG-TI-TRANSCRIPT_Redacted.pdf_6029.pdf",
+       "d": "2026-12-01"
+      },
+      {
+       "t": "House committee chairmen: joint letter to Jensen Huang",
+       "u": "https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/nvidia-letter-pdf.pdf",
+       "d": "2026-11-04"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 10,
+     "kind": "promise",
+     "quote": "over the course of the new Congress, we're going to dig deeper and deeper into that story",
+     "rating": "Not testable yet",
+     "why": "The new Congress he refers to had not begun on the day of the interview.",
+     "sources": [
+      {
+       "t": "CBS News transcript",
+       "u": "https://www.cbsnews.com/video/sen-martin-heinrich-on-his-longtime-ai-concerns-permitting-reform-markwayne-mullin/",
+       "d": "2026-12-16"
+      }
+     ],
+     "second": "Not testable yet",
+     "agree": true
     }
    ]
   }
