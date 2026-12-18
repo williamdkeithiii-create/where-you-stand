@@ -6897,6 +6897,273 @@
      "agree": true
     }
    ]
+  },
+  {
+   "id": "banks-pbs-2026-12-03",
+   "official": "Jim Banks",
+   "role": "U.S. Senator, Indiana",
+   "outlet": "PBS News",
+   "show": "PBS NewsHour",
+   "date": "2026-12-03",
+   "transcript_url": "https://www.pbs.org/newshour/show/huang-knew-chips-went-to-china-and-wants-to-sell-more-says-gop-sen-banks",
+   "video_url": "https://www.pbs.org/newshour/show/huang-knew-chips-went-to-china-and-wants-to-sell-more-says-gop-sen-banks",
+   "skipped_count": 13,
+   "skipped": [
+    "Nvidia has a long track record of being cozy with communist China: opinion",
+    "illicit relationships: opinion",
+    "Congress must pass tighter export control restrictions: opinion",
+    "I think that's very likely (that Huang misled the public): opinion",
+    "he wants to sell more chips to China: claim about motives",
+    "he lectures us about how wrong we are as policymakers: opinion",
+    "China seeks to win that race because they want to stomp out America: claim about motives",
+    "We have a chance to pass it here in the next few weeks: prediction",
+    "It's the right thing to do: opinion",
+    "Howard Lutnick refused to close loopholes: names no specific action that can be looked up",
+    "when he testifies before our committee here in the next 10 days: prediction about a scheduled hearing",
+    "I give a lot of credit to Chairman Tim Scott: opinion",
+    "Why did he defy President Trump's order on banning Blackwell chips: opinion, asked as a question"
+   ],
+   "status": "held",
+   "checked": "2026-12-17",
+   "held_reason": "12 statements are rated and the two reviewers agree on 7. They differ on statements 2, 4, 6, 8 and 10. They also differ on whether his line that Secretary Lutnick would testify within 10 days should be graded; it is skipped for now. Statements 1 and 3 (Partly matches) need their words confirmed on PBS's video. Statement 10: the Senate defense bill's text should be searched for the act. Statement 12: the Entity List and senators' letters should be searched. Statement order and the skipped list also need a read against PBS's page.",
+   "statements": [
+    {
+     "n": 1,
+     "kind": "claim",
+     "quote": "we warned you that it was a bad idea to go to China and meet with our enemy",
+     "rating": "Partly matches",
+     "why": "The July 11, 2025 letter raised concerns about the trip and asked Huang not to meet companies tied to China's military, but it did not ask him to cancel it.",
+     "sources": [
+      {
+       "t": "Senate Banking Committee: Senators Warren and Banks Probe Nvidia CEO on Upcoming Trip to People's Republic of China",
+       "u": "https://www.banking.senate.gov/newsroom/minority/senators-warren-and-banks-probe-nvidia-ceo-on-upcoming-trip-to-peoples-republic-of-china",
+       "d": "2025-07-11"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": false
+    },
+    {
+     "n": 2,
+     "kind": "claim",
+     "quote": "We now know from reports just this morning that Nvidia chips went to China and then were used to train the Iranian military",
+     "rating": "Partly matches",
+     "why": "News reports that day said Nvidia chips trained the AI of a Chinese satellite that Iran later used, not Iran's military itself; no official record was found.",
+     "sources": [
+      {
+       "t": "Transcript of the Dec. 3, 2026 Senate Banking Committee hearing (Tech Policy Press; machine-made, not official)",
+       "u": "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/",
+       "d": "2026-12-03"
+      }
+     ],
+     "second": "No record found",
+     "agree": false,
+     "searched": [
+      "Senate Banking Committee hearing transcript, Dec. 3, 2026",
+      "web search for official statements on the report"
+     ],
+     "video_checked": false
+    },
+    {
+     "n": 3,
+     "kind": "claim",
+     "quote": "Jensen Huang and Nvidia spent over $5 million last year to lobby against a bill that I introduced",
+     "rating": "Partly matches",
+     "why": "Nvidia's 2025 filings add up to about $4.97 million, just under $5 million, and cover all of its lobbying, not one bill.",
+     "sources": [
+      {
+       "t": "Nvidia lobbying filings for 2025",
+       "u": "https://lda.gov/api/v1/filings/?registrant_name=nvidia&filing_year=2025",
+       "d": "2025"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": false
+    },
+    {
+     "n": 4,
+     "kind": "claim",
+     "quote": "he knew long ago that his chips were being smuggled",
+     "rating": "No record found",
+     "why": "Huang testified that Nvidia started building detection tools in 2024 as it learned about diversion, but said he did not recall when he first learned of evidence of it.",
+     "sources": [
+      {
+       "t": "Transcribed interview of Jensen Huang, House Foreign Affairs and China Select Committees, held Dec. 1, 2026",
+       "u": "https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/12/HFAC-SCC-HUANG-TI-TRANSCRIPT_Redacted.pdf_6029.pdf",
+       "d": "2026-12"
+      },
+      {
+       "t": "Transcript of the Dec. 3, 2026 Senate Banking Committee hearing (Tech Policy Press; machine-made, not official)",
+       "u": "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/",
+       "d": "2026-12-03"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": false,
+     "searched": [
+      "Huang House interview transcript, Dec. 1, 2026",
+      "Senate Banking Committee hearing transcript, Dec. 3, 2026"
+     ],
+     "video_checked": false
+    },
+    {
+     "n": 5,
+     "kind": "claim",
+     "quote": "I pushed for chip tracking legislation.",
+     "rating": "Matches the record",
+     "why": "Banks is a cosponsor of the Chip Security Act, which Sen. Cotton introduced in May 2025.",
+     "sources": [
+      {
+       "t": "S. 1705, Chip Security Act (119th Congress)",
+       "u": "https://www.govinfo.gov/app/details/BILLS-119s1705is",
+       "d": "2025-05-08"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 6,
+     "kind": "claim",
+     "quote": "Nvidia has opposed that legislation",
+     "rating": "Matches the record",
+     "why": "Nvidia's filings show it lobbied on the Chip Security Act without stating a position; a company post in August 2025 argued against building such controls into chips.",
+     "sources": [
+      {
+       "t": "Nvidia lobbying filings for 2025",
+       "u": "https://lda.gov/api/v1/filings/?registrant_name=nvidia&filing_year=2025",
+       "d": "2025"
+      },
+      {
+       "t": "Nvidia: No Backdoors. No Kill Switches. No Spyware.",
+       "u": "https://blogs.nvidia.com/blog/no-backdoors-no-kill-switches-no-spyware",
+       "d": "2025-08-05"
+      },
+      {
+       "t": "Transcribed interview of Jensen Huang, House Foreign Affairs and China Select Committees, held Dec. 1, 2026",
+       "u": "https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/12/HFAC-SCC-HUANG-TI-TRANSCRIPT_Redacted.pdf_6029.pdf",
+       "d": "2026-12"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": false,
+     "video_checked": false
+    },
+    {
+     "n": 7,
+     "kind": "claim",
+     "quote": "my AI OVERWATCH Act that would codify President Trump's policies on banning Blackwell chips",
+     "rating": "Matches the record",
+     "why": "The May 4, 2026 release says the bill writes the President's ban on exporting the most capable AI chips into law, though it does not name Blackwell.",
+     "sources": [
+      {
+       "t": "Senate Banking Committee: Banks, Warren Introduce AI OVERWATCH Act",
+       "u": "https://www.banking.senate.gov/newsroom/minority/banks-warren-introduce-ai-overwatch-act",
+       "d": "2026-05-04"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 8,
+     "kind": "claim",
+     "quote": "Jensen Huang told us that they counted every chip, no chips were going to China.",
+     "rating": "Matches the record",
+     "why": "At the hearing Sen. Warren read back Huang's earlier remark that he had studied every deployment of Nvidia's chips and saw no evidence of diversion; the exact words were not found.",
+     "sources": [
+      {
+       "t": "Transcript of the Dec. 3, 2026 Senate Banking Committee hearing (Tech Policy Press; machine-made, not official)",
+       "u": "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/",
+       "d": "2026-12-03"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": false,
+     "video_checked": false
+    },
+    {
+     "n": 9,
+     "kind": "claim",
+     "quote": "that wasn't true, that his high-end chips were going to China",
+     "rating": "Matches the record",
+     "why": "A Dec. 8, 2025 Justice Department release reports guilty pleas over Nvidia H100 and H200 chips sent to China; only that the chips went to China is graded.",
+     "sources": [
+      {
+       "t": "Justice Department: U.S. Authorities Shut Down Major China-Linked AI Tech Smuggling Network",
+       "u": "https://www.justice.gov/opa/pr/us-authorities-shut-down-major-china-linked-ai-tech-smuggling-network",
+       "d": "2025-12-08"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 10,
+     "kind": "claim",
+     "quote": "It's in the Senate version of the defense bill, the NDAA.",
+     "rating": "Matches the record",
+     "why": "Banks's July 14, 2026 release says the act was included in the Senate defense bill; the committee's June bill was filed without a record found of the act in its text.",
+     "sources": [
+      {
+       "t": "Sen. Banks: Banks Secures AI OVERWATCH Act in Senate NDAA",
+       "u": "https://www.banks.senate.gov/news/press-releases/banks-secures-ai-overwatch-act-in-senate-ndaa/",
+       "d": "2026-07-14"
+      },
+      {
+       "t": "Senate Armed Services Committee: fiscal 2027 NDAA filing",
+       "u": "https://www.armed-services.senate.gov/press-releases/sasc-chairman-roger-wicker-and-ranking-member-jack-reed-announce-fy27-ndaa-filing",
+       "d": "2026-06-16"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": false,
+     "video_checked": false
+    },
+    {
+     "n": 11,
+     "kind": "claim",
+     "quote": "his policy has been to ban the Blackwell chips from going to China",
+     "rating": "Matches the record",
+     "why": "A Jan. 15, 2026 Commerce rule keeps chips above set performance limits under a presumption of denial for China.",
+     "sources": [
+      {
+       "t": "Commerce Department rule: Revision to License Review Policy for Advanced Computing Commodities",
+       "u": "https://www.federalregister.gov/documents/2026/01/15/2026-00789/revision-to-license-review-policy-for-advanced-computing-commodities",
+       "d": "2026-01-15"
+      },
+      {
+       "t": "Senate Banking Committee: Banks, Warren Introduce AI OVERWATCH Act",
+       "u": "https://www.banking.senate.gov/newsroom/minority/banks-warren-introduce-ai-overwatch-act",
+       "d": "2026-05-04"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 12,
+     "kind": "claim",
+     "quote": "to be placed on the entity list, and Secretary Lutnick refused to do that",
+     "rating": "No record found",
+     "why": "No official record as of the interview was found showing that Secretary Lutnick refused to put Megaspeed on the Entity List.",
+     "sources": [
+      {
+       "t": "Justice and Commerce joint statement on the Megaspeed investigation",
+       "u": "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
+       "d": "2026-11-17"
+      }
+     ],
+     "second": "No record found",
+     "agree": true,
+     "searched": [
+      "Justice and Commerce joint statement, Nov. 17, 2026",
+      "Senate Banking Committee hearing transcript, Dec. 3, 2026"
+     ]
+    }
+   ]
   }
  ],
  "roster": [
