@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:14:25Z",
+ "updated": "2026-12-18T18:07:16Z",
  "president": "donald-trump",
  "feeds": {
   "Federal Register": "ok",
@@ -250,6 +250,21 @@
     "rollins"
    ],
    "feed": "Department actions"
+  },
+  {
+   "id": "st:https://www.justice.gov/opa/pr/senegalese-businessman-pleads-guilty-bribing-foreign-government-official-lucrative-land",
+   "kind": "Statement",
+   "n": "",
+   "t": "Senegalese Businessman Pleads Guilty to Bribing Foreign Government Official for Lucrative Land Grant",
+   "u": "https://www.justice.gov/opa/pr/senegalese-businessman-pleads-guilty-bribing-foreign-government-official-lucrative-land",
+   "d": "2026-12-18T12:00:00Z",
+   "src": "Attorney General (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "blanche"
+   ],
+   "feed": "Department statements"
   },
   {
    "id": "st:https://www.justice.gov/opa/pr/virginia-man-pleads-guilty-helping-steal-kuwaiti-government-health-care-funds",
@@ -662,21 +677,6 @@
    "n": "",
    "t": "Former U.S. Marine Corps Pilot Extradited to the United States to Face Charges for Providing Defense Services to the Chinese Military",
    "u": "https://www.justice.gov/opa/pr/former-us-marine-corps-pilot-extradited-united-states-face-charges-providing-defense",
-   "d": "2026-12-17T12:00:00Z",
-   "src": "Attorney General (official site)",
-   "note": "",
-   "side": "said",
-   "who": [
-    "blanche"
-   ],
-   "feed": "Department statements"
-  },
-  {
-   "id": "st:https://www.justice.gov/opa/pr/block-inc-agrees-964m-penalty-following-anti-money-laundering-compliance-failures-resulted",
-   "kind": "Statement",
-   "n": "",
-   "t": "Block Inc. Agrees to $964M Penalty Following Anti-Money Laundering Compliance Failures That Resulted in Widespread Illicit Activity on Cash App",
-   "u": "https://www.justice.gov/opa/pr/block-inc-agrees-964m-penalty-following-anti-money-laundering-compliance-failures-resulted",
    "d": "2026-12-17T12:00:00Z",
    "src": "Attorney General (official site)",
    "note": "",
