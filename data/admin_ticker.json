@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:34:23Z",
+ "updated": "2026-12-19T05:39:16Z",
  "president": "donald-trump",
  "feeds": {
   "Federal Register": "ok",
@@ -23,6 +23,22 @@
    "side": "said",
    "who": [
     "clayton"
+   ],
+   "feed": "Department statements",
+   "lead": 2
+  },
+  {
+   "id": "st:https://news.va.gov/151731/applications-open-specialty-education-loan-repayment-program/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Applications now open: VA’s Specialty Education Loan Repayment Program (SELRP)",
+   "u": "https://news.va.gov/151731/applications-open-specialty-education-loan-repayment-program/",
+   "d": "2026-12-18T21:30:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
    ],
    "feed": "Department statements",
    "lead": 2
@@ -92,6 +108,22 @@
    "lead": 2
   },
   {
+   "id": "st:https://news.va.gov/151878/veteran-home-creativity-after-homelessness/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Navy Veteran finds home, community and creativity after homelessness",
+   "u": "https://news.va.gov/151878/veteran-home-creativity-after-homelessness/",
+   "d": "2026-12-18T15:30:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
+   ],
+   "feed": "Department statements",
+   "lead": 2
+  },
+  {
    "id": "st:https://www.war.gov/News/Releases/Release/Article/4681605/teaching-victory-the-full-report-of-americas-senior-service-college-task-force/",
    "kind": "Statement",
    "n": "",
@@ -103,6 +135,22 @@
    "side": "said",
    "who": [
     "hegseth"
+   ],
+   "feed": "Department statements",
+   "lead": 2
+  },
+  {
+   "id": "st:https://news.va.gov/151776/va-research-opioid-use-osteoporosis-hepatitis-c/",
+   "kind": "Statement",
+   "n": "",
+   "t": "VA Research Wrap Up: New findings on opioid use disorder, osteoporosis and hepatitis C",
+   "u": "https://news.va.gov/151776/va-research-opioid-use-osteoporosis-hepatitis-c/",
+   "d": "2026-12-18T14:30:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
    ],
    "feed": "Department statements",
    "lead": 2
@@ -461,6 +509,22 @@
    "lead": 2
   },
   {
+   "id": "st:https://news.va.gov/151906/acquisition-outcomes-oalc-supports-veterans/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Stronger acquisition, better outcomes: How OALC’s transformation supports Veterans",
+   "u": "https://news.va.gov/151906/acquisition-outcomes-oalc-supports-veterans/",
+   "d": "2026-12-17T21:30:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
+   ],
+   "feed": "Department statements",
+   "lead": 2
+  },
+  {
    "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-wright-brothers-day-cae2/",
    "kind": "Statement",
    "n": "",
@@ -522,6 +586,38 @@
    "lead": 2
   },
   {
+   "id": "st:https://news.va.gov/151856/genetic-testing-helps-personalize-medications/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Genetic testing helps VA personalize medications",
+   "u": "https://news.va.gov/151856/genetic-testing-helps-personalize-medications/",
+   "d": "2026-12-17T15:30:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
+   ],
+   "feed": "Department statements",
+   "lead": 2
+  },
+  {
+   "id": "st:https://news.va.gov/151746/brothers-unite-for-emergency-preparedness/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Different paths, shared purpose: Brothers unite for emergency preparedness",
+   "u": "https://news.va.gov/151746/brothers-unite-for-emergency-preparedness/",
+   "d": "2026-12-17T14:30:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
+   ],
+   "feed": "Department statements",
+   "lead": 2
+  },
+  {
    "id": "st:https://www.hhs.gov/press-room/hhs-ocr-settles-ransomware-investigation-of-central-kentucky-radiology-pllc.html",
    "kind": "Statement",
    "n": "",
@@ -533,6 +629,22 @@
    "side": "said",
    "who": [
     "kennedy"
+   ],
+   "feed": "Department statements",
+   "lead": 2
+  },
+  {
+   "id": "st:https://news.va.gov/151927/remembering-the-wereth-11-whose-sacrifice-was-nearly-lost-to-history/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Remembering the Wereth 11, whose sacrifice was nearly lost to history",
+   "u": "https://news.va.gov/151927/remembering-the-wereth-11-whose-sacrifice-was-nearly-lost-to-history/",
+   "d": "2026-12-17T13:30:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
    ],
    "feed": "Department statements",
    "lead": 2
@@ -887,6 +999,22 @@
    ]
   },
   {
+   "id": "st:https://news.va.gov/151777/va-completes-major-data-upgrade-federal-ehr/",
+   "kind": "Statement",
+   "n": "",
+   "t": "VA completes major health data upgrade to Federal EHR",
+   "u": "https://news.va.gov/151777/va-completes-major-data-upgrade-federal-ehr/",
+   "d": "2026-12-16T21:30:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
+   ],
+   "feed": "Department statements",
+   "lead": 2
+  },
+  {
    "id": "st:https://www.hhs.gov/press-room/usha-vance-kathryn-burgum-strong-families-healthy-futures-addiction-prevention.html",
    "kind": "Statement",
    "n": "",
@@ -919,6 +1047,22 @@
    "lead": 2
   },
   {
+   "id": "st:https://news.va.gov/151845/veterans-health-hackathon-problems-to-solutions/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Veterans Health Hackathon turns problems into solutions",
+   "u": "https://news.va.gov/151845/veterans-health-hackathon-problems-to-solutions/",
+   "d": "2026-12-16T15:30:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
+   ],
+   "feed": "Department statements",
+   "lead": 2
+  },
+  {
    "id": "st:https://www.war.gov/News/Releases/Release/Article/4679776/joint-statement-between-secretary-of-war-pete-hegseth-and-republic-of-korea-min/",
    "kind": "Statement",
    "n": "",
@@ -930,6 +1074,22 @@
    "side": "said",
    "who": [
     "hegseth"
+   ],
+   "feed": "Department statements",
+   "lead": 2
+  },
+  {
+   "id": "st:https://news.va.gov/151756/beyond-broken-recognizing-patterns-we-carry/",
+   "kind": "Statement",
+   "n": "",
+   "t": "I couldn’t heal what I couldn’t yet see: Recognizing the patterns we carry",
+   "u": "https://news.va.gov/151756/beyond-broken-recognizing-patterns-we-carry/",
+   "d": "2026-12-16T14:30:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
    ],
    "feed": "Department statements",
    "lead": 2
@@ -1121,6 +1281,22 @@
    "lead": 3
   },
   {
+   "id": "st:https://news.va.gov/151727/nurse-noah-clamans-exemplify-va-care/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Nurse Noah Claman’s humility, hope and humor exemplify VA care",
+   "u": "https://news.va.gov/151727/nurse-noah-clamans-exemplify-va-care/",
+   "d": "2026-12-15T21:30:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
+   ],
+   "feed": "Department statements",
+   "lead": 2
+  },
+  {
    "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-bill-of-rights-day/",
    "kind": "Statement",
    "n": "",
@@ -1161,6 +1337,22 @@
    "feed": "White House actions",
    "lead": 1,
    "side": "done"
+  },
+  {
+   "id": "st:https://news.va.gov/151828/va-hiring-pathway-reunites-veteran-psychologist/",
+   "kind": "Statement",
+   "n": "",
+   "t": "VA hiring pathway reunites Veteran with trusted psychologist",
+   "u": "https://news.va.gov/151828/va-hiring-pathway-reunites-veteran-psychologist/",
+   "d": "2026-12-15T19:30:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
+   ],
+   "feed": "Department statements",
+   "lead": 2
   },
   {
    "id": "st:https://www.war.gov/News/Releases/Release/Article/4678371/department-of-war-releases-new-mypay-mobile-app-for-all-military-retirees-annui/",
@@ -3321,186 +3513,6 @@
    ],
    "feed": "Department actions",
    "lead": 3
-  },
-  {
-   "id": "fra:2026-24768",
-   "kind": "Final rule",
-   "n": "",
-   "t": "Update to Notification of Travel Authorization Validity Period Changes Under the Visa Waiver Program",
-   "u": "https://www.federalregister.gov/documents/2026/12/07/2026-24768/update-to-notification-of-travel-authorization-validity-period-changes-under-the-visa-waiver-program",
-   "d": "2026-12-07T12:00:00Z",
-   "src": "Federal Register",
-   "note": "",
-   "side": "done",
-   "who": [
-    "mullin"
-   ],
-   "feed": "Department actions",
-   "lead": 3
-  },
-  {
-   "id": "fra:2026-24738",
-   "kind": "Final rule",
-   "n": "",
-   "t": "Establishment of the Conneaut Creek Viticultural Area",
-   "u": "https://www.federalregister.gov/documents/2026/12/07/2026-24738/establishment-of-the-conneaut-creek-viticultural-area",
-   "d": "2026-12-07T12:00:00Z",
-   "src": "Federal Register",
-   "note": "",
-   "side": "done",
-   "who": [
-    "bessent"
-   ],
-   "feed": "Department actions",
-   "lead": 3
-  },
-  {
-   "id": "fra:2026-24737",
-   "kind": "Final rule",
-   "n": "",
-   "t": "Renaming of the Mendocino Ridge Viticultural Area",
-   "u": "https://www.federalregister.gov/documents/2026/12/07/2026-24737/renaming-of-the-mendocino-ridge-viticultural-area",
-   "d": "2026-12-07T12:00:00Z",
-   "src": "Federal Register",
-   "note": "",
-   "side": "done",
-   "who": [
-    "bessent"
-   ],
-   "feed": "Department actions",
-   "lead": 3
-  },
-  {
-   "id": "fra:2026-24735",
-   "kind": "Final rule",
-   "n": "",
-   "t": "Safety Zone; Downed Aircraft, San Juan Harbor; San Juan, PR",
-   "u": "https://www.federalregister.gov/documents/2026/12/07/2026-24735/safety-zone-downed-aircraft-san-juan-harbor-san-juan-pr",
-   "d": "2026-12-07T12:00:00Z",
-   "src": "Federal Register",
-   "note": "",
-   "side": "done",
-   "who": [
-    "mullin"
-   ],
-   "feed": "Department actions",
-   "lead": 3
-  },
-  {
-   "id": "fra:2026-24733",
-   "kind": "Final rule",
-   "n": "",
-   "t": "2026 Quarterly Listings; Third Quarter; Safety Zones, Security Zones, and Special Local Regulations",
-   "u": "https://www.federalregister.gov/documents/2026/12/07/2026-24733/2026-quarterly-listings-third-quarter-safety-zones-security-zones-and-special-local-regulations",
-   "d": "2026-12-07T12:00:00Z",
-   "src": "Federal Register",
-   "note": "",
-   "side": "done",
-   "who": [
-    "mullin"
-   ],
-   "feed": "Department actions",
-   "lead": 3
-  },
-  {
-   "id": "fra:2026-24732",
-   "kind": "Final rule",
-   "n": "",
-   "t": "Establishment of Class E Airspace Over Lexington, VA",
-   "u": "https://www.federalregister.gov/documents/2026/12/07/2026-24732/establishment-of-class-e-airspace-over-lexington-va",
-   "d": "2026-12-07T12:00:00Z",
-   "src": "Federal Register",
-   "note": "",
-   "side": "done",
-   "who": [
-    "duffy"
-   ],
-   "feed": "Department actions",
-   "lead": 3
-  },
-  {
-   "id": "fra:2026-24731",
-   "kind": "Final rule",
-   "n": "",
-   "t": "Kentucky; Approval of State Plans for Designated Facilities and Pollutants; Control of Emissions From Existing Municipal Solid Waste Landfills",
-   "u": "https://www.federalregister.gov/documents/2026/12/07/2026-24731/kentucky-approval-of-state-plans-for-designated-facilities-and-pollutants-control-of-emissions-from",
-   "d": "2026-12-07T12:00:00Z",
-   "src": "Federal Register",
-   "note": "",
-   "side": "done",
-   "who": [
-    "zeldin"
-   ],
-   "feed": "Department actions",
-   "lead": 3
-  },
-  {
-   "id": "fra:2026-24726",
-   "kind": "Proposed rule",
-   "n": "",
-   "t": "Certain Existing Chemicals; Request To Submit Unpublished Health and Safety Data Under the Toxic Substances Control ACT (TSCA); Revision to Regulation",
-   "u": "https://www.federalregister.gov/documents/2026/12/07/2026-24726/certain-existing-chemicals-request-to-submit-unpublished-health-and-safety-data-under-the-toxic",
-   "d": "2026-12-07T12:00:00Z",
-   "src": "Federal Register",
-   "note": "",
-   "side": "done",
-   "who": [
-    "zeldin"
-   ],
-   "feed": "Department actions",
-   "lead": 3
-  },
-  {
-   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-hanukkah-4304/",
-   "kind": "Statement",
-   "n": "",
-   "t": "Presidential Message on Hanukkah",
-   "u": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-hanukkah-4304/",
-   "side": "said",
-   "d": "2026-12-04T20:00:00Z",
-   "src": "The White House",
-   "note": "",
-   "feed": "Bills, summits and agreements",
-   "lead": 2
-  },
-  {
-   "id": "fr:2026-25042",
-   "kind": "Executive order",
-   "n": "14440",
-   "t": "Renaming Geographic Features in the State of California To Preserve the Legacy of American Icon John Wayne",
-   "u": "https://www.federalregister.gov/documents/2026/12/09/2026-25042/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john",
-   "d": "2026-12-04T12:00:00Z",
-   "src": "Federal Register",
-   "note": "Published 2026-12-09",
-   "feed": "Federal Register",
-   "lead": 1,
-   "side": "done"
-  },
-  {
-   "id": "fr:2026-25041",
-   "kind": "Proclamation",
-   "n": "11085",
-   "t": "National Pearl Harbor Remembrance Day, 2026",
-   "u": "https://www.federalregister.gov/documents/2026/12/09/2026-25041/national-pearl-harbor-remembrance-day-2026",
-   "d": "2026-12-04T12:00:00Z",
-   "src": "Federal Register",
-   "note": "Published 2026-12-09",
-   "feed": "Federal Register",
-   "lead": 1,
-   "side": "done"
-  },
-  {
-   "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-national-impaired-driving-prevention-month-dd44/",
-   "kind": "Statement",
-   "n": "",
-   "t": "Presidential Message on National Impaired Driving Prevention Month",
-   "u": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-national-impaired-driving-prevention-month-dd44/",
-   "side": "said",
-   "d": "2026-12-03T22:45:13Z",
-   "src": "The White House",
-   "note": "",
-   "feed": "Bills, summits and agreements",
-   "lead": 2
   }
  ],
  "events": [
