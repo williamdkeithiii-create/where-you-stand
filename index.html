@@ -750,7 +750,7 @@ path.cd.sel{stroke:var(--you);stroke-width:1.6}
 .rv{margin:0 0 16px;display:grid;gap:8px}.rv h3{margin:4px 2px 2px;font-size:18px;font-weight:900;color:#14181f}
 .rv-row{font:inherit;display:block;width:100%;text-align:left;padding:12px 14px;border:1px solid #e6e2d8;border-radius:14px;background:#fff;color:#14181f;cursor:pointer}
 .rv-row>span{display:block}.rv-top{font-size:12.5px;color:#5b6472}.rv .rv-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 10px}.rv-top b{color:#17714f;font-size:13.5px}.rv-top b.no{color:#a92c2c}
-.rv-t{font-size:15px;font-weight:700;line-height:1.35;margin:3px 0}.rv-k{font-size:12.5px;color:#5b6472}
+.rv-t{font-size:15px;font-weight:700;line-height:1.35;margin:3px 0}.rv-w{margin:0 0 8px}.rv-w .rv-row{margin:0}.rv-l{margin:4px 4px 0;font-size:12.5px;line-height:1.5}.rv-l a{font-weight:700;color:#17714f}.rv-def{font-size:12px;line-height:1.45;color:#5b6472;margin:6px 2px 4px}.rv-st{font-style:normal;font-size:10.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;border:1px solid currentColor;border-radius:999px;padding:0 6px;margin-right:4px}.rv-st.now{background:#17714f;color:#fff;border-color:#17714f}.rv.dark .rv-l a{color:#2ee6a6}.rv.dark .rv-def{color:#b4bccb}.rv.dark .rv-st.now{background:#2ee6a6;color:#06231a;border-color:#2ee6a6}.rv-k{font-size:12.5px;color:#5b6472}
 .rv-me{font-style:normal;font-weight:800;margin-left:8px}.rv-me.y{color:#1d4fae}.rv-me.n{color:#a92c2c}.rv-me.miss{color:#8a4f06}
 .rv-all{font:inherit;font-size:14px;font-weight:800;min-height:44px;border:0;background:none;color:#1c6b4f;cursor:pointer}
 .rv.dark{max-width:640px;margin:18px auto 8px}.rv.dark h3{color:#f2f4f8}.rv.dark .rv-all{color:#2ee6a6}.rv.dark .rv-row{background:rgba(255,255,255,.06);border-color:#2b3548;color:#f2f4f8}.rv.dark .rv-row[aria-current=true]{border-color:#f5c542}
@@ -2739,9 +2739,25 @@ const voteName=r=>!r?'':/^PN/.test(r.bill||'')?'Nomination':(r.bill||short(r.q,2
 /* Recent votes: the newest votes of every kind, procedural ones too, in plain words (Will, Dec 18, 2026) */
 function voteKind(r){ const q=r.q||''; return isVeto(r)?'Veto override':/cloture/i.test(q)?'Vote to end debate':/^on the nomination/i.test(q)?'Confirmation':/previous question/i.test(q)?'Vote to move ahead':/recommit/i.test(q)?'Motion to send back':/amendment/i.test(q)&&!/concur/i.test(q)?'Amendment':/pass|concur|conference report/i.test(q)?'Final passage':/resolution|rules and agree/i.test(q)?'Resolution':/motion to proceed/i.test(q)?'Vote to start debate':short(q,40)||'Vote'; }
 function voteRes(r){ const x=(r.res||'').replace(/\s*\(.*$/,''); return isVeto(r)?(vetoWon(r)?'Override passed':'Failed'):/reject|fail|not (agreed|passed|confirmed|invoked)|defeated|sustained/i.test(x)?'Failed':/confirmed/i.test(x)?'Confirmed':/pass/i.test(x)?'Passed':/agreed|invoked/i.test(x)?'Agreed to':short(x,24); }
+/* Vote status and official links (Will, Dec 19, 2026): every vote says whether it is past or today, with a plain
+   definition, and links to the official roll call (clerk.house.gov or senate.gov) and the bill on congress.gov.
+   Wording checked by the Current Hue Writer. Upcoming votes are not shown yet. */
+const etToday=()=>{ try{ return new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York'}).format(new Date()); }catch(e){ return new Date().toISOString().slice(0,10); } };
+const voteWhen=r=>String(r.date||'').slice(0,10)===etToday()?'Today':'Past';
+function congN(d){ const y=+String(d||'').slice(0,4), m=String(d||'').slice(5,10); if(!y) return 0; return Math.floor((y-(y%2===1&&m<'01-03'?1:0)-1789)/2)+1; }
+function billLink(r){ const raw=(r.bill||''), b=raw.toUpperCase().replace(/[.\s]+/g,''), n=congN(r.date); if(!n) return null; const c='https://www.congress.gov/';
+  let m=/^PN(\d+)/.exec(b); if(m) return {u:c+'nomination/'+n+'th-congress/'+m[1],t:'The nomination on congress.gov'};
+  m=/^([HS])AMDT(\d+)/.exec(b); if(m) return {u:c+'amendment/'+n+'th-congress/'+(m[1]==='H'?'house':'senate')+'-amendment/'+m[2],t:'The amendment on congress.gov'};
+  const T=[['HJRES','house-joint-resolution'],['SJRES','senate-joint-resolution'],['HCONRES','house-concurrent-resolution'],['SCONRES','senate-concurrent-resolution'],['HRES','house-resolution'],['SRES','senate-resolution'],['HR','house-bill'],['S','senate-bill']];
+  for(const [k,v] of T){ m=new RegExp('^'+k+'(\\d+)$').exec(b); if(m) return {u:c+'bill/'+n+'th-congress/'+v+'/'+m[1],t:/resolution/.test(v)?'The resolution on congress.gov':'The bill on congress.gov'}; }
+  return null; }
+function recLinks(r){ const L=[]; if(/^https:\/\/(clerk\.house\.gov|www\.senate\.gov)\//.test(r.url||'')) L.push(`<a href="${esc(r.url)}" target="_blank" rel="noopener">Official record (${r.ch==='H'?'clerk.house.gov':'senate.gov'}) ↗</a>`);
+  const b=billLink(r); if(b) L.push(`<a href="${esc(b.u)}" target="_blank" rel="noopener">${esc(b.t)} ↗</a>`); return L.join(' · '); }
+const VOTE_DEF='Past: the vote is over and the result is on the official record. Today: the vote was held today and the result is on the official record. More votes may follow today. Upcoming votes are not shown yet.';
 const whenKey=r=>{ const m=/(\d+):(\d+)\s*([AP])/i.exec(r.time||''); return (r.date||'')+' '+(m?String((+m[1]%12+(m[3].toUpperCase()==='P'?12:0))*60+ +m[2]).padStart(4,'0'):'0000')+' '+String(r.roll).padStart(4,'0'); };
 function recentHTML(L){ return '<h3>Recent votes</h3>'+L.map(r=>{ let t=(r.title||'').replace(/^(PN[\d-]+|[HS]\.[A-Za-z. ]*\d+);\s*/,''); if(/^(A bill|An act|To )/i.test(t)){ const y=[...RL.H,...RL.S].find(z=>z.bill===r.bill&&z.title&&z.title!==z.bill&&!/^(A bill|An act|To |[HS]\.)/i.test(z.title)); if(y) t=y.title; } const b=/^PN/.test(r.bill||'')?'':r.bill||'', x=voteRes(r), me=mineIn(r.ch).map(o=>{ const v=VB[vmOf(r)[o.key]]; return v?`<i class="rv-me ${v[0]}">${esc(o.name.split(' ').pop())}: ${v[1]}</i>`:''; }).join('');
-  return `<button type="button" class="rv-row" data-rv="${esc(r.id)}"><span class="rv-top">${r.ch==='H'?'House':'Senate'} · ${esc(dtS(r.date))}${r.time?' · '+esc(r.time):''} ET<b class="${x==='Failed'?'no':''}">${esc(x)} ${(r.tot||{}).Y}–${(r.tot||{}).N}</b></span><span class="rv-t">${esc((b&&t!==b?b+' · ':'')+short(t||r.q,110))}</span><span class="rv-k">${esc(voteKind(r))}${me?' '+me:''}</span></button>`; }).join(''); }
+  const vw=voteWhen(r), lk=recLinks(r);
+  return `<div class="rv-w"><button type="button" class="rv-row" data-rv="${esc(r.id)}"><span class="rv-top"><span><i class="rv-st ${vw==='Today'?'now':''}">${vw}</i> ${r.ch==='H'?'House':'Senate'} · ${esc(dtS(r.date))}${r.time?' · '+esc(r.time):''} ET</span><b class="${x==='Failed'?'no':''}">${esc(x)} ${(r.tot||{}).Y}–${(r.tot||{}).N}</b></span><span class="rv-t">${esc((b&&t!==b?b+' · ':'')+short(t||r.q,110))}</span><span class="rv-k">${esc(voteKind(r))}${me?' '+me:''}</span></button>${lk?`<p class="rv-l">${lk}</p>`:''}</div>`; }).join('')+`<p class="rv-def">${esc(VOTE_DEF)}</p>`; }
 function openRoll(id){ const r=[...RL.H,...RL.S].find(x=>x.id===id); if(!r) return; const b=sec.querySelector('[data-mch="'+r.ch+'"]'); if(b&&st.ch!==r.ch) b.click(); st.ch=r.ch; st.sel=null; st.roll=r===leadRoll(r.ch)?'latest':id; draw();
   const m=document.getElementById('cgMTitle'); if(m) m.scrollIntoView({behavior:RM?'auto':'smooth',block:'center'}); }
 /* your reps in this chamber: the House member for your district, the senators for your state */
@@ -3130,7 +3146,8 @@ function head(){ const h=$('cgHead'); $('cgMain').classList.toggle('cg-fut',!!st
     const T=r.tot||{}, all=(T.Y||0)+(T.N||0)+(T.P||0)+(T.V||0)||1, isLatest=r===RL[st.ch][0], title=r.title||'';
     const bars=[['Y',VC.Y],['N',VC.N],['P',VC.P],['V','var(--dim)']].map(([k,c])=>T[k]?`<i data-w="${(100*T[k]/all).toFixed(2)}%" style="width:0;background:${c}"></i>`:'').join('');
     let T2=T; if(anyFilter()){ const vm=vmOf(r); T2={Y:0,N:0,P:0,V:0}; ms.forEach(o=>{ const v=vm[o.key]; if(v==='Y')T2.Y++; else if(v==='N')T2.N++; else if(v==='P')T2.P++; else if(v==='NV')T2.V++; }); }
-    h.innerHTML=`<div class="k">${isLatest?'Latest ':''}${who} vote · ${esc(dt(r.date))}${/^https:\/\//.test(r.url||'')?` · <a href="${esc(r.url)}" target="_blank" rel="noopener">Official record ↗</a>`:''}</div>
+    const lk=recLinks(r), vw=voteWhen(r);
+    h.innerHTML=`<div class="k"><i class="rv-st ${vw==='Today'?'now':''}" title="${esc(VOTE_DEF)}">${vw}</i> ${isLatest?'Latest ':''}${who} vote · ${esc(dt(r.date))}${lk?' · '+lk:''}</div>
       <div class="t">${esc(r.bill||r.q)}${title?' · '+esc(short(title,90)):''}</div>
       <div class="cg-res">${esc(short(r.q,60))} · <b>${esc(r.res)}</b></div>
       <div class="cg-bar">${bars}</div>
@@ -4806,7 +4823,8 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
   css.textContent+='#wysAdmin[hidden]{display:none!important}#wysAdminBar{box-sizing:border-box;max-width:var(--wh-w,1100px);margin:8px auto 12px}'
     +'#wysAdminBar{position:sticky;top:0;z-index:850;background:var(--bg,#f4f2ec);box-shadow:0 6px 14px rgba(20,24,31,.08);border-radius:0 0 14px 14px}'
     +'#wysAdminBar .ab-ctl{display:flex;gap:6px;align-items:center;padding:6px 12px 0;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}.ab-ctl::-webkit-scrollbar{display:none}.ab-ctl>*,#abEv>*{flex:none;white-space:nowrap}#abEv{display:flex;gap:6px;flex:none}#wysAdminBar .ab-f,#wysAdminBar .ab-p{font:inherit;font-size:12.5px;font-weight:800;min-height:32px;padding:4px 12px;border-radius:999px;border:1px solid var(--line2,#d9d4c8);background:transparent;color:var(--ink);cursor:pointer}#wysAdminBar .ab-f[aria-pressed=true]{background:var(--accent,#2fe0a0);color:#0b0f17;border-color:var(--accent,#2fe0a0)}#wysAdminBar .ab-p{margin-left:auto;min-width:40px}'
-    +'#wysAdminBar .cg-tm.ab-held .cg-tr2,#wysAdminBar .cg-tm:has(.ab-i:focus-visible) .cg-tr2{animation-play-state:paused}@media (hover:hover) and (pointer:fine){#wysAdminBar .cg-tm:hover .cg-tr2{animation-play-state:paused}}#wysAdminBar .ab-i.ab-rep{border-color:currentColor}#wysAdminBar .cg-tm.ab-held{overflow-x:auto;-webkit-overflow-scrolling:touch}'
+    +'@media (prefers-reduced-motion:reduce){#wysAdminBar .cg-tm.ab-play .cg-tr2{animation-name:cgMarq!important;animation-duration:var(--abd,300s)!important;animation-timing-function:linear!important;animation-iteration-count:infinite!important;animation-play-state:running!important}#wysAdminBar .cg-tm.ab-play.ab-held .cg-tr2{animation-play-state:paused!important}}'
+    +'#wysAdminBar .cg-tr2{animation-play-state:running}#wysAdminBar .cg-tm.ab-held .cg-tr2,#wysAdminBar .cg-tm:has(.ab-i:focus-visible) .cg-tr2{animation-play-state:paused}@media (hover:hover) and (pointer:fine){#wysAdminBar .cg-tm:hover .cg-tr2{animation-play-state:paused}}#wysAdminBar .ab-i.ab-rep{border-color:currentColor}#wysAdminBar .cg-tm.ab-held{overflow-x:auto;-webkit-overflow-scrolling:touch}'
     +'#wysAdminBar .ab-s{font-style:normal;font-size:10.5px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;border-radius:4px;padding:1px 5px;align-self:center;background:var(--line2);color:var(--ink)}#wysAdminBar .ab-s.said{background:transparent;border:1px dashed var(--muted);color:var(--muted)}'
    +'#wysAdminBar .ab-v.mt{background:transparent;color:var(--accent);border:1px solid var(--accent)}#wysAdminBar .ab-fo,#wysAdminBar .ab-al button{font:inherit;font-size:12.5px;font-weight:700;border-radius:999px;padding:4px 10px;border:1px solid var(--accent);background:transparent;color:var(--accent);cursor:pointer}#wysAdminBar .ab-fo[aria-pressed=true]{background:var(--accent);color:var(--accent-ink,#06231A)}'
    +'#wysAdminBar .ab-bell b{display:inline-block;min-width:16px;margin-left:4px;border-radius:999px;background:var(--you,#F5C542);color:#1b1400;font-size:11px;padding:0 4px}#wysAdminBar .ab-ev{border-color:var(--you,#F5C542)!important;color:var(--you,#F5C542)!important}.ab-lock{border:1px dashed var(--line2,#2a3340);border-radius:12px;padding:12px}.ab-try{font:inherit;font-size:13px;font-weight:800;border:0;border-radius:999px;background:var(--accent);color:var(--accent-ink,#06140e);padding:8px 16px;cursor:pointer}.ab-leave{font:inherit;font-size:12px;border:0;background:transparent;color:var(--muted);text-decoration:underline;cursor:pointer;padding:0}.ab-hs{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}.ab-hs input,.ab-hs select{font:inherit;font-size:14px;min-height:36px;border-radius:10px;border:1px solid var(--line2,#2a3340);background:var(--bg);color:var(--ink);padding:4px 10px}.ab-hs input{flex:1 1 180px}.ab-hl{list-style:none;padding:0;margin:6px 0}.ab-hl li{padding:8px 0;border-top:1px solid var(--line,#1c232d);overflow-wrap:anywhere}.ab-hr{font-size:12px;font-weight:800}.ab-iss{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}#wysAdminBar .ab-al ul{margin:6px 0;padding-left:18px}#wysAdminBar .ab-al li{margin:3px 0}'
@@ -4848,6 +4866,7 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
   if(window.ResizeObserver) new ResizeObserver(padTop).observe(bar); setTimeout(padTop,0); window.addEventListener('resize',padTop);
   function toggle(){ var open=sec.hidden; sec.hidden=!open; bar.querySelector('.ab-top').setAttribute('aria-expanded',String(open)); bar.querySelector('.ab-more').textContent=open?'Close':'Details'; }
   var ABF='all', ABP=false, ABL=[], ABSEL=-1;
+  var ABRM=false, ABRMS=false; /* Reduce Motion on the device: the ticker waits still with a Play button; a press on Play starts it. */
   var ABT=false; /* Will, Dec 15: the ticker keeps moving. It holds only while paused by the button, while a card is open, or under a finger. */
   function syncHold(){ var tm=document.getElementById('abTm'); if(tm) tm.classList.toggle('ab-held',!!(ABP||ABSEL!==-1||ABT)); }
   function setPause(v){ ABP=v; var pb=document.getElementById('abPause'); pb.setAttribute('aria-pressed',String(v)); pb.textContent=v?'▶':'❚❚'; pb.setAttribute('aria-label',v?'Play ticker':'Pause ticker'); syncHold(); }
@@ -4859,7 +4878,7 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
     c.hidden=false; }
   bar.addEventListener('click',function(ev){ var t=ev.target.closest?ev.target:null; if(!t) return;
     var f=t.closest('[data-abf]'); if(f){ ABF=f.dataset.abf; [].forEach.call(bar.querySelectorAll('[data-abf]'),function(x){ x.setAttribute('aria-pressed',String(x===f)); }); ABSEL=-1; document.getElementById('abCard').hidden=true; setPause(false); barRender(); return; }
-    if(t.closest('#abPause')){ setPause(!ABP); return; }
+    if(t.closest('#abPause')){ if(ABRMS){ ABRM=true; ABP=true; barRender(); setPause(false); return; } setPause(!ABP); return; }
     var fo=t.closest('.ab-fo'); if(fo){ var F=follows(), k=fo.dataset.fo; if(F[k]) delete F[k]; else F[k]=Date.now(); saveFollows(F); fo.setAttribute('aria-pressed',String(!!F[k])); fo.textContent=(F[k]?'Following ':'Follow ')+fo.textContent.replace(/^(Following|Follow) /,''); alerts(); return; }
     if(t.closest('#abBell')){ if(ABSEL===-2){ ABSEL=-1; document.getElementById('abCard').hidden=true; return; } showAlerts(); return; }
     if(t.closest('#abPush')){ var pb2=t.closest('#abPush'); if(window.Notification) Notification.requestPermission().then(function(p){ pb2.textContent=p==='granted'?'Phone alerts on':'Phone alerts are blocked in this browser'; }); return; }
@@ -4950,12 +4969,13 @@ var VT={ok:'✓ Verified',mt:'Matched: 2 sources',chk:'Being checked',no:'Not ch
     var EV=ABF.indexOf('ev:')===0?ALL.filter(function(x){ return x.ev.indexOf(ABF.slice(3))>=0; }):null;
     var L=EV?EV:ABF==='Graded'?G.concat(CB):ABF==='cab'?CB.concat(ALL.filter(function(x){return x.who.length;}).slice(0,30)):ABF==='said'?SD:ABF==='act'?AC:repTick().concat(newsNow(ALL),G.slice(0,15),CB.slice(0,8)); ABL=L; ABSEL=-1;
     evChips(); alerts();
-    var still=(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)||L.length<2;
+    var rmo=!!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches), still=(rmo&&!ABRM)||L.length<2; ABRMS=rmo&&!ABRM;
+    try{ var pbt=document.getElementById('abPause'); if(pbt&&ABRMS){ pbt.textContent='▶'; pbt.setAttribute('aria-label','Play ticker'); pbt.setAttribute('aria-pressed','true'); } }catch(_){}
     if(!L.length){ run.innerHTML='<span class="note" style="padding:8px">'+(ABF==='Graded'?'No interview grades yet.':'Nothing yet.')+'</span>'; tm.classList.add('still'); return; }
     function it(i,k,d){ return '<button type="button" class="ab-i'+(i.rep?' ab-rep':'')+(d?' ab-dup" aria-hidden="true" tabindex="-1"':'"')+' data-k="'+k+'">'+(i.side?'<i class="ab-s '+i.side+'">'+(i.side==='said'?'Said':'Done')+'</i>':'')+'<b>'+e(i.kind)+'</b>'+(i.g?'<i class="ab-ig" style="background:'+gc(i.g)+'" title="Said vs. Done grade">'+e(i.g)+'</i>':i.gl?'<i class="ab-ig ab-gl">'+e(i.gl)+'</i>':'')+(i.v?'<i class="ab-v '+i.v+'">'+e(VT[i.v])+'</i>':'')+'<span>'+e(i.t)+'</span><em>'+e((i.kind==='Cabinet'&&i.d?'Checked ':i.kind==='Graded'&&i.d?'Interview ':'')+when(i.d))+'</em></button>'; }
     ABVX=VX;
     run.innerHTML=L.map(function(i,k){ return it(i,k,0); }).join('')+(still?'':L.map(function(i,k){ return it(i,k,1); }).join(''));
-    run.style.animationDuration=Math.max(40,L.length*8)+'s'; tm.classList.toggle('still',still);
+    run.style.animationDuration=Math.max(40,L.length*8)+'s'; run.style.setProperty('--abd',Math.max(40,L.length*8)+'s'); tm.classList.toggle('still',still); tm.classList.toggle('ab-play',rmo&&ABRM&&!still);
   }
   var box=document.getElementById('adBox');
   function e(s){ return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }

@@ -57,12 +57,18 @@ jobs:
       - name: Ticker keeps moving, every item opens a grade, picked reps paid
         if: always()
         run: PW=/tmp/pw/node_modules/playwright node scripts/test_ticker_motion.js
+      - name: Votes say Past or Today and link to the official record
+        if: always()
+        run: PW=/tmp/pw/node_modules/playwright node scripts/test_vote_status.js
       - name: Live site check (public sees no section; tester link turns it on)
         if: always()
         run: PW=/tmp/pw/node_modules/playwright node scripts/check_live_admin.js
       - name: Live site - reps' posts are paid
         if: always()
         run: BASE=https://whereyoustand.app/ PW=/tmp/pw/node_modules/playwright node scripts/test_paywall_posts.js
+      - name: Live site - votes say Past or Today and link to the official record
+        if: always()
+        run: BASE=https://whereyoustand.app/ PW=/tmp/pw/node_modules/playwright node scripts/test_vote_status.js
       - name: Live site - ticker keeps moving
         if: always()
         run: BASE=https://whereyoustand.app/ PW=/tmp/pw/node_modules/playwright node scripts/test_ticker_motion.js
