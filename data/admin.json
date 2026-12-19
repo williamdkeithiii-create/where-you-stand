@@ -9247,6 +9247,278 @@
      "agree": true
     }
    ]
+  },
+  {
+   "id": "morrisey-cbs-2026-12-11",
+   "official": "Patrick Morrisey",
+   "role": "Governor, West Virginia",
+   "outlet": "CBS News",
+   "show": "The Takeout with Major Garrett",
+   "date": "2026-12-11",
+   "transcript_url": "https://www.cbsnews.com/video/121126-the-takeout-with-major-garrett/",
+   "video_url": "https://www.cbsnews.com/video/121126-the-takeout-with-major-garrett/",
+   "skipped_count": 17,
+   "skipped": [
+    "very disappointed; troubling; very attractive site: opinion",
+    "there's going to be a pause in the operations: repeat of the host's statement, covered by the statement on the pause",
+    "We're hopeful it's that: hope",
+    "we're having a lot of conversations: can't be measured",
+    "we're going to try to make sure that they're successful: general goal",
+    "deep community engagement: can't be measured",
+    "will be done differently; will lead to better community reaction: prediction",
+    "they were a little bit concerned: private conversation with no public record",
+    "That's part of the reason we stepped up: cause",
+    "we're going to keep monitoring it: general goal",
+    "we have a good relationship with the food banks: opinion",
+    "we want to get the word out and get them the help that they need: general goal",
+    "you have a lot of West Virginians that cross the border every single day: \"a lot\" can't be measured",
+    "absurd; no real reason for it; solution in search of a problem: opinion",
+    "we hadn't heard of problems on this issue: what his office heard, with no public record",
+    "I'm hopeful the governor and the attorney general will reverse it: hope",
+    "may somehow be subjected to a crime: prediction"
+   ],
+   "status": "held",
+   "held_reason": "Statement 2: the data center company's own posted statement about the pause could not be opened from here, so it is not settled (reviewers differ). Statements 1 and 7 (No record found) still need a search of WorkForce West Virginia notices and the governor's photo and social pages before a zero is published. Statement 10 (Partly matches) still needs its words confirmed on CBS's video; both reviewers read only the transcript. The other ten ratings agree.",
+   "checked": "2026-12-18",
+   "statements": [
+    {
+     "n": 1,
+     "kind": "claim",
+     "quote": "there are probably about 600 people, West Virginians, working right now",
+     "rating": "No record found",
+     "why": "No official or company page opened gives a current headcount at the Monarch site or says how many of the workers are West Virginians.",
+     "sources": [
+      {
+       "t": "Nscale: Monarch Compute Campus project page",
+       "u": "https://www.nscale.com/ai-infrastructure/monarch",
+       "d": "2026-12-18"
+      },
+      {
+       "t": "Governor's office: Responsible Data Center Development Plan",
+       "u": "https://governor.wv.gov/article/governor-morrisey-legislative-leaders-announce-unified-plan-responsible-data-center-0",
+       "d": "2026-08-11"
+      }
+     ],
+     "second": "No record found",
+     "agree": true,
+     "searched": [
+      "Nscale Monarch project page",
+      "Nscale newsroom",
+      "Governor's news releases, Nov. 9 to Dec. 17, 2026",
+      "Governor's Aug. 11 data center plan"
+     ]
+    },
+    {
+     "n": 2,
+     "kind": "claim",
+     "quote": "The company has indicated to us that it just represents a pause.",
+     "rating": "Can't be checked yet",
+     "why": "The company's own posted statement on the pause could not be opened; its newsroom has no item on it and its project page does not mention it. What it told the state directly has no public record.",
+     "sources": [
+      {
+       "t": "Nscale: Monarch Compute Campus project page",
+       "u": "https://www.nscale.com/ai-infrastructure/monarch",
+       "d": "2026-12-18"
+      }
+     ],
+     "second": "No record found",
+     "agree": false,
+     "searched": [
+      "Nscale newsroom",
+      "Nscale Monarch project page",
+      "Governor's news releases"
+     ]
+    },
+    {
+     "n": 3,
+     "kind": "claim",
+     "quote": "this is the way that we're trying to fund our tool to get rid of the state income tax",
+     "rating": "Matches the record",
+     "why": "State law sends 50 percent of the new property tax from certified data centers to the Personal Income Tax Reduction Fund, and the governor's plan says the aim is to reduce and ultimately eliminate that tax.",
+     "sources": [
+      {
+       "t": "West Virginia Code, Article 11-6N (high impact data center property tax)",
+       "u": "https://code.wvlegislature.gov/pdf/11-6N/",
+       "d": "2026-12-11"
+      },
+      {
+       "t": "Governor's office: Responsible Data Center Development Plan",
+       "u": "https://governor.wv.gov/article/governor-morrisey-legislative-leaders-announce-unified-plan-responsible-data-center-0",
+       "d": "2026-08-11"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 4,
+     "kind": "claim",
+     "quote": "People are not paying a penny more for the electricity prices.",
+     "rating": "Matches the record",
+     "why": "State law bars charging regulated electric customers for power facilities that serve a microgrid district such as Monarch, and the company says the site makes its own power. This checks the state's rule for these projects, not whether electric bills overall have risen; the state said in August that no large data center was operating yet.",
+     "sources": [
+      {
+       "t": "West Virginia House Bill 2014 (2025), enrolled text",
+       "u": "https://www.wvlegislature.gov/Bill_Text_HTML/2025_SESSIONS/RS/bills/hb2014%20sub1%20enr.pdf",
+       "d": "2025"
+      },
+      {
+       "t": "Governor's office: Responsible Data Center Development Plan",
+       "u": "https://governor.wv.gov/article/governor-morrisey-legislative-leaders-announce-unified-plan-responsible-data-center-0",
+       "d": "2026-08-11"
+      },
+      {
+       "t": "Nscale: Monarch Compute Campus project page",
+       "u": "https://www.nscale.com/ai-infrastructure/monarch",
+       "d": "2026-12-18"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 5,
+     "kind": "claim",
+     "quote": "Also, clean water, closed Circuit water.",
+     "rating": "Matches the record",
+     "why": "The company says the Monarch cooling design is a closed loop that uses no municipal drinking water, and the state plan lists closed-loop systems. Only \"closed circuit\" is graded; the site is still being built.",
+     "sources": [
+      {
+       "t": "Nscale: Monarch Compute Campus project page",
+       "u": "https://www.nscale.com/ai-infrastructure/monarch",
+       "d": "2026-12-18"
+      },
+      {
+       "t": "Governor's office: Responsible Data Center Development Plan",
+       "u": "https://governor.wv.gov/article/governor-morrisey-legislative-leaders-announce-unified-plan-responsible-data-center-0",
+       "d": "2026-08-11"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 6,
+     "kind": "claim",
+     "quote": "we know that there are some areas that are food-insecure, we're stepping up and helping",
+     "rating": "Matches the record",
+     "why": "On Dec. 10 the governor announced $1.5 million for two food banks: $600,000 for Facing Hunger and $900,000 for Mountaineer.",
+     "sources": [
+      {
+       "t": "Governor's office: $600,000 for Facing Hunger Foodbank",
+       "u": "https://governor.wv.gov/article/governor-morrisey-announces-600000-facing-hunger-foodbank-help-feed-west-virginia-families",
+       "d": "2026-12-10"
+      },
+      {
+       "t": "Governor's office: $900,000 for Mountaineer Food Bank",
+       "u": "https://governor.wv.gov/article/governor-morrisey-announces-900000-mountaineer-food-bank-help-feed-west-virginia-families",
+       "d": "2026-12-10"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 7,
+     "kind": "claim",
+     "quote": "over the Thanksgiving break, I spent some time out with the food banks and food pantries",
+     "rating": "No record found",
+     "why": "The governor's releases around Thanksgiving, including the holiday message, do not mention a food bank or pantry visit; the Dec. 10 releases describe visits on that day.",
+     "sources": [
+      {
+       "t": "Governor's office: Thanksgiving message",
+       "u": "https://governor.wv.gov/article/governor-morrisey-releases-thanksgiving-message",
+       "d": "2026-11"
+      },
+      {
+       "t": "Governor's office: $600,000 for Facing Hunger Foodbank",
+       "u": "https://governor.wv.gov/article/governor-morrisey-announces-600000-facing-hunger-foodbank-help-feed-west-virginia-families",
+       "d": "2026-12-10"
+      },
+      {
+       "t": "Governor's office: $900,000 for Mountaineer Food Bank",
+       "u": "https://governor.wv.gov/article/governor-morrisey-announces-900000-mountaineer-food-bank-help-feed-west-virginia-families",
+       "d": "2026-12-10"
+      }
+     ],
+     "second": "No record found",
+     "agree": true,
+     "searched": [
+      "Governor's news releases, Nov. 9 to Dec. 17, 2026",
+      "Governor's Thanksgiving message",
+      "Both Dec. 10 food bank releases"
+     ]
+    },
+    {
+     "n": 8,
+     "kind": "claim",
+     "quote": "we have a very long border with Virginia. And so when you're talking about a 400-mile stretch",
+     "rating": "Matches the record",
+     "why": "Measured from Census boundary files, the shared line runs from about 390 to 460 miles depending on how much map detail is kept.",
+     "sources": [
+      {
+       "t": "U.S. Census Bureau state boundary file (1:500,000)",
+       "u": "https://www2.census.gov/geo/tiger/GENZ2023/shp/cb_2023_us_state_500k.zip",
+       "d": "2023"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 9,
+     "kind": "claim",
+     "quote": "the city of BlueField, there's one in Virginia, and then you go down the street, there's one in West Virginia",
+     "rating": "Matches the record",
+     "why": "The Census Bureau lists Bluefield town in Tazewell County, Virginia, and Bluefield city in Mercer County, West Virginia.",
+     "sources": [
+      {
+       "t": "U.S. Census Bureau 2020 place list",
+       "u": "https://www2.census.gov/geo/docs/reference/codes2020/national_place2020.txt",
+       "d": "2020"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 10,
+     "kind": "claim",
+     "quote": "This had actually been proposed many years ago under a former attorney general",
+     "rating": "Partly matches",
+     "why": "In 2015 the Virginia Attorney General's office reviewed 30 states' permits and questioned ten points of West Virginia's law, but its memo recommended keeping West Virginia and shows no proposal to end recognition of its permits.",
+     "sources": [
+      {
+       "t": "Virginia Attorney General's office memo to State Police on concealed weapon reciprocity",
+       "u": "https://www.oag.state.va.us/files/FOIA/ConcealedWeapon/Concealed%20Carry%20Memo%20to%20VSP.pdf",
+       "d": "2015-09-18"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true
+    },
+    {
+     "n": 11,
+     "kind": "claim",
+     "quote": "we had intervened and we talked to the people in Virginia, and ultimately they backed away from it",
+     "rating": "Matches the record",
+     "why": "Morrisey's office wrote to Virginia in September 2015, and Virginia's memo then recommended keeping West Virginia's recognition, citing that response.",
+     "sources": [
+      {
+       "t": "Virginia Attorney General's office memo to State Police on concealed weapon reciprocity",
+       "u": "https://www.oag.state.va.us/files/FOIA/ConcealedWeapon/Concealed%20Carry%20Memo%20to%20VSP.pdf",
+       "d": "2015-09-18"
+      },
+      {
+       "t": "Governor's office: statement on Virginia ending reciprocity",
+       "u": "https://governor.wv.gov/article/governor-morrisey-condemns-virginias-revocation-concealed-carry-reciprocity-west-virginia",
+       "d": "2026-12"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    }
+   ]
   }
  ],
  "roster": [
