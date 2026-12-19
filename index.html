@@ -1000,6 +1000,7 @@ html.wh-on .wys-me{top:8px;bottom:auto;right:12px;padding:7px 12px;font-size:12p
 <div class="mcard"><h3>Your state's election office</h3><label>Pick your state: <select id="resState"><option value="">Choose…</option></select></label><p id="resOut" class="msrc"></p></div>
 <div class="mcard"><h3>Federal</h3><p><a href="https://vote.gov/" target="_blank" rel="noopener">Vote.gov</a>: register to vote and find your state's rules.</p><p><a href="https://www.eac.gov/voters" target="_blank" rel="noopener">U.S. Election Assistance Commission</a>: voter guides and accessibility help.</p></div>
 <p class="msrc">State links come from the USA.gov state election office directory, checked Nov 7, 2026.</p>
+<div class="mcard" id="resTerms" hidden></div>
 </section>
 <section class="panel" id="racesWrap" hidden aria-labelledby="rc-h"><h2 id="rc-h">Races on the ballot</h2><div id="raceList"></div></section>
 <section class="panel" id="measuresWrap" hidden aria-labelledby="ms-h">
@@ -2647,6 +2648,118 @@ let saved=''; try{saved=localStorage.getItem('wys_zip')||'';}catch(e){}
 if(/^\d{5}$/.test(saved)){ $('mrZip').value=saved; lookup(saved); }
 })();
 </script>
+<script id="wysTerms">
+/* Vote and action terms (Will, Dec 18, 2026): every vote or action label on the administration ticker and in Tally can be
+   tapped for a plain explanation of what it is and what happens next. The same list shows in Voting resources.
+   Live for everyone since Dec 18, 2026 (Will). Words only: nothing here reads or changes any grade.
+   Facts follow the House and Senate rules and the Constitution (Art. I, sec. 7). Writing: Current Hue Writer, plain words,
+   same wording for every party. "If it ain't truth, we ain't going to the voting booth." */
+(function(){
+  var T={
+    bill:{t:'Bill (H.R. or S.)',w:'A proposed law. The House and the Senate must each pass the same text.',n:'Then it goes to the president, who signs it into law or vetoes it.'},
+    jres:{t:'Joint resolution (H.J.Res. or S.J.Res.)',w:'Works like a bill: both chambers pass it and the president signs or vetoes it. Congress uses it for things like short-term funding and overturning an agency rule.',n:'A joint resolution that proposes a change to the Constitution is different: it needs two-thirds of both chambers and 38 states, and skips the president.'},
+    cres:{t:'Concurrent resolution (H.Con.Res. or S.Con.Res.)',w:'Passed by both the House and the Senate, but it never goes to the president and is not a law. Congress uses it for its budget plan and for joint statements.',n:'Once both chambers agree to it, it is done.'},
+    sres:{t:'Simple resolution (H.Res. or S.Res.)',w:'Only one chamber votes on it, and it is not a law. It sets that chamber’s own rules, states its view or honors someone.',n:'Once that chamber agrees to it, it is done. It does not go to the other chamber or the president.'},
+    passed_h:{t:'Passed the House',w:'More House members voted yes than no.',n:'A bill or joint resolution next goes to the Senate (or, if the Senate already passed the same text, to the president). A House-only resolution (H.Res.) is done.'},
+    passed_s:{t:'Passed the Senate',w:'More senators voted yes than no.',n:'A bill or joint resolution next goes to the House (or, if the House already passed the same text, to the president). A Senate-only resolution (S.Res.) is done.'},
+    both:{t:'Passed both chambers',w:'The House and the Senate each passed the same text.',n:'It goes to the president, who has 10 days (not counting Sundays) to sign it or veto it.'},
+    failed:{t:'Failed',w:'Not enough members voted yes, so the measure or motion did not pass.',n:'It can come back later, often in a changed form.'},
+    agreed:{t:'Agreed to',w:'The chamber said yes. This is the word used for resolutions, amendments and motions.',n:'What happens next depends on what was agreed to.'},
+    final:{t:'Final passage',w:'The vote on the whole measure, after debate and changes.',n:'If it passes, it moves to the other chamber or to the president.'},
+    resolution:{t:'Vote on a resolution',w:'A yes or no on a resolution. In the House this is often the “rule” that sets how a bill will be debated and changed.',n:'If a rule passes, the House moves on to debate the bill under that rule.'},
+    amendment:{t:'Amendment',w:'A vote to change the text of a bill or resolution.',n:'If it passes, the change becomes part of the text before the final vote.'},
+    cloture:{t:'Vote to end debate (cloture)',w:'A Senate vote to stop debate and move to a vote. Most bills need 60 senators; nominations need a simple majority.',n:'If it passes, debate is limited (up to 30 more hours, less for most nominations) and then the Senate votes.'},
+    proceed:{t:'Vote to start debate (motion to proceed)',w:'A Senate vote on whether to take up a measure at all.',n:'If it passes, the Senate begins debate. If it fails, the measure is set aside for now.'},
+    prevq:{t:'Vote to move ahead (previous question)',w:'A House vote to end debate on a pending item, usually a rule, and vote on it now.',n:'If it passes, the House votes right away. If it fails, other members can offer changes.'},
+    recommit:{t:'Motion to send back (recommit)',w:'A House vote on sending a bill back to committee just before final passage.',n:'If it passes, the bill goes back to committee instead of getting a final vote now.'},
+    table:{t:'Motion to table',w:'A vote to set something aside, such as an amendment, appeal or point of order.',n:'If it passes, the item is dropped without a direct yes or no vote on it.'},
+    suspend:{t:'Suspend the rules',w:'A fast way to pass a measure in the House, with limited debate and no changes allowed. It needs two-thirds of members voting.',n:'If it gets two-thirds, it passes. If not, it can come back under the usual rules.'},
+    confirm_vote:{t:'Confirmation vote',w:'The Senate votes on a person the president nominated for a job such as a judge or department head. A simple majority approves.',n:'If confirmed, the person can be sworn in.'},
+    confirmed:{t:'Confirmed',w:'The Senate voted to approve the president’s nominee.',n:'The person can be sworn in and take the job.'},
+    nominated:{t:'Nominated',w:'The president named someone for a job that needs Senate approval.',n:'A Senate committee usually holds a hearing, then the full Senate votes.'},
+    returned:{t:'Returned',w:'The Senate sent a nomination back to the president without a final vote, often at the end of a session.',n:'The president can name the same person again or someone new.'},
+    signed:{t:'Signed into law',w:'The president signed a bill or joint resolution that both chambers passed. It is now law.',n:'Federal agencies carry it out. Courts can review it, and Congress can change it with a new law.'},
+    vetoed:{t:'Vetoed',w:'The president refused to sign a bill or joint resolution that both chambers passed and sent it back to Congress.',n:'It does not become law unless two-thirds of the House and two-thirds of the Senate vote to override the veto.'},
+    override:{t:'Veto override',w:'A vote to make a vetoed bill law anyway. It needs two-thirds of members voting, in both the House and the Senate.',n:'If both chambers reach two-thirds, it becomes law without the president’s signature. If either falls short, the veto stands.'},
+    override_won:{t:'Override passed',w:'Two-thirds of members voting in this chamber voted to override the veto.',n:'If the other chamber also reaches two-thirds, the bill becomes law without the president’s signature.'},
+    eo:{t:'Executive order',w:'A written order from the president telling federal agencies how to act, under powers from the Constitution or a law. Congress does not vote on it.',n:'It is published in the Federal Register. Courts can block it, a later president can undo it, and Congress can override it with a law.'},
+    procl:{t:'Proclamation',w:'A formal announcement by the president. Many mark a day or a month; some have legal effect, for example on trade or entry into the country.',n:'Ones with legal effect are published in the Federal Register and can be reviewed by courts.'},
+    memo:{t:'Memorandum',w:'A written instruction from the president to agencies. It works much like an executive order but is less formal.',n:'Some are published in the Federal Register. Courts can review it, and a later president can undo it.'},
+    pdoc:{t:'Presidential document',w:'An official notice, determination or order from the president, published in the Federal Register.',n:'Read the title: it names the law or power the president is using.'},
+    rule:{t:'Final rule',w:'A binding regulation from a federal agency, issued under a law Congress passed and published after a public comment period.',n:'It takes effect on its stated date. Courts can review it, and Congress can overturn it with a joint resolution the president signs.'},
+    prorule:{t:'Proposed rule',w:'A draft regulation from a federal agency. It is not binding yet.',n:'Anyone can send comments, usually for 30 to 60 days. The agency then issues a final rule, changes it or drops it.'},
+    joint:{t:'Joint statement',w:'A statement the U.S. and another government released together. It states shared goals and is not a law or a treaty.',n:'Any binding steps would come later, through an agreement, a law or agency action.'},
+    agreement:{t:'Agreement',w:'A deal between the U.S. and another country or group.',n:'A treaty needs two-thirds of the Senate. Many other agreements do not go to Congress.'},
+    said:{t:'Said (statement, remarks, briefing, readout or video)',w:'Words from an official, posted on an official site. It is what they said, not an action.',n:'Shown as posted. Where You Stand grades what officials do against what they said; words alone are not counted as actions.'},
+    leader:{t:'World leader speech',w:'Remarks by a leader of another country. Shown for context.',n:'Not a U.S. official, so it is never graded.'}
+  };
+  var KIND={'Signed into law':'signed','Vetoed':'vetoed','Nominated':'nominated','Confirmed':'confirmed','Returned':'returned','Executive order':'eo','Proclamation':'procl','Memorandum':'memo','Notice':'pdoc','Determination':'pdoc','Presidential order':'pdoc','Presidential document':'pdoc','Final rule':'rule','Proposed rule':'prorule','Joint statement':'joint','Agreement':'agreement','Statement':'said','Remarks (transcript)':'said','Press briefing (transcript)':'said','Meeting readout':'said','Official video':'said','World leader speech':'leader',
+    'Veto override':'override','Vote to end debate':'cloture','Confirmation':'confirm_vote','Vote to move ahead':'prevq','Motion to send back':'recommit','Amendment':'amendment','Final passage':'final','Resolution':'resolution','Vote to start debate':'proceed'};
+  function billKey(s){ s=String(s||''); return /\b[HS]\.?\s?J\.?\s?Res\b/i.test(s)?'jres':/\b[HS]\.?\s?Con\.?\s?Res\b/i.test(s)?'cres':/\b[HS]\.?\s?Res\b/i.test(s)?'sres':/\b(H\.?\s?R|S)\.?\s?\d/.test(s)?'bill':''; }
+  function uniq(a){ var o=[]; a.forEach(function(k){ if(k&&T[k]&&o.indexOf(k)<0) o.push(k); }); return o; }
+  function tester(){ return true; }   /* live for everyone (Will, Dec 18, 2026) */
+  function e(s){ return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
+  /* What each bill does: the opening sentences of the official summary by the Congressional Research Service, copied by
+     scripts/build_bill_info.py into data/bills.json. No AI writing. What a Yes or No meant comes from the kind of vote only. */
+  var B=null, BT=0; function loadB(){ if(Date.now()-BT<600000) return; BT=Date.now(); fetch('data/bills.json',{cache:'no-cache'}).then(function(r){ return r.ok?r.json():null; }).then(function(d){ if(d&&d.bills){ var first=!B; B=d.bills; if(first&&window.WYST.onBills) window.WYST.onBills(); } }).catch(function(){}); }
+  var MK=[['hjres',/(?:^|[^A-Za-z.])H\.?\s?J\.?\s?RES\.?\s*(\d+)/i],['sjres',/(?:^|[^A-Za-z.])S\.?\s?J\.?\s?RES\.?\s*(\d+)/i],['hconres',/(?:^|[^A-Za-z.])H\.?\s?CON\.?\s?RES\.?\s*(\d+)/i],['sconres',/(?:^|[^A-Za-z.])S\.?\s?CON\.?\s?RES\.?\s*(\d+)/i],['hres',/(?:^|[^A-Za-z.])H\.?\s?RES\.?\s*(\d+)/i],['sres',/(?:^|[^A-Za-z.])S\.?\s?RES\.?\s*(\d+)/i],['hr',/(?:^|[^A-Za-z.])H\.?\s?R\.?\s*(\d+)/i],['s',/(?:^|[^A-Za-z.])S\.?\s*(\d+)/i]];
+  function billOf(r){ loadB(); if(!B||!r) return null; var am=/amdt/i.test(r.bill||''), L=[r.bill||'']; if(am) L.push(r.title||''); var c=119+Math.max(0,Math.floor((+String(r.date).slice(0,4)-2025)/2));
+    for(var i=0;i<L.length;i++){ var x=L[i].replace(/S\.?\s?Amdt\.?\s?\d+/ig,' '), best=null; MK.forEach(function(k){ var m=k[1].exec(x); if(m&&(!best||m.index<best[0])) best=[m.index,k[0]+m[1]]; }); if(best) return B[c+'-'+best[1]]||null; } return null; }
+  function yesNo(r){ var q=r.q||'', t=r.title||'', b=r.bill||'', pn=/^PN/.test(b), who=pn?t.replace(/^PN\S*( \S+)?;\s*/,'').replace(/^(confirmation|nomination)( of)?:?\s*/i,'').split(/,| to be /)[0]:'', it=pn?'this nomination':/amdt/i.test(b)?'this measure':b||'this measure';
+    if(/overrid|objections of the president/i.test(q)) return [0,'make '+it+' law despite the president’s veto','let the veto stand'];
+    if(/adjourn/i.test(q)) return [1,'end the meeting (adjourn)','keep meeting'];
+    if(/cloture/i.test(q)) return [1,/proceed/i.test(q)?'move toward starting debate on '+it:'end debate on '+it+' and move toward a final vote','keep debate open'];
+    if(/decision of the chair/i.test(q)) return [1,'uphold the presiding officer’s ruling','overturn the ruling'];
+    if(/^on the motion/i.test(q)&&/waive/i.test(q+' '+t)) return [1,'set aside a budget rule so the item could move ahead','let the budget rule stand'];
+    if(/^on the motion$/i.test(q)&&/recess/i.test(t)) return [1,'take a break (recess)','keep working'];
+    if(/discharge/i.test(q+' '+(/^on the motion$/i.test(q)?t:''))) return [1,'bring '+it+' out of committee to the full chamber','leave '+it+' in committee'];
+    if(/previous question/i.test(q)) return [1,'end debate and move ahead to the vote','keep going, so changes could be offered'];
+    if(/\btable\b/i.test(q)) return [1,'set the item aside without a direct vote on it','keep the item alive'];
+    if(/recommit|motion to commit/i.test(q)) return [1,'send '+it+' to committee instead of a final vote now','keep '+it+' moving toward a final vote'];
+    if(/proceed/i.test(q+' '+(/^on the motion$/i.test(q)?t:''))) return /legislative session|executive session/i.test(t)?null:[1,'take up '+it+' for debate','not take up '+it+' now'];
+    if(/^on the nomination/i.test(q)) return [0,'confirm '+(who||'the nominee'),'not confirm '+(who||'the nominee')];
+    if(/concur\b/i.test(q)) return [0,'accept the '+(r.ch==='H'?'Senate':'House')+'’s changes to '+it,'not accept those changes'];
+    if(/^on the amendment|^on agreeing to the amendment/i.test(q)) return [0,'make this change','leave the text without this change'];
+    if(/pass|joint resolution|conference report/i.test(q)) return [0,'pass '+it,'not pass '+it];
+    if(/resolution|rules and agree/i.test(q)) return [0,'adopt '+it,'not adopt '+it];
+    return null; }
+  function dd(s){ var p=String(s||'').split('-'); return p.length===3?['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][p[1]-1]+' '+(+p[2])+', '+p[0]:''; }
+  function doesHTML(r){ var b=billOf(r), pn=/^PN/.test(r.bill||''), am=/amdt/i.test(r.bill||'')&&/amendment/i.test(r.q||''), o='';
+    if(pn){ var t=String(r.title||'').replace(/^PN\S*( \S+)?;\s*/,'').replace(/^(confirmation|nomination|motion to invoke cloture)( of)?:\s*/i,''); return t&&!/^motion/i.test(t)?'<p><b>Who this is:</b> '+e(t)+'</p>':''; }
+    if(am&&r.title) o+='<p><b>The change:</b> '+e(r.title)+'</p>';
+    if(b&&b.s) return o+'<p><b>What '+(am?'the bill':'it')+' does:</b> '+e(b.s).replace(/\n/g,'<br>')+'</p><p class="wb-src">Official summary by the Congressional Research Service'+(b.v?' of the version “'+e(b.v)+'”'+(b.d?' ('+dd(b.d)+')':''):'')+(b.draft?', written from draft text':'')+'. The text may differ from what was voted on. <a href="'+e(b.u)+'" target="_blank" rel="noopener">'+(b.more?'Read the rest':'Congress.gov')+' ↗</a></p>';
+    if(b) return o+'<p class="wb-src">No official summary has been posted yet'+(b.u?'. <a href="'+e(b.u)+'" target="_blank" rel="noopener">Read the bill on Congress.gov ↗</a>':'.')+'</p>';
+    return o; }
+  function billBox(r){ var y=yesNo(r), d=doesHTML(r); if(!y&&!d) return ''; return '<div class="wt wb"><p class="wt-h">This vote</p>'+(y?'<p><b class="wb-y">Yes</b> meant: '+e(y[1])+'.<br><b class="wb-n">No</b> meant: '+e(y[2])+'.</p>'+(y[0]?'<p class="wb-src">This was a step in the process, not the final vote.</p>':''):'')+d+'</div>'; }
+  function repLine(r,name,v){ var y=yesNo(r), d=doesHTML(r); if(!y&&!d) return ''; var w=v==='Y'?'voted <b class="wb-y">Yes</b>'+(y?', to '+e(y[1]):''):v==='N'?'voted <b class="wb-n">No</b>'+(y?', to '+e(y[2]):''):v==='P'?'voted Present (neither Yes nor No)':v==='NV'||v==='V'?'did not vote':'has no vote on record here';
+    return '<div class="wt wb"><p class="wt-h">'+e((/^PN/.test(r.bill||'')?'Nomination':r.bill||'Vote')+' · '+dd(r.date))+'</p><p><b>'+e(name)+'</b> '+w+'.</p>'+(y&&y[0]?'<p class="wb-src">This was a step in the process, not the final vote.</p>':'')+(d?'<details class="wt-d"><summary>'+(/^PN/.test(r.bill||'')?'Who this is':'What the bill does')+'</summary>'+d+'</details>':'')+'</div>'; }
+  function box(keys,head){ keys=uniq(keys); if(!keys.length) return '';
+    return '<div class="wt" role="group" aria-label="What this means"><p class="wt-h">'+e(head||'What this means')+' · tap a term</p>'+keys.map(function(k,j){ var x=T[k];
+      return '<details class="wt-d"'+(j===0?' open':'')+' data-wt="'+k+'"><summary>'+e(x.t)+'</summary><p>'+e(x.w)+'</p><p><b>Next:</b> '+e(x.n)+'</p></details>'; }).join('')
+      +'<button type="button" class="wt-all">All vote terms</button></div>'; }
+  function forItem(i){ return box([KIND[i.kind], billKey((i.t||'')+' '+(i.full||''))]); }
+  function forRoll(r,kindLabel,resLabel){ var ch=r.ch, q=r.q||'', k=[KIND[kindLabel]||(/table/i.test(q)?'table':/suspend/i.test(q)?'suspend':'')];
+    if(/suspend/i.test(q)&&k[0]!=='suspend') k.push('suspend');
+    var res=resLabel||''; k.push(res==='Override passed'?'override_won':res==='Failed'?'failed':res==='Confirmed'?'confirmed':res==='Passed'?(ch==='H'?'passed_h':'passed_s'):res==='Agreed to'?'agreed':'');
+    k.push(billKey(r.bill)); var bb=billBox(r); return bb+box(k,bb?'Vote words':'What this vote means').replace(bb?' open':'\u0000',''); }
+  function all(){ var order=['bill','jres','cres','sres','passed_h','passed_s','both','failed','agreed','final','resolution','amendment','suspend','prevq','recommit','table','proceed','cloture','confirm_vote','nominated','confirmed','returned','signed','vetoed','override','override_won','eo','procl','memo','pdoc','rule','prorule','joint','agreement','said','leader'];
+    return '<h3>What the vote words mean</h3><p class="msrc">Plain meanings of the labels on the ticker and in Tally. Tap a term. Same words for every party; none of this changes a grade.</p>'
+      +order.map(function(k){ var x=T[k]; return '<details class="wt-d" data-wt="'+k+'"><summary>'+e(x.t)+'</summary><p>'+e(x.w)+'</p><p><b>Next:</b> '+e(x.n)+'</p></details>'; }).join('')
+      +'<p class="msrc">Sources: U.S. Constitution, Article I, Section 7; House Rules; Standing Rules of the Senate; Congress.gov glossary; Federal Register.</p>'; }
+  var css=document.createElement('style');
+  css.textContent='.wt{margin:10px 0 4px;padding:8px 10px;border:1px solid rgba(128,128,128,.45);border-radius:10px;font-size:13.5px;line-height:1.45;text-align:left}.wt-h{margin:0 0 4px;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;opacity:.75}'
+    +'.wt-d{margin:2px 0}.wt-d summary{cursor:pointer;font-weight:800;min-height:32px;display:list-item;padding:6px 0}.wt-d p{margin:2px 0 6px}#resTerms .wt-d{border-top:1px solid rgba(128,128,128,.3)}'
+    +'.wt-all{font:inherit;font-size:12.5px;font-weight:800;border:1px solid currentColor;border-radius:999px;background:transparent;color:inherit;padding:5px 12px;cursor:pointer;margin-top:4px;min-height:32px}'
+    +'.wb p{margin:4px 0}.wb-y{color:#1f9d6b}.wb-n{color:#d64541}.wb-src{font-size:12px;opacity:.8}.wb-src a{color:inherit;text-decoration:underline}.cm-body .wb{margin:8px 0}'
+    +'#cgTerm{max-width:640px;margin:6px auto;color:inherit}#cgTerm[hidden]{display:none}';
+  document.head.appendChild(css);
+  function openAll(){ try{ if(document.documentElement.classList.contains('wh-on')&&window.HOME&&HOME.go) HOME.go('map'); }catch(_){} var t=document.querySelector('#mapTabs [data-tab="resources"]'); if(t) t.click(); setTimeout(function(){ var r=document.getElementById('resTerms'); if(r){ r.hidden=false; r.scrollIntoView({behavior:'smooth',block:'start'}); } },400); }
+  document.addEventListener('click',function(ev){ var b=ev.target&&ev.target.closest&&ev.target.closest('.wt-all'); if(b){ ev.preventDefault(); openAll(); } });
+  function fillRes(){ var r=document.getElementById('resTerms'); if(!r||r.dataset.on) return; if(!tester()) return; r.dataset.on='1'; r.innerHTML=all(); r.hidden=false; }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',fillRes); else fillRes();
+  window.WYST={T:T,KIND:KIND,billKey:billKey,tester:tester,box:box,billOf:billOf,yesNo:yesNo,repLine:repLine,loadB:loadB,forItem:forItem,forRoll:forRoll,all:all,fillRes:fillRes};
+})();
+</script>
 <script id="cgJs">
 /* ---- Congress live v2: guided builder, color by, filters, any vote, share. Data: embedded snapshot + live page database. ---- */
 (function(){
@@ -3052,6 +3165,7 @@ function navList(){ const A=RL[st.ch]||[]; if(!A.length) return []; const K=A.fi
 function navUI(){ const n=$('cgMNav'); if(!n) return; const L=navList(), r=curRoll(), i=Math.max(0,L.indexOf(r));
   const d=r&&r.date?new Date(r.date+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric'}):'';
   n.innerHTML=`<button type="button" data-nav="1" aria-label="Older vote" ${i>=L.length-1?'disabled':''}>◀</button><span>${isVeto(r)?'Veto override':i===0?'Latest vote':r===leadRoll(st.ch)?'Latest big vote':'Earlier vote'}${d?' · '+esc(d):''}<em>${i+1} of ${L.length}</em></span><button type="button" data-nav="-1" aria-label="Newer vote" ${i<=0?'disabled':''}>▶</button>`;
+  if(window.WYST&&WYST.tester()&&r){ let tb=$('cgTerm'); if(!tb){ tb=document.createElement('div'); tb.id='cgTerm'; n.parentNode.insertBefore(tb,n.nextSibling); } const th=WYST.forRoll(r,voteKind(r),voteRes(r)); if(tb._h!==th){ tb._h=th; tb.innerHTML=th; } } /* Will, Dec 18: tap to see what this vote means (test version) */
   const vb=$('cgVeto'), V=vetoInfo(r); if(vb){ const h=V?`<b>${esc(V.t)}</b><span>${esc(V.d)}</span><em>${esc(V.s)}</em>`:''; if(vb._h!==h){ vb._h=h; vb.innerHTML=h; vb.hidden=!V; vb.classList.toggle('won',!!(V&&V.both)); } }
   const mb=$('cgMine'); if(mb){ const M=mineIn(st.ch); const h=M.length?'<span class="mv-h">Your '+(st.ch==='H'?'rep':'senators')+' on this vote</span>'+M.map((o,j)=>mineHTML(o,r,j,'button')).join(''):'<button type="button" class="mv-add">+ Add your reps</button>'; if(mb._h!==h){ mb._h=h; mb.innerHTML=h; } }
   const rv=$('cgRecent'); if(rv){ const h=recentHTML(RL[st.ch].slice(0,6)); if(rv._h!==h){ rv._h=h; rv.innerHTML=h; } rv.querySelectorAll('[data-rv]').forEach(b=>b.setAttribute('aria-current',String(!!r&&b.dataset.rv===r.id))); } }
@@ -3352,11 +3466,13 @@ function memHTML(o){
     ${contactHTML(o)}
     ${typeof LB!=='undefined'?LB.cardHTML(o):''}
     ${ks.length?`<div class="cm-strip" aria-label="Last ${ks.length} big votes">${strip}</div><div class="cm-sk"><span>Last ${ks.length} big votes</span><span>tap a square</span></div>`:''}
+    ${window.WYST&&L.id?WYST.repLine(L,o.name,v):''}
     ${(()=>{ const P=xposts(o.key); if(!P.length) return ''; const p=P[0]; return `<a class="cm-x" href="${esc(p.u)}" target="_blank" rel="noopener"><span class="cm-xk">${PLAT[platOf(p)].ic} ${PLAT[platOf(p)].lab} · ${esc(ago(p.d))}</span><span class="cm-xt">${esc(short(p.t,220))}</span></a>`; })()}
     <details class="cm-more"><summary>More</summary>
     <dl class="cg-rows"><dt>Attendance</dt><dd>${a&&a[1]?`Missed <b>${a[0]}</b> of last ${a[1]} roll calls <span class="note">${esc(dt(A.from))} – ${esc(dt(A.to))}</span>`:'<span class="note">No record yet</span>'}</dd><dt>Grade</dt><dd>${gradeHTML(o)}</dd><dt>Social</dt><dd>${socHTML(o)}${xposts(o.key).length>1?'<div class="cm-xl">'+xposts(o.key).slice(1,4).map(p=>`${PLAT[platOf(p)].ic} <a href="${esc(p.u)}" target="_blank" rel="noopener">${esc(short(p.t,140))}</a> <span class="note">${esc(ago(p.d))}</span>`).join('<br>')+'</div>':''}</dd><dt>In the news</dt><dd>${newsHTML(o)}</dd><dt>Money</dt><dd>${raised}${M?` <details style="margin-top:4px"><summary class="note" style="cursor:pointer">Top donors</summary>${moneyHTML(M)}</details>`:''}${o.funds&&/^https:\/\//.test(o.funds.source||'')?` · <a href="${esc(o.funds.source)}" target="_blank" rel="noopener">FEC ↗</a>`:''}</dd></dl></details></div></div>`;
 }
 
+if(window.WYST){ WYST.onBills=()=>{ try{ draw(); if(st.sel) select(st.sel); }catch(e){} }; WYST.loadB(); }
 function select(keys,scroll){ st.sel=keys&&keys.length?keys:null; const c=$('cgCard');
   if(!st.sel){ c.innerHTML='<p class="note" style="margin:0">Tap a district, state or seat to see the member.</p>'; markSel(); return; }
   const os=st.sel.map(k=>BYKEY[k]).filter(Boolean);
@@ -4875,6 +4991,7 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
     ABSEL=k; syncHold(); [].forEach.call(bar.querySelectorAll('.ab-i'),function(x){ x.classList.toggle('on',+x.dataset.k===k); });
     var links=(i.links||[]).filter(function(l){ return ok(l[1]); }).map(function(l){ return '<a href="'+e(l[1])+'" target="_blank" rel="noopener">'+e(l[0])+' ↗</a>'; }).join('');
     c.innerHTML='<div class="ab-ch"><b>'+e(i.kind)+'</b><em>'+e(when(i.d))+(i.src?' · '+e(i.src):'')+'</em><button type="button" class="ab-x" aria-label="Close">×</button></div>'+(i.g?'<div class="ab-cg"><span style="background:'+gc(i.g)+'">'+e(i.g)+'</span>'+e(i.gt||'')+'</div>':i.gl?'<div class="ab-cg"><span class="ab-gl">'+e(i.gl)+'</span>'+e(i.gt||'')+'</div>':'')+'<p>'+e(i.full||i.t)+'</p>'+(i.v&&ABVX?'<p class="tn-note" style="margin:4px 0 0"><strong>'+e(ABVX[i.v].split(':')[0])+':</strong>'+e(ABVX[i.v].slice(ABVX[i.v].indexOf(':')+1))+'</p>':'')+'<div class="ab-cl">'+links+(i.fo?'<button type="button" class="ab-fo" data-fo="'+e(i.fo)+'" aria-pressed="'+(follows()[i.fo]?'true':'false')+'">'+(follows()[i.fo]?'Following ':'Follow ')+e(i.fon)+'</button>':'')+'<button type="button" class="ab-all">'+(i.kind==='Graded'?'See how it was graded':'See all actions')+'</button></div>';
+    if(window.WYST){ try{ var wtb=WYST.forItem(i), wcl=c.querySelector('.ab-cl'); if(wtb&&wcl) wcl.insertAdjacentHTML('beforebegin',wtb); }catch(_){} } /* Will, Dec 18: tap an item to see what that kind of action or vote means (test version) */
     c.hidden=false; }
   bar.addEventListener('click',function(ev){ var t=ev.target.closest?ev.target:null; if(!t) return;
     var f=t.closest('[data-abf]'); if(f){ ABF=f.dataset.abf; [].forEach.call(bar.querySelectorAll('[data-abf]'),function(x){ x.setAttribute('aria-pressed',String(x===f)); }); ABSEL=-1; document.getElementById('abCard').hidden=true; setPause(false); barRender(); return; }
