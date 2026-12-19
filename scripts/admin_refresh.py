@@ -228,6 +228,7 @@ def statements():
             continue
         n = 0
         for it in atom_or_rss(raw):
+            it['link'] = re.sub(r'([?&])tmstv=\d+&?', r'\1', it['link']).rstrip('?&')   # ODNI stamps the time on its links; without this the same post looks new on every check
             d = pdate(it['pub'])
             if d and d.tzinfo is None:
                 d = d.replace(tzinfo=timezone.utc)

@@ -98,6 +98,10 @@ def main():
         L.sort(key=lambda r: (r.get('date') or '', r.get('roll') or 0), reverse=True)
     admin = json.load(open(D('admin.json')))
     events = admin.get('events', [])
+    try:
+        current = set(json.load(open(D('app.json')))['members'])
+    except Exception:
+        current = set()
 
     def events_for(t):
         return [e['id'] for e in events if any(x and x.lower() in (t or '').lower() for x in e.get('match', []))]
@@ -142,7 +146,7 @@ def main():
         keep = (live + rest)[:PER_MEMBER]
         keep.sort(key=lambda x: (0 if x.get('ev') else 1, x['d']), reverse=False)
         keep = sorted(keep, key=lambda x: x['d'], reverse=True)
-        if keep:
+        if keep and (mid in current or not current):   # people who left office are not shown
             out[mid] = keep
     res = {
         'updated': NOW.strftime('%Y-%m-%dT%H:%M:%SZ'),
