@@ -50,7 +50,16 @@ const APPM = JSON.parse(fs.readFileSync('data/app.json', 'utf8')).members; const
     ok(p.errs.length === 0 && await moving(p), 'paid ticker still moves, no script errors' + w);
     await p.screenshot({ path: `test-shots/ticker-paid-rep-${vp.width}.png` }); await p.ctx.close();
     p = await open(vp, { reduce: true }); s = await st(p);
-    ok(s.still && s.anim === 'none', 'reduced motion: no crawl, swipe instead' + w); await p.ctx.close();
+    ok(s.still && s.anim === 'none', 'reduced motion: no crawl, swipe instead' + w);
+    ok(await p.evaluate(() => (document.getElementById('abPause') || {}).textContent === '▶'), 'reduced motion: a Play button waits' + w);
+    await p.evaluate(() => document.getElementById('abPause').click()); await p.waitForTimeout(1200);
+    ok(await moving(p), 'reduced motion: pressing Play starts the ticker' + w); await p.ctx.close();
+    // A phone keeps :hover and focus on the last thing tapped. Neither may stop the ticker (Will, Dec 19: no animation in the app).
+    p = await open(vp); await p.evaluate(() => { const b = document.querySelector('#wysAdminBar .ab-f'); if (b) b.focus(); });
+    await p.hover('#wysAdminBar .ab-top').catch(() => {});
+    ok(await p.evaluate(() => getComputedStyle(document.getElementById('abRun')).animationPlayState) === 'running' || (await moving(p)), 'focus or a leftover tap on the bar does not stop the ticker' + w);
+    await p.evaluate(() => document.getElementById('abPause').click()); await p.waitForTimeout(300); await p.evaluate(() => document.getElementById('abPause').click()); await p.waitForTimeout(1200);
+    ok(await moving(p), 'pause then play from the button: the ticker moves again' + w); await p.ctx.close();
   }
   console.log(`TICKER MOTION: ${n - bad} of ${n} checks passed`); await b.close(); if (srv) srv.close(); process.exit(bad ? 1 : 0);
 })();
