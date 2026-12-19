@@ -7,7 +7,7 @@ if (!LIVE) srv = http.createServer((q, s) => { let f = path.join(process.cwd(), 
   fs.readFile(f, (e, b) => { if (e) { s.writeHead(404); return s.end(); } s.writeHead(200, { 'Content-Type': f.endsWith('.html') ? 'text/html' : f.endsWith('.json') ? 'application/json' : 'text/plain' }); s.end(b); }); }).listen(PORT);
 const BASE = process.env.BASE || ('http://localhost:' + PORT + '/');
 (async () => {
-  if (LIVE) { let live = false; for (let i = 0; i < 30 && !live; i++) { try { live = (await (await fetch(BASE + '?nc=' + Date.now())).text()).includes('VOTE_DEF'); } catch (_) {} if (!live) await new Promise(r => setTimeout(r, 20000)); }
+  if (LIVE) { let live = false; for (let i = 0; i < 12 && !live; i++) { try { live = (await (await fetch(BASE + "?nc=" + Date.now())).text()).includes("VOTE_DEF"); } catch (_) {} if (!live) await new Promise(r => setTimeout(r, 20000)); }
     if (!live) { console.log('  FAIL live page does not have the new version yet'); process.exit(1); } }
   const b = await chromium.launch(); let bad = 0, n = 0; const ok = (c, w) => { n++; if (!c) bad++; console.log((c ? '  ok   ' : '  FAIL ') + w); };
   fs.mkdirSync('test-shots', { recursive: true });
