@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-19T11:39:31Z",
+ "updated": "2026-12-19T11:44:16Z",
  "president": "donald-trump",
  "feeds": {
   "Federal Register": "ok",
   "White House actions": "ok",
   "Bills, summits and agreements": "ok",
-  "Senate confirmations": "ok",
+  "Senate confirmations": "kept last good items (HTTPError)",
   "Department actions": "ok",
   "Department statements": "ok",
   "World leaders at summits": "ok"
@@ -337,6 +337,22 @@
    "lead": 2
   },
   {
+   "id": "st:https://news.va.gov/151731/applications-open-specialty-education-loan-repayment-program/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Applications now open: VA’s Specialty Education Loan Repayment Program (SELRP)",
+   "u": "https://news.va.gov/151731/applications-open-specialty-education-loan-repayment-program/",
+   "d": "2026-12-18T21:30:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
+   ],
+   "feed": "Department statements",
+   "lead": 2
+  },
+  {
    "id": "st:https://www.odni.gov/download/14456/",
    "kind": "Statement",
    "n": "",
@@ -401,6 +417,22 @@
    "lead": 2
   },
   {
+   "id": "st:https://news.va.gov/151878/veteran-home-creativity-after-homelessness/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Navy Veteran finds home, community and creativity after homelessness",
+   "u": "https://news.va.gov/151878/veteran-home-creativity-after-homelessness/",
+   "d": "2026-12-18T15:30:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
+   ],
+   "feed": "Department statements",
+   "lead": 2
+  },
+  {
    "id": "st:https://www.war.gov/News/Releases/Release/Article/4681605/teaching-victory-the-full-report-of-americas-senior-service-college-task-force/",
    "kind": "Statement",
    "n": "",
@@ -412,6 +444,22 @@
    "side": "said",
    "who": [
     "hegseth"
+   ],
+   "feed": "Department statements",
+   "lead": 2
+  },
+  {
+   "id": "st:https://news.va.gov/151776/va-research-opioid-use-osteoporosis-hepatitis-c/",
+   "kind": "Statement",
+   "n": "",
+   "t": "VA Research Wrap Up: New findings on opioid use disorder, osteoporosis and hepatitis C",
+   "u": "https://news.va.gov/151776/va-research-opioid-use-osteoporosis-hepatitis-c/",
+   "d": "2026-12-18T14:30:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
    ],
    "feed": "Department statements",
    "lead": 2
@@ -770,6 +818,22 @@
    "lead": 2
   },
   {
+   "id": "st:https://news.va.gov/151906/acquisition-outcomes-oalc-supports-veterans/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Stronger acquisition, better outcomes: How OALC’s transformation supports Veterans",
+   "u": "https://news.va.gov/151906/acquisition-outcomes-oalc-supports-veterans/",
+   "d": "2026-12-17T21:30:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
+   ],
+   "feed": "Department statements",
+   "lead": 2
+  },
+  {
    "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-wright-brothers-day-cae2/",
    "kind": "Statement",
    "n": "",
@@ -831,6 +895,38 @@
    "lead": 2
   },
   {
+   "id": "st:https://news.va.gov/151856/genetic-testing-helps-personalize-medications/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Genetic testing helps VA personalize medications",
+   "u": "https://news.va.gov/151856/genetic-testing-helps-personalize-medications/",
+   "d": "2026-12-17T15:30:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
+   ],
+   "feed": "Department statements",
+   "lead": 2
+  },
+  {
+   "id": "st:https://news.va.gov/151746/brothers-unite-for-emergency-preparedness/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Different paths, shared purpose: Brothers unite for emergency preparedness",
+   "u": "https://news.va.gov/151746/brothers-unite-for-emergency-preparedness/",
+   "d": "2026-12-17T14:30:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
+   ],
+   "feed": "Department statements",
+   "lead": 2
+  },
+  {
    "id": "st:https://www.hhs.gov/press-room/hhs-ocr-settles-ransomware-investigation-of-central-kentucky-radiology-pllc.html",
    "kind": "Statement",
    "n": "",
@@ -842,6 +938,22 @@
    "side": "said",
    "who": [
     "kennedy"
+   ],
+   "feed": "Department statements",
+   "lead": 2
+  },
+  {
+   "id": "st:https://news.va.gov/151927/remembering-the-wereth-11-whose-sacrifice-was-nearly-lost-to-history/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Remembering the Wereth 11, whose sacrifice was nearly lost to history",
+   "u": "https://news.va.gov/151927/remembering-the-wereth-11-whose-sacrifice-was-nearly-lost-to-history/",
+   "d": "2026-12-17T13:30:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
    ],
    "feed": "Department statements",
    "lead": 2
@@ -1196,6 +1308,22 @@
    ]
   },
   {
+   "id": "st:https://news.va.gov/151777/va-completes-major-data-upgrade-federal-ehr/",
+   "kind": "Statement",
+   "n": "",
+   "t": "VA completes major health data upgrade to Federal EHR",
+   "u": "https://news.va.gov/151777/va-completes-major-data-upgrade-federal-ehr/",
+   "d": "2026-12-16T21:30:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
+   ],
+   "feed": "Department statements",
+   "lead": 2
+  },
+  {
    "id": "st:https://www.hhs.gov/press-room/usha-vance-kathryn-burgum-strong-families-healthy-futures-addiction-prevention.html",
    "kind": "Statement",
    "n": "",
@@ -1228,6 +1356,22 @@
    "lead": 2
   },
   {
+   "id": "st:https://news.va.gov/151845/veterans-health-hackathon-problems-to-solutions/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Veterans Health Hackathon turns problems into solutions",
+   "u": "https://news.va.gov/151845/veterans-health-hackathon-problems-to-solutions/",
+   "d": "2026-12-16T15:30:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
+   ],
+   "feed": "Department statements",
+   "lead": 2
+  },
+  {
    "id": "st:https://www.war.gov/News/Releases/Release/Article/4679776/joint-statement-between-secretary-of-war-pete-hegseth-and-republic-of-korea-min/",
    "kind": "Statement",
    "n": "",
@@ -1239,6 +1383,22 @@
    "side": "said",
    "who": [
     "hegseth"
+   ],
+   "feed": "Department statements",
+   "lead": 2
+  },
+  {
+   "id": "st:https://news.va.gov/151756/beyond-broken-recognizing-patterns-we-carry/",
+   "kind": "Statement",
+   "n": "",
+   "t": "I couldn’t heal what I couldn’t yet see: Recognizing the patterns we carry",
+   "u": "https://news.va.gov/151756/beyond-broken-recognizing-patterns-we-carry/",
+   "d": "2026-12-16T14:30:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
    ],
    "feed": "Department statements",
    "lead": 2
@@ -1430,6 +1590,22 @@
    "lead": 3
   },
   {
+   "id": "st:https://news.va.gov/151727/nurse-noah-clamans-exemplify-va-care/",
+   "kind": "Statement",
+   "n": "",
+   "t": "Nurse Noah Claman’s humility, hope and humor exemplify VA care",
+   "u": "https://news.va.gov/151727/nurse-noah-clamans-exemplify-va-care/",
+   "d": "2026-12-15T21:30:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
+   ],
+   "feed": "Department statements",
+   "lead": 2
+  },
+  {
    "id": "wh:https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-bill-of-rights-day/",
    "kind": "Statement",
    "n": "",
@@ -1470,6 +1646,22 @@
    "feed": "White House actions",
    "lead": 1,
    "side": "done"
+  },
+  {
+   "id": "st:https://news.va.gov/151828/va-hiring-pathway-reunites-veteran-psychologist/",
+   "kind": "Statement",
+   "n": "",
+   "t": "VA hiring pathway reunites Veteran with trusted psychologist",
+   "u": "https://news.va.gov/151828/va-hiring-pathway-reunites-veteran-psychologist/",
+   "d": "2026-12-15T19:30:00Z",
+   "src": "Secretary of Veterans Affairs (official site)",
+   "note": "",
+   "side": "said",
+   "who": [
+    "collins"
+   ],
+   "feed": "Department statements",
+   "lead": 2
   },
   {
    "id": "st:https://www.war.gov/News/Releases/Release/Article/4678371/department-of-war-releases-new-mypay-mobile-app-for-all-military-retirees-annui/",
@@ -3321,202 +3513,6 @@
    "note": "",
    "feed": "Bills, summits and agreements",
    "lead": 2
-  },
-  {
-   "id": "fra:C1-2026-23530",
-   "kind": "Final rule",
-   "n": "",
-   "t": "Automatic Enrollment Requirements Under Section 414A",
-   "u": "https://www.federalregister.gov/documents/2026/12/08/C1-2026-23530/automatic-enrollment-requirements-under-section-414a",
-   "d": "2026-12-08T12:00:00Z",
-   "src": "Federal Register",
-   "note": "",
-   "side": "done",
-   "who": [
-    "bessent"
-   ],
-   "feed": "Department actions",
-   "lead": 3
-  },
-  {
-   "id": "fra:2026-24895",
-   "kind": "Proposed rule",
-   "n": "",
-   "t": "Special Conditions: Embraer S.A. Model ERJ 190-400 Airplane; Embraer Enhanced Takeoff System",
-   "u": "https://www.federalregister.gov/documents/2026/12/08/2026-24895/special-conditions-embraer-sa-model-erj-190-400-airplane-embraer-enhanced-takeoff-system",
-   "d": "2026-12-08T12:00:00Z",
-   "src": "Federal Register",
-   "note": "",
-   "side": "done",
-   "who": [
-    "duffy"
-   ],
-   "feed": "Department actions",
-   "lead": 3
-  },
-  {
-   "id": "fra:2026-24891",
-   "kind": "Final rule",
-   "n": "",
-   "t": "Impact Aid Programs; Corrections",
-   "u": "https://www.federalregister.gov/documents/2026/12/08/2026-24891/impact-aid-programs-corrections",
-   "d": "2026-12-08T12:00:00Z",
-   "src": "Federal Register",
-   "note": "",
-   "side": "done",
-   "who": [
-    "mcmahon"
-   ],
-   "feed": "Department actions",
-   "lead": 3
-  },
-  {
-   "id": "fra:2026-24887",
-   "kind": "Final rule",
-   "n": "",
-   "t": "Imposition of Special Measure Prohibiting Certain Transmittal of Funds Involving MEXC Global; Extension of Effective Date",
-   "u": "https://www.federalregister.gov/documents/2026/12/08/2026-24887/imposition-of-special-measure-prohibiting-certain-transmittal-of-funds-involving-mexc-global",
-   "d": "2026-12-08T12:00:00Z",
-   "src": "Federal Register",
-   "note": "",
-   "side": "done",
-   "who": [
-    "bessent"
-   ],
-   "feed": "Department actions",
-   "lead": 3
-  },
-  {
-   "id": "fra:2026-24884",
-   "kind": "Proposed rule",
-   "n": "",
-   "t": "Population Exposure Analysis Burden Reducing Clarification",
-   "u": "https://www.federalregister.gov/documents/2026/12/08/2026-24884/population-exposure-analysis-burden-reducing-clarification",
-   "d": "2026-12-08T12:00:00Z",
-   "src": "Federal Register",
-   "note": "",
-   "side": "done",
-   "who": [
-    "duffy"
-   ],
-   "feed": "Department actions",
-   "lead": 3
-  },
-  {
-   "id": "fra:2026-24883",
-   "kind": "Proposed rule",
-   "n": "",
-   "t": "Ground Safety Requirements Exception for Commercial Sites Located on Federal Launch or Reentry Sites",
-   "u": "https://www.federalregister.gov/documents/2026/12/08/2026-24883/ground-safety-requirements-exception-for-commercial-sites-located-on-federal-launch-or-reentry-sites",
-   "d": "2026-12-08T12:00:00Z",
-   "src": "Federal Register",
-   "note": "",
-   "side": "done",
-   "who": [
-    "duffy"
-   ],
-   "feed": "Department actions",
-   "lead": 3
-  },
-  {
-   "id": "fra:2026-24872",
-   "kind": "Final rule",
-   "n": "",
-   "t": "Atlantic Highly Migratory Species; Atlantic Bluefin Tuna Fisheries; Closure of the General Category December Fishery for 2026",
-   "u": "https://www.federalregister.gov/documents/2026/12/08/2026-24872/atlantic-highly-migratory-species-atlantic-bluefin-tuna-fisheries-closure-of-the-general-category",
-   "d": "2026-12-08T12:00:00Z",
-   "src": "Federal Register",
-   "note": "",
-   "side": "done",
-   "who": [
-    "lutnick"
-   ],
-   "feed": "Department actions",
-   "lead": 3
-  },
-  {
-   "id": "fra:2026-24858",
-   "kind": "Proposed rule",
-   "n": "",
-   "t": "Fisheries of the Exclusive Economic Zone off Alaska; Amendment 128 to the FMP for Groundfish of the Bering Sea and Aleutian Islands Management Area and Amendment 116 to the FMP for the Groundfish Fisheries of the Gulf of Alaska; Small sablefish release",
-   "u": "https://www.federalregister.gov/documents/2026/12/08/2026-24858/fisheries-of-the-exclusive-economic-zone-off-alaska-amendment-128-to-the-fmp-for-groundfish-of-the",
-   "d": "2026-12-08T12:00:00Z",
-   "src": "Federal Register",
-   "note": "",
-   "side": "done",
-   "who": [
-    "lutnick"
-   ],
-   "feed": "Department actions",
-   "lead": 3
-  },
-  {
-   "id": "fra:2026-24839",
-   "kind": "Proposed rule",
-   "n": "",
-   "t": "Federal Scholarship Tax Credit; Hearing",
-   "u": "https://www.federalregister.gov/documents/2026/12/08/2026-24839/federal-scholarship-tax-credit-hearing",
-   "d": "2026-12-08T12:00:00Z",
-   "src": "Federal Register",
-   "note": "",
-   "side": "done",
-   "who": [
-    "bessent"
-   ],
-   "feed": "Department actions",
-   "lead": 3
-  },
-  {
-   "id": "fra:2026-24834",
-   "kind": "Final rule",
-   "n": "",
-   "t": "Sunlamp Products; Amendment to Performance Standard",
-   "u": "https://www.federalregister.gov/documents/2026/12/08/2026-24834/sunlamp-products-amendment-to-performance-standard",
-   "d": "2026-12-08T12:00:00Z",
-   "src": "Federal Register",
-   "note": "",
-   "side": "done",
-   "who": [
-    "kennedy"
-   ],
-   "significant": true,
-   "feed": "Department actions",
-   "lead": 1
-  },
-  {
-   "id": "fra:2026-24833",
-   "kind": "Final rule",
-   "n": "",
-   "t": "Rescission of the Western Order Regulation",
-   "u": "https://www.federalregister.gov/documents/2026/12/08/2026-24833/rescission-of-the-western-order-regulation",
-   "d": "2026-12-08T12:00:00Z",
-   "src": "Federal Register",
-   "note": "",
-   "side": "done",
-   "who": [
-    "rollins"
-   ],
-   "feed": "Department actions",
-   "lead": 3,
-   "related": [
-    4
-   ]
-  },
-  {
-   "id": "fra:2026-24827",
-   "kind": "Final rule",
-   "n": "",
-   "t": "Oranges and Grapefruit Grown in Lower Rio Grande Valley in Texas; Increased Assessment Rate",
-   "u": "https://www.federalregister.gov/documents/2026/12/08/2026-24827/oranges-and-grapefruit-grown-in-lower-rio-grande-valley-in-texas-increased-assessment-rate",
-   "d": "2026-12-08T12:00:00Z",
-   "src": "Federal Register",
-   "note": "",
-   "side": "done",
-   "who": [
-    "rollins"
-   ],
-   "feed": "Department actions",
-   "lead": 3
   }
  ],
  "events": [
