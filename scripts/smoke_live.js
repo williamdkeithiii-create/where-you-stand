@@ -1,0 +1,55 @@
+// Full check of the live test version on a phone-size screen (Will, Dec 19, 2026), read only: it changes nothing on the site.
+// Opens https://whereyoustand.app/ as a tester, walks each main screen, records script errors, failed loads and missing
+// content, and saves a screenshot of each screen to test-shots/full-*.png. Run: PW=<playwright> node scripts/smoke_live.js
+const { chromium } = require(process.env.PW); const fs = require('fs');
+const BASE = process.env.BASE || 'https://whereyoustand.app/';
+(async () => {
+  fs.mkdirSync('test-shots', { recursive: true });
+  const b = await chromium.launch(); let bad = 0, n = 0; const ok = (c, w) => { n++; if (!c) bad++; console.log((c ? '  ok   ' : '  FAIL ') + w); };
+  const c = await b.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, deviceScaleFactor: 2 });
+  const p = await c.newPage(); const errs = [], fails = [], cons = [];
+  p.on('pageerror', e => errs.push(String(e).slice(0, 200)));
+  p.on('console', m => { if (m.type() === 'error') cons.push(m.text().slice(0, 200)); });
+  p.on('response', r => { const u = r.url(); if (r.status() >= 400 && u.startsWith(BASE)) fails.push(r.status() + ' ' + u.replace(BASE, '/')); });
+  p.on('requestfailed', r => { const u = r.url(); if (u.startsWith(BASE)) fails.push('failed ' + u.replace(BASE, '/') + ' ' + (r.failure() || {}).errorText); });
+  const shot = async name => { try { await p.screenshot({ path: `test-shots/full-${name}.png` }); } catch (_) {} };
+  const step = async (name, fn) => { try { await fn(); } catch (e) { ok(false, name + ': ' + String(e).slice(0, 160)); } };
+  const home = async () => { await p.evaluate(() => { try { HOME.go('home'); } catch (_) {} }); await p.waitForTimeout(800); };
+  await p.goto(BASE + '?tester=wys-test-7k2', { waitUntil: 'load' });
+  await p.evaluate(() => { localStorage.setItem('wysOnbSeen', '1'); });
+  await p.goto(BASE, { waitUntil: 'load' }); await p.waitForTimeout(9000);
+  await step('home', async () => { const t = await p.evaluate(() => document.body.innerText); ok(/Your reps/i.test(t) && /Quiz/i.test(t) && /Tally/i.test(t), 'home loads with Your reps, Quiz and Tally'); await shot('1-home'); });
+  await step('quiz', async () => { await p.getByText(/^Quiz$/).first().click(); await p.waitForTimeout(1500);
+    const q = await p.evaluate(() => { const d = [...document.querySelectorAll('dialog[open],[role=dialog],.ov:not([hidden]),#overlay:not([hidden])')].filter(x => x.offsetHeight > 100); return d.length ? d[0].innerText.slice(0, 300) : ''; });
+    ok(q.length > 20, 'quiz opens: ' + q.replace(/\s+/g, ' ').slice(0, 90)); await shot('2-quiz'); await p.keyboard.press('Escape'); await p.waitForTimeout(500);
+    await p.evaluate(() => { const x = [...document.querySelectorAll('button')].find(b => /^(×|Close|Not now|Skip)$/i.test(b.textContent.trim()) && b.offsetParent); if (x) x.click(); }); await p.waitForTimeout(500); });
+  await step('zip', async () => { await p.evaluate(() => { localStorage.setItem('wys_zip', '90012'); localStorage.setItem('wysProfile', JSON.stringify({ v: 1, done: true, zip: '90012', follows: [], alerts: false })); });
+    await p.goto(BASE, { waitUntil: 'load' }); await p.waitForTimeout(9000);
+    const t = await p.evaluate(() => document.body.innerText);
+    const names = ['Gomez', 'Padilla', 'Schiff', 'Newsom', 'Bass'].filter(x => t.includes(x));
+    ok(names.length >= 3, 'ZIP 90012 shows its officials: ' + names.join(', ')); await shot('3-zip-reps'); });
+  await step('card', async () => { const clicked = await p.evaluate(() => { const el = [...document.querySelectorAll('button,a,[role=button]')].find(x => /Gomez/.test(x.textContent) && x.offsetParent); if (el) { el.click(); return el.textContent.trim().slice(0, 60); } return ''; });
+    await p.waitForTimeout(2500); const t = await p.evaluate(() => { const d = [...document.querySelectorAll('[role=dialog],dialog[open],#overlay:not([hidden]),.cm,.card-open')].filter(x => x.offsetHeight > 100)[0]; return d ? d.innerText : document.body.innerText; });
+    ok(!!clicked && /Gomez/.test(t) && /\b[ABCDF][+-]?\b/.test(t) && /grade/i.test(t), 'tapping Rep. Gomez opens his card with a grade'); await shot('4-card');
+    const links = await p.evaluate(() => [...document.querySelectorAll('a[href^="http"]')].filter(a => a.offsetParent).map(a => a.href).slice(0, 40)); fs.writeFileSync('test-shots/full-card-links.txt', links.join('\n'));
+    await p.keyboard.press('Escape'); await p.waitForTimeout(400); await home(); });
+  await step('local', async () => { const has = await p.evaluate(() => { const b = [...document.querySelectorAll('button')].find(x => x.textContent.trim() === 'Local' && x.offsetParent); if (b) b.click(); return !!b; }); await p.waitForTimeout(1500);
+    const t = await p.evaluate(() => document.body.innerText); ok(has && /(Council|Supervisor|Mayor)/i.test(t), 'Local tab shows city and county officials'); await shot('5-local'); });
+  await step('ticker', async () => { const r = await p.evaluate(() => { const x = document.querySelector('#abRun .ab-i:not(.ab-dup)'); if (!x) return null; x.dispatchEvent(new MouseEvent('click', { bubbles: true })); const cd = document.getElementById('abCard'); return cd && !cd.hidden ? cd.innerText.slice(0, 120) : ''; });
+    ok(!!r, 'ticker item opens its card: ' + String(r).replace(/\s+/g, ' ').slice(0, 80)); await shot('6-ticker'); await p.evaluate(() => { const x = document.querySelector('#abCard .ab-x'); if (x) x.click(); }); });
+  await step('tally', async () => { await p.evaluate(() => HOME.go('tally')); await p.waitForTimeout(4000);
+    const r = await p.evaluate(() => ({ dots: document.querySelectorAll('#congWrap svg circle, #congWrap svg path').length, nav: (document.getElementById('cgMNav') || {}).innerText || '', recent: document.querySelectorAll('#cgRecent [data-rv]').length }));
+    ok(r.dots > 400 && r.nav && r.recent > 0, `Tally shows the seat dots (${r.dots}), current vote (${r.nav.replace(/\s+/g, ' ')}) and ${r.recent} recent votes`);
+    await p.evaluate(() => { const t = document.getElementById('cgMNav'); if (t) t.scrollIntoView({ block: 'center' }); }); await p.waitForTimeout(400); await shot('7-tally'); });
+  await step('resources', async () => { await p.evaluate(() => HOME.go('map')); await p.waitForTimeout(600); await p.evaluate(() => document.querySelector('#mapTabs [data-tab="resources"]').click()); await p.waitForTimeout(800);
+    await p.selectOption('#resState', { label: 'California' }).catch(() => p.selectOption('#resState', { index: 5 })); await p.waitForTimeout(600);
+    const r = await p.evaluate(() => { const o = document.getElementById('resOut'); return o ? [...o.querySelectorAll('a')].map(a => a.href) : []; });
+    ok(r.length > 0 && r.every(u => u.startsWith('https://')), 'Voting resources gives the state election office link: ' + (r[0] || 'none'));
+    await p.evaluate(() => document.getElementById('resWrap').scrollIntoView()); await p.waitForTimeout(300); await shot('8-resources'); });
+  await step('about', async () => { const r = await p.request.get(BASE + 'about.html'); ok(r.status() === 200, 'About page loads (' + r.status() + ')'); });
+  await step('app', async () => { const r = await p.request.get(BASE + '?source=app'); const t = await r.text(); ok(r.status() === 200 && t.includes('wysAdminBar'), 'the phone app address loads the same page as the site'); });
+  ok(!errs.length, 'no script errors' + (errs.length ? ': ' + [...new Set(errs)].slice(0, 5).join(' / ') : ''));
+  ok(!fails.length, 'no failed loads on the site' + (fails.length ? ': ' + [...new Set(fails)].slice(0, 8).join(' / ') : ''));
+  if (cons.length) console.log('  note console errors: ' + [...new Set(cons)].slice(0, 6).join(' / '));
+  console.log(`\nFULL CHECK: ${n - bad} of ${n} checks pass`); await b.close(); process.exit(bad ? 1 : 0);
+})();

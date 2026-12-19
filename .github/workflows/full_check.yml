@@ -1,0 +1,77 @@
+name: Full check of the test version (full-check branch, read only)
+
+# Will, Dec 19, 2026: before more testers get it, check every main screen of the live test version on a phone-size screen.
+# Read only: runs the existing checks against the live site and this copy of main, and saves screenshots to this branch.
+on:
+  push:
+    branches: [full-check]
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: full-check
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install a browser
+        run: |
+          mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm i -s playwright@1.49.1 && npx playwright install --with-deps chromium
+      - name: LIVE every main screen at phone size
+        if: always()
+        run: PW=/tmp/pw/node_modules/playwright node scripts/smoke_live.js
+      - name: LIVE ticker scrolls and opens grades
+        if: always()
+        run: BASE=https://whereyoustand.app/ PW=/tmp/pw/node_modules/playwright node scripts/test_ticker_motion.js
+      - name: LIVE vote explanations (ticker card, Tally, Voting resources)
+        if: always()
+        run: BASE=https://whereyoustand.app/ PW=/tmp/pw/node_modules/playwright node scripts/test_vote_terms.js
+      - name: LIVE reps' posts stay paid
+        if: always()
+        run: BASE=https://whereyoustand.app/ PW=/tmp/pw/node_modules/playwright node scripts/test_paywall_posts.js
+      - name: LIVE administration bar and tester link
+        if: always()
+        run: PW=/tmp/pw/node_modules/playwright node scripts/check_live_admin.js
+      - name: LIVE quiz both ways
+        if: always()
+        run: NODE_PATH=/tmp/pw/node_modules node scripts/test_quiz.js https://whereyoustand.app/
+      - name: Page checks on the main copy (administration, mayors and app.json match, council and county, state money, lawmaker links, trending)
+        if: always()
+        run: |
+          set +e; r=0
+          for t in test_admin test_mayors test_local_roster test_state_money test_leg_links test_trending; do
+            echo "== $t"; PW=/tmp/pw/node_modules/playwright node scripts/$t.js || r=1
+          done
+          exit $r
+      - name: First visit, class labels, data freshness
+        if: always()
+        run: |
+          set +e; r=0
+          python3 -I scripts/check_first_visit.py . || r=1
+          python3 -I scripts/check_labels.py . || r=1
+          python3 -I scripts/freshness_check.py . || r=1
+          exit $r
+      - name: Help and resource links load
+        if: always()
+        run: python3 -I scripts/check_resources.py .
+      - name: Save screenshots to this branch
+        if: always()
+        run: |
+          git config user.name "where-you-stand-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add test-shots/full-* test-shots/terms-* || true
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -q -m "Full check screenshots [skip ci]"
+          git push -q origin HEAD:full-check
