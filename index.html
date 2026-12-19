@@ -1060,12 +1060,12 @@ html.wh-on .wys-me{top:8px;bottom:auto;right:12px;padding:7px 12px;font-size:12p
     </div>
   </section>
 <section class="panel" aria-labelledby="gov-h"><h2 id="gov-h">Governor report cards</h2>
-<p class="msrc">Said vs. Done grades for 46 sitting governors, re-checked Dec 18, 2026. Same rules for every party. See "How Said vs. Done grades work" below.</p>
+<p class="msrc">Said vs. Done grades for 47 sitting governors, re-checked Dec 18, 2026. Same rules for every party. See "How Said vs. Done grades work" below.</p>
 <label>Pick a state: <select id="rcState"><option value="">Choose…</option></select></label>
 <div id="rcOut"></div>
 </section>
 <section class="panel" aria-labelledby="grade-h"><h2 id="grade-h">How Said vs. Done grades work</h2>
-<p>Grades now cover 46 sitting governors. The other states are still being checked and show “Grade coming.” These are the rules, and they are the same for every party.</p>
+<p>Grades now cover 47 sitting governors. The other states are still being checked and show “Grade coming.” These are the rules, and they are the same for every party.</p>
 <p><strong>Who is graded:</strong> current officeholders, because they have a record in office to check.</p>
 <p><strong>Said:</strong> the first 10 specific, checkable promises in the official's first major official address of their current term (for governors, the State of the State or the equivalent address), taken in order from top to bottom. Each promise has a date and a source. Promises are chosen the same way for everyone. Every promise picked is rated; none are dropped.</p>
 <p><strong>Said source:</strong> the official text of the address, or the governor’s official release summarizing it.</p>
@@ -3778,7 +3778,7 @@ const HOME=(()=>{
   const ivLine=n=>{ const v=(window.WYS_IV||{})[n]; return v?`<span class="wh-miss">In interviews: ${v.g?`<b style="display:inline;font-size:inherit">${esc(v.g)}</b> (${v.pct}/100)`:'not enough record yet'}</span>`:''; };
   document.addEventListener('wys:iv',()=>{ try{ if(document.documentElement.classList.contains('wh-on')) render(); else if(st.sel) select(st.sel); }catch(e){} });
   const GC={A:'#1f9d6b',B:'#5aa832',C:'#d9a400',D:'#e07b24',F:'#d64541'};
-  /* Owner hold: Kansas shows "Grade coming" until re-checked */ const GOV_HOLD=['Kansas']; try{ if(Array.isArray(window.WYS_GOV)) window.WYS_GOV=window.WYS_GOV.filter(g=>!GOV_HOLD.includes(g.st)); }catch(e){}
+  /* Owner holds (none now). Kansas released by Will, Dec 18, 2026, after a re-check against the official text in the House Journal */ const GOV_HOLD=[]; try{ if(Array.isArray(window.WYS_GOV)) window.WYS_GOV=window.WYS_GOV.filter(g=>!GOV_HOLD.includes(g.st)); }catch(e){}
   function gov(ab){ ab=ab||ME.P.st; const st=STN[ab]; if(!st) return null; return (window.WYS_GOV||[]).find(g=>g.st===st)||{st,none:true,name:(()=>{ try{ const s=GOV_NOW[ab]; return s&&!s.same?s.name:''; }catch(e){ return ''; } })()}; }
   function govHTML(ab){ const g=gov(ab); if(!g) return '';
     if(g.none) return `<button type="button" class="wh-rep wh-gov" data-act="gov"><span class="wh-grade none">?</span><b>${esc(g.name||(g.st+' governor'))}</b><em>${g.name?'Governor · '+esc(g.st)+' · ':''}Said vs. Done grade coming</em></button>`;

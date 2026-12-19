@@ -102,7 +102,7 @@ def rec_grade(att_pair, law_label, fund=None):
     return out
 
 
-GOV_HOLD = ['Kansas']  # owner hold: "Grade coming" until re-checked (same list as the site)
+GOV_HOLD = []  # owner hold: "Grade coming" until re-checked (same list as the site)
 
 
 def party_letter(p):
