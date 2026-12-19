@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T08:06:56Z",
+ "updated": "2026-12-19T09:15:59Z",
  "people": 659,
  "feeds": {
   "https://www.cbsnews.com/latest/rss/face-the-nation": "ok",
@@ -10,18 +10,6 @@
   "https://www.whitehouse.gov/releases/feed/": "ok"
  },
  "items": [
-  {
-   "id": "iv:https://www.cbsnews.com/video/121826-the-takeout-with-major-garrett/",
-   "t": "The Takeout with Major Garrett, Dec. 18, 2026: excerpts of Robert Costa's interview with Speaker Mike Johnson",
-   "u": "https://www.cbsnews.com/video/121826-the-takeout-with-major-garrett/",
-   "d": "2026-12-18",
-   "outlet": "CBS News",
-   "who": [
-    "Mike Johnson"
-   ],
-   "status": "not a full interview",
-   "note": "Excerpts only. CBS says the full Johnson interview airs Jan. 2, 2027. It also says Sen. Bernie Sanders' interview airs on Face the Nation Dec. 20; check for that full transcript."
-  },
   {
    "id": "iv:https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/",
    "t": "Rubio says Somalis without permanent residence can be deported",
@@ -134,6 +122,18 @@
    ],
    "status": "to be checked",
    "note": "Full video on the outlet's own YouTube channel. Captions stop just before the sign-off; confirm the video runs to the end of the interview. Opens with hearing footage; the interview follows. Not tried in the evening run of Dec. 18: YouTube refused a test read of another video. YouTube refused automated reading again Dec. 19."
+  },
+  {
+   "id": "iv:https://www.cbsnews.com/video/121826-the-takeout-with-major-garrett/",
+   "t": "The Takeout with Major Garrett, Dec. 18, 2026: excerpts of Robert Costa's interview with Speaker Mike Johnson",
+   "u": "https://www.cbsnews.com/video/121826-the-takeout-with-major-garrett/",
+   "d": "2026-12-18",
+   "outlet": "CBS News",
+   "who": [
+    "Mike Johnson"
+   ],
+   "status": "not a full interview",
+   "note": "Excerpts only. CBS says the full Johnson interview airs Jan. 2, 2027. It also says Sen. Bernie Sanders' interview airs on Face the Nation Dec. 20; check for that full transcript."
   },
   {
    "id": "iv:https://www.pbs.org/newshour/show/u-s-can-no-longer-trust-corporations-to-keep-ai-chips-out-of-china-gop-sen-banks-says",
