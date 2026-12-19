@@ -4034,48 +4034,43 @@
    "date": "2026-11-08",
    "transcript_url": "https://www.cbsnews.com/news/read-the-full-transcript-of-ross-douthats-interview-with-president-trump/",
    "video_url": "https://www.cbsnews.com/video/president-donald-trumps-extended-november-2026-60-minutes-interview/",
-   "skipped_count": 0,
+   "skipped_count": 51,
    "status": "held",
-   "held_reason": "Recorded Nov. 6, aired Nov. 8, 2026. 44 statements are rated and both reviewers agree on all of them, with words checked against the captions of CBS's own extended video (the diesel sanctions statement was settled on Dec. 17 after the Treasury license was reopened). 33 more, listed under pending, still need grading, and the skipped list still has to be written. Will's decision, Dec. 18: that work is done in one dedicated session, now under way; scheduled runs skip this interview until it is updated. Statement 29 also needs a search of Netflix's SEC filings.",
-   "checked": "2026-12-17",
+   "held_reason": "Recorded Nov. 6, aired Nov. 8, 2026. 78 statements are rated and both reviewers agree on all of them. Six more are listed under pending: for three, the official record exists but its site refused automated reading (Ohio's certified Senate results, market data for Nov. 5, and the War Department transcript with the raid's troop count), and three still need grading. Statement 60 also needs someone to listen to CBS's video, because the words 'thousands of them' are not in its captions. Statement 54 needs a look at Netflix's SEC filings, which could not be opened. Scheduled runs skip this interview until a person has checked those pages.",
+   "checked": "2026-12-18",
    "pending": [
-    "In Iowa, it was $1.85 cents a gallon",
-    "I settled eight wars",
-    "They had 11 planes shot down",
-    "The prime minister of Pakistan said, \"Trump saved 30-50 million lives.\"",
-    "Husted was 15 down; he ended up losing by a point, maybe less",
-    "30 rallies in, like, 28 days",
-    "we lost yesterday ... $3 trillion",
-    "way beyond anybody's expectations ... by over 125,000, 130,000",
-    "401(k)s are at their all-time high",
-    "the three [sites] that we blew up",
-    "more oil going through the Hormuz Strait than at the beginning of the war",
-    "those countries ... are going to pay us back any and all costs (promise)",
-    "atomic energy went in and they said it was the most accurate imaginable",
-    "many of those people ... were from prisons ... mental institutions",
-    "We've gotten most of 'em out (people convicted of homicide)",
-    "Eli Lilly, Merck, Pfizer ... hundreds of billions",
-    "They're building 'em in Finland",
-    "the DOJ ... we called them (AI company)",
-    "We won that [Venezuela] war in less than one hour",
-    "nobody was killed",
-    "billions of dollars already (Venezuela)",
-    "we had 201; left the aircraft carriers at 1:00 in the morning",
-    "they're right now awaiting trial",
-    "Their air force is gone",
-    "most of my money ... given to the biggest firms on Wall Street; 40,000 / 50,000 stocks",
-    "that war never happened during my four years",
-    "a meeting ... on Saturday ... to Tuesday (Abu Dhabi)",
-    "anti-tank busters; Obama gave them sheets",
-    "he turned it back up (Starlink)",
-    "Every group of police endorsed me, the fraternal order",
-    "18 people, and that includes Venezuela",
-    "50 times what the war has cost (Venezuela)",
-    "Afghanistan, 20 years, thousands; Iraq War, nine years, 5,000"
+    "Jon Husted ... was 15 down; he ended up losing by a point, maybe less (Ohio's certified results page refused automated reading)",
+    "we lost yesterday ... $3 trillion (no index publisher or Federal Reserve data for Nov. 5 could be opened)",
+    "we had 201 (the War Department transcript with the troop count refused automated reading)",
+    "giving us his prison population (Venezuela)",
+    "they're giving the excess electric into the old grid",
+    "I'm gonna find out about it right after this interview (promise)"
    ],
    "statements": [
     {
      "n": 1,
+     "kind": "claim",
+     "quote": "In Iowa, it was $1.85 cents a gallon.",
+     "rating": "Does not match the record",
+     "why": "Iowa's agriculture department reported a statewide average of $2.55 a gallon for regular on Jan. 28, 2026, the day after his Iowa speech, and EIA's Midwest average did not go below $2.58 in 2026.",
+     "sources": [
+      {
+       "t": "Iowa Department of Agriculture weekly market report",
+       "u": "https://content.govdelivery.com/accounts/IACIO/bulletins/4067e80",
+       "d": "2026-01-28"
+      },
+      {
+       "t": "EIA, weekly Midwest regular gasoline price",
+       "u": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMM_EPMR_PTE_R20_DPG&f=W",
+       "d": "2026-11-02"
+      }
+     ],
+     "second": "Does not match the record",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 2,
      "kind": "claim",
      "quote": "when you look at $1.85 and you go up to $3.50, $4 -- still lower than Biden, lower than Obama",
      "rating": "Partly matches",
@@ -4092,7 +4087,76 @@
      "video_checked": true
     },
     {
-     "n": 2,
+     "n": 3,
+     "kind": "claim",
+     "quote": "I've settled eight wars.",
+     "rating": "Partly matches",
+     "why": "U.S.-backed ceasefires or agreements were reached in several of the conflicts he counts, but he said himself on Jan. 3 that Thailand and Cambodia had broken out again, and fighting in eastern Congo continued after that accord.",
+     "sources": [
+      {
+       "t": "Presidential documents: news conference on the Venezuela operation",
+       "u": "https://www.govinfo.gov/content/pkg/DCPD-202600003/html/DCPD-202600003.htm",
+       "d": "2026-01-03"
+      },
+      {
+       "t": "Congressional Research Service, Peace Process in Eastern Democratic Republic of Congo",
+       "u": "https://www.everycrsreport.com/reports/IN12619.html",
+       "d": "2025-12"
+      },
+      {
+       "t": "Congressional Research Service, India-Pakistan Conflict in Spring 2025",
+       "u": "https://www.congress.gov/crs_external_products/IF/HTML/IF13000.html",
+       "d": "2025-05"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 4,
+     "kind": "claim",
+     "quote": "They had 11 planes shot down.",
+     "rating": "No record found",
+     "why": "The Congressional Research Service reports only Pakistan's claim of five Indian jets; no official total of 11 was found.",
+     "sources": [
+      {
+       "t": "Congressional Research Service, India-Pakistan Conflict in Spring 2025",
+       "u": "https://www.congress.gov/crs_external_products/IF/HTML/IF13000.html",
+       "d": "2025-05"
+      }
+     ],
+     "second": "No record found",
+     "agree": true,
+     "searched": [
+      "Congressional Research Service",
+      "Presidential documents on govinfo.gov"
+     ]
+    },
+    {
+     "n": 5,
+     "kind": "claim",
+     "quote": "The prime minister of Pakistan said, \"Trump saved 30-50 million lives.\"",
+     "rating": "Partly matches",
+     "why": "Pakistan's state broadcaster reported on Feb. 19, 2026 that the prime minister said his role in the ceasefire may have saved tens of millions of people. No record of the prime minister giving 30 to 50 million was found; the President quoted him as saying 25 million that same day.",
+     "sources": [
+      {
+       "t": "Radio Pakistan, state broadcaster",
+       "u": "https://radio.gov.pk/19-02-2026/pm-calls-for-credible-pathway-to-palestinians-self-determination",
+       "d": "2026-02-19"
+      },
+      {
+       "t": "Presidential documents: Board of Peace meeting, Feb. 19, 2026",
+       "u": "https://www.govinfo.gov/content/pkg/DCPD-202600120/pdf/DCPD-202600120.pdf",
+       "d": "2026-02-19"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 6,
      "kind": "claim",
      "quote": "I won South Carolina by the highest vote in history by far.",
      "rating": "Matches the record",
@@ -4113,7 +4177,7 @@
      "agree": true
     },
     {
-     "n": 3,
+     "n": 7,
      "kind": "claim",
      "quote": "I won Texas by the highest vote in history by far.",
      "rating": "Matches the record",
@@ -4134,7 +4198,7 @@
      "agree": true
     },
     {
-     "n": 4,
+     "n": 8,
      "kind": "claim",
      "quote": "I won Ohio by the most votes in history too.",
      "rating": "Matches the record",
@@ -4155,7 +4219,29 @@
      "agree": true
     },
     {
-     "n": 5,
+     "n": 9,
+     "kind": "claim",
+     "quote": "I did I think 30 rallies in, like, 28 days or something.",
+     "rating": "Partly matches",
+     "why": "The count of 30 is about right, but over 33 days, from Oct. 1 to Nov. 2; about 25 were in the last 28 days. White House records show his travel to 29 of the 30 stops but do not label them rallies.",
+     "sources": [
+      {
+       "t": "Digest of Other White House Announcements, 2026",
+       "u": "https://www.govinfo.gov/content/pkg/DCPD-2026DIGEST/html/DCPD-2026DIGEST.htm",
+       "d": "2026"
+      },
+      {
+       "t": "American Presidency Project, rally remarks, Vandalia, Ohio",
+       "u": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-ohio-republican-candidates-vandalia-ohio",
+       "d": "2026-10-03"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 10,
      "kind": "claim",
      "quote": "We have the highest stock market in history.",
      "rating": "Partly matches",
@@ -4172,7 +4258,7 @@
      "video_checked": true
     },
     {
-     "n": 6,
+     "n": 11,
      "kind": "claim",
      "quote": "The market lost almost 2,000 points",
      "rating": "Matches the record",
@@ -4188,7 +4274,7 @@
      "agree": true
     },
     {
-     "n": 7,
+     "n": 12,
      "kind": "claim",
      "quote": "We picked up $25 trillion in worth, in the worth of our-- in value. Nobody's ever done that before.",
      "rating": "Partly matches",
@@ -4205,7 +4291,7 @@
      "video_checked": true
     },
     {
-     "n": 8,
+     "n": 13,
      "kind": "claim",
      "quote": "you've just seen job numbers that came out the day after the election",
      "rating": "Does not match the record",
@@ -4222,7 +4308,24 @@
      "video_checked": true
     },
     {
-     "n": 9,
+     "n": 14,
+     "kind": "claim",
+     "quote": "the numbers are way beyond anybody's expectations by h-- by over 125,000, 130,000",
+     "rating": "Partly matches",
+     "why": "The October gain of 165,000 was above every forecast in Econoday's range of 40,000 to 100,000, but the gap over the 62,000 consensus was 103,000, not 125,000 or more.",
+     "sources": [
+      {
+       "t": "Econoday, Employment Situation, October 2026 (consensus and actual)",
+       "u": "https://us.econoday.com/byevent?fid=667027&lid=0&year=2026",
+       "d": "2026-11-06"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 15,
      "kind": "claim",
      "quote": "We had 165,000 jobs--",
      "rating": "Matches the record",
@@ -4238,7 +4341,7 @@
      "agree": true
     },
     {
-     "n": 10,
+     "n": 16,
      "kind": "claim",
      "quote": "So we have trillions of dollars right now being built in factories and everything else.",
      "rating": "Partly matches",
@@ -4255,7 +4358,28 @@
      "video_checked": true
     },
     {
-     "n": 11,
+     "n": 17,
+     "kind": "claim",
+     "quote": "401(k)s are at their all-time high by a lot.",
+     "rating": "Matches the record",
+     "why": "Fidelity, which tracks about 26 million 401(k) participants, reported record average balances in its latest report at the time, for the second quarter of 2026. \"By a lot\" is not graded.",
+     "sources": [
+      {
+       "t": "Fidelity, Q2 2026 retirement analysis",
+       "u": "https://about.fidelity.com/data-and-insights/q2-2026-retirement-analysis",
+       "d": "2026"
+      },
+      {
+       "t": "White House release on this interview",
+       "u": "https://www.whitehouse.gov/releases/2026/11/icymi-president-trump-on-60-minutes-we-have-historically-good-numbers/",
+       "d": "2026-11-09"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 18,
      "kind": "claim",
      "quote": "through Space Force, which I created",
      "rating": "Matches the record",
@@ -4271,7 +4395,7 @@
      "agree": true
     },
     {
-     "n": 12,
+     "n": 19,
      "kind": "claim",
      "quote": "The strait is open, Ross.",
      "rating": "Partly matches",
@@ -4288,7 +4412,71 @@
      "video_checked": true
     },
     {
-     "n": 13,
+     "n": 20,
+     "kind": "claim",
+     "quote": "\"There's more oil going through the Hormuz Strait than there was at the beginning of the war.\"",
+     "rating": "Does not match the record",
+     "why": "Congress's research service puts 2025 flows through the strait at about 20 million barrels a day, and EIA's October 2026 outlook said shipments had risen only slightly in September. EIA figures released Nov. 16 show 9.1 million in the third quarter, against 21.6 million before the war. The article he cites covered the whole Persian Gulf, including routes that bypass the strait.",
+     "sources": [
+      {
+       "t": "Congressional Research Service, The Strait of Hormuz (R45281)",
+       "u": "https://www.everycrsreport.com/reports/R45281.html",
+       "d": "2026"
+      },
+      {
+       "t": "EIA, Short-Term Energy Outlook, October 2026",
+       "u": "https://www.eia.gov/outlooks/steo/archives/Oct26.pdf",
+       "d": "2026-10"
+      },
+      {
+       "t": "EIA, Global Energy Security Data",
+       "u": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+       "d": "2026-11-16"
+      },
+      {
+       "t": "White House release on this interview",
+       "u": "https://www.whitehouse.gov/releases/2026/11/icymi-president-trump-on-60-minutes-we-have-historically-good-numbers/",
+       "d": "2026-11-09"
+      }
+     ],
+     "second": "Does not match the record",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 21,
+     "kind": "promise",
+     "quote": "those countries that we've protected are going to pay us back any and all costs that we've had for the war",
+     "rating": "Not testable yet",
+     "why": "He set the time as the end of the war, which was still going on, and no signed repayment agreement was found.",
+     "sources": [
+      {
+       "t": "White House release on this interview",
+       "u": "https://www.whitehouse.gov/releases/2026/11/icymi-president-trump-on-60-minutes-we-have-historically-good-numbers/",
+       "d": "2026-11-09"
+      }
+     ],
+     "second": "Not testable yet",
+     "agree": true
+    },
+    {
+     "n": 22,
+     "kind": "claim",
+     "quote": "we hit the three sites at-- at the time",
+     "rating": "Matches the record",
+     "why": "The International Atomic Energy Agency says the United States struck three of Iran's nuclear facilities on June 22, 2025.",
+     "sources": [
+      {
+       "t": "International Atomic Energy Agency report GOV/2026/33",
+       "u": "https://www.iaea.org/sites/default/files/gov2026-33.pdf",
+       "d": "2026-06-04"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 23,
      "kind": "claim",
      "quote": "They were two weeks away from having a nuclear weapon.",
      "rating": "Does not match the record",
@@ -4305,7 +4493,29 @@
      "video_checked": true
     },
     {
-     "n": 14,
+     "n": 24,
+     "kind": "claim",
+     "quote": "when atomic energy went in and they said, \"It was the most accurate imaginable--\"",
+     "rating": "Does not match the record",
+     "why": "The International Atomic Energy Agency reported in February and June 2026 that Iran had not let its inspectors into the sites struck in June 2025, so it could not assess them.",
+     "sources": [
+      {
+       "t": "International Atomic Energy Agency report GOV/2026/8",
+       "u": "https://www.iaea.org/sites/default/files/gov2026-8.pdf",
+       "d": "2026-02-27"
+      },
+      {
+       "t": "International Atomic Energy Agency report GOV/2026/33",
+       "u": "https://www.iaea.org/sites/default/files/gov2026-33.pdf",
+       "d": "2026-06-04"
+      }
+     ],
+     "second": "Does not match the record",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 25,
      "kind": "claim",
      "quote": "we had 25 million people come in through Biden over a four-year period",
      "rating": "Does not match the record",
@@ -4327,7 +4537,28 @@
      "video_checked": true
     },
     {
-     "n": 15,
+     "n": 26,
+     "kind": "claim",
+     "quote": "they were from prisons, they were drug dealers, they were from mental institutions",
+     "rating": "No record found",
+     "why": "Border agencies record some arrivals with criminal convictions, but no official record was found of people sent or released from prisons or mental institutions.",
+     "sources": [
+      {
+       "t": "Immigration and Customs Enforcement letter to Rep. Tony Gonzales",
+       "u": "https://homeland.house.gov/wp-content/uploads/2024/09/24-01143-ICEs-Signed-Response-to-Representative-Tony-Gonzales.pdf",
+       "d": "2024-09-25"
+      }
+     ],
+     "second": "No record found",
+     "agree": true,
+     "searched": [
+      "Congressional Research Service",
+      "House and Senate committee records",
+      "Homeland Security releases found by search (its site could not be opened)"
+     ]
+    },
+    {
+     "n": 27,
      "kind": "claim",
      "quote": "you had 11,888 murderers, most of whom, more than half of whom, committed more than one murder.",
      "rating": "Partly matches",
@@ -4344,7 +4575,27 @@
      "video_checked": true
     },
     {
-     "n": 16,
+     "n": 28,
+     "kind": "claim",
+     "quote": "We've gotten most of 'em out.",
+     "rating": "No record found",
+     "why": "Immigration and Customs Enforcement listed 13,099 people with homicide convictions outside its custody in July 2024. No official count of how many have since been removed was found.",
+     "sources": [
+      {
+       "t": "Immigration and Customs Enforcement letter to Rep. Tony Gonzales",
+       "u": "https://homeland.house.gov/wp-content/uploads/2024/09/24-01143-ICEs-Signed-Response-to-Representative-Tony-Gonzales.pdf",
+       "d": "2024-09-25"
+      }
+     ],
+     "second": "No record found",
+     "agree": true,
+     "searched": [
+      "Homeland Security releases found by search (its site could not be opened)",
+      "April 2026 testimony of the ICE director to House Appropriations"
+     ]
+    },
+    {
+     "n": 29,
      "kind": "claim",
      "quote": "in the last 17 months, just came out, zero people came in through our southern border",
      "rating": "Partly matches",
@@ -4361,7 +4612,7 @@
      "video_checked": true
     },
     {
-     "n": 17,
+     "n": 30,
      "kind": "claim",
      "quote": "They impeached me twice.",
      "rating": "Matches the record",
@@ -4377,7 +4628,7 @@
      "agree": true
     },
     {
-     "n": 18,
+     "n": 31,
      "kind": "claim",
      "quote": "we have for 91 days, the highest stock market in history.",
      "rating": "Partly matches",
@@ -4394,7 +4645,7 @@
      "video_checked": true
     },
     {
-     "n": 19,
+     "n": 32,
      "kind": "claim",
      "quote": "We have more jobs created than ever before in history.",
      "rating": "Does not match the record",
@@ -4411,7 +4662,7 @@
      "video_checked": true
     },
     {
-     "n": 20,
+     "n": 33,
      "kind": "claim",
      "quote": "We have the highest amount of exporting.",
      "rating": "Matches the record",
@@ -4427,7 +4678,7 @@
      "agree": true
     },
     {
-     "n": 21,
+     "n": 34,
      "kind": "claim",
      "quote": "Audi just announced-- --$4 billion--",
      "rating": "Matches the record",
@@ -4443,7 +4694,29 @@
      "agree": true
     },
     {
-     "n": 22,
+     "n": 35,
+     "kind": "claim",
+     "quote": "How about pharmaceutical? Eli Lilly, Merck, Pfizer. They're building hundreds of--",
+     "rating": "Partly matches",
+     "why": "The White House lists commitments of more than $50 billion by Lilly, more than $70 billion by Merck and $70 billion by Pfizer, about $190 billion together. These are multi-year pledges; Merck's includes research spending, with at least $12 billion for building and equipment.",
+     "sources": [
+      {
+       "t": "White House release on this interview",
+       "u": "https://www.whitehouse.gov/releases/2026/11/icymi-president-trump-on-60-minutes-we-have-historically-good-numbers/",
+       "d": "2026-11-09"
+      },
+      {
+       "t": "Merck release on its agreement with the U.S. government",
+       "u": "https://www.merck.com/news/merck-reaches-agreement-with-u-s-government-to-expand-access-to-medicines-and-lower-costs-for-americans/",
+       "d": "2025-12-19"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 36,
      "kind": "claim",
      "quote": "President Xi left here two weeks ago.",
      "rating": "Does not match the record",
@@ -4460,7 +4733,7 @@
      "video_checked": true
     },
     {
-     "n": 23,
+     "n": 37,
      "kind": "claim",
      "quote": "Every one of those centers that goes up now, under me, is building their own electric.",
      "rating": "Does not match the record",
@@ -4482,7 +4755,43 @@
      "video_checked": true
     },
     {
-     "n": 24,
+     "n": 38,
+     "kind": "claim",
+     "quote": "They're building 'em in Finland all of a sudden.",
+     "rating": "Matches the record",
+     "why": "Google announced a 13 billion euro investment in Finland in September 2026 that includes new data centers.",
+     "sources": [
+      {
+       "t": "Google: 13 billion euro investment in Finland",
+       "u": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/google-ai-commitment-to-finland/",
+       "d": "2026-09"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 39,
+     "kind": "claim",
+     "quote": "We had a situation where somebody was reported to us to be doing something bad with AI. We called them very strongly",
+     "rating": "No record found",
+     "why": "He declined to name the person or company, and no Justice Department record of the call was found.",
+     "sources": [
+      {
+       "t": "White House release on this interview",
+       "u": "https://www.whitehouse.gov/releases/2026/11/icymi-president-trump-on-60-minutes-we-have-historically-good-numbers/",
+       "d": "2026-11-09"
+      }
+     ],
+     "second": "No record found",
+     "agree": true,
+     "searched": [
+      "Justice Department releases found by search",
+      "White House website"
+     ]
+    },
+    {
+     "n": 40,
      "kind": "claim",
      "quote": "China has no guardrails, by the way.",
      "rating": "Does not match the record",
@@ -4499,7 +4808,100 @@
      "video_checked": true
     },
     {
-     "n": 25,
+     "n": 41,
+     "kind": "claim",
+     "quote": "taken out billions and billions and billions of dollars already",
+     "rating": "Matches the record",
+     "why": "A Senate Finance Committee letter cites at least $13 billion in Venezuelan oil sales placed in a U.S.-run custody account. The President's order describes that money as held for Venezuela.",
+     "sources": [
+      {
+       "t": "Senate Finance Committee letter on Venezuelan resource revenue",
+       "u": "https://www.finance.senate.gov/imo/media/doc/09172026lettertotreasuryandstaterevenezuelanaturalresourcestransactions.pdf",
+       "d": "2026-09-16"
+      },
+      {
+       "t": "Executive order on Venezuelan oil revenue",
+       "u": "https://www.whitehouse.gov/presidential-actions/2026/01/safeguarding-venezuelan-oil-revenue-for-the-good-of-the-american-and-venezuelan-people/",
+       "d": "2026-01"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 42,
+     "kind": "claim",
+     "quote": "We won that war in less than one hour.",
+     "rating": "Does not match the record",
+     "why": "Gen. Caine said the force reached the compound at 1:01 a.m. Eastern and was back over water at 3:29 a.m., about two and a half hours later.",
+     "sources": [
+      {
+       "t": "Presidential documents: news conference on the Venezuela operation",
+       "u": "https://www.govinfo.gov/content/pkg/DCPD-202600003/html/DCPD-202600003.htm",
+       "d": "2026-01-03"
+      }
+     ],
+     "second": "Does not match the record",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 43,
+     "kind": "claim",
+     "quote": "And nobody was killed.",
+     "rating": "Partly matches",
+     "why": "No American was killed in the raid, the President said that day. The same briefing describes the force returning fire on the ground, and the Costs of War project counts about 75 other deaths.",
+     "sources": [
+      {
+       "t": "Presidential documents: news conference on the Venezuela operation",
+       "u": "https://www.govinfo.gov/content/pkg/DCPD-202600003/html/DCPD-202600003.htm",
+       "d": "2026-01-03"
+      },
+      {
+       "t": "Brown University, Costs of War: Venezuela operations",
+       "u": "https://costsofwar.watson.brown.edu/papers/boatstrikes_venezuela",
+       "d": "2026"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 44,
+     "kind": "claim",
+     "quote": "they're right now awaiting trial",
+     "rating": "Matches the record",
+     "why": "The federal case, 11-CR-205 in the Southern District of New York, was pending on the interview date.",
+     "sources": [
+      {
+       "t": "Southern District of New York notice, USA v. Maduro Moros, 11-CR-205",
+       "u": "https://nysd.uscourts.gov/sites/default/files/2026-01/11-CR-205%20Notice%20%28002%29.pdf",
+       "d": "2026-01-04"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 45,
+     "kind": "claim",
+     "quote": "They left the-- the aircraft carriers at 1:00 in the morning, pitch black.",
+     "rating": "Partly matches",
+     "why": "It was dark, and some aircraft launched from ships. But 1:01 a.m. Eastern is when the force reached the compound, not when it left, and aircraft came from 20 bases on land and sea.",
+     "sources": [
+      {
+       "t": "Presidential documents: news conference on the Venezuela operation",
+       "u": "https://www.govinfo.gov/content/pkg/DCPD-202600003/html/DCPD-202600003.htm",
+       "d": "2026-01-03"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 46,
      "kind": "claim",
      "quote": "Their navy's gone.",
      "rating": "Partly matches",
@@ -4516,7 +4918,24 @@
      "video_checked": true
     },
     {
-     "n": 26,
+     "n": 47,
+     "kind": "claim",
+     "quote": "Their air force is gone.",
+     "rating": "Partly matches",
+     "why": "Central Command's commander told Congress in May 2026 that Iran's air force was flying no sorties, down from 30 to 100 a day, and was \"functionally and operationally irrelevant.\" He did not say the aircraft fleet itself was destroyed.",
+     "sources": [
+      {
+       "t": "Adm. Cooper, Central Command, statement to House Armed Services",
+       "u": "https://armedservices.house.gov/uploadedfiles/2026-05-19_cooper_testimony.pdf",
+       "d": "2026-05-19"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 48,
      "kind": "claim",
      "quote": "the problem with interest rates is we have a board that was largely composed of Obama and Biden people.",
      "rating": "Matches the record",
@@ -4537,7 +4956,7 @@
      "agree": true
     },
     {
-     "n": 27,
+     "n": 49,
      "kind": "claim",
      "quote": "--I am the only president-- --that didn't take-- every other president took their salary.",
      "rating": "Does not match the record",
@@ -4554,7 +4973,78 @@
      "video_checked": true
     },
     {
-     "n": 28,
+     "n": 50,
+     "kind": "claim",
+     "quote": "most of my money is in g-- is given to the biggest firms on Wall Street to invest",
+     "rating": "Partly matches",
+     "why": "His annual disclosure lists investment accounts managed for him, but also more than 114 million Trump Media shares and many properties in open-ended value bands, so the filing does not show that most of his money is in those accounts.",
+     "sources": [
+      {
+       "t": "Office of Government Ethics, President's 2026 annual financial disclosure",
+       "u": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf",
+       "d": "2026"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 51,
+     "kind": "claim",
+     "quote": "they're index funds",
+     "rating": "Does not match the record",
+     "why": "His ethics filings list thousands of trades in individual stocks and bonds.",
+     "sources": [
+      {
+       "t": "Office of Government Ethics, President's transaction report filed Sept. 2026",
+       "u": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/0BDCCCE7DE13AEFA85258E8A002DE2B5/$FILE/Donald-J-Trump.09.17.2026-278T.pdf",
+       "d": "2026-09-17"
+      },
+      {
+       "t": "Office of Government Ethics, President's transaction report, June 2026",
+       "u": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/F9CA13B970439E8F85258E27002DDF15/$FILE/Donald-J-Trump-06.25.2026-278T%20(2).pdf",
+       "d": "2026-06-25"
+      },
+      {
+       "t": "Office of Government Ethics, President's 2026 annual financial disclosure",
+       "u": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf",
+       "d": "2026"
+      }
+     ],
+     "second": "Does not match the record",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 52,
+     "kind": "claim",
+     "quote": "it came out that I trade-- traded, like, 40,000 stocks",
+     "rating": "Partly matches",
+     "why": "Tens of thousands of trades were disclosed, but a private tally of the filings public by the interview comes to roughly 31,500, and that includes bonds.",
+     "sources": [
+      {
+       "t": "Office of Government Ethics, President's 2026 annual financial disclosure",
+       "u": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf",
+       "d": "2026"
+      },
+      {
+       "t": "Office of Government Ethics, President's transaction report filed Sept. 2026",
+       "u": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/0BDCCCE7DE13AEFA85258E8A002DE2B5/$FILE/Donald-J-Trump.09.17.2026-278T.pdf",
+       "d": "2026-09-17"
+      },
+      {
+       "t": "Office of Government Ethics, President's transaction report, June 2026",
+       "u": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/F9CA13B970439E8F85258E27002DDF15/$FILE/Donald-J-Trump-06.25.2026-278T%20(2).pdf",
+       "d": "2026-06-25"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 53,
      "kind": "claim",
      "quote": "He made the deal during his presidency--",
      "rating": "Does not match the record",
@@ -4571,7 +5061,7 @@
      "video_checked": true
     },
     {
-     "n": 29,
+     "n": 54,
      "kind": "claim",
      "quote": "Obama got $100 million from Netflix--",
      "rating": "No record found",
@@ -4584,13 +5074,14 @@
       }
      ],
      "searched": [
-      "Netflix newsroom announcement of the agreement (May 21, 2018)"
+      "Netflix newsroom announcement of the agreement (May 21, 2018)",
+      "Search index of Netflix's SEC filings and investor site (sec.gov refused automated reading, so the filings themselves were not opened)"
      ],
      "second": "No record found",
      "agree": true
     },
     {
-     "n": 30,
+     "n": 55,
      "kind": "claim",
      "quote": "it was rigged. That's why I did it a third time, because it was rigged.",
      "rating": "Does not match the record",
@@ -4612,7 +5103,41 @@
      "video_checked": true
     },
     {
-     "n": 31,
+     "n": 56,
+     "kind": "claim",
+     "quote": "It's gonna be on Saturday, but it's gonna extend to Sunday and to Monday and to Tuesday.",
+     "rating": "Does not match the record",
+     "why": "The United Arab Emirates foreign ministry records the talks opening in Abu Dhabi on Tuesday, Nov. 10. No official record of a session on Nov. 7, 8 or 9 was found.",
+     "sources": [
+      {
+       "t": "UAE Ministry of Foreign Affairs on the trilateral talks",
+       "u": "https://www.mofa.gov.ae/en/MediaHub/News/2026/11/10/10-11-2026-UAE-Russia-Ukraine-USA",
+       "d": "2026-11-10"
+      }
+     ],
+     "second": "Does not match the record",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 57,
+     "kind": "claim",
+     "quote": "the war never happened during my four years",
+     "rating": "Partly matches",
+     "why": "Russia's full-scale invasion came in 2022, after his first term, but the war in eastern Ukraine that began in 2014 went on: monitors confirmed 161 civilians killed there from 2017 to September 2020.",
+     "sources": [
+      {
+       "t": "OSCE Special Monitoring Mission, civilian casualties in eastern Ukraine, 2017 to 2020",
+       "u": "https://www.osce.org/sites/default/files/f/documents/f/b/469734.pdf",
+       "d": "2020-11"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 58,
      "kind": "claim",
      "quote": "I didn't lift diesel sanctions.",
      "rating": "Does not match the record",
@@ -4629,7 +5154,7 @@
      "video_checked": true
     },
     {
-     "n": 32,
+     "n": 59,
      "kind": "claim",
      "quote": "I made it possible for Russia to give not us, but to the world-- thousands and thousands of barrels of oil, of diesel",
      "rating": "Does not match the record",
@@ -4646,7 +5171,23 @@
      "video_checked": true
     },
     {
-     "n": 33,
+     "n": 60,
+     "kind": "claim",
+     "quote": "Obama gave them sheets, and I gave them anti-tank busters, okay? That's what I gave them. And-- but thousands of them.",
+     "rating": "Partly matches",
+     "why": "The Obama administration limited aid to nonlethal items and the Trump administration approved anti-tank missiles, but the sales covered 360 Javelin missiles, not thousands, and nonlethal aid went beyond sheets.",
+     "sources": [
+      {
+       "t": "Congressional Research Service, Ukraine report R45008",
+       "u": "https://www.everycrsreport.com/reports/R45008.html",
+       "d": "2021"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true
+    },
+    {
+     "n": 61,
      "kind": "claim",
      "quote": "We're supplying the weapons.",
      "rating": "Matches the record",
@@ -4662,7 +5203,7 @@
      "agree": true
     },
     {
-     "n": 34,
+     "n": 62,
      "kind": "claim",
      "quote": "Biden gave them $350 billion worth of cash and weapons.",
      "rating": "Does not match the record",
@@ -4679,7 +5220,7 @@
      "video_checked": true
     },
     {
-     "n": 35,
+     "n": 63,
      "kind": "claim",
      "quote": "I gave them-- nothing. I give it to Europe, sell it at full price, and they pay us.",
      "rating": "Partly matches",
@@ -4696,7 +5237,23 @@
      "video_checked": true
     },
     {
-     "n": 36,
+     "n": 64,
+     "kind": "claim",
+     "quote": "ultimately he turned it back up and so they have it",
+     "rating": "Matches the record",
+     "why": "Ukraine's Defense Ministry recorded Starlink speeds restored in October 2026.",
+     "sources": [
+      {
+       "t": "Ukraine Defense Ministry: Starlink speed restored",
+       "u": "https://mod.gov.ua/en/news/starlink-and-starshield-speed-restored-in-ukraine",
+       "d": "2026-10"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 65,
      "kind": "promise",
      "quote": "I intend to issue tremendous numbers of pardons",
      "rating": "Not testable yet",
@@ -4712,7 +5269,7 @@
      "agree": true
     },
     {
-     "n": 37,
+     "n": 66,
      "kind": "claim",
      "quote": "I pardoned the J6ers.",
      "rating": "Matches the record",
@@ -4728,7 +5285,29 @@
      "agree": true
     },
     {
-     "n": 38,
+     "n": 67,
+     "kind": "claim",
+     "quote": "Every group of police endorsed me, the fraternal order.",
+     "rating": "Partly matches",
+     "why": "The Fraternal Order of Police endorsed him in 2024, but not every police group did: Police Leaders for Community Safety endorsed Kamala Harris.",
+     "sources": [
+      {
+       "t": "Fraternal Order of Police endorsement",
+       "u": "https://fop.net/2024/09/fop-endorses-trump/",
+       "d": "2024-09-06"
+      },
+      {
+       "t": "Police1 report quoting Police Leaders for Community Safety",
+       "u": "https://police1.com/legal/newly-formed-national-law-enforcement-org-endorses-harris-for-president",
+       "d": "2024-09"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 68,
      "kind": "claim",
      "quote": "the crime rate in Washington, D.C. is down 89%.",
      "rating": "Does not match the record",
@@ -4745,7 +5324,7 @@
      "video_checked": true
     },
     {
-     "n": 39,
+     "n": 69,
      "kind": "claim",
      "quote": "when I was here it was a killing field, three murders a week.",
      "rating": "Matches the record",
@@ -4761,7 +5340,7 @@
      "agree": true
     },
     {
-     "n": 40,
+     "n": 70,
      "kind": "claim",
      "quote": "Now we haven't had a murder in a long time.",
      "rating": "Does not match the record",
@@ -4778,7 +5357,7 @@
      "video_checked": true
     },
     {
-     "n": 41,
+     "n": 71,
      "kind": "claim",
      "quote": "in the last six months, five months, six months we haven't lost one soldier.",
      "rating": "Does not match the record",
@@ -4795,7 +5374,104 @@
      "video_checked": true
     },
     {
-     "n": 42,
+     "n": 72,
+     "kind": "claim",
+     "quote": "So we've been in Iran seven months, maybe eight months.",
+     "rating": "Matches the record",
+     "why": "The conflict began Feb. 28, 2026, a little over eight months before the interview.",
+     "sources": [
+      {
+       "t": "Congressional Research Service, report R48887 on the Iran conflict",
+       "u": "https://www.everycrsreport.com/reports/R48887.html",
+       "d": "2026-09"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 73,
+     "kind": "claim",
+     "quote": "There have been 18 people, and that includes Venezuela, two wars.",
+     "rating": "Does not match the record",
+     "why": "Pentagon casualty tables show at least 21 U.S. deaths in the Iran conflict by the end of September 2026 and 23 by the end of October, before adding Venezuela. The total was 18 in mid-September.",
+     "sources": [
+      {
+       "t": "Defense Casualty Analysis System, Operation Epic Fury by month",
+       "u": "https://dcas.dmdc.osd.mil/dcas/conflictCasualties/oefu/byMonth",
+       "d": "2026-12-16"
+      },
+      {
+       "t": "Defense Casualty Analysis System, Overseas Operations by month",
+       "u": "https://dcas.dmdc.osd.mil/dcas/conflictCasualties/oo/byMonth",
+       "d": "2026-12-16"
+      },
+      {
+       "t": "Congressional Research Service, report R48887 on the Iran conflict",
+       "u": "https://www.everycrsreport.com/reports/R48887.html",
+       "d": "2026-09"
+      }
+     ],
+     "second": "Does not match the record",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 74,
+     "kind": "claim",
+     "quote": "we've taken out 50 times what the war has cost already",
+     "rating": "Does not match the record",
+     "why": "Inspectors general report $820.9 million spent on military operations in the region through June 2026. About $13 billion in Venezuelan oil sales is roughly 16 times that, not 50.",
+     "sources": [
+      {
+       "t": "Inspectors general report on Operation Southern Spear, April to June 2026",
+       "u": "https://oig.usaid.gov/sites/default/files/2026-08/OSS_Q3_JUN2026_FINAL_Rev.pdf",
+       "d": "2026-08"
+      },
+      {
+       "t": "Senate Finance Committee letter on Venezuelan resource revenue",
+       "u": "https://www.finance.senate.gov/imo/media/doc/09172026lettertotreasuryandstaterevenezuelanaturalresourcestransactions.pdf",
+       "d": "2026-09-16"
+      }
+     ],
+     "second": "Does not match the record",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 75,
+     "kind": "claim",
+     "quote": "Afghanistan, 20 years, thousands of people killed. Iraq War, nine years, 5,000 people killed.",
+     "rating": "Partly matches",
+     "why": "The Afghanistan figures match: 2,350 U.S. deaths plus 108 in the follow-on mission over 20 years. Iraq lasted just under nine years, with about 4,490 U.S. deaths, nearer 4,500 than 5,000.",
+     "sources": [
+      {
+       "t": "Defense Casualty Analysis System, Enduring Freedom",
+       "u": "https://dcas.dmdc.osd.mil/dcas/conflictCasualties/oef/byCategory",
+       "d": "2026-12-16"
+      },
+      {
+       "t": "Defense Casualty Analysis System, Freedom's Sentinel",
+       "u": "https://dcas.dmdc.osd.mil/dcas/conflictCasualties/ofs/byCategory",
+       "d": "2026-12-16"
+      },
+      {
+       "t": "Defense Casualty Analysis System, Iraqi Freedom",
+       "u": "https://dcas.dmdc.osd.mil/dcas/conflictCasualties/oif/byCategory",
+       "d": "2026-12-16"
+      },
+      {
+       "t": "Congressional Research Service, U.S. casualty statistics",
+       "u": "https://www.congress.gov/crs_external_products/RS/PDF/RS22452/RS22452.32.pdf",
+       "d": "2015"
+      }
+     ],
+     "second": "Partly matches",
+     "agree": true,
+     "video_checked": true
+    },
+    {
+     "n": 76,
      "kind": "claim",
      "quote": "Vietnam, 21 years, 60,000 people killed.",
      "rating": "Partly matches",
@@ -4812,7 +5488,7 @@
      "video_checked": true
     },
     {
-     "n": 43,
+     "n": 77,
      "kind": "claim",
      "quote": "The Korean War, four years, 40,000 people killed.",
      "rating": "Partly matches",
@@ -4829,7 +5505,7 @@
      "video_checked": true
     },
     {
-     "n": 44,
+     "n": 78,
      "kind": "claim",
      "quote": "I got indicted--",
      "rating": "Matches the record",
@@ -4844,6 +5520,59 @@
      "second": "Matches the record",
      "agree": true
     }
+   ],
+   "skipped": [
+    "if I was on the ballot, it would've been a much different situation: opinion",
+    "Nobody's ever seen rallies like that for midterms; massive rallies: can't be measured",
+    "They didn't like the war; that's why we lost: cause",
+    "Iran will never have a nuclear weapon: prediction",
+    "India-Pakistan would've been a nuclear war: what might have happened",
+    "Cornyn would've lost also; had I not endorsed them they wouldn't have won: what might have happened",
+    "I don't think they voted, really: opinion",
+    "The numbers are phenomenal; historically good numbers: can't be measured",
+    "The press doesn't cover positive news: can't be measured",
+    "they look what happened in France and Italy: motive",
+    "I'm really good at money and finances: opinion",
+    "401(k)s were a disaster under other presidents: opinion",
+    "We won that war; we won them both: no agreed measure",
+    "we were close to making a deal; we'll make a deal anyway: prediction",
+    "I can tell the color of the red dots on your tie: exaggeration, no public record",
+    "It's buried under thousands of tons of rock: no public measure",
+    "we'd have Pickaxe Mountain done in one hour: what might happen",
+    "Israel would not exist except for me: what might have happened",
+    "they would use a nuclear weapon in 24 hours: prediction",
+    "Democrats will terminate the filibuster: prediction",
+    "I'd love to do something on immigration: general goal",
+    "I get an A+ for closing the border: opinion",
+    "I think it might be too tough (deportation policy): opinion",
+    "People have already called me; I get along with a lot of Democrats: private conversations",
+    "best two years in the history of the presidency: opinion",
+    "I had the largest rallies in history: no set measure",
+    "building automobile factories like never before; never such activity: can't be measured",
+    "many of those plants are gonna be open in a year: prediction about others",
+    "China is now one year behind us: no official measure",
+    "whoever wins that race wins: opinion",
+    "It's gonna lower electric: prediction",
+    "the risk is not nearly as real as they talk: opinion",
+    "very brilliant people watching every one of these companies: can't be measured",
+    "I love my Cabinet; maybe a few changes: no specific action",
+    "Maduro and his wife are guilty; very bad people: opinion on a pending case",
+    "We own the Hormuz Strait: figure of speech",
+    "my endorsement capacity has been very strong: can't be measured",
+    "MAGA is basically common sense: opinion",
+    "I devote almost no time to my net worth; I know nothing about it: no public record",
+    "traded, like, 50,000 stocks: repeat of the 40,000 statement with a different figure",
+    "there's more interest in UFOs than any other subject: can't be measured",
+    "pilots told me very strange things: private conversations",
+    "that war would've never started: what might have happened",
+    "I believe the war is going to end soon, because of me: prediction",
+    "nobody's been tougher on Russia than me: opinion",
+    "That situation (Starlink) was fixed pretty quickly: \"quickly\" can't be measured",
+    "nobody better with police than I am: opinion",
+    "I don't think any group's been treated more unfairly: opinion",
+    "No nuclear; those wars were lost: opinion and prediction",
+    "I do hate some of my enemies and I always will: opinion",
+    "I hope I'm missed; in theory I go to heaven: opinion"
    ]
   },
   {
