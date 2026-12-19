@@ -1309,7 +1309,7 @@ function shade(){
   document.getElementById('cov-city').textContent=`${CITIES.filter(c=>c.isLA).length} of ${n} cities`;
   document.getElementById('cov-county').textContent=`${CITIES.filter(c=>c.isLA).length} of ${n} counties`;
   document.getElementById('cov-state').textContent=`${Object.values(LEGN).reduce((a,v)=>a+v.split(';').filter(x=>!/^vacant$/i.test(x.trim())).length,0).toLocaleString()} legislators`;
-  document.getElementById('cov-federal').textContent=`${CONGO.filter(o=>o.real).length} of 535 seats`;
+  { const DEL=['DC','PR','GU','VI','AS','MP'], GN=window.__GONE||(typeof GONE!=='undefined'?GONE:{}); document.getElementById('cov-federal').textContent=`${CONGO.filter(o=>!DEL.includes(o.st)&&!GN[o.key]).length} of 535 seats filled`; }
 }
 document.querySelectorAll('.tier').forEach(t=>t.onclick=()=>{layer=t.dataset.l; update();});
 document.querySelectorAll('#chamber button').forEach(b=>b.onclick=()=>{chamber=b.dataset.c; update();});
@@ -4840,6 +4840,10 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
   });
   var home=document.getElementById('wysHome'), first=home||wrap.firstChild;
   wrap.insertBefore(bar,first); wrap.insertBefore(sec,first);
+  /* The ticker stays pinned, so every jump to a section lands below it, not under it. */
+  var padCss=document.createElement('style'); document.head.appendChild(padCss);
+  function padTop(){ var k=document.getElementById('abCard'); if(k&&!k.hidden) return; var h=Math.ceil(bar.getBoundingClientRect().height); if(h) padCss.textContent='html{scroll-padding-top:'+h+'px!important}#cgMain,#cgBuild,html.wh-sub .wrap>*,html.wh-sub .panel{scroll-margin-top:10px!important}'; }
+  if(window.ResizeObserver) new ResizeObserver(padTop).observe(bar); setTimeout(padTop,0); window.addEventListener('resize',padTop);
   function toggle(){ var open=sec.hidden; sec.hidden=!open; bar.querySelector('.ab-top').setAttribute('aria-expanded',String(open)); bar.querySelector('.ab-more').textContent=open?'Close':'Details'; }
   var ABF='all', ABP=false, ABL=[], ABSEL=-1;
   var ABT=false; /* Will, Dec 15: the ticker keeps moving. It holds only while paused by the button, while a card is open, or under a finger. */
