@@ -1,7 +1,7 @@
 """Where You Stand: vote alerts and the home-screen Tally.
 
 1. Writes data/tally.json: the House and Senate vote to show first (bill, question, result, totals, date, link),
-   small enough for the phone widget to read. A veto override leads for 3 days after the vote, won or lost;
+   small enough for the phone widget to read. A veto override leads only on the day it is voted, won or lost;
    otherwise the newest big vote (passage, confirmation); otherwise the newest vote. Same rule as leadRoll in index.html.
    "newest" names the newest roll call in each chamber, so an open page knows when to load new votes.
 2. When a newer roll call than last time is found, sends one push alert per member who was recorded on it,
@@ -29,7 +29,7 @@ VOTE_WORD = {'Y': 'voted Yes', 'N': 'voted No', 'P': 'voted Present', 'NV': 'did
 KEYQ = re.compile(r'pass|nomination|conference report|concur|override|veto|joint resolution|agreeing to the resolution|on the resolution|treaty|impeach|convict', re.I)
 PROC = re.compile(r'recommit|previous question|table|adjourn|quorum|motion to proceed|cloture|waive|point of order|motion to refer|discharge|consideration of the resolution|instruct|journal', re.I)
 VETOQ = re.compile(r'overrid|objections of the president', re.I)
-VETO_DAYS = 3
+VETO_DAYS = 1
 
 
 def is_key(r):
@@ -44,7 +44,7 @@ def is_veto(r):
 def veto_pinned(r, now):
     if not is_veto(r) or not r.get('date'):
         return False
-    return now - datetime.fromisoformat(r['date'] + 'T05:00:00+00:00') < timedelta(days=VETO_DAYS + 1)
+    return now - datetime.fromisoformat(r['date'] + 'T05:00:00+00:00') < timedelta(days=VETO_DAYS)
 
 
 def lead(rolls, ch, now):

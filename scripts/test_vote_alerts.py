@@ -39,10 +39,10 @@ A.names = lambda: {b: ('Member ' + b, 'Rep.') for b in vet['vm']}
 sent.clear(); A.main()
 ok.append(len(sent) == len(vet['vm']) and all(m['message']['data']['roll'] == str(vet['roll']) and 'overrid' in m['message']['notification']['title'] for m in sent))
 at = lambda d: datetime.fromisoformat(vet['date'] + 'T18:00:00+00:00').replace(tzinfo=timezone.utc) + __import__('datetime').timedelta(days=d)
-ok.append(A.lead(RR, 'H', at(0)) is vet and A.lead(RR, 'H', at(3)) is vet and A.lead(RR, 'H', at(4)) is RR['new'])
+ok.append(A.lead(RR, 'H', at(0)) is vet and A.lead(RR, 'H', at(1)) is RR['new'] and A.lead(RR, 'H', at(3)) is RR['new'])
 ok.append(A.lead({'a': {**L[-2], 'q': 'On Passage'}, 'b': {**L[-1], 'q': 'On the Cloture Motion', 'res': ''}}, 'H', at(0))['q'] == 'On Passage')
 names = ['one alert per member', 'no duplicate topics', 'alerts name the newest vote', 'earlier new vote is mentioned',
          'state moves to the newest vote', 'no repeat alerts on the next run',
-         'a veto override leads the alert even when a later vote landed', 'override leads the Tally for 3 days, then stops', 'a procedural vote does not lead']
+         'a veto override leads the alert even when a later vote landed', 'override leads the Tally on the day it is voted, then stops', 'a procedural vote does not lead']
 for n, o in zip(names, ok): print('PASS' if o else 'FAIL', n)
 shutil.rmtree(tmp); sys.exit(0 if all(ok) else 1)

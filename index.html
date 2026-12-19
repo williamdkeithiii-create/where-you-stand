@@ -2722,12 +2722,14 @@ function curRoll(ch){ ch=ch||st.ch; const L=RL[ch]; if(!L.length) return null;
 const KEYQ=/pass|nomination|conference report|concur|override|veto|joint resolution|agreeing to the resolution|on the resolution|treaty|impeach|convict/i;
 const PROC=/recommit|previous question|table|adjourn|quorum|motion to proceed|cloture|waive|point of order|motion to refer|discharge|consideration of the resolution|instruct|journal/i;
 const isKey=r=>KEYQ.test(r.q||'')&&!PROC.test(r.q||'');
-/* Which vote Tally and the home screen open on (Will, Dec 18, 2026): a veto override for 3 days after the vote, won or lost;
+/* Which vote Tally and the home screen open on (Will, Dec 18, 2026): a veto override only on the day it is voted, won or lost;
    otherwise the newest big vote (passage, confirmation, override); otherwise the newest vote. Same rule in scripts/send_vote_alerts.py. */
-const VETOQ=/overrid|objections of the president/i, VETODAYS=3;
+const VETOQ=/overrid|objections of the president/i, VETODAYS=1;
 const isVeto=r=>!!r&&VETOQ.test((r.q||'')+' '+(r.res||''))&&!/postpone/i.test(r.q||'')&&!PROC.test(r.q||'');
 const vetoWon=r=>/^(passed|agreed)|veto overridden/i.test(r.res||'');
-const vetoPinned=r=>isVeto(r)&&Date.now()-Date.parse(r.date+'T05:00:00Z')<(VETODAYS+1)*864e5;
+const vetoPinned=r=>isVeto(r)&&Date.now()-Date.parse(r.date+'T05:00:00Z')<VETODAYS*864e5;
+/* The chamber the home card and Tally open on: a veto override voted today, otherwise whichever chamber has the newer big vote. */
+function leadCh(){ const h=leadRoll('H'), s=leadRoll('S'); if(!h||!s) return h?'H':'S'; const a=vetoPinned(h), b=vetoPinned(s); if(a!==b) return a?'H':'S'; return whenKey(s).localeCompare(whenKey(h))>0?'S':'H'; }
 function leadRoll(ch){ const L=RL[ch]||[]; return L.find(vetoPinned)||L.find(isKey)||L[0]||null; }
 function vetoInfo(r){ if(!isVeto(r)) return null; const oth=RL[r.ch==='H'?'S':'H'].find(x=>isVeto(x)&&x.bill===r.bill&&Math.abs(Date.parse(x.date)-Date.parse(r.date))<730*864e5)||null;
   const H=r.ch==='H'?r:oth, S=r.ch==='S'?r:oth, both=!!(H&&S&&vetoWon(H)&&vetoWon(S)); const sc=(n,x)=>x?n+' '+(x.tot||{}).Y+'–'+(x.tot||{}).N:'';
@@ -3786,12 +3788,12 @@ const HOME=(()=>{
     return {c:`<span class="wh-my" style="--gc:${GC[G.g]}" title="Your grade: agrees with you on ${G.n} of ${G.of} of your issues">${G.g}</span>`,d:`<span class="wh-agree">Agrees with you ${G.n} of ${G.of}</span><span class="wh-why">${ic}</span>`}; }
   function lawBadge(o){ const g=gOf(o); if(!g) return '<span class="wh-lg none" title="No Center for Effective Lawmaking rating yet">New</span>'; const c=(GRB.find(x=>x[0]===g)||[])[1]; return `<span class="wh-lg" style="--gc:${c}" title="Lawmaking grade, Center for Effective Lawmaking 2023–24: ${esc(g)} expectations">${esc(g)}</span>`; }
   function miss(o){ const a=aOf(o); return a&&a[1]?Math.round(1000*a[0]/a[1])/10:null; }
-  function fan(){ const ms=CONGO.filter(o=>o.chamber==='H'); const r=leadRoll('H'); const vm=r?vmOf(r):{};
+  function fan(){ const ch=leadCh(), hs=ch==='H'; const ms=CONGO.filter(o=>o.chamber===ch); const r=leadRoll(ch); const vm=r?vmOf(r):{};
     const grp=o=>{ const p=pOf(o); return p==='D'?0:p==='I'?1:2; }; const S=ms.slice().sort((a,b)=>grp(a)-grp(b));
-    const pts=seatPos(S.length,12,487.5,575,150,455); let Y=0,N=0;
+    const pts=seatPos(S.length,hs?12:5,487.5,575,hs?150:200,hs?455:445); let Y=0,N=0;
     const dots=S.map((o,i)=>{ const p=pts[i], c=PC[pOf(o)]||PC.I, v=vm[o.key]; if(v==='Y')Y++; else if(v==='N')N++;
-      return v==='N'?`<circle cx="${p.x.toFixed(0)}" cy="${p.y.toFixed(0)}" r="8" fill="none" stroke="${c}" stroke-width="3"/>`:`<circle cx="${p.x.toFixed(0)}" cy="${p.y.toFixed(0)}" r="9" fill="${c}"${v==='Y'?'':' opacity=".3"'} style="animation-delay:${(i*0.002).toFixed(3)}s"/>`; }).join('');
-    return {svg:`<svg viewBox="20 110 935 480" role="img" aria-label="House seats on the latest vote">${dots}</svg>`,Y,N,r}; }
+      return v==='N'?`<circle cx="${p.x.toFixed(0)}" cy="${p.y.toFixed(0)}" r="${hs?8:16}" fill="none" stroke="${c}" stroke-width="${hs?3:5}"/>`:`<circle cx="${p.x.toFixed(0)}" cy="${p.y.toFixed(0)}" r="${hs?9:17}" fill="${c}"${v==='Y'?'':' opacity=".3"'} style="animation-delay:${(i*0.002).toFixed(3)}s"/>`; }).join('');
+    return {svg:`<svg viewBox="20 110 935 480" role="img" aria-label="${hs?'House':'Senate'} seats on the latest vote">${dots}</svg>`,Y,N,r}; }
   /* ---- Local / State / National toggle (remembered on this device) ---- */
   let SCOPE='local'; try{ const v=localStorage.getItem('wysScope'); if(v==='state'||v==='national') SCOPE=v; }catch(_){ }
   let SCST='', NCH='H', NMORE=24, CITYK=''; try{ CITYK=localStorage.getItem('wysCity')||''; }catch(_){ }
@@ -3827,7 +3829,7 @@ const HOME=(()=>{
     H.innerHTML=`${scopeBar()}<div class="wh-hello"><h1>${V?esc(V.t):reps.length?'Your reps':'See who represents you'}</h1>${!V&&P.zip?`<button type="button" class="wh-zip" data-act="setup">${esc(P.zip)} · change</button>`:''}${V?V.bar:''}</div>
       <div class="wh-reps">${V?V.cards:repHTML+(reps.length?govHTML():'')}</div>${V?'':localExtra()}${(V?V.n:reps.length)?`<p class="wh-key">${Object.keys(ME.stance).length?'<b>Your grade</b> = how often their votes match your For/Against picks · <b>Record grade</b> = shows up to vote + lawmaking + funding (who pays them, and if the money lines up with their committee work; <a href="about.html#funding">how</a>) (until you have a personal grade) · ':'<button type="button" class="wh-sharp" data-act="sharpen">Get your personal grades →</button> · <b>Record grade</b> = shows up to vote + lawmaking + funding (who pays them, and if the money lines up with their committee work; <a href="about.html#funding">how</a>) · '}<b>Governor A–F</b> = promises kept (Said vs. Done) · <b>Above / Meets / Below</b> = lawmaking (Center for Effective Lawmaking)</p>`:''}
       <button type="button" class="wh-quiz" data-act="sharpen"><b>${Object.values(answers).some(v=>v!=null)?'Update your views':'Where do you stand?'}</b><em>10 quick questions · see who matches you · saved as you go</em><span aria-hidden="true">›</span></button>
-      <button type="button" class="wh-live" data-act="tally"><div class="wh-lh"><span class="wh-dot"></span>Live · Tally<span class="wh-open">Open ›</span></div>${vetoRib()}${f.svg}<div class="wh-score"><b>${f.Y}</b><i>–</i><b>${f.N}</b></div><div class="wh-bill">${r?esc((r.bill?r.bill+' · ':'')+r.res):'Latest House vote'}</div>${(()=>{ const M=[...mineIn('H'),...mineIn('S')]; return M.length?`<div class="cg-mine wh-mine"><span class="mv-h">How your reps voted</span>${M.map((o,i)=>{ const x=leadRoll(o.chamber); return mineHTML(o,x,i,'span').replace('</em>',' · '+esc(voteName(x))+'</em>'); }).join('')}</div>`:''; })()}</button>
+      <button type="button" class="wh-live" data-act="tally"><div class="wh-lh"><span class="wh-dot"></span>Live · Tally<span class="wh-open">Open ›</span></div>${vetoRib()}${f.svg}<div class="wh-score"><b>${f.Y}</b><i>–</i><b>${f.N}</b></div><div class="wh-bill">${r?esc((r.ch==='S'?'Senate':'House')+' · '+(/^PN/.test(r.bill||'')?String(r.title||r.t||'').replace(/^PN\S+;\s*/,'').split(',')[0].slice(0,48)||'Nomination':voteName(r))+' · '+r.res.replace(/\s*\(.*$/,'')+' · '+dtS(r.date)):'Latest vote'}</div>${(()=>{ const M=[...mineIn('H'),...mineIn('S')]; return M.length?`<div class="cg-mine wh-mine"><span class="mv-h">How your reps voted</span>${M.map((o,i)=>{ const x=leadRoll(o.chamber); return mineHTML(o,x,i,'span').replace('</em>',' · '+esc(voteName(x))+'</em>'); }).join('')}</div>`:''; })()}</button>
       <div class="rv dark">${recentHTML([...RL.H.slice(0,3),...RL.S.slice(0,3)].sort((a,b)=>whenKey(b).localeCompare(whenKey(a))))}<button type="button" class="rv-all" data-act="tally">All votes ›</button></div>
       <div class="wh-tiles">
         <button type="button" data-act="tally"><span class="wh-ic">◉</span>Tally<em>Congress live</em></button>
@@ -3843,7 +3845,7 @@ const HOME=(()=>{
     if(act==='lobby'){ try{ LB.open(); }catch(e){} return; }
     html.classList.remove('wh-on'); html.classList.add('wh-sub'); html.classList.toggle('wh-arch', act==='ballot');
     const tab=t=>{ const b=document.querySelector('[data-tab="'+t+'"]'); if(b) b.click(); return b; };
-    if(act==='tally'||act==='rep'){ tab('congress'); setTimeout(()=>{ if(key){ const o=BYKEY[key]; if(o&&o.chamber!==st.ch){ const b=document.querySelector('[data-mch="'+o.chamber+'"]'); if(b) b.click(); } select([key],true); } const s=document.getElementById('congWrap'); if(s&&!key) s.scrollIntoView({behavior:'smooth'}); },350); return; }
+    if(act==='tally'||act==='rep'){ tab('congress'); setTimeout(()=>{ if(key){ const o=BYKEY[key]; if(o&&o.chamber!==st.ch){ const b=document.querySelector('[data-mch="'+o.chamber+'"]'); if(b) b.click(); } select([key],true); } else if(st.roll==='latest'&&st.ch!==leadCh()){ const b=document.querySelector('[data-mch="'+leadCh()+'"]'); if(b) b.click(); } const s=document.getElementById('congWrap'); if(s&&!key) s.scrollIntoView({behavior:'smooth'}); },350); return; }
     if(act==='map'){ tab('map'); const m=document.getElementById('map-h')||document.querySelector('.wrap > section.panel:nth-of-type(3)'); setTimeout(()=>{ (m&&m.closest('section')||m||document.body).scrollIntoView({behavior:'smooth'}); },100); return; }
     if(act==='ballot'){ const z=document.getElementById('mrZip'); if(z&&ME.P.zip&&!z.value){ z.value=ME.P.zip; } setTimeout(()=>{ const s=document.getElementById('myRaces'); if(s) s.scrollIntoView({behavior:'smooth'}); },60); return; }
     if(act==='gov'){ const sel=document.getElementById('rcState'); const g=gov(); const h=document.getElementById('gov-h'); if(h&&h.getAttribute('aria-expanded')!=='true') h.click(); if(sel&&g){ sel.value=g.st; sel.dispatchEvent(new Event('change')); } setTimeout(()=>{ const s=document.getElementById('rcOut'); if(s) s.scrollIntoView({behavior:'smooth',block:'center'}); },150); return; }
