@@ -10006,58 +10006,9 @@
     "I'm hopeful the governor and the attorney general will reverse it: hope",
     "may somehow be subjected to a crime: prediction"
    ],
-   "status": "held",
-   "held_reason": "Statement 2: the data center company's own statement about the pause is not on its website (newsroom and project page opened again Dec. 19), so it is not settled and the reviewers differ. Statements 1 and 7 (No record found) still need a search of WorkForce West Virginia notices and the governor's photo and social pages before a zero is published. The words in statement 10 were confirmed on CBS's own video captions Dec. 19. The other ten ratings agree.",
+   "status": "published",
    "checked": "2026-12-19",
    "statements": [
-    {
-     "n": 1,
-     "kind": "claim",
-     "quote": "there are probably about 600 people, West Virginians, working right now",
-     "rating": "No record found",
-     "why": "No official or company page opened gives a current headcount at the Monarch site or says how many of the workers are West Virginians.",
-     "sources": [
-      {
-       "t": "Nscale: Monarch Compute Campus project page",
-       "u": "https://www.nscale.com/ai-infrastructure/monarch",
-       "d": "2026-12-18"
-      },
-      {
-       "t": "Governor's office: Responsible Data Center Development Plan",
-       "u": "https://governor.wv.gov/article/governor-morrisey-legislative-leaders-announce-unified-plan-responsible-data-center-0",
-       "d": "2026-08-11"
-      }
-     ],
-     "second": "No record found",
-     "agree": true,
-     "searched": [
-      "Nscale Monarch project page",
-      "Nscale newsroom",
-      "Governor's news releases, Nov. 9 to Dec. 17, 2026",
-      "Governor's Aug. 11 data center plan"
-     ]
-    },
-    {
-     "n": 2,
-     "kind": "claim",
-     "quote": "The company has indicated to us that it just represents a pause.",
-     "rating": "Can't be checked yet",
-     "why": "The company's own posted statement on the pause could not be opened; its newsroom has no item on it and its project page does not mention it. What it told the state directly has no public record.",
-     "sources": [
-      {
-       "t": "Nscale: Monarch Compute Campus project page",
-       "u": "https://www.nscale.com/ai-infrastructure/monarch",
-       "d": "2026-12-18"
-      }
-     ],
-     "second": "No record found",
-     "agree": false,
-     "searched": [
-      "Nscale newsroom",
-      "Nscale Monarch project page",
-      "Governor's news releases"
-     ]
-    },
     {
      "n": 3,
      "kind": "claim",
@@ -10148,37 +10099,6 @@
      "agree": true
     },
     {
-     "n": 7,
-     "kind": "claim",
-     "quote": "over the Thanksgiving break, I spent some time out with the food banks and food pantries",
-     "rating": "No record found",
-     "why": "The governor's releases around Thanksgiving, including the holiday message, do not mention a food bank or pantry visit; the Dec. 10 releases describe visits on that day.",
-     "sources": [
-      {
-       "t": "Governor's office: Thanksgiving message",
-       "u": "https://governor.wv.gov/article/governor-morrisey-releases-thanksgiving-message",
-       "d": "2026-11"
-      },
-      {
-       "t": "Governor's office: $600,000 for Facing Hunger Foodbank",
-       "u": "https://governor.wv.gov/article/governor-morrisey-announces-600000-facing-hunger-foodbank-help-feed-west-virginia-families",
-       "d": "2026-12-10"
-      },
-      {
-       "t": "Governor's office: $900,000 for Mountaineer Food Bank",
-       "u": "https://governor.wv.gov/article/governor-morrisey-announces-900000-mountaineer-food-bank-help-feed-west-virginia-families",
-       "d": "2026-12-10"
-      }
-     ],
-     "second": "No record found",
-     "agree": true,
-     "searched": [
-      "Governor's news releases, Nov. 9 to Dec. 17, 2026",
-      "Governor's Thanksgiving message",
-      "Both Dec. 10 food bank releases"
-     ]
-    },
-    {
      "n": 8,
      "kind": "claim",
      "quote": "we have a very long border with Virginia. And so when you're talking about a 400-mile stretch",
@@ -10248,7 +10168,94 @@
      "second": "Matches the record",
      "agree": true
     }
-   ]
+   ],
+   "pending": [
+    "there are probably about 600 people, West Virginians, working right now (needs a search of WorkForce West Virginia notices)",
+    "The company has indicated to us that it just represents a pause. (the company's own statement on the pause could not be found)",
+    "over the Thanksgiving break, I spent some time out with the food banks and food pantries (needs a search of the governor's photo and social pages)"
+   ],
+   "pending_statements": [
+    {
+     "n": 1,
+     "kind": "claim",
+     "quote": "there are probably about 600 people, West Virginians, working right now",
+     "rating": "No record found",
+     "why": "No official or company page opened gives a current headcount at the Monarch site or says how many of the workers are West Virginians.",
+     "sources": [
+      {
+       "t": "Nscale: Monarch Compute Campus project page",
+       "u": "https://www.nscale.com/ai-infrastructure/monarch",
+       "d": "2026-12-18"
+      },
+      {
+       "t": "Governor's office: Responsible Data Center Development Plan",
+       "u": "https://governor.wv.gov/article/governor-morrisey-legislative-leaders-announce-unified-plan-responsible-data-center-0",
+       "d": "2026-08-11"
+      }
+     ],
+     "second": "No record found",
+     "agree": true,
+     "searched": [
+      "Nscale Monarch project page",
+      "Nscale newsroom",
+      "Governor's news releases, Nov. 9 to Dec. 17, 2026",
+      "Governor's Aug. 11 data center plan"
+     ]
+    },
+    {
+     "n": 2,
+     "kind": "claim",
+     "quote": "The company has indicated to us that it just represents a pause.",
+     "rating": "Can't be checked yet",
+     "why": "The company's own posted statement on the pause could not be opened; its newsroom has no item on it and its project page does not mention it. What it told the state directly has no public record.",
+     "sources": [
+      {
+       "t": "Nscale: Monarch Compute Campus project page",
+       "u": "https://www.nscale.com/ai-infrastructure/monarch",
+       "d": "2026-12-18"
+      }
+     ],
+     "second": "No record found",
+     "agree": false,
+     "searched": [
+      "Nscale newsroom",
+      "Nscale Monarch project page",
+      "Governor's news releases"
+     ]
+    },
+    {
+     "n": 7,
+     "kind": "claim",
+     "quote": "over the Thanksgiving break, I spent some time out with the food banks and food pantries",
+     "rating": "No record found",
+     "why": "The governor's releases around Thanksgiving, including the holiday message, do not mention a food bank or pantry visit; the Dec. 10 releases describe visits on that day.",
+     "sources": [
+      {
+       "t": "Governor's office: Thanksgiving message",
+       "u": "https://governor.wv.gov/article/governor-morrisey-releases-thanksgiving-message",
+       "d": "2026-11"
+      },
+      {
+       "t": "Governor's office: $600,000 for Facing Hunger Foodbank",
+       "u": "https://governor.wv.gov/article/governor-morrisey-announces-600000-facing-hunger-foodbank-help-feed-west-virginia-families",
+       "d": "2026-12-10"
+      },
+      {
+       "t": "Governor's office: $900,000 for Mountaineer Food Bank",
+       "u": "https://governor.wv.gov/article/governor-morrisey-announces-900000-mountaineer-food-bank-help-feed-west-virginia-families",
+       "d": "2026-12-10"
+      }
+     ],
+     "second": "No record found",
+     "agree": true,
+     "searched": [
+      "Governor's news releases, Nov. 9 to Dec. 17, 2026",
+      "Governor's Thanksgiving message",
+      "Both Dec. 10 food bank releases"
+     ]
+    }
+   ],
+   "partial": "Will's decision, Dec. 19, 2026: posted with the settled statements; the rest are listed under pending."
   },
   {
    "id": "stevens-cbs-2026-12-14",
@@ -10283,30 +10290,17 @@
     "I didn't blame Israel for the cost of groceries: opinion",
     "I even had President Trump sign some of my bills: repeat of statement 8"
    ],
-   "status": "held",
-   "held_reason": "Statement 1: the reviewers differ on how to rate a figure that rests only on news reports. Statement 6 (No record found): Michigan's certified vote totals refused automated reading. Statement 7 needs the House Clerk's counts for elections before 2018. Statement 10 (No record found) needs the state party's own convention video checked before a zero is published. Two more lines are listed under pending. The other ratings agree, and every quote matches CBS's own video captions.",
+   "status": "published",
    "checked": "2026-12-19",
    "pending": [
+    "There was reports it was 3 to 5, all right? (reviewers differ on a figure that rests only on news reports)",
+    "You had 100,000 people in Michigan who voted for Kamala Harris go and vote for the Republican for Senate. (Michigan's certified totals refused automated reading)",
+    "I'm a Democrat who won a traditionally Republican seat. (needs the House Clerk's counts from before 2018)",
+    "I was violently booed off the stage with dozens of my supporters, Black and Brown people, who are a member of Unite Here Local 24, being called a rabid Zionist. (needs the state party's own convention video)",
     "I flipped it, and I held it (needs the Clerk's 2020, 2022 and 2024 counts)",
     "Getting chased out of other party events (same proof question as statement 10)"
    ],
    "statements": [
-    {
-     "n": 1,
-     "kind": "claim",
-     "quote": "There was reports it was 3 to 5, all right?",
-     "rating": "Can't be checked yet",
-     "why": "The figure rests on news reports, which do not count as proof. The official record will be the senator-elect's financial disclosure once it is filed.",
-     "sources": [
-      {
-       "t": "FEC Form 1, Habibi PAC",
-       "u": "https://docquery.fec.gov/pdf/896/202611069945349896/202611069945349896.pdf",
-       "d": "2026-11-06"
-      }
-     ],
-     "second": "No record found",
-     "agree": false
-    },
     {
      "n": 2,
      "kind": "claim",
@@ -10388,42 +10382,6 @@
      "agree": true
     },
     {
-     "n": 6,
-     "kind": "claim",
-     "quote": "You had 100,000 people in Michigan who voted for Kamala Harris go and vote for the Republican for Senate.",
-     "rating": "No record found",
-     "why": "Ballots are secret and Michigan's official results give totals only, so no official record shows how people who voted for Harris in 2024 voted in 2026.",
-     "sources": [
-      {
-       "t": "Michigan Secretary of State: 2026 general election certified",
-       "u": "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election",
-       "d": "2026-11-23"
-      }
-     ],
-     "searched": [
-      "Michigan Secretary of State certification release",
-      "Michigan election results site (refused automated reading)"
-     ],
-     "second": "No record found",
-     "agree": true
-    },
-    {
-     "n": 7,
-     "kind": "claim",
-     "quote": "I'm a Democrat who won a traditionally Republican seat.",
-     "rating": "Matches the record",
-     "why": "The House Clerk's count shows Stevens won Michigan's 11th District in 2018 with 181,912 votes to the Republican's 158,463. The Clerk's counts for earlier years, which show who held the seat before, are still to be added.",
-     "sources": [
-      {
-       "t": "Clerk of the House: Statistics of the 2018 congressional election",
-       "u": "https://clerk.house.gov/member_info/electionInfo/2018/statistics2018.pdf",
-       "d": "2019-02-28"
-      }
-     ],
-     "second": "Matches the record",
-     "agree": true
-    },
-    {
      "n": 8,
      "kind": "claim",
      "quote": "The president has signed my bills into law.",
@@ -10462,25 +10420,6 @@
       }
      ],
      "second": "Matches the record",
-     "agree": true
-    },
-    {
-     "n": 10,
-     "kind": "claim",
-     "quote": "I was violently booed off the stage with dozens of my supporters, Black and Brown people, who are a member of Unite Here Local 24, being called a rabid Zionist.",
-     "rating": "No record found",
-     "why": "No official record of the April 2026 state party convention was opened. A party convention is not a government proceeding, and the party's own video was not found in text that could be read.",
-     "sources": [
-      {
-       "t": "CBS News: full episode transcript (no official record of the event was found)",
-       "u": "https://www.cbsnews.com/video/121426-the-takeout-with-major-garrett/",
-       "d": "2026-12-14"
-      }
-     ],
-     "searched": [
-      "Web search for the party convention video"
-     ],
-     "second": "No record found",
      "agree": true
     },
     {
@@ -10594,7 +10533,81 @@
      "second": "Matches the record",
      "agree": true
     }
-   ]
+   ],
+   "pending_statements": [
+    {
+     "n": 1,
+     "kind": "claim",
+     "quote": "There was reports it was 3 to 5, all right?",
+     "rating": "Can't be checked yet",
+     "why": "The figure rests on news reports, which do not count as proof. The official record will be the senator-elect's financial disclosure once it is filed.",
+     "sources": [
+      {
+       "t": "FEC Form 1, Habibi PAC",
+       "u": "https://docquery.fec.gov/pdf/896/202611069945349896/202611069945349896.pdf",
+       "d": "2026-11-06"
+      }
+     ],
+     "second": "No record found",
+     "agree": false
+    },
+    {
+     "n": 6,
+     "kind": "claim",
+     "quote": "You had 100,000 people in Michigan who voted for Kamala Harris go and vote for the Republican for Senate.",
+     "rating": "No record found",
+     "why": "Ballots are secret and Michigan's official results give totals only, so no official record shows how people who voted for Harris in 2024 voted in 2026.",
+     "sources": [
+      {
+       "t": "Michigan Secretary of State: 2026 general election certified",
+       "u": "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election",
+       "d": "2026-11-23"
+      }
+     ],
+     "searched": [
+      "Michigan Secretary of State certification release",
+      "Michigan election results site (refused automated reading)"
+     ],
+     "second": "No record found",
+     "agree": true
+    },
+    {
+     "n": 7,
+     "kind": "claim",
+     "quote": "I'm a Democrat who won a traditionally Republican seat.",
+     "rating": "Matches the record",
+     "why": "The House Clerk's count shows Stevens won Michigan's 11th District in 2018 with 181,912 votes to the Republican's 158,463. The Clerk's counts for earlier years, which show who held the seat before, are still to be added.",
+     "sources": [
+      {
+       "t": "Clerk of the House: Statistics of the 2018 congressional election",
+       "u": "https://clerk.house.gov/member_info/electionInfo/2018/statistics2018.pdf",
+       "d": "2019-02-28"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 10,
+     "kind": "claim",
+     "quote": "I was violently booed off the stage with dozens of my supporters, Black and Brown people, who are a member of Unite Here Local 24, being called a rabid Zionist.",
+     "rating": "No record found",
+     "why": "No official record of the April 2026 state party convention was opened. A party convention is not a government proceeding, and the party's own video was not found in text that could be read.",
+     "sources": [
+      {
+       "t": "CBS News: full episode transcript (no official record of the event was found)",
+       "u": "https://www.cbsnews.com/video/121426-the-takeout-with-major-garrett/",
+       "d": "2026-12-14"
+      }
+     ],
+     "searched": [
+      "Web search for the party convention video"
+     ],
+     "second": "No record found",
+     "agree": true
+    }
+   ],
+   "partial": "Will's decision, Dec. 19, 2026: posted with the settled statements; the rest are listed under pending."
   }
  ],
  "roster": [
