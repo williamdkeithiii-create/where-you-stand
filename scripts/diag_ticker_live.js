@@ -4,7 +4,7 @@ const pw = require(process.env.PW); const fs = require('fs');
 const BASE = process.env.BASE || 'https://whereyoustand.app/';
 (async () => {
   fs.mkdirSync('test-shots', { recursive: true });
-  for (const [name, type, dev] of [['chromium-desktop', 'chromium', null], ['webkit-iphone', 'webkit', 'iPhone 13'], ['chromium-iphone', 'chromium', 'iPhone 13']]) {
+  for (const [name, type, dev] of [['chromium-desktop', 'chromium', null], ['chromium-iphone', 'chromium', 'iPhone 13']]) {
     for (const q of ['', '?source=app']) {
       const b = await pw[type].launch(); const opts = dev ? { ...pw.devices[dev] } : { viewport: { width: 1280, height: 900 } };
       const c = await b.newContext(opts); const p = await c.newPage(); const errs = []; p.on('pageerror', e => errs.push(String(e).slice(0, 200)));
