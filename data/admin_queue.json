@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T02:07:10Z",
+ "updated": "2026-12-19T03:15:40Z",
  "people": 659,
  "feeds": {
   "https://www.cbsnews.com/latest/rss/face-the-nation": "ok",
@@ -982,8 +982,7 @@
    "office": [
     "U.S. Representative, NE"
    ],
-   "status": "to be checked",
-   "note": "Score 65: 25+5+20+5+10. Bacon, Turner and Fitzpatrick still to be checked (McCaul is published). CBS's own transcript is on this page. Not picked Dec. 18 (higher scores came first)."
+   "status": "to be checked"
   },
   {
    "id": "iv:https://abcnews.com/Politics/week-transcript-12-6-26-attorney-general-todd/story?id=138693803",
@@ -1198,18 +1197,6 @@
    ],
    "status": "graded",
    "note": "Score 65: 25+5+20+5+10. Published Dec. 17 (vanhollen-cbs-2026-11-29): 13 statements, both checks agree, words confirmed on CBS full-broadcast video captions."
-  },
-  {
-   "id": "iv:https://www.cbsnews.com/news/read-the-full-transcript-of-ross-douthats-interview-with-president-trump/",
-   "t": "Read the full transcript of Ross Douthat's interview with President Trump",
-   "u": "https://www.cbsnews.com/news/read-the-full-transcript-of-ross-douthats-interview-with-president-trump/",
-   "d": "2026-11-08",
-   "outlet": "CBS News",
-   "who": [
-    "Donald J. Trump"
-   ],
-   "status": "held",
-   "note": "Score 75: 35+0+20+10+10. First in line for the next run. 33 statements still need grading; not worked on Dec. 18 because that work and its second check would not fit in one run's web lookup limit."
   }
  ]
 }
