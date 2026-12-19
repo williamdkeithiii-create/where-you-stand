@@ -1,6 +1,6 @@
 {
  "_about": "Trending stories on Where You Stand. Same file for every visitor, in every ZIP. Each story shows what officials did and how each one voted, linked to the official record. Trending stories never count toward any grade. Hand-checked fields: t, d, place, facts, action, votes. scripts/trending_refresh.py adds the newest coverage, the ZIP list and the end date every hour, and refuses to save a file that fails its checks.",
- "updated": "2026-12-19T11:14Z",
+ "updated": "2026-12-19T12:07Z",
  "keep_days": 14,
  "stories": [
   {
@@ -80,6 +80,12 @@
    ],
    "news": [
     {
+     "t": "Orange County Airport debate continues as supervisors reiterate support for John Wayne name removal",
+     "s": "CBS News",
+     "d": "2026-12-18T20:10Z",
+     "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYnJuVU9rVUZ0WHdvaG9ycV9BX1F0cTRidEJCTG1LT1RYc0pDRTFwRUctVFB0Nm9VempEbmdjRVJ0VE1TQXplZEZSX1FDWTN2YzNyak45THRxclNMT3VMS0ctVDd3VXp1UmtwS004WUFpODZ1WWFoelhVeC1IcmNGd0ZUajQ?oc=5"
+    },
+    {
      "t": "OC Supervisors Continue Removing John Wayne From Airport Name Amid Outcry",
      "s": "Voice of OC",
      "d": "2026-12-17T18:00Z",
@@ -96,12 +102,6 @@
      "s": "Fox News",
      "d": "2026-12-16T04:53Z",
      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WdGV6RHpLdUZBMjd6QzliejJXNGtkcnZScUVlTVE1Q1dnRk9JeXowNnh3N29EcGhrUzFxbGVrdlRWWkdaUktKMjNQZnJYUVRhS1dmQnBn?oc=5"
-    },
-    {
-     "t": "Orange County doubles down on decision to rename John Wayne Airport",
-     "s": "NBC Los Angeles",
-     "d": "2026-12-16T01:21Z",
-     "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQc3NFYVljMjlhbmQ0UllVQS1aMjNoZHhYN3ozN252Z0lIN2lWbnQtZ2NMc2Zwd3dqbkYtTUlKSmMzRUtiOHF2ei1jYmFEemx6VldNNTE4M043WU0tZ1c1MzFVVHBuMEdoMEFvbDZ6YWhfX3NQZU1NdzEzZjRoZGkxaWxENHIxUXBjZ1hrQnlfamczdU84MUlmWjRqN3c0Rm5fcnhXc213?oc=5"
     },
     {
      "t": "Orange County begins removing John Wayne signage as federal officials reject airport name change",
@@ -219,8 +219,8 @@
     "92886",
     "92887"
    ],
-   "last": "2026-12-17",
-   "until": "2026-12-31"
+   "last": "2026-12-18",
+   "until": "2027-01-01"
   }
  ]
 }
