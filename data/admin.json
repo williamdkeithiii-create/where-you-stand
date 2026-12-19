@@ -10007,8 +10007,8 @@
     "may somehow be subjected to a crime: prediction"
    ],
    "status": "held",
-   "held_reason": "Statement 2: the data center company's own posted statement about the pause could not be opened from here, so it is not settled (reviewers differ). Statements 1 and 7 (No record found) still need a search of WorkForce West Virginia notices and the governor's photo and social pages before a zero is published. Statement 10 (Partly matches) still needs its words confirmed on CBS's video; both reviewers read only the transcript. The other ten ratings agree.",
-   "checked": "2026-12-18",
+   "held_reason": "Statement 2: the data center company's own statement about the pause is not on its website (newsroom and project page opened again Dec. 19), so it is not settled and the reviewers differ. Statements 1 and 7 (No record found) still need a search of WorkForce West Virginia notices and the governor's photo and social pages before a zero is published. The words in statement 10 were confirmed on CBS's own video captions Dec. 19. The other ten ratings agree.",
+   "checked": "2026-12-19",
    "statements": [
     {
      "n": 1,
@@ -10224,7 +10224,8 @@
       }
      ],
      "second": "Partly matches",
-     "agree": true
+     "agree": true,
+     "video_checked": true
     },
     {
      "n": 11,
@@ -10242,6 +10243,352 @@
        "t": "Governor's office: statement on Virginia ending reciprocity",
        "u": "https://governor.wv.gov/article/governor-morrisey-condemns-virginias-revocation-concealed-carry-reciprocity-west-virginia",
        "d": "2026-12"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "stevens-cbs-2026-12-14",
+   "official": "Haley Stevens",
+   "role": "U.S. Representative, Michigan 11th District",
+   "outlet": "CBS News",
+   "show": "The Takeout with Major Garrett",
+   "date": "2026-12-14",
+   "transcript_url": "https://www.cbsnews.com/video/121426-the-takeout-with-major-garrett/",
+   "video_url": "https://www.cbsnews.com/video/121426-the-takeout-with-major-garrett/",
+   "skipped_count": 21,
+   "skipped": [
+    "congratulations to him; it was a shameful moment for the party; it's an obsession: opinion",
+    "all we heard in Michigan, over and over again, was money out of politics: how often can't be measured",
+    "lots have gotten book deals: \"lots\" can't be measured",
+    "watch for it, colleagues are picking it up: prediction about others",
+    "the president's busy with the G20: describes another person's schedule",
+    "I haven't said no; we haven't specifically sat down on that front: private talks with no public record",
+    "I want to get back to Michigan for the holidays: personal wish",
+    "I'm a 20-year Democrat: her own description of her party history",
+    "I had one disagreement with my party: opinion",
+    "no, not ever, on joining the Republican Party: she qualified it in the next sentence",
+    "the joke about a podcast with Rep. Boebert has really taken off: can't be measured",
+    "everyone wanted to see this country working together: opinion",
+    "I told my dad I would talk to everyone there, and I have done that: private conversation, can't be measured",
+    "I still have a ton of enthusiasm: opinion",
+    "the media machine: opinion",
+    "the egg salad sandwich and the empty chamber: private moment with no public record",
+    "every zip code is represented in the Capitol: general statement",
+    "we have to have peaceful processes after elections: opinion",
+    "the people I was running against talked about Israel every single day: can't be measured",
+    "I didn't blame Israel for the cost of groceries: opinion",
+    "I even had President Trump sign some of my bills: repeat of statement 8"
+   ],
+   "status": "held",
+   "held_reason": "Statement 1: the reviewers differ on how to rate a figure that rests only on news reports. Statement 6 (No record found): Michigan's certified vote totals refused automated reading. Statement 7 needs the House Clerk's counts for elections before 2018. Statement 10 (No record found) needs the state party's own convention video checked before a zero is published. Two more lines are listed under pending. The other ratings agree, and every quote matches CBS's own video captions.",
+   "checked": "2026-12-19",
+   "pending": [
+    "I flipped it, and I held it (needs the Clerk's 2020, 2022 and 2024 counts)",
+    "Getting chased out of other party events (same proof question as statement 10)"
+   ],
+   "statements": [
+    {
+     "n": 1,
+     "kind": "claim",
+     "quote": "There was reports it was 3 to 5, all right?",
+     "rating": "Can't be checked yet",
+     "why": "The figure rests on news reports, which do not count as proof. The official record will be the senator-elect's financial disclosure once it is filed.",
+     "sources": [
+      {
+       "t": "FEC Form 1, Habibi PAC",
+       "u": "https://docquery.fec.gov/pdf/896/202611069945349896/202611069945349896.pdf",
+       "d": "2026-11-06"
+      }
+     ],
+     "second": "No record found",
+     "agree": false
+    },
+    {
+     "n": 2,
+     "kind": "claim",
+     "quote": "when Newt Gingrich attempted to do this X amount of years ago, decades ago",
+     "rating": "Matches the record",
+     "why": "The Congressional Record of Dec. 22, 1995 describes Gingrich's book deal with an advance of $4.5 million and quotes the House ethics committee's report on the contract.",
+     "sources": [
+      {
+       "t": "Congressional Record, House, Dec. 22, 1995",
+       "u": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1995-pt26/pdf/GPO-CRECB-1995-pt26-8-2.pdf",
+       "d": "1995-12-22"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 3,
+     "kind": "claim",
+     "quote": "We don't get these book advances.",
+     "rating": "Matches the record",
+     "why": "House Rule 25 bars members from receiving any advance payment on book royalties, according to the House Ethics Manual. The House adopted the limit on Dec. 22, 1995, by 259 to 128.",
+     "sources": [
+      {
+       "t": "House Ethics Manual: restrictions on outside employment",
+       "u": "https://ethics.house.gov/manual/restrictions-on-outside-employment-applicable-to-members-and-senior-staff/"
+      },
+      {
+       "t": "Congressional Record, House, Dec. 22, 1995",
+       "u": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1995-pt26/pdf/GPO-CRECB-1995-pt26-8-2.pdf",
+       "d": "1995-12-22"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 4,
+     "kind": "claim",
+     "quote": "you start a super PAC two weeks after you get elected, his Habibi PAC",
+     "rating": "Partly matches",
+     "why": "Habibi PAC filed with the FEC on Nov. 6, 2026, three days after the election, and lists El-Sayed as its sponsor. It registered as a leadership PAC; the super PAC box is not checked.",
+     "sources": [
+      {
+       "t": "FEC Form 1, Habibi PAC",
+       "u": "https://docquery.fec.gov/pdf/896/202611069945349896/202611069945349896.pdf",
+       "d": "2026-11-06"
+      }
+     ],
+     "video_checked": true,
+     "second": "Partly matches",
+     "agree": true
+    },
+    {
+     "n": 5,
+     "kind": "claim",
+     "quote": "I have been battling the UN since I got to Congress, and I've been calling them out for some of the misinformation.",
+     "rating": "Partly matches",
+     "why": "Her House website carries a 2022 item in which she criticizes UN investigations of Israel. No record opened shows this going back to 2019, when she took office, and none of the bills she sponsored or cosponsored is aimed at the UN by its title.",
+     "sources": [
+      {
+       "t": "Rep. Stevens website: UN investigations of Israel",
+       "u": "https://stevens.house.gov/media/in-the-news/haley-stevens-un-seeking-delegitimize-withdraw-recognition-israel",
+       "d": "2022-04-01"
+      },
+      {
+       "t": "Congress.gov data: bills sponsored by Haley Stevens",
+       "u": "https://api.congress.gov/v3/member/S001215/sponsored-legislation",
+       "d": "2026-12-19"
+      },
+      {
+       "t": "Congress.gov data: bills cosponsored by Haley Stevens",
+       "u": "https://api.congress.gov/v3/member/S001215/cosponsored-legislation",
+       "d": "2026-12-19"
+      }
+     ],
+     "video_checked": true,
+     "second": "Partly matches",
+     "agree": true
+    },
+    {
+     "n": 6,
+     "kind": "claim",
+     "quote": "You had 100,000 people in Michigan who voted for Kamala Harris go and vote for the Republican for Senate.",
+     "rating": "No record found",
+     "why": "Ballots are secret and Michigan's official results give totals only, so no official record shows how people who voted for Harris in 2024 voted in 2026.",
+     "sources": [
+      {
+       "t": "Michigan Secretary of State: 2026 general election certified",
+       "u": "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election",
+       "d": "2026-11-23"
+      }
+     ],
+     "searched": [
+      "Michigan Secretary of State certification release",
+      "Michigan election results site (refused automated reading)"
+     ],
+     "second": "No record found",
+     "agree": true
+    },
+    {
+     "n": 7,
+     "kind": "claim",
+     "quote": "I'm a Democrat who won a traditionally Republican seat.",
+     "rating": "Matches the record",
+     "why": "The House Clerk's count shows Stevens won Michigan's 11th District in 2018 with 181,912 votes to the Republican's 158,463. The Clerk's counts for earlier years, which show who held the seat before, are still to be added.",
+     "sources": [
+      {
+       "t": "Clerk of the House: Statistics of the 2018 congressional election",
+       "u": "https://clerk.house.gov/member_info/electionInfo/2018/statistics2018.pdf",
+       "d": "2019-02-28"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 8,
+     "kind": "claim",
+     "quote": "The president has signed my bills into law.",
+     "rating": "Partly matches",
+     "why": "President Trump signed S. 737, the Senate version of her Building Blocks of STEM Act. Of the 134 bills she sponsored, Congress lists one that became law itself, signed in 2022 when he was not president.",
+     "sources": [
+      {
+       "t": "White House archives: bill announcement on S. 737",
+       "u": "https://trumpwhitehouse.archives.gov/briefings-statements/bill-announcement-73",
+       "d": "2019-12-24"
+      },
+      {
+       "t": "Rep. Stevens release on the Building Blocks of STEM Act",
+       "u": "https://stevens.house.gov/media/press-releases/rep-stevens-building-blocks-stem-act-signed-law"
+      },
+      {
+       "t": "Congress.gov data: bills sponsored by Haley Stevens",
+       "u": "https://api.congress.gov/v3/member/S001215/sponsored-legislation",
+       "d": "2026-12-19"
+      }
+     ],
+     "video_checked": true,
+     "second": "Partly matches",
+     "agree": true
+    },
+    {
+     "n": 9,
+     "kind": "claim",
+     "quote": "She's passed real pieces of legislation. She's done things for the Colorado lands in particular.",
+     "rating": "Matches the record",
+     "why": "Rep. Boebert's CONVEY Act, which transfers federal land in Clifton, Colorado to Mesa County, was signed into law.",
+     "sources": [
+      {
+       "t": "Rep. Boebert release on the CONVEY Act",
+       "u": "https://boebert.house.gov/media/press-releases/rep-lauren-boeberts-convey-act-signed-law"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 10,
+     "kind": "claim",
+     "quote": "I was violently booed off the stage with dozens of my supporters, Black and Brown people, who are a member of Unite Here Local 24, being called a rabid Zionist.",
+     "rating": "No record found",
+     "why": "No official record of the April 2026 state party convention was opened. A party convention is not a government proceeding, and the party's own video was not found in text that could be read.",
+     "sources": [
+      {
+       "t": "CBS News: full episode transcript (no official record of the event was found)",
+       "u": "https://www.cbsnews.com/video/121426-the-takeout-with-major-garrett/",
+       "d": "2026-12-14"
+      }
+     ],
+     "searched": [
+      "Web search for the party convention video"
+     ],
+     "second": "No record found",
+     "agree": true
+    },
+    {
+     "n": 11,
+     "kind": "claim",
+     "quote": "And I am voting with the Democrats.",
+     "rating": "Matches the record",
+     "why": "Through the interview date in the 119th Congress she voted with the majority of House Democrats on 95 percent of roll calls.",
+     "sources": [
+      {
+       "t": "Voteview (UCLA): House votes, 119th Congress",
+       "u": "https://voteview.com/static/data/out/votes/H119_votes.csv",
+       "d": "2026-12-19"
+      },
+      {
+       "t": "Voteview (UCLA): House members, 119th Congress",
+       "u": "https://voteview.com/static/data/out/members/H119_members.csv",
+       "d": "2026-12-19"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 12,
+     "kind": "claim",
+     "quote": "I am caucusing with the Democrats, just as I have been.",
+     "rating": "Matches the record",
+     "why": "House roll call records from 2021 and 2022 and this Congress's member data list her as a Democrat.",
+     "sources": [
+      {
+       "t": "Voteview (UCLA): House members, 119th Congress",
+       "u": "https://voteview.com/static/data/out/members/H119_members.csv",
+       "d": "2026-12-19"
+      },
+      {
+       "t": "Clerk of the House: roll call 369 (2021)",
+       "u": "https://clerk.house.gov/evs/2021/roll369.xml",
+       "d": "2021-11-05"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 13,
+     "kind": "claim",
+     "quote": "We've been gone for months.",
+     "rating": "Matches the record",
+     "why": "The House held no recorded votes from Sept. 17 to Nov. 8, 2026, nearly two months, after few vote days in August.",
+     "sources": [
+      {
+       "t": "Voteview (UCLA): House roll call dates, 119th Congress",
+       "u": "https://voteview.com/static/data/out/rollcalls/H119_rollcalls.csv",
+       "d": "2026-12-19"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 14,
+     "kind": "claim",
+     "quote": "lowering costs for utility bills-- I still want to see my legislation on that front get taken up",
+     "rating": "Matches the record",
+     "why": "Her Stop Unfair Electricity Prices Act, H.R. 7926, was introduced March 12, 2026 and its last listed action is referral to committee.",
+     "sources": [
+      {
+       "t": "Congress.gov data: bills sponsored by Haley Stevens",
+       "u": "https://api.congress.gov/v3/member/S001215/sponsored-legislation",
+       "d": "2026-12-19"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 15,
+     "kind": "claim",
+     "quote": "some of the work that I did on American hostages",
+     "rating": "Matches the record",
+     "why": "She sponsored the Paul Whelan Hostage Compensation and Reintegration Act (H.R. 10464) in 2026 and Hostage and Wrongful Detainee Day bills in 2022 and 2023.",
+     "sources": [
+      {
+       "t": "Congress.gov data: bills sponsored by Haley Stevens",
+       "u": "https://api.congress.gov/v3/member/S001215/sponsored-legislation",
+       "d": "2026-12-19"
+      }
+     ],
+     "second": "Matches the record",
+     "agree": true
+    },
+    {
+     "n": 16,
+     "kind": "claim",
+     "quote": "passing an infrastructure bill, passing the CHIPS Act",
+     "rating": "Matches the record",
+     "why": "She voted yes on the infrastructure law (H.R. 3684) on Nov. 5, 2021 and on the CHIPS and Science Act (H.R. 4346) on July 28, 2022. Both passed.",
+     "sources": [
+      {
+       "t": "Clerk of the House: roll call 369 (2021)",
+       "u": "https://clerk.house.gov/evs/2021/roll369.xml",
+       "d": "2021-11-05"
+      },
+      {
+       "t": "Clerk of the House: roll call 404 (2022)",
+       "u": "https://clerk.house.gov/evs/2022/roll404.xml",
+       "d": "2022-07-28"
       }
      ],
      "second": "Matches the record",
