@@ -1,0 +1,17 @@
+name: diag-ticker
+on:
+  push:
+    branches: [ticker-diag]
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm i -s playwright@1.49.1 && npx playwright install --with-deps chromium webkit
+      - run: PW=/tmp/pw/node_modules/playwright node scripts/diag_ticker_live.js
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: shots, path: test-shots }
